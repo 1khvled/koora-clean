@@ -1,12 +1,6 @@
 {
- "offside": 391995,
+ "offside": 392001,
  "seen": [
-  "9bbb3571f581",
-  "a210eb083755",
-  "74c4787d58dc",
-  "4cf56c590646",
-  "43bec145ca6d",
-  "934a45b74f34",
   "93102f2b0258",
   "084c606d7290",
   "3805c33678f1",
@@ -300,15 +294,18 @@
   "a20f7d196d40",
   "f88a24dd3cb9",
   "7d3692011e51",
-  "b7bf3188189f"
+  "b7bf3188189f",
+  "d68a624d629d",
+  "96951e2fdb9a",
+  "b3525abef37a",
+  "aecccc47582a",
+  "1af9a94d5827",
+  "1b76b2501aa8"
  ],
  "seo_msg": 15516,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391772": 15297,
-  "391774": 15298,
-  "391775": 15299,
   "391776": 15300,
   "391777": 15301,
   "391779": 15302,
@@ -505,7 +502,10 @@
   "391991": 15519,
   "391993": 15520,
   "391994": 15521,
-  "391995": 15522
+  "391995": 15522,
+  "391997": 15523,
+  "391999": 15524,
+  "392000": 15525
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 47,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 4,
-   "fail": 10
+   "fail": 11
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 14
+   "fail": 15
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 9
+   "fail": 10
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 9
+   "fail": 10
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 3,
-   "fail": 6
+   "fail": 7
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 0,
-   "fail": 6
+   "fail": 7
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 5
+   "fail": 6
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 1,
+   "ok": 2,
    "fail": 3
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 3
+   "fail": 4
   }
  },
  "unknown_ar_names": {
-  "اسيسست بيدروو": 1795816248,
-  "بيدروو": 1795816248,
-  "جول \r\n\r\nالثااني": 1795816240,
-  "الثااني": 1795816240,
-  "لاعب اهدافا": 1795816836,
   "الممتاز خلال": 1795816836,
   "وايت سوي": 1795816836,
   "اهدافا": 1795816836,
@@ -619,7 +614,7 @@
   "الامريكي": 1795831551,
   "الدور": 1795831551,
   "كاسيميرو": 1795834534,
-  "اسيست": 1795834534,
+  "اسيست": 1795880155,
   "كاسيميرو اسيست": 1795834534,
   "كاسيميرو يسجل": 1795834529,
   "لكن تسلل": 1795834529,
@@ -738,22 +733,27 @@
   "دالوت": 1795878942,
   "راسيه": 1795878942,
   "بعييده": 1795878942,
-  "كالوم ويلسون": 1795879541,
-  "كالوم": 1795879541,
-  "ويلسون": 1795879541,
+  "كالوم ويلسون": 1795880160,
+  "كالوم": 1795880160,
+  "ويلسون": 1795880160,
   "دورغوو": 1795879266,
   "كيميتش": 1795879265,
   "الجوله": 1795879259,
   "الحاديه": 1795879259,
   "جوشوا كيميتش": 1795879255,
   "جوشوا": 1795879255,
-  "دانجو واتارا": 1795879541,
-  "دانجو": 1795879541,
-  "واتارا": 1795879541,
+  "دانجو واتارا": 1795880160,
+  "دانجو": 1795880160,
+  "واتارا": 1795880160,
   "تلغي ركله": 1795879860,
   "الجزاء": 1795879860,
   "جززاءء للهلال": 1795879830,
-  "جززاءء": 1795879830
+  "جززاءء": 1795879830,
+  "اسيست اخر": 1795880155,
+  "دانغو واتارا": 1795880155,
+  "دانغو": 1795880155,
+  "كالوم ويلسسون": 1795880154,
+  "ويلسسون": 1795880154
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795879579.9263914,
+  "Manchester United": 1795880189.9756234,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795878352.417259,
   "Coventry City": 1795878352.417259,
@@ -831,11 +831,11 @@
   "Alvaro Medran": 1795878728.1894045,
   "Senne Lammens": 1795879252.6051135,
   "Brilliant Manchester United": 1795878948.2398498,
-  "Callum Wilson": 1795879579.9263914,
+  "Callum Wilson": 1795880189.9756234,
   "Dangerous Manchester United": 1795879293.80822,
   "Joshua Kimmich": 1795879261.9939218,
   "Full Brentford": 1795879728.4015596,
-  "Dango Ouattara": 1795879579.9263914
+  "Dango Ouattara": 1795880189.9756234
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -947,7 +947,10 @@
   "391990": "Brentford take the lead against Manchester United  • 19th minute: Callum Wilson scored the first goal for Brentford against Manchester Unite",
   "391991": "Brentford goal footage  • Full Brentford goal replay",
   "391993": "Penalty awarded to Al Hilal  • Penalty awarded to Al Hilal against Al Ettifaq.",
-  "391995": "Penalty overturned  • The penalty was overturned."
+  "391995": "Penalty overturned  • The penalty was overturned.",
+  "391997": "Brentford score second  • Brentford scored their second goal.",
+  "391999": "Another assist from Dango Ouattara",
+  "392000": "Brentford double lead against Manchester United  • Callum Wilson scored the second goal for Brentford against Manchester United in the 32nd "
  },
  "sent_recent": {
   "391868": {
@@ -1633,6 +1636,24 @@
    "is_media": false,
    "src_hash": "7d3692011e51",
    "body_hash": "b7bf3188189f"
+  },
+  "391997": {
+   "msg_id": 15523,
+   "is_media": false,
+   "src_hash": "d68a624d629d",
+   "body_hash": "96951e2fdb9a"
+  },
+  "391999": {
+   "msg_id": 15524,
+   "is_media": false,
+   "src_hash": "b3525abef37a",
+   "body_hash": "aecccc47582a"
+  },
+  "392000": {
+   "msg_id": 15525,
+   "is_media": true,
+   "src_hash": "1af9a94d5827",
+   "body_hash": "1b76b2501aa8"
   }
  },
  "daily_clubs": {
