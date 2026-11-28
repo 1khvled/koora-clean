@@ -1,18 +1,6 @@
 {
- "offside": 392131,
+ "offside": 392137,
  "seen": [
-  "aab823f6bb09",
-  "03bed64df144",
-  "8ffe97ebe3f1",
-  "d63106f18adb",
-  "80f753b6e801",
-  "59d5ccff611a",
-  "d631a0e63c92",
-  "a594a5424e20",
-  "a005b3e95940",
-  "e9fc920fb6cd",
-  "a2f701570a97",
-  "a62c7b6a07c3",
   "ca734bc5e4d3",
   "ce262d471548",
   "ea1842ed800d",
@@ -300,18 +288,24 @@
   "f34b5daee605",
   "b8d8deb72648",
   "debd854093f6",
-  "0a2a288dfa65"
+  "0a2a288dfa65",
+  "48726e3685e7",
+  "b0f43c7ae6e5",
+  "0f14d0df9ce6",
+  "15ef5dce2a9e",
+  "da2ddca6fa9e",
+  "c44c0bc28837",
+  "532725a0cb53",
+  "16c84616c0c6",
+  "1bd6b4965c8d",
+  "42229dfc4914",
+  "67a08ac2b6f1",
+  "01a351ce0d2a"
  ],
  "seo_msg": 15652,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391913": 15439,
-  "391914": 15440,
-  "391915": 15441,
-  "391916": 15442,
-  "391917": 15445,
-  "391918": 15446,
   "391920": 15448,
   "391921": 15449,
   "391922": 15450,
@@ -505,7 +499,13 @@
   "392128": 15658,
   "392129": 15659,
   "392130": 15660,
-  "392131": 15661
+  "392131": 15661,
+  "392132": 15662,
+  "392133": 15663,
+  "392134": 15664,
+  "392135": 15665,
+  "392136": 15666,
+  "392137": 15667
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 17
+   "ok": 36,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
+   "ok": 13,
    "fail": 23
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
-   "fail": 34
+   "ok": 23,
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيست": 1795888268,
-  "غودمونسون": 1795883246,
-  "جول \r\n\r\nالثاالث": 1795883242,
-  "الثاالث": 1795883242,
-  "المباراه": 1795887648,
-  "خروج زيركزي": 1795883218,
-  "انقاذ يورو": 1795883184,
-  "انقاذ": 1795883184,
-  "شاددي راحح": 1795883148,
-  "ويورو ينقذذ": 1795883148,
-  "شاددي": 1795883148,
-  "ويورو": 1795883148,
-  "ينقذذ": 1795883590,
-  "عالمي": 1795883144,
-  "يوروو عالمي": 1795883144,
   "يوروو": 1795883144,
   "قاددم": 1795883139,
   "عالمي صاروخ": 1795883131,
@@ -616,7 +601,7 @@
   "وكيليهير يتصدي": 1795884043,
   "ويسدد": 1795884043,
   "وكيليهير": 1795884043,
-  "جول\r\n\r\nالثالث": 1795884336,
+  "جول\r\n\r\nالثالث": 1795889764,
   "كريستوفر ايير": 1795884342,
   "كريستوفر": 1795884342,
   "كايودي يمنع": 1795884656,
@@ -753,7 +738,22 @@
   "اسيست باو": 1795888866,
   "استون": 1795888866,
   "فييلا": 1795888866,
-  "ابسوييتش": 1795888866
+  "ابسوييتش": 1795888866,
+  "اليكس باينا": 1795889770,
+  "اليكس": 1795889770,
+  "باينا": 1795889770,
+  "خوليان الفارييز": 1795889764,
+  "الثالث": 1795889764,
+  "خوليان": 1795889764,
+  "الفارييز": 1795889764,
+  "الاهلي": 1795889742,
+  "نذير بايرامي": 1795889742,
+  "التعاون": 1795889742,
+  "بايرامي": 1795889742,
+  "نيديم باجرامي": 1795889738,
+  "نيديم": 1795889738,
+  "باجرامي": 1795889738,
+  "التعااون": 1795889732
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -876,7 +876,7 @@
   "Ahmad Al-Balushi": 1795887358.7563317,
   "Sulaiman Al-Sharif": 1795887341.1511514,
   "Inma Stadium": 1795887341.1511514,
-  "Atlético Madrid": 1795889025.0126724,
+  "Atlético Madrid": 1795889904.749373,
   "Alekhandru Ghrimaldu's": 1795887729.5814764,
   "Alekhandru Ghrimaldu": 1795887729.5814764,
   "Lee Kang-in": 1795887755.6867385,
@@ -885,7 +885,7 @@
   "Mohamed Mbarouki": 1795887650.717739,
   "Oliver Provost": 1795888138.7920775,
   "Mattia Zaccani": 1795888265.3092773,
-  "Atlético Madrid's": 1795888129.740377,
+  "Atlético Madrid's": 1795889765.4433236,
   "Yohan Manzambi": 1795888305.833683,
   "Gustav Isaksen": 1795888671.327271,
   "Italian Serie": 1795888671.327271,
@@ -893,15 +893,11 @@
   "Mattia Zaccagni": 1795888671.327271,
   "Martim Neto": 1795889025.0126724,
   "Pau Torres": 1795888923.599436,
-  "João Gomes": 1795888923.599436
+  "João Gomes": 1795888923.599436,
+  "Nadim Bajrami": 1795889761.701945,
+  "Al-Taawoun": 1795889761.701945
  },
  "parent_en": {
-  "391906": "Chelsea double their lead against Nottingham Forest  • Second goal for Chelsea against Nottingham Forest [3-2]",
-  "391907": "Imamouil Imega assist  • Pedro Neto assisted Imamouil Imega.",
-  "391908": "Chelsea grab late third against Nottingham Forest  • Imamouil Imega scored in the 89th minute to make it 3-2 for Chelsea against Nottingham ",
-  "391909": "Full replay of the Chelsea second goal",
-  "391910": "Nottingham Forest 3-2 Chelsea  ⚽️ Igor Jesus scored, assisted by Daniel Muñoz. ⚽️ Morgan Gibbs-White scored a penalty. ⚽️ Morgan Gibbs-White",
-  "391911": "Morgan Gibbs-White matches Erling Haaland goal record  • Morgan Gibbs-White has scored more Premier League goals in 2026 than any player exc",
   "391912": "Chelsea's dismal run in the Premier League  • Chelsea have lost 14 of their 23 Premier League matches since the start of March, more than an",
   "391913": "Chelsea suffer poor run of form  • Chelsea have lost 4 of their last 5 matches.",
   "391914": "Xabi Alonso struggles early at Chelsea  • Xabi Alonso has lost 6 of his first 15 matches across all competitions with Chelsea, matching his ",
@@ -1095,45 +1091,15 @@
   "392128": "Aston Villa take the lead against Ipswich Town  • 27th minute: Second goal for Aston Villa against Ipswich Town [2-1]. ⚽️ João Gomes scored,",
   "392129": "Aston Villa goal replay",
   "392130": "Elche trail Atlético Madrid  • 27th minute: Martim Neto scored the first goal for Elche against Atlético Madrid, making it 1-2.",
-  "392131": "Second half underway"
+  "392131": "Second half underway",
+  "392132": "Al Taawoun lead Al Ahli  • Al Taawoun scored the first goal against Al Ahli, making it 1-0.",
+  "392133": "Nadim Bajrami",
+  "392134": "Al-Taawoun take the lead against Al Ahli  • Al-Taawoun scored their first goal in the 39th minute against Al Ahli, making it 1-0. ⚽️ Nadim B",
+  "392135": "Atlético Madrid third goal  ⚽️ Julián Álvarez scored Atlético Madrid's 3rd goal.",
+  "392136": "Atlético Madrid extend lead over Elche  • 41st minute: Atlético Madrid score their third goal against Elche [3-1]. ⚽ Julián Álvarez scored, ",
+  "392137": "Atlético Madrid goal replay"
  },
  "sent_recent": {
-  "391913": {
-   "msg_id": 15439,
-   "is_media": true,
-   "src_hash": "893a6976b7d7",
-   "body_hash": "6f4558af21a0"
-  },
-  "391914": {
-   "msg_id": 15440,
-   "is_media": true,
-   "src_hash": "597ead3caeb7",
-   "body_hash": "838d773a3c5d"
-  },
-  "391915": {
-   "msg_id": 15441,
-   "is_media": true,
-   "src_hash": "130ccb81635b",
-   "body_hash": "b463d411f278"
-  },
-  "391916": {
-   "msg_id": 15442,
-   "is_media": true,
-   "src_hash": "98025cbe8676",
-   "body_hash": "794cd05e6cef"
-  },
-  "391917": {
-   "msg_id": 15445,
-   "is_media": true,
-   "src_hash": "e1d061a6ad13",
-   "body_hash": "5ad89600cb8a"
-  },
-  "391918": {
-   "msg_id": 15446,
-   "is_media": true,
-   "src_hash": "64b157744208",
-   "body_hash": "fc64c2deee7e"
-  },
   "391920": {
    "msg_id": 15448,
    "is_media": true,
@@ -2297,6 +2263,42 @@
    "is_media": false,
    "src_hash": "debd854093f6",
    "body_hash": "0a2a288dfa65"
+  },
+  "392132": {
+   "msg_id": 15662,
+   "is_media": false,
+   "src_hash": "48726e3685e7",
+   "body_hash": "b0f43c7ae6e5"
+  },
+  "392133": {
+   "msg_id": 15663,
+   "is_media": false,
+   "src_hash": "0f14d0df9ce6",
+   "body_hash": "15ef5dce2a9e"
+  },
+  "392134": {
+   "msg_id": 15664,
+   "is_media": true,
+   "src_hash": "da2ddca6fa9e",
+   "body_hash": "c44c0bc28837"
+  },
+  "392135": {
+   "msg_id": 15665,
+   "is_media": false,
+   "src_hash": "532725a0cb53",
+   "body_hash": "16c84616c0c6"
+  },
+  "392136": {
+   "msg_id": 15666,
+   "is_media": true,
+   "src_hash": "1bd6b4965c8d",
+   "body_hash": "42229dfc4914"
+  },
+  "392137": {
+   "msg_id": 15667,
+   "is_media": true,
+   "src_hash": "67a08ac2b6f1",
+   "body_hash": "01a351ce0d2a"
   }
  },
  "daily_clubs": {
