@@ -1,11 +1,6 @@
 {
- "offside": 392178,
+ "offside": 392180,
  "seen": [
-  "aae60a124bee",
-  "a35893d1e2c7",
-  "5f5f70e287a3",
-  "97aaa3f8395f",
-  "212c81ba7328",
   "c94fdf06bcdc",
   "a3c2543ab21b",
   "ba7426a48973",
@@ -300,14 +295,17 @@
   "a680c65bcc9e",
   "2f9e60e694b3",
   "3e1b6762b235",
-  "78f1b89637a0"
+  "78f1b89637a0",
+  "d7a2028d00a6",
+  "27876bc352ba",
+  "19eb5726e76a",
+  "f80eeefaf253",
+  "fddaa840b851"
  ],
  "seo_msg": 15699,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391962": 15489,
-  "391963": 15490,
   "391964": 15491,
   "391965": 15492,
   "391966": 15493,
@@ -505,7 +503,9 @@
   "392175": 15703,
   "392176": 15704,
   "392177": 15705,
-  "392178": 15706
+  "392178": 15706,
+  "392179": 15707,
+  "392180": 15708
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
+   "ok": 40,
    "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تاريخ": 1795885009,
-  "الممتاز": 1795885009,
   "يستقبل": 1795885009,
   "كالوم ويلسون": 1795885002,
   "مايكل": 1795884995,
@@ -612,7 +610,7 @@
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
   "بدايه المباراه": 1795887648,
-  "الجوله الثالثه": 1795892148,
+  "الجوله الثالثه": 1795894256,
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
   "بدايه": 1795889445,
@@ -686,9 +684,9 @@
   "نيديم": 1795889738,
   "باجرامي": 1795889738,
   "التعااون": 1795889732,
-  "ايفان توني": 1795893938,
+  "ايفان توني": 1795894256,
   "ايفان": 1795892774,
-  "ادوارد سبيرتسيان": 1795890337,
+  "ادوارد سبيرتسيان": 1795894256,
   "ابسويتش تاون": 1795893972,
   "التعادل الاهلي": 1795890032,
   "ادامز": 1795890375,
@@ -724,12 +722,12 @@
   "خوليو": 1795891831,
   "انسيسو": 1795891831,
   "التعادل ايبسويتش": 1795891826,
-  "نهايه المباراه": 1795894035,
+  "نهايه المباراه": 1795894256,
   "تشي ادامز": 1795892148,
   "جفيداس جينينيس": 1795892148,
   "وقت بدل": 1795892142,
   "ضايع علي": 1795892142,
-  "المباراه": 1795892142,
+  "المباراه": 1795894247,
   "وانتصار": 1795892142,
   "لقطه ضربه": 1795892760,
   "جاكسون يضيع": 1795893035,
@@ -750,10 +748,12 @@
   "اوناي": 1795893386,
   "ايمري": 1795893386,
   "الاعاده": 1795893341,
-  "ماتيوس غونسالفيس": 1795893938,
+  "ماتيوس غونسالفيس": 1795894256,
   "ماتيوس": 1795893938,
   "غونسالفيس": 1795893938,
-  "الثالث الاهلي": 1795893932
+  "الثالث الاهلي": 1795893932,
+  "رجل المباراه": 1795894247,
+  "الارجنتيني": 1795894247
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -896,14 +896,14 @@
   "João Gomes": 1795890069.675539,
   "Nadim Bajrami": 1795889761.701945,
   "Al-Taawoun": 1795890342.1275563,
-  "Ivan Toney": 1795893967.032258,
+  "Ivan Toney": 1795894260.1269453,
   "Al-Ahli": 1795890342.1275563,
-  "Eduard Spertsyan": 1795890342.1275563,
+  "Eduard Spertsyan": 1795894260.1269453,
   "Yoann Manzampe": 1795890069.675539,
   "Che Adams": 1795892149.3832583,
   "Alejandro Grimaldo": 1795894038.0895324,
   "Alex Baena": 1795890347.0256982,
-  "Nedim Bajrami": 1795890342.1275563,
+  "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
   "Deportivo Alavés": 1795891861.9472659,
@@ -918,11 +918,9 @@
   "Lief Davies": 1795893974.1735537,
   "Yohann Manzambi": 1795893974.1735537,
   "Joao Gomes": 1795893974.1735537,
-  "Matheus Gonçalves": 1795893967.032258
+  "Matheus Gonçalves": 1795894260.1269453
  },
  "parent_en": {
-  "391954": "Official line-ups confirmed for Manchester United and Brentford",
-  "391956": "Confirmed lineups for Leeds United against Coventry City  • Official starting XIs announced for Leeds United and Coventry City.",
   "391958": "Manchester United tactical setup under Mauricio Pochettino",
   "391959": "Bryan Mbeumo and Matheus Cunha benched  • Bryan Mbeumo and Matheus Cunha are named among the substitutes.",
   "391960": "Manchester City and Newcastle tracking Ahmed Safwat  • Manchester City and Newcastle are monitoring Egypt youth international Ahmed Safwat.",
@@ -1120,21 +1118,11 @@
   "392175": "Al Ahli extend lead against Al Taawoun  • ⚽️ Matheus Gonçalves scored the third goal for Al Ahli in the 89th minute, assisted by Ivan Toney,",
   "392176": "Ipswich Town 2-2 Aston Villa  ⚽️ Emerson scored for Ipswich Town. ⚽️ Lief Davies scored, assisted by Julio Enciso. ⚽️ Alisson scored, assist",
   "392177": "Goal replay",
-  "392178": "Elche 2-3 Atlético Madrid  ⚽ Elche scored twice through Martim Neto. ⚽ Buba Sangari scored, assisted by Germán Valera. ⚽ Atlético Madrid sco"
+  "392178": "Elche 2-3 Atlético Madrid  ⚽ Elche scored twice through Martim Neto. ⚽ Buba Sangari scored, assisted by Germán Valera. ⚽ Atlético Madrid sco",
+  "392179": "Julián Álvarez wins man of the match",
+  "392180": "Al Ahli claim 3-1 win over Al Taawoun  • Ivan Toney scored, assisted by Eduard Spertsyan. • Ivan Toney scored a penalty. • Matheus Gonçalves"
  },
  "sent_recent": {
-  "391962": {
-   "msg_id": 15489,
-   "is_media": true,
-   "src_hash": "1140872daf28",
-   "body_hash": "b9e204a58260"
-  },
-  "391963": {
-   "msg_id": 15490,
-   "is_media": false,
-   "src_hash": "6510e4b28fa5",
-   "body_hash": "be5db20f0ae6"
-  },
   "391964": {
    "msg_id": 15491,
    "is_media": true,
@@ -2322,6 +2310,18 @@
    "is_media": true,
    "src_hash": "3e1b6762b235",
    "body_hash": "78f1b89637a0"
+  },
+  "392179": {
+   "msg_id": 15707,
+   "is_media": true,
+   "src_hash": "27876bc352ba",
+   "body_hash": "19eb5726e76a"
+  },
+  "392180": {
+   "msg_id": 15708,
+   "is_media": true,
+   "src_hash": "f80eeefaf253",
+   "body_hash": "fddaa840b851"
   }
  },
  "daily_clubs": {
