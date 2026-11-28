@@ -1,18 +1,6 @@
 {
- "offside": 392191,
+ "offside": 392197,
  "seen": [
-  "815626daac98",
-  "a4c5795b5b9b",
-  "b8f2f2cc5f6a",
-  "1edcef6131a7",
-  "70e4d3c52851",
-  "1c0ba6c5d183",
-  "ee52d2873601",
-  "1f4fbc241568",
-  "751d0cf90dda",
-  "1b257b7e0e54",
-  "c509f4dc7418",
-  "f9194bcc4248",
   "76cfa408f877",
   "abd290a71f00",
   "74189d7154a1",
@@ -300,18 +288,24 @@
   "b011c7df47c7",
   "00845492c401",
   "b3e1b6726557",
-  "790a05e95b54"
+  "790a05e95b54",
+  "9194b2324d7a",
+  "a6b0b4ce83d7",
+  "c437219e4726",
+  "544569d00430",
+  "dd48100a79d1",
+  "963cb3f54fd9",
+  "682d74b3be26",
+  "f7b4cf9ff921",
+  "385dbe5daea0",
+  "019fece4b5eb",
+  "2332eaee39c1",
+  "39cd84d20511"
  ],
- "seo_msg": 15699,
+ "seo_msg": 15726,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391975": 15502,
-  "391976": 15503,
-  "391977": 15504,
-  "391978": 15505,
-  "391979": 15506,
-  "391980": 15507,
   "391981": 15508,
   "391982": 15509,
   "391983": 15510,
@@ -505,7 +499,13 @@
   "392188": 15716,
   "392189": 15717,
   "392190": 15718,
-  "392191": 15719
+  "392191": 15719,
+  "392192": 15720,
+  "392193": 15721,
+  "392194": 15722,
+  "392195": 15723,
+  "392196": 15724,
+  "392197": 15725
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,36 +513,36 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 16
+   "ok": 39,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 29
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
-   "fail": 35
+   "ok": 21,
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 25
+   "fail": 26
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 25
+   "fail": 26
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 10,
-   "fail": 17
+   "ok": 11,
+   "fail": 18
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 1,
+   "ok": 2,
    "fail": 15
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 15
+   "fail": 16
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 3,
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "منذ نهايه": 1795885247,
-  "الحرب العالميه": 1795885247,
-  "قياده ماوريسيو": 1795885240,
-  "كما استقبل": 1795885240,
-  "مباريات متتاليه": 1795885532,
-  "للمره الاولي": 1795885846,
-  "منذ نوفمبر": 1795885240,
-  "واستقبلت": 1795885240,
-  "يستمر الانهيار": 1795885234,
-  "المركز الاخير": 1795885234,
   "حال فاز": 1795885234,
   "هال سيتي": 1795885234,
   "يستمر": 1795885234,
@@ -635,7 +625,7 @@
   "ايمرسون": 1795888591,
   "مارتيم نيتو": 1795894035,
   "مارتيم": 1795888990,
-  "اعاده": 1795893977,
+  "اعاده": 1795897341,
   "جواو غوميز": 1795893972,
   "باو توريس": 1795890067,
   "غوميز": 1795888884,
@@ -753,7 +743,17 @@
   "والحاررس يتصصددي": 1795896627,
   "والحاررس": 1795896627,
   "يتصصددي": 1795896627,
-  "كادت فيني": 1795896946
+  "كادت فيني": 1795896946,
+  "باريس": 1795897341,
+  "درو فيرنانديز": 1795897319,
+  "لوريان": 1795897319,
+  "فيرنانديز": 1795897319,
+  "باريسس": 1795897299,
+  "لوريون": 1795897299,
+  "تسدديدده سسهلهه": 1795897233,
+  "تسدديدده": 1795897233,
+  "سسهلهه": 1795897233,
+  "للحارسس": 1795897233
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -790,7 +790,7 @@
   "Santiago Rodríguez": 1795835471.1089652,
   "Anass Zaroury": 1795835471.1089652,
   "Santi Rodríguez": 1795835435.2456553,
-  "Paris Saint-Germain": 1795895468.248621,
+  "Paris Saint-Germain": 1795897338.385049,
   "Brazilian Estêvão": 1795857650.692421,
   "Nicolò Schira": 1795857650.692421,
   "Hamza Abdelkarim": 1795860642.8283212,
@@ -924,15 +924,13 @@
   "Stadio Giuseppe Meazza": 1795895449.4645739,
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
   "Santiago Bernabéu": 1795896360.9294717,
-  "Ali Mohamed Ali": 1795896360.9294717
+  "Ali Mohamed Ali": 1795896360.9294717,
+  "Senny Mayulu": 1795897338.385049,
+  "Drou Fernández": 1795897338.385049,
+  "Inter Milan's": 1795897265.4243636,
+  "Lautaro Martínez": 1795897265.4243636
  },
  "parent_en": {
-  "391968": "Goal replay for Ollie Watkins",
-  "391969": "Al-Ettifaq and Al-Hilal draw  • Álvaro Medrán scored for Al-Ettifaq in the 1-1 draw against Al-Hilal.",
-  "391970": "Matchday 12 action gets underway in the Premier League  • Manchester United face Brentford at Old Trafford, live on beIN SPORTS 1 with comme",
-  "391971": "Al-Ettifaq equalize against Al-Hilal  • ⚽️ Álvaro Medrán scored the equalizer for Al-Ettifaq against Al-Hilal in the 40th minute to make it ",
-  "391972": "Dangerous chance for Zirkzee",
-  "391973": "Al-Ettifaq goal replay",
   "391974": "Maguire hits the crossbar  • Maguire missed a golden chance as his effort hit the crossbar.",
   "391975": "Al-Ettifaq 1-1 Al-Hilal  • Al-Ettifaq 1-1 Al-Hilal at the end of the first half in the 13th round of the Saudi Pro League • Al-Ettifaq 1-1 A",
   "391976": "Maguire misses chance",
@@ -1126,45 +1124,15 @@
   "392188": "Vinícius Jr missed chance",
   "392189": "Sensational goalkeeping display  • The goalkeeper put in an incredible performance.",
   "392190": "World-class save denies Vinícius  • A world-class save denied Vinícius.",
-  "392191": "Vini chance goes begging"
+  "392191": "Vini chance goes begging",
+  "392192": "Easy save from Mbappé  • Mbappé hit a comfortable shot straight at the goalkeeper.",
+  "392193": "Inter Milan's first goal against Genoa  ⚽ Lautaro Martínez scored Inter Milan's first goal against Genoa.",
+  "392194": "Mbappé makes it look easy",
+  "392195": "Senny Mayulu scores first for Paris Saint-Germain against Lorient  • Senny Mayulu scored the first goal for Paris Saint-Germain against Lori",
+  "392196": "Paris Saint-Germain 1-0 Lorient  ⚽️ Senny Mayulu scored in the 32nd minute, assisted by Drou Fernández.",
+  "392197": "Paris goal replay"
  },
  "sent_recent": {
-  "391975": {
-   "msg_id": 15502,
-   "is_media": false,
-   "src_hash": "38b87fe21b95",
-   "body_hash": "e5d3a6ebbe13"
-  },
-  "391976": {
-   "msg_id": 15503,
-   "is_media": true,
-   "src_hash": "49b4be866779",
-   "body_hash": "9b66b9b2e47d"
-  },
-  "391977": {
-   "msg_id": 15504,
-   "is_media": false,
-   "src_hash": "ba648190b623",
-   "body_hash": "0295708040f1"
-  },
-  "391978": {
-   "msg_id": 15505,
-   "is_media": false,
-   "src_hash": "b54c58447773",
-   "body_hash": "917962bb4c5c"
-  },
-  "391979": {
-   "msg_id": 15506,
-   "is_media": false,
-   "src_hash": "f67bc88e91e5",
-   "body_hash": "998199abb0b7"
-  },
-  "391980": {
-   "msg_id": 15507,
-   "is_media": false,
-   "src_hash": "d490bfd9482b",
-   "body_hash": "fd45b76afa6a"
-  },
   "391981": {
    "msg_id": 15508,
    "is_media": true,
@@ -2328,6 +2296,42 @@
    "is_media": true,
    "src_hash": "b3e1b6726557",
    "body_hash": "790a05e95b54"
+  },
+  "392192": {
+   "msg_id": 15720,
+   "is_media": false,
+   "src_hash": "9194b2324d7a",
+   "body_hash": "a6b0b4ce83d7"
+  },
+  "392193": {
+   "msg_id": 15721,
+   "is_media": false,
+   "src_hash": "c437219e4726",
+   "body_hash": "544569d00430"
+  },
+  "392194": {
+   "msg_id": 15722,
+   "is_media": true,
+   "src_hash": "dd48100a79d1",
+   "body_hash": "963cb3f54fd9"
+  },
+  "392195": {
+   "msg_id": 15723,
+   "is_media": false,
+   "src_hash": "682d74b3be26",
+   "body_hash": "f7b4cf9ff921"
+  },
+  "392196": {
+   "msg_id": 15724,
+   "is_media": true,
+   "src_hash": "385dbe5daea0",
+   "body_hash": "019fece4b5eb"
+  },
+  "392197": {
+   "msg_id": 15725,
+   "is_media": true,
+   "src_hash": "2332eaee39c1",
+   "body_hash": "39cd84d20511"
   }
  },
  "daily_clubs": {
