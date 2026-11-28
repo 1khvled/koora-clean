@@ -1,14 +1,6 @@
 {
- "offside": 392067,
+ "offside": 392071,
  "seen": [
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "1c9f5c9106a5",
-  "f28c26dcd5ea",
-  "90d83dfecd25",
-  "4a64bc220ff8",
-  "b3b46862259f",
-  "54c7eb14ada4",
   "88b63ba93345",
   "07caf2c716f5",
   "cd1ec752c442",
@@ -300,16 +292,20 @@
   "5bb3d81b2040",
   "72730dfb051b",
   "76771759cfcc",
-  "5ac2f3dc0afe"
+  "5ac2f3dc0afe",
+  "91e48e9c1ddf",
+  "a8898f3a104a",
+  "9e00ee886463",
+  "bc5e4322a1e4",
+  "9f1be27393c4",
+  "9ea06cfd6207",
+  "0f5c7725b7d4",
+  "261ef9730a5b"
  ],
  "seo_msg": 15584,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391847": 15373,
-  "391848": 15376,
-  "391849": 15377,
-  "391850": 15378,
   "391851": 15379,
   "391852": 15380,
   "391853": 15381,
@@ -505,7 +501,11 @@
   "392064": 15592,
   "392065": 15593,
   "392066": 15594,
-  "392067": 15595
+  "392067": 15595,
+  "392068": 15596,
+  "392069": 15597,
+  "392070": 15598,
+  "392071": 15599
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 45,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 8,
@@ -554,15 +554,8 @@
   }
  },
  "unknown_ar_names": {
-  "ضاعه ماغواير": 1795878732,
-  "ماغواير": 1795883594,
-  "نهايه": 1795883236,
-  "ماغوااييرر بالعارضه": 1795878701,
-  "ماغوااييرر": 1795878701,
-  "بالعارضه": 1795883131,
-  "يتصدي ببراعه": 1795878951,
-  "يتصدي": 1795878951,
-  "ببراعه": 1795878951,
+  "يتصدي": 1795883759,
+  "ببراعه": 1795883759,
   "بدايه رايعه": 1795878947,
   "بدايه": 1795882240,
   "رايعه": 1795878947,
@@ -603,7 +596,7 @@
   "سيرجي ميلينكوفيتش": 1795882612,
   "ميلينكوفيتش": 1795880782,
   "دورغو يضيع": 1795880778,
-  "دورغو": 1795882577,
+  "دورغو": 1795883756,
   "بغررابه": 1795880778,
   "شون لونغستاف": 1795883426,
   "لونغستاف": 1795883426,
@@ -701,7 +694,7 @@
   "علي التوالي": 1795883250,
   "الاصابات مشكله": 1795883250,
   "التعثر": 1795883250,
-  "الثالث": 1795883250,
+  "الثالث": 1795883759,
   "التوالي": 1795883250,
   "اسيست غودمونسون": 1795883246,
   "اسيست": 1795883246,
@@ -753,7 +746,14 @@
   "كوفنتري سيتي": 1795883426,
   "غابرييل غودمندسون": 1795883426,
   "كوفنتري": 1795883426,
-  "غابرييل": 1795883426
+  "غابرييل": 1795883426,
+  "خطيره شادي": 1795883763,
+  "خطيره": 1795883763,
+  "شادي يضيع": 1795883759,
+  "خروج دورغو": 1795883756,
+  "ودخول لايسي": 1795883756,
+  "ودخول": 1795883756,
+  "لايسي": 1795883756
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795883148.7652192,
+  "Manchester United": 1795883752.9891388,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795883569.5214448,
   "Coventry City": 1795883452.6382792,
@@ -829,7 +829,7 @@
   "Abdullah Al-Ghamdi": 1795878352.417259,
   "Elland Road": 1795878352.417259,
   "Alvaro Medran": 1795882614.4995112,
-  "Senne Lammens": 1795879252.6051135,
+  "Senne Lammens": 1795883760.1799686,
   "Brilliant Manchester United": 1795878948.2398498,
   "Callum Wilson": 1795881127.4228575,
   "Dangerous Manchester United": 1795879293.80822,
@@ -1037,7 +1037,11 @@
   "392064": "Incredible goal-line clearance",
   "392065": "Potter saves the Bees",
   "392066": "Maguire header cleared off the line  • Maguire's header was cleared off the line by Potter.",
-  "392067": "Black magic at Old Trafford today as you failed to score"
+  "392067": "Black magic at Old Trafford today as you failed to score",
+  "392068": "Manchester United chance",
+  "392069": "Substitution made  • Dorgu substituted off, Lacey substituted on",
+  "392070": "Shadi misses the third as Senne Lammens makes a brilliant save  • Shadi missed a chance for the third goal while Senne Lammens pulled off a ",
+  "392071": "Dangerous chance for Shadi"
  },
  "sent_recent": {
   "391868": {
@@ -2125,6 +2129,30 @@
    "is_media": false,
    "src_hash": "76771759cfcc",
    "body_hash": "5ac2f3dc0afe"
+  },
+  "392068": {
+   "msg_id": 15596,
+   "is_media": true,
+   "src_hash": "91e48e9c1ddf",
+   "body_hash": "a8898f3a104a"
+  },
+  "392069": {
+   "msg_id": 15597,
+   "is_media": false,
+   "src_hash": "9e00ee886463",
+   "body_hash": "bc5e4322a1e4"
+  },
+  "392070": {
+   "msg_id": 15598,
+   "is_media": false,
+   "src_hash": "9f1be27393c4",
+   "body_hash": "9ea06cfd6207"
+  },
+  "392071": {
+   "msg_id": 15599,
+   "is_media": true,
+   "src_hash": "0f5c7725b7d4",
+   "body_hash": "261ef9730a5b"
   }
  },
  "daily_clubs": {
