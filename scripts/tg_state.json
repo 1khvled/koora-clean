@@ -1,10 +1,6 @@
 {
- "offside": 392226,
+ "offside": 392228,
  "seen": [
-  "85202456921f",
-  "02a96e14d351",
-  "4cccea5eed36",
-  "5dfabf5a6593",
   "ed2fda891cc3",
   "15110ea10a2b",
   "c705b20cbbf1",
@@ -300,16 +296,18 @@
   "9b762d9a6064",
   "de0fe8f59af0",
   "65ead0306d66",
-  "2f1cbea4b088"
+  "2f1cbea4b088",
+  "b501c4fe42cf",
+  "ddc48120ba25",
+  "2271bc58e00a",
+  "1addfc1b98b9"
  ],
  "seo_msg": 15752,
  "last_promo": 1795864535.578503,
  "post_retry": {
-  "392223": 1
+  "392223": 2
  },
  "msgmap": {
-  "392010": 15534,
-  "392011": 15535,
   "392012": 15536,
   "392013": 15537,
   "392014": 15538,
@@ -507,7 +505,9 @@
   "392221": 15748,
   "392222": 15749,
   "392224": 15750,
-  "392226": 15751
+  "392226": 15751,
+  "392227": 15754,
+  "392228": 15755
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -515,15 +515,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 18
+   "ok": 36,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
    "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -556,9 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "مانزامبي": 1795888274,
-  "ايبسويتش تاون": 1795891835,
-  "يوهان مانزامبي": 1795893972,
   "ايبسويتش": 1795891835,
   "يوهان": 1795888274,
   "اسيست مانزامبي": 1795888268,
@@ -568,7 +565,7 @@
   "تاون كامل": 1795888675,
   "اوليفر بروفستغارد": 1795892148,
   "ماتيا زاكاني": 1795892148,
-  "نهايه": 1795898467,
+  "نهايه": 1795898767,
   "ايمرسون": 1795888591,
   "مارتيم نيتو": 1795894035,
   "مارتيم": 1795888990,
@@ -740,7 +737,7 @@
   "الاحماء": 1795898154,
   "جززاء": 1795898151,
   "الجوله الثانيه": 1795898137,
-  "الجوله": 1795898467,
+  "الجوله": 1795898767,
   "الثانيه": 1795898137,
   "بخخارجج القددمم": 1795898497,
   "تسدديده": 1795898497,
@@ -752,10 +749,13 @@
   "فووق الممرمي": 1795898475,
   "بييليي": 1795898475,
   "الممرمي": 1795898475,
-  "الجوله الثالثه": 1795898467,
-  "بيتار سوتشيتش": 1795898467,
-  "الثالثه": 1795898467,
-  "بيتار": 1795898467
+  "الجوله الثالثه": 1795898767,
+  "بيتار سوتشيتش": 1795898767,
+  "الثالثه": 1795898767,
+  "بيتار": 1795898767,
+  "يهددر التعادل": 1795898774,
+  "يهددر": 1795898774,
+  "التعادل": 1795898774
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -938,8 +938,6 @@
   "Federico Dimarco": 1795898133.060433
  },
  "parent_en": {
-  "392003": "Bruno free-kick blocked  • Bruno's shot hit the wall.",
-  "392004": "Al Hilal trail 2-1 against Al Ettifaq  • Sergej Milinković-Savić scored the second goal for Al Hilal, making it 1-2.",
   "392005": "Leeds goal against Coventry City  • Leeds scored their first goal against Coventry City.",
   "392006": "Dominic Calvert-Lewin",
   "392007": "Scoring on his debut after contract renewal  • Scores on his first appearance following a contract extension.",
@@ -1137,21 +1135,11 @@
   "392221": "Diomande, Silva, and Dumfries warm up",
   "392222": "Third goal Inter Milan vs Genoa  ⚽️ Sučić scored.",
   "392224": "Bailey misses the target  • Bailey fires his shot over the crossbar.",
-  "392226": "Cucurella fires long-range effort  • Cucurella tried his luck with a long-range shot using the outside of his boot."
+  "392226": "Cucurella fires long-range effort  • Cucurella tried his luck with a long-range shot using the outside of his boot.",
+  "392227": "Mbappé misses a chance to equalize",
+  "392228": "Mbappé close to scoring  • Mbappé nearly found the back of the net."
  },
  "sent_recent": {
-  "392010": {
-   "msg_id": 15534,
-   "is_media": true,
-   "src_hash": "7d1f0f3e6110",
-   "body_hash": "ef99d4aecb54"
-  },
-  "392011": {
-   "msg_id": 15535,
-   "is_media": true,
-   "src_hash": "c6dab4fbb3d7",
-   "body_hash": "3b3826bf860b"
-  },
   "392012": {
    "msg_id": 15536,
    "is_media": false,
@@ -2339,6 +2327,18 @@
    "is_media": false,
    "src_hash": "65ead0306d66",
    "body_hash": "2f1cbea4b088"
+  },
+  "392227": {
+   "msg_id": 15754,
+   "is_media": false,
+   "src_hash": "b501c4fe42cf",
+   "body_hash": "ddc48120ba25"
+  },
+  "392228": {
+   "msg_id": 15755,
+   "is_media": true,
+   "src_hash": "2271bc58e00a",
+   "body_hash": "1addfc1b98b9"
   }
  },
  "daily_clubs": {
