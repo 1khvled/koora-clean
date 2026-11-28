@@ -1,14 +1,6 @@
 {
- "offside": 392093,
+ "offside": 392097,
  "seen": [
-  "1465e296222f",
-  "2138b613faf6",
-  "d101b04c4178",
-  "37e5fd30464a",
-  "2f2c551a720f",
-  "2090f8bdf3a1",
-  "aab76f361799",
-  "ba9f3637e7f9",
   "a28d5da1f554",
   "6fa2e4a10f15",
   "598a123fdd6d",
@@ -300,16 +292,20 @@
   "0a1097ad949d",
   "1623b87f7f77",
   "346ee4a243cc",
-  "e7c2c9832c72"
+  "e7c2c9832c72",
+  "3097d6b2fef2",
+  "e7d6e143c490",
+  "528c83506384",
+  "5650cf2f4ccc",
+  "b416ff5bcc50",
+  "9333ae3497be",
+  "e676f4c670af",
+  "d10e97374182"
  ],
  "seo_msg": 15606,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391873": 15400,
-  "391874": 15401,
-  "391876": 15402,
-  "391877": 15403,
   "391878": 15404,
   "391879": 15405,
   "391880": 15406,
@@ -505,7 +501,11 @@
   "392090": 15617,
   "392091": 15618,
   "392092": 15619,
-  "392093": 15620
+  "392093": 15620,
+  "392094": 15621,
+  "392095": 15622,
+  "392096": 15623,
+  "392097": 15624
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 12
+   "ok": 43,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
@@ -554,29 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دورغو": 1795883756,
-  "بغررابه": 1795880778,
-  "شون لونغستاف": 1795884941,
-  "لونغستاف": 1795883426,
-  "بعد تجديد": 1795880736,
-  "ظهوره": 1795880736,
-  "تجديد": 1795880736,
-  "كالفيرت لوين": 1795880732,
-  "كالفيرت": 1795880732,
-  "الثثانيي الهلال": 1795880723,
-  "سيرجي سافيتش": 1795880723,
-  "الثثانيي": 1795880723,
-  "الجوله الثانيه": 1795885002,
-  "ايثان امبادو": 1795881108,
-  "دومينيك كالفيرت": 1795884941,
-  "ايثان": 1795881066,
-  "الثثالثث الهلال": 1795881328,
-  "الثثالثث": 1795881328,
-  "ثناييه": 1795881328,
-  "حتي الان": 1795881734,
-  "بعد اصابه": 1795881734,
-  "مباراه هامبورغ": 1795881734,
-  "سيرج غنابري": 1795881734,
   "اسماعيل صيباري": 1795881734,
   "مانويل نوير": 1795881734,
   "مشاكل": 1795881648,
@@ -614,7 +591,7 @@
   "الرسميه لمواجهه": 1795882538,
   "تشكيله": 1795882830,
   "الاهلي": 1795882538,
-  "لمواجهه": 1795882538,
+  "لمواجهه": 1795885252,
   "ويلسون ساقط": 1795882532,
   "منذ دقيقتين": 1795882532,
   "ممكن يغادر": 1795882532,
@@ -753,7 +730,30 @@
   "جول\r\n\r\nالرابع": 1795884932,
   "كييفن شادي": 1795884932,
   "الرابع": 1795884932,
-  "كييفن": 1795884932
+  "كييفن": 1795884932,
+  "المستدعاه لمواجهه": 1795885252,
+  "ديبورتيفو لاكورونيا": 1795885252,
+  "قايمه": 1795885252,
+  "المستدعاه": 1795885252,
+  "ديبورتيفو": 1795885252,
+  "نقاط فقط": 1795885247,
+  "بعد مرور": 1795885247,
+  "ليعادل اسوا": 1795885247,
+  "هذه المرحله": 1795885247,
+  "منذ نهايه": 1795885247,
+  "الحرب العالميه": 1795885247,
+  "قياده ماوريسيو": 1795885240,
+  "كما استقبل": 1795885240,
+  "مباريات متتاليه": 1795885240,
+  "للمره الاولي": 1795885240,
+  "منذ نوفمبر": 1795885240,
+  "واستقبلت": 1795885240,
+  "يستمر الانهيار": 1795885234,
+  "المركز الاخير": 1795885234,
+  "حال فاز": 1795885234,
+  "هال سيتي": 1795885234,
+  "يستمر": 1795885234,
+  "الانهيار": 1795885234
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,8 +811,8 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795885015.217181,
-  "Mauricio Pochettino": 1795873851.5729134,
+  "Manchester United": 1795885248.6501875,
+  "Mauricio Pochettino": 1795885243.4192848,
   "Leeds United": 1795884943.476013,
   "Coventry City": 1795884943.476013,
   "Ahmed Safwat": 1795874739.028699,
@@ -864,7 +864,11 @@
   "Kristoffer Ajer": 1795884370.2286115,
   "Michael Kayode": 1795885005.413125,
   "Christopher Ajer": 1795885005.413125,
-  "Michael Carrick": 1795884996.5298598
+  "Michael Carrick": 1795884996.5298598,
+  "Manchester United's": 1795885248.6501875,
+  "Second World War": 1795885248.6501875,
+  "Crystal Palace": 1795885236.867805,
+  "Hull City": 1795885236.867805
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -1062,33 +1066,13 @@
   "392090": "4-0",
   "392091": "Manchester United fans sing Michael Carrick song",
   "392092": "Brentford cruise to victory over Manchester United  • Brentford won 4-0 against Manchester United in the Premier League. ⚽️ Callum Wilson sc",
-  "392093": "Manchester United set unwanted Premier League defensive record  • Manchester United have become the first team in Premier League history to "
+  "392093": "Manchester United set unwanted Premier League defensive record  • Manchester United have become the first team in Premier League history to ",
+  "392094": "Manchester United slide continues  • Manchester United risk dropping to the bottom of the table if Crystal Palace beat Hull City tomorrow.",
+  "392095": "Manchester United struggle under Mauricio Pochettino  • Manchester United have failed to score and conceded 8 goals in the Premier League un",
+  "392096": "Manchester United's worst start in decades  • Manchester United have just 8 points after 12 games this season, matching their worst ever poi",
+  "392097": "Barcelona squad announced  • Barcelona squad called up to face Deportivo La Coruña."
  },
  "sent_recent": {
-  "391873": {
-   "msg_id": 15400,
-   "is_media": true,
-   "src_hash": "b2cd4da590b0",
-   "body_hash": "56a76a28524b"
-  },
-  "391874": {
-   "msg_id": 15401,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "391876": {
-   "msg_id": 15402,
-   "is_media": true,
-   "src_hash": "c705d5c58636",
-   "body_hash": "63a81a96d3c5"
-  },
-  "391877": {
-   "msg_id": 15403,
-   "is_media": false,
-   "src_hash": "a9fcc05c8685",
-   "body_hash": "ef4be736a4f6"
-  },
   "391878": {
    "msg_id": 15404,
    "is_media": false,
@@ -2264,6 +2248,30 @@
    "is_media": true,
    "src_hash": "346ee4a243cc",
    "body_hash": "e7c2c9832c72"
+  },
+  "392094": {
+   "msg_id": 15621,
+   "is_media": true,
+   "src_hash": "3097d6b2fef2",
+   "body_hash": "e7d6e143c490"
+  },
+  "392095": {
+   "msg_id": 15622,
+   "is_media": true,
+   "src_hash": "528c83506384",
+   "body_hash": "5650cf2f4ccc"
+  },
+  "392096": {
+   "msg_id": 15623,
+   "is_media": true,
+   "src_hash": "b416ff5bcc50",
+   "body_hash": "9333ae3497be"
+  },
+  "392097": {
+   "msg_id": 15624,
+   "is_media": true,
+   "src_hash": "e676f4c670af",
+   "body_hash": "d10e97374182"
   }
  },
  "daily_clubs": {
