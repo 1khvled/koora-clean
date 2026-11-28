@@ -1,22 +1,6 @@
 {
- "offside": 391980,
+ "offside": 391989,
  "seen": [
-  "5619c3c981c9",
-  "32a95cde9214",
-  "02f7a6be7144",
-  "bcd79c2aae5e",
-  "167c42086f8f",
-  "e3415a485ba5",
-  "a68a6c1eb2a1",
-  "0b23df26c2e7",
-  "9c3cfbdfe164",
-  "604b5b90ebdd",
-  "76da54580574",
-  "85bb4a0993cd",
-  "3ab4e99d946b",
-  "c3b8b6c62f3a",
-  "f7c70c80ca02",
-  "0561453c89f2",
   "ae5e92f1453b",
   "7a2cf2db560b",
   "5793a3a40a65",
@@ -300,20 +284,28 @@
   "f67bc88e91e5",
   "998199abb0b7",
   "d490bfd9482b",
-  "fd45b76afa6a"
+  "fd45b76afa6a",
+  "62c417526b0c",
+  "1290107ba042",
+  "2178d2dadcaa",
+  "b94f57f03270",
+  "5eff465bc376",
+  "d840afeeec70",
+  "7b7812778c27",
+  "617bcad87223",
+  "3508c5f34551",
+  "a3e054b107b3",
+  "s:ea6f9aa39701",
+  "46ea57d9b1e1",
+  "ddb412635002",
+  "68a934b59426",
+  "3235b610aaf7",
+  "b88b6276642e"
  ],
- "seo_msg": 15485,
+ "seo_msg": 15516,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391757": 15282,
-  "391758": 15283,
-  "391759": 15284,
-  "391760": 15285,
-  "391761": 15286,
-  "391762": 15289,
-  "391763": 15290,
-  "391765": 15291,
   "391766": 15292,
   "391767": 15293,
   "391769": 15294,
@@ -505,7 +497,15 @@
   "391977": 15504,
   "391978": 15505,
   "391979": 15506,
-  "391980": 15507
+  "391980": 15507,
+  "391981": 15508,
+  "391982": 15509,
+  "391983": 15510,
+  "391985": 15511,
+  "391986": 15512,
+  "391987": 15513,
+  "391988": 15514,
+  "391989": 15515
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,56 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 48,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 4,
-   "fail": 9
+   "fail": 10
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 8,
-   "fail": 13
+   "ok": 9,
+   "fail": 14
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 8
+   "fail": 9
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 8
+   "fail": 9
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 3,
-   "fail": 5
+   "fail": 6
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 0,
-   "fail": 5
+   "fail": 6
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 4
+   "fail": 5
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 0,
+   "ok": 1,
    "fail": 3
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 2
+   "fail": 3
   }
  },
  "unknown_ar_names": {
-  "اميغا": 1795816248,
-  "مورغان غيبس": 1795817451,
-  "مورغان": 1795817451,
-  "اعاده لقطه": 1795814131,
-  "شلاغر": 1795815379,
-  "كزافر شلاغر": 1795815379,
-  "كزافر": 1795815379,
-  "اسيسست شلاغر": 1795815374,
-  "جول \r\n\r\nالثاالث": 1795815335,
   "الثاالث": 1795815335,
   "مباراه": 1795816047,
   "الزابيري": 1795815959,
@@ -685,7 +676,7 @@
   "تشكيله الهلال": 1795871439,
   "الهلال": 1795878356,
   "الاتفاق": 1795878643,
-  "هامبورغ": 1795872941,
+  "هامبورغ": 1795879259,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
   "برونو": 1795873532,
@@ -713,7 +704,7 @@
   "مدحت شلبي": 1795875936,
   "سجله كوليبالي": 1795876267,
   "كوليبالي": 1795876267,
-  "الجوله الحاديه": 1795876573,
+  "الجوله الحاديه": 1795879259,
   "منقوله عبر": 1795876573,
   "عصام عبده": 1795876573,
   "للهلال": 1795876538,
@@ -721,7 +712,7 @@
   "محزري": 1795877764,
   "اعاده": 1795878643,
   "خطيره زيركزي": 1795878382,
-  "خطيره": 1795878382,
+  "خطيره": 1795879270,
   "زيركزي": 1795878382,
   "الفارو ميدران": 1795878727,
   "الفارو": 1795878356,
@@ -738,7 +729,7 @@
   "كيليهير": 1795878766,
   "ضاعه ماغواير": 1795878732,
   "ماغواير": 1795878732,
-  "نهايه": 1795878727,
+  "نهايه": 1795879259,
   "ماغوااييرر بالعارضه": 1795878701,
   "ماغوااييرر": 1795878701,
   "بالعارضه": 1795878701,
@@ -753,7 +744,16 @@
   "عرضيه": 1795878942,
   "دالوت": 1795878942,
   "راسيه": 1795878942,
-  "بعييده": 1795878942
+  "بعييده": 1795878942,
+  "كالوم ويلسون": 1795879321,
+  "كالوم": 1795879321,
+  "ويلسون": 1795879321,
+  "دورغوو": 1795879266,
+  "كيميتش": 1795879265,
+  "الجوله": 1795879259,
+  "الحاديه": 1795879259,
+  "جوشوا كيميتش": 1795879255,
+  "جوشوا": 1795879255
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -806,7 +806,7 @@
   "Samy Costa": 1795870034.740319,
   "Al-Hilal": 1795878728.1894045,
   "Al-Ettifaq": 1795878728.1894045,
-  "Bayern Munich": 1795876576.3414004,
+  "Bayern Munich": 1795879261.9939218,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
@@ -829,8 +829,11 @@
   "Abdullah Al-Ghamdi": 1795878352.417259,
   "Elland Road": 1795878352.417259,
   "Alvaro Medran": 1795878728.1894045,
-  "Senne Lammens": 1795878952.176341,
-  "Brilliant Manchester United": 1795878948.2398498
+  "Senne Lammens": 1795879252.6051135,
+  "Brilliant Manchester United": 1795878948.2398498,
+  "Callum Wilson": 1795879322.1969125,
+  "Dangerous Manchester United": 1795879293.80822,
+  "Joshua Kimmich": 1795879261.9939218
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -930,7 +933,15 @@
   "391977": "Maguire header saved easily",
   "391978": "Dalot cross goes wide  • Dalot delivered a cross that was met with a wayward header from Bruno.",
   "391979": "Brilliant Manchester United start  • Manchester United made a fantastic start today.",
-  "391980": "Senne Lammens pulls off a brilliant save  • Senne Lammens pulls off a brilliant save."
+  "391980": "Senne Lammens pulls off a brilliant save  • Senne Lammens pulls off a brilliant save.",
+  "391981": "Senne Lammens makes a crucial save  • Senne Lammens pulled off a vital save.",
+  "391982": "Joshua Kimmich sent off",
+  "391983": "Half-time score in the Bundesliga  • ⚽️ Hamburg 0-0 Bayern Munich • 🇩🇪🔴 Joshua Kimmich was sent off",
+  "391985": "Dorgoo misses early chance • Dorgoo missed the first chance.",
+  "391986": "Dangerous Manchester United",
+  "391987": "Goal  • Goal scored.",
+  "391988": "Brentford opening goal",
+  "391989": "Callum Wilson  • Callum Wilson."
  },
  "sent_recent": {
   "391868": {
@@ -1538,6 +1549,54 @@
    "is_media": false,
    "src_hash": "d490bfd9482b",
    "body_hash": "fd45b76afa6a"
+  },
+  "391981": {
+   "msg_id": 15508,
+   "is_media": true,
+   "src_hash": "62c417526b0c",
+   "body_hash": "1290107ba042"
+  },
+  "391982": {
+   "msg_id": 15509,
+   "is_media": false,
+   "src_hash": "2178d2dadcaa",
+   "body_hash": "b94f57f03270"
+  },
+  "391983": {
+   "msg_id": 15510,
+   "is_media": true,
+   "src_hash": "5eff465bc376",
+   "body_hash": "d840afeeec70"
+  },
+  "391985": {
+   "msg_id": 15511,
+   "is_media": false,
+   "src_hash": "7b7812778c27",
+   "body_hash": "617bcad87223"
+  },
+  "391986": {
+   "msg_id": 15512,
+   "is_media": true,
+   "src_hash": "3508c5f34551",
+   "body_hash": "a3e054b107b3"
+  },
+  "391987": {
+   "msg_id": 15513,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "46ea57d9b1e1"
+  },
+  "391988": {
+   "msg_id": 15514,
+   "is_media": false,
+   "src_hash": "ddb412635002",
+   "body_hash": "68a934b59426"
+  },
+  "391989": {
+   "msg_id": 15515,
+   "is_media": false,
+   "src_hash": "3235b610aaf7",
+   "body_hash": "b88b6276642e"
   }
  },
  "daily_clubs": {
