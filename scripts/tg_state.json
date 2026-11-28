@@ -1,10 +1,6 @@
 {
- "offside": 391992,
+ "offside": 391995,
  "seen": [
-  "090b5d800bbf",
-  "428230de9e27",
-  "89d8e449a5cb",
-  "bc2d0bab121a",
   "9bbb3571f581",
   "a210eb083755",
   "74c4787d58dc",
@@ -300,15 +296,16 @@
   "1c4b7acc0ec2",
   "1c6410d676fa",
   "afdb39da0e5b",
-  "6bbc4e4c47d7"
+  "6bbc4e4c47d7",
+  "a20f7d196d40",
+  "f88a24dd3cb9",
+  "7d3692011e51",
+  "b7bf3188189f"
  ],
  "seo_msg": 15516,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391769": 15294,
-  "391770": 15295,
-  "391771": 15296,
   "391772": 15297,
   "391774": 15298,
   "391775": 15299,
@@ -505,7 +502,10 @@
   "391988": 15514,
   "391989": 15515,
   "391990": 15518,
-  "391991": 15519
+  "391991": 15519,
+  "391993": 15520,
+  "391994": 15521,
+  "391995": 15522
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 44,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الزابيري كاملا": 1795815959,
-  "ياسر الزابيري": 1795815930,
-  "بيدرو نيتو": 1795816252,
-  "بيدرو": 1795816252,
   "اسيسست بيدروو": 1795816248,
   "بيدروو": 1795816248,
   "جول \r\n\r\nالثااني": 1795816240,
@@ -672,7 +668,7 @@
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
   "الهلال": 1795878356,
-  "الاتفاق": 1795878643,
+  "الاتفاق": 1795879830,
   "هامبورغ": 1795879259,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -704,7 +700,7 @@
   "الجوله الحاديه": 1795879259,
   "منقوله عبر": 1795876573,
   "عصام عبده": 1795876573,
-  "للهلال": 1795876538,
+  "للهلال": 1795879830,
   "محمد محزري": 1795878727,
   "محزري": 1795877764,
   "اعاده": 1795878643,
@@ -753,7 +749,11 @@
   "جوشوا": 1795879255,
   "دانجو واتارا": 1795879541,
   "دانجو": 1795879541,
-  "واتارا": 1795879541
+  "واتارا": 1795879541,
+  "تلغي ركله": 1795879860,
+  "الجزاء": 1795879860,
+  "جززاءء للهلال": 1795879830,
+  "جززاءء": 1795879830
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -945,7 +945,9 @@
   "391988": "Brentford opening goal",
   "391989": "Callum Wilson  • Callum Wilson.",
   "391990": "Brentford take the lead against Manchester United  • 19th minute: Callum Wilson scored the first goal for Brentford against Manchester Unite",
-  "391991": "Brentford goal footage  • Full Brentford goal replay"
+  "391991": "Brentford goal footage  • Full Brentford goal replay",
+  "391993": "Penalty awarded to Al Hilal  • Penalty awarded to Al Hilal against Al Ettifaq.",
+  "391995": "Penalty overturned  • The penalty was overturned."
  },
  "sent_recent": {
   "391868": {
@@ -1613,6 +1615,24 @@
    "is_media": true,
    "src_hash": "afdb39da0e5b",
    "body_hash": "6bbc4e4c47d7"
+  },
+  "391993": {
+   "msg_id": 15520,
+   "is_media": false,
+   "src_hash": "a20f7d196d40",
+   "body_hash": "f88a24dd3cb9"
+  },
+  "391994": {
+   "msg_id": 15521,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "391995": {
+   "msg_id": 15522,
+   "is_media": false,
+   "src_hash": "7d3692011e51",
+   "body_hash": "b7bf3188189f"
   }
  },
  "daily_clubs": {
