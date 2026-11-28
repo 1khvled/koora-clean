@@ -1,8 +1,6 @@
 {
- "offside": 391967,
+ "offside": 391968,
  "seen": [
-  "773e3a1328f5",
-  "9343b60435aa",
   "5bf3a8f7ac16",
   "163d9bcc0370",
   "93c58eb80c15",
@@ -300,13 +298,14 @@
   "e06d71e9049a",
   "7b94a6eefa2f",
   "aab823f6bb09",
-  "03bed64df144"
+  "03bed64df144",
+  "8ffe97ebe3f1",
+  "d63106f18adb"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391743": 15269,
   "391744": 15270,
   "391745": 15271,
   "391746": 15272,
@@ -505,7 +504,8 @@
   "391964": 15491,
   "391965": 15492,
   "391966": 15493,
-  "391967": 15494
+  "391967": 15494,
+  "391968": 15495
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نهايه": 1795875341,
   "المباراه": 1795876573,
   "الجوله الثانيه": 1795816592,
   "عامر الخوذيري": 1795809948,
@@ -753,7 +752,8 @@
   "عصام عبده": 1795876573,
   "للهلال": 1795876538,
   "محمد محزري": 1795877764,
-  "محزري": 1795877764
+  "محزري": 1795877764,
+  "اعاده": 1795878080
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -823,7 +823,7 @@
   "Bundesliga Round": 1795876576.3414004,
   "Essam Abdo": 1795876576.3414004,
   "Disallowed Al-Hilal": 1795876567.6568952,
-  "Ollie Watkins": 1795877794.7250307,
+  "Ollie Watkins": 1795878159.6822674,
   "Mohamed Mahzri": 1795877794.7250307
  },
  "parent_en": {
@@ -911,7 +911,8 @@
   "391964": "Disallowed Al-Hilal goal",
   "391965": "Match start: Hamburg vs Bayern Munich  • Hamburg vs Bayern Munich kick off in the Bundesliga Round 11. • The match is being broadcast on Sha",
   "391966": "Al-Hilal trail Al-Ettifaq • Ollie Watkins scored the first goal for Al-Hilal against Al-Ettifaq [0-1].",
-  "391967": "Ollie Watkins opens scoring for Al-Hilal  ⚽ Ollie Watkins scored in the 30th minute, assisted by Mohamed Mahzri, to give Al-Hilal a 1‑0 lead"
+  "391967": "Ollie Watkins opens scoring for Al-Hilal  ⚽ Ollie Watkins scored in the 30th minute, assisted by Mohamed Mahzri, to give Al-Hilal a 1‑0 lead",
+  "391968": "Goal replay for Ollie Watkins"
  },
  "sent_recent": {
   "391868": {
@@ -1441,6 +1442,12 @@
    "is_media": true,
    "src_hash": "aab823f6bb09",
    "body_hash": "03bed64df144"
+  },
+  "391968": {
+   "msg_id": 15495,
+   "is_media": true,
+   "src_hash": "8ffe97ebe3f1",
+   "body_hash": "d63106f18adb"
   }
  },
  "daily_clubs": {
