@@ -1,10 +1,6 @@
 {
- "offside": 392222,
+ "offside": 392226,
  "seen": [
-  "c2476d6cd973",
-  "7f1d2b3e68b6",
-  "45c1bfdecc69",
-  "95a51d8c026d",
   "85202456921f",
   "02a96e14d351",
   "4cccea5eed36",
@@ -300,14 +296,18 @@
   "a0f3702e9a1a",
   "6bb24e5855a1",
   "6764159438b4",
-  "e819276ec2f5"
+  "e819276ec2f5",
+  "9b762d9a6064",
+  "de0fe8f59af0",
+  "65ead0306d66",
+  "2f1cbea4b088"
  ],
- "seo_msg": 15726,
+ "seo_msg": 15752,
  "last_promo": 1795864535.578503,
- "post_retry": {},
+ "post_retry": {
+  "392223": 1
+ },
  "msgmap": {
-  "392008": 15532,
-  "392009": 15533,
   "392010": 15534,
   "392011": 15535,
   "392012": 15536,
@@ -505,7 +505,9 @@
   "392218": 15746,
   "392220": 15747,
   "392221": 15748,
-  "392222": 15749
+  "392222": 15749,
+  "392224": 15750,
+  "392226": 15751
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,61 +515,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 16
+   "ok": 41,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 28
+   "fail": 29
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 28
+   "fail": 29
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 11,
-   "fail": 20
+   "fail": 21
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 3,
-   "fail": 16
+   "fail": 17
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 17
+   "fail": 18
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 4,
-   "fail": 10
+   "fail": 11
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 11
+   "fail": 12
   }
  },
  "unknown_ar_names": {
-  "مارتينيز فاليرو": 1795887648,
-  "اوليفر بروفستجاررد": 1795888138,
-  "اسيست ماتيا": 1795888264,
-  "اوليفر": 1795888138,
-  "بروفستجاررد": 1795888138,
-  "ماتيا": 1795888264,
-  "الاوول": 1795888133,
-  "تورينو": 1795890350,
-  "اييممرسسون": 1795888463,
-  "جول \r\n\r\nالتعادل": 1795888458,
-  "ابسسوييتش ضدد": 1795888458,
-  "التعادل": 1795891835,
-  "ابسسوييتش": 1795888458,
-  "الفييلا": 1795888458,
   "مانزامبي": 1795888274,
   "ايبسويتش تاون": 1795891835,
   "يوهان مانزامبي": 1795893972,
@@ -580,7 +568,7 @@
   "تاون كامل": 1795888675,
   "اوليفر بروفستغارد": 1795892148,
   "ماتيا زاكاني": 1795892148,
-  "نهايه": 1795898137,
+  "نهايه": 1795898467,
   "ايمرسون": 1795888591,
   "مارتيم نيتو": 1795894035,
   "مارتيم": 1795888990,
@@ -752,8 +740,22 @@
   "الاحماء": 1795898154,
   "جززاء": 1795898151,
   "الجوله الثانيه": 1795898137,
-  "الجوله": 1795898137,
-  "الثانيه": 1795898137
+  "الجوله": 1795898467,
+  "الثانيه": 1795898137,
+  "بخخارجج القددمم": 1795898497,
+  "تسدديده": 1795898497,
+  "بخخارجج": 1795898497,
+  "القددمم": 1795898497,
+  "بعييدده": 1795898497,
+  "كادت جود": 1795898495,
+  "بييليي ييسد": 1795898475,
+  "فووق الممرمي": 1795898475,
+  "بييليي": 1795898475,
+  "الممرمي": 1795898475,
+  "الجوله الثالثه": 1795898467,
+  "بيتار سوتشيتش": 1795898467,
+  "الثالثه": 1795898467,
+  "بيتار": 1795898467
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -936,8 +938,6 @@
   "Federico Dimarco": 1795898133.060433
  },
  "parent_en": {
-  "392000": "Brentford double lead against Manchester United  • Callum Wilson scored the second goal for Brentford against Manchester United in the 32nd ",
-  "392002": "Free-kick opportunity for Manchester United  • Dangerous free-kick won from a promising position for Manchester United.",
   "392003": "Bruno free-kick blocked  • Bruno's shot hit the wall.",
   "392004": "Al Hilal trail 2-1 against Al Ettifaq  • Sergej Milinković-Savić scored the second goal for Al Hilal, making it 1-2.",
   "392005": "Leeds goal against Coventry City  • Leeds scored their first goal against Coventry City.",
@@ -1135,21 +1135,11 @@
   "392218": "Goal disallowed  • The goal was disallowed.",
   "392220": "Penalty awarded to Inter  • Penalty awarded to Inter.",
   "392221": "Diomande, Silva, and Dumfries warm up",
-  "392222": "Third goal Inter Milan vs Genoa  ⚽️ Sučić scored."
+  "392222": "Third goal Inter Milan vs Genoa  ⚽️ Sučić scored.",
+  "392224": "Bailey misses the target  • Bailey fires his shot over the crossbar.",
+  "392226": "Cucurella fires long-range effort  • Cucurella tried his luck with a long-range shot using the outside of his boot."
  },
  "sent_recent": {
-  "392008": {
-   "msg_id": 15532,
-   "is_media": true,
-   "src_hash": "b179161ce6f7",
-   "body_hash": "d67fdbf6b78e"
-  },
-  "392009": {
-   "msg_id": 15533,
-   "is_media": false,
-   "src_hash": "ab0db0fa296b",
-   "body_hash": "afbeba6a9941"
-  },
   "392010": {
    "msg_id": 15534,
    "is_media": true,
@@ -2337,6 +2327,18 @@
    "is_media": false,
    "src_hash": "6764159438b4",
    "body_hash": "e819276ec2f5"
+  },
+  "392224": {
+   "msg_id": 15750,
+   "is_media": false,
+   "src_hash": "9b762d9a6064",
+   "body_hash": "de0fe8f59af0"
+  },
+  "392226": {
+   "msg_id": 15751,
+   "is_media": false,
+   "src_hash": "65ead0306d66",
+   "body_hash": "2f1cbea4b088"
   }
  },
  "daily_clubs": {
