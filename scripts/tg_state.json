@@ -1,14 +1,6 @@
 {
- "offside": 392111,
+ "offside": 392115,
  "seen": [
-  "34d41c562df3",
-  "2df78cb86ea2",
-  "1d6c12d6a89e",
-  "2c7a6051f836",
-  "d2b147c6962d",
-  "327388dec58a",
-  "2edb90184bd2",
-  "d106f65bfbd4",
   "7aa0b8ef7ab6",
   "06a9b106c018",
   "274888adf601",
@@ -300,16 +292,20 @@
   "8017f97d780c",
   "458abcdd923c",
   "572219115351",
-  "e50f98e1803a"
+  "e50f98e1803a",
+  "619a6f1f5fad",
+  "b89ff2d3ac4a",
+  "9c41c2105fd0",
+  "7502653f6524",
+  "f2714eb9e8a0",
+  "30c02d160dfd",
+  "225998d440e7",
+  "ac7e7cb03bc5"
  ],
  "seo_msg": 15630,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391893": 15418,
-  "391894": 15419,
-  "391895": 15420,
-  "391896": 15423,
   "391898": 15424,
   "391899": 15425,
   "391900": 15426,
@@ -505,7 +501,11 @@
   "392108": 15637,
   "392109": 15638,
   "392110": 15639,
-  "392111": 15640
+  "392111": 15640,
+  "392112": 15641,
+  "392113": 15642,
+  "392114": 15643,
+  "392115": 15644
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 13
+   "ok": 40,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 19
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 19,
+   "ok": 20,
    "fail": 28
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ويلسون ساقط": 1795882532,
-  "منذ دقيقتين": 1795882532,
-  "ممكن يغادر": 1795882532,
-  "دقيقتين": 1795882532,
-  "يغادر": 1795882532,
-  "تسسجلوون هكذذا": 1795882884,
-  "تسسجلوون": 1795882884,
   "هكذذا": 1795882884,
   "ترفضكمم": 1795882880,
   "مانششسستر": 1795882880,
@@ -594,7 +587,7 @@
   "الثالث": 1795884336,
   "التوالي": 1795883250,
   "اسيست غودمونسون": 1795883246,
-  "اسيست": 1795883246,
+  "اسيست": 1795888138,
   "غودمونسون": 1795883246,
   "جول \r\n\r\nالثاالث": 1795883242,
   "الثاالث": 1795883242,
@@ -753,7 +746,14 @@
   "عليها": 1795887662,
   "الجوله الرابعه": 1795887648,
   "محمد مبروكي": 1795887648,
-  "مارتينيز فاليرو": 1795887648
+  "مارتينيز فاليرو": 1795887648,
+  "اوليفر بروفستجاررد": 1795888138,
+  "اسيست ماتيا": 1795888138,
+  "اوليفر": 1795888138,
+  "بروفستجاررد": 1795888138,
+  "ماتيا": 1795888138,
+  "الاوول": 1795888133,
+  "تورينو": 1795888133
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -876,19 +876,18 @@
   "Ahmad Al-Balushi": 1795887358.7563317,
   "Sulaiman Al-Sharif": 1795887341.1511514,
   "Inma Stadium": 1795887341.1511514,
-  "Atlético Madrid": 1795887755.6867385,
+  "Atlético Madrid": 1795888027.469977,
   "Alekhandru Ghrimaldu's": 1795887729.5814764,
   "Alekhandru Ghrimaldu": 1795887729.5814764,
   "Lee Kang-in": 1795887755.6867385,
   "Liga Matchday": 1795887650.717739,
   "Manuel Martínez Valero": 1795887650.717739,
-  "Mohamed Mbarouki": 1795887650.717739
+  "Mohamed Mbarouki": 1795887650.717739,
+  "Oliver Provost": 1795888138.7920775,
+  "Mattia Zaccani": 1795888138.7920775,
+  "Atlético Madrid's": 1795888129.740377
  },
  "parent_en": {
-  "391886": "Nottingham Forest penalty",
-  "391887": "Nottingham Forest double their lead against Chelsea  • Second goal for Nottingham Forest against Chelsea [2-0]",
-  "391888": "Gibbs-White converts from the spot  • Gibbs-White scored a penalty.",
-  "391889": "Nottingham Forest penalty replay",
   "391890": "Morgan Gibbs-White doubles Nottingham Forest lead  • Morgan Gibbs-White scored a 51st-minute penalty as Nottingham Forest led Chelsea 2-0.",
   "391891": "Chelsea goal halves deficit  • First goal for Chelsea against Nottingham Forest [2-1]",
   "391892": "Imamouil Imega  • Imamaouil Imega",
@@ -1084,33 +1083,13 @@
   "392108": "Goal for Atlético Madrid  • Atlético Madrid scored their first goal through Grimaldo from the penalty spot.",
   "392109": "Atlético Madrid score their second  ⚽ Lee Kang-in",
   "392110": "Alekhandru Ghrimaldu's penalty gives Atlético Madrid 1-0 win over Elche  ⚽ Alekhandru Ghrimaldu scored a penalty in the 4th minute for Atlét",
-  "392111": "Atlético Madrid double lead against Elche  • ⚽ Lee Kang-in scored the second goal for Atlético Madrid in the 7th minute [2-0]."
+  "392111": "Atlético Madrid double lead against Elche  • ⚽ Lee Kang-in scored the second goal for Atlético Madrid in the 7th minute [2-0].",
+  "392112": "Atlético Madrid opening goal  • Full build-up to the first goal for Atlético Madrid.",
+  "392113": "Full replay of Atlético Madrid's second goal",
+  "392114": "Lazio take the lead against Torino  • 1st Lazio goal against Torino [1-0]",
+  "392115": "Oliver Provost scored, assisted by Mattia Zaccani"
  },
  "sent_recent": {
-  "391893": {
-   "msg_id": 15418,
-   "is_media": false,
-   "src_hash": "a6528488b4c9",
-   "body_hash": "ff1259acdf79"
-  },
-  "391894": {
-   "msg_id": 15419,
-   "is_media": false,
-   "src_hash": "513fbe1aaf8c",
-   "body_hash": "f89799441a79"
-  },
-  "391895": {
-   "msg_id": 15420,
-   "is_media": true,
-   "src_hash": "d38693543213",
-   "body_hash": "ada77cf3a090"
-  },
-  "391896": {
-   "msg_id": 15423,
-   "is_media": true,
-   "src_hash": "aa375fec2496",
-   "body_hash": "0233d5f68acf"
-  },
   "391898": {
    "msg_id": 15424,
    "is_media": false,
@@ -2286,6 +2265,30 @@
    "is_media": true,
    "src_hash": "572219115351",
    "body_hash": "e50f98e1803a"
+  },
+  "392112": {
+   "msg_id": 15641,
+   "is_media": true,
+   "src_hash": "619a6f1f5fad",
+   "body_hash": "b89ff2d3ac4a"
+  },
+  "392113": {
+   "msg_id": 15642,
+   "is_media": true,
+   "src_hash": "9c41c2105fd0",
+   "body_hash": "7502653f6524"
+  },
+  "392114": {
+   "msg_id": 15643,
+   "is_media": false,
+   "src_hash": "f2714eb9e8a0",
+   "body_hash": "30c02d160dfd"
+  },
+  "392115": {
+   "msg_id": 15644,
+   "is_media": false,
+   "src_hash": "225998d440e7",
+   "body_hash": "ac7e7cb03bc5"
   }
  },
  "daily_clubs": {
