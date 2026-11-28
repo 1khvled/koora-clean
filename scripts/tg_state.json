@@ -1,12 +1,6 @@
 {
- "offside": 391977,
+ "offside": 391980,
  "seen": [
-  "5d43b1d23fd4",
-  "70ca60a8a7af",
-  "1c0fd22879f0",
-  "bb2907a03600",
-  "4392560e1399",
-  "a49c9a7ddb3b",
   "5619c3c981c9",
   "32a95cde9214",
   "02f7a6be7144",
@@ -300,15 +294,18 @@
   "49b4be866779",
   "9b66b9b2e47d",
   "ba648190b623",
-  "0295708040f1"
+  "0295708040f1",
+  "b54c58447773",
+  "917962bb4c5c",
+  "f67bc88e91e5",
+  "998199abb0b7",
+  "d490bfd9482b",
+  "fd45b76afa6a"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391754": 15279,
-  "391755": 15280,
-  "391756": 15281,
   "391757": 15282,
   "391758": 15283,
   "391759": 15284,
@@ -505,7 +502,10 @@
   "391974": 15501,
   "391975": 15502,
   "391976": 15503,
-  "391977": 15504
+  "391977": 15504,
+  "391978": 15505,
+  "391979": 15506,
+  "391980": 15507
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 49,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ليام ديلاب": 1795813838,
-  "بعد تدخل": 1795813838,
-  "عليها": 1795813838,
-  "ديلاب": 1795813838,
-  "فوفانا": 1795813838,
-  "جيبس وايت": 1795813875,
-  "ايمانويل ايميغا": 1795816252,
-  "ايمانويل": 1795816252,
-  "ايميغا": 1795816252,
-  "يراجع": 1795814227,
-  "ايمانوييل اميغا": 1795816248,
-  "ايمانوييل": 1795816248,
   "اميغا": 1795816248,
   "مورغان غيبس": 1795817451,
   "مورغان": 1795817451,
@@ -753,7 +741,19 @@
   "نهايه": 1795878727,
   "ماغوااييرر بالعارضه": 1795878701,
   "ماغوااييرر": 1795878701,
-  "بالعارضه": 1795878701
+  "بالعارضه": 1795878701,
+  "يتصدي ببراعه": 1795878951,
+  "يتصدي": 1795878951,
+  "ببراعه": 1795878951,
+  "بدايه رايعه": 1795878947,
+  "بدايه": 1795878947,
+  "رايعه": 1795878947,
+  "عرضيه دالوت": 1795878942,
+  "جايت راسيه": 1795878942,
+  "عرضيه": 1795878942,
+  "دالوت": 1795878942,
+  "راسيه": 1795878942,
+  "بعييده": 1795878942
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795878352.417259,
+  "Manchester United": 1795878948.2398498,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795878352.417259,
   "Coventry City": 1795878352.417259,
@@ -828,7 +828,9 @@
   "Old Trafford": 1795878352.417259,
   "Abdullah Al-Ghamdi": 1795878352.417259,
   "Elland Road": 1795878352.417259,
-  "Alvaro Medran": 1795878728.1894045
+  "Alvaro Medran": 1795878728.1894045,
+  "Senne Lammens": 1795878952.176341,
+  "Brilliant Manchester United": 1795878948.2398498
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -925,7 +927,10 @@
   "391974": "Maguire hits the crossbar  • Maguire missed a golden chance as his effort hit the crossbar.",
   "391975": "Al-Ettifaq 1-1 Al-Hilal  • Al-Ettifaq 1-1 Al-Hilal at the end of the first half in the 13th round of the Saudi Pro League • Al-Ettifaq 1-1 A",
   "391976": "Maguire misses chance",
-  "391977": "Maguire header saved easily"
+  "391977": "Maguire header saved easily",
+  "391978": "Dalot cross goes wide  • Dalot delivered a cross that was met with a wayward header from Bruno.",
+  "391979": "Brilliant Manchester United start  • Manchester United made a fantastic start today.",
+  "391980": "Senne Lammens pulls off a brilliant save  • Senne Lammens pulls off a brilliant save."
  },
  "sent_recent": {
   "391868": {
@@ -1515,6 +1520,24 @@
    "is_media": false,
    "src_hash": "ba648190b623",
    "body_hash": "0295708040f1"
+  },
+  "391978": {
+   "msg_id": 15505,
+   "is_media": false,
+   "src_hash": "b54c58447773",
+   "body_hash": "917962bb4c5c"
+  },
+  "391979": {
+   "msg_id": 15506,
+   "is_media": false,
+   "src_hash": "f67bc88e91e5",
+   "body_hash": "998199abb0b7"
+  },
+  "391980": {
+   "msg_id": 15507,
+   "is_media": false,
+   "src_hash": "d490bfd9482b",
+   "body_hash": "fd45b76afa6a"
   }
  },
  "daily_clubs": {
