@@ -1,18 +1,6 @@
 {
- "offside": 392245,
+ "offside": 392253,
  "seen": [
-  "9f1be27393c4",
-  "9ea06cfd6207",
-  "0f5c7725b7d4",
-  "261ef9730a5b",
-  "c7d2c3a5d3d2",
-  "657ae3d12ef3",
-  "52ef2d98f867",
-  "a56da0199ca7",
-  "5dfcef0e74a1",
-  "20a2f32a3c77",
-  "cb88f481e388",
-  "b6d1c25e81b7",
   "65a35602c417",
   "cf17fa7f16ae",
   "9d961a673eac",
@@ -300,19 +288,24 @@
   "76f0caf2d52d",
   "856807b4c177",
   "4b94fa7cb1a9",
-  "33fd4e108499"
+  "33fd4e108499",
+  "13d964c38803",
+  "9568900f1a23",
+  "f4fdbb284ce6",
+  "532f9294b3cf",
+  "9b4836573f4f",
+  "07f1596d9291",
+  "035fb9ac4ec3",
+  "b878cb71b811",
+  "e5344e4d93ec",
+  "c09488bced5c",
+  "9188bf91bc52",
+  "0422b3f3e32a"
  ],
- "seo_msg": 15752,
+ "seo_msg": 15776,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392025": 15551,
-  "392026": 15552,
-  "392027": 15553,
-  "392028": 15554,
-  "392029": 15555,
-  "392030": 15556,
-  "392031": 15557,
   "392032": 15558,
   "392033": 15559,
   "392034": 15560,
@@ -505,7 +498,14 @@
   "392242": 15765,
   "392243": 15766,
   "392244": 15767,
-  "392245": 15768
+  "392245": 15768,
+  "392246": 15769,
+  "392247": 15770,
+  "392249": 15771,
+  "392250": 15772,
+  "392251": 15773,
+  "392252": 15774,
+  "392253": 15775
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 17
+   "ok": 42,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 14,
+   "ok": 15,
    "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 27,
-   "fail": 29
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جواو غوميز": 1795893972,
-  "باو توريس": 1795890067,
-  "غوميز": 1795888884,
-  "توريس": 1795888884,
-  "فييلا ضدد": 1795888866,
-  "ابسوييتش \r\n\r\nغوومييزز": 1795888866,
-  "اسيست باو": 1795888866,
-  "استون": 1795888866,
   "فييلا": 1795888866,
   "ابسوييتش": 1795888866,
   "اليكس باينا": 1795890346,
@@ -674,7 +666,7 @@
   "كادت فيني": 1795896946,
   "باريس": 1795897341,
   "درو فيرنانديز": 1795898137,
-  "لوريان": 1795898137,
+  "لوريان": 1795900548,
   "فيرنانديز": 1795897319,
   "باريسس": 1795897299,
   "لوريون": 1795897299,
@@ -753,7 +745,15 @@
   "يستعد": 1795899923,
   "للدخول": 1795899923,
   "تسلل ينقذ": 1795900233,
-  "لكن يلغي": 1795900227
+  "لكن يلغي": 1795900227,
+  "مرور فرددي": 1795900653,
+  "كيليان ويسددها": 1795900653,
+  "منتصف المرمي": 1795900653,
+  "فرددي": 1795900653,
+  "كيليان": 1795900653,
+  "ويسددها": 1795900653,
+  "اعاده": 1795900591,
+  "ميكا غوتس": 1795900548
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -790,7 +790,7 @@
   "Santiago Rodríguez": 1795835471.1089652,
   "Anass Zaroury": 1795835471.1089652,
   "Santi Rodríguez": 1795835435.2456553,
-  "Paris Saint-Germain": 1795898140.088581,
+  "Paris Saint-Germain": 1795900645.3494031,
   "Brazilian Estêvão": 1795857650.692421,
   "Nicolò Schira": 1795857650.692421,
   "Hamza Abdelkarim": 1795860642.8283212,
@@ -934,15 +934,12 @@
   "Marcus Thuram": 1795897940.6020563,
   "Drew Fernández": 1795898140.088581,
   "Federico Dimarco": 1795898133.060433,
-  "Bernardo Silva": 1795899925.0830355
+  "Bernardo Silva": 1795899925.0830355,
+  "Kylian Mbappé": 1795900653.838311,
+  "Ousmane Dembélé": 1795900587.9762802,
+  "Mika Guet": 1795900587.9762802
  },
  "parent_en": {
-  "392016": "Brentford lead Manchester United at the break  • Callum Wilson scored the first goal for Brentford, assisted by Dango Ouattara [0-1]. • Call",
-  "392017": "Al Hilal trail Ettifaq 1-3  • Watkins scored a brace",
-  "392019": "Manchester United defensive issues  • Manchester United are struggling with defensive problems.",
-  "392020": "Al Hilal extend lead against Al Ettifaq  • Ollie Watkins scored the third goal for Al Hilal to make it 3-1 against Al Ettifaq in the 74th mi",
-  "392021": "Bayern Munich injury list updated after Lennart Carl injury against Hamburg  • Jamal Musiala, Serge Gnabry, Ismail Saibari, Manuel Neuer, Mi",
-  "392022": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches.",
   "392023": "Leny Yoro booked  • Leny Yoro was shown a yellow card.",
   "392024": "Relentless early Manchester United pressure  • Manchester United are dominating the start of the half and a goal is coming soon.",
   "392025": "Joshua Zirkzee misses a chance",
@@ -1136,51 +1133,15 @@
   "392239": "Real Madrid double substitution  • Real Madrid brought on Diomandé and Bernardo for Brahim and Tchouaméni.",
   "392242": "Alavés second goal ruled out  • Alavés had their second goal disallowed.",
   "392243": "Offside saves Madrid  • An offside call saves Madrid.",
-  "392245": "Alavés goal disallowed  • Alavés had a goal ruled out."
+  "392245": "Alavés goal disallowed  • Alavés had a goal ruled out.",
+  "392247": "Paris Saint-Germain double their lead against Lorient  • Ousmane Dembélé scored the second goal for Paris Saint-Germain [2-0].",
+  "392249": "Paris Saint-Germain double their lead against Lorient  • 67th minute: Ousmane Dembélé scored the second goal for Paris Saint-Germain against",
+  "392250": "Goal replay for Paris Saint-Germain",
+  "392251": "Mbappé misses a chance",
+  "392252": "Kylian Mbappé solo run and shot",
+  "392253": "Mbappé chance"
  },
  "sent_recent": {
-  "392025": {
-   "msg_id": 15551,
-   "is_media": false,
-   "src_hash": "90abde3401a9",
-   "body_hash": "959240be4271"
-  },
-  "392026": {
-   "msg_id": 15552,
-   "is_media": false,
-   "src_hash": "277be7f82e10",
-   "body_hash": "815626daac98"
-  },
-  "392027": {
-   "msg_id": 15553,
-   "is_media": false,
-   "src_hash": "a4c5795b5b9b",
-   "body_hash": "b8f2f2cc5f6a"
-  },
-  "392028": {
-   "msg_id": 15554,
-   "is_media": true,
-   "src_hash": "1edcef6131a7",
-   "body_hash": "70e4d3c52851"
-  },
-  "392029": {
-   "msg_id": 15555,
-   "is_media": false,
-   "src_hash": "1c0ba6c5d183",
-   "body_hash": "ee52d2873601"
-  },
-  "392030": {
-   "msg_id": 15556,
-   "is_media": false,
-   "src_hash": "1f4fbc241568",
-   "body_hash": "751d0cf90dda"
-  },
-  "392031": {
-   "msg_id": 15557,
-   "is_media": false,
-   "src_hash": "1b257b7e0e54",
-   "body_hash": "c509f4dc7418"
-  },
   "392032": {
    "msg_id": 15558,
    "is_media": false,
@@ -2338,6 +2299,48 @@
    "is_media": true,
    "src_hash": "4b94fa7cb1a9",
    "body_hash": "33fd4e108499"
+  },
+  "392246": {
+   "msg_id": 15769,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392247": {
+   "msg_id": 15770,
+   "is_media": false,
+   "src_hash": "13d964c38803",
+   "body_hash": "9568900f1a23"
+  },
+  "392249": {
+   "msg_id": 15771,
+   "is_media": true,
+   "src_hash": "f4fdbb284ce6",
+   "body_hash": "532f9294b3cf"
+  },
+  "392250": {
+   "msg_id": 15772,
+   "is_media": true,
+   "src_hash": "9b4836573f4f",
+   "body_hash": "07f1596d9291"
+  },
+  "392251": {
+   "msg_id": 15773,
+   "is_media": false,
+   "src_hash": "035fb9ac4ec3",
+   "body_hash": "b878cb71b811"
+  },
+  "392252": {
+   "msg_id": 15774,
+   "is_media": false,
+   "src_hash": "e5344e4d93ec",
+   "body_hash": "c09488bced5c"
+  },
+  "392253": {
+   "msg_id": 15775,
+   "is_media": true,
+   "src_hash": "9188bf91bc52",
+   "body_hash": "0422b3f3e32a"
   }
  },
  "daily_clubs": {
