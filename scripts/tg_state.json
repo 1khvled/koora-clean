@@ -1,10 +1,6 @@
 {
- "offside": 391965,
+ "offside": 391967,
  "seen": [
-  "8f40f25ac35e",
-  "186c5337bd97",
-  "9902400e8689",
-  "e301793e397b",
   "773e3a1328f5",
   "9343b60435aa",
   "5bf3a8f7ac16",
@@ -300,14 +296,16 @@
   "b984cbb2f99a",
   "ffb60d0783c0",
   "5a72293764ac",
-  "5963205ecfa0"
+  "5963205ecfa0",
+  "e06d71e9049a",
+  "7b94a6eefa2f",
+  "aab823f6bb09",
+  "03bed64df144"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391741": 15267,
-  "391742": 15268,
   "391743": 15269,
   "391744": 15270,
   "391745": 15271,
@@ -505,7 +503,9 @@
   "391962": 15489,
   "391963": 15490,
   "391964": 15491,
-  "391965": 15492
+  "391965": 15492,
+  "391966": 15493,
+  "391967": 15494
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 10
+   "ok": 46,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 3,
-   "fail": 7
+   "fail": 8
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 8,
-   "fail": 10
+   "fail": 11
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 6
+   "fail": 7
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 6
+   "fail": 7
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 3,
-   "fail": 3
+   "fail": 4
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 0,
-   "fail": 3
+   "fail": 4
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 0,
+   "ok": 1,
    "fail": 3
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "حسام عوار": 1795807821,
-  "نهايه المباراه": 1795875341,
   "نهايه": 1795875341,
   "المباراه": 1795876573,
   "الجوله الثانيه": 1795816592,
@@ -720,8 +718,8 @@
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
-  "الهلال": 1795876267,
-  "الاتفاق": 1795876267,
+  "الهلال": 1795877764,
+  "الاتفاق": 1795877764,
   "هامبورغ": 1795872941,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -753,7 +751,9 @@
   "الجوله الحاديه": 1795876573,
   "منقوله عبر": 1795876573,
   "عصام عبده": 1795876573,
-  "للهلال": 1795876538
+  "للهلال": 1795876538,
+  "محمد محزري": 1795877764,
+  "محزري": 1795877764
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -804,8 +804,8 @@
   "Al-Hazm": 1795871158.8101308,
   "Samuel Costa": 1795871158.8101308,
   "Samy Costa": 1795870034.740319,
-  "Al-Hilal": 1795876270.2447894,
-  "Al-Ettifaq": 1795876270.2447894,
+  "Al-Hilal": 1795877794.7250307,
+  "Al-Ettifaq": 1795877794.7250307,
   "Bayern Munich": 1795876576.3414004,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
@@ -822,7 +822,9 @@
   "Ego Stadium": 1795875940.0459876,
   "Bundesliga Round": 1795876576.3414004,
   "Essam Abdo": 1795876576.3414004,
-  "Disallowed Al-Hilal": 1795876567.6568952
+  "Disallowed Al-Hilal": 1795876567.6568952,
+  "Ollie Watkins": 1795877794.7250307,
+  "Mohamed Mahzri": 1795877794.7250307
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -907,7 +909,9 @@
   "391962": "Match kick-off: Al-Ettifaq vs Al-Hilal  • Al-Ettifaq vs Al-Hilal in the Saudi Pro League Matchday 13. • Broadcast on Thamanya 1. • Commentat",
   "391963": "Disallowed goal for Al-Hilal against Al-Ettifaq • Koulibaly scored the first goal for Al-Hilal against Al-Ettifaq [0-1], but it was ruled ou",
   "391964": "Disallowed Al-Hilal goal",
-  "391965": "Match start: Hamburg vs Bayern Munich  • Hamburg vs Bayern Munich kick off in the Bundesliga Round 11. • The match is being broadcast on Sha"
+  "391965": "Match start: Hamburg vs Bayern Munich  • Hamburg vs Bayern Munich kick off in the Bundesliga Round 11. • The match is being broadcast on Sha",
+  "391966": "Al-Hilal trail Al-Ettifaq • Ollie Watkins scored the first goal for Al-Hilal against Al-Ettifaq [0-1].",
+  "391967": "Ollie Watkins opens scoring for Al-Hilal  ⚽ Ollie Watkins scored in the 30th minute, assisted by Mohamed Mahzri, to give Al-Hilal a 1‑0 lead"
  },
  "sent_recent": {
   "391868": {
@@ -1425,6 +1429,18 @@
    "is_media": true,
    "src_hash": "5a72293764ac",
    "body_hash": "5963205ecfa0"
+  },
+  "391966": {
+   "msg_id": 15493,
+   "is_media": false,
+   "src_hash": "e06d71e9049a",
+   "body_hash": "7b94a6eefa2f"
+  },
+  "391967": {
+   "msg_id": 15494,
+   "is_media": true,
+   "src_hash": "aab823f6bb09",
+   "body_hash": "03bed64df144"
   }
  },
  "daily_clubs": {
