@@ -1,12 +1,6 @@
 {
- "offside": 392236,
+ "offside": 392240,
  "seen": [
-  "b671d35a2072",
-  "5eee6bca52cd",
-  "b8447de5e7fa",
-  "d135d49bd1d1",
-  "5bb3d81b2040",
-  "72730dfb051b",
   "76771759cfcc",
   "5ac2f3dc0afe",
   "91e48e9c1ddf",
@@ -300,15 +294,18 @@
   "901460cc0086",
   "32d8a1150f01",
   "28643e048fa9",
-  "cc3f0ecc3235"
+  "cc3f0ecc3235",
+  "9c352fb22b54",
+  "584269be8440",
+  "68ad238c9379",
+  "24d022acc12c",
+  "97de352e37fa",
+  "62ce76d6ea2c"
  ],
  "seo_msg": 15752,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392018": 15544,
-  "392019": 15545,
-  "392020": 15546,
   "392021": 15547,
   "392022": 15548,
   "392023": 15549,
@@ -505,7 +502,10 @@
   "392231": 15758,
   "392232": 15759,
   "392235": 15760,
-  "392236": 15761
+  "392236": 15761,
+  "392237": 15762,
+  "392238": 15763,
+  "392239": 15764
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 19
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غوستاف": 1795888264,
-  "ايزاكسين": 1795888264,
-  "تاون كامل": 1795888675,
-  "اوليفر بروفستغارد": 1795892148,
-  "ماتيا زاكاني": 1795892148,
-  "نهايه": 1795899315,
-  "ايمرسون": 1795888591,
-  "مارتيم نيتو": 1795894035,
   "مارتيم": 1795888990,
   "اعاده": 1795897341,
   "جواو غوميز": 1795893972,
@@ -725,7 +717,7 @@
   "يسجله": 1795897832,
   "الثثالثث": 1795898159,
   "سوتشييتش": 1795898159,
-  "ديوماندي": 1795898154,
+  "ديوماندي": 1795899931,
   "سيلفا": 1795898154,
   "دومفريس": 1795898154,
   "الاحماء": 1795898154,
@@ -753,7 +745,15 @@
   "انذار": 1795899068,
   "الجوله الرابعه": 1795899061,
   "الرابعه": 1795899061,
-  "انذذارر": 1795899042
+  "انذذارر": 1795899042,
+  "تبديلان": 1795899931,
+  "برناردو": 1795899931,
+  "براهيم": 1795899931,
+  "ديوماندي كذلك": 1795899928,
+  "يشارك": 1795899928,
+  "يستعد للدخول": 1795899923,
+  "يستعد": 1795899923,
+  "للدخول": 1795899923
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795899063.9242465,
+  "Real Madrid": 1795899932.2828963,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -933,12 +933,10 @@
   "Mariano Díaz": 1795897835.825176,
   "Marcus Thuram": 1795897940.6020563,
   "Drew Fernández": 1795898140.088581,
-  "Federico Dimarco": 1795898133.060433
+  "Federico Dimarco": 1795898133.060433,
+  "Bernardo Silva": 1795899925.0830355
  },
  "parent_en": {
-  "392010": "Sergej Milinković-Savić strikes to put Al Hilal ahead  • ⚽️ Sergej Milinković-Savić scored the second goal for Al Hilal against Al Ettifaq i",
-  "392011": "Goal replay for Savić",
-  "392012": "Leeds United double their lead against Coventry City  • Coventry City conceded a second goal against Leeds United",
   "392013": "Sean Longstaff",
   "392014": "Leeds United double their lead against Coventry City  • 45th minute: Sean Longstaff scored the second goal for Leeds United against Coventry",
   "392015": "Leeds United lead 2-0 at the break  • Dominic Calvert-Lewin scored the opening goal for Leeds United, assisted by Sean Longstaff. • Sean Lon",
@@ -1135,27 +1133,12 @@
   "392230": "Mourinho furious with referee",
   "392231": "🚨🚨🚨🚨 +1.",
   "392235": "Real Madrid trail Deportivo Alavés at half-time  • Real Madrid 0-1 Deportivo Alavés at the break ⚽ Toni Martínez scored for Deportivo Alavés",
-  "392236": "Mourinho cautioned  • Mourinho received a yellow card."
+  "392236": "Mourinho cautioned  • Mourinho received a yellow card.",
+  "392237": "Bernardo Silva prepares to come on  • Bernardo Silva is getting ready to enter the match.",
+  "392238": "Diomande features as well  • Diomande is also involved.",
+  "392239": "Real Madrid double substitution  • Real Madrid brought on Diomandé and Bernardo for Brahim and Tchouaméni."
  },
  "sent_recent": {
-  "392018": {
-   "msg_id": 15544,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392019": {
-   "msg_id": 15545,
-   "is_media": true,
-   "src_hash": "b215fd37f8ba",
-   "body_hash": "96a8ac87b827"
-  },
-  "392020": {
-   "msg_id": 15546,
-   "is_media": true,
-   "src_hash": "84cd1ecf7066",
-   "body_hash": "976809d11f23"
-  },
   "392021": {
    "msg_id": 15547,
    "is_media": true,
@@ -2337,6 +2320,24 @@
    "is_media": true,
    "src_hash": "28643e048fa9",
    "body_hash": "cc3f0ecc3235"
+  },
+  "392237": {
+   "msg_id": 15762,
+   "is_media": false,
+   "src_hash": "9c352fb22b54",
+   "body_hash": "584269be8440"
+  },
+  "392238": {
+   "msg_id": 15763,
+   "is_media": false,
+   "src_hash": "68ad238c9379",
+   "body_hash": "24d022acc12c"
+  },
+  "392239": {
+   "msg_id": 15764,
+   "is_media": false,
+   "src_hash": "97de352e37fa",
+   "body_hash": "62ce76d6ea2c"
   }
  },
  "daily_clubs": {
