@@ -1,8 +1,6 @@
 {
- "offside": 392182,
+ "offside": 392184,
  "seen": [
-  "f12f2023a171",
-  "b215fd37f8ba",
   "96a8ac87b827",
   "84cd1ecf7066",
   "976809d11f23",
@@ -300,14 +298,14 @@
   "5df7061e86bd",
   "5168a24e83f9",
   "eec532d1b458",
-  "34b775a1af55"
+  "34b775a1af55",
+  "78ce38bff3e1",
+  "be662ae9bb59"
  ],
  "seo_msg": 15699,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391966": 15493,
-  "391967": 15494,
   "391968": 15495,
   "391969": 15496,
   "391970": 15497,
@@ -505,7 +503,9 @@
   "392179": 15707,
   "392180": 15708,
   "392181": 15709,
-  "392182": 15710
+  "392182": 15710,
+  "392183": 15711,
+  "392184": 15712
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 28
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 25,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 24
+   "fail": 25
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 24
+   "fail": 25
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 9,
+   "ok": 10,
    "fail": 17
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تغني اغنيه": 1795884995,
-  "مايكل كاريك": 1795884995,
   "قبل نهايه": 1795884995,
   "جماهير": 1795885841,
   "اغنيه": 1795884995,
@@ -606,11 +604,11 @@
   "صافره النهايه": 1795885841,
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
-  "بدايه المباراه": 1795895467,
+  "بدايه المباراه": 1795896358,
   "الجوله الثالثه": 1795895446,
   "منقوله عبر": 1795895446,
   "محمد الشامسي": 1795885835,
-  "بدايه": 1795895467,
+  "بدايه": 1795896358,
   "الجوله الثانيه": 1795895467,
   "احمد البلوشي": 1795887358,
   "سليمان الشريف": 1795887334,
@@ -623,7 +621,7 @@
   "الجزاء": 1795887666,
   "تحصل عليها": 1795887662,
   "عليها": 1795887662,
-  "الجوله الرابعه": 1795894035,
+  "الجوله الرابعه": 1795896358,
   "محمد مبروكي": 1795887648,
   "مارتينيز فاليرو": 1795887648,
   "اوليفر بروفستجاررد": 1795888138,
@@ -724,7 +722,7 @@
   "جفيداس جينينيس": 1795892148,
   "وقت بدل": 1795892142,
   "ضايع علي": 1795892142,
-  "المباراه": 1795895467,
+  "المباراه": 1795896358,
   "وانتصار": 1795892142,
   "لقطه ضربه": 1795892760,
   "جاكسون يضيع": 1795893035,
@@ -753,7 +751,9 @@
   "الارجنتيني": 1795894247,
   "عامر الخوذيري": 1795895467,
   "حديقه الامراء": 1795895467,
-  "عبد الله": 1795895446
+  "عبد الله": 1795895446,
+  "علي محمد": 1795896358,
+  "سانتياغو برنابيو": 1795896358
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795891861.9472659,
+  "Real Madrid": 1795896360.9294717,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -880,7 +880,7 @@
   "Alekhandru Ghrimaldu's": 1795887729.5814764,
   "Alekhandru Ghrimaldu": 1795887729.5814764,
   "Lee Kang-in": 1795894038.0895324,
-  "Liga Matchday": 1795887650.717739,
+  "Liga Matchday": 1795896360.9294717,
   "Manuel Martínez Valero": 1795887650.717739,
   "Mohamed Mbarouki": 1795887650.717739,
   "Oliver Provost": 1795888138.7920775,
@@ -921,10 +921,12 @@
   "Matheus Gonçalves": 1795894260.1269453,
   "Match Kick-Off": 1795895468.248621,
   "Inter Milan": 1795895449.4645739,
-  "Stadio Giuseppe Meazza": 1795895449.4645739
+  "Stadio Giuseppe Meazza": 1795895449.4645739,
+  "Deportivo Alavés Kick-Off": 1795896360.9294717,
+  "Santiago Bernabéu": 1795896360.9294717,
+  "Ali Mohamed Ali": 1795896360.9294717
  },
  "parent_en": {
-  "391960": "Manchester City and Newcastle tracking Ahmed Safwat  • Manchester City and Newcastle are monitoring Egypt youth international Ahmed Safwat.",
   "391961": "Al-Hazem 0-1 Al-Nassr  • ⚽️ Samu Costa scored for Al-Nassr",
   "391962": "Match kick-off: Al-Ettifaq vs Al-Hilal  • Al-Ettifaq vs Al-Hilal in the Saudi Pro League Matchday 13. • Broadcast on Thamanya 1. • Commentat",
   "391963": "Disallowed goal for Al-Hilal against Al-Ettifaq • Koulibaly scored the first goal for Al-Hilal against Al-Ettifaq [0-1], but it was ruled ou",
@@ -1123,21 +1125,10 @@
   "392179": "Julián Álvarez wins man of the match",
   "392180": "Al Ahli claim 3-1 win over Al Taawoun  • Ivan Toney scored, assisted by Eduard Spertsyan. • Ivan Toney scored a penalty. • Matheus Gonçalves",
   "392181": "Inter Milan face Genoa at Stadio Giuseppe Meazza  • Inter Milan play Genoa in round 13 of Serie A.",
-  "392182": "Paris Saint-Germain vs Lorient: Match Kick-Off  • Paris Saint-Germain face Lorient in Ligue 1 Matchday 12. • The match is broadcast on beIN "
+  "392182": "Paris Saint-Germain vs Lorient: Match Kick-Off  • Paris Saint-Germain face Lorient in Ligue 1 Matchday 12. • The match is broadcast on beIN ",
+  "392183": "Real Madrid vs Deportivo Alavés Kick-Off  • La Liga Matchday 14 kicks off at Santiago Bernabéu. • Broadcast on beIN SPORTS 1 with commentary"
  },
  "sent_recent": {
-  "391966": {
-   "msg_id": 15493,
-   "is_media": false,
-   "src_hash": "e06d71e9049a",
-   "body_hash": "7b94a6eefa2f"
-  },
-  "391967": {
-   "msg_id": 15494,
-   "is_media": true,
-   "src_hash": "aab823f6bb09",
-   "body_hash": "03bed64df144"
-  },
   "391968": {
    "msg_id": 15495,
    "is_media": true,
@@ -2325,6 +2316,18 @@
    "is_media": false,
    "src_hash": "5168a24e83f9",
    "body_hash": "eec532d1b458"
+  },
+  "392183": {
+   "msg_id": 15711,
+   "is_media": false,
+   "src_hash": "78ce38bff3e1",
+   "body_hash": "be662ae9bb59"
+  },
+  "392184": {
+   "msg_id": 15712,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
