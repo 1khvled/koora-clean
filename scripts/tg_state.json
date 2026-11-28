@@ -1,24 +1,6 @@
 {
- "offside": 392259,
+ "offside": 392270,
  "seen": [
-  "db983e31884d",
-  "a65fff365a4c",
-  "35f78b6b22b4",
-  "6b71ccadbcef",
-  "s:af3e133428b9",
-  "168bc471a9a0",
-  "991993389598",
-  "0a1097ad949d",
-  "1623b87f7f77",
-  "346ee4a243cc",
-  "e7c2c9832c72",
-  "3097d6b2fef2",
-  "e7d6e143c490",
-  "528c83506384",
-  "5650cf2f4ccc",
-  "b416ff5bcc50",
-  "9333ae3497be",
-  "e676f4c670af",
   "d10e97374182",
   "7581ceed710c",
   "b183d22fb977",
@@ -300,22 +282,30 @@
   "c80d8a9352c9",
   "29ca64191c90",
   "8fae32097fca",
-  "bbb683e2ff5c"
+  "bbb683e2ff5c",
+  "acf326d658b0",
+  "6b23fa468e44",
+  "35a7593050df",
+  "c12bb1f6b31d",
+  "a345ca48759e",
+  "c05cb286d559",
+  "2c3d1d940d1c",
+  "d1d665d4750d",
+  "0324d708a3d3",
+  "2eebf2d4680d",
+  "e797021a50c0",
+  "4634e6e6f6ce",
+  "510746af3c55",
+  "7550d52fbb9b",
+  "317a795108af",
+  "4f9c2a9885cd",
+  "116aa68221ce",
+  "b3e9e06884ec"
  ],
  "seo_msg": 15776,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392039": 15566,
-  "392040": 15567,
-  "392041": 15568,
-  "392042": 15569,
-  "392043": 15570,
-  "392044": 15571,
-  "392045": 15572,
-  "392046": 15573,
-  "392047": 15574,
-  "392049": 15575,
   "392050": 15576,
   "392051": 15577,
   "392052": 15578,
@@ -505,7 +495,17 @@
   "392256": 15780,
   "392257": 15781,
   "392258": 15782,
-  "392259": 15783
+  "392259": 15783,
+  "392261": 15784,
+  "392262": 15785,
+  "392263": 15786,
+  "392264": 15787,
+  "392265": 15788,
+  "392266": 15789,
+  "392267": 15790,
+  "392268": 15791,
+  "392269": 15792,
+  "392270": 15793
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -514,61 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 17
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 35
+   "ok": 17,
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 27,
-   "fail": 32
+   "ok": 22,
+   "fail": 28
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 30
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 30
+   "fail": 31
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 11,
-   "fail": 22
+   "fail": 23
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 3,
-   "fail": 18
+   "fail": 19
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 18
+   "fail": 19
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 4,
-   "fail": 11
+   "fail": 12
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 2,
+   "ok": 3,
    "fail": 12
   }
  },
  "unknown_ar_names": {
-  "بايرامي": 1795889742,
-  "نيديم باجرامي": 1795890337,
-  "نيديم": 1795889738,
-  "باجرامي": 1795889738,
-  "التعااون": 1795889732,
-  "ايفان توني": 1795894256,
-  "ايفان": 1795892774,
-  "ادوارد سبيرتسيان": 1795894256,
-  "ابسويتش تاون": 1795893972,
-  "التعادل الاهلي": 1795890032,
-  "ادامز": 1795890375,
-  "راسيه رايعه": 1795890375,
-  "الاسكتلندي تشي": 1795890375,
-  "راسيه": 1795890375,
-  "رايعه": 1795890375,
   "الاسكتلندي": 1795890375,
   "ليله تاريخيه": 1795890965,
   "للسنغالي عبدالله": 1795890965,
@@ -586,7 +571,7 @@
   "فاليرا": 1795891546,
   "جيرمان فاليرا": 1795894035,
   "اسيست جيرمان": 1795891542,
-  "اسيست": 1795896632,
+  "اسيست": 1795901161,
   "اتليتكو مدريد": 1795891535,
   "اتليتكو": 1795891535,
   "مدريد": 1795900233,
@@ -689,14 +674,14 @@
   "الدقيقه": 1795900867,
   "السانتياغو": 1795897943,
   "الثثانيي": 1795897940,
-  "ماريانو دياز": 1795897832,
-  "ماريانو": 1795897832,
+  "ماريانو دياز": 1795901165,
+  "ماريانو": 1795901165,
   "يعتذر": 1795897832,
   "يسجله": 1795897832,
   "الثثالثث": 1795898159,
   "سوتشييتش": 1795898159,
   "ديوماندي": 1795899931,
-  "سيلفا": 1795898154,
+  "سيلفا": 1795901328,
   "دومفريس": 1795898154,
   "الاحماء": 1795898154,
   "جززاء": 1795898151,
@@ -725,7 +710,7 @@
   "الرابعه": 1795899061,
   "انذذارر": 1795899042,
   "تبديلان": 1795899931,
-  "برناردو": 1795899931,
+  "برناردو": 1795901200,
   "براهيم": 1795899931,
   "ديوماندي كذلك": 1795899928,
   "يشارك": 1795899928,
@@ -753,7 +738,22 @@
   "امسك بها": 1795900824,
   "لكن افلت": 1795900824,
   "يتدخل عليه": 1795900824,
-  "فرصصه": 1795900824
+  "فرصصه": 1795900824,
+  "كادت سيلفا": 1795901328,
+  "برناردو يسدد": 1795901200,
+  "وتجاوور القايم": 1795901200,
+  "وتجاوور": 1795901200,
+  "القايم": 1795901200,
+  "بيريز": 1795901165,
+  "انخيل بيريز": 1795901165,
+  "انخيل": 1795901165,
+  "اسيست ماريانو": 1795901161,
+  "غفوه دفاعيه": 1795901157,
+  "ينتهزها بيريز": 1795901157,
+  "دفاعيه": 1795901157,
+  "ينتهزها": 1795901157,
+  "ويسكنها": 1795901153,
+  "الشباك": 1795901153
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795900887.3114603,
+  "Real Madrid": 1795901192.7077699,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -906,7 +906,7 @@
   "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
-  "Deportivo Alavés": 1795899063.9242465,
+  "Deportivo Alavés": 1795901192.7077699,
   "Julio Enciso": 1795893974.1735537,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
@@ -930,26 +930,20 @@
   "Inter Milan's": 1795897265.4243636,
   "Lautaro Martínez": 1795897265.4243636,
   "Toni Martínez": 1795899063.9242465,
-  "Mariano Díaz": 1795897835.825176,
+  "Mariano Díaz": 1795901192.7077699,
   "Marcus Thuram": 1795897940.6020563,
   "Drew Fernández": 1795898140.088581,
   "Federico Dimarco": 1795898133.060433,
-  "Bernardo Silva": 1795899925.0830355,
+  "Bernardo Silva": 1795901200.8861518,
   "Kylian Mbappé": 1795900653.838311,
   "Ousmane Dembélé": 1795900587.9762802,
   "Mika Guet": 1795900587.9762802,
-  "Carlos Espí": 1795900887.3114603
+  "Carlos Espí": 1795900887.3114603,
+  "Almost Silva": 1795901353.4139962,
+  "Full Alavés": 1795901324.4986484,
+  "Ankhel Perez": 1795901192.7077699
  },
  "parent_en": {
-  "392029": "Brace scorer forced off injured  • Kevin Schade came on as a substitute.",
-  "392030": "Manchester missed the first",
-  "392031": "Dorgu misses a chance",
-  "392032": "Bruno provided the pass.",
-  "392033": "Dorgu close to scoring",
-  "392034": "Brilliant Kelleher save denies certain goal  • Caoimhín Kelleher pulled off a world-class save to stop a certain goal.",
-  "392035": "Al Hilal defeat Al Ettifaq 3-1  • Al Hilaf beat Al Ettifaq 3-1 in the Saudi Pro League Round 13. ⚽️ Alvaro Medran scored for Al Ettifaq. ⚽️ ",
-  "392036": "Easy cross from durgo",
-  "392037": "Confirmed starting lineups announced for Aston Villa and Ipswich Town  • Aston Villa and Ipswich Town released their official starting XIs.",
   "392039": "Dangerous chance for Antony",
   "392040": "What a miss by Manchester United",
   "392041": "Frustration over repeated errors  • Fans express anger over recurring mistakes made multiple times.",
@@ -1140,69 +1134,18 @@
   "392256": "Cucurella makes crucial clearance  • Cucurella made a vital goal-line clearance.",
   "392257": "Carlos Espí is coming on",
   "392258": "Carlos Espí prepares to enter  • Carlos Espí is set to come on in the 60th minute.",
-  "392259": "Real Madrid substitution: Carlos Espí on, Arda off  • Carlos Espí replaces Arda."
+  "392259": "Real Madrid substitution: Carlos Espí on, Arda off  • Carlos Espí replaces Arda.",
+  "392261": "Alavés score their second goal",
+  "392262": "Ankhel Perez",
+  "392263": "Courtois beaten as shot finds the back of the net • Courtois was beaten as the ball was slotted into the net.",
+  "392264": "Real Madrid defensive lapse punished by Pérez  • Real Madrid fell asleep at the back, allowing Pérez to capitalise.",
+  "392265": "Mariano Díaz assist  • Mariano Díaz provided an assist.",
+  "392266": "Deportivo Alavés double lead against Real Madrid  • 61st minute: Deportivo Alavés scored their second goal against Real Madrid to make it 2-",
+  "392268": "Bernardo Silva nearly scores  • Bernardo Silva came close with a shot that drifted just past the post",
+  "392269": "Full Alavés goal  • Alavés scored their goal.",
+  "392270": "Almost Silva  • Silva nearly scored."
  },
  "sent_recent": {
-  "392039": {
-   "msg_id": 15566,
-   "is_media": true,
-   "src_hash": "3be55341bd3f",
-   "body_hash": "05e8da76a304"
-  },
-  "392040": {
-   "msg_id": 15567,
-   "is_media": false,
-   "src_hash": "b29cf4ffd3cd",
-   "body_hash": "1bb1463fc937"
-  },
-  "392041": {
-   "msg_id": 15568,
-   "is_media": false,
-   "src_hash": "7e70c5e9c711",
-   "body_hash": "3eed97ea62cc"
-  },
-  "392042": {
-   "msg_id": 15569,
-   "is_media": false,
-   "src_hash": "db0a06aabd75",
-   "body_hash": "00c96b494fa5"
-  },
-  "392043": {
-   "msg_id": 15570,
-   "is_media": false,
-   "src_hash": "93a3799c7d0d",
-   "body_hash": "5b2b9b45fa2b"
-  },
-  "392044": {
-   "msg_id": 15571,
-   "is_media": false,
-   "src_hash": "7cace5fa919b",
-   "body_hash": "f897ceb4d003"
-  },
-  "392045": {
-   "msg_id": 15572,
-   "is_media": false,
-   "src_hash": "8a82c8cf3fb0",
-   "body_hash": "28c4f847c730"
-  },
-  "392046": {
-   "msg_id": 15573,
-   "is_media": false,
-   "src_hash": "ec9e3b4ae742",
-   "body_hash": "bcf80e996416"
-  },
-  "392047": {
-   "msg_id": 15574,
-   "is_media": false,
-   "src_hash": "a97ff092bc33",
-   "body_hash": "34952f6a2f44"
-  },
-  "392049": {
-   "msg_id": 15575,
-   "is_media": false,
-   "src_hash": "7a0d54d69f1a",
-   "body_hash": "e3895b6f6ac2"
-  },
   "392050": {
    "msg_id": 15576,
    "is_media": false,
@@ -2342,6 +2285,66 @@
    "is_media": false,
    "src_hash": "8fae32097fca",
    "body_hash": "bbb683e2ff5c"
+  },
+  "392261": {
+   "msg_id": 15784,
+   "is_media": false,
+   "src_hash": "acf326d658b0",
+   "body_hash": "6b23fa468e44"
+  },
+  "392262": {
+   "msg_id": 15785,
+   "is_media": false,
+   "src_hash": "35a7593050df",
+   "body_hash": "c12bb1f6b31d"
+  },
+  "392263": {
+   "msg_id": 15786,
+   "is_media": false,
+   "src_hash": "a345ca48759e",
+   "body_hash": "c05cb286d559"
+  },
+  "392264": {
+   "msg_id": 15787,
+   "is_media": false,
+   "src_hash": "2c3d1d940d1c",
+   "body_hash": "d1d665d4750d"
+  },
+  "392265": {
+   "msg_id": 15788,
+   "is_media": false,
+   "src_hash": "0324d708a3d3",
+   "body_hash": "2eebf2d4680d"
+  },
+  "392266": {
+   "msg_id": 15789,
+   "is_media": true,
+   "src_hash": "e797021a50c0",
+   "body_hash": "4634e6e6f6ce"
+  },
+  "392267": {
+   "msg_id": 15790,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392268": {
+   "msg_id": 15791,
+   "is_media": false,
+   "src_hash": "510746af3c55",
+   "body_hash": "7550d52fbb9b"
+  },
+  "392269": {
+   "msg_id": 15792,
+   "is_media": true,
+   "src_hash": "317a795108af",
+   "body_hash": "4f9c2a9885cd"
+  },
+  "392270": {
+   "msg_id": 15793,
+   "is_media": true,
+   "src_hash": "116aa68221ce",
+   "body_hash": "b3e9e06884ec"
   }
  },
  "daily_clubs": {
