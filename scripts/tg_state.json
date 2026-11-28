@@ -1,10 +1,6 @@
 {
- "offside": 392097,
+ "offside": 392099,
  "seen": [
-  "a28d5da1f554",
-  "6fa2e4a10f15",
-  "598a123fdd6d",
-  "20edec5b6adc",
   "cc9c2b67ef3a",
   "3304406b3aa3",
   "f7ec243abeca",
@@ -300,14 +296,16 @@
   "b416ff5bcc50",
   "9333ae3497be",
   "e676f4c670af",
-  "d10e97374182"
+  "d10e97374182",
+  "7581ceed710c",
+  "b183d22fb977",
+  "4a03de48b947",
+  "60490c8f7766"
  ],
  "seo_msg": 15606,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391878": 15404,
-  "391879": 15405,
   "391880": 15406,
   "391881": 15407,
   "391882": 15408,
@@ -505,7 +503,9 @@
   "392094": 15621,
   "392095": 15622,
   "392096": 15623,
-  "392097": 15624
+  "392097": 15624,
+  "392098": 15625,
+  "392099": 15626
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 45,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسماعيل صيباري": 1795881734,
-  "مانويل نوير": 1795881734,
-  "مشاكل": 1795881648,
-  "لمباريات": 1795881944,
-  "بالتتابع": 1795881944,
-  "طييرها بالسسماءء": 1795882248,
-  "طييرها": 1795882248,
-  "بالسسماءء": 1795882248,
-  "زيركزي يضيع": 1795882244,
   "ضغط رهيب": 1795882240,
   "مانشستر منذ": 1795882240,
   "مانشستر": 1795882240,
@@ -652,7 +643,7 @@
   "عالمي صاروخ": 1795883131,
   "صاروخ": 1795883131,
   "سححر اسود": 1795883598,
-  "اولد ترافورد": 1795883598,
+  "اولد ترافورد": 1795885539,
   "ترافورد": 1795883598,
   "اليووم": 1795883598,
   "تسجلوون": 1795883598,
@@ -744,8 +735,8 @@
   "الحرب العالميه": 1795885247,
   "قياده ماوريسيو": 1795885240,
   "كما استقبل": 1795885240,
-  "مباريات متتاليه": 1795885240,
-  "للمره الاولي": 1795885240,
+  "مباريات متتاليه": 1795885532,
+  "للمره الاولي": 1795885539,
   "منذ نوفمبر": 1795885240,
   "واستقبلت": 1795885240,
   "يستمر الانهيار": 1795885234,
@@ -753,7 +744,16 @@
   "حال فاز": 1795885234,
   "هال سيتي": 1795885234,
   "يستمر": 1795885234,
-  "الانهيار": 1795885234
+  "الانهيار": 1795885234,
+  "يحقق الفوز": 1795885539,
+  "منذ عام": 1795885539,
+  "لينهي انتظارا": 1795885539,
+  "الفوز": 1795885539,
+  "انتصار خلال": 1795885532,
+  "الممتاز للمره": 1795885532,
+  "تحقيق": 1795885532,
+  "انتصار": 1795885532,
+  "مباريات": 1795885532
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795885248.6501875,
+  "Manchester United": 1795885535.6566155,
   "Mauricio Pochettino": 1795885243.4192848,
   "Leeds United": 1795884943.476013,
   "Coventry City": 1795884943.476013,
@@ -825,7 +825,7 @@
   "Disallowed Al-Hilal": 1795876567.6568952,
   "Ollie Watkins": 1795882614.4995112,
   "Mohamed Mahzri": 1795878728.1894045,
-  "Old Trafford": 1795883598.583675,
+  "Old Trafford": 1795885541.2915385,
   "Abdullah Al-Ghamdi": 1795878352.417259,
   "Elland Road": 1795878352.417259,
   "Alvaro Medran": 1795882614.4995112,
@@ -868,11 +868,10 @@
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
   "Crystal Palace": 1795885236.867805,
-  "Hull City": 1795885236.867805
+  "Hull City": 1795885236.867805,
+  "Historic Brentford": 1795885541.2915385
  },
  "parent_en": {
-  "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
-  "391869": "Youssef En-Nesyri",
   "391870": "Goal awarded after VAR review",
   "391871": "Ittihad take the lead against Neom SC  • 75th minute: first goal for Al-Ittihad against Neom SC [1-0] ⚽️ Youssef En-Nesyri scored, assisted ",
   "391873": "Ittihad edge Neom SC in narrow win  • ⚽️ Youssef En-Nesyri scored in the Al-Ittihad 1-0 Neom SC match, assisted by Houssem Aouar.",
@@ -1070,21 +1069,11 @@
   "392094": "Manchester United slide continues  • Manchester United risk dropping to the bottom of the table if Crystal Palace beat Hull City tomorrow.",
   "392095": "Manchester United struggle under Mauricio Pochettino  • Manchester United have failed to score and conceded 8 goals in the Premier League un",
   "392096": "Manchester United's worst start in decades  • Manchester United have just 8 points after 12 games this season, matching their worst ever poi",
-  "392097": "Barcelona squad announced  • Barcelona squad called up to face Deportivo La Coruña."
+  "392097": "Barcelona squad announced  • Barcelona squad called up to face Deportivo La Coruña.",
+  "392098": "Unwanted streak for Manchester United  • Manchester United failed to win 10 consecutive Premier League matches for the first time in their h",
+  "392099": "Historic Brentford win at Old Trafford  • Brentford secured their first win at Old Trafford since 1937, ending an 89-year wait."
  },
  "sent_recent": {
-  "391878": {
-   "msg_id": 15404,
-   "is_media": false,
-   "src_hash": "9a71176f7e34",
-   "body_hash": "8983ea434e36"
-  },
-  "391879": {
-   "msg_id": 15405,
-   "is_media": false,
-   "src_hash": "eefd8a49f980",
-   "body_hash": "b3b9e8163299"
-  },
   "391880": {
    "msg_id": 15406,
    "is_media": true,
@@ -2272,6 +2261,18 @@
    "is_media": true,
    "src_hash": "e676f4c670af",
    "body_hash": "d10e97374182"
+  },
+  "392098": {
+   "msg_id": 15625,
+   "is_media": true,
+   "src_hash": "7581ceed710c",
+   "body_hash": "b183d22fb977"
+  },
+  "392099": {
+   "msg_id": 15626,
+   "is_media": true,
+   "src_hash": "4a03de48b947",
+   "body_hash": "60490c8f7766"
   }
  },
  "daily_clubs": {
