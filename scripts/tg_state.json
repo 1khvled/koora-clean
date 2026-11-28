@@ -1,16 +1,6 @@
 {
- "offside": 392141,
+ "offside": 392146,
  "seen": [
-  "ba648190b623",
-  "0295708040f1",
-  "b54c58447773",
-  "917962bb4c5c",
-  "f67bc88e91e5",
-  "998199abb0b7",
-  "d490bfd9482b",
-  "fd45b76afa6a",
-  "62c417526b0c",
-  "1290107ba042",
   "2178d2dadcaa",
   "b94f57f03270",
   "5eff465bc376",
@@ -300,17 +290,22 @@
   "480804feb28d",
   "d3c839fb9140",
   "2eb9e9fa2543",
-  "c6969e929282"
+  "c6969e929282",
+  "29df9d63967b",
+  "d4926a714a1c",
+  "49af3354d58d",
+  "5360aa3c2949",
+  "ee8135d24d9f",
+  "b5bc8e937ea0",
+  "s:4902f377de26",
+  "s:343afb87df4a",
+  "a3002de6e1c1",
+  "13a7d5746371"
  ],
- "seo_msg": 15652,
+ "seo_msg": 15677,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391924": 15452,
-  "391925": 15453,
-  "391926": 15454,
-  "391927": 15455,
-  "391929": 15456,
   "391930": 15457,
   "391932": 15458,
   "391933": 15459,
@@ -505,7 +500,12 @@
   "392138": 15668,
   "392139": 15669,
   "392140": 15670,
-  "392141": 15671
+  "392141": 15671,
+  "392142": 15672,
+  "392143": 15673,
+  "392144": 15674,
+  "392145": 15675,
+  "392146": 15676
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,53 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 18
+   "ok": 34,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 24
+   "fail": 25
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 24,
-   "fail": 36
+   "ok": 21,
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 20
+   "fail": 21
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 20
+   "fail": 21
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 8,
-   "fail": 14
+   "fail": 15
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 1,
-   "fail": 12
+   "fail": 13
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 12
+   "fail": 13
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 3,
-   "fail": 7
+   "fail": 8
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 8
+   "fail": 9
   }
  },
  "unknown_ar_names": {
-  "اولد ترافورد": 1795885539,
-  "ترافورد": 1795883598,
-  "اليووم": 1795883598,
-  "تسجلوون": 1795883598,
-  "ماغواير راسييهه": 1795883594,
-  "وشالها بووتر": 1795883594,
   "راسييهه": 1795883594,
   "وشالها": 1795883594,
   "بووتر": 1795883594,
@@ -675,23 +669,23 @@
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
   "بدايه المباراه": 1795887648,
-  "الجوله الثالثه": 1795888669,
+  "الجوله الثالثه": 1795890337,
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
   "بدايه": 1795889445,
   "الجوله الثانيه": 1795890067,
   "احمد البلوشي": 1795887358,
   "سليمان الشريف": 1795887334,
-  "الجوله": 1795887334,
+  "الجوله": 1795890346,
   "غريمالدو": 1795887703,
-  "اليخاندرو غريمالدو": 1795887703,
+  "اليخاندرو غريمالدو": 1795890346,
   "اليخاندرو": 1795887703,
   "علامه الجزاء": 1795887666,
   "علامه": 1795887666,
   "الجزاء": 1795887666,
   "تحصل عليها": 1795887662,
   "عليها": 1795887662,
-  "الجوله الرابعه": 1795887648,
+  "الجوله الرابعه": 1795890346,
   "محمد مبروكي": 1795887648,
   "مارتينيز فاليرو": 1795887648,
   "اوليفر بروفستجاررد": 1795888138,
@@ -700,7 +694,7 @@
   "بروفستجاررد": 1795888138,
   "ماتيا": 1795888264,
   "الاوول": 1795888133,
-  "تورينو": 1795888256,
+  "تورينو": 1795890350,
   "اييممرسسون": 1795888463,
   "جول \r\n\r\nالتعادل": 1795888458,
   "ابسسوييتش ضدد": 1795888458,
@@ -719,9 +713,9 @@
   "تاون كامل": 1795888675,
   "اوليفر بروفستغارد": 1795888669,
   "ماتيا زاكاني": 1795888669,
-  "نهايه": 1795890067,
+  "نهايه": 1795890346,
   "ايمرسون": 1795888591,
-  "مارتيم نيتو": 1795888990,
+  "مارتيم نيتو": 1795890346,
   "مارتيم": 1795888990,
   "اعاده": 1795888927,
   "جواو غوميز": 1795890067,
@@ -734,7 +728,7 @@
   "استون": 1795888866,
   "فييلا": 1795888866,
   "ابسوييتش": 1795888866,
-  "اليكس باينا": 1795889770,
+  "اليكس باينا": 1795890346,
   "اليكس": 1795889770,
   "باينا": 1795889770,
   "خوليان الفارييز": 1795889764,
@@ -745,15 +739,21 @@
   "نذير بايرامي": 1795889742,
   "التعاون": 1795890073,
   "بايرامي": 1795889742,
-  "نيديم باجرامي": 1795889738,
+  "نيديم باجرامي": 1795890337,
   "نيديم": 1795889738,
   "باجرامي": 1795889738,
   "التعااون": 1795889732,
-  "ايفان توني": 1795890073,
+  "ايفان توني": 1795890337,
   "ايفان": 1795890073,
-  "ادوارد سبيرتسيان": 1795890073,
+  "ادوارد سبيرتسيان": 1795890337,
   "ابسويتش تاون": 1795890067,
-  "التعادل الاهلي": 1795890032
+  "التعادل الاهلي": 1795890032,
+  "ادامز": 1795890375,
+  "راسيه رايعه": 1795890375,
+  "الاسكتلندي تشي": 1795890375,
+  "راسيه": 1795890375,
+  "رايعه": 1795890375,
+  "الاسكتلندي": 1795890375
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -796,7 +796,7 @@
   "Hamza Abdelkarim": 1795860642.8283212,
   "Alejandro Balde": 1795860648.184114,
   "Jorge Mendes": 1795860648.184114,
-  "Saudi Pro League": 1795887341.1511514,
+  "Saudi Pro League": 1795890342.1275563,
   "King Abdullah Stadium": 1795868439.3363397,
   "Khalid Al-Mudaifer": 1795868439.3363397,
   "Fares Awad": 1795868439.3363397,
@@ -876,10 +876,10 @@
   "Ahmad Al-Balushi": 1795887358.7563317,
   "Sulaiman Al-Sharif": 1795887341.1511514,
   "Inma Stadium": 1795887341.1511514,
-  "Atlético Madrid": 1795889904.749373,
+  "Atlético Madrid": 1795890347.0256982,
   "Alekhandru Ghrimaldu's": 1795887729.5814764,
   "Alekhandru Ghrimaldu": 1795887729.5814764,
-  "Lee Kang-in": 1795887755.6867385,
+  "Lee Kang-in": 1795890347.0256982,
   "Liga Matchday": 1795887650.717739,
   "Manuel Martínez Valero": 1795887650.717739,
   "Mohamed Mbarouki": 1795887650.717739,
@@ -891,22 +891,21 @@
   "Italian Serie": 1795888671.327271,
   "Oliver Provestgaard": 1795888671.327271,
   "Mattia Zaccagni": 1795888671.327271,
-  "Martim Neto": 1795889025.0126724,
+  "Martim Neto": 1795890347.0256982,
   "Pau Torres": 1795890069.675539,
   "João Gomes": 1795890069.675539,
   "Nadim Bajrami": 1795889761.701945,
-  "Al-Taawoun": 1795890097.2067354,
-  "Ivan Toney": 1795890097.2067354,
-  "Al-Ahli": 1795890097.2067354,
-  "Eduard Spertsyan": 1795890097.2067354,
-  "Yoann Manzampe": 1795890069.675539
+  "Al-Taawoun": 1795890342.1275563,
+  "Ivan Toney": 1795890342.1275563,
+  "Al-Ahli": 1795890342.1275563,
+  "Eduard Spertsyan": 1795890342.1275563,
+  "Yoann Manzampe": 1795890069.675539,
+  "Che Adams": 1795890375.920973,
+  "Alejandro Grimaldo": 1795890347.0256982,
+  "Alex Baena": 1795890347.0256982,
+  "Nedim Bajrami": 1795890342.1275563
  },
  "parent_en": {
-  "391916": "Chelsea's record with and without João Pedro  • Chelsea took 4 wins, 1 draw and 1 defeat in the Premier League this season with João Pedro, ",
-  "391917": "David Raya in line to face Manchester City  • David Raya is expected to be fit to play for Arsenal against Manchester City.",
-  "391918": "Xabi Alonso speaks on confidence issues  • Xabi Alonso believes the team's main problem is a lack of confidence.",
-  "391920": "Inter Miami lineup announced  • Inter Miami starting XI for the match against Columbus Crew.",
-  "391921": "Columbus Crew face Inter Miami in MLS Cup Playoffs",
   "391922": "Inter Miami playoff scenarios  • A win of any kind for Inter Miami forces a deciding third match at Inter Miami on 2 December. • A defeat fo",
   "391923": "Messi close to the opener",
   "391924": "Messi chance replay",
@@ -1101,39 +1100,14 @@
   "392138": "Al-Ahli and Al-Taawoun draw  • Al-Ahli draw 1-1 against Al-Taawoun.",
   "392139": "Ivan Toney",
   "392140": "Half-time: Ipswich Town 1-2 Aston Villa  ⚽ Ipswich Town 1-2 Aston Villa ⚽️ Emerson scored. ⚽ Alisson scored, assisted by Yoann Manzampe. ⚽ J",
-  "392141": "Al-Ahli level against Al-Taawoun  • ⚽️ Ivan Toney scored Al-Ahli's 45+2nd-minute equalising goal, assisted by Eduard Spertsyan, making it 1-"
+  "392141": "Al-Ahli level against Al-Taawoun  • ⚽️ Ivan Toney scored Al-Ahli's 45+2nd-minute equalising goal, assisted by Eduard Spertsyan, making it 1-",
+  "392142": "Al-Ahli 1-1 Al-Taawoun half-time score  • Al-Ahli 1-1 Al-Taawoun in the Saudi Pro League Round 13. ⚽️ Ivan Toney scored, assisted by Eduard ",
+  "392143": "Half-time score update in La Liga  • Elche 1-3 Atlético Madrid at the interval • Martim Neto scored twice • Alejandro Grimaldo scored a pena",
+  "392144": "Torino trail Lazio 1-2  • Torino conceded the first goal against Lazio [1-2].",
+  "392145": "Adams",
+  "392146": "Brilliant header from Che Adams  • Che Adams scored with a superb header."
  },
  "sent_recent": {
-  "391924": {
-   "msg_id": 15452,
-   "is_media": true,
-   "src_hash": "2090f8bdf3a1",
-   "body_hash": "aab76f361799"
-  },
-  "391925": {
-   "msg_id": 15453,
-   "is_media": true,
-   "src_hash": "ba9f3637e7f9",
-   "body_hash": "a28d5da1f554"
-  },
-  "391926": {
-   "msg_id": 15454,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "391927": {
-   "msg_id": 15455,
-   "is_media": true,
-   "src_hash": "6fa2e4a10f15",
-   "body_hash": "598a123fdd6d"
-  },
-  "391929": {
-   "msg_id": 15456,
-   "is_media": false,
-   "src_hash": "20edec5b6adc",
-   "body_hash": "cc9c2b67ef3a"
-  },
   "391930": {
    "msg_id": 15457,
    "is_media": true,
@@ -2303,6 +2277,36 @@
    "is_media": true,
    "src_hash": "2eb9e9fa2543",
    "body_hash": "c6969e929282"
+  },
+  "392142": {
+   "msg_id": 15672,
+   "is_media": true,
+   "src_hash": "29df9d63967b",
+   "body_hash": "d4926a714a1c"
+  },
+  "392143": {
+   "msg_id": 15673,
+   "is_media": true,
+   "src_hash": "49af3354d58d",
+   "body_hash": "5360aa3c2949"
+  },
+  "392144": {
+   "msg_id": 15674,
+   "is_media": false,
+   "src_hash": "ee8135d24d9f",
+   "body_hash": "b5bc8e937ea0"
+  },
+  "392145": {
+   "msg_id": 15675,
+   "is_media": false,
+   "src_hash": "s:4902f377de26",
+   "body_hash": "s:343afb87df4a"
+  },
+  "392146": {
+   "msg_id": 15676,
+   "is_media": false,
+   "src_hash": "a3002de6e1c1",
+   "body_hash": "13a7d5746371"
   }
  },
  "daily_clubs": {
