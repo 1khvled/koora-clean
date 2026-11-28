@@ -1,8 +1,6 @@
 {
- "offside": 392326,
+ "offside": 392328,
  "seen": [
-  "5618f84cebf0",
-  "c903d5590715",
   "ba389f0e1c4f",
   "253c871eb08c",
   "46a8f1dffa4b",
@@ -300,13 +298,14 @@
   "s:4d4677688eee",
   "fb2831cd21c0",
   "d6096c4d7f96",
-  "65b81fa27ffe"
+  "65b81fa27ffe",
+  "672cbd5eb757",
+  "c2a2d843b42d"
  ],
  "seo_msg": 15832,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392107": 15636,
   "392108": 15637,
   "392109": 15638,
   "392110": 15639,
@@ -505,7 +504,8 @@
   "392323": 15848,
   "392324": 15849,
   "392325": 15850,
-  "392326": 15851
+  "392326": 15851,
+  "392328": 15852
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الثثالثث": 1795898159,
-  "سوتشييتش": 1795898159,
   "ديوماندي": 1795902048,
   "سيلفا": 1795901328,
   "دومفريس": 1795898154,
@@ -753,7 +751,9 @@
   "النهايه": 1795903247,
   "القادمه امام": 1795903837,
   "مباراه": 1795903837,
-  "القادمه": 1795903837
+  "القادمه": 1795903837,
+  "قبل اسبوع": 1795904141,
+  "اسبوع": 1795904141
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -948,10 +948,10 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795903840.5378609
+  "Real Sociedad": 1795903840.5378609,
+  "José Mourinho": 1795904144.9308317
  },
  "parent_en": {
-  "392099": "Historic Brentford win at Old Trafford  • Brentford secured their first win at Old Trafford since 1937, ending an 89-year wait.",
   "392100": "Torino face Lazio in Serie A  • Torino take on Lazio at Stadio Olimpico Grande Torino in round 13 of Serie A.",
   "392101": "Angry Manchester United fans react at full-time  • Manchester United fans chanted at the final whistle: \"You're not fit to wear the shirt.\"",
   "392102": "Manchester United suffer historic losing streak • Manchester United have lost back-to-back league games by a margin of at least four goals f",
@@ -1150,15 +1150,10 @@
   "392323": "Carlos Espí effort goes wide  • Carlos Espí missed the target.",
   "392324": "Real Madrid 1-2 Deportivo Alavés  ⚽ Kylian Mbappé scored, assisted by Jude Bellingham. • Jude Bellingham was sent off. ⚽ Toni Martínez score",
   "392325": "Full-time whistle",
-  "392326": "Bellingham and Konaté miss out for Real Madrid  • Jude Bellingham and Konaté will miss Real Madrid's upcoming match against Real Sociedad."
+  "392326": "Bellingham and Konaté miss out for Real Madrid  • Jude Bellingham and Konaté will miss Real Madrid's upcoming match against Real Sociedad.",
+  "392328": "José Mourinho spoke a week ago"
  },
  "sent_recent": {
-  "392107": {
-   "msg_id": 15636,
-   "is_media": false,
-   "src_hash": "ef1143fbaa39",
-   "body_hash": "18beb84d92f3"
-  },
   "392108": {
    "msg_id": 15637,
    "is_media": false,
@@ -2352,6 +2347,12 @@
    "is_media": true,
    "src_hash": "d6096c4d7f96",
    "body_hash": "65b81fa27ffe"
+  },
+  "392328": {
+   "msg_id": 15852,
+   "is_media": true,
+   "src_hash": "672cbd5eb757",
+   "body_hash": "c2a2d843b42d"
   }
  },
  "daily_clubs": {
