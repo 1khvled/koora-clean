@@ -1,12 +1,6 @@
 {
- "offside": 392169,
+ "offside": 392172,
  "seen": [
-  "2749531a310a",
-  "e03b6738f42d",
-  "fcabd374bf46",
-  "c22ebfcf7e25",
-  "ac721404cdba",
-  "eeebfe1ee9d5",
   "b179161ce6f7",
   "d67fdbf6b78e",
   "ab0db0fa296b",
@@ -300,15 +294,18 @@
   "ca5f07e5bc9c",
   "a2ddcd248d0a",
   "a8be9d571a22",
-  "647e905d9bbb"
+  "647e905d9bbb",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "b48a7d8281f9",
+  "547c867f4121",
+  "s:2d46d6467d75",
+  "s:11b6815edebc"
  ],
- "seo_msg": 15677,
+ "seo_msg": 15699,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391950": 15478,
-  "391952": 15479,
-  "391953": 15480,
   "391954": 15481,
   "391956": 15482,
   "391958": 15483,
@@ -505,7 +502,10 @@
   "392165": 15692,
   "392166": 15693,
   "392167": 15694,
-  "392169": 15695
+  "392169": 15695,
+  "392170": 15696,
+  "392171": 15697,
+  "392172": 15698
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,55 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 17
+   "ok": 36,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 26
+   "fail": 27
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 22
+   "fail": 23
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 22
+   "fail": 23
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 8,
-   "fail": 16
+   "fail": 17
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 1,
-   "fail": 14
+   "fail": 15
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 14
+   "fail": 15
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 3,
-   "fail": 9
+   "fail": 10
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 10
+   "fail": 11
   }
  },
  "unknown_ar_names": {
-  "علي المرمي": 1795884647,
-  "تسديدات": 1795884647,
-  "المرمي": 1795884647,
-  "بثلاثه": 1795884647,
-  "يتلقي بطاقه": 1795884642,
-  "يعني ايقافه": 1795884642,
-  "لمباراه واحده": 1795884642,
-  "يوم الاربعاء": 1795884642,
   "ماغواير": 1795884642,
   "اول فريق": 1795885009,
   "يستقبل هدفين": 1795885009,
@@ -753,7 +745,15 @@
   "امام جاكسون": 1795893029,
   "السنغالي كان": 1795893029,
   "وحيدا امام": 1795893029,
-  "عرضيه": 1795893029
+  "عرضيه": 1795893029,
+  "بلانك": 1795893408,
+  "اوناي ايمري": 1795893386,
+  "تبديل جاكسون": 1795893386,
+  "بعد هذه": 1795893386,
+  "دخول برايان": 1795893386,
+  "اوناي": 1795893386,
+  "ايمري": 1795893386,
+  "الاعاده": 1795893341
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -911,12 +911,11 @@
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
   "Oliver Provstgaard": 1795892149.3832583,
-  "The Senegal": 1795893031.528564
+  "The Senegal": 1795893031.528564,
+  "Unai Emery": 1795893387.5610023,
+  "Bryan Madjo": 1795893387.5610023
  },
  "parent_en": {
-  "391943": "Al-Nassr 1-0 Al-Hazm  ⚽ Samuel Costa scored Al-Nassr's first goal.",
-  "391944": "Al-Nassr take the lead against Al-Hazm  • Samy Costa scored the opening goal for Al-Nassr in the 26th minute, making it 1-0.",
-  "391946": "Al-Hazm goal disallowed",
   "391948": "Disallowed goal replay  • Goal replay of the disallowed Al-Hazm goal.",
   "391949": "Al-Hazm 0-1 Al-Nassr at half-time  ⚽ Samuel Costa scored for Al-Nassr.",
   "391950": "Al-Hilal announce official lineup to face Al-Ettifaq",
@@ -1113,27 +1112,12 @@
   "392165": "Penalty incident for Al Ahly",
   "392166": "Al Ahli take the lead against Al Taawoun  • 72nd minute: Ivan Toney scores Al Ahli's second goal from a penalty, making it 2-1.",
   "392167": "Dangerous cross goes begging  • Manzambi delivers a dangerous cross that somehow flashes right past Jackson. • The Senegal forward was left ",
-  "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal."
+  "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal.",
+  "392170": "Replay",
+  "392171": "Unai Emery subs off Jackson after missed chance  • Unai Emery reacts to the missed chance by replacing Jackson with the incoming Bryan Madjo",
+  "392172": "Plank"
  },
  "sent_recent": {
-  "391950": {
-   "msg_id": 15478,
-   "is_media": true,
-   "src_hash": "06a9b106c018",
-   "body_hash": "274888adf601"
-  },
-  "391952": {
-   "msg_id": 15479,
-   "is_media": true,
-   "src_hash": "9967a7f589ed",
-   "body_hash": "a0504791e950"
-  },
-  "391953": {
-   "msg_id": 15480,
-   "is_media": false,
-   "src_hash": "06e618ba9c37",
-   "body_hash": "cde5358075a1"
-  },
   "391954": {
    "msg_id": 15481,
    "is_media": true,
@@ -2315,6 +2299,24 @@
    "is_media": true,
    "src_hash": "a8be9d571a22",
    "body_hash": "647e905d9bbb"
+  },
+  "392170": {
+   "msg_id": 15696,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "392171": {
+   "msg_id": 15697,
+   "is_media": false,
+   "src_hash": "b48a7d8281f9",
+   "body_hash": "547c867f4121"
+  },
+  "392172": {
+   "msg_id": 15698,
+   "is_media": true,
+   "src_hash": "s:2d46d6467d75",
+   "body_hash": "s:11b6815edebc"
   }
  },
  "daily_clubs": {
