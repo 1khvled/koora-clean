@@ -1,12 +1,6 @@
 {
- "offside": 392123,
+ "offside": 392126,
  "seen": [
-  "a787cc7d7360",
-  "a97df3738a61",
-  "f1b22bbc088d",
-  "61c8c90f2236",
-  "828161e6333d",
-  "c59a6a943d1f",
   "1140872daf28",
   "b9e204a58260",
   "6510e4b28fa5",
@@ -300,15 +294,18 @@
   "85ba448de1d1",
   "1c3289a5e317",
   "51ce9a5d8c98",
-  "2476b9858c77"
+  "2476b9858c77",
+  "050374b15b18",
+  "096a6b5317e3",
+  "b9990ca0712f",
+  "8496fdeb9969",
+  "459f2b782f27",
+  "8d51153490c2"
  ],
  "seo_msg": 15652,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391905": 15431,
-  "391906": 15432,
-  "391907": 15433,
   "391908": 15434,
   "391909": 15435,
   "391910": 15436,
@@ -505,7 +502,10 @@
   "392120": 15648,
   "392121": 15649,
   "392122": 15650,
-  "392123": 15651
+  "392123": 15651,
+  "392124": 15654,
+  "392125": 15655,
+  "392126": 15656
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 16
+   "ok": 37,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 20
+   "fail": 22
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 30
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 17
+   "fail": 18
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 17
+   "fail": 18
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 7,
-   "fail": 11
+   "ok": 8,
+   "fail": 12
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 1,
-   "fail": 9
+   "fail": 10
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 9
+   "fail": 10
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 2,
-   "fail": 5
+   "fail": 6
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 6
+   "fail": 7
   }
  },
  "unknown_ar_names": {
-  "مررات": 1795882865,
-  "ماذاا": 1795882865,
-  "تفعلوون": 1795882865,
-  "ماذذا اهددر": 1795882861,
-  "ماذذا": 1795882861,
   "اهددر": 1795882861,
   "ابسويتش تاون": 1795888268,
   "ابسويتش": 1795888268,
@@ -713,7 +708,7 @@
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
   "بدايه المباراه": 1795887648,
-  "الجوله الثالثه": 1795887334,
+  "الجوله الثالثه": 1795888669,
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
   "بدايه": 1795887648,
@@ -742,18 +737,23 @@
   "اييممرسسون": 1795888463,
   "جول \r\n\r\nالتعادل": 1795888458,
   "ابسسوييتش ضدد": 1795888458,
-  "التعادل": 1795888458,
+  "التعادل": 1795888591,
   "ابسسوييتش": 1795888458,
   "الفييلا": 1795888458,
   "مانزامبي": 1795888274,
-  "ايبسويتش تاون": 1795888274,
+  "ايبسويتش تاون": 1795888591,
   "يوهان مانزامبي": 1795888274,
-  "ايبسويتش": 1795888274,
+  "ايبسويتش": 1795888675,
   "يوهان": 1795888274,
   "اسيست مانزامبي": 1795888268,
-  "غوستاف ايزاكسين": 1795888264,
+  "غوستاف ايزاكسين": 1795888669,
   "غوستاف": 1795888264,
-  "ايزاكسين": 1795888264
+  "ايزاكسين": 1795888264,
+  "تاون كامل": 1795888675,
+  "اوليفر بروفستغارد": 1795888669,
+  "ماتيا زاكاني": 1795888669,
+  "نهايه": 1795888669,
+  "ايمرسون": 1795888591
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -854,8 +854,8 @@
   "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
-  "Aston Villa": 1795888459.508484,
-  "Ipswich Town": 1795888459.508484,
+  "Aston Villa": 1795888630.0474708,
+  "Ipswich Town": 1795888800.460407,
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
@@ -887,12 +887,12 @@
   "Mattia Zaccani": 1795888265.3092773,
   "Atlético Madrid's": 1795888129.740377,
   "Yohan Manzambi": 1795888305.833683,
-  "Gustav Isaksen": 1795888265.3092773
+  "Gustav Isaksen": 1795888671.327271,
+  "Italian Serie": 1795888671.327271,
+  "Oliver Provestgaard": 1795888671.327271,
+  "Mattia Zaccagni": 1795888671.327271
  },
  "parent_en": {
-  "391898": "Nottingham Forest extend lead against Chelsea  • Third Nottingham Forest goal against Chelsea brings the score to 3-1.",
-  "391899": "Morgan Gibbs-White",
-  "391900": "Xaver Schlager assist",
   "391901": "Third Nottingham Forest goal against Chelsea  • Morgan Gibbs-White scored the third goal for Nottingham Forest in the 72nd minute, assisted ",
   "391902": "Goal replay",
   "391903": "Yasser Al-Zabiri on target for Racing Santander  • Yasser Al-Zabiri scored for Racing Santander.",
@@ -1089,27 +1089,12 @@
   "392120": "Aston Villa take the lead against Ipswich Town  • 16th minute: First goal for Aston Villa against Ipswich Town [1-0]. ⚽ Alisson scored, assi",
   "392121": "Aston Villa goal footage",
   "392122": "Goal in Ipswich Town vs Aston Villa  ⚽ Ipswich Town scored against Aston Villa",
-  "392123": "Emmerson"
+  "392123": "Emmerson",
+  "392124": "Ipswich Town level against Aston Villa  ⚽ Emerson scored the equalizer in the 18th minute to make it 1-1.",
+  "392125": "🚨⚽️| End of the first half [Italian Serie A - Matchday 13]:  • [⚽️] Torino 0-2 Lazio [⚽️]  ⚽️⚽️ Oliver Provestgaard A️ Mattia Zaccagni. ⚽️⚽️",
+  "392126": "Ipswich Town goal footage"
  },
  "sent_recent": {
-  "391905": {
-   "msg_id": 15431,
-   "is_media": true,
-   "src_hash": "b3b46862259f",
-   "body_hash": "54c7eb14ada4"
-  },
-  "391906": {
-   "msg_id": 15432,
-   "is_media": false,
-   "src_hash": "88b63ba93345",
-   "body_hash": "07caf2c716f5"
-  },
-  "391907": {
-   "msg_id": 15433,
-   "is_media": false,
-   "src_hash": "cd1ec752c442",
-   "body_hash": "dd93f0008d5f"
-  },
   "391908": {
    "msg_id": 15434,
    "is_media": true,
@@ -2291,6 +2276,24 @@
    "is_media": false,
    "src_hash": "51ce9a5d8c98",
    "body_hash": "2476b9858c77"
+  },
+  "392124": {
+   "msg_id": 15654,
+   "is_media": true,
+   "src_hash": "050374b15b18",
+   "body_hash": "096a6b5317e3"
+  },
+  "392125": {
+   "msg_id": 15655,
+   "is_media": true,
+   "src_hash": "b9990ca0712f",
+   "body_hash": "8496fdeb9969"
+  },
+  "392126": {
+   "msg_id": 15656,
+   "is_media": true,
+   "src_hash": "459f2b782f27",
+   "body_hash": "8d51153490c2"
   }
  },
  "daily_clubs": {
