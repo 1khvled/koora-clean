@@ -1,14 +1,6 @@
 {
- "offside": 391968,
+ "offside": 391972,
  "seen": [
-  "5bf3a8f7ac16",
-  "163d9bcc0370",
-  "93c58eb80c15",
-  "c6665136f6b5",
-  "f419ded67fc0",
-  "f05b8726ffc3",
-  "d23f213e94f1",
-  "c61966923686",
   "e05c9fda1c48",
   "6ee7615891d8",
   "28dcc0a2ce39",
@@ -300,16 +292,20 @@
   "aab823f6bb09",
   "03bed64df144",
   "8ffe97ebe3f1",
-  "d63106f18adb"
+  "d63106f18adb",
+  "80f753b6e801",
+  "59d5ccff611a",
+  "d631a0e63c92",
+  "a594a5424e20",
+  "a005b3e95940",
+  "e9fc920fb6cd",
+  "a2f701570a97",
+  "a62c7b6a07c3"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391744": 15270,
-  "391745": 15271,
-  "391746": 15272,
-  "391747": 15273,
   "391748": 15274,
   "391750": 15275,
   "391751": 15276,
@@ -505,7 +501,11 @@
   "391965": 15492,
   "391966": 15493,
   "391967": 15494,
-  "391968": 15495
+  "391968": 15495,
+  "391969": 15496,
+  "391970": 15497,
+  "391971": 15498,
+  "391972": 15499
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 11
+   "ok": 42,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 3,
+   "ok": 4,
    "fail": 8
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 8,
-   "fail": 11
+   "fail": 12
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "المباراه": 1795876573,
-  "الجوله الثانيه": 1795816592,
-  "عامر الخوذيري": 1795809948,
-  "بدايه": 1795876573,
-  "الممتاز": 1795816836,
-  "جول \r\n\r\nالاوول": 1795810221,
-  "الاوول": 1795810221,
-  "ايجور خيسوس": 1795810244,
-  "ايجور": 1795810244,
-  "خيسوس": 1795810251,
-  "اسيسست دانييل": 1795810247,
   "اسيسست": 1795816248,
   "دانييل": 1795810251,
   "مونوز": 1795810247,
@@ -711,14 +700,14 @@
   "تشكيله الفريقين": 1795873844,
   "الفريقين": 1795873844,
   "الرسميه": 1795873844,
-  "عبد الله": 1795868433,
+  "عبد الله": 1795878350,
   "الجوله الثالثه": 1795875936,
   "الثالثه": 1795875341,
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
-  "الهلال": 1795877764,
-  "الاتفاق": 1795877764,
+  "الهلال": 1795878356,
+  "الاتفاق": 1795878356,
   "هامبورغ": 1795872941,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -735,7 +724,7 @@
   "اولد ترافورد": 1795873850,
   "الرسم": 1795873850,
   "التكتيكي": 1795873850,
-  "كوفنتري سيتي": 1795873844,
+  "كوفنتري سيتي": 1795878350,
   "كوفنتري": 1795873844,
   "اسماعيل محمود": 1795874736,
   "يراقبان احمد": 1795874736,
@@ -753,7 +742,18 @@
   "للهلال": 1795876538,
   "محمد محزري": 1795877764,
   "محزري": 1795877764,
-  "اعاده": 1795878080
+  "اعاده": 1795878080,
+  "خطيره زيركزي": 1795878382,
+  "خطيره": 1795878382,
+  "زيركزي": 1795878382,
+  "الفارو ميدران": 1795878356,
+  "الفارو": 1795878356,
+  "التعادل": 1795878356,
+  "ميدران": 1795878356,
+  "بدايه المباراتين": 1795878350,
+  "منتصر الازهري": 1795878350,
+  "التععاددل الاتفاق": 1795878344,
+  "التععاددل": 1795878344
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -804,17 +804,17 @@
   "Al-Hazm": 1795871158.8101308,
   "Samuel Costa": 1795871158.8101308,
   "Samy Costa": 1795870034.740319,
-  "Al-Hilal": 1795877794.7250307,
-  "Al-Ettifaq": 1795877794.7250307,
+  "Al-Hilal": 1795878378.529435,
+  "Al-Ettifaq": 1795878378.529435,
   "Bayern Munich": 1795876576.3414004,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795873851.5729134,
+  "Manchester United": 1795878352.417259,
   "Mauricio Pochettino": 1795873851.5729134,
-  "Leeds United": 1795873846.365045,
-  "Coventry City": 1795873846.365045,
+  "Leeds United": 1795878352.417259,
+  "Coventry City": 1795878352.417259,
   "Ahmed Safwat": 1795874739.028699,
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
@@ -824,7 +824,10 @@
   "Essam Abdo": 1795876576.3414004,
   "Disallowed Al-Hilal": 1795876567.6568952,
   "Ollie Watkins": 1795878159.6822674,
-  "Mohamed Mahzri": 1795877794.7250307
+  "Mohamed Mahzri": 1795877794.7250307,
+  "Old Trafford": 1795878352.417259,
+  "Abdullah Al-Ghamdi": 1795878352.417259,
+  "Elland Road": 1795878352.417259
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -912,7 +915,11 @@
   "391965": "Match start: Hamburg vs Bayern Munich  • Hamburg vs Bayern Munich kick off in the Bundesliga Round 11. • The match is being broadcast on Sha",
   "391966": "Al-Hilal trail Al-Ettifaq • Ollie Watkins scored the first goal for Al-Hilal against Al-Ettifaq [0-1].",
   "391967": "Ollie Watkins opens scoring for Al-Hilal  ⚽ Ollie Watkins scored in the 30th minute, assisted by Mohamed Mahzri, to give Al-Hilal a 1‑0 lead",
-  "391968": "Goal replay for Ollie Watkins"
+  "391968": "Goal replay for Ollie Watkins",
+  "391969": "Al-Ettifaq and Al-Hilal draw  • Álvaro Medrán scored for Al-Ettifaq in the 1-1 draw against Al-Hilal.",
+  "391970": "Matchday 12 action gets underway in the Premier League  • Manchester United face Brentford at Old Trafford, live on beIN SPORTS 1 with comme",
+  "391971": "Al-Ettifaq equalize against Al-Hilal  • ⚽️ Álvaro Medrán scored the equalizer for Al-Ettifaq against Al-Hilal in the 40th minute to make it ",
+  "391972": "Dangerous chance for Zirkzee"
  },
  "sent_recent": {
   "391868": {
@@ -1448,6 +1455,30 @@
    "is_media": true,
    "src_hash": "8ffe97ebe3f1",
    "body_hash": "d63106f18adb"
+  },
+  "391969": {
+   "msg_id": 15496,
+   "is_media": false,
+   "src_hash": "80f753b6e801",
+   "body_hash": "59d5ccff611a"
+  },
+  "391970": {
+   "msg_id": 15497,
+   "is_media": true,
+   "src_hash": "d631a0e63c92",
+   "body_hash": "a594a5424e20"
+  },
+  "391971": {
+   "msg_id": 15498,
+   "is_media": true,
+   "src_hash": "a005b3e95940",
+   "body_hash": "e9fc920fb6cd"
+  },
+  "391972": {
+   "msg_id": 15499,
+   "is_media": true,
+   "src_hash": "a2f701570a97",
+   "body_hash": "a62c7b6a07c3"
   }
  },
  "daily_clubs": {
