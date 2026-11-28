@@ -1,8 +1,6 @@
 {
- "offside": 392325,
+ "offside": 392326,
  "seen": [
-  "370c066f1ebd",
-  "7122512a6b07",
   "5618f84cebf0",
   "c903d5590715",
   "ba389f0e1c4f",
@@ -300,13 +298,14 @@
   "22f14f714a12",
   "4e9539c6af2d",
   "s:4d4677688eee",
-  "fb2831cd21c0"
+  "fb2831cd21c0",
+  "d6096c4d7f96",
+  "65b81fa27ffe"
  ],
  "seo_msg": 15832,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392106": 15635,
   "392107": 15636,
   "392108": 15637,
   "392109": 15638,
@@ -505,7 +504,8 @@
   "392322": 15847,
   "392323": 15848,
   "392324": 15849,
-  "392325": 15850
+  "392325": 15850,
+  "392326": 15851
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ماريانو": 1795902038,
-  "يعتذر": 1795897832,
-  "يسجله": 1795897832,
   "الثثالثث": 1795898159,
   "سوتشييتش": 1795898159,
   "ديوماندي": 1795902048,
@@ -753,7 +750,10 @@
   "الجززاء": 1795902930,
   "وانذار": 1795902930,
   "التمثيل": 1795902930,
-  "النهايه": 1795903247
+  "النهايه": 1795903247,
+  "القادمه امام": 1795903837,
+  "مباراه": 1795903837,
+  "القادمه": 1795903837
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795903002.5285814,
+  "Real Madrid": 1795903840.5378609,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -942,14 +942,15 @@
   "Almost Silva": 1795901353.4139962,
   "Full Alavés": 1795901324.4986484,
   "Ankhel Perez": 1795901192.7077699,
-  "Jude Bellingham": 1795903002.5285814,
+  "Jude Bellingham": 1795903840.5378609,
   "Carlos Espí's": 1795901446.567585,
   "Mika Gauts": 1795902045.3887818,
   "Petar Sučić": 1795902332.3641334,
-  "Madrid Penalty": 1795902649.8878913
+  "Madrid Penalty": 1795902649.8878913,
+  "Real Madrid's": 1795903840.5378609,
+  "Real Sociedad": 1795903840.5378609
  },
  "parent_en": {
-  "392098": "Unwanted streak for Manchester United  • Manchester United failed to win 10 consecutive Premier League matches for the first time in their h",
   "392099": "Historic Brentford win at Old Trafford  • Brentford secured their first win at Old Trafford since 1937, ending an 89-year wait.",
   "392100": "Torino face Lazio in Serie A  • Torino take on Lazio at Stadio Olimpico Grande Torino in round 13 of Serie A.",
   "392101": "Angry Manchester United fans react at full-time  • Manchester United fans chanted at the final whistle: \"You're not fit to wear the shirt.\"",
@@ -1148,15 +1149,10 @@
   "392322": "Carlos Espí close with backheel",
   "392323": "Carlos Espí effort goes wide  • Carlos Espí missed the target.",
   "392324": "Real Madrid 1-2 Deportivo Alavés  ⚽ Kylian Mbappé scored, assisted by Jude Bellingham. • Jude Bellingham was sent off. ⚽ Toni Martínez score",
-  "392325": "Full-time whistle"
+  "392325": "Full-time whistle",
+  "392326": "Bellingham and Konaté miss out for Real Madrid  • Jude Bellingham and Konaté will miss Real Madrid's upcoming match against Real Sociedad."
  },
  "sent_recent": {
-  "392106": {
-   "msg_id": 15635,
-   "is_media": false,
-   "src_hash": "60cc95834196",
-   "body_hash": "6afee5728cab"
-  },
   "392107": {
    "msg_id": 15636,
    "is_media": false,
@@ -2350,6 +2346,12 @@
    "is_media": true,
    "src_hash": "s:4d4677688eee",
    "body_hash": "fb2831cd21c0"
+  },
+  "392326": {
+   "msg_id": 15851,
+   "is_media": true,
+   "src_hash": "d6096c4d7f96",
+   "body_hash": "65b81fa27ffe"
   }
  },
  "daily_clubs": {
