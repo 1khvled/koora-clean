@@ -1,18 +1,6 @@
 {
- "offside": 392253,
+ "offside": 392259,
  "seen": [
-  "65a35602c417",
-  "cf17fa7f16ae",
-  "9d961a673eac",
-  "4956c7670df2",
-  "f071998a7c72",
-  "3e77038cb6a1",
-  "34351843c786",
-  "a75a4b9e98cd",
-  "6b0feba02235",
-  "c7c5e666e967",
-  "8b9369030cb7",
-  "d6a08423c0c0",
   "db983e31884d",
   "a65fff365a4c",
   "35f78b6b22b4",
@@ -300,18 +288,24 @@
   "e5344e4d93ec",
   "c09488bced5c",
   "9188bf91bc52",
-  "0422b3f3e32a"
+  "0422b3f3e32a",
+  "b0a723aeccd2",
+  "7f062975e996",
+  "2de76a1654ab",
+  "afc870bd7e98",
+  "11a895117978",
+  "0de85ced4209",
+  "bf0c66c8a251",
+  "c21ec70e356e",
+  "c80d8a9352c9",
+  "29ca64191c90",
+  "8fae32097fca",
+  "bbb683e2ff5c"
  ],
  "seo_msg": 15776,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392032": 15558,
-  "392033": 15559,
-  "392034": 15560,
-  "392035": 15561,
-  "392036": 15564,
-  "392037": 15565,
   "392039": 15566,
   "392040": 15567,
   "392041": 15568,
@@ -505,7 +499,13 @@
   "392250": 15772,
   "392251": 15773,
   "392252": 15774,
-  "392253": 15775
+  "392253": 15775,
+  "392254": 15778,
+  "392255": 15779,
+  "392256": 15780,
+  "392257": 15781,
+  "392258": 15782,
+  "392259": 15783
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 18
+   "ok": 39,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
-   "fail": 34
+   "ok": 16,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 27,
-   "fail": 30
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 29
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 29
+   "fail": 30
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 11,
-   "fail": 21
+   "fail": 22
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 3,
-   "fail": 17
+   "fail": 18
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 2,
+   "ok": 3,
    "fail": 18
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فييلا": 1795888866,
-  "ابسوييتش": 1795888866,
-  "اليكس باينا": 1795890346,
-  "اليكس": 1795889770,
-  "باينا": 1795889770,
-  "خوليان الفارييز": 1795889764,
-  "الثالث": 1795893932,
-  "خوليان": 1795889764,
-  "الفارييز": 1795889764,
-  "الاهلي": 1795893938,
-  "نذير بايرامي": 1795889742,
-  "التعاون": 1795893938,
   "بايرامي": 1795889742,
   "نيديم باجرامي": 1795890337,
   "نيديم": 1795889738,
@@ -698,7 +686,7 @@
   "ييسدد": 1795897947,
   "والابعادد": 1795897947,
   "الددفاعع": 1795897947,
-  "الدقيقه": 1795898143,
+  "الدقيقه": 1795900867,
   "السانتياغو": 1795897943,
   "الثثانيي": 1795897940,
   "ماريانو دياز": 1795897832,
@@ -731,7 +719,7 @@
   "بيتار": 1795899315,
   "يهددر التعادل": 1795898774,
   "يهددر": 1795898774,
-  "التعادل": 1795898774,
+  "التعادل": 1795900824,
   "انذار": 1795899068,
   "الجوله الرابعه": 1795899061,
   "الرابعه": 1795899061,
@@ -741,9 +729,9 @@
   "براهيم": 1795899931,
   "ديوماندي كذلك": 1795899928,
   "يشارك": 1795899928,
-  "يستعد للدخول": 1795899923,
-  "يستعد": 1795899923,
-  "للدخول": 1795899923,
+  "يستعد للدخول": 1795900867,
+  "يستعد": 1795900867,
+  "للدخول": 1795900867,
   "تسلل ينقذ": 1795900233,
   "لكن يلغي": 1795900227,
   "مرور فرددي": 1795900653,
@@ -753,7 +741,19 @@
   "كيليان": 1795900653,
   "ويسددها": 1795900653,
   "اعاده": 1795900591,
-  "ميكا غوتس": 1795900548
+  "ميكا غوتس": 1795900548,
+  "تبديل": 1795900886,
+  "سيدخل": 1795900863,
+  "انقاذ": 1795900837,
+  "ايبانيز\r\n\r\nتدخل": 1795900833,
+  "ينقذ المووقف": 1795900833,
+  "ايبانيز": 1795900833,
+  "المووقف": 1795900833,
+  "فرصصه التعادل": 1795900824,
+  "امسك بها": 1795900824,
+  "لكن افلت": 1795900824,
+  "يتدخل عليه": 1795900824,
+  "فرصصه": 1795900824
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795899932.2828963,
+  "Real Madrid": 1795900887.3114603,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -937,15 +937,10 @@
   "Bernardo Silva": 1795899925.0830355,
   "Kylian Mbappé": 1795900653.838311,
   "Ousmane Dembélé": 1795900587.9762802,
-  "Mika Guet": 1795900587.9762802
+  "Mika Guet": 1795900587.9762802,
+  "Carlos Espí": 1795900887.3114603
  },
  "parent_en": {
-  "392023": "Leny Yoro booked  • Leny Yoro was shown a yellow card.",
-  "392024": "Relentless early Manchester United pressure  • Manchester United are dominating the start of the half and a goal is coming soon.",
-  "392025": "Joshua Zirkzee misses a chance",
-  "392026": "Blown high over the bar",
-  "392027": "Wilson injury concern  • Wilson has been down for two minutes and could be forced off.",
-  "392028": "Al Ahli starting lineup  • Al Ahli announced their starting lineup to face Al Taawoun.",
   "392029": "Brace scorer forced off injured  • Kevin Schade came on as a substitute.",
   "392030": "Manchester missed the first",
   "392031": "Dorgu misses a chance",
@@ -1139,45 +1134,15 @@
   "392250": "Goal replay for Paris Saint-Germain",
   "392251": "Mbappé misses a chance",
   "392252": "Kylian Mbappé solo run and shot",
-  "392253": "Mbappé chance"
+  "392253": "Mbappé chance",
+  "392254": "Real Madrid miss golden equalizer chance  • Cucurella whipped in a cross that the Alavés keeper gathered before spilling it, only for Bellin",
+  "392255": "Alavés denied a second goal  • Ibáñez missed a chance to score the second goal for Alavés. • Cucurella made a crucial intervention to save t",
+  "392256": "Cucurella makes crucial clearance  • Cucurella made a vital goal-line clearance.",
+  "392257": "Carlos Espí is coming on",
+  "392258": "Carlos Espí prepares to enter  • Carlos Espí is set to come on in the 60th minute.",
+  "392259": "Real Madrid substitution: Carlos Espí on, Arda off  • Carlos Espí replaces Arda."
  },
  "sent_recent": {
-  "392032": {
-   "msg_id": 15558,
-   "is_media": false,
-   "src_hash": "f9194bcc4248",
-   "body_hash": "76cfa408f877"
-  },
-  "392033": {
-   "msg_id": 15559,
-   "is_media": true,
-   "src_hash": "abd290a71f00",
-   "body_hash": "74189d7154a1"
-  },
-  "392034": {
-   "msg_id": 15560,
-   "is_media": false,
-   "src_hash": "f1a96ce3e1f1",
-   "body_hash": "398660ae50ea"
-  },
-  "392035": {
-   "msg_id": 15561,
-   "is_media": true,
-   "src_hash": "a983104631cd",
-   "body_hash": "7efcbdd227d4"
-  },
-  "392036": {
-   "msg_id": 15564,
-   "is_media": false,
-   "src_hash": "bf7b76732d9c",
-   "body_hash": "69bb4ec704fa"
-  },
-  "392037": {
-   "msg_id": 15565,
-   "is_media": true,
-   "src_hash": "69c8393b5582",
-   "body_hash": "52a6ddff633b"
-  },
   "392039": {
    "msg_id": 15566,
    "is_media": true,
@@ -2341,6 +2306,42 @@
    "is_media": true,
    "src_hash": "9188bf91bc52",
    "body_hash": "0422b3f3e32a"
+  },
+  "392254": {
+   "msg_id": 15778,
+   "is_media": false,
+   "src_hash": "b0a723aeccd2",
+   "body_hash": "7f062975e996"
+  },
+  "392255": {
+   "msg_id": 15779,
+   "is_media": false,
+   "src_hash": "2de76a1654ab",
+   "body_hash": "afc870bd7e98"
+  },
+  "392256": {
+   "msg_id": 15780,
+   "is_media": true,
+   "src_hash": "11a895117978",
+   "body_hash": "0de85ced4209"
+  },
+  "392257": {
+   "msg_id": 15781,
+   "is_media": false,
+   "src_hash": "bf0c66c8a251",
+   "body_hash": "c21ec70e356e"
+  },
+  "392258": {
+   "msg_id": 15782,
+   "is_media": false,
+   "src_hash": "c80d8a9352c9",
+   "body_hash": "29ca64191c90"
+  },
+  "392259": {
+   "msg_id": 15783,
+   "is_media": false,
+   "src_hash": "8fae32097fca",
+   "body_hash": "bbb683e2ff5c"
   }
  },
  "daily_clubs": {
