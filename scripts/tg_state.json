@@ -1,17 +1,6 @@
 {
- "offside": 392011,
+ "offside": 392016,
  "seen": [
-  "b50741824129",
-  "41a46f109105",
-  "1453f2ae3589",
-  "60b608274a2a",
-  "034831119a57",
-  "8ebe99b62451",
-  "53b1c5f8cdf2",
-  "7bd669dc1b71",
-  "6235388de842",
-  "996d9e5aaa9c",
-  "96843f45eb72",
   "4f6e8886121b",
   "ac23edbd8ccf",
   "debd854093f6",
@@ -300,17 +289,23 @@
   "7d1f0f3e6110",
   "ef99d4aecb54",
   "c6dab4fbb3d7",
-  "3b3826bf860b"
+  "3b3826bf860b",
+  "d7a2028d00a6",
+  "dafb1b1c09b3",
+  "aae60a124bee",
+  "a35893d1e2c7",
+  "5f5f70e287a3",
+  "97aaa3f8395f",
+  "212c81ba7328",
+  "c94fdf06bcdc",
+  "a3c2543ab21b",
+  "ba7426a48973",
+  "8f1776c0dcc5"
  ],
- "seo_msg": 15516,
+ "seo_msg": 15541,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391787": 15312,
-  "391788": 15313,
-  "391789": 15314,
-  "391791": 15315,
-  "391792": 15316,
   "391793": 15317,
   "391794": 15318,
   "391795": 15319,
@@ -505,7 +500,12 @@
   "392008": 15532,
   "392009": 15533,
   "392010": 15534,
-  "392011": 15535
+  "392011": 15535,
+  "392012": 15536,
+  "392013": 15537,
+  "392014": 15538,
+  "392015": 15539,
+  "392016": 15540
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,51 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 43,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 5,
-   "fail": 11
+   "ok": 6,
+   "fail": 12
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 16
+   "fail": 18
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 10
+   "fail": 11
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 10
+   "fail": 11
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 3,
-   "fail": 7
+   "fail": 8
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 0,
-   "fail": 7
+   "fail": 8
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 6
+   "fail": 7
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 2,
-   "fail": 3
+   "fail": 4
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 4
+   "fail": 5
   }
  },
  "unknown_ar_names": {
-  "مباريات خلال": 1795817444,
-  "جميع المسابقات": 1795817444,
-  "وهو نفس": 1795817444,
-  "عدد الهزايم": 1795817444,
   "التي تلقاها": 1795817444,
   "فريقه السابق": 1795817444,
   "ديلي ميل": 1795818045,
@@ -658,8 +654,8 @@
   "اولد ترافورد": 1795873850,
   "الرسم": 1795873850,
   "التكتيكي": 1795873850,
-  "كوفنتري سيتي": 1795880753,
-  "كوفنتري": 1795880753,
+  "كوفنتري سيتي": 1795881108,
+  "كوفنتري": 1795881066,
   "اسماعيل محمود": 1795874736,
   "يراقبان احمد": 1795874736,
   "صفوت لاعب": 1795874736,
@@ -695,7 +691,7 @@
   "كيليهير": 1795878766,
   "ضاعه ماغواير": 1795878732,
   "ماغواير": 1795878732,
-  "نهايه": 1795879259,
+  "نهايه": 1795881123,
   "ماغوااييرر بالعارضه": 1795878701,
   "ماغوااييرر": 1795878701,
   "بالعارضه": 1795878701,
@@ -711,7 +707,7 @@
   "دالوت": 1795878942,
   "راسيه": 1795878942,
   "بعييده": 1795878942,
-  "كالوم ويلسون": 1795880160,
+  "كالوم ويلسون": 1795881123,
   "كالوم": 1795880160,
   "ويلسون": 1795880160,
   "دورغوو": 1795879266,
@@ -728,7 +724,7 @@
   "جززاءء للهلال": 1795879830,
   "جززاءء": 1795879830,
   "اسيست اخر": 1795880155,
-  "دانغو واتارا": 1795880155,
+  "دانغو واتارا": 1795881123,
   "دانغو": 1795880155,
   "كالوم ويلسسون": 1795880154,
   "ويلسسون": 1795880154,
@@ -744,8 +740,8 @@
   "دورغو يضيع": 1795880778,
   "دورغو": 1795880778,
   "بغررابه": 1795880778,
-  "شون لونغستاف": 1795880753,
-  "لونغستاف": 1795880753,
+  "شون لونغستاف": 1795881108,
+  "لونغستاف": 1795881066,
   "بعد تجديد": 1795880736,
   "ظهوره": 1795880736,
   "تجديد": 1795880736,
@@ -753,7 +749,11 @@
   "كالفيرت": 1795880732,
   "الثثانيي الهلال": 1795880723,
   "سيرجي سافيتش": 1795880723,
-  "الثثانيي": 1795880723
+  "الثثانيي": 1795880723,
+  "الجوله الثانيه": 1795881123,
+  "ايثان امبادو": 1795881108,
+  "دومينيك كالفيرت": 1795881108,
+  "ايثان": 1795881066
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,10 +811,10 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795880428.6133025,
+  "Manchester United": 1795881127.4228575,
   "Mauricio Pochettino": 1795873851.5729134,
-  "Leeds United": 1795880775.7229118,
-  "Coventry City": 1795880775.7229118,
+  "Leeds United": 1795881110.261563,
+  "Coventry City": 1795881103.916546,
   "Ahmed Safwat": 1795874739.028699,
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
@@ -831,14 +831,15 @@
   "Alvaro Medran": 1795878728.1894045,
   "Senne Lammens": 1795879252.6051135,
   "Brilliant Manchester United": 1795878948.2398498,
-  "Callum Wilson": 1795880189.9756234,
+  "Callum Wilson": 1795881127.4228575,
   "Dangerous Manchester United": 1795879293.80822,
   "Joshua Kimmich": 1795879261.9939218,
   "Full Brentford": 1795879728.4015596,
-  "Dango Ouattara": 1795880189.9756234,
-  "Dominic Calvert-Lewin": 1795880775.7229118,
-  "Sean Longstaff": 1795880775.7229118,
-  "Sergej Milinković-Savić": 1795880805.6450837
+  "Dango Ouattara": 1795881127.4228575,
+  "Dominic Calvert-Lewin": 1795881110.261563,
+  "Sean Longstaff": 1795881110.261563,
+  "Sergej Milinković-Savić": 1795880805.6450837,
+  "Ethan Ampadu": 1795881110.261563
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -963,7 +964,12 @@
   "392008": "Leeds United take the lead against Coventry City  • Dominic Calvert-Lewin scored the first goal for Leeds United, assisted by Sean Longstaff",
   "392009": "Dorgu misses a bizarre chance  • Dorgu missed a glorious chance in bizarre fashion.",
   "392010": "Sergej Milinković-Savić strikes to put Al Hilal ahead  • ⚽️ Sergej Milinković-Savić scored the second goal for Al Hilal against Al Ettifaq i",
-  "392011": "Goal replay for Savić"
+  "392011": "Goal replay for Savić",
+  "392012": "Leeds United double their lead against Coventry City  • Coventry City conceded a second goal against Leeds United",
+  "392013": "Sean Longstaff",
+  "392014": "Leeds United double their lead against Coventry City  • 45th minute: Sean Longstaff scored the second goal for Leeds United against Coventry",
+  "392015": "Leeds United lead 2-0 at the break  • Dominic Calvert-Lewin scored the opening goal for Leeds United, assisted by Sean Longstaff. • Sean Lon",
+  "392016": "Brentford lead Manchester United at the break  • Callum Wilson scored the first goal for Brentford, assisted by Dango Ouattara [0-1]. • Call"
  },
  "sent_recent": {
   "391868": {
@@ -1727,6 +1733,36 @@
    "is_media": true,
    "src_hash": "c6dab4fbb3d7",
    "body_hash": "3b3826bf860b"
+  },
+  "392012": {
+   "msg_id": 15536,
+   "is_media": false,
+   "src_hash": "dafb1b1c09b3",
+   "body_hash": "aae60a124bee"
+  },
+  "392013": {
+   "msg_id": 15537,
+   "is_media": false,
+   "src_hash": "a35893d1e2c7",
+   "body_hash": "5f5f70e287a3"
+  },
+  "392014": {
+   "msg_id": 15538,
+   "is_media": true,
+   "src_hash": "97aaa3f8395f",
+   "body_hash": "212c81ba7328"
+  },
+  "392015": {
+   "msg_id": 15539,
+   "is_media": true,
+   "src_hash": "c94fdf06bcdc",
+   "body_hash": "a3c2543ab21b"
+  },
+  "392016": {
+   "msg_id": 15540,
+   "is_media": true,
+   "src_hash": "ba7426a48973",
+   "body_hash": "8f1776c0dcc5"
   }
  },
  "daily_clubs": {
