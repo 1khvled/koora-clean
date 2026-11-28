@@ -1,22 +1,6 @@
 {
- "offside": 392003,
+ "offside": 392011,
  "seen": [
-  "679873e26d31",
-  "389a96afe369",
-  "24a04934f307",
-  "87ed6ed8bbae",
-  "4cdaf30d1a94",
-  "183ccb4406c3",
-  "cc878df49adf",
-  "0bb700f4bc4b",
-  "82313ae788e1",
-  "d7a2028d00a6",
-  "31cd6d10569e",
-  "3d677bde8b39",
-  "028ae4839cdb",
-  "f60151388fdc",
-  "26f32dbb128d",
-  "1300e9f3d580",
   "b50741824129",
   "41a46f109105",
   "1453f2ae3589",
@@ -300,20 +284,28 @@
   "0ee91c06e23d",
   "c6e89152f8c4",
   "7ba29a49c71b",
-  "00f0e2c6f93b"
+  "00f0e2c6f93b",
+  "fa14262462ef",
+  "eec046df9e14",
+  "2749531a310a",
+  "e03b6738f42d",
+  "fcabd374bf46",
+  "c22ebfcf7e25",
+  "ac721404cdba",
+  "eeebfe1ee9d5",
+  "b179161ce6f7",
+  "d67fdbf6b78e",
+  "ab0db0fa296b",
+  "afbeba6a9941",
+  "7d1f0f3e6110",
+  "ef99d4aecb54",
+  "c6dab4fbb3d7",
+  "3b3826bf860b"
  ],
  "seo_msg": 15516,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391779": 15302,
-  "391780": 15303,
-  "391781": 15304,
-  "391782": 15305,
-  "391783": 15306,
-  "391784": 15307,
-  "391785": 15310,
-  "391786": 15311,
   "391787": 15312,
   "391788": 15313,
   "391789": 15314,
@@ -505,7 +497,15 @@
   "391999": 15524,
   "392000": 15525,
   "392002": 15526,
-  "392003": 15527
+  "392003": 15527,
+  "392004": 15528,
+  "392005": 15529,
+  "392006": 15530,
+  "392007": 15531,
+  "392008": 15532,
+  "392009": 15533,
+  "392010": 15534,
+  "392011": 15535
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 10
+   "ok": 48,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 4,
+   "ok": 5,
    "fail": 11
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 15
+   "fail": 16
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خاضها": 1795817151,
-  "منذ بدايه": 1795817143,
-  "شهر مارس": 1795817143,
-  "ليكون الاكثر": 1795817143,
-  "خساره بين": 1795817143,
-  "جميع فرق": 1795817143,
-  "المسابقه خلال": 1795817143,
-  "انتصارات وتعادلا": 1795817457,
-  "وهزيمه واحده": 1795817457,
-  "غيابه سوي": 1795817457,
-  "انتصار واحد": 1795817457,
-  "انتصارات": 1795817457,
-  "وتعادلا": 1795817457,
-  "تحمله الكلمه": 1795817451,
-  "ليالي": 1795817451,
-  "غراوند": 1795817451,
-  "تحمله": 1795817451,
   "مباريات خلال": 1795817444,
   "جميع المسابقات": 1795817444,
   "وهو نفس": 1795817444,
@@ -657,8 +640,8 @@
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
-  "الهلال": 1795878356,
-  "الاتفاق": 1795879830,
+  "الهلال": 1795880782,
+  "الاتفاق": 1795880782,
   "هامبورغ": 1795879259,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -675,8 +658,8 @@
   "اولد ترافورد": 1795873850,
   "الرسم": 1795873850,
   "التكتيكي": 1795873850,
-  "كوفنتري سيتي": 1795878350,
-  "كوفنتري": 1795873844,
+  "كوفنتري سيتي": 1795880753,
+  "كوفنتري": 1795880753,
   "اسماعيل محمود": 1795874736,
   "يراقبان احمد": 1795874736,
   "صفوت لاعب": 1795874736,
@@ -693,7 +676,7 @@
   "للهلال": 1795879830,
   "محمد محزري": 1795878727,
   "محزري": 1795877764,
-  "اعاده": 1795878643,
+  "اعاده": 1795880809,
   "خطيره زيركزي": 1795878382,
   "خطيره": 1795879270,
   "زيركزي": 1795878382,
@@ -753,7 +736,24 @@
   "تسديده": 1795880431,
   "برونوو": 1795880431,
   "بالجدار": 1795880431,
-  "مكان قريب": 1795880426
+  "مكان قريب": 1795880426,
+  "سافيتش": 1795880809,
+  "سيرجي": 1795880782,
+  "سيرجي ميلينكوفيتش": 1795880782,
+  "ميلينكوفيتش": 1795880782,
+  "دورغو يضيع": 1795880778,
+  "دورغو": 1795880778,
+  "بغررابه": 1795880778,
+  "شون لونغستاف": 1795880753,
+  "لونغستاف": 1795880753,
+  "بعد تجديد": 1795880736,
+  "ظهوره": 1795880736,
+  "تجديد": 1795880736,
+  "كالفيرت لوين": 1795880732,
+  "كالفيرت": 1795880732,
+  "الثثانيي الهلال": 1795880723,
+  "سيرجي سافيتش": 1795880723,
+  "الثثانيي": 1795880723
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -813,8 +813,8 @@
   "Matheus Cunha": 1795873856.5211258,
   "Manchester United": 1795880428.6133025,
   "Mauricio Pochettino": 1795873851.5729134,
-  "Leeds United": 1795878352.417259,
-  "Coventry City": 1795878352.417259,
+  "Leeds United": 1795880775.7229118,
+  "Coventry City": 1795880775.7229118,
   "Ahmed Safwat": 1795874739.028699,
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
@@ -835,7 +835,10 @@
   "Dangerous Manchester United": 1795879293.80822,
   "Joshua Kimmich": 1795879261.9939218,
   "Full Brentford": 1795879728.4015596,
-  "Dango Ouattara": 1795880189.9756234
+  "Dango Ouattara": 1795880189.9756234,
+  "Dominic Calvert-Lewin": 1795880775.7229118,
+  "Sean Longstaff": 1795880775.7229118,
+  "Sergej Milinković-Savić": 1795880805.6450837
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -952,7 +955,15 @@
   "391999": "Another assist from Dango Ouattara",
   "392000": "Brentford double lead against Manchester United  • Callum Wilson scored the second goal for Brentford against Manchester United in the 32nd ",
   "392002": "Free-kick opportunity for Manchester United  • Dangerous free-kick won from a promising position for Manchester United.",
-  "392003": "Bruno free-kick blocked  • Bruno's shot hit the wall."
+  "392003": "Bruno free-kick blocked  • Bruno's shot hit the wall.",
+  "392004": "Al Hilal trail 2-1 against Al Ettifaq  • Sergej Milinković-Savić scored the second goal for Al Hilal, making it 1-2.",
+  "392005": "Leeds goal against Coventry City  • Leeds scored their first goal against Coventry City.",
+  "392006": "Dominic Calvert-Lewin",
+  "392007": "Scoring on his debut after contract renewal  • Scores on his first appearance following a contract extension.",
+  "392008": "Leeds United take the lead against Coventry City  • Dominic Calvert-Lewin scored the first goal for Leeds United, assisted by Sean Longstaff",
+  "392009": "Dorgu misses a bizarre chance  • Dorgu missed a glorious chance in bizarre fashion.",
+  "392010": "Sergej Milinković-Savić strikes to put Al Hilal ahead  • ⚽️ Sergej Milinković-Savić scored the second goal for Al Hilal against Al Ettifaq i",
+  "392011": "Goal replay for Savić"
  },
  "sent_recent": {
   "391868": {
@@ -1668,6 +1679,54 @@
    "is_media": false,
    "src_hash": "7ba29a49c71b",
    "body_hash": "00f0e2c6f93b"
+  },
+  "392004": {
+   "msg_id": 15528,
+   "is_media": false,
+   "src_hash": "fa14262462ef",
+   "body_hash": "eec046df9e14"
+  },
+  "392005": {
+   "msg_id": 15529,
+   "is_media": false,
+   "src_hash": "2749531a310a",
+   "body_hash": "e03b6738f42d"
+  },
+  "392006": {
+   "msg_id": 15530,
+   "is_media": false,
+   "src_hash": "fcabd374bf46",
+   "body_hash": "c22ebfcf7e25"
+  },
+  "392007": {
+   "msg_id": 15531,
+   "is_media": false,
+   "src_hash": "ac721404cdba",
+   "body_hash": "eeebfe1ee9d5"
+  },
+  "392008": {
+   "msg_id": 15532,
+   "is_media": true,
+   "src_hash": "b179161ce6f7",
+   "body_hash": "d67fdbf6b78e"
+  },
+  "392009": {
+   "msg_id": 15533,
+   "is_media": false,
+   "src_hash": "ab0db0fa296b",
+   "body_hash": "afbeba6a9941"
+  },
+  "392010": {
+   "msg_id": 15534,
+   "is_media": true,
+   "src_hash": "7d1f0f3e6110",
+   "body_hash": "ef99d4aecb54"
+  },
+  "392011": {
+   "msg_id": 15535,
+   "is_media": true,
+   "src_hash": "c6dab4fbb3d7",
+   "body_hash": "3b3826bf860b"
   }
  },
  "daily_clubs": {
