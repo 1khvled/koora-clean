@@ -1,19 +1,6 @@
 {
- "offside": 392084,
+ "offside": 392093,
  "seen": [
-  "130ccb81635b",
-  "b463d411f278",
-  "98025cbe8676",
-  "794cd05e6cef",
-  "4da0da29f47b",
-  "e1d061a6ad13",
-  "5ad89600cb8a",
-  "c66642201ca0",
-  "a601938f0738",
-  "fc64c2deee7e",
-  "beb69c5d04ca",
-  "e8671fe67a34",
-  "a3d9618f89a9",
   "1465e296222f",
   "2138b613faf6",
   "d101b04c4178",
@@ -300,20 +287,25 @@
   "34351843c786",
   "a75a4b9e98cd",
   "6b0feba02235",
-  "c7c5e666e967"
+  "c7c5e666e967",
+  "8b9369030cb7",
+  "d6a08423c0c0",
+  "db983e31884d",
+  "a65fff365a4c",
+  "35f78b6b22b4",
+  "6b71ccadbcef",
+  "s:af3e133428b9",
+  "168bc471a9a0",
+  "991993389598",
+  "0a1097ad949d",
+  "1623b87f7f77",
+  "346ee4a243cc",
+  "e7c2c9832c72"
  ],
  "seo_msg": 15606,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391862": 15390,
-  "391863": 15391,
-  "391864": 15392,
-  "391866": 15393,
-  "391868": 15394,
-  "391869": 15395,
-  "391870": 15396,
-  "391871": 15397,
   "391873": 15400,
   "391874": 15401,
   "391876": 15402,
@@ -505,7 +497,15 @@
   "392081": 15609,
   "392082": 15610,
   "392083": 15611,
-  "392084": 15612
+  "392084": 15612,
+  "392085": 15613,
+  "392086": 15614,
+  "392087": 15615,
+  "392088": 15616,
+  "392090": 15617,
+  "392091": 15618,
+  "392092": 15619,
+  "392093": 15620
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 47,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
    "fail": 16
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
+   "ok": 18,
    "fail": 24
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,28 +554,9 @@
   }
  },
  "unknown_ar_names": {
-  "تلغي ركله": 1795879860,
-  "الجزاء": 1795883572,
-  "جززاءء للهلال": 1795879830,
-  "جززاءء": 1795879830,
-  "اسيست اخر": 1795880155,
-  "دانغو واتارا": 1795881123,
-  "دانغو": 1795880155,
-  "كالوم ويلسسون": 1795880154,
-  "ويلسسون": 1795880154,
-  "تسديده برونوو": 1795880431,
-  "تسديده": 1795880431,
-  "برونوو": 1795880431,
-  "بالجدار": 1795880431,
-  "مكان قريب": 1795880426,
-  "سافيتش": 1795880809,
-  "سيرجي": 1795880782,
-  "سيرجي ميلينكوفيتش": 1795882612,
-  "ميلينكوفيتش": 1795880782,
-  "دورغو يضيع": 1795880778,
   "دورغو": 1795883756,
   "بغررابه": 1795880778,
-  "شون لونغستاف": 1795883426,
+  "شون لونغستاف": 1795884941,
   "لونغستاف": 1795883426,
   "بعد تجديد": 1795880736,
   "ظهوره": 1795880736,
@@ -585,9 +566,9 @@
   "الثثانيي الهلال": 1795880723,
   "سيرجي سافيتش": 1795880723,
   "الثثانيي": 1795880723,
-  "الجوله الثانيه": 1795881123,
+  "الجوله الثانيه": 1795885002,
   "ايثان امبادو": 1795881108,
-  "دومينيك كالفيرت": 1795881108,
+  "دومينيك كالفيرت": 1795884941,
   "ايثان": 1795881066,
   "الثثالثث الهلال": 1795881328,
   "الثثالثث": 1795881328,
@@ -611,7 +592,7 @@
   "سيسجلون": 1795882240,
   "يتاخر": 1795882240,
   "انذار": 1795882235,
-  "نهايه المباراه": 1795883236,
+  "نهايه المباراه": 1795885002,
   "يضييع": 1795882605,
   "هددف محقق": 1795882605,
   "الددنماركيي\r\nتصددي": 1795882605,
@@ -628,7 +609,7 @@
   "دخول كيفين": 1795882544,
   "الثناييه": 1795882544,
   "للاصابه": 1795882544,
-  "كيفين": 1795882544,
+  "كيفين": 1795884947,
   "تشكيله الاهلي": 1795882538,
   "الرسميه لمواجهه": 1795882538,
   "تشكيله": 1795882830,
@@ -720,7 +701,7 @@
   "علي لويس": 1795883572,
   "منطقه الجزاء": 1795883572,
   "منطقه": 1795883572,
-  "كوفنتري سيتي": 1795883426,
+  "كوفنتري سيتي": 1795884941,
   "غابرييل غودمندسون": 1795883426,
   "كوفنتري": 1795883426,
   "غابرييل": 1795883426,
@@ -740,7 +721,7 @@
   "كريستوفر ايير": 1795884342,
   "كريستوفر": 1795884342,
   "كايودي يمنع": 1795884656,
-  "كايودي": 1795884656,
+  "كايودي": 1795884947,
   "يضيع\r\n\r\nكايووددي": 1795884652,
   "كايووددي": 1795884652,
   "ينقذها": 1795884652,
@@ -753,7 +734,26 @@
   "يعني ايقافه": 1795884642,
   "لمباراه واحده": 1795884642,
   "يوم الاربعاء": 1795884642,
-  "ماغواير": 1795884642
+  "ماغواير": 1795884642,
+  "اول فريق": 1795885009,
+  "يستقبل هدفين": 1795885009,
+  "سبعه اشواط": 1795885009,
+  "تاريخ": 1795885009,
+  "الممتاز": 1795885009,
+  "يستقبل": 1795885009,
+  "كالوم ويلسون": 1795885002,
+  "مايكل": 1795884995,
+  "تغني اغنيه": 1795884995,
+  "مايكل كاريك": 1795884995,
+  "قبل نهايه": 1795884995,
+  "جماهير": 1795884995,
+  "اغنيه": 1795884995,
+  "كيفين شادي": 1795884947,
+  "مايكل كايودي": 1795884947,
+  "جول\r\n\r\nالرابع": 1795884932,
+  "كييفن شادي": 1795884932,
+  "الرابع": 1795884932,
+  "كييفن": 1795884932
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,10 +811,10 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795884370.2286115,
+  "Manchester United": 1795885015.217181,
   "Mauricio Pochettino": 1795873851.5729134,
-  "Leeds United": 1795883569.5214448,
-  "Coventry City": 1795883452.6382792,
+  "Leeds United": 1795884943.476013,
+  "Coventry City": 1795884943.476013,
   "Ahmed Safwat": 1795874739.028699,
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
@@ -831,15 +831,15 @@
   "Alvaro Medran": 1795882614.4995112,
   "Senne Lammens": 1795883760.1799686,
   "Brilliant Manchester United": 1795878948.2398498,
-  "Callum Wilson": 1795881127.4228575,
+  "Callum Wilson": 1795885005.413125,
   "Dangerous Manchester United": 1795879293.80822,
   "Joshua Kimmich": 1795883238.88752,
   "Full Brentford": 1795879728.4015596,
-  "Dango Ouattara": 1795881127.4228575,
-  "Dominic Calvert-Lewin": 1795881110.261563,
-  "Sean Longstaff": 1795883452.6382792,
+  "Dango Ouattara": 1795885005.413125,
+  "Dominic Calvert-Lewin": 1795884943.476013,
+  "Sean Longstaff": 1795884943.476013,
   "Sergej Milinković-Savić": 1795880805.6450837,
-  "Ethan Ampadu": 1795881110.261563,
+  "Ethan Ampadu": 1795884943.476013,
   "Lennart Carl": 1795881735.8316054,
   "Jamal Musiala": 1795881735.8316054,
   "Serge Gnabry": 1795881735.8316054,
@@ -851,7 +851,7 @@
   "Serge Milinkovic-Savic": 1795882614.4995112,
   "Brilliant Kelleher": 1795882606.169406,
   "Caoimhín Kelleher": 1795882606.169406,
-  "Kevin Schade": 1795882544.9301453,
+  "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
   "Aston Villa": 1795882832.2521784,
@@ -859,9 +859,12 @@
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
-  "Gabriel Gudmundsson": 1795883452.6382792,
+  "Gabriel Gudmundsson": 1795884943.476013,
   "Caoimhin Kelleher": 1795884043.6725929,
-  "Kristoffer Ajer": 1795884370.2286115
+  "Kristoffer Ajer": 1795884370.2286115,
+  "Michael Kayode": 1795885005.413125,
+  "Christopher Ajer": 1795885005.413125,
+  "Michael Carrick": 1795884996.5298598
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -1052,33 +1055,16 @@
   "392081": "Harry Maguire suspended for Newcastle clash  • Harry Maguire picked up a yellow card, resulting in a one-match ban that rules him out of Wed",
   "392082": "Clinical finishing by Brentford  • Brentford scored three goals from three shots on target.",
   "392083": "Cunha misses a clear chance  • Cunha missed an opportunity as the clearance was made off the goal line.",
-  "392084": "Kayode makes a crucial goal-line clearance  • Kayode stops a certain goal."
+  "392084": "Kayode makes a crucial goal-line clearance  • Kayode stops a certain goal.",
+  "392085": "Brentford score their fourth goal  ⚽️ Kevin Schade scored for Brentford.",
+  "392086": "Leeds United 3-0 Coventry City  ⚽ Dominic Calvert-Lewin scored, assisted by Sean Longstaff. ⚽ Sean Longstaff scored, assisted by Ethan Ampad",
+  "392087": "Fourth goal for Brentford against Manchester United  • ⚽ Kevin Schade scored in the 90+2nd minute, assisted by Michael Kayode, to make it Br",
+  "392090": "4-0",
+  "392091": "Manchester United fans sing Michael Carrick song",
+  "392092": "Brentford cruise to victory over Manchester United  • Brentford won 4-0 against Manchester United in the Premier League. ⚽️ Callum Wilson sc",
+  "392093": "Manchester United set unwanted Premier League defensive record  • Manchester United have become the first team in Premier League history to "
  },
  "sent_recent": {
-  "391868": {
-   "msg_id": 15394,
-   "is_media": false,
-   "src_hash": "4d7ac8455811",
-   "body_hash": "39f7f0b4d336"
-  },
-  "391869": {
-   "msg_id": 15395,
-   "is_media": false,
-   "src_hash": "87b435c785c5",
-   "body_hash": "ba0ccffd648e"
-  },
-  "391870": {
-   "msg_id": 15396,
-   "is_media": false,
-   "src_hash": "408873596b9b",
-   "body_hash": "7b99dfd0585a"
-  },
-  "391871": {
-   "msg_id": 15397,
-   "is_media": true,
-   "src_hash": "27924a8d7ffe",
-   "body_hash": "46ad6d18a600"
-  },
   "391873": {
    "msg_id": 15400,
    "is_media": true,
@@ -2230,6 +2216,54 @@
    "is_media": true,
    "src_hash": "6b0feba02235",
    "body_hash": "c7c5e666e967"
+  },
+  "392085": {
+   "msg_id": 15613,
+   "is_media": false,
+   "src_hash": "8b9369030cb7",
+   "body_hash": "d6a08423c0c0"
+  },
+  "392086": {
+   "msg_id": 15614,
+   "is_media": true,
+   "src_hash": "db983e31884d",
+   "body_hash": "a65fff365a4c"
+  },
+  "392087": {
+   "msg_id": 15615,
+   "is_media": true,
+   "src_hash": "35f78b6b22b4",
+   "body_hash": "6b71ccadbcef"
+  },
+  "392088": {
+   "msg_id": 15616,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392090": {
+   "msg_id": 15617,
+   "is_media": true,
+   "src_hash": "s:af3e133428b9",
+   "body_hash": "s:af3e133428b9"
+  },
+  "392091": {
+   "msg_id": 15618,
+   "is_media": false,
+   "src_hash": "168bc471a9a0",
+   "body_hash": "991993389598"
+  },
+  "392092": {
+   "msg_id": 15619,
+   "is_media": true,
+   "src_hash": "0a1097ad949d",
+   "body_hash": "1623b87f7f77"
+  },
+  "392093": {
+   "msg_id": 15620,
+   "is_media": true,
+   "src_hash": "346ee4a243cc",
+   "body_hash": "e7c2c9832c72"
   }
  },
  "daily_clubs": {
