@@ -1,12 +1,6 @@
 {
- "offside": 392071,
+ "offside": 392074,
  "seen": [
-  "88b63ba93345",
-  "07caf2c716f5",
-  "cd1ec752c442",
-  "dd93f0008d5f",
-  "bf8b5c9a7ae3",
-  "c1644b9710bd",
   "c1fe298be6da",
   "8afbbdd16a64",
   "73abf46cd884",
@@ -300,15 +294,18 @@
   "9f1be27393c4",
   "9ea06cfd6207",
   "0f5c7725b7d4",
-  "261ef9730a5b"
+  "261ef9730a5b",
+  "c7d2c3a5d3d2",
+  "657ae3d12ef3",
+  "52ef2d98f867",
+  "a56da0199ca7",
+  "5dfcef0e74a1",
+  "20a2f32a3c77"
  ],
  "seo_msg": 15584,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391851": 15379,
-  "391852": 15380,
-  "391853": 15381,
   "391854": 15382,
   "391855": 15383,
   "391856": 15384,
@@ -505,7 +502,10 @@
   "392068": 15596,
   "392069": 15597,
   "392070": 15598,
-  "392071": 15599
+  "392071": 15599,
+  "392072": 15600,
+  "392073": 15601,
+  "392074": 15602
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 9
+   "ok": 47,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 8,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 22
+   "fail": 23
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 13
+   "fail": 14
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 13
+   "fail": 14
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 3,
+   "ok": 4,
    "fail": 10
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتصدي": 1795883759,
-  "ببراعه": 1795883759,
-  "بدايه رايعه": 1795878947,
-  "بدايه": 1795882240,
-  "رايعه": 1795878947,
   "عرضيه دالوت": 1795878942,
   "جايت راسيه": 1795878942,
   "عرضيه": 1795878942,
@@ -753,7 +748,12 @@
   "خروج دورغو": 1795883756,
   "ودخول لايسي": 1795883756,
   "ودخول": 1795883756,
-  "لايسي": 1795883756
+  "لايسي": 1795883756,
+  "كادت لاسي": 1795884060,
+  "يمر ويسدد": 1795884043,
+  "وكيليهير يتصدي": 1795884043,
+  "ويسدد": 1795884043,
+  "وكيليهير": 1795884043
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -859,7 +859,8 @@
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
-  "Gabriel Gudmundsson": 1795883452.6382792
+  "Gabriel Gudmundsson": 1795883452.6382792,
+  "Caoimhin Kelleher": 1795884043.6725929
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -1041,7 +1042,10 @@
   "392068": "Manchester United chance",
   "392069": "Substitution made  • Dorgu substituted off, Lacey substituted on",
   "392070": "Shadi misses the third as Senne Lammens makes a brilliant save  • Shadi missed a chance for the third goal while Senne Lammens pulled off a ",
-  "392071": "Dangerous chance for Shadi"
+  "392071": "Dangerous chance for Shadi",
+  "392072": "Lassi nearly opens the scoring  • Lassi came close to scoring the first goal.",
+  "392073": "Caoimhin Kelleher denies shot  • Caoimhin Kelleher makes the save as the opponent shoots.",
+  "392074": "Lassey nearly scored"
  },
  "sent_recent": {
   "391868": {
@@ -2153,6 +2157,24 @@
    "is_media": true,
    "src_hash": "0f5c7725b7d4",
    "body_hash": "261ef9730a5b"
+  },
+  "392072": {
+   "msg_id": 15600,
+   "is_media": false,
+   "src_hash": "c7d2c3a5d3d2",
+   "body_hash": "657ae3d12ef3"
+  },
+  "392073": {
+   "msg_id": 15601,
+   "is_media": false,
+   "src_hash": "52ef2d98f867",
+   "body_hash": "a56da0199ca7"
+  },
+  "392074": {
+   "msg_id": 15602,
+   "is_media": true,
+   "src_hash": "5dfcef0e74a1",
+   "body_hash": "20a2f32a3c77"
   }
  },
  "daily_clubs": {
