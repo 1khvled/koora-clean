@@ -1,26 +1,6 @@
 {
- "offside": 392297,
+ "offside": 392308,
  "seen": [
-  "51ce9a5d8c98",
-  "2476b9858c77",
-  "050374b15b18",
-  "096a6b5317e3",
-  "b9990ca0712f",
-  "8496fdeb9969",
-  "459f2b782f27",
-  "8d51153490c2",
-  "063dc8bf8276",
-  "9d014d6fe5af",
-  "88a454a3a6e0",
-  "bab04cfe8fc8",
-  "1ad3752c0fbf",
-  "e6b36596e141",
-  "f34b5daee605",
-  "b8d8deb72648",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "48726e3685e7",
-  "b0f43c7ae6e5",
   "0f14d0df9ce6",
   "15ef5dce2a9e",
   "da2ddca6fa9e",
@@ -300,22 +280,32 @@
   "505bc4a60c5f",
   "929608856c54",
   "6b93ff14f9d6",
-  "01e44ba0c372"
+  "01e44ba0c372",
+  "3851eac170a8",
+  "ee2a3376f855",
+  "e461f07e9925",
+  "b71ebc37d901",
+  "32ad795d6353",
+  "c3c02acce000",
+  "42ec05afdf17",
+  "280f8216fe9b",
+  "af9214f02a96",
+  "e67e2354b452",
+  "e1b2d419e224",
+  "010bdb872470",
+  "bab6e81a282a",
+  "5667186cb037",
+  "f81c34887e8f",
+  "87cb630b60f7",
+  "f4bbc6d1a933",
+  "ffbe4612b3b7",
+  "7d11e2eb864e",
+  "95d422bcaca3"
  ],
- "seo_msg": 15804,
+ "seo_msg": 15832,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392077": 15604,
-  "392078": 15605,
-  "392080": 15608,
-  "392081": 15609,
-  "392082": 15610,
-  "392083": 15611,
-  "392084": 15612,
-  "392085": 15613,
-  "392086": 15614,
-  "392087": 15615,
   "392088": 15616,
   "392090": 15617,
   "392091": 15618,
@@ -505,7 +495,17 @@
   "392294": 15818,
   "392295": 15819,
   "392296": 15820,
-  "392297": 15821
+  "392297": 15821,
+  "392299": 15822,
+  "392300": 15823,
+  "392301": 15824,
+  "392302": 15825,
+  "392303": 15826,
+  "392304": 15827,
+  "392305": 15828,
+  "392306": 15829,
+  "392307": 15830,
+  "392308": 15831
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 16
+   "ok": 45,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
    "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
+   "ok": 26,
    "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,24 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحاررسس خياليي": 1795896666,
-  "الحاررسس": 1795896666,
-  "خياليي": 1795896666,
-  "فيينيي مماذذا": 1795896662,
-  "فيينيي": 1795896662,
-  "مماذذا": 1795896662,
-  "اضاععت": 1795896662,
-  "خطيره": 1795896636,
-  "كان اسيست": 1795896632,
-  "والحاررس يتصصددي": 1795896627,
-  "والحاررس": 1795896627,
-  "يتصصددي": 1795896627,
-  "كادت فيني": 1795896946,
-  "باريس": 1795897341,
-  "درو فيرنانديز": 1795902043,
-  "لوريان": 1795900548,
-  "فيرنانديز": 1795897319,
-  "باريسس": 1795897299,
   "لوريون": 1795897299,
   "تسدديدده سسهلهه": 1795897233,
   "تسدديدده": 1795897233,
@@ -616,7 +598,7 @@
   "الاحماء": 1795898154,
   "جززاء": 1795898151,
   "الجوله الثانيه": 1795902043,
-  "الجوله": 1795899315,
+  "الجوله": 1795902328,
   "الثانيه": 1795898137,
   "بخخارجج القددمم": 1795898497,
   "تسدديده": 1795898497,
@@ -628,8 +610,8 @@
   "فووق الممرمي": 1795898475,
   "بييليي": 1795898475,
   "الممرمي": 1795898475,
-  "الجوله الثالثه": 1795899315,
-  "بيتار سوتشيتش": 1795899315,
+  "الجوله الثالثه": 1795902328,
+  "بيتار سوتشيتش": 1795902328,
   "الثالثه": 1795899315,
   "بيتار": 1795899315,
   "يهددر التعادل": 1795898774,
@@ -668,7 +650,7 @@
   "امسك بها": 1795900824,
   "لكن افلت": 1795900824,
   "يتدخل عليه": 1795900824,
-  "فرصصه": 1795902080,
+  "فرصصه": 1795902335,
   "كادت سيلفا": 1795901328,
   "برناردو يسدد": 1795901200,
   "وتجاوور القايم": 1795901200,
@@ -701,7 +683,7 @@
   "بعيده": 1795901450,
   "اسبيي كادت": 1795901445,
   "تمر فوق": 1795901445,
-  "راسيه": 1795902077,
+  "راسيه": 1795902379,
   "اسبيي": 1795901445,
   "المررمي": 1795901445,
   "فيني يحاول": 1795901434,
@@ -738,9 +720,9 @@
   "رايعع": 1795902048,
   "الجبهه": 1795902048,
   "اليسري": 1795902048,
-  "نهايه المباراه": 1795902043,
-  "نهايه": 1795902043,
-  "المباراه": 1795902043,
+  "نهايه المباراه": 1795902328,
+  "نهايه": 1795902328,
+  "المباراه": 1795902328,
   "يغادر": 1795902038,
   "تسديدات متتاليه": 1795902034,
   "لكن دفاع": 1795902034,
@@ -753,7 +735,25 @@
   "لاعبيه": 1795902031,
   "ديومانددي عرضيه": 1795902024,
   "لكنه يتعثر": 1795902024,
-  "وتصل سهله": 1795902024
+  "وتصل سهله": 1795902024,
+  "يحالف": 1795902383,
+  "كارلوس والقايم": 1795902379,
+  "كارلوس": 1795902379,
+  "والقايم": 1795902379,
+  "يرفضها": 1795902379,
+  "سبيي بالقايم": 1795902376,
+  "بالقايم": 1795902376,
+  "كانت اسيست": 1795902346,
+  "اسيست": 1795902346,
+  "راسيه كادت": 1795902343,
+  "لكن باحضان": 1795902343,
+  "باحضان": 1795902343,
+  "سيفييررا": 1795902343,
+  "يسدد لكن": 1795902339,
+  "سهله عند": 1795902339,
+  "سيفييرا": 1795902339,
+  "يمنع فرصصه": 1795902335,
+  "مرتده": 1795902335
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -920,7 +920,7 @@
   "Joao Gomes": 1795893974.1735537,
   "Matheus Gonçalves": 1795894260.1269453,
   "Match Kick-Off": 1795895468.248621,
-  "Inter Milan": 1795898159.8342295,
+  "Inter Milan": 1795902332.3641334,
   "Stadio Giuseppe Meazza": 1795895449.4645739,
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
   "Santiago Bernabéu": 1795897944.4395962,
@@ -928,35 +928,26 @@
   "Senny Mayulu": 1795902045.3887818,
   "Drou Fernández": 1795897338.385049,
   "Inter Milan's": 1795897265.4243636,
-  "Lautaro Martínez": 1795897265.4243636,
+  "Lautaro Martínez": 1795902332.3641334,
   "Toni Martínez": 1795899063.9242465,
   "Mariano Díaz": 1795902038.8964224,
-  "Marcus Thuram": 1795897940.6020563,
+  "Marcus Thuram": 1795902332.3641334,
   "Drew Fernández": 1795902045.3887818,
   "Federico Dimarco": 1795898133.060433,
   "Bernardo Silva": 1795901200.8861518,
   "Kylian Mbappé": 1795901555.4615185,
   "Ousmane Dembélé": 1795902045.3887818,
   "Mika Guet": 1795900587.9762802,
-  "Carlos Espí": 1795901484.1719584,
+  "Carlos Espí": 1795902410.4496531,
   "Almost Silva": 1795901353.4139962,
   "Full Alavés": 1795901324.4986484,
   "Ankhel Perez": 1795901192.7077699,
   "Jude Bellingham": 1795902081.4096146,
   "Carlos Espí's": 1795901446.567585,
-  "Mika Gauts": 1795902045.3887818
+  "Mika Gauts": 1795902045.3887818,
+  "Petar Sučić": 1795902332.3641334
  },
  "parent_en": {
-  "392065": "Potter saves the Bees",
-  "392066": "Maguire header cleared off the line  • Maguire's header was cleared off the line by Potter.",
-  "392067": "Black magic at Old Trafford today as you failed to score",
-  "392068": "Manchester United chance",
-  "392069": "Substitution made  • Dorgu substituted off, Lacey substituted on",
-  "392070": "Shadi misses the third as Senne Lammens makes a brilliant save  • Shadi missed a chance for the third goal while Senne Lammens pulled off a ",
-  "392071": "Dangerous chance for Shadi",
-  "392072": "Lassi nearly opens the scoring  • Lassi came close to scoring the first goal.",
-  "392073": "Caoimhin Kelleher denies shot  • Caoimhin Kelleher makes the save as the opponent shoots.",
-  "392074": "Lassey nearly scored",
   "392075": "Brentford score third goal  • Kristoffer Ajer scored the third goal for Brentford.",
   "392077": "Third goal for Brentford against Manchester United  ⚽ Kristoffer Ajer scored the third goal for Brentford against Manchester United in the 8",
   "392081": "Harry Maguire suspended for Newcastle clash  • Harry Maguire picked up a yellow card, resulting in a one-match ban that rules him out of Wed",
@@ -1146,69 +1137,19 @@
   "392294": "Vini breaks down the wing  • Vini makes a surging run and fires in a cross that is turned out for a corner.",
   "392295": "Bailey almost scored",
   "392296": "Joud's header",
-  "392297": "Bellingham misses big equalizer chance  • Jude Bellingham missed a clear chance to equalize."
+  "392297": "Bellingham misses big equalizer chance  • Jude Bellingham missed a clear chance to equalize.",
+  "392299": "Inter Milan 4-0 Genoa  ⚽ Lautaro Martínez scored for Inter Milan. ⚽ Marcus Thuram scored for Inter Milan. ⚽ Petar Sučić scored a penalty for",
+  "392300": "Cucurella stops counter  • Cucurella halted a counter-attacking chance.",
+  "392301": "Mbappé shot saved by Civiervia  • Mbappé took a shot, but it was an easy save for Civiervia.",
+  "392302": "Carlos Espí header saved",
+  "392303": "Vinícius provided the assist",
+  "392304": "Carlos Espí chance",
+  "392305": "Carlos Espí hits the post",
+  "392306": "Carlos header hits the post",
+  "392307": "Bad luck for Carlos Espí  • Carlos Espí had no luck today.",
+  "392308": "Carlos Espí close to scoring"
  },
  "sent_recent": {
-  "392077": {
-   "msg_id": 15604,
-   "is_media": true,
-   "src_hash": "65a35602c417",
-   "body_hash": "cf17fa7f16ae"
-  },
-  "392078": {
-   "msg_id": 15605,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392080": {
-   "msg_id": 15608,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392081": {
-   "msg_id": 15609,
-   "is_media": false,
-   "src_hash": "9d961a673eac",
-   "body_hash": "4956c7670df2"
-  },
-  "392082": {
-   "msg_id": 15610,
-   "is_media": true,
-   "src_hash": "f071998a7c72",
-   "body_hash": "3e77038cb6a1"
-  },
-  "392083": {
-   "msg_id": 15611,
-   "is_media": false,
-   "src_hash": "34351843c786",
-   "body_hash": "a75a4b9e98cd"
-  },
-  "392084": {
-   "msg_id": 15612,
-   "is_media": true,
-   "src_hash": "6b0feba02235",
-   "body_hash": "c7c5e666e967"
-  },
-  "392085": {
-   "msg_id": 15613,
-   "is_media": false,
-   "src_hash": "8b9369030cb7",
-   "body_hash": "d6a08423c0c0"
-  },
-  "392086": {
-   "msg_id": 15614,
-   "is_media": true,
-   "src_hash": "db983e31884d",
-   "body_hash": "a65fff365a4c"
-  },
-  "392087": {
-   "msg_id": 15615,
-   "is_media": true,
-   "src_hash": "35f78b6b22b4",
-   "body_hash": "6b71ccadbcef"
-  },
   "392088": {
    "msg_id": 15616,
    "is_media": true,
@@ -2348,6 +2289,66 @@
    "is_media": false,
    "src_hash": "6b93ff14f9d6",
    "body_hash": "01e44ba0c372"
+  },
+  "392299": {
+   "msg_id": 15822,
+   "is_media": true,
+   "src_hash": "3851eac170a8",
+   "body_hash": "ee2a3376f855"
+  },
+  "392300": {
+   "msg_id": 15823,
+   "is_media": false,
+   "src_hash": "e461f07e9925",
+   "body_hash": "b71ebc37d901"
+  },
+  "392301": {
+   "msg_id": 15824,
+   "is_media": false,
+   "src_hash": "32ad795d6353",
+   "body_hash": "c3c02acce000"
+  },
+  "392302": {
+   "msg_id": 15825,
+   "is_media": false,
+   "src_hash": "42ec05afdf17",
+   "body_hash": "280f8216fe9b"
+  },
+  "392303": {
+   "msg_id": 15826,
+   "is_media": false,
+   "src_hash": "af9214f02a96",
+   "body_hash": "e67e2354b452"
+  },
+  "392304": {
+   "msg_id": 15827,
+   "is_media": true,
+   "src_hash": "e1b2d419e224",
+   "body_hash": "010bdb872470"
+  },
+  "392305": {
+   "msg_id": 15828,
+   "is_media": false,
+   "src_hash": "bab6e81a282a",
+   "body_hash": "5667186cb037"
+  },
+  "392306": {
+   "msg_id": 15829,
+   "is_media": false,
+   "src_hash": "f81c34887e8f",
+   "body_hash": "87cb630b60f7"
+  },
+  "392307": {
+   "msg_id": 15830,
+   "is_media": false,
+   "src_hash": "f4bbc6d1a933",
+   "body_hash": "ffbe4612b3b7"
+  },
+  "392308": {
+   "msg_id": 15831,
+   "is_media": true,
+   "src_hash": "7d11e2eb864e",
+   "body_hash": "95d422bcaca3"
   }
  },
  "daily_clubs": {
