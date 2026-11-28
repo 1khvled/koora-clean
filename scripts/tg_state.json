@@ -1,16 +1,6 @@
 {
- "offside": 391972,
+ "offside": 391977,
  "seen": [
-  "e05c9fda1c48",
-  "6ee7615891d8",
-  "28dcc0a2ce39",
-  "0ac006e7de3a",
-  "45116a3b6383",
-  "94d8b2ceddd0",
-  "b7f1807833a1",
-  "fb3f6348e0e1",
-  "a4a5791c7bb3",
-  "8ebe6f11ddf0",
   "5d43b1d23fd4",
   "70ca60a8a7af",
   "1c0fd22879f0",
@@ -300,17 +290,22 @@
   "a005b3e95940",
   "e9fc920fb6cd",
   "a2f701570a97",
-  "a62c7b6a07c3"
+  "a62c7b6a07c3",
+  "ca734bc5e4d3",
+  "ce262d471548",
+  "ea1842ed800d",
+  "91c450e57d12",
+  "38b87fe21b95",
+  "e5d3a6ebbe13",
+  "49b4be866779",
+  "9b66b9b2e47d",
+  "ba648190b623",
+  "0295708040f1"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391748": 15274,
-  "391750": 15275,
-  "391751": 15276,
-  "391752": 15277,
-  "391753": 15278,
   "391754": 15279,
   "391755": 15280,
   "391756": 15281,
@@ -505,7 +500,12 @@
   "391969": 15496,
   "391970": 15497,
   "391971": 15498,
-  "391972": 15499
+  "391972": 15499,
+  "391973": 15500,
+  "391974": 15501,
+  "391975": 15502,
+  "391976": 15503,
+  "391977": 15504
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,58 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 10
+   "ok": 46,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 4,
-   "fail": 8
+   "fail": 9
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 8,
-   "fail": 12
+   "fail": 13
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 7
+   "fail": 8
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 7
+   "fail": 8
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 3,
-   "fail": 4
+   "fail": 5
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 0,
-   "fail": 4
+   "fail": 5
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 3
+   "fail": 4
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 0,
    "fail": 3
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 1,
+   "ok": 2,
    "fail": 2
   }
  },
  "unknown_ar_names": {
-  "اسيسست": 1795816248,
-  "دانييل": 1795810251,
-  "مونوز": 1795810247,
-  "ايغور خيسوس": 1795816592,
-  "دانييل مونيوث": 1795816592,
-  "ايغور": 1795810251,
-  "مونيوث": 1795810251,
-  "كاملا": 1795816532,
-  "الجوله": 1795875936,
-  "توتنغهام": 1795813833,
-  "تحصل عليها": 1795813838,
   "ليام ديلاب": 1795813838,
   "بعد تدخل": 1795813838,
   "عليها": 1795813838,
@@ -701,13 +690,13 @@
   "الفريقين": 1795873844,
   "الرسميه": 1795873844,
   "عبد الله": 1795878350,
-  "الجوله الثالثه": 1795875936,
-  "الثالثه": 1795875341,
+  "الجوله الثالثه": 1795878727,
+  "الثالثه": 1795878727,
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
   "الهلال": 1795878356,
-  "الاتفاق": 1795878356,
+  "الاتفاق": 1795878643,
   "هامبورغ": 1795872941,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -740,20 +729,31 @@
   "منقوله عبر": 1795876573,
   "عصام عبده": 1795876573,
   "للهلال": 1795876538,
-  "محمد محزري": 1795877764,
+  "محمد محزري": 1795878727,
   "محزري": 1795877764,
-  "اعاده": 1795878080,
+  "اعاده": 1795878643,
   "خطيره زيركزي": 1795878382,
   "خطيره": 1795878382,
   "زيركزي": 1795878382,
-  "الفارو ميدران": 1795878356,
+  "الفارو ميدران": 1795878727,
   "الفارو": 1795878356,
   "التعادل": 1795878356,
   "ميدران": 1795878356,
   "بدايه المباراتين": 1795878350,
   "منتصر الازهري": 1795878350,
   "التععاددل الاتفاق": 1795878344,
-  "التععاددل": 1795878344
+  "التععاددل": 1795878344,
+  "راسييه ماغوايير": 1795878766,
+  "سهله عند": 1795878766,
+  "راسييه": 1795878766,
+  "ماغوايير": 1795878766,
+  "كيليهير": 1795878766,
+  "ضاعه ماغواير": 1795878732,
+  "ماغواير": 1795878732,
+  "نهايه": 1795878727,
+  "ماغوااييرر بالعارضه": 1795878701,
+  "ماغوااييرر": 1795878701,
+  "بالعارضه": 1795878701
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -796,7 +796,7 @@
   "Hamza Abdelkarim": 1795860642.8283212,
   "Alejandro Balde": 1795860648.184114,
   "Jorge Mendes": 1795860648.184114,
-  "Saudi Pro League": 1795875940.0459876,
+  "Saudi Pro League": 1795878728.1894045,
   "King Abdullah Stadium": 1795868439.3363397,
   "Khalid Al-Mudaifer": 1795868439.3363397,
   "Fares Awad": 1795868439.3363397,
@@ -804,8 +804,8 @@
   "Al-Hazm": 1795871158.8101308,
   "Samuel Costa": 1795871158.8101308,
   "Samy Costa": 1795870034.740319,
-  "Al-Hilal": 1795878378.529435,
-  "Al-Ettifaq": 1795878378.529435,
+  "Al-Hilal": 1795878728.1894045,
+  "Al-Ettifaq": 1795878728.1894045,
   "Bayern Munich": 1795876576.3414004,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
@@ -823,11 +823,12 @@
   "Bundesliga Round": 1795876576.3414004,
   "Essam Abdo": 1795876576.3414004,
   "Disallowed Al-Hilal": 1795876567.6568952,
-  "Ollie Watkins": 1795878159.6822674,
-  "Mohamed Mahzri": 1795877794.7250307,
+  "Ollie Watkins": 1795878728.1894045,
+  "Mohamed Mahzri": 1795878728.1894045,
   "Old Trafford": 1795878352.417259,
   "Abdullah Al-Ghamdi": 1795878352.417259,
-  "Elland Road": 1795878352.417259
+  "Elland Road": 1795878352.417259,
+  "Alvaro Medran": 1795878728.1894045
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -919,7 +920,12 @@
   "391969": "Al-Ettifaq and Al-Hilal draw  • Álvaro Medrán scored for Al-Ettifaq in the 1-1 draw against Al-Hilal.",
   "391970": "Matchday 12 action gets underway in the Premier League  • Manchester United face Brentford at Old Trafford, live on beIN SPORTS 1 with comme",
   "391971": "Al-Ettifaq equalize against Al-Hilal  • ⚽️ Álvaro Medrán scored the equalizer for Al-Ettifaq against Al-Hilal in the 40th minute to make it ",
-  "391972": "Dangerous chance for Zirkzee"
+  "391972": "Dangerous chance for Zirkzee",
+  "391973": "Al-Ettifaq goal replay",
+  "391974": "Maguire hits the crossbar  • Maguire missed a golden chance as his effort hit the crossbar.",
+  "391975": "Al-Ettifaq 1-1 Al-Hilal  • Al-Ettifaq 1-1 Al-Hilal at the end of the first half in the 13th round of the Saudi Pro League • Al-Ettifaq 1-1 A",
+  "391976": "Maguire misses chance",
+  "391977": "Maguire header saved easily"
  },
  "sent_recent": {
   "391868": {
@@ -1479,6 +1485,36 @@
    "is_media": true,
    "src_hash": "a2f701570a97",
    "body_hash": "a62c7b6a07c3"
+  },
+  "391973": {
+   "msg_id": 15500,
+   "is_media": true,
+   "src_hash": "ca734bc5e4d3",
+   "body_hash": "ce262d471548"
+  },
+  "391974": {
+   "msg_id": 15501,
+   "is_media": false,
+   "src_hash": "ea1842ed800d",
+   "body_hash": "91c450e57d12"
+  },
+  "391975": {
+   "msg_id": 15502,
+   "is_media": false,
+   "src_hash": "38b87fe21b95",
+   "body_hash": "e5d3a6ebbe13"
+  },
+  "391976": {
+   "msg_id": 15503,
+   "is_media": true,
+   "src_hash": "49b4be866779",
+   "body_hash": "9b66b9b2e47d"
+  },
+  "391977": {
+   "msg_id": 15504,
+   "is_media": false,
+   "src_hash": "ba648190b623",
+   "body_hash": "0295708040f1"
   }
  },
  "daily_clubs": {
