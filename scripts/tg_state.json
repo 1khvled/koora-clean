@@ -1,20 +1,6 @@
 {
- "offside": 392104,
+ "offside": 392111,
  "seen": [
-  "cad56367bddc",
-  "9882ec6ec071",
-  "45326e19f3b3",
-  "11cc047248f1",
-  "d3e74a29a7c4",
-  "15767e736730",
-  "c9e600643be8",
-  "18a691f9f25f",
-  "e919ad217ea1",
-  "ce59ce0f6181",
-  "56e61bb0ef16",
-  "751058458783",
-  "344a393db18b",
-  "8e37a10eef72",
   "34d41c562df3",
   "2df78cb86ea2",
   "1d6c12d6a89e",
@@ -300,19 +286,26 @@
   "af7b42e6462f",
   "b17b4e085ac8",
   "49a5f58c6ce4",
-  "b028e2339e1f"
+  "b028e2339e1f",
+  "1bafa1fb628a",
+  "f4d8104e7918",
+  "60cc95834196",
+  "6afee5728cab",
+  "ef1143fbaa39",
+  "18beb84d92f3",
+  "612cefe37345",
+  "b148cc1526a8",
+  "24bb4f28cfbb",
+  "c49748bb4f65",
+  "8017f97d780c",
+  "458abcdd923c",
+  "572219115351",
+  "e50f98e1803a"
  ],
  "seo_msg": 15630,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391886": 15411,
-  "391887": 15412,
-  "391888": 15413,
-  "391889": 15414,
-  "391890": 15415,
-  "391891": 15416,
-  "391892": 15417,
   "391893": 15418,
   "391894": 15419,
   "391895": 15420,
@@ -505,7 +498,14 @@
   "392101": 15628,
   "392102": 15629,
   "392103": 15632,
-  "392104": 15633
+  "392104": 15633,
+  "392105": 15634,
+  "392106": 15635,
+  "392107": 15636,
+  "392108": 15637,
+  "392109": 15638,
+  "392110": 15639,
+  "392111": 15640
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,36 +513,36 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 10
+   "ok": 45,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 9,
-   "fail": 17
+   "ok": 10,
+   "fail": 19
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 25
+   "fail": 28
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 15
+   "fail": 16
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 15
+   "fail": 16
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 5,
-   "fail": 10
+   "ok": 6,
+   "fail": 11
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 0,
+   "ok": 1,
    "fail": 9
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 8
+   "fail": 9
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 2,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غادر صاحب": 1795882544,
-  "الثناييه للاصابه": 1795882544,
-  "دخول كيفين": 1795882544,
-  "الثناييه": 1795882544,
-  "للاصابه": 1795882544,
-  "كيفين": 1795884947,
-  "تشكيله الاهلي": 1795882538,
-  "الرسميه لمواجهه": 1795882538,
-  "تشكيله": 1795882830,
-  "الاهلي": 1795882538,
-  "لمواجهه": 1795885252,
   "ويلسون ساقط": 1795882532,
   "منذ دقيقتين": 1795882532,
   "ممكن يغادر": 1795882532,
@@ -609,7 +598,7 @@
   "غودمونسون": 1795883246,
   "جول \r\n\r\nالثاالث": 1795883242,
   "الثاالث": 1795883242,
-  "المباراه": 1795887358,
+  "المباراه": 1795887648,
   "خروج زيركزي": 1795883218,
   "انقاذ يورو": 1795883184,
   "انقاذ": 1795883184,
@@ -745,15 +734,26 @@
   "صافره النهايه": 1795885841,
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
-  "بدايه المباراه": 1795887358,
+  "بدايه المباراه": 1795887648,
   "الجوله الثالثه": 1795887334,
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
-  "بدايه": 1795887358,
+  "بدايه": 1795887648,
   "الجوله الثانيه": 1795887358,
   "احمد البلوشي": 1795887358,
   "سليمان الشريف": 1795887334,
-  "الجوله": 1795887334
+  "الجوله": 1795887334,
+  "غريمالدو": 1795887703,
+  "اليخاندرو غريمالدو": 1795887703,
+  "اليخاندرو": 1795887703,
+  "علامه الجزاء": 1795887666,
+  "علامه": 1795887666,
+  "الجزاء": 1795887666,
+  "تحصل عليها": 1795887662,
+  "عليها": 1795887662,
+  "الجوله الرابعه": 1795887648,
+  "محمد مبروكي": 1795887648,
+  "مارتينيز فاليرو": 1795887648
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -875,16 +875,16 @@
   "Portman Road": 1795887358.7563317,
   "Ahmad Al-Balushi": 1795887358.7563317,
   "Sulaiman Al-Sharif": 1795887341.1511514,
-  "Inma Stadium": 1795887341.1511514
+  "Inma Stadium": 1795887341.1511514,
+  "Atlético Madrid": 1795887755.6867385,
+  "Alekhandru Ghrimaldu's": 1795887729.5814764,
+  "Alekhandru Ghrimaldu": 1795887729.5814764,
+  "Lee Kang-in": 1795887755.6867385,
+  "Liga Matchday": 1795887650.717739,
+  "Manuel Martínez Valero": 1795887650.717739,
+  "Mohamed Mbarouki": 1795887650.717739
  },
  "parent_en": {
-  "391878": "Igor Jesus",
-  "391879": "Assist by Daniel Muñoz",
-  "391880": "Nottingham Forest take early lead against Chelsea  • Igor Jesus scored the opening goal for Nottingham Forest in the 5th minute, assisted by",
-  "391881": "Nottingham Forest goal replay",
-  "391882": "Nottingham Forest lead Chelsea at the break  • Igor Jesus scored the first goal for Nottingham Forest, assisted by Daniel Muñoz [1-0].",
-  "391884": "Penalty awarded to Nottingham Forest",
-  "391885": "Penalty won by Liam Delap  • Liam Delap won the ball after a challenge from Fofana.",
   "391886": "Nottingham Forest penalty",
   "391887": "Nottingham Forest double their lead against Chelsea  • Second goal for Nottingham Forest against Chelsea [2-0]",
   "391888": "Gibbs-White converts from the spot  • Gibbs-White scored a penalty.",
@@ -1077,51 +1077,16 @@
   "392101": "Angry Manchester United fans react at full-time  • Manchester United fans chanted at the final whistle: \"You're not fit to wear the shirt.\"",
   "392102": "Manchester United suffer historic losing streak • Manchester United have lost back-to-back league games by a margin of at least four goals f",
   "392103": "Match kick-off: Al Ahli vs Al Taawoun  • Al Ahli vs Al Taawoun in the Saudi Pro League Round 13. • Broadcast on Thamanya 1. • Commentated by",
-  "392104": "Ipswich Town vs Aston Villa kicks off  • Premier League, Matchday 12, at Portman Road. • Broadcast on beIN SPORTS 1 with commentary by Ahmad"
+  "392104": "Ipswich Town vs Aston Villa kicks off  • Premier League, Matchday 12, at Portman Road. • Broadcast on beIN SPORTS 1 with commentary by Ahmad",
+  "392105": "Elche vs Atlético Madrid kicks off  • La Liga Matchday 14 at Manuel Martínez Valero, broadcast on beIN SPORTS 5 with commentary by Mohamed M",
+  "392106": "Penalty awarded to Atlético Madrid  • Penalty awarded to Atlético Madrid.",
+  "392107": "Grimaldo wins the penalty",
+  "392108": "Goal for Atlético Madrid  • Atlético Madrid scored their first goal through Grimaldo from the penalty spot.",
+  "392109": "Atlético Madrid score their second  ⚽ Lee Kang-in",
+  "392110": "Alekhandru Ghrimaldu's penalty gives Atlético Madrid 1-0 win over Elche  ⚽ Alekhandru Ghrimaldu scored a penalty in the 4th minute for Atlét",
+  "392111": "Atlético Madrid double lead against Elche  • ⚽ Lee Kang-in scored the second goal for Atlético Madrid in the 7th minute [2-0]."
  },
  "sent_recent": {
-  "391886": {
-   "msg_id": 15411,
-   "is_media": true,
-   "src_hash": "d8d05a43b540",
-   "body_hash": "a8b11072b4c8"
-  },
-  "391887": {
-   "msg_id": 15412,
-   "is_media": false,
-   "src_hash": "ab6ebb23ff72",
-   "body_hash": "bcd0acdd1583"
-  },
-  "391888": {
-   "msg_id": 15413,
-   "is_media": false,
-   "src_hash": "9cbf5ba00e3f",
-   "body_hash": "d14932b108d7"
-  },
-  "391889": {
-   "msg_id": 15414,
-   "is_media": true,
-   "src_hash": "70562a91af09",
-   "body_hash": "b0a95aeab8c5"
-  },
-  "391890": {
-   "msg_id": 15415,
-   "is_media": true,
-   "src_hash": "509a84ee2763",
-   "body_hash": "026f71791695"
-  },
-  "391891": {
-   "msg_id": 15416,
-   "is_media": false,
-   "src_hash": "e5190a15714a",
-   "body_hash": "4070b9fddca3"
-  },
-  "391892": {
-   "msg_id": 15417,
-   "is_media": false,
-   "src_hash": "dcb64e1f6a51",
-   "body_hash": "6ebccfcceb6b"
-  },
   "391893": {
    "msg_id": 15418,
    "is_media": false,
@@ -2279,6 +2244,48 @@
    "is_media": false,
    "src_hash": "49a5f58c6ce4",
    "body_hash": "b028e2339e1f"
+  },
+  "392105": {
+   "msg_id": 15634,
+   "is_media": false,
+   "src_hash": "1bafa1fb628a",
+   "body_hash": "f4d8104e7918"
+  },
+  "392106": {
+   "msg_id": 15635,
+   "is_media": false,
+   "src_hash": "60cc95834196",
+   "body_hash": "6afee5728cab"
+  },
+  "392107": {
+   "msg_id": 15636,
+   "is_media": false,
+   "src_hash": "ef1143fbaa39",
+   "body_hash": "18beb84d92f3"
+  },
+  "392108": {
+   "msg_id": 15637,
+   "is_media": false,
+   "src_hash": "612cefe37345",
+   "body_hash": "b148cc1526a8"
+  },
+  "392109": {
+   "msg_id": 15638,
+   "is_media": false,
+   "src_hash": "24bb4f28cfbb",
+   "body_hash": "c49748bb4f65"
+  },
+  "392110": {
+   "msg_id": 15639,
+   "is_media": true,
+   "src_hash": "8017f97d780c",
+   "body_hash": "458abcdd923c"
+  },
+  "392111": {
+   "msg_id": 15640,
+   "is_media": true,
+   "src_hash": "572219115351",
+   "body_hash": "e50f98e1803a"
   }
  },
  "daily_clubs": {
