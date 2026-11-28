@@ -1,10 +1,6 @@
 {
- "offside": 392166,
+ "offside": 392169,
  "seen": [
-  "7ba29a49c71b",
-  "00f0e2c6f93b",
-  "fa14262462ef",
-  "eec046df9e14",
   "2749531a310a",
   "e03b6738f42d",
   "fcabd374bf46",
@@ -300,14 +296,16 @@
   "3341493a6bcb",
   "a91c1d3c7aa2",
   "2809e45e0250",
-  "57382e29d0bf"
+  "57382e29d0bf",
+  "ca5f07e5bc9c",
+  "a2ddcd248d0a",
+  "a8be9d571a22",
+  "647e905d9bbb"
  ],
  "seo_msg": 15677,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391948": 15476,
-  "391949": 15477,
   "391950": 15478,
   "391952": 15479,
   "391953": 15480,
@@ -505,7 +503,9 @@
   "392163": 15690,
   "392164": 15691,
   "392165": 15692,
-  "392166": 15693
+  "392166": 15693,
+  "392167": 15694,
+  "392169": 15695
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 16
+   "ok": 42,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
    "fail": 26
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
+   "ok": 23,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وكيليهير": 1795884043,
-  "جول\r\n\r\nالثالث": 1795889764,
-  "كريستوفر ايير": 1795884342,
-  "كريستوفر": 1795884342,
-  "كايودي يمنع": 1795884656,
-  "كايودي": 1795884947,
-  "يضيع\r\n\r\nكايووددي": 1795884652,
-  "كايووددي": 1795884652,
-  "ينقذها": 1795884652,
-  "ثلاث تسديدات": 1795884647,
   "علي المرمي": 1795884647,
   "تسديدات": 1795884647,
   "المرمي": 1795884647,
@@ -753,7 +743,17 @@
   "ضايع علي": 1795892142,
   "المباراه": 1795892142,
   "وانتصار": 1795892142,
-  "لقطه ضربه": 1795892760
+  "لقطه ضربه": 1795892760,
+  "جاكسون يضيع": 1795893035,
+  "والمرمي فارغ": 1795893035,
+  "جاكسون": 1795893035,
+  "والمرمي": 1795893035,
+  "عرضيه خطييره": 1795893029,
+  "مانزامبي تمرر": 1795893029,
+  "امام جاكسون": 1795893029,
+  "السنغالي كان": 1795893029,
+  "وحيدا امام": 1795893029,
+  "عرضيه": 1795893029
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -910,11 +910,10 @@
   "Julio Enciso": 1795891856.6045792,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
-  "Oliver Provstgaard": 1795892149.3832583
+  "Oliver Provstgaard": 1795892149.3832583,
+  "The Senegal": 1795893031.528564
  },
  "parent_en": {
-  "391941": "Al Hazem vs Al Nassr official lineups  • Official starting line-ups announced for Al Hazem against Al Nassr.",
-  "391942": "Match start: Al Hazm vs Al Nassr  • Al Hazm vs Al Nassr in the Saudi Pro League Round 13. • Kick-off at King Abdullah Stadium. • Broadcast o",
   "391943": "Al-Nassr 1-0 Al-Hazm  ⚽ Samuel Costa scored Al-Nassr's first goal.",
   "391944": "Al-Nassr take the lead against Al-Hazm  • Samy Costa scored the opening goal for Al-Nassr in the 26th minute, making it 1-0.",
   "391946": "Al-Hazm goal disallowed",
@@ -1112,21 +1111,11 @@
   "392163": "Disallowed goal for Atlético Madrid",
   "392164": "Al Ahli edge ahead against Al Taawoun  • Ivan Toney scored Al Ahli's second goal from the penalty spot to make it 2-1",
   "392165": "Penalty incident for Al Ahly",
-  "392166": "Al Ahli take the lead against Al Taawoun  • 72nd minute: Ivan Toney scores Al Ahli's second goal from a penalty, making it 2-1."
+  "392166": "Al Ahli take the lead against Al Taawoun  • 72nd minute: Ivan Toney scores Al Ahli's second goal from a penalty, making it 2-1.",
+  "392167": "Dangerous cross goes begging  • Manzambi delivers a dangerous cross that somehow flashes right past Jackson. • The Senegal forward was left ",
+  "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal."
  },
  "sent_recent": {
-  "391948": {
-   "msg_id": 15476,
-   "is_media": true,
-   "src_hash": "327388dec58a",
-   "body_hash": "2edb90184bd2"
-  },
-  "391949": {
-   "msg_id": 15477,
-   "is_media": true,
-   "src_hash": "d106f65bfbd4",
-   "body_hash": "7aa0b8ef7ab6"
-  },
   "391950": {
    "msg_id": 15478,
    "is_media": true,
@@ -2314,6 +2303,18 @@
    "is_media": true,
    "src_hash": "2809e45e0250",
    "body_hash": "57382e29d0bf"
+  },
+  "392167": {
+   "msg_id": 15694,
+   "is_media": false,
+   "src_hash": "ca5f07e5bc9c",
+   "body_hash": "a2ddcd248d0a"
+  },
+  "392169": {
+   "msg_id": 15695,
+   "is_media": true,
+   "src_hash": "a8be9d571a22",
+   "body_hash": "647e905d9bbb"
   }
  },
  "daily_clubs": {
