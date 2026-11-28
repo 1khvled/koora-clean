@@ -1,14 +1,6 @@
 {
- "offside": 392137,
+ "offside": 392141,
  "seen": [
-  "ca734bc5e4d3",
-  "ce262d471548",
-  "ea1842ed800d",
-  "91c450e57d12",
-  "38b87fe21b95",
-  "e5d3a6ebbe13",
-  "49b4be866779",
-  "9b66b9b2e47d",
   "ba648190b623",
   "0295708040f1",
   "b54c58447773",
@@ -300,16 +292,20 @@
   "1bd6b4965c8d",
   "42229dfc4914",
   "67a08ac2b6f1",
-  "01a351ce0d2a"
+  "01a351ce0d2a",
+  "cfb73d178e2a",
+  "1cd6270f4ab8",
+  "1be6bf6a3387",
+  "8749061ebd54",
+  "480804feb28d",
+  "d3c839fb9140",
+  "2eb9e9fa2543",
+  "c6969e929282"
  ],
  "seo_msg": 15652,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391920": 15448,
-  "391921": 15449,
-  "391922": 15450,
-  "391923": 15451,
   "391924": 15452,
   "391925": 15453,
   "391926": 15454,
@@ -505,7 +501,11 @@
   "392134": 15664,
   "392135": 15665,
   "392136": 15666,
-  "392137": 15667
+  "392137": 15667,
+  "392138": 15668,
+  "392139": 15669,
+  "392140": 15670,
+  "392141": 15671
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 16
+   "ok": 38,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 23
+   "fail": 24
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
-   "fail": 35
+   "ok": 24,
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 19
+   "fail": 20
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 19
+   "fail": 20
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 8,
-   "fail": 13
+   "fail": 14
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 1,
-   "fail": 11
+   "fail": 12
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 11
+   "fail": 12
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 3,
-   "fail": 6
+   "fail": 7
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 2,
-   "fail": 7
+   "fail": 8
   }
  },
  "unknown_ar_names": {
-  "يوروو": 1795883144,
-  "قاددم": 1795883139,
-  "عالمي صاروخ": 1795883131,
-  "صاروخ": 1795883131,
-  "سححر اسود": 1795883598,
   "اولد ترافورد": 1795885539,
   "ترافورد": 1795883598,
   "اليووم": 1795883598,
@@ -684,7 +679,7 @@
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
   "بدايه": 1795889445,
-  "الجوله الثانيه": 1795887358,
+  "الجوله الثانيه": 1795890067,
   "احمد البلوشي": 1795887358,
   "سليمان الشريف": 1795887334,
   "الجوله": 1795887334,
@@ -709,12 +704,12 @@
   "اييممرسسون": 1795888463,
   "جول \r\n\r\nالتعادل": 1795888458,
   "ابسسوييتش ضدد": 1795888458,
-  "التعادل": 1795888591,
+  "التعادل": 1795890073,
   "ابسسوييتش": 1795888458,
   "الفييلا": 1795888458,
   "مانزامبي": 1795888274,
   "ايبسويتش تاون": 1795888884,
-  "يوهان مانزامبي": 1795888274,
+  "يوهان مانزامبي": 1795890067,
   "ايبسويتش": 1795888884,
   "يوهان": 1795888274,
   "اسيست مانزامبي": 1795888268,
@@ -724,13 +719,13 @@
   "تاون كامل": 1795888675,
   "اوليفر بروفستغارد": 1795888669,
   "ماتيا زاكاني": 1795888669,
-  "نهايه": 1795888669,
+  "نهايه": 1795890067,
   "ايمرسون": 1795888591,
   "مارتيم نيتو": 1795888990,
   "مارتيم": 1795888990,
   "اعاده": 1795888927,
-  "جواو غوميز": 1795888884,
-  "باو توريس": 1795888884,
+  "جواو غوميز": 1795890067,
+  "باو توريس": 1795890067,
   "غوميز": 1795888884,
   "توريس": 1795888884,
   "فييلا ضدد": 1795888866,
@@ -746,14 +741,19 @@
   "الثالث": 1795889764,
   "خوليان": 1795889764,
   "الفارييز": 1795889764,
-  "الاهلي": 1795889742,
+  "الاهلي": 1795890073,
   "نذير بايرامي": 1795889742,
-  "التعاون": 1795889742,
+  "التعاون": 1795890073,
   "بايرامي": 1795889742,
   "نيديم باجرامي": 1795889738,
   "نيديم": 1795889738,
   "باجرامي": 1795889738,
-  "التعااون": 1795889732
+  "التعااون": 1795889732,
+  "ايفان توني": 1795890073,
+  "ايفان": 1795890073,
+  "ادوارد سبيرتسيان": 1795890073,
+  "ابسويتش تاون": 1795890067,
+  "التعادل الاهلي": 1795890032
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -854,8 +854,8 @@
   "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
-  "Aston Villa": 1795888986.717855,
-  "Ipswich Town": 1795888923.599436,
+  "Aston Villa": 1795890069.675539,
+  "Ipswich Town": 1795890069.675539,
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
@@ -892,16 +892,16 @@
   "Oliver Provestgaard": 1795888671.327271,
   "Mattia Zaccagni": 1795888671.327271,
   "Martim Neto": 1795889025.0126724,
-  "Pau Torres": 1795888923.599436,
-  "João Gomes": 1795888923.599436,
+  "Pau Torres": 1795890069.675539,
+  "João Gomes": 1795890069.675539,
   "Nadim Bajrami": 1795889761.701945,
-  "Al-Taawoun": 1795889761.701945
+  "Al-Taawoun": 1795890097.2067354,
+  "Ivan Toney": 1795890097.2067354,
+  "Al-Ahli": 1795890097.2067354,
+  "Eduard Spertsyan": 1795890097.2067354,
+  "Yoann Manzampe": 1795890069.675539
  },
  "parent_en": {
-  "391912": "Chelsea's dismal run in the Premier League  • Chelsea have lost 14 of their 23 Premier League matches since the start of March, more than an",
-  "391913": "Chelsea suffer poor run of form  • Chelsea have lost 4 of their last 5 matches.",
-  "391914": "Xabi Alonso struggles early at Chelsea  • Xabi Alonso has lost 6 of his first 15 matches across all competitions with Chelsea, matching his ",
-  "391915": "Morgan Gibbs-White praises special atmosphere  • Morgan Gibbs-White: This is what City Ground nights are truly all about.",
   "391916": "Chelsea's record with and without João Pedro  • Chelsea took 4 wins, 1 draw and 1 defeat in the Premier League this season with João Pedro, ",
   "391917": "David Raya in line to face Manchester City  • David Raya is expected to be fit to play for Arsenal against Manchester City.",
   "391918": "Xabi Alonso speaks on confidence issues  • Xabi Alonso believes the team's main problem is a lack of confidence.",
@@ -1097,33 +1097,13 @@
   "392134": "Al-Taawoun take the lead against Al Ahli  • Al-Taawoun scored their first goal in the 39th minute against Al Ahli, making it 1-0. ⚽️ Nadim B",
   "392135": "Atlético Madrid third goal  ⚽️ Julián Álvarez scored Atlético Madrid's 3rd goal.",
   "392136": "Atlético Madrid extend lead over Elche  • 41st minute: Atlético Madrid score their third goal against Elche [3-1]. ⚽ Julián Álvarez scored, ",
-  "392137": "Atlético Madrid goal replay"
+  "392137": "Atlético Madrid goal replay",
+  "392138": "Al-Ahli and Al-Taawoun draw  • Al-Ahli draw 1-1 against Al-Taawoun.",
+  "392139": "Ivan Toney",
+  "392140": "Half-time: Ipswich Town 1-2 Aston Villa  ⚽ Ipswich Town 1-2 Aston Villa ⚽️ Emerson scored. ⚽ Alisson scored, assisted by Yoann Manzampe. ⚽ J",
+  "392141": "Al-Ahli level against Al-Taawoun  • ⚽️ Ivan Toney scored Al-Ahli's 45+2nd-minute equalising goal, assisted by Eduard Spertsyan, making it 1-"
  },
  "sent_recent": {
-  "391920": {
-   "msg_id": 15448,
-   "is_media": true,
-   "src_hash": "beb69c5d04ca",
-   "body_hash": "e8671fe67a34"
-  },
-  "391921": {
-   "msg_id": 15449,
-   "is_media": true,
-   "src_hash": "a3d9618f89a9",
-   "body_hash": "1465e296222f"
-  },
-  "391922": {
-   "msg_id": 15450,
-   "is_media": false,
-   "src_hash": "2138b613faf6",
-   "body_hash": "d101b04c4178"
-  },
-  "391923": {
-   "msg_id": 15451,
-   "is_media": true,
-   "src_hash": "37e5fd30464a",
-   "body_hash": "2f2c551a720f"
-  },
   "391924": {
    "msg_id": 15452,
    "is_media": true,
@@ -2299,6 +2279,30 @@
    "is_media": true,
    "src_hash": "67a08ac2b6f1",
    "body_hash": "01a351ce0d2a"
+  },
+  "392138": {
+   "msg_id": 15668,
+   "is_media": false,
+   "src_hash": "cfb73d178e2a",
+   "body_hash": "1cd6270f4ab8"
+  },
+  "392139": {
+   "msg_id": 15669,
+   "is_media": false,
+   "src_hash": "1be6bf6a3387",
+   "body_hash": "8749061ebd54"
+  },
+  "392140": {
+   "msg_id": 15670,
+   "is_media": true,
+   "src_hash": "480804feb28d",
+   "body_hash": "d3c839fb9140"
+  },
+  "392141": {
+   "msg_id": 15671,
+   "is_media": true,
+   "src_hash": "2eb9e9fa2543",
+   "body_hash": "c6969e929282"
   }
  },
  "daily_clubs": {
