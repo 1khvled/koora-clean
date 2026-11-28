@@ -1,14 +1,6 @@
 {
- "offside": 392154,
+ "offside": 392159,
  "seen": [
-  "ddb412635002",
-  "68a934b59426",
-  "3235b610aaf7",
-  "b88b6276642e",
-  "1c4b7acc0ec2",
-  "1c6410d676fa",
-  "afdb39da0e5b",
-  "6bbc4e4c47d7",
   "a20f7d196d40",
   "f88a24dd3cb9",
   "7d3692011e51",
@@ -300,16 +292,20 @@
   "370c066f1ebd",
   "7122512a6b07",
   "5618f84cebf0",
-  "c903d5590715"
+  "c903d5590715",
+  "ba389f0e1c4f",
+  "253c871eb08c",
+  "46a8f1dffa4b",
+  "4ee84db1af36",
+  "360bea4517b0",
+  "fd530de416cc",
+  "139db1bfe894",
+  "b8a4fa75c38a"
  ],
  "seo_msg": 15677,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391936": 15462,
-  "391937": 15463,
-  "391938": 15467,
-  "391939": 15468,
   "391940": 15469,
   "391941": 15470,
   "391942": 15472,
@@ -505,7 +501,11 @@
   "392151": 15680,
   "392152": 15681,
   "392153": 15682,
-  "392154": 15683
+  "392154": 15683,
+  "392155": 15684,
+  "392156": 15685,
+  "392157": 15686,
+  "392159": 15687
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
    "fail": 26
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
+   "ok": 22,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كوفنتري سيتي": 1795884941,
-  "غابرييل غودمندسون": 1795883426,
-  "كوفنتري": 1795883426,
-  "غابرييل": 1795883426,
-  "خطيره شادي": 1795883763,
-  "خطيره": 1795883763,
-  "شادي يضيع": 1795883759,
   "خروج دورغو": 1795883756,
   "ودخول لايسي": 1795883756,
   "ودخول": 1795883756,
@@ -678,13 +671,13 @@
   "اييممرسسون": 1795888463,
   "جول \r\n\r\nالتعادل": 1795888458,
   "ابسسوييتش ضدد": 1795888458,
-  "التعادل": 1795890073,
+  "التعادل": 1795891835,
   "ابسسوييتش": 1795888458,
   "الفييلا": 1795888458,
   "مانزامبي": 1795888274,
-  "ايبسويتش تاون": 1795888884,
+  "ايبسويتش تاون": 1795891835,
   "يوهان مانزامبي": 1795890067,
-  "ايبسويتش": 1795888884,
+  "ايبسويتش": 1795891835,
   "يوهان": 1795888274,
   "اسيست مانزامبي": 1795888268,
   "غوستاف ايزاكسين": 1795888669,
@@ -741,19 +734,26 @@
   "نادي لانس": 1795890965,
   "امام انجيه": 1795890965,
   "الرسميه لمواجهه": 1795891690,
-  "تشكيله": 1795891690,
+  "تشكيله": 1795891860,
   "الرسميه": 1795891690,
-  "لمواجهه": 1795891690,
+  "لمواجهه": 1795891860,
   "بوبا سانغاري": 1795891546,
   "سانغاري": 1795891546,
   "جيرمان": 1795891546,
   "فاليرا": 1795891546,
   "جيرمان فاليرا": 1795891546,
   "اسيست جيرمان": 1795891542,
-  "اسيست": 1795891542,
+  "اسيست": 1795891831,
   "اتليتكو مدريد": 1795891535,
   "اتليتكو": 1795891535,
-  "مدريد": 1795891535
+  "مدريد": 1795891535,
+  "ليف دافيس": 1795891835,
+  "خوليو انسيسو": 1795891835,
+  "دافيس": 1795891835,
+  "اسيست خوليو": 1795891831,
+  "خوليو": 1795891831,
+  "انسيسو": 1795891831,
+  "التعادل ايبسويتش": 1795891826
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795891692.3202462,
+  "Real Madrid": 1795891861.9472659,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -854,8 +854,8 @@
   "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
-  "Aston Villa": 1795890069.675539,
-  "Ipswich Town": 1795890069.675539,
+  "Aston Villa": 1795891856.6045792,
+  "Ipswich Town": 1795891856.6045792,
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
@@ -905,13 +905,12 @@
   "Alex Baena": 1795890347.0256982,
   "Nedim Bajrami": 1795890342.1275563,
   "Buba Sangaré": 1795891580.7709315,
-  "Germán Valera": 1795891580.7709315
+  "Germán Valera": 1795891580.7709315,
+  "Deportivo Alavés": 1795891861.9472659,
+  "Julio Enciso": 1795891856.6045792,
+  "Leif Davis": 1795891856.6045792
  },
  "parent_en": {
-  "391929": "Casemiro goal disallowed for offside  • The disallowed goal came from a free-kick assist by Messi.",
-  "391930": "Casemiro disallowed goal ruled out  • Casemiro had a goal disallowed, with the assist provided by Messi.",
-  "391932": "Columbus Crew lead Inter Miami 1-0  • Columbus Crew scored their first goal against Inter Miami, making it 1-0.",
-  "391933": "Late strike ends Inter Miami title defense  • Santi Rodríguez scored a decisive 90+2nd-minute goal to end Inter Miami's hopes of defending t",
   "391934": "Columbus Crew strike late against Inter Miami  • ⚽️ Santiago Rodríguez scored the first goal for Columbus Crew, assisted by Anass Zaroury, i",
   "391935": "Columbus Crew edge Inter Miami  • Santiago Rodríguez scored, assisted by Anass Zaroury, as Columbus Crew beat Inter Miami 1-0.",
   "391936": "Inter Miami eliminated from MLS Cup Playoffs  • Defending champions Inter Miami exited the MLS Cup Playoffs in the first round to end their ",
@@ -1107,33 +1106,13 @@
   "392151": "Goal for Buba Sangaré  • Buba Sangaré scored, assisted by Germán Valera.",
   "392152": "Elche extend lead over Atlético Madrid  • The second goal for Elche against Atlético Madrid came in the 49th minute, making it 2-3. ⚽ Buba S",
   "392153": "Elche goal replay",
-  "392154": "Real Madrid starting lineup announced  • Real Madrid revealed their official starting lineup to face Alavés."
+  "392154": "Real Madrid starting lineup announced  • Real Madrid revealed their official starting lineup to face Alavés.",
+  "392155": "Ipswich Town and Aston Villa draw  • Ipswich Town and Aston Villa played out a 2-2 draw.",
+  "392156": "Davies scored, assisted by Julio Enciso",
+  "392157": "Ipswich Town draw level against Aston Villa  ⚽ Leif Davis scored the 57th-minute equalising goal for Ipswich Town, assisted by Julio Enciso ",
+  "392159": "Real Madrid lineup for Deportivo Alavés"
  },
  "sent_recent": {
-  "391936": {
-   "msg_id": 15462,
-   "is_media": true,
-   "src_hash": "cad56367bddc",
-   "body_hash": "9882ec6ec071"
-  },
-  "391937": {
-   "msg_id": 15463,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "391938": {
-   "msg_id": 15467,
-   "is_media": true,
-   "src_hash": "11cc047248f1",
-   "body_hash": "d3e74a29a7c4"
-  },
-  "391939": {
-   "msg_id": 15468,
-   "is_media": true,
-   "src_hash": "15767e736730",
-   "body_hash": "c9e600643be8"
-  },
   "391940": {
    "msg_id": 15469,
    "is_media": true,
@@ -2309,6 +2288,30 @@
    "is_media": true,
    "src_hash": "5618f84cebf0",
    "body_hash": "c903d5590715"
+  },
+  "392155": {
+   "msg_id": 15684,
+   "is_media": false,
+   "src_hash": "ba389f0e1c4f",
+   "body_hash": "253c871eb08c"
+  },
+  "392156": {
+   "msg_id": 15685,
+   "is_media": false,
+   "src_hash": "46a8f1dffa4b",
+   "body_hash": "4ee84db1af36"
+  },
+  "392157": {
+   "msg_id": 15686,
+   "is_media": true,
+   "src_hash": "360bea4517b0",
+   "body_hash": "fd530de416cc"
+  },
+  "392159": {
+   "msg_id": 15687,
+   "is_media": true,
+   "src_hash": "139db1bfe894",
+   "body_hash": "b8a4fa75c38a"
   }
  },
  "daily_clubs": {
