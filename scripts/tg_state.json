@@ -1,10 +1,6 @@
 {
- "offside": 391963,
+ "offside": 391965,
  "seen": [
-  "8979e0439aee",
-  "c40c1bb9d27c",
-  "a640f67fd1fc",
-  "96c57957ef57",
   "8f40f25ac35e",
   "186c5337bd97",
   "9902400e8689",
@@ -300,14 +296,16 @@
   "1140872daf28",
   "b9e204a58260",
   "6510e4b28fa5",
-  "be5db20f0ae6"
+  "be5db20f0ae6",
+  "b984cbb2f99a",
+  "ffb60d0783c0",
+  "5a72293764ac",
+  "5963205ecfa0"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391738": 15263,
-  "391739": 15264,
   "391741": 15267,
   "391742": 15268,
   "391743": 15269,
@@ -505,7 +503,9 @@
   "391960": 15487,
   "391961": 15488,
   "391962": 15489,
-  "391963": 15490
+  "391963": 15490,
+  "391964": 15491,
+  "391965": 15492
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 45,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 3,
    "fail": 7
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 7,
+   "ok": 8,
    "fail": 10
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,17 +554,13 @@
   }
  },
  "unknown_ar_names": {
-  "النصيري": 1795806941,
-  "بعد مراجعه": 1795806936,
-  "مراجعه": 1795806936,
-  "يحتسب": 1795814231,
   "حسام عوار": 1795807821,
   "نهايه المباراه": 1795875341,
   "نهايه": 1795875341,
-  "المباراه": 1795875936,
+  "المباراه": 1795876573,
   "الجوله الثانيه": 1795816592,
   "عامر الخوذيري": 1795809948,
-  "بدايه": 1795875936,
+  "بدايه": 1795876573,
   "الممتاز": 1795816836,
   "جول \r\n\r\nالاوول": 1795810221,
   "الاوول": 1795810221,
@@ -750,10 +746,14 @@
   "منتخب مصر": 1795874736,
   "اسماعيل": 1795874736,
   "محمود": 1795874736,
-  "بدايه المباراه": 1795875936,
+  "بدايه المباراه": 1795876573,
   "مدحت شلبي": 1795875936,
   "سجله كوليبالي": 1795876267,
-  "كوليبالي": 1795876267
+  "كوليبالي": 1795876267,
+  "الجوله الحاديه": 1795876573,
+  "منقوله عبر": 1795876573,
+  "عصام عبده": 1795876573,
+  "للهلال": 1795876538
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -806,7 +806,7 @@
   "Samy Costa": 1795870034.740319,
   "Al-Hilal": 1795876270.2447894,
   "Al-Ettifaq": 1795876270.2447894,
-  "Bayern Munich": 1795872945.3662713,
+  "Bayern Munich": 1795876576.3414004,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
@@ -819,7 +819,10 @@
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
   "Medhat Shalabi": 1795875940.0459876,
-  "Ego Stadium": 1795875940.0459876
+  "Ego Stadium": 1795875940.0459876,
+  "Bundesliga Round": 1795876576.3414004,
+  "Essam Abdo": 1795876576.3414004,
+  "Disallowed Al-Hilal": 1795876567.6568952
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -902,7 +905,9 @@
   "391960": "Manchester City and Newcastle tracking Ahmed Safwat  • Manchester City and Newcastle are monitoring Egypt youth international Ahmed Safwat.",
   "391961": "Al-Hazem 0-1 Al-Nassr  • ⚽️ Samu Costa scored for Al-Nassr",
   "391962": "Match kick-off: Al-Ettifaq vs Al-Hilal  • Al-Ettifaq vs Al-Hilal in the Saudi Pro League Matchday 13. • Broadcast on Thamanya 1. • Commentat",
-  "391963": "Disallowed goal for Al-Hilal against Al-Ettifaq • Koulibaly scored the first goal for Al-Hilal against Al-Ettifaq [0-1], but it was ruled ou"
+  "391963": "Disallowed goal for Al-Hilal against Al-Ettifaq • Koulibaly scored the first goal for Al-Hilal against Al-Ettifaq [0-1], but it was ruled ou",
+  "391964": "Disallowed Al-Hilal goal",
+  "391965": "Match start: Hamburg vs Bayern Munich  • Hamburg vs Bayern Munich kick off in the Bundesliga Round 11. • The match is being broadcast on Sha"
  },
  "sent_recent": {
   "391868": {
@@ -1408,6 +1413,18 @@
    "is_media": false,
    "src_hash": "6510e4b28fa5",
    "body_hash": "be5db20f0ae6"
+  },
+  "391964": {
+   "msg_id": 15491,
+   "is_media": true,
+   "src_hash": "b984cbb2f99a",
+   "body_hash": "ffb60d0783c0"
+  },
+  "391965": {
+   "msg_id": 15492,
+   "is_media": true,
+   "src_hash": "5a72293764ac",
+   "body_hash": "5963205ecfa0"
   }
  },
  "daily_clubs": {
