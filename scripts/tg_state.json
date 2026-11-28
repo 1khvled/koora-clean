@@ -1,10 +1,6 @@
 {
- "offside": 392074,
+ "offside": 392079,
  "seen": [
-  "c1fe298be6da",
-  "8afbbdd16a64",
-  "73abf46cd884",
-  "3bf47bea930a",
   "baf4afb0618c",
   "85ded23a6543",
   "4fbce090f4de",
@@ -300,15 +296,16 @@
   "52ef2d98f867",
   "a56da0199ca7",
   "5dfcef0e74a1",
-  "20a2f32a3c77"
+  "20a2f32a3c77",
+  "cb88f481e388",
+  "b6d1c25e81b7",
+  "65a35602c417",
+  "cf17fa7f16ae"
  ],
- "seo_msg": 15584,
+ "seo_msg": 15606,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391854": 15382,
-  "391855": 15383,
-  "391856": 15384,
   "391857": 15385,
   "391858": 15386,
   "391859": 15387,
@@ -505,7 +502,10 @@
   "392071": 15599,
   "392072": 15600,
   "392073": 15601,
-  "392074": 15602
+  "392074": 15602,
+  "392075": 15603,
+  "392077": 15604,
+  "392078": 15605
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 10
+   "ok": 48,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 8,
+   "ok": 9,
    "fail": 16
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 23
+   "fail": 24
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عرضيه دالوت": 1795878942,
-  "جايت راسيه": 1795878942,
-  "عرضيه": 1795878942,
   "دالوت": 1795883576,
   "راسيه": 1795878942,
   "بعييده": 1795878942,
@@ -689,7 +686,7 @@
   "علي التوالي": 1795883250,
   "الاصابات مشكله": 1795883250,
   "التعثر": 1795883250,
-  "الثالث": 1795883759,
+  "الثالث": 1795884336,
   "التوالي": 1795883250,
   "اسيست غودمونسون": 1795883246,
   "اسيست": 1795883246,
@@ -753,7 +750,10 @@
   "يمر ويسدد": 1795884043,
   "وكيليهير يتصدي": 1795884043,
   "ويسدد": 1795884043,
-  "وكيليهير": 1795884043
+  "وكيليهير": 1795884043,
+  "جول\r\n\r\nالثالث": 1795884336,
+  "كريستوفر ايير": 1795884342,
+  "كريستوفر": 1795884342
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795883752.9891388,
+  "Manchester United": 1795884370.2286115,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795883569.5214448,
   "Coventry City": 1795883452.6382792,
@@ -860,7 +860,8 @@
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
   "Gabriel Gudmundsson": 1795883452.6382792,
-  "Caoimhin Kelleher": 1795884043.6725929
+  "Caoimhin Kelleher": 1795884043.6725929,
+  "Kristoffer Ajer": 1795884370.2286115
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -1045,7 +1046,9 @@
   "392071": "Dangerous chance for Shadi",
   "392072": "Lassi nearly opens the scoring  • Lassi came close to scoring the first goal.",
   "392073": "Caoimhin Kelleher denies shot  • Caoimhin Kelleher makes the save as the opponent shoots.",
-  "392074": "Lassey nearly scored"
+  "392074": "Lassey nearly scored",
+  "392075": "Brentford score third goal  • Kristoffer Ajer scored the third goal for Brentford.",
+  "392077": "Third goal for Brentford against Manchester United  ⚽ Kristoffer Ajer scored the third goal for Brentford against Manchester United in the 8"
  },
  "sent_recent": {
   "391868": {
@@ -2175,6 +2178,24 @@
    "is_media": true,
    "src_hash": "5dfcef0e74a1",
    "body_hash": "20a2f32a3c77"
+  },
+  "392075": {
+   "msg_id": 15603,
+   "is_media": false,
+   "src_hash": "cb88f481e388",
+   "body_hash": "b6d1c25e81b7"
+  },
+  "392077": {
+   "msg_id": 15604,
+   "is_media": true,
+   "src_hash": "65a35602c417",
+   "body_hash": "cf17fa7f16ae"
+  },
+  "392078": {
+   "msg_id": 15605,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
