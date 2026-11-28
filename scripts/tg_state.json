@@ -1,24 +1,6 @@
 {
- "offside": 392197,
+ "offside": 392208,
  "seen": [
-  "76cfa408f877",
-  "abd290a71f00",
-  "74189d7154a1",
-  "f1a96ce3e1f1",
-  "398660ae50ea",
-  "a983104631cd",
-  "7efcbdd227d4",
-  "bf7b76732d9c",
-  "69bb4ec704fa",
-  "69c8393b5582",
-  "52a6ddff633b",
-  "3be55341bd3f",
-  "05e8da76a304",
-  "b29cf4ffd3cd",
-  "1bb1463fc937",
-  "7e70c5e9c711",
-  "3eed97ea62cc",
-  "db0a06aabd75",
   "00c96b494fa5",
   "93a3799c7d0d",
   "5b2b9b45fa2b",
@@ -300,22 +282,30 @@
   "385dbe5daea0",
   "019fece4b5eb",
   "2332eaee39c1",
-  "39cd84d20511"
+  "39cd84d20511",
+  "7e24e9165bce",
+  "641f75b62467",
+  "s:ea6f9aa39701",
+  "46ea57d9b1e1",
+  "6313094b0412",
+  "fd2c4d19b889",
+  "f37f5774ccce",
+  "4fadfe74dfc5",
+  "9c339ac1ab4e",
+  "8545dc506199",
+  "5738ff55b237",
+  "22743eee8ef0",
+  "6248670f83d4",
+  "f11470de99d1",
+  "512c3da249c0",
+  "2fa7587ee5bd",
+  "b189dd664f4c",
+  "4f3e25822150"
  ],
  "seo_msg": 15726,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391981": 15508,
-  "391982": 15509,
-  "391983": 15510,
-  "391985": 15511,
-  "391986": 15512,
-  "391987": 15513,
-  "391988": 15514,
-  "391989": 15515,
-  "391990": 15518,
-  "391991": 15519,
   "391993": 15520,
   "391994": 15521,
   "391995": 15522,
@@ -505,7 +495,17 @@
   "392194": 15722,
   "392195": 15723,
   "392196": 15724,
-  "392197": 15725
+  "392197": 15725,
+  "392198": 15728,
+  "392199": 15729,
+  "392200": 15730,
+  "392201": 15731,
+  "392202": 15732,
+  "392203": 15733,
+  "392204": 15734,
+  "392206": 15735,
+  "392207": 15736,
+  "392208": 15737
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,39 +513,39 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 15
+   "ok": 37,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 31
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
-   "fail": 31
+   "ok": 23,
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 26
+   "fail": 28
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 26
+   "fail": 28
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 11,
-   "fail": 18
+   "fail": 20
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 2,
-   "fail": 15
+   "ok": 3,
+   "fail": 16
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 16
+   "fail": 17
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 3,
+   "ok": 4,
    "fail": 10
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
@@ -554,26 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "حال فاز": 1795885234,
-  "هال سيتي": 1795885234,
-  "يستمر": 1795885234,
-  "الانهيار": 1795885234,
-  "يحقق الفوز": 1795885539,
-  "منذ عام": 1795885846,
-  "لينهي انتظارا": 1795885539,
-  "الفوز": 1795885539,
-  "انتصار خلال": 1795885532,
-  "الممتاز للمره": 1795885532,
-  "تحقيق": 1795885532,
-  "انتصار": 1795885532,
-  "مباريات": 1795885532,
-  "مباراتين متتاليتين": 1795885846,
-  "علي الاقل": 1795885846,
-  "مباراتين": 1795885846,
-  "متتاليتين": 1795885846,
-  "هتافات جماهير": 1795885841,
-  "مان يونايتد": 1795885841,
-  "صافره النهايه": 1795885841,
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
   "بدايه المباراه": 1795896358,
@@ -753,7 +733,27 @@
   "تسدديدده سسهلهه": 1795897233,
   "تسدديدده": 1795897233,
   "سسهلهه": 1795897233,
-  "للحارسس": 1795897233
+  "للحارسس": 1795897233,
+  "مارتينيز": 1795897631,
+  "توني مارتينيز": 1795897631,
+  "يبدو انها": 1795897625,
+  "خططا ككاررثي": 1795897620,
+  "ككاررثي": 1795897620,
+  "هاووسن": 1795897620,
+  "ييرفضض الاححتفاال": 1795897611,
+  "ييرفضض": 1795897611,
+  "الاححتفاال": 1795897611,
+  "للضضييوف": 1795897607,
+  "السسانتيياغوو": 1795897607,
+  "مارييانوو دييازز": 1795897603,
+  "مارييانوو": 1795897603,
+  "دييازز": 1795897603,
+  "يينفردد وفيينيي": 1795897546,
+  "ييخططا بالتممريير": 1795897546,
+  "يينفردد": 1795897546,
+  "وفيينيي": 1795897546,
+  "ييخططا": 1795897546,
+  "بالتممريير": 1795897546
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795896360.9294717,
+  "Real Madrid": 1795897664.2374458,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -906,7 +906,7 @@
   "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
-  "Deportivo Alavés": 1795891861.9472659,
+  "Deportivo Alavés": 1795897664.2374458,
   "Julio Enciso": 1795893974.1735537,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
@@ -923,23 +923,16 @@
   "Inter Milan": 1795895449.4645739,
   "Stadio Giuseppe Meazza": 1795895449.4645739,
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
-  "Santiago Bernabéu": 1795896360.9294717,
+  "Santiago Bernabéu": 1795897608.2208421,
   "Ali Mohamed Ali": 1795896360.9294717,
   "Senny Mayulu": 1795897338.385049,
   "Drou Fernández": 1795897338.385049,
   "Inter Milan's": 1795897265.4243636,
-  "Lautaro Martínez": 1795897265.4243636
+  "Lautaro Martínez": 1795897265.4243636,
+  "Toni Martínez": 1795897664.2374458,
+  "Mariano Díaz": 1795897603.8895755
  },
  "parent_en": {
-  "391974": "Maguire hits the crossbar  • Maguire missed a golden chance as his effort hit the crossbar.",
-  "391975": "Al-Ettifaq 1-1 Al-Hilal  • Al-Ettifaq 1-1 Al-Hilal at the end of the first half in the 13th round of the Saudi Pro League • Al-Ettifaq 1-1 A",
-  "391976": "Maguire misses chance",
-  "391977": "Maguire header saved easily",
-  "391978": "Dalot cross goes wide  • Dalot delivered a cross that was met with a wayward header from Bruno.",
-  "391979": "Brilliant Manchester United start  • Manchester United made a fantastic start today.",
-  "391980": "Senne Lammens pulls off a brilliant save  • Senne Lammens pulls off a brilliant save.",
-  "391981": "Senne Lammens makes a crucial save  • Senne Lammens pulled off a vital save.",
-  "391982": "Joshua Kimmich sent off",
   "391983": "Half-time score in the Bundesliga  • ⚽️ Hamburg 0-0 Bayern Munich • 🇩🇪🔴 Joshua Kimmich was sent off",
   "391985": "Dorgoo misses early chance • Dorgoo missed the first chance.",
   "391986": "Dangerous Manchester United",
@@ -1130,69 +1123,18 @@
   "392194": "Mbappé makes it look easy",
   "392195": "Senny Mayulu scores first for Paris Saint-Germain against Lorient  • Senny Mayulu scored the first goal for Paris Saint-Germain against Lori",
   "392196": "Paris Saint-Germain 1-0 Lorient  ⚽️ Senny Mayulu scored in the 32nd minute, assisted by Drou Fernández.",
-  "392197": "Paris goal replay"
+  "392197": "Paris goal replay",
+  "392198": "Mbappé hesitant, fiiinii plans a pass",
+  "392199": "Goal  • Goal scored.",
+  "392200": "Alavés score first goal  • Alavés scored the first goal.",
+  "392201": "Mariano Díaz  • Mariano Díaz.",
+  "392202": "Away opener at the Santiago Bernabéu  • The away side scored the opening goal at the Santiago Bernabéu.",
+  "392203": "Refuses to celebrate",
+  "392206": "Howson catastrophic error",
+  "392207": "Toni Martínez goal check",
+  "392208": "Deportivo Alavés lead Real Madrid  • Toni Martínez scored the opening goal in the 22nd minute to put Deportivo Alavés 1-0 up against Real Ma"
  },
  "sent_recent": {
-  "391981": {
-   "msg_id": 15508,
-   "is_media": true,
-   "src_hash": "62c417526b0c",
-   "body_hash": "1290107ba042"
-  },
-  "391982": {
-   "msg_id": 15509,
-   "is_media": false,
-   "src_hash": "2178d2dadcaa",
-   "body_hash": "b94f57f03270"
-  },
-  "391983": {
-   "msg_id": 15510,
-   "is_media": true,
-   "src_hash": "5eff465bc376",
-   "body_hash": "d840afeeec70"
-  },
-  "391985": {
-   "msg_id": 15511,
-   "is_media": false,
-   "src_hash": "7b7812778c27",
-   "body_hash": "617bcad87223"
-  },
-  "391986": {
-   "msg_id": 15512,
-   "is_media": true,
-   "src_hash": "3508c5f34551",
-   "body_hash": "a3e054b107b3"
-  },
-  "391987": {
-   "msg_id": 15513,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "46ea57d9b1e1"
-  },
-  "391988": {
-   "msg_id": 15514,
-   "is_media": false,
-   "src_hash": "ddb412635002",
-   "body_hash": "68a934b59426"
-  },
-  "391989": {
-   "msg_id": 15515,
-   "is_media": false,
-   "src_hash": "3235b610aaf7",
-   "body_hash": "b88b6276642e"
-  },
-  "391990": {
-   "msg_id": 15518,
-   "is_media": true,
-   "src_hash": "1c4b7acc0ec2",
-   "body_hash": "1c6410d676fa"
-  },
-  "391991": {
-   "msg_id": 15519,
-   "is_media": true,
-   "src_hash": "afdb39da0e5b",
-   "body_hash": "6bbc4e4c47d7"
-  },
   "391993": {
    "msg_id": 15520,
    "is_media": false,
@@ -2332,6 +2274,66 @@
    "is_media": true,
    "src_hash": "2332eaee39c1",
    "body_hash": "39cd84d20511"
+  },
+  "392198": {
+   "msg_id": 15728,
+   "is_media": false,
+   "src_hash": "7e24e9165bce",
+   "body_hash": "641f75b62467"
+  },
+  "392199": {
+   "msg_id": 15729,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "46ea57d9b1e1"
+  },
+  "392200": {
+   "msg_id": 15730,
+   "is_media": false,
+   "src_hash": "6313094b0412",
+   "body_hash": "fd2c4d19b889"
+  },
+  "392201": {
+   "msg_id": 15731,
+   "is_media": false,
+   "src_hash": "f37f5774ccce",
+   "body_hash": "4fadfe74dfc5"
+  },
+  "392202": {
+   "msg_id": 15732,
+   "is_media": false,
+   "src_hash": "9c339ac1ab4e",
+   "body_hash": "8545dc506199"
+  },
+  "392203": {
+   "msg_id": 15733,
+   "is_media": false,
+   "src_hash": "5738ff55b237",
+   "body_hash": "22743eee8ef0"
+  },
+  "392204": {
+   "msg_id": 15734,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392206": {
+   "msg_id": 15735,
+   "is_media": false,
+   "src_hash": "6248670f83d4",
+   "body_hash": "f11470de99d1"
+  },
+  "392207": {
+   "msg_id": 15736,
+   "is_media": true,
+   "src_hash": "512c3da249c0",
+   "body_hash": "2fa7587ee5bd"
+  },
+  "392208": {
+   "msg_id": 15737,
+   "is_media": true,
+   "src_hash": "b189dd664f4c",
+   "body_hash": "4f3e25822150"
   }
  },
  "daily_clubs": {
