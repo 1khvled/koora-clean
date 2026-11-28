@@ -1,14 +1,6 @@
 {
- "offside": 392079,
+ "offside": 392084,
  "seen": [
-  "baf4afb0618c",
-  "85ded23a6543",
-  "4fbce090f4de",
-  "45e90d380a4d",
-  "893a6976b7d7",
-  "6f4558af21a0",
-  "597ead3caeb7",
-  "838d773a3c5d",
   "130ccb81635b",
   "b463d411f278",
   "98025cbe8676",
@@ -300,17 +292,20 @@
   "cb88f481e388",
   "b6d1c25e81b7",
   "65a35602c417",
-  "cf17fa7f16ae"
+  "cf17fa7f16ae",
+  "9d961a673eac",
+  "4956c7670df2",
+  "f071998a7c72",
+  "3e77038cb6a1",
+  "34351843c786",
+  "a75a4b9e98cd",
+  "6b0feba02235",
+  "c7c5e666e967"
  ],
  "seo_msg": 15606,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391857": 15385,
-  "391858": 15386,
-  "391859": 15387,
-  "391860": 15388,
-  "391861": 15389,
   "391862": 15390,
   "391863": 15391,
   "391864": 15392,
@@ -505,7 +500,12 @@
   "392074": 15602,
   "392075": 15603,
   "392077": 15604,
-  "392078": 15605
+  "392078": 15605,
+  "392080": 15608,
+  "392081": 15609,
+  "392082": 15610,
+  "392083": 15611,
+  "392084": 15612
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 11
+   "ok": 44,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دالوت": 1795883576,
-  "راسيه": 1795878942,
-  "بعييده": 1795878942,
-  "كالوم ويلسون": 1795881123,
-  "كالوم": 1795880160,
-  "ويلسون": 1795882532,
-  "دورغوو": 1795882824,
-  "كيميتش": 1795879265,
-  "الجوله": 1795883236,
-  "الحاديه": 1795883236,
-  "جوشوا كيميتش": 1795879255,
-  "جوشوا": 1795879255,
-  "دانجو واتارا": 1795880160,
-  "دانجو": 1795880160,
-  "واتارا": 1795880160,
   "تلغي ركله": 1795879860,
   "الجزاء": 1795883572,
   "جززاءء للهلال": 1795879830,
@@ -659,7 +644,7 @@
   "هكذذا": 1795882884,
   "ترفضكمم": 1795882880,
   "مانششسستر": 1795882880,
-  "هاري ماغواير": 1795882872,
+  "هاري ماغواير": 1795884642,
   "يوبخ اللاعبين": 1795882872,
   "ضياع الفرص": 1795882872,
   "اللاعبين": 1795882872,
@@ -720,7 +705,7 @@
   "بووتر": 1795883594,
   "بوتر ينقذذ": 1795883590,
   "النححل": 1795883590,
-  "علي الخط": 1795883587,
+  "علي الخط": 1795884652,
   "مستحيل": 1795883587,
   "مبويموو سددها": 1795883583,
   "مبويموو": 1795883583,
@@ -753,7 +738,22 @@
   "وكيليهير": 1795884043,
   "جول\r\n\r\nالثالث": 1795884336,
   "كريستوفر ايير": 1795884342,
-  "كريستوفر": 1795884342
+  "كريستوفر": 1795884342,
+  "كايودي يمنع": 1795884656,
+  "كايودي": 1795884656,
+  "يضيع\r\n\r\nكايووددي": 1795884652,
+  "كايووددي": 1795884652,
+  "ينقذها": 1795884652,
+  "ثلاث تسديدات": 1795884647,
+  "علي المرمي": 1795884647,
+  "تسديدات": 1795884647,
+  "المرمي": 1795884647,
+  "بثلاثه": 1795884647,
+  "يتلقي بطاقه": 1795884642,
+  "يعني ايقافه": 1795884642,
+  "لمباراه واحده": 1795884642,
+  "يوم الاربعاء": 1795884642,
+  "ماغواير": 1795884642
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -852,7 +852,7 @@
   "Brilliant Kelleher": 1795882606.169406,
   "Caoimhín Kelleher": 1795882606.169406,
   "Kevin Schade": 1795882544.9301453,
-  "Harry Maguire": 1795882873.1271286,
+  "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
   "Aston Villa": 1795882832.2521784,
   "Ipswich Town": 1795882832.2521784,
@@ -1048,7 +1048,11 @@
   "392073": "Caoimhin Kelleher denies shot  • Caoimhin Kelleher makes the save as the opponent shoots.",
   "392074": "Lassey nearly scored",
   "392075": "Brentford score third goal  • Kristoffer Ajer scored the third goal for Brentford.",
-  "392077": "Third goal for Brentford against Manchester United  ⚽ Kristoffer Ajer scored the third goal for Brentford against Manchester United in the 8"
+  "392077": "Third goal for Brentford against Manchester United  ⚽ Kristoffer Ajer scored the third goal for Brentford against Manchester United in the 8",
+  "392081": "Harry Maguire suspended for Newcastle clash  • Harry Maguire picked up a yellow card, resulting in a one-match ban that rules him out of Wed",
+  "392082": "Clinical finishing by Brentford  • Brentford scored three goals from three shots on target.",
+  "392083": "Cunha misses a clear chance  • Cunha missed an opportunity as the clearance was made off the goal line.",
+  "392084": "Kayode makes a crucial goal-line clearance  • Kayode stops a certain goal."
  },
  "sent_recent": {
   "391868": {
@@ -2196,6 +2200,36 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "392080": {
+   "msg_id": 15608,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392081": {
+   "msg_id": 15609,
+   "is_media": false,
+   "src_hash": "9d961a673eac",
+   "body_hash": "4956c7670df2"
+  },
+  "392082": {
+   "msg_id": 15610,
+   "is_media": true,
+   "src_hash": "f071998a7c72",
+   "body_hash": "3e77038cb6a1"
+  },
+  "392083": {
+   "msg_id": 15611,
+   "is_media": false,
+   "src_hash": "34351843c786",
+   "body_hash": "a75a4b9e98cd"
+  },
+  "392084": {
+   "msg_id": 15612,
+   "is_media": true,
+   "src_hash": "6b0feba02235",
+   "body_hash": "c7c5e666e967"
   }
  },
  "daily_clubs": {
