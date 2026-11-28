@@ -1,20 +1,6 @@
 {
- "offside": 392115,
+ "offside": 392123,
  "seen": [
-  "7aa0b8ef7ab6",
-  "06a9b106c018",
-  "274888adf601",
-  "9967a7f589ed",
-  "a0504791e950",
-  "06e618ba9c37",
-  "cde5358075a1",
-  "5155db775860",
-  "a4bc4d3eeafb",
-  "82ffac5bc7b8",
-  "e7e223b17279",
-  "4d78349514b7",
-  "6f8c0268cb34",
-  "656d6136abda",
   "a787cc7d7360",
   "a97df3738a61",
   "f1b22bbc088d",
@@ -300,19 +286,26 @@
   "f2714eb9e8a0",
   "30c02d160dfd",
   "225998d440e7",
-  "ac7e7cb03bc5"
+  "ac7e7cb03bc5",
+  "41e3a4e7e3f6",
+  "af9ae690658b",
+  "aabc407164a0",
+  "f1b6729433b8",
+  "da24ed605a50",
+  "e9f3e108b5fe",
+  "8553ad366919",
+  "2467b3d7821a",
+  "3ab0ac51ddab",
+  "694380a407b3",
+  "85ba448de1d1",
+  "1c3289a5e317",
+  "51ce9a5d8c98",
+  "2476b9858c77"
  ],
- "seo_msg": 15630,
+ "seo_msg": 15652,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391898": 15424,
-  "391899": 15425,
-  "391900": 15426,
-  "391901": 15427,
-  "391902": 15428,
-  "391903": 15429,
-  "391904": 15430,
   "391905": 15431,
   "391906": 15432,
   "391907": 15433,
@@ -505,7 +498,14 @@
   "392112": 15641,
   "392113": 15642,
   "392114": 15643,
-  "392115": 15644
+  "392115": 15644,
+  "392116": 15645,
+  "392117": 15646,
+  "392118": 15647,
+  "392120": 15648,
+  "392121": 15649,
+  "392122": 15650,
+  "392123": 15651
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 12
+   "ok": 43,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
-   "fail": 19
+   "ok": 11,
+   "fail": 20
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 20,
-   "fail": 28
+   "ok": 22,
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 16
+   "fail": 17
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 16
+   "fail": 17
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 11
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,29 +554,14 @@
   }
  },
  "unknown_ar_names": {
-  "هكذذا": 1795882884,
-  "ترفضكمم": 1795882880,
-  "مانششسستر": 1795882880,
-  "هاري ماغواير": 1795884642,
-  "يوبخ اللاعبين": 1795882872,
-  "ضياع الفرص": 1795882872,
-  "اللاعبين": 1795882872,
-  "الفرص": 1795882872,
-  "السير هيموت": 1795882868,
-  "السير": 1795882868,
-  "هيموت": 1795882868,
-  "بجلطه": 1795882868,
-  "المدرجات": 1795882868,
-  "علي عده": 1795882865,
-  "مررات ماذاا": 1795882865,
   "مررات": 1795882865,
   "ماذاا": 1795882865,
   "تفعلوون": 1795882865,
   "ماذذا اهددر": 1795882861,
   "ماذذا": 1795882861,
   "اهددر": 1795882861,
-  "ابسويتش تاون": 1795887358,
-  "ابسويتش": 1795882830,
+  "ابسويتش تاون": 1795888268,
+  "ابسويتش": 1795888268,
   "عرضييهه سسهلهه": 1795882824,
   "عرضييهه": 1795882824,
   "سسهلهه": 1795882824,
@@ -587,7 +572,7 @@
   "الثالث": 1795884336,
   "التوالي": 1795883250,
   "اسيست غودمونسون": 1795883246,
-  "اسيست": 1795888138,
+  "اسيست": 1795888268,
   "غودمونسون": 1795883246,
   "جول \r\n\r\nالثاالث": 1795883242,
   "الثاالث": 1795883242,
@@ -748,12 +733,27 @@
   "محمد مبروكي": 1795887648,
   "مارتينيز فاليرو": 1795887648,
   "اوليفر بروفستجاررد": 1795888138,
-  "اسيست ماتيا": 1795888138,
+  "اسيست ماتيا": 1795888264,
   "اوليفر": 1795888138,
   "بروفستجاررد": 1795888138,
-  "ماتيا": 1795888138,
+  "ماتيا": 1795888264,
   "الاوول": 1795888133,
-  "تورينو": 1795888133
+  "تورينو": 1795888256,
+  "اييممرسسون": 1795888463,
+  "جول \r\n\r\nالتعادل": 1795888458,
+  "ابسسوييتش ضدد": 1795888458,
+  "التعادل": 1795888458,
+  "ابسسوييتش": 1795888458,
+  "الفييلا": 1795888458,
+  "مانزامبي": 1795888274,
+  "ايبسويتش تاون": 1795888274,
+  "يوهان مانزامبي": 1795888274,
+  "ايبسويتش": 1795888274,
+  "يوهان": 1795888274,
+  "اسيست مانزامبي": 1795888268,
+  "غوستاف ايزاكسين": 1795888264,
+  "غوستاف": 1795888264,
+  "ايزاكسين": 1795888264
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -854,8 +854,8 @@
   "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
-  "Aston Villa": 1795887358.7563317,
-  "Ipswich Town": 1795887358.7563317,
+  "Aston Villa": 1795888459.508484,
+  "Ipswich Town": 1795888459.508484,
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
@@ -884,17 +884,12 @@
   "Manuel Martínez Valero": 1795887650.717739,
   "Mohamed Mbarouki": 1795887650.717739,
   "Oliver Provost": 1795888138.7920775,
-  "Mattia Zaccani": 1795888138.7920775,
-  "Atlético Madrid's": 1795888129.740377
+  "Mattia Zaccani": 1795888265.3092773,
+  "Atlético Madrid's": 1795888129.740377,
+  "Yohan Manzambi": 1795888305.833683,
+  "Gustav Isaksen": 1795888265.3092773
  },
  "parent_en": {
-  "391890": "Morgan Gibbs-White doubles Nottingham Forest lead  • Morgan Gibbs-White scored a 51st-minute penalty as Nottingham Forest led Chelsea 2-0.",
-  "391891": "Chelsea goal halves deficit  • First goal for Chelsea against Nottingham Forest [2-1]",
-  "391892": "Imamouil Imega  • Imamaouil Imega",
-  "391893": "Referee checks the goal  • Referee checks the goal.",
-  "391894": "Goal awarded  • Referee awards a valid goal",
-  "391895": "Chelsea score first goal against Nottingham Forest  • 54' ⚽️ Imamouil Imega scored the first goal for Chelsea against Nottingham Forest, mak",
-  "391896": "Full replay of Chelsea's first goal",
   "391898": "Nottingham Forest extend lead against Chelsea  • Third Nottingham Forest goal against Chelsea brings the score to 3-1.",
   "391899": "Morgan Gibbs-White",
   "391900": "Xaver Schlager assist",
@@ -1087,51 +1082,16 @@
   "392112": "Atlético Madrid opening goal  • Full build-up to the first goal for Atlético Madrid.",
   "392113": "Full replay of Atlético Madrid's second goal",
   "392114": "Lazio take the lead against Torino  • 1st Lazio goal against Torino [1-0]",
-  "392115": "Oliver Provost scored, assisted by Mattia Zaccani"
+  "392115": "Oliver Provost scored, assisted by Mattia Zaccani",
+  "392116": "Lazio lead Torino 2-0  ⚽ Lazio scored their second goal to take a 2-0 lead over Torino.",
+  "392117": "Gustav Isaksen scored, assisted by Mattia Zaccani  ⚽️ Gustav Isaksen scored, assisted by Mattia Zaccani.",
+  "392118": "Aston Villa concede first goal  • Alisson scored the opening goal for Aston Villa, assisted by Manzambi.",
+  "392120": "Aston Villa take the lead against Ipswich Town  • 16th minute: First goal for Aston Villa against Ipswich Town [1-0]. ⚽ Alisson scored, assi",
+  "392121": "Aston Villa goal footage",
+  "392122": "Goal in Ipswich Town vs Aston Villa  ⚽ Ipswich Town scored against Aston Villa",
+  "392123": "Emmerson"
  },
  "sent_recent": {
-  "391898": {
-   "msg_id": 15424,
-   "is_media": false,
-   "src_hash": "51715e80aeff",
-   "body_hash": "a717d74ca3d1"
-  },
-  "391899": {
-   "msg_id": 15425,
-   "is_media": false,
-   "src_hash": "02a28bbda4fb",
-   "body_hash": "365782a8fc1f"
-  },
-  "391900": {
-   "msg_id": 15426,
-   "is_media": false,
-   "src_hash": "9942259b39c7",
-   "body_hash": "b8fb2857219a"
-  },
-  "391901": {
-   "msg_id": 15427,
-   "is_media": true,
-   "src_hash": "2d52e71f1ec2",
-   "body_hash": "df1aa2407b0a"
-  },
-  "391902": {
-   "msg_id": 15428,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
-  "391903": {
-   "msg_id": 15429,
-   "is_media": true,
-   "src_hash": "1c9f5c9106a5",
-   "body_hash": "f28c26dcd5ea"
-  },
-  "391904": {
-   "msg_id": 15430,
-   "is_media": true,
-   "src_hash": "90d83dfecd25",
-   "body_hash": "4a64bc220ff8"
-  },
   "391905": {
    "msg_id": 15431,
    "is_media": true,
@@ -2289,6 +2249,48 @@
    "is_media": false,
    "src_hash": "225998d440e7",
    "body_hash": "ac7e7cb03bc5"
+  },
+  "392116": {
+   "msg_id": 15645,
+   "is_media": false,
+   "src_hash": "41e3a4e7e3f6",
+   "body_hash": "af9ae690658b"
+  },
+  "392117": {
+   "msg_id": 15646,
+   "is_media": false,
+   "src_hash": "aabc407164a0",
+   "body_hash": "f1b6729433b8"
+  },
+  "392118": {
+   "msg_id": 15647,
+   "is_media": false,
+   "src_hash": "da24ed605a50",
+   "body_hash": "e9f3e108b5fe"
+  },
+  "392120": {
+   "msg_id": 15648,
+   "is_media": true,
+   "src_hash": "8553ad366919",
+   "body_hash": "2467b3d7821a"
+  },
+  "392121": {
+   "msg_id": 15649,
+   "is_media": true,
+   "src_hash": "3ab0ac51ddab",
+   "body_hash": "694380a407b3"
+  },
+  "392122": {
+   "msg_id": 15650,
+   "is_media": false,
+   "src_hash": "85ba448de1d1",
+   "body_hash": "1c3289a5e317"
+  },
+  "392123": {
+   "msg_id": 15651,
+   "is_media": false,
+   "src_hash": "51ce9a5d8c98",
+   "body_hash": "2476b9858c77"
   }
  },
  "daily_clubs": {
