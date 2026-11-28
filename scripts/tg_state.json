@@ -1,26 +1,6 @@
 {
- "offside": 392308,
+ "offside": 392318,
  "seen": [
-  "0f14d0df9ce6",
-  "15ef5dce2a9e",
-  "da2ddca6fa9e",
-  "c44c0bc28837",
-  "532725a0cb53",
-  "16c84616c0c6",
-  "1bd6b4965c8d",
-  "42229dfc4914",
-  "67a08ac2b6f1",
-  "01a351ce0d2a",
-  "cfb73d178e2a",
-  "1cd6270f4ab8",
-  "1be6bf6a3387",
-  "8749061ebd54",
-  "480804feb28d",
-  "d3c839fb9140",
-  "2eb9e9fa2543",
-  "c6969e929282",
-  "29df9d63967b",
-  "d4926a714a1c",
   "49af3354d58d",
   "5360aa3c2949",
   "ee8135d24d9f",
@@ -300,22 +280,32 @@
   "f4bbc6d1a933",
   "ffbe4612b3b7",
   "7d11e2eb864e",
-  "95d422bcaca3"
+  "95d422bcaca3",
+  "0d14d9a56fb4",
+  "a62b9c55bfd7",
+  "c9d729abb0d0",
+  "467745460b54",
+  "e41d462496ee",
+  "b0952c0ab902",
+  "e7c8f1d2c434",
+  "5ec960cd8234",
+  "dcca1a16b4aa",
+  "3f4d09777f15",
+  "ff6d890471d8",
+  "2b607e52d87b",
+  "e0911dbd8c49",
+  "e5eb89b63c9b",
+  "41316831a832",
+  "d1a8c6afd657",
+  "cff97ab91a88",
+  "a328e77ec8a3",
+  "981bee7e6259",
+  "aa379d700aa1"
  ],
  "seo_msg": 15832,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392088": 15616,
-  "392090": 15617,
-  "392091": 15618,
-  "392092": 15619,
-  "392093": 15620,
-  "392094": 15621,
-  "392095": 15622,
-  "392096": 15623,
-  "392097": 15624,
-  "392098": 15625,
   "392099": 15626,
   "392100": 15627,
   "392101": 15628,
@@ -505,7 +495,17 @@
   "392305": 15828,
   "392306": 15829,
   "392307": 15830,
-  "392308": 15831
+  "392308": 15831,
+  "392309": 15834,
+  "392310": 15835,
+  "392311": 15836,
+  "392312": 15837,
+  "392313": 15838,
+  "392314": 15839,
+  "392315": 15840,
+  "392316": 15841,
+  "392317": 15842,
+  "392318": 15843
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -514,63 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 14
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 38
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 26,
-   "fail": 31
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 33
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 32
+   "fail": 34
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 11,
-   "fail": 24
+   "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 3,
-   "fail": 20
+   "fail": 22
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 20
+   "fail": 22
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 4,
-   "fail": 13
+   "fail": 15
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 3,
-   "fail": 13
+   "fail": 15
   }
  },
  "unknown_ar_names": {
-  "لوريون": 1795897299,
-  "تسدديدده سسهلهه": 1795897233,
-  "تسدديدده": 1795897233,
-  "سسهلهه": 1795897233,
-  "للحارسس": 1795897233,
-  "مارتينيز": 1795899061,
-  "توني مارتينيز": 1795899061,
-  "يبدو انها": 1795897625,
-  "خططا ككاررثي": 1795897620,
-  "ككاررثي": 1795897620,
-  "هاووسن": 1795897620,
-  "ييرفضض الاححتفاال": 1795897611,
-  "ييرفضض": 1795897611,
-  "الاححتفاال": 1795897611,
-  "للضضييوف": 1795897607,
-  "السسانتيياغوو": 1795897607,
-  "مارييانوو دييازز": 1795897603,
   "مارييانوو": 1795897603,
   "دييازز": 1795897603,
   "يينفردد وفيينيي": 1795897546,
@@ -753,7 +736,24 @@
   "سهله عند": 1795902339,
   "سيفييرا": 1795902339,
   "يمنع فرصصه": 1795902335,
-  "مرتده": 1795902335
+  "مرتده": 1795902335,
+  "ذهب لمشاهدتها": 1795902774,
+  "لمشاهدتها": 1795902774,
+  "راح للشاشه": 1795902770,
+  "ولم يشاهدها": 1795902770,
+  "للشاشه": 1795902770,
+  "يشاهدها": 1795902770,
+  "ذهب لمشاهده": 1795902707,
+  "لمشاهده": 1795902707,
+  "اللقطه": 1795902707,
+  "يتاكد": 1795902703,
+  "ببراعه كبيره": 1795902657,
+  "ببراعه": 1795902657,
+  "كبيره": 1795902657,
+  "يكسبها": 1795902657,
+  "كسبها جود": 1795902653,
+  "كسبها": 1795902653,
+  "مدريد": 1795902646
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -945,19 +945,10 @@
   "Jude Bellingham": 1795902081.4096146,
   "Carlos Espí's": 1795901446.567585,
   "Mika Gauts": 1795902045.3887818,
-  "Petar Sučić": 1795902332.3641334
+  "Petar Sučić": 1795902332.3641334,
+  "Madrid Penalty": 1795902649.8878913
  },
  "parent_en": {
-  "392075": "Brentford score third goal  • Kristoffer Ajer scored the third goal for Brentford.",
-  "392077": "Third goal for Brentford against Manchester United  ⚽ Kristoffer Ajer scored the third goal for Brentford against Manchester United in the 8",
-  "392081": "Harry Maguire suspended for Newcastle clash  • Harry Maguire picked up a yellow card, resulting in a one-match ban that rules him out of Wed",
-  "392082": "Clinical finishing by Brentford  • Brentford scored three goals from three shots on target.",
-  "392083": "Cunha misses a clear chance  • Cunha missed an opportunity as the clearance was made off the goal line.",
-  "392084": "Kayode makes a crucial goal-line clearance  • Kayode stops a certain goal.",
-  "392085": "Brentford score their fourth goal  ⚽️ Kevin Schade scored for Brentford.",
-  "392086": "Leeds United 3-0 Coventry City  ⚽ Dominic Calvert-Lewin scored, assisted by Sean Longstaff. ⚽ Sean Longstaff scored, assisted by Ethan Ampad",
-  "392087": "Fourth goal for Brentford against Manchester United  • ⚽ Kevin Schade scored in the 90+2nd minute, assisted by Michael Kayode, to make it Br",
-  "392090": "4-0",
   "392091": "Manchester United fans sing Michael Carrick song",
   "392092": "Brentford cruise to victory over Manchester United  • Brentford won 4-0 against Manchester United in the Premier League. ⚽️ Callum Wilson sc",
   "392093": "Manchester United set unwanted Premier League defensive record  • Manchester United have become the first team in Premier League history to ",
@@ -1147,69 +1138,19 @@
   "392305": "Carlos Espí hits the post",
   "392306": "Carlos header hits the post",
   "392307": "Bad luck for Carlos Espí  • Carlos Espí had no luck today.",
-  "392308": "Carlos Espí close to scoring"
+  "392308": "Carlos Espí close to scoring",
+  "392309": "Madrid Penalty",
+  "392310": "Jude wins it  • Jude secured the win.",
+  "392311": "Bellingham wins a clever foul • Bellingham shows great skill to win the ball.",
+  "392312": "Penalty awarded to Bellingham",
+  "392313": "Referee checks  • The referee is reviewing the incident.",
+  "392314": "Referee reviews the incident  • Went to check the footage.",
+  "392315": "Is there a penalty for it?",
+  "392316": "Referee reviews the monitor without seeing it  • He went to the pitchside monitor but didn't view it properly.",
+  "392317": "Went to watch it now",
+  "392318": "sent off Bellingham"
  },
  "sent_recent": {
-  "392088": {
-   "msg_id": 15616,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392090": {
-   "msg_id": 15617,
-   "is_media": true,
-   "src_hash": "s:af3e133428b9",
-   "body_hash": "s:af3e133428b9"
-  },
-  "392091": {
-   "msg_id": 15618,
-   "is_media": false,
-   "src_hash": "168bc471a9a0",
-   "body_hash": "991993389598"
-  },
-  "392092": {
-   "msg_id": 15619,
-   "is_media": true,
-   "src_hash": "0a1097ad949d",
-   "body_hash": "1623b87f7f77"
-  },
-  "392093": {
-   "msg_id": 15620,
-   "is_media": true,
-   "src_hash": "346ee4a243cc",
-   "body_hash": "e7c2c9832c72"
-  },
-  "392094": {
-   "msg_id": 15621,
-   "is_media": true,
-   "src_hash": "3097d6b2fef2",
-   "body_hash": "e7d6e143c490"
-  },
-  "392095": {
-   "msg_id": 15622,
-   "is_media": true,
-   "src_hash": "528c83506384",
-   "body_hash": "5650cf2f4ccc"
-  },
-  "392096": {
-   "msg_id": 15623,
-   "is_media": true,
-   "src_hash": "b416ff5bcc50",
-   "body_hash": "9333ae3497be"
-  },
-  "392097": {
-   "msg_id": 15624,
-   "is_media": true,
-   "src_hash": "e676f4c670af",
-   "body_hash": "d10e97374182"
-  },
-  "392098": {
-   "msg_id": 15625,
-   "is_media": true,
-   "src_hash": "7581ceed710c",
-   "body_hash": "b183d22fb977"
-  },
   "392099": {
    "msg_id": 15626,
    "is_media": true,
@@ -2349,6 +2290,66 @@
    "is_media": true,
    "src_hash": "7d11e2eb864e",
    "body_hash": "95d422bcaca3"
+  },
+  "392309": {
+   "msg_id": 15834,
+   "is_media": false,
+   "src_hash": "0d14d9a56fb4",
+   "body_hash": "a62b9c55bfd7"
+  },
+  "392310": {
+   "msg_id": 15835,
+   "is_media": false,
+   "src_hash": "c9d729abb0d0",
+   "body_hash": "467745460b54"
+  },
+  "392311": {
+   "msg_id": 15836,
+   "is_media": false,
+   "src_hash": "e41d462496ee",
+   "body_hash": "b0952c0ab902"
+  },
+  "392312": {
+   "msg_id": 15837,
+   "is_media": true,
+   "src_hash": "e7c8f1d2c434",
+   "body_hash": "5ec960cd8234"
+  },
+  "392313": {
+   "msg_id": 15838,
+   "is_media": false,
+   "src_hash": "dcca1a16b4aa",
+   "body_hash": "3f4d09777f15"
+  },
+  "392314": {
+   "msg_id": 15839,
+   "is_media": false,
+   "src_hash": "ff6d890471d8",
+   "body_hash": "2b607e52d87b"
+  },
+  "392315": {
+   "msg_id": 15840,
+   "is_media": true,
+   "src_hash": "e0911dbd8c49",
+   "body_hash": "e5eb89b63c9b"
+  },
+  "392316": {
+   "msg_id": 15841,
+   "is_media": false,
+   "src_hash": "41316831a832",
+   "body_hash": "d1a8c6afd657"
+  },
+  "392317": {
+   "msg_id": 15842,
+   "is_media": false,
+   "src_hash": "cff97ab91a88",
+   "body_hash": "a328e77ec8a3"
+  },
+  "392318": {
+   "msg_id": 15843,
+   "is_media": false,
+   "src_hash": "981bee7e6259",
+   "body_hash": "aa379d700aa1"
   }
  },
  "daily_clubs": {
