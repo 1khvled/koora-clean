@@ -1,14 +1,6 @@
 {
- "offside": 392022,
+ "offside": 392026,
  "seen": [
-  "0ad06c02af47",
-  "bcb3a5d8f5fc",
-  "cf754a58c296",
-  "dec4e43c5785",
-  "cd7745ef63d2",
-  "0659c2cc9e4a",
-  "55aff1743b63",
-  "d36944c0e85a",
   "ed90fbd48d64",
   "671d16ada395",
   "30fe8bafc84a",
@@ -300,16 +292,20 @@
   "18501823f243",
   "0a0e754a52b3",
   "71c59adb771d",
-  "0449674d8eab"
+  "0449674d8eab",
+  "039249a1fc16",
+  "829654766d27",
+  "f4a4fc07ebe2",
+  "bd05021f0ad9",
+  "90abde3401a9",
+  "959240be4271",
+  "277be7f82e10",
+  "815626daac98"
  ],
  "seo_msg": 15541,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391800": 15323,
-  "391802": 15324,
-  "391803": 15325,
-  "391804": 15326,
   "391805": 15327,
   "391806": 15328,
   "391807": 15331,
@@ -505,7 +501,11 @@
   "392019": 15545,
   "392020": 15546,
   "392021": 15547,
-  "392022": 15548
+  "392022": 15548,
+  "392023": 15549,
+  "392024": 15550,
+  "392025": 15551,
+  "392026": 15552
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 11
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 6,
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بالثقه": 1795818365,
-  "ميامي لمواجهه": 1795824648,
-  "كولومبوس كرو": 1795835469,
-  "تشكيله": 1795873844,
-  "ميامي": 1795835441,
-  "لمواجهه": 1795824648,
-  "كولومبوس": 1795835441,
-  "اذا فاز": 1795828843,
-  "ميامي باي": 1795828843,
-  "تلعب مباراه": 1795828843,
   "ثالثه فاصله": 1795828843,
   "اذا خسر": 1795828843,
   "المباراه الثانيه": 1795835469,
@@ -663,7 +653,7 @@
   "اعاده": 1795880809,
   "خطيره زيركزي": 1795878382,
   "خطيره": 1795879270,
-  "زيركزي": 1795878382,
+  "زيركزي": 1795882244,
   "الفارو ميدران": 1795878727,
   "الفارو": 1795878356,
   "التعادل": 1795878356,
@@ -687,7 +677,7 @@
   "يتصدي": 1795878951,
   "ببراعه": 1795878951,
   "بدايه رايعه": 1795878947,
-  "بدايه": 1795881944,
+  "بدايه": 1795882240,
   "رايعه": 1795878947,
   "عرضيه دالوت": 1795878942,
   "جايت راسيه": 1795878942,
@@ -753,7 +743,17 @@
   "مانويل نوير": 1795881734,
   "مشاكل": 1795881648,
   "لمباريات": 1795881944,
-  "بالتتابع": 1795881944
+  "بالتتابع": 1795881944,
+  "طييرها بالسسماءء": 1795882248,
+  "طييرها": 1795882248,
+  "بالسسماءء": 1795882248,
+  "زيركزي يضيع": 1795882244,
+  "ضغط رهيب": 1795882240,
+  "مانشستر منذ": 1795882240,
+  "مانشستر": 1795882240,
+  "سيسجلون": 1795882240,
+  "يتاخر": 1795882240,
+  "انذار": 1795882235
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795881702.6494617,
+  "Manchester United": 1795882241.3323605,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795881110.261563,
   "Coventry City": 1795881103.916546,
@@ -844,7 +844,9 @@
   "Jamal Musiala": 1795881735.8316054,
   "Serge Gnabry": 1795881735.8316054,
   "Ismail Saibari": 1795881735.8316054,
-  "Manuel Neuer": 1795881735.8316054
+  "Manuel Neuer": 1795881735.8316054,
+  "Joshua Zirkzee": 1795882245.1168635,
+  "Leny Yoro": 1795882237.498201
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -979,7 +981,11 @@
   "392019": "Manchester United defensive issues  • Manchester United are struggling with defensive problems.",
   "392020": "Al Hilal extend lead against Al Ettifaq  • Ollie Watkins scored the third goal for Al Hilal to make it 3-1 against Al Ettifaq in the 74th mi",
   "392021": "Bayern Munich injury list updated after Lennart Carl injury against Hamburg  • Jamal Musiala, Serge Gnabry, Ismail Saibari, Manuel Neuer, Mi",
-  "392022": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches."
+  "392022": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches.",
+  "392023": "Leny Yoro booked  • Leny Yoro was shown a yellow card.",
+  "392024": "Relentless early Manchester United pressure  • Manchester United are dominating the start of the half and a goal is coming soon.",
+  "392025": "Joshua Zirkzee misses a chance",
+  "392026": "Blown high over the bar"
  },
  "sent_recent": {
   "391868": {
@@ -1809,6 +1815,30 @@
    "is_media": false,
    "src_hash": "71c59adb771d",
    "body_hash": "0449674d8eab"
+  },
+  "392023": {
+   "msg_id": 15549,
+   "is_media": false,
+   "src_hash": "039249a1fc16",
+   "body_hash": "829654766d27"
+  },
+  "392024": {
+   "msg_id": 15550,
+   "is_media": false,
+   "src_hash": "f4a4fc07ebe2",
+   "body_hash": "bd05021f0ad9"
+  },
+  "392025": {
+   "msg_id": 15551,
+   "is_media": false,
+   "src_hash": "90abde3401a9",
+   "body_hash": "959240be4271"
+  },
+  "392026": {
+   "msg_id": 15552,
+   "is_media": false,
+   "src_hash": "277be7f82e10",
+   "body_hash": "815626daac98"
   }
  },
  "daily_clubs": {
