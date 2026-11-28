@@ -1,8 +1,6 @@
 {
- "offside": 391962,
+ "offside": 391963,
  "seen": [
-  "a0db3cc03631",
-  "293450b05e0a",
   "8979e0439aee",
   "c40c1bb9d27c",
   "a640f67fd1fc",
@@ -300,13 +298,14 @@
   "828161e6333d",
   "c59a6a943d1f",
   "1140872daf28",
-  "b9e204a58260"
+  "b9e204a58260",
+  "6510e4b28fa5",
+  "be5db20f0ae6"
  ],
  "seo_msg": 15485,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391737": 15262,
   "391738": 15263,
   "391739": 15264,
   "391741": 15267,
@@ -505,7 +504,8 @@
   "391959": 15484,
   "391960": 15487,
   "391961": 15488,
-  "391962": 15489
+  "391962": 15489,
+  "391963": 15490
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الاتحاد": 1795806941,
-  "يوسف النصيري": 1795807821,
   "النصيري": 1795806941,
   "بعد مراجعه": 1795806936,
   "مراجعه": 1795806936,
@@ -726,8 +724,8 @@
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
-  "الهلال": 1795871439,
-  "الاتفاق": 1795871439,
+  "الهلال": 1795876267,
+  "الاتفاق": 1795876267,
   "هامبورغ": 1795872941,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -753,7 +751,9 @@
   "اسماعيل": 1795874736,
   "محمود": 1795874736,
   "بدايه المباراه": 1795875936,
-  "مدحت شلبي": 1795875936
+  "مدحت شلبي": 1795875936,
+  "سجله كوليبالي": 1795876267,
+  "كوليبالي": 1795876267
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -804,8 +804,8 @@
   "Al-Hazm": 1795871158.8101308,
   "Samuel Costa": 1795871158.8101308,
   "Samy Costa": 1795870034.740319,
-  "Al-Hilal": 1795875940.0459876,
-  "Al-Ettifaq": 1795875940.0459876,
+  "Al-Hilal": 1795876270.2447894,
+  "Al-Ettifaq": 1795876270.2447894,
   "Bayern Munich": 1795872945.3662713,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
@@ -901,7 +901,8 @@
   "391959": "Bryan Mbeumo and Matheus Cunha benched  • Bryan Mbeumo and Matheus Cunha are named among the substitutes.",
   "391960": "Manchester City and Newcastle tracking Ahmed Safwat  • Manchester City and Newcastle are monitoring Egypt youth international Ahmed Safwat.",
   "391961": "Al-Hazem 0-1 Al-Nassr  • ⚽️ Samu Costa scored for Al-Nassr",
-  "391962": "Match kick-off: Al-Ettifaq vs Al-Hilal  • Al-Ettifaq vs Al-Hilal in the Saudi Pro League Matchday 13. • Broadcast on Thamanya 1. • Commentat"
+  "391962": "Match kick-off: Al-Ettifaq vs Al-Hilal  • Al-Ettifaq vs Al-Hilal in the Saudi Pro League Matchday 13. • Broadcast on Thamanya 1. • Commentat",
+  "391963": "Disallowed goal for Al-Hilal against Al-Ettifaq • Koulibaly scored the first goal for Al-Hilal against Al-Ettifaq [0-1], but it was ruled ou"
  },
  "sent_recent": {
   "391868": {
@@ -1401,6 +1402,12 @@
    "is_media": true,
    "src_hash": "1140872daf28",
    "body_hash": "b9e204a58260"
+  },
+  "391963": {
+   "msg_id": 15490,
+   "is_media": false,
+   "src_hash": "6510e4b28fa5",
+   "body_hash": "be5db20f0ae6"
   }
  },
  "daily_clubs": {
