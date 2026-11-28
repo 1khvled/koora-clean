@@ -1,18 +1,6 @@
 {
- "offside": 392281,
+ "offside": 392287,
  "seen": [
-  "60cc95834196",
-  "6afee5728cab",
-  "ef1143fbaa39",
-  "18beb84d92f3",
-  "612cefe37345",
-  "b148cc1526a8",
-  "24bb4f28cfbb",
-  "c49748bb4f65",
-  "8017f97d780c",
-  "458abcdd923c",
-  "572219115351",
-  "e50f98e1803a",
   "619a6f1f5fad",
   "b89ff2d3ac4a",
   "9c41c2105fd0",
@@ -300,18 +288,24 @@
   "7faf9bfc07c3",
   "eff90ec7af01",
   "ce69040110da",
-  "91e50be3ef40"
+  "91e50be3ef40",
+  "bf6898e62d82",
+  "8baf88004916",
+  "2fe8927881eb",
+  "88e7e4ca4310",
+  "ac552d97d7ed",
+  "4f7fe19c4da4",
+  "1587773401e2",
+  "b32b2a76122f",
+  "813546848acc",
+  "dbf563a1aeff",
+  "488209d34969",
+  "7b95fb9f0d79"
  ],
  "seo_msg": 15804,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392060": 15588,
-  "392061": 15589,
-  "392062": 15590,
-  "392063": 15591,
-  "392064": 15592,
-  "392065": 15593,
   "392066": 15594,
   "392067": 15595,
   "392068": 15596,
@@ -505,7 +499,13 @@
   "392278": 15800,
   "392279": 15801,
   "392280": 15802,
-  "392281": 15803
+  "392281": 15803,
+  "392282": 15806,
+  "392283": 15807,
+  "392284": 15808,
+  "392285": 15809,
+  "392286": 15810,
+  "392287": 15811
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
+   "ok": 44,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انسيسو": 1795891831,
-  "التعادل ايبسويتش": 1795891826,
-  "نهايه المباراه": 1795894256,
-  "تشي ادامز": 1795892148,
-  "جفيداس جينينيس": 1795892148,
-  "وقت بدل": 1795892142,
-  "ضايع علي": 1795892142,
-  "المباراه": 1795896358,
-  "وانتصار": 1795892142,
-  "لقطه ضربه": 1795892760,
-  "جاكسون يضيع": 1795893035,
-  "والمرمي فارغ": 1795893035,
-  "جاكسون": 1795893035,
-  "والمرمي": 1795893035,
-  "عرضيه خطييره": 1795893029,
   "مانزامبي تمرر": 1795893029,
   "امام جاكسون": 1795893029,
   "السنغالي كان": 1795893029,
@@ -645,7 +630,7 @@
   "ييسدد": 1795897947,
   "والابعادد": 1795897947,
   "الددفاعع": 1795897947,
-  "الدقيقه": 1795900867,
+  "الدقيقه": 1795901731,
   "السانتياغو": 1795897943,
   "الثثانيي": 1795897940,
   "ماريانو دياز": 1795901165,
@@ -679,7 +664,7 @@
   "يهددر التعادل": 1795898774,
   "يهددر": 1795898774,
   "التعادل": 1795900824,
-  "انذار": 1795899068,
+  "انذار": 1795901869,
   "الجوله الرابعه": 1795899061,
   "الرابعه": 1795899061,
   "انذذارر": 1795899042,
@@ -753,7 +738,22 @@
   "صمود دفاعيي": 1795901434,
   "يحاول": 1795901434,
   "التسجيل": 1795901434,
-  "دفاعيي": 1795901434
+  "دفاعيي": 1795901434,
+  "اللاعبين": 1795901835,
+  "مناوشات بين": 1795901835,
+  "مناوشات": 1795901835,
+  "عركه بين": 1795901830,
+  "اللاعبين \r\n\r\nاشتباك": 1795901830,
+  "بين سيفيرا": 1795901830,
+  "اشتباك": 1795901830,
+  "سيفيرا": 1795901830,
+  "يحاوول بالحل": 1795901826,
+  "الفرددي مجددا": 1795901826,
+  "وعرضييه سهله": 1795901826,
+  "باحضان الحاررسس": 1795901826,
+  "يحاوول": 1795901826,
+  "بالحل": 1795901826,
+  "اعادات": 1795901737
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795901555.4615185,
+  "Real Madrid": 1795901823.227042,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -906,7 +906,7 @@
   "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
-  "Deportivo Alavés": 1795901555.4615185,
+  "Deportivo Alavés": 1795901733.534827,
   "Julio Enciso": 1795893974.1735537,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
@@ -942,16 +942,10 @@
   "Almost Silva": 1795901353.4139962,
   "Full Alavés": 1795901324.4986484,
   "Ankhel Perez": 1795901192.7077699,
-  "Jude Bellingham": 1795901555.4615185,
+  "Jude Bellingham": 1795901869.7178435,
   "Carlos Espí's": 1795901446.567585
  },
  "parent_en": {
-  "392049": "Cunha is on the move  • Cunha is coming.",
-  "392050": "World-class Euro",
-  "392051": "Yoro saves Manchester United  • Yoro made a crucial defensive intervention to rescue Manchester United.",
-  "392052": "Saving the Euro",
-  "392053": "Substitution made  • Cunha came on and Zirkzee came off",
-  "392054": "Hamburg and Bayern Munich play out a stalemate  • Hamburg 0-0 Bayern Munich • Joshua Kimmich received a red card.",
   "392055": "Leeds United score their third",
   "392056": "Longstaff scores with Gudmundsson assist  • Sean Longstaff scored, assisted by Albert Gudmundsson",
   "392057": "Third straight stumble for Bayern Munich  • Bayern Munich suffer their third consecutive setback as injuries pile up into a major problem fo",
@@ -1145,45 +1139,15 @@
   "392278": "Bellingham assist  • Bellingham provided an assist.",
   "392279": "Mbappé masterclass finish  • Kylian Mbappé pulled off a brilliant dummy before firing into the roof of the net.",
   "392280": "Brilliant play sets up Mbappé goal  • Diomande weaves past players out wide before crossing to Bellingham. • Bellingham plays it to Mbappé, ",
-  "392281": "Mbappé strikes as Real Madrid narrow the deficit  • 70th minute: Kylian Mbappé scored the first goal for Real Madrid against Deportivo Alavé"
+  "392281": "Mbappé strikes as Real Madrid narrow the deficit  • 70th minute: Kylian Mbappé scored the first goal for Real Madrid against Deportivo Alavé",
+  "392282": "Real Madrid trail Deportivo Alavés  • Real Madrid 1-2 Deportivo Alavés in the 70th minute",
+  "392283": "Real Madrid goal replays",
+  "392284": "Mbappé tries his luck again  • Mbappé attempts an individual effort, but his cross is easily gathered by the goalkeeper.",
+  "392285": "Player clash breaks out  • A confrontation occurred between Alavés goalkeeper Sivera and Konaté.",
+  "392286": "Player skirmishes • Scuffle breaks out between the players",
+  "392287": "Bellingham booked  • Jude Bellingham received a yellow card."
  },
  "sent_recent": {
-  "392060": {
-   "msg_id": 15588,
-   "is_media": false,
-   "src_hash": "c705b20cbbf1",
-   "body_hash": "d6a6772d06dc"
-  },
-  "392061": {
-   "msg_id": 15589,
-   "is_media": false,
-   "src_hash": "7d7b7ff33c28",
-   "body_hash": "bf3dd67324f6"
-  },
-  "392062": {
-   "msg_id": 15590,
-   "is_media": false,
-   "src_hash": "55cbbbdee6ab",
-   "body_hash": "773458320f91"
-  },
-  "392063": {
-   "msg_id": 15591,
-   "is_media": false,
-   "src_hash": "621d2fc1f97d",
-   "body_hash": "4ee849e91eb1"
-  },
-  "392064": {
-   "msg_id": 15592,
-   "is_media": false,
-   "src_hash": "b671d35a2072",
-   "body_hash": "5eee6bca52cd"
-  },
-  "392065": {
-   "msg_id": 15593,
-   "is_media": false,
-   "src_hash": "b8447de5e7fa",
-   "body_hash": "d135d49bd1d1"
-  },
   "392066": {
    "msg_id": 15594,
    "is_media": false,
@@ -2347,6 +2311,42 @@
    "is_media": true,
    "src_hash": "ce69040110da",
    "body_hash": "91e50be3ef40"
+  },
+  "392282": {
+   "msg_id": 15806,
+   "is_media": false,
+   "src_hash": "bf6898e62d82",
+   "body_hash": "8baf88004916"
+  },
+  "392283": {
+   "msg_id": 15807,
+   "is_media": true,
+   "src_hash": "2fe8927881eb",
+   "body_hash": "88e7e4ca4310"
+  },
+  "392284": {
+   "msg_id": 15808,
+   "is_media": false,
+   "src_hash": "ac552d97d7ed",
+   "body_hash": "4f7fe19c4da4"
+  },
+  "392285": {
+   "msg_id": 15809,
+   "is_media": false,
+   "src_hash": "1587773401e2",
+   "body_hash": "b32b2a76122f"
+  },
+  "392286": {
+   "msg_id": 15810,
+   "is_media": true,
+   "src_hash": "813546848acc",
+   "body_hash": "dbf563a1aeff"
+  },
+  "392287": {
+   "msg_id": 15811,
+   "is_media": false,
+   "src_hash": "488209d34969",
+   "body_hash": "7b95fb9f0d79"
   }
  },
  "daily_clubs": {
