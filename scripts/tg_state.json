@@ -1,8 +1,6 @@
 {
- "offside": 392021,
+ "offside": 392022,
  "seen": [
-  "5d02b0bfbc6c",
-  "939a6a240579",
   "0ad06c02af47",
   "bcb3a5d8f5fc",
   "cf754a58c296",
@@ -300,13 +298,14 @@
   "84cd1ecf7066",
   "976809d11f23",
   "18501823f243",
-  "0a0e754a52b3"
+  "0a0e754a52b3",
+  "71c59adb771d",
+  "0449674d8eab"
  ],
  "seo_msg": 15541,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391799": 15322,
   "391800": 15323,
   "391802": 15324,
   "391803": 15325,
@@ -505,7 +504,8 @@
   "392018": 15544,
   "392019": 15545,
   "392020": 15546,
-  "392021": 15547
+  "392021": 15547,
+  "392022": 15548
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مشكله": 1795818365,
-  "تتعلق": 1795818365,
   "بالثقه": 1795818365,
   "ميامي لمواجهه": 1795824648,
   "كولومبوس كرو": 1795835469,
@@ -689,7 +687,7 @@
   "يتصدي": 1795878951,
   "ببراعه": 1795878951,
   "بدايه رايعه": 1795878947,
-  "بدايه": 1795878947,
+  "بدايه": 1795881944,
   "رايعه": 1795878947,
   "عرضيه دالوت": 1795878942,
   "جايت راسيه": 1795878942,
@@ -753,7 +751,9 @@
   "سيرج غنابري": 1795881734,
   "اسماعيل صيباري": 1795881734,
   "مانويل نوير": 1795881734,
-  "مشاكل": 1795881648
+  "مشاكل": 1795881648,
+  "لمباريات": 1795881944,
+  "بالتتابع": 1795881944
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -978,7 +978,8 @@
   "392017": "Al Hilal trail Ettifaq 1-3  • Watkins scored a brace",
   "392019": "Manchester United defensive issues  • Manchester United are struggling with defensive problems.",
   "392020": "Al Hilal extend lead against Al Ettifaq  • Ollie Watkins scored the third goal for Al Hilal to make it 3-1 against Al Ettifaq in the 74th mi",
-  "392021": "Bayern Munich injury list updated after Lennart Carl injury against Hamburg  • Jamal Musiala, Serge Gnabry, Ismail Saibari, Manuel Neuer, Mi"
+  "392021": "Bayern Munich injury list updated after Lennart Carl injury against Hamburg  • Jamal Musiala, Serge Gnabry, Ismail Saibari, Manuel Neuer, Mi",
+  "392022": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches."
  },
  "sent_recent": {
   "391868": {
@@ -1802,6 +1803,12 @@
    "is_media": true,
    "src_hash": "18501823f243",
    "body_hash": "0a0e754a52b3"
+  },
+  "392022": {
+   "msg_id": 15548,
+   "is_media": false,
+   "src_hash": "71c59adb771d",
+   "body_hash": "0449674d8eab"
   }
  },
  "daily_clubs": {
