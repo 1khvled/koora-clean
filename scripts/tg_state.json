@@ -1,12 +1,6 @@
 {
- "offside": 392099,
+ "offside": 392102,
  "seen": [
-  "cc9c2b67ef3a",
-  "3304406b3aa3",
-  "f7ec243abeca",
-  "7905a80e807b",
-  "672c8eec9cf8",
-  "4dc4b7a46182",
   "85c9ef093e01",
   "b5e17d0dde60",
   "9e0a90ea8d8f",
@@ -300,15 +294,18 @@
   "7581ceed710c",
   "b183d22fb977",
   "4a03de48b947",
-  "60490c8f7766"
+  "60490c8f7766",
+  "5759b27ca0e2",
+  "e7e82b702517",
+  "113b54e89925",
+  "42d82f041a56",
+  "d673bad01caa",
+  "c81ada6dfee4"
  ],
- "seo_msg": 15606,
+ "seo_msg": 15630,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391880": 15406,
-  "391881": 15407,
-  "391882": 15408,
   "391884": 15409,
   "391885": 15410,
   "391886": 15411,
@@ -505,7 +502,10 @@
   "392096": 15623,
   "392097": 15624,
   "392098": 15625,
-  "392099": 15626
+  "392099": 15626,
+  "392100": 15627,
+  "392101": 15628,
+  "392102": 15629
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 48,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ضغط رهيب": 1795882240,
-  "مانشستر منذ": 1795882240,
-  "مانشستر": 1795882240,
-  "سيسجلون": 1795882240,
-  "يتاخر": 1795882240,
-  "انذار": 1795882235,
-  "نهايه المباراه": 1795885002,
-  "يضييع": 1795882605,
-  "هددف محقق": 1795882605,
-  "الددنماركيي\r\nتصددي": 1795882605,
-  "عالممي كيليهييرر": 1795882605,
-  "الددنماركيي": 1795882605,
-  "تصددي": 1795882605,
-  "كادت دورغو": 1795882577,
   "كانت تمرريرره": 1795882572,
   "تمرريرره": 1795882572,
   "دورغوو يضييع": 1795882567,
@@ -627,7 +613,7 @@
   "غودمونسون": 1795883246,
   "جول \r\n\r\nالثاالث": 1795883242,
   "الثاالث": 1795883242,
-  "المباراه": 1795883236,
+  "المباراه": 1795885835,
   "خروج زيركزي": 1795883218,
   "انقاذ يورو": 1795883184,
   "انقاذ": 1795883184,
@@ -714,7 +700,7 @@
   "تغني اغنيه": 1795884995,
   "مايكل كاريك": 1795884995,
   "قبل نهايه": 1795884995,
-  "جماهير": 1795884995,
+  "جماهير": 1795885841,
   "اغنيه": 1795884995,
   "كيفين شادي": 1795884947,
   "مايكل كايودي": 1795884947,
@@ -736,7 +722,7 @@
   "قياده ماوريسيو": 1795885240,
   "كما استقبل": 1795885240,
   "مباريات متتاليه": 1795885532,
-  "للمره الاولي": 1795885539,
+  "للمره الاولي": 1795885846,
   "منذ نوفمبر": 1795885240,
   "واستقبلت": 1795885240,
   "يستمر الانهيار": 1795885234,
@@ -746,14 +732,28 @@
   "يستمر": 1795885234,
   "الانهيار": 1795885234,
   "يحقق الفوز": 1795885539,
-  "منذ عام": 1795885539,
+  "منذ عام": 1795885846,
   "لينهي انتظارا": 1795885539,
   "الفوز": 1795885539,
   "انتصار خلال": 1795885532,
   "الممتاز للمره": 1795885532,
   "تحقيق": 1795885532,
   "انتصار": 1795885532,
-  "مباريات": 1795885532
+  "مباريات": 1795885532,
+  "مباراتين متتاليتين": 1795885846,
+  "علي الاقل": 1795885846,
+  "مباراتين": 1795885846,
+  "متتاليتين": 1795885846,
+  "هتافات جماهير": 1795885841,
+  "مان يونايتد": 1795885841,
+  "صافره النهايه": 1795885841,
+  "تستحقون ارتداء": 1795885841,
+  "هتافات": 1795885841,
+  "بدايه المباراه": 1795885835,
+  "الجوله الثالثه": 1795885835,
+  "منقوله عبر": 1795885835,
+  "محمد الشامسي": 1795885835,
+  "بدايه": 1795885835
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795885535.6566155,
+  "Manchester United": 1795885848.20338,
   "Mauricio Pochettino": 1795885243.4192848,
   "Leeds United": 1795884943.476013,
   "Coventry City": 1795884943.476013,
@@ -869,12 +869,11 @@
   "Second World War": 1795885248.6501875,
   "Crystal Palace": 1795885236.867805,
   "Hull City": 1795885236.867805,
-  "Historic Brentford": 1795885541.2915385
+  "Historic Brentford": 1795885541.2915385,
+  "Angry Manchester United": 1795885842.4810982,
+  "Stadio Olimpico Grande": 1795885837.321566
  },
  "parent_en": {
-  "391870": "Goal awarded after VAR review",
-  "391871": "Ittihad take the lead against Neom SC  • 75th minute: first goal for Al-Ittihad against Neom SC [1-0] ⚽️ Youssef En-Nesyri scored, assisted ",
-  "391873": "Ittihad edge Neom SC in narrow win  • ⚽️ Youssef En-Nesyri scored in the Al-Ittihad 1-0 Neom SC match, assisted by Houssem Aouar.",
   "391876": "Nottingham Forest vs Chelsea kicks off  • Premier League, Matchday 12, at City Ground. • Broadcast on beIN SPORTS 1 with commentary by Amer ",
   "391877": "Nottingham Forest lead Chelsea  • Nottingham Forest scored the first goal against Chelsea [1-0].",
   "391878": "Igor Jesus",
@@ -1071,27 +1070,12 @@
   "392096": "Manchester United's worst start in decades  • Manchester United have just 8 points after 12 games this season, matching their worst ever poi",
   "392097": "Barcelona squad announced  • Barcelona squad called up to face Deportivo La Coruña.",
   "392098": "Unwanted streak for Manchester United  • Manchester United failed to win 10 consecutive Premier League matches for the first time in their h",
-  "392099": "Historic Brentford win at Old Trafford  • Brentford secured their first win at Old Trafford since 1937, ending an 89-year wait."
+  "392099": "Historic Brentford win at Old Trafford  • Brentford secured their first win at Old Trafford since 1937, ending an 89-year wait.",
+  "392100": "Torino face Lazio in Serie A  • Torino take on Lazio at Stadio Olimpico Grande Torino in round 13 of Serie A.",
+  "392101": "Angry Manchester United fans react at full-time  • Manchester United fans chanted at the final whistle: \"You're not fit to wear the shirt.\"",
+  "392102": "Manchester United suffer historic losing streak • Manchester United have lost back-to-back league games by a margin of at least four goals f"
  },
  "sent_recent": {
-  "391880": {
-   "msg_id": 15406,
-   "is_media": true,
-   "src_hash": "8c1f873a5318",
-   "body_hash": "b36a5c98c293"
-  },
-  "391881": {
-   "msg_id": 15407,
-   "is_media": true,
-   "src_hash": "a07f18ad50a8",
-   "body_hash": "310174f82182"
-  },
-  "391882": {
-   "msg_id": 15408,
-   "is_media": true,
-   "src_hash": "9b3b2ae5d7f2",
-   "body_hash": "18db3eb23b0d"
-  },
   "391884": {
    "msg_id": 15409,
    "is_media": false,
@@ -2273,6 +2257,24 @@
    "is_media": true,
    "src_hash": "4a03de48b947",
    "body_hash": "60490c8f7766"
+  },
+  "392100": {
+   "msg_id": 15627,
+   "is_media": false,
+   "src_hash": "5759b27ca0e2",
+   "body_hash": "e7e82b702517"
+  },
+  "392101": {
+   "msg_id": 15628,
+   "is_media": true,
+   "src_hash": "113b54e89925",
+   "body_hash": "42d82f041a56"
+  },
+  "392102": {
+   "msg_id": 15629,
+   "is_media": true,
+   "src_hash": "d673bad01caa",
+   "body_hash": "c81ada6dfee4"
   }
  },
  "daily_clubs": {
