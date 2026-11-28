@@ -1,10 +1,6 @@
 {
- "offside": 391989,
+ "offside": 391992,
  "seen": [
-  "ae5e92f1453b",
-  "7a2cf2db560b",
-  "5793a3a40a65",
-  "71952568f4e5",
   "090b5d800bbf",
   "428230de9e27",
   "89d8e449a5cb",
@@ -300,14 +296,16 @@
   "ddb412635002",
   "68a934b59426",
   "3235b610aaf7",
-  "b88b6276642e"
+  "b88b6276642e",
+  "1c4b7acc0ec2",
+  "1c6410d676fa",
+  "afdb39da0e5b",
+  "6bbc4e4c47d7"
  ],
  "seo_msg": 15516,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391766": 15292,
-  "391767": 15293,
   "391769": 15294,
   "391770": 15295,
   "391771": 15296,
@@ -505,7 +503,9 @@
   "391986": 15512,
   "391987": 15513,
   "391988": 15514,
-  "391989": 15515
+  "391989": 15515,
+  "391990": 15518,
+  "391991": 15519
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 11
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 4,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الثاالث": 1795815335,
-  "مباراه": 1795816047,
-  "الزابيري": 1795815959,
   "الزابيري كاملا": 1795815959,
   "ياسر الزابيري": 1795815930,
   "بيدرو نيتو": 1795816252,
@@ -745,15 +742,18 @@
   "دالوت": 1795878942,
   "راسيه": 1795878942,
   "بعييده": 1795878942,
-  "كالوم ويلسون": 1795879321,
-  "كالوم": 1795879321,
-  "ويلسون": 1795879321,
+  "كالوم ويلسون": 1795879541,
+  "كالوم": 1795879541,
+  "ويلسون": 1795879541,
   "دورغوو": 1795879266,
   "كيميتش": 1795879265,
   "الجوله": 1795879259,
   "الحاديه": 1795879259,
   "جوشوا كيميتش": 1795879255,
-  "جوشوا": 1795879255
+  "جوشوا": 1795879255,
+  "دانجو واتارا": 1795879541,
+  "دانجو": 1795879541,
+  "واتارا": 1795879541
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -811,7 +811,7 @@
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795878948.2398498,
+  "Manchester United": 1795879579.9263914,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795878352.417259,
   "Coventry City": 1795878352.417259,
@@ -831,9 +831,11 @@
   "Alvaro Medran": 1795878728.1894045,
   "Senne Lammens": 1795879252.6051135,
   "Brilliant Manchester United": 1795878948.2398498,
-  "Callum Wilson": 1795879322.1969125,
+  "Callum Wilson": 1795879579.9263914,
   "Dangerous Manchester United": 1795879293.80822,
-  "Joshua Kimmich": 1795879261.9939218
+  "Joshua Kimmich": 1795879261.9939218,
+  "Full Brentford": 1795879728.4015596,
+  "Dango Ouattara": 1795879579.9263914
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -941,7 +943,9 @@
   "391986": "Dangerous Manchester United",
   "391987": "Goal  • Goal scored.",
   "391988": "Brentford opening goal",
-  "391989": "Callum Wilson  • Callum Wilson."
+  "391989": "Callum Wilson  • Callum Wilson.",
+  "391990": "Brentford take the lead against Manchester United  • 19th minute: Callum Wilson scored the first goal for Brentford against Manchester Unite",
+  "391991": "Brentford goal footage  • Full Brentford goal replay"
  },
  "sent_recent": {
   "391868": {
@@ -1597,6 +1601,18 @@
    "is_media": false,
    "src_hash": "3235b610aaf7",
    "body_hash": "b88b6276642e"
+  },
+  "391990": {
+   "msg_id": 15518,
+   "is_media": true,
+   "src_hash": "1c4b7acc0ec2",
+   "body_hash": "1c6410d676fa"
+  },
+  "391991": {
+   "msg_id": 15519,
+   "is_media": true,
+   "src_hash": "afdb39da0e5b",
+   "body_hash": "6bbc4e4c47d7"
   }
  },
  "daily_clubs": {
