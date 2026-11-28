@@ -1,10 +1,6 @@
 {
- "offside": 392329,
+ "offside": 392331,
  "seen": [
-  "ba389f0e1c4f",
-  "253c871eb08c",
-  "46a8f1dffa4b",
-  "4ee84db1af36",
   "360bea4517b0",
   "fd530de416cc",
   "139db1bfe894",
@@ -300,14 +296,16 @@
   "d6096c4d7f96",
   "65b81fa27ffe",
   "672cbd5eb757",
-  "c2a2d843b42d"
+  "c2a2d843b42d",
+  "cc617d6c70d1",
+  "5e5dee6c5aa0",
+  "a7ac7d36325d",
+  "7f5b691b4d67"
  ],
  "seo_msg": 15853,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "392108": 15637,
-  "392109": 15638,
   "392110": 15639,
   "392111": 15640,
   "392112": 15641,
@@ -505,7 +503,9 @@
   "392324": 15849,
   "392325": 15850,
   "392326": 15851,
-  "392328": 15852
+  "392328": 15852,
+  "392330": 15855,
+  "392331": 15856
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله": 1795902328,
-  "الثانيه": 1795898137,
-  "بخخارجج القددمم": 1795898497,
-  "تسدديده": 1795898497,
-  "بخخارجج": 1795898497,
-  "القددمم": 1795898497,
-  "بعييدده": 1795898497,
-  "كادت جود": 1795898495,
-  "بييليي ييسد": 1795898475,
-  "فووق الممرمي": 1795898475,
-  "بييليي": 1795898475,
-  "الممرمي": 1795898475,
   "الجوله الثالثه": 1795902328,
   "بيتار سوتشيتش": 1795902328,
   "الثالثه": 1795899315,
@@ -753,7 +741,19 @@
   "لكوبا ليبرتادورس": 1795904467,
   "للمره الرابعه": 1795904467,
   "تاريخه بعد": 1795904467,
-  "الفوز علي": 1795904467
+  "الفوز علي": 1795904467,
+  "ينتصر علي": 1795904747,
+  "اللاليغا علي": 1795904747,
+  "برنابيو للمره": 1795904747,
+  "الاولي منذ": 1795904747,
+  "ينتصر": 1795904747,
+  "اللاليغا": 1795904747,
+  "اخر عشر": 1795904739,
+  "كوبا ليبرتادورس": 1795904739,
+  "استطاعت الفرق": 1795904739,
+  "البرازيليه تحقيق": 1795904739,
+  "ليبرتادورس": 1795904739,
+  "استطاعت": 1795904739
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -777,7 +777,7 @@
   "Erling Haaland": 1795816839.2497551,
   "João Pedro": 1795817459.360277,
   "Xabi Alonso": 1795818370.1622863,
-  "Real Madrid": 1795903840.5378609,
+  "Real Madrid": 1795904750.1615036,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -906,7 +906,7 @@
   "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
-  "Deportivo Alavés": 1795903002.5285814,
+  "Deportivo Alavés": 1795904750.1615036,
   "Julio Enciso": 1795893974.1735537,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
@@ -949,11 +949,11 @@
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
   "Real Sociedad": 1795903840.5378609,
-  "José Mourinho": 1795904144.9308317
+  "José Mourinho": 1795904144.9308317,
+  "Historic Deportivo Alavés": 1795904750.1615036,
+  "Copa Libertadores": 1795904743.4990482
  },
  "parent_en": {
-  "392100": "Torino face Lazio in Serie A  • Torino take on Lazio at Stadio Olimpico Grande Torino in round 13 of Serie A.",
-  "392101": "Angry Manchester United fans react at full-time  • Manchester United fans chanted at the final whistle: \"You're not fit to wear the shirt.\"",
   "392102": "Manchester United suffer historic losing streak • Manchester United have lost back-to-back league games by a margin of at least four goals f",
   "392103": "Match kick-off: Al Ahli vs Al Taawoun  • Al Ahli vs Al Taawoun in the Saudi Pro League Round 13. • Broadcast on Thamanya 1. • Commentated by",
   "392104": "Ipswich Town vs Aston Villa kicks off  • Premier League, Matchday 12, at Portman Road. • Broadcast on beIN SPORTS 1 with commentary by Ahmad",
@@ -1151,21 +1151,11 @@
   "392324": "Real Madrid 1-2 Deportivo Alavés  ⚽ Kylian Mbappé scored, assisted by Jude Bellingham. • Jude Bellingham was sent off. ⚽ Toni Martínez score",
   "392325": "Full-time whistle",
   "392326": "Bellingham and Konaté miss out for Real Madrid  • Jude Bellingham and Konaté will miss Real Madrid's upcoming match against Real Sociedad.",
-  "392328": "José Mourinho spoke a week ago"
+  "392328": "José Mourinho spoke a week ago",
+  "392330": "Brazilian dominance in the Copa Libertadores  • Brazilian teams have won 9 of the last 10 editions of the Copa Libertadores.",
+  "392331": "Historic Deportivo Alavés win at Real Madrid  • Deportivo Alavés beat Real Madrid away in La Liga for the first time since May 2000."
  },
  "sent_recent": {
-  "392108": {
-   "msg_id": 15637,
-   "is_media": false,
-   "src_hash": "612cefe37345",
-   "body_hash": "b148cc1526a8"
-  },
-  "392109": {
-   "msg_id": 15638,
-   "is_media": false,
-   "src_hash": "24bb4f28cfbb",
-   "body_hash": "c49748bb4f65"
-  },
   "392110": {
    "msg_id": 15639,
    "is_media": true,
@@ -2353,6 +2343,18 @@
    "is_media": true,
    "src_hash": "672cbd5eb757",
    "body_hash": "c2a2d843b42d"
+  },
+  "392330": {
+   "msg_id": 15855,
+   "is_media": true,
+   "src_hash": "cc617d6c70d1",
+   "body_hash": "5e5dee6c5aa0"
+  },
+  "392331": {
+   "msg_id": 15856,
+   "is_media": true,
+   "src_hash": "a7ac7d36325d",
+   "body_hash": "7f5b691b4d67"
   }
  },
  "daily_clubs": {
