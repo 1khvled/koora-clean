@@ -1,10 +1,6 @@
 {
- "offside": 392159,
+ "offside": 392162,
  "seen": [
-  "a20f7d196d40",
-  "f88a24dd3cb9",
-  "7d3692011e51",
-  "b7bf3188189f",
   "d68a624d629d",
   "96951e2fdb9a",
   "b3525abef37a",
@@ -300,14 +296,16 @@
   "360bea4517b0",
   "fd530de416cc",
   "139db1bfe894",
-  "b8a4fa75c38a"
+  "b8a4fa75c38a",
+  "88901bf27aad",
+  "3c11dfe8db65",
+  "9cebbbddc8e8",
+  "51c7d46343c2"
  ],
  "seo_msg": 15677,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391940": 15469,
-  "391941": 15470,
   "391942": 15472,
   "391943": 15473,
   "391944": 15474,
@@ -505,7 +503,9 @@
   "392155": 15684,
   "392156": 15685,
   "392157": 15686,
-  "392159": 15687
+  "392159": 15687,
+  "392161": 15688,
+  "392162": 15689
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
+   "ok": 37,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خروج دورغو": 1795883756,
-  "ودخول لايسي": 1795883756,
-  "ودخول": 1795883756,
-  "لايسي": 1795883756,
-  "كادت لاسي": 1795884060,
-  "يمر ويسدد": 1795884043,
-  "وكيليهير يتصدي": 1795884043,
   "ويسدد": 1795884043,
   "وكيليهير": 1795884043,
   "جول\r\n\r\nالثالث": 1795889764,
@@ -642,7 +635,7 @@
   "تستحقون ارتداء": 1795885841,
   "هتافات": 1795885841,
   "بدايه المباراه": 1795887648,
-  "الجوله الثالثه": 1795890337,
+  "الجوله الثالثه": 1795892148,
   "منقوله عبر": 1795885835,
   "محمد الشامسي": 1795885835,
   "بدايه": 1795889445,
@@ -684,9 +677,9 @@
   "غوستاف": 1795888264,
   "ايزاكسين": 1795888264,
   "تاون كامل": 1795888675,
-  "اوليفر بروفستغارد": 1795888669,
-  "ماتيا زاكاني": 1795888669,
-  "نهايه": 1795890346,
+  "اوليفر بروفستغارد": 1795892148,
+  "ماتيا زاكاني": 1795892148,
+  "نهايه": 1795892142,
   "ايمرسون": 1795888591,
   "مارتيم نيتو": 1795890346,
   "مارتيم": 1795888990,
@@ -753,7 +746,14 @@
   "اسيست خوليو": 1795891831,
   "خوليو": 1795891831,
   "انسيسو": 1795891831,
-  "التعادل ايبسويتش": 1795891826
+  "التعادل ايبسويتش": 1795891826,
+  "نهايه المباراه": 1795892148,
+  "تشي ادامز": 1795892148,
+  "جفيداس جينينيس": 1795892148,
+  "وقت بدل": 1795892142,
+  "ضايع علي": 1795892142,
+  "المباراه": 1795892142,
+  "وانتصار": 1795892142
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -887,10 +887,10 @@
   "Mattia Zaccani": 1795888265.3092773,
   "Atlético Madrid's": 1795889765.4433236,
   "Yohan Manzambi": 1795888305.833683,
-  "Gustav Isaksen": 1795888671.327271,
+  "Gustav Isaksen": 1795892149.3832583,
   "Italian Serie": 1795888671.327271,
   "Oliver Provestgaard": 1795888671.327271,
-  "Mattia Zaccagni": 1795888671.327271,
+  "Mattia Zaccagni": 1795892149.3832583,
   "Martim Neto": 1795890347.0256982,
   "Pau Torres": 1795890069.675539,
   "João Gomes": 1795890069.675539,
@@ -900,7 +900,7 @@
   "Al-Ahli": 1795890342.1275563,
   "Eduard Spertsyan": 1795890342.1275563,
   "Yoann Manzampe": 1795890069.675539,
-  "Che Adams": 1795890375.920973,
+  "Che Adams": 1795892149.3832583,
   "Alejandro Grimaldo": 1795890347.0256982,
   "Alex Baena": 1795890347.0256982,
   "Nedim Bajrami": 1795890342.1275563,
@@ -908,11 +908,11 @@
   "Germán Valera": 1795891580.7709315,
   "Deportivo Alavés": 1795891861.9472659,
   "Julio Enciso": 1795891856.6045792,
-  "Leif Davis": 1795891856.6045792
+  "Leif Davis": 1795891856.6045792,
+  "Gvidas Gineitis": 1795892149.3832583,
+  "Oliver Provstgaard": 1795892149.3832583
  },
  "parent_en": {
-  "391934": "Columbus Crew strike late against Inter Miami  • ⚽️ Santiago Rodríguez scored the first goal for Columbus Crew, assisted by Anass Zaroury, i",
-  "391935": "Columbus Crew edge Inter Miami  • Santiago Rodríguez scored, assisted by Anass Zaroury, as Columbus Crew beat Inter Miami 1-0.",
   "391936": "Inter Miami eliminated from MLS Cup Playoffs  • Defending champions Inter Miami exited the MLS Cup Playoffs in the first round to end their ",
   "391938": "Paris Saint-Germain target Estêvão  • Paris Saint-Germain are showing interest in signing the Brazilian Estêvão, according to Nicolò Schira.",
   "391939": "Hamza Abdelkarim suffers new injury setback in training  • Hamza Abdelkarim felt discomfort again during training with the reserves yesterda",
@@ -1110,21 +1110,11 @@
   "392155": "Ipswich Town and Aston Villa draw  • Ipswich Town and Aston Villa played out a 2-2 draw.",
   "392156": "Davies scored, assisted by Julio Enciso",
   "392157": "Ipswich Town draw level against Aston Villa  ⚽ Leif Davis scored the 57th-minute equalising goal for Ipswich Town, assisted by Julio Enciso ",
-  "392159": "Real Madrid lineup for Deportivo Alavés"
+  "392159": "Real Madrid lineup for Deportivo Alavés",
+  "392161": "Lazio seal vital win to extend lead  • 4 minutes of added time remain as Lazio close in on victory. • Lazio sit top of Serie A with a 5-poin",
+  "392162": "Torino 1-2 Lazio full-time  • Che Adams scored, assisted by Gvidas Gineitis. • Oliver Provstgaard scored, assisted by Mattia Zaccagni. • Gus"
  },
  "sent_recent": {
-  "391940": {
-   "msg_id": 15469,
-   "is_media": true,
-   "src_hash": "18a691f9f25f",
-   "body_hash": "e919ad217ea1"
-  },
-  "391941": {
-   "msg_id": 15470,
-   "is_media": true,
-   "src_hash": "ce59ce0f6181",
-   "body_hash": "56e61bb0ef16"
-  },
   "391942": {
    "msg_id": 15472,
    "is_media": true,
@@ -2312,6 +2302,18 @@
    "is_media": true,
    "src_hash": "139db1bfe894",
    "body_hash": "b8a4fa75c38a"
+  },
+  "392161": {
+   "msg_id": 15688,
+   "is_media": false,
+   "src_hash": "88901bf27aad",
+   "body_hash": "3c11dfe8db65"
+  },
+  "392162": {
+   "msg_id": 15689,
+   "is_media": true,
+   "src_hash": "9cebbbddc8e8",
+   "body_hash": "51c7d46343c2"
   }
  },
  "daily_clubs": {
