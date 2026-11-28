@@ -1,12 +1,6 @@
 {
- "offside": 392017,
+ "offside": 392021,
  "seen": [
-  "debd854093f6",
-  "2b1eac9ced46",
-  "4ca403dbcaf9",
-  "31f87be23da4",
-  "7cdb33457e17",
-  "c87cfbc49e7f",
   "5d02b0bfbc6c",
   "939a6a240579",
   "0ad06c02af47",
@@ -300,16 +294,18 @@
   "ba7426a48973",
   "8f1776c0dcc5",
   "81f5f430a8ed",
-  "f12f2023a171"
+  "f12f2023a171",
+  "b215fd37f8ba",
+  "96a8ac87b827",
+  "84cd1ecf7066",
+  "976809d11f23",
+  "18501823f243",
+  "0a0e754a52b3"
  ],
  "seo_msg": 15541,
  "last_promo": 1795864535.578503,
  "post_retry": {},
  "msgmap": {
-  "391794": 15318,
-  "391795": 15319,
-  "391796": 15320,
-  "391797": 15321,
   "391799": 15322,
   "391800": 15323,
   "391802": 15324,
@@ -505,7 +501,11 @@
   "392014": 15538,
   "392015": 15539,
   "392016": 15540,
-  "392017": 15543
+  "392017": 15543,
+  "392018": 15544,
+  "392019": 15545,
+  "392020": 15546,
+  "392021": 15547
  },
  "last_err_alert": 1795645010.6540186,
  "last_site_promo": 1795864535.578503,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261128",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 45,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 6,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 9,
+   "ok": 11,
    "fail": 18
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جاهزا للمشاركه": 1795818045,
-  "المتوقع": 1795818045,
-  "جاهزا": 1795818045,
-  "للمشاركه": 1795818045,
-  "مشكله تتعلق": 1795818365,
-  "اعتقد": 1795818365,
-  "مشكلتنا": 1795818365,
   "مشكله": 1795818365,
   "تتعلق": 1795818365,
   "بالثقه": 1795818365,
@@ -633,8 +626,8 @@
   "الحزم": 1795871155,
   "النصر": 1795871155,
   "تشكيله الهلال": 1795871439,
-  "الهلال": 1795881328,
-  "الاتفاق": 1795881328,
+  "الهلال": 1795881708,
+  "الاتفاق": 1795881708,
   "هامبورغ": 1795879259,
   "برونو فيرنانديز": 1795873532,
   "سولي توكز": 1795873532,
@@ -753,7 +746,14 @@
   "ايثان": 1795881066,
   "الثثالثث الهلال": 1795881328,
   "الثثالثث": 1795881328,
-  "ثناييه": 1795881328
+  "ثناييه": 1795881328,
+  "حتي الان": 1795881734,
+  "بعد اصابه": 1795881734,
+  "مباراه هامبورغ": 1795881734,
+  "سيرج غنابري": 1795881734,
+  "اسماعيل صيباري": 1795881734,
+  "مانويل نوير": 1795881734,
+  "مشاكل": 1795881648
  },
  "match_glossary": {
   "Al-Ittihad": 1795807824.5010211,
@@ -806,12 +806,12 @@
   "Samy Costa": 1795870034.740319,
   "Al-Hilal": 1795878728.1894045,
   "Al-Ettifaq": 1795878728.1894045,
-  "Bayern Munich": 1795879261.9939218,
+  "Bayern Munich": 1795881735.8316054,
   "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
-  "Manchester United": 1795881127.4228575,
+  "Manchester United": 1795881702.6494617,
   "Mauricio Pochettino": 1795873851.5729134,
   "Leeds United": 1795881110.261563,
   "Coventry City": 1795881103.916546,
@@ -823,7 +823,7 @@
   "Bundesliga Round": 1795876576.3414004,
   "Essam Abdo": 1795876576.3414004,
   "Disallowed Al-Hilal": 1795876567.6568952,
-  "Ollie Watkins": 1795878728.1894045,
+  "Ollie Watkins": 1795881729.642558,
   "Mohamed Mahzri": 1795878728.1894045,
   "Old Trafford": 1795878352.417259,
   "Abdullah Al-Ghamdi": 1795878352.417259,
@@ -839,7 +839,12 @@
   "Dominic Calvert-Lewin": 1795881110.261563,
   "Sean Longstaff": 1795881110.261563,
   "Sergej Milinković-Savić": 1795880805.6450837,
-  "Ethan Ampadu": 1795881110.261563
+  "Ethan Ampadu": 1795881110.261563,
+  "Lennart Carl": 1795881735.8316054,
+  "Jamal Musiala": 1795881735.8316054,
+  "Serge Gnabry": 1795881735.8316054,
+  "Ismail Saibari": 1795881735.8316054,
+  "Manuel Neuer": 1795881735.8316054
  },
  "parent_en": {
   "391868": "Al-Ittihad lead Neom SC  • First goal Al-Ittihad vs Neom SC [1-0]",
@@ -970,7 +975,10 @@
   "392014": "Leeds United double their lead against Coventry City  • 45th minute: Sean Longstaff scored the second goal for Leeds United against Coventry",
   "392015": "Leeds United lead 2-0 at the break  • Dominic Calvert-Lewin scored the opening goal for Leeds United, assisted by Sean Longstaff. • Sean Lon",
   "392016": "Brentford lead Manchester United at the break  • Callum Wilson scored the first goal for Brentford, assisted by Dango Ouattara [0-1]. • Call",
-  "392017": "Al Hilal trail Ettifaq 1-3  • Watkins scored a brace"
+  "392017": "Al Hilal trail Ettifaq 1-3  • Watkins scored a brace",
+  "392019": "Manchester United defensive issues  • Manchester United are struggling with defensive problems.",
+  "392020": "Al Hilal extend lead against Al Ettifaq  • Ollie Watkins scored the third goal for Al Hilal to make it 3-1 against Al Ettifaq in the 74th mi",
+  "392021": "Bayern Munich injury list updated after Lennart Carl injury against Hamburg  • Jamal Musiala, Serge Gnabry, Ismail Saibari, Manuel Neuer, Mi"
  },
  "sent_recent": {
   "391868": {
@@ -1770,6 +1778,30 @@
    "is_media": false,
    "src_hash": "81f5f430a8ed",
    "body_hash": "f12f2023a171"
+  },
+  "392018": {
+   "msg_id": 15544,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392019": {
+   "msg_id": 15545,
+   "is_media": true,
+   "src_hash": "b215fd37f8ba",
+   "body_hash": "96a8ac87b827"
+  },
+  "392020": {
+   "msg_id": 15546,
+   "is_media": true,
+   "src_hash": "84cd1ecf7066",
+   "body_hash": "976809d11f23"
+  },
+  "392021": {
+   "msg_id": 15547,
+   "is_media": true,
+   "src_hash": "18501823f243",
+   "body_hash": "0a0e754a52b3"
   }
  },
  "daily_clubs": {
