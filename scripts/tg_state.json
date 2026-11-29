@@ -1,20 +1,6 @@
 {
- "offside": 392546,
+ "offside": 392556,
  "seen": [
-  "d818db1267af",
-  "bedb7e29c329",
-  "fa6db8bbeae4",
-  "f9b7243147d8",
-  "ad1aa59dd0bf",
-  "668dd2193d84",
-  "57b362c50060",
-  "ae8693d110c9",
-  "9ff380825ab8",
-  "f5f0ee16df1a",
-  "975bc36498e9",
-  "025db28874db",
-  "105730fe5b05",
-  "bc5506b85d66",
   "66b178ea5dcf",
   "acca14a320c3",
   "5c94a3eb11f9",
@@ -300,20 +286,26 @@
   "b2a248e249d2",
   "e2c30efb5ec9",
   "7eab4e070010",
-  "719aa6f2fc29"
+  "719aa6f2fc29",
+  "94155a5921d1",
+  "d232f4f567cb",
+  "6455deb72dd6",
+  "01000e9f7ad7",
+  "d7e9c2286feb",
+  "0236d3e2506c",
+  "36503c6ae8bb",
+  "3664eb385845",
+  "a49cdad21157",
+  "8311cbe7ffee",
+  "aa872321fa20",
+  "921298a74f53",
+  "1cd85da31a13",
+  "e23821bd1fca"
  ],
- "seo_msg": 16046,
+ "seo_msg": 16072,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392318": 15843,
-  "392319": 15844,
-  "392320": 15845,
-  "392321": 15846,
-  "392322": 15847,
-  "392323": 15848,
-  "392324": 15849,
-  "392325": 15850,
   "392326": 15851,
   "392328": 15852,
   "392330": 15855,
@@ -505,7 +497,15 @@
   "392542": 16060,
   "392543": 16061,
   "392544": 16062,
-  "392546": 16063
+  "392546": 16063,
+  "392548": 16064,
+  "392549": 16065,
+  "392551": 16066,
+  "392552": 16067,
+  "392553": 16068,
+  "392554": 16069,
+  "392555": 16070,
+  "392556": 16071
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,65 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 9
+   "ok": 48,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 49
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
-   "fail": 48
+   "ok": 2,
+   "fail": 50
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 29,
-   "fail": 30
+   "ok": 28,
+   "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 30
+   "fail": 31
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 6,
-   "fail": 21
+   "fail": 22
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 4,
-   "fail": 21
+   "fail": 22
   }
  },
  "unknown_ar_names": {
-  "الجوله الثالثه": 1795967784,
-  "منقوله عبر": 1795961468,
-  "عيسي الحربين": 1795961468,
-  "بدايه": 1795970152,
-  "علامه الجزاء": 1795961777,
-  "بارنز": 1795961777,
-  "علامه": 1795961777,
-  "الجزاء": 1795961777,
-  "بالكامل": 1795962037,
-  "مونييه لاعب": 1795962032,
-  "مونييه": 1795962032,
-  "ماركوس تافرنييه": 1795968643,
-  "ماركوس": 1795962640,
-  "تافرنييه": 1795962640,
-  "تافيرنييه اسيست": 1795962634,
-  "تافيرنييه": 1795962634,
-  "اسيست": 1795969851,
-  "جول\r\n\r\nالتعاددل": 1795962934,
   "ركله جززاء": 1795962934,
   "مونيز": 1795962934,
   "جززاء": 1795962934,
@@ -638,7 +620,7 @@
   "اليكس سكوت": 1795968643,
   "اليكس": 1795966575,
   "تصدي غارسيا": 1795966535,
-  "غارسيا": 1795968702,
+  "غارسيا": 1795970824,
   "الرايع": 1795966535,
   "تصدي ررايع": 1795966529,
   "رراسييهه اسونج": 1795966529,
@@ -753,7 +735,25 @@
   "الررابع": 1795970436,
   "ييلغي": 1795970436,
   "خروج كانسيلو": 1795970427,
-  "كانسيلو": 1795970427
+  "كانسيلو": 1795970427,
+  "يتصدي ببراعه": 1795970835,
+  "يتصدي": 1795970835,
+  "ببراعه": 1795970835,
+  "كذلك ينال": 1795970832,
+  "البطاقه الصفراء": 1795970832,
+  "البطاقه": 1795970832,
+  "الصفراء": 1795970832,
+  "انذار ميرينو": 1795970828,
+  "انذار": 1795970828,
+  "ميرينو": 1795970828,
+  "وكالافيوري": 1795970828,
+  "دخول كريستنسن": 1795970824,
+  "كريستنسن": 1795970824,
+  "تعود النتيجه": 1795970768,
+  "النتيجه": 1795970768,
+  "القمه": 1795970768,
+  "هافيرتز": 1795970741,
+  "سججله": 1795970741
  },
  "match_glossary": {
   "Medhat Shalabi": 1795875940.0459876,
@@ -958,13 +958,6 @@
   "João Cancelo": 1795970429.78992
  },
  "parent_en": {
-  "392310": "Jude wins it  • Jude secured the win.",
-  "392311": "Bellingham wins a clever foul • Bellingham shows great skill to win the ball.",
-  "392312": "Penalty awarded to Bellingham",
-  "392313": "Referee checks  • The referee is reviewing the incident.",
-  "392314": "Referee reviews the incident  • Went to check the footage.",
-  "392315": "Is there a penalty for it?",
-  "392316": "Referee reviews the monitor without seeing it  • He went to the pitchside monitor but didn't view it properly.",
   "392317": "Went to watch it now",
   "392318": "sent off Bellingham",
   "392319": "Referee overturns penalty and books Bellingham for simulation  • Referee reverses the penalty decision and hands Bellingham a second yellow ",
@@ -1157,57 +1150,16 @@
   "392542": "Raphinha effort wide  • Shot from Raphinha sails off target.",
   "392543": "Raphinha surpasses Ronaldinho milestone  • Raphinha has overtaken Ronaldinho to become the 4th highest Brazilian goalscorer in Barcelona his",
   "392544": "Lamine disallowed goal",
-  "392546": "Arsenal take the lead  • Arsenal scored the opening goal"
+  "392546": "Arsenal take the lead  • Arsenal scored the opening goal",
+  "392548": "Goal disallowed  • The goal has been disallowed",
+  "392549": "Havertz goal details  • Havertz scored the goal.",
+  "392551": "Arsenal goal disallowed",
+  "392553": "de Jong and Garcia off, Christensen and Koundé on at 65'",
+  "392554": "Merino and Calafiori booked  • Merino and Calafiori received yellow cards.",
+  "392555": "Arteta also booked  • Arteta received a yellow card.",
+  "392556": "Donnarumma makes brilliant save against Timber"
  },
  "sent_recent": {
-  "392318": {
-   "msg_id": 15843,
-   "is_media": false,
-   "src_hash": "981bee7e6259",
-   "body_hash": "aa379d700aa1"
-  },
-  "392319": {
-   "msg_id": 15844,
-   "is_media": false,
-   "src_hash": "566c5c314f12",
-   "body_hash": "6fc2af46fd50"
-  },
-  "392320": {
-   "msg_id": 15845,
-   "is_media": true,
-   "src_hash": "4415e558d5c2",
-   "body_hash": "b8b5e9d23753"
-  },
-  "392321": {
-   "msg_id": 15846,
-   "is_media": false,
-   "src_hash": "c40a94d55e23",
-   "body_hash": "8b2761ee8f8e"
-  },
-  "392322": {
-   "msg_id": 15847,
-   "is_media": false,
-   "src_hash": "6c135e28fdf1",
-   "body_hash": "6d49303ec644"
-  },
-  "392323": {
-   "msg_id": 15848,
-   "is_media": true,
-   "src_hash": "a427e25f88d9",
-   "body_hash": "ee2faabfee41"
-  },
-  "392324": {
-   "msg_id": 15849,
-   "is_media": true,
-   "src_hash": "22f14f714a12",
-   "body_hash": "4e9539c6af2d"
-  },
-  "392325": {
-   "msg_id": 15850,
-   "is_media": true,
-   "src_hash": "s:4d4677688eee",
-   "body_hash": "fb2831cd21c0"
-  },
   "392326": {
    "msg_id": 15851,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "7eab4e070010",
    "body_hash": "719aa6f2fc29"
+  },
+  "392548": {
+   "msg_id": 16064,
+   "is_media": false,
+   "src_hash": "94155a5921d1",
+   "body_hash": "d232f4f567cb"
+  },
+  "392549": {
+   "msg_id": 16065,
+   "is_media": false,
+   "src_hash": "6455deb72dd6",
+   "body_hash": "01000e9f7ad7"
+  },
+  "392551": {
+   "msg_id": 16066,
+   "is_media": true,
+   "src_hash": "d7e9c2286feb",
+   "body_hash": "0236d3e2506c"
+  },
+  "392552": {
+   "msg_id": 16067,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392553": {
+   "msg_id": 16068,
+   "is_media": false,
+   "src_hash": "36503c6ae8bb",
+   "body_hash": "3664eb385845"
+  },
+  "392554": {
+   "msg_id": 16069,
+   "is_media": false,
+   "src_hash": "a49cdad21157",
+   "body_hash": "8311cbe7ffee"
+  },
+  "392555": {
+   "msg_id": 16070,
+   "is_media": false,
+   "src_hash": "aa872321fa20",
+   "body_hash": "921298a74f53"
+  },
+  "392556": {
+   "msg_id": 16071,
+   "is_media": false,
+   "src_hash": "1cd85da31a13",
+   "body_hash": "e23821bd1fca"
   }
  },
  "daily_clubs": {
