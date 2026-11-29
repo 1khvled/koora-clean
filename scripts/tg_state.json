@@ -1,16 +1,6 @@
 {
- "offside": 392777,
+ "offside": 392782,
  "seen": [
-  "a2f275361fcc",
-  "c5832343805b",
-  "addc8b8301c1",
-  "33835017e902",
-  "46432d88cacd",
-  "bd2d7feb117c",
-  "6edfa0601b8d",
-  "3033d3c7a220",
-  "e6ff8d63fcee",
-  "df0b9404ccbc",
   "f33a9f412e51",
   "b8260012d1d3",
   "de9aae219d8d",
@@ -300,17 +290,22 @@
   "02a96e14d351",
   "adf774ce2793",
   "edd22e4faa88",
-  "deb8fd7fe17d"
+  "deb8fd7fe17d",
+  "8d441083b27b",
+  "914540b1152f",
+  "2c0e4df0b1db",
+  "9b8fde8e0d87",
+  "52be4f3bfb44",
+  "407ed234b0d0",
+  "602924df02ed",
+  "7332a61b3212",
+  "57ff37f37bc6",
+  "26806c724565"
  ],
  "seo_msg": 16272,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392536": 16055,
-  "392537": 16056,
-  "392538": 16057,
-  "392539": 16058,
-  "392541": 16059,
   "392542": 16060,
   "392543": 16061,
   "392544": 16062,
@@ -505,7 +500,12 @@
   "392774": 16269,
   "392775": 16270,
   "392776": 16271,
-  "392777": 16274
+  "392777": 16274,
+  "392778": 16275,
+  "392779": 16276,
+  "392780": 16277,
+  "392781": 16278,
+  "392782": 16279
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 8
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 28,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يضييع التعادل": 1795975413,
-  "يضييع": 1795975413,
-  "تبديلان": 1795975409,
-  "اورايلي": 1795975409,
-  "خطيره": 1795977033,
-  "الوقت المناسسب": 1795975309,
-  "الوقت": 1795975309,
-  "المناسسب": 1795975309,
-  "هافيرتز يضيع": 1795975305,
-  "يبعدها": 1795976484,
   "فاول جانبي": 1795975714,
   "جانبي": 1795975714,
   "للسيتي": 1795976765,
@@ -643,7 +633,7 @@
   "بجوار": 1795976773,
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
-  "نهايه المباراه": 1795978955,
+  "نهايه المباراه": 1795984251,
   "نهايه": 1795980101,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
@@ -656,7 +646,7 @@
   "تنتهي": 1795977033,
   "بابعادد": 1795977033,
   "اعاده": 1795978044,
-  "كونستانتينوس كاريتساس": 1795980101,
+  "كونستانتينوس كاريتساس": 1795984251,
   "كونستانتينوس": 1795980101,
   "كاريتساس": 1795978031,
   "جول \r\n\r\nالرابع": 1795978623,
@@ -691,7 +681,7 @@
   "كره القدم": 1795979742,
   "بحمايه": 1795979742,
   "كبيره": 1795979742,
-  "الجوله الحاديه": 1795980101,
+  "الجوله الحاديه": 1795984251,
   "الحاديه": 1795980101,
   "بالنسبه للركله": 1795980094,
   "كنت بوضوح": 1795980094,
@@ -734,7 +724,7 @@
   "الجوله الرابعه": 1795982790,
   "محمد بركات": 1795982790,
   "باتريك تشيك": 1795982747,
-  "اليكس غارسيا": 1795982747,
+  "اليكس غارسيا": 1795984251,
   "التعادل": 1795982747,
   "غارسيا": 1795982747,
   "كوريا": 1795983342,
@@ -743,7 +733,7 @@
   "فيلييكس كوريا": 1795983043,
   "فيلييكس": 1795983043,
   "فيرنانديز": 1795983415,
-  "ايزيكييل فيرنانديز": 1795983415,
+  "ايزيكييل فيرنانديز": 1795984251,
   "ايزيكييل": 1795983415,
   "ازيكويل فيرنانديز": 1795983410,
   "ازيكويل": 1795983410,
@@ -753,11 +743,19 @@
   "يشعر النادي": 1795983669,
   "بخيبه امل": 1795983669,
   "كبيره ازاء": 1795983669,
-  "القرارات التي": 1795983669
+  "القرارات التي": 1795983669,
+  "ركله حره": 1795984266,
+  "مباشره": 1795984266,
+  "سانتوس": 1795984266,
+  "الفارق يتقلص": 1795984262,
+  "بين بروسيا": 1795984262,
+  "الي نقطه": 1795984262,
+  "واحده فقط": 1795984262,
+  "الفارق": 1795984262,
+  "يتقلص": 1795984262,
+  "باتريك شيك": 1795984251
  },
  "match_glossary": {
-  "Stadio Olimpico Grande": 1795885837.321566,
-  "Portman Road": 1795887358.7563317,
   "Ahmad Al-Balushi": 1795887358.7563317,
   "Sulaiman Al-Sharif": 1795887341.1511514,
   "Inma Stadium": 1795887341.1511514,
@@ -938,31 +936,28 @@
   "Jurriën Timber": 1795977133.768733,
   "The Gunners": 1795976147.6034431,
   "Dangerous City": 1795976765.7317605,
-  "Borussia Dortmund": 1795983452.2986126,
-  "Felix Nmecha": 1795980103.4257534,
+  "Borussia Dortmund": 1795984262.859987,
+  "Felix Nmecha": 1795984254.4810965,
   "Konstantinos Karitasis": 1795978034.3432214,
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
   "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1795983452.2986126,
+  "Bayer Leverkusen": 1795984254.4810965,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
   "Stadio Giuseppe Sinigaglia": 1795981843.3955615,
   "The French": 1795982142.6006324,
   "Kolo Muani": 1795982138.908251,
-  "Patrik Schick": 1795982785.478613,
+  "Patrik Schick": 1795984254.4810965,
   "Mohamed Barakat": 1795982791.3632998,
-  "Aleix Garcia": 1795982785.478613,
+  "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
-  "Ezequiel Fernández": 1795983452.2986126
+  "Ezequiel Fernández": 1795983452.2986126,
+  "Bayern Munich": 1795984262.859987,
+  "Konstantinos Karatzas": 1795984254.4810965
  },
  "parent_en": {
-  "392526": "Bournemouth reach 11 consecutive wins",
-  "392527": "Sixth consecutive Premier League defeat for Crystal Palace  • Crystal Palace sit bottom of the table with just 7 points from their first 36 ",
-  "392528": "Players take to the Emirates Stadium pitch  • The players are walking out onto the Emirates Stadium pitch.",
-  "392530": "Third goal for Barcelona",
-  "392531": "Raphinha",
   "392532": "Lamine Yamal assist  • Lamine Yamal provided an assist",
   "392533": "Barcelona extend lead against Deportivo La Coruña  • 50th minute: Raphinha scored the third goal for Barcelona, assisted by Lamine Yamal [3-",
   "392535": "Arsenal vs Manchester City kicks off  • Premier League, Matchday 12, at the Emirates Stadium. • Broadcast on beIN SPORTS 1 with commentary b",
@@ -1157,39 +1152,14 @@
   "392774": "Bayer Leverkusen complete 2-1 comeback against Borussia Dortmund",
   "392775": "Ezequiel Fernández",
   "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia",
-  "392777": "Manchester City issues statement protesting Arsenal match refereeing  • The club expressed deep disappointment at several refereeing decisio"
+  "392777": "Manchester City issues statement protesting Arsenal match refereeing  • The club expressed deep disappointment at several refereeing decisio",
+  "392778": "Borussia Dortmund 1-2 Bayer Leverkusen  ⚽ Felix Nmecha scored, assisted by Konstantinos Karatzas. ⚽ Patrik Schick scored, assisted by Aleix ",
+  "392779": "Donnarumma on Instagram",
+  "392780": "Borussia Dortmund and Bayern Munich separated by just one point  • Borussia Dortmund sit 1st with 24 points. • Bayern Munich are 2nd on 23 p",
+  "392781": "Neymar free-kick for Santos  ⚽ Neymar scored from a free kick for Santos.",
+  "392782": "Neymar scores  ⚽ Neymar scored."
  },
  "sent_recent": {
-  "392536": {
-   "msg_id": 16055,
-   "is_media": false,
-   "src_hash": "57a3ae89aed6",
-   "body_hash": "85a3c7b8bfb2"
-  },
-  "392537": {
-   "msg_id": 16056,
-   "is_media": false,
-   "src_hash": "4dbd0a27d7fb",
-   "body_hash": "04a0aa648865"
-  },
-  "392538": {
-   "msg_id": 16057,
-   "is_media": false,
-   "src_hash": "0efa7d02418f",
-   "body_hash": "a02ae3cd8579"
-  },
-  "392539": {
-   "msg_id": 16058,
-   "is_media": false,
-   "src_hash": "718614f48c71",
-   "body_hash": "a609cec3ce6d"
-  },
-  "392541": {
-   "msg_id": 16059,
-   "is_media": false,
-   "src_hash": "d2f438f75099",
-   "body_hash": "774cbd17aa03"
-  },
   "392542": {
    "msg_id": 16060,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "adf774ce2793",
    "body_hash": "edd22e4faa88"
+  },
+  "392778": {
+   "msg_id": 16275,
+   "is_media": true,
+   "src_hash": "8d441083b27b",
+   "body_hash": "914540b1152f"
+  },
+  "392779": {
+   "msg_id": 16276,
+   "is_media": true,
+   "src_hash": "2c0e4df0b1db",
+   "body_hash": "9b8fde8e0d87"
+  },
+  "392780": {
+   "msg_id": 16277,
+   "is_media": false,
+   "src_hash": "52be4f3bfb44",
+   "body_hash": "407ed234b0d0"
+  },
+  "392781": {
+   "msg_id": 16278,
+   "is_media": true,
+   "src_hash": "602924df02ed",
+   "body_hash": "7332a61b3212"
+  },
+  "392782": {
+   "msg_id": 16279,
+   "is_media": true,
+   "src_hash": "57ff37f37bc6",
+   "body_hash": "26806c724565"
   }
  },
  "daily_clubs": {
