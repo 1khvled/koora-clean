@@ -1,14 +1,6 @@
 {
- "offside": 392569,
+ "offside": 392575,
  "seen": [
-  "ebf024c40b5e",
-  "ddf4872786f4",
-  "47d49b9b573d",
-  "9bd7b747c565",
-  "dec8a9564b1e",
-  "30b4815c6064",
-  "3abfef8ecc05",
-  "d70fbe6aac5e",
   "ad96252b17c0",
   "8a225ee4b10a",
   "92dad8342499",
@@ -300,16 +292,20 @@
   "3bf67a9fc755",
   "01e5b92329ce",
   "7155a6ceabec",
-  "f84b0df2688c"
+  "f84b0df2688c",
+  "3ec7b0de9784",
+  "f13f46f20c46",
+  "1834f3aea49a",
+  "3f612bf132e6",
+  "69d74df4fd02",
+  "d0b9ffae381c",
+  "86fbc3de1eda",
+  "699328c6b3e9"
  ],
  "seo_msg": 16072,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392346": 15868,
-  "392347": 15869,
-  "392348": 15870,
-  "392349": 15871,
   "392350": 15872,
   "392351": 15873,
   "392352": 15874,
@@ -505,7 +501,11 @@
   "392566": 16082,
   "392567": 16083,
   "392568": 16084,
-  "392569": 16085
+  "392569": 16085,
+  "392570": 16086,
+  "392571": 16087,
+  "392572": 16088,
+  "392573": 16089
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 46,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سوربا": 1795965375,
-  "توماس": 1795965375,
-  "اوول فرصصه": 1795965804,
-  "البارسسا يسججل": 1795965804,
-  "فرصصه": 1795965804,
-  "البارسسا": 1795967758,
-  "يسججل": 1795965804,
-  "لامين": 1795970474,
-  "الملغي": 1795970474,
-  "الجوله الرابعه": 1795968752,
-  "كروبي جونيور": 1795965663,
-  "كروبي": 1795965663,
   "جونيور": 1795965663,
   "الرسميه": 1795965636,
   "غونزاليس": 1795965984,
@@ -753,7 +741,19 @@
   "وتصددي الحارسس": 1795971334,
   "كاددت": 1795971334,
   "وتصددي": 1795971334,
-  "الحارسس": 1795971334
+  "الحارسس": 1795971334,
+  "كادد الرابع": 1795971709,
+  "الرابع": 1795971709,
+  "للباررسسا": 1795971709,
+  "اجواء المباراه": 1795971704,
+  "اجواء": 1795971704,
+  "المباراه": 1795971704,
+  "عوده رايعه": 1795971700,
+  "رايعه": 1795971700,
+  "للدفاع": 1795971700,
+  "نيدياي يحاول": 1795971658,
+  "نيدياي": 1795971658,
+  "يحاول": 1795971658
  },
  "match_glossary": {
   "Disallowed Al-Hilal": 1795876567.6568952,
@@ -923,7 +923,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795970156.2160382,
+  "Manchester City": 1795971705.7979763,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -953,15 +953,11 @@
   "Brilliant Lamine Yamal": 1795970441.2053964,
   "João Cancelo": 1795970429.78992,
   "Mikel Arteta": 1795971043.4591079,
-  "Al-Yaman Ndiaye": 1795971436.1657183,
+  "Al-Yaman Ndiaye": 1795971697.2743964,
   "Brilliant Al-Yaman Ndiaye": 1795971436.1657183,
   "Enzo Fernández": 1795971388.3184397
  },
  "parent_en": {
-  "392330": "Brazilian dominance in the Copa Libertadores  • Brazilian teams have won 9 of the last 10 editions of the Copa Libertadores.",
-  "392331": "Historic Deportivo Alavés win at Real Madrid  • Deportivo Alavés beat Real Madrid away in La Liga for the first time since May 2000.",
-  "392332": "José Mourinho takes full blame for defeat • José Mourinho: \"I take full responsibility for everything that happened tonight, I am the one wh",
-  "392333": "José Mourinho explains Arda Güler substitution  • José Mourinho noted that Bernardo and Arda Güler play very similar roles and the team was ",
   "392334": "José Mourinho on referee performance  • José Mourinho stated that he was unhappy with the referee's performance, but clarified that they los",
   "392337": "Confirmed starting lineups for Liverpool and Everton  • Official starting XIs announced for Liverpool against Everton.",
   "392341": "Merseyside Derby kickoff [Premier League - Matchday 12]  • Everton vs Liverpool • beIN SPORTS 1 will broadcast the match. • Khalil Al-Balush",
@@ -1157,33 +1153,13 @@
   "392566": "Arsenal posing the greater threat  • Arsenal are looking much more dangerous.",
   "392567": "Enzo Fernández booked  • Enzo Fernández was shown a yellow card.",
   "392568": "Gordon's effort  • Gordon's shot",
-  "392569": "Brilliant Al-Yaman Ndiaye skill creates a chance  • Al-Yaman Ndiaye produced a superb piece of skill and let fly with a shot that was blocke"
+  "392569": "Brilliant Al-Yaman Ndiaye skill creates a chance  • Al-Yaman Ndiaye produced a superb piece of skill and let fly with a shot that was blocke",
+  "392570": "Al-Yaman Ndiaye attempts a shot",
+  "392571": "Brilliant defensive recovery from Martin Ødegaard  • Martin Ødegaard tracked back brilliantly to make a crucial defensive recovery.",
+  "392572": "Manchester City settling into the game  • Manchester City are getting into the rhythm of the match.",
+  "392573": "Barça close to a fourth  • Barça nearly grabbed their fourth goal."
  },
  "sent_recent": {
-  "392346": {
-   "msg_id": 15868,
-   "is_media": false,
-   "src_hash": "a01628713e32",
-   "body_hash": "aa2d9aad3fbc"
-  },
-  "392347": {
-   "msg_id": 15869,
-   "is_media": false,
-   "src_hash": "2aa7cd774504",
-   "body_hash": "f8857ef463b4"
-  },
-  "392348": {
-   "msg_id": 15870,
-   "is_media": false,
-   "src_hash": "b61064abc66e",
-   "body_hash": "18887a98cf9c"
-  },
-  "392349": {
-   "msg_id": 15871,
-   "is_media": false,
-   "src_hash": "0636385df01b",
-   "body_hash": "26dcceb5088a"
-  },
   "392350": {
    "msg_id": 15872,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "7155a6ceabec",
    "body_hash": "f84b0df2688c"
+  },
+  "392570": {
+   "msg_id": 16086,
+   "is_media": true,
+   "src_hash": "3ec7b0de9784",
+   "body_hash": "f13f46f20c46"
+  },
+  "392571": {
+   "msg_id": 16087,
+   "is_media": false,
+   "src_hash": "1834f3aea49a",
+   "body_hash": "3f612bf132e6"
+  },
+  "392572": {
+   "msg_id": 16088,
+   "is_media": false,
+   "src_hash": "69d74df4fd02",
+   "body_hash": "d0b9ffae381c"
+  },
+  "392573": {
+   "msg_id": 16089,
+   "is_media": false,
+   "src_hash": "86fbc3de1eda",
+   "body_hash": "699328c6b3e9"
   }
  },
  "daily_clubs": {
