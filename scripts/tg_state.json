@@ -1,10 +1,6 @@
 {
- "offside": 392814,
+ "offside": 392818,
  "seen": [
-  "5786939c5a2e",
-  "744382146275",
-  "d57ea6e1dc8b",
-  "s:9a8fefe16980",
   "9ec1f2875b7f",
   "c733f1d6dd65",
   "86728cebfb42",
@@ -300,14 +296,16 @@
   "e6f3bb84fdb0",
   "1ebabb061ddf",
   "8ad8047ca603",
-  "a3a3b4cd67b1"
+  "a3a3b4cd67b1",
+  "9e83c356ed60",
+  "8c46978b8287",
+  "6a7f2a771ab9",
+  "da6bd8340996"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392573": 16089,
-  "392576": 16090,
   "392577": 16091,
   "392578": 16092,
   "392579": 16093,
@@ -505,7 +503,9 @@
   "392810": 16305,
   "392811": 16306,
   "392812": 16307,
-  "392813": 16308
+  "392813": 16308,
+  "392815": 16309,
+  "392817": 16310
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 9
+   "ok": 50,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
+   "ok": 24,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هافيرتز": 1795976492,
-  "ضاع الفوز": 1795977027,
-  "الفوز": 1795977027,
-  "هينكابيي مرت": 1795976479,
-  "الي ركله": 1795976479,
-  "تسديدده": 1795976834,
-  "هينكابيي": 1795976479,
   "مطالبه بلمسه": 1795976436,
   "مطالبه": 1795976436,
   "بلمسه": 1795976436,
@@ -726,11 +719,11 @@
   "اناستاسيووس دوفيكاس": 1795986661,
   "اناستاسيووس": 1795986661,
   "دوفيكاس": 1795987535,
-  "اويارزابال": 1795986953,
+  "اويارزابال": 1795989339,
   "لوكا سوتشيتش": 1795986953,
   "سوتشيتش": 1795986953,
-  "ميكيل اويارزابال": 1795986953,
-  "ميكيل": 1795986953,
+  "ميكيل اويارزابال": 1795989339,
+  "ميكيل": 1795989339,
   "اسيسست اويارزابال": 1795986949,
   "دوفيكاس ثناييه": 1795987535,
   "ثناييه": 1795987535,
@@ -753,10 +746,16 @@
   "لوسين": 1795989033,
   "اغوميي": 1795989033,
   "يوسف فوفاانا": 1795989029,
-  "فوفاانا": 1795989029
+  "فوفاانا": 1795989029,
+  "داني دياز": 1795989339,
+  "جول \r\n\r\nالثااني": 1795989333,
+  "دانيي ديااز": 1795989333,
+  "الثااني": 1795989333,
+  "رياال": 1795989333,
+  "دانيي": 1795989333,
+  "ديااز": 1795989333
  },
  "match_glossary": {
-  "Mattia Zaccani": 1795888265.3092773,
   "Atlético Madrid's": 1795889765.4433236,
   "Yohan Manzambi": 1795888305.833683,
   "Gustav Isaksen": 1795892149.3832583,
@@ -820,7 +819,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795989061.0433726,
+  "Real Sociedad": 1795989361.506686,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -951,15 +950,14 @@
   "Felix Correa": 1795985743.8951068,
   "Anastasiou Dovikas": 1795987535.7686846,
   "Luka Sučić": 1795986973.1023302,
-  "Mikel Oyarzabal": 1795986973.1023302,
+  "Mikel Oyarzabal": 1795989361.506686,
   "Cesc Fàbregas": 1795987829.6157312,
   "Luciano Spalletti": 1795987829.6157312,
   "Lucian Agoumé": 1795989061.0433726,
-  "Youssouf Fofana": 1795989061.0433726
+  "Youssouf Fofana": 1795989061.0433726,
+  "Dani Díaz": 1795989361.506686
  },
  "parent_en": {
-  "392567": "Enzo Fernández booked  • Enzo Fernández was shown a yellow card.",
-  "392568": "Gordon's effort  • Gordon's shot",
   "392569": "Brilliant Al-Yaman Ndiaye skill creates a chance  • Al-Yaman Ndiaye produced a superb piece of skill and let fly with a shot that was blocke",
   "392570": "Al-Yaman Ndiaye attempts a shot",
   "392571": "Brilliant defensive recovery from Martin Ødegaard  • Martin Ødegaard tracked back brilliantly to make a crucial defensive recovery.",
@@ -1157,21 +1155,11 @@
   "392810": "Nico Paz named man of the match",
   "392811": "Third goal for Sevilla against Real Sociedad [1-3]  • Youssouf Fofana scored the third goal for Sevilla against Real Sociedad to make it 3-1",
   "392812": "Lucian Agoumé assist",
-  "392813": "Sevilla extend lead against Real Sociedad  • Youssouf Fofana scored the 3rd goal for Sevilla against Real Sociedad in the 84th minute to mak"
+  "392813": "Sevilla extend lead against Real Sociedad  • Youssouf Fofana scored the 3rd goal for Sevilla against Real Sociedad in the 84th minute to mak",
+  "392815": "Real Sociedad 2-3 Sevilla  ⚽️ Dani Díaz scored the second goal for Real Sociedad.",
+  "392817": "Real Sociedad take the lead late on against Sevilla  • ⚽️ Dani Díaz scored the second goal for Real Sociedad in the 90th minute, assisted by"
  },
  "sent_recent": {
-  "392573": {
-   "msg_id": 16089,
-   "is_media": false,
-   "src_hash": "86fbc3de1eda",
-   "body_hash": "699328c6b3e9"
-  },
-  "392576": {
-   "msg_id": 16090,
-   "is_media": false,
-   "src_hash": "c35009c9dbbb",
-   "body_hash": "59f277db12fd"
-  },
   "392577": {
    "msg_id": 16091,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "8ad8047ca603",
    "body_hash": "a3a3b4cd67b1"
+  },
+  "392815": {
+   "msg_id": 16309,
+   "is_media": false,
+   "src_hash": "9e83c356ed60",
+   "body_hash": "8c46978b8287"
+  },
+  "392817": {
+   "msg_id": 16310,
+   "is_media": true,
+   "src_hash": "6a7f2a771ab9",
+   "body_hash": "da6bd8340996"
   }
  },
  "daily_clubs": {
