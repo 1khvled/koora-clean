@@ -1,8 +1,6 @@
 {
- "offside": 392438,
+ "offside": 392439,
  "seen": [
-  "2eebf2d4680d",
-  "e797021a50c0",
   "4634e6e6f6ce",
   "510746af3c55",
   "7550d52fbb9b",
@@ -300,13 +298,14 @@
   "97559e84c080",
   "733646911001",
   "ed7b1636006c",
-  "2b9ba47ed8fb"
+  "2b9ba47ed8fb",
+  "16cc04b76faa",
+  "0449674d8eab"
  ],
  "seo_msg": 15950,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392209": 15738,
   "392210": 15739,
   "392212": 15740,
   "392213": 15741,
@@ -505,7 +504,8 @@
   "392435": 15955,
   "392436": 15956,
   "392437": 15957,
-  "392438": 15958
+  "392438": 15958,
+  "392439": 15959
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "للمره الرابعه": 1795904467,
-  "تاريخه بعد": 1795904467,
-  "الفوز علي": 1795904467,
-  "ينتصر علي": 1795904747,
   "اللاليغا علي": 1795904747,
   "برنابيو للمره": 1795904747,
   "الاولي منذ": 1795904747,
@@ -717,7 +713,7 @@
   "الجوله الثالثه": 1795961468,
   "منقوله عبر": 1795961468,
   "عيسي الحربين": 1795961468,
-  "بدايه": 1795961468,
+  "بدايه": 1795965030,
   "علامه الجزاء": 1795961777,
   "بارنز": 1795961777,
   "علامه": 1795961777,
@@ -753,7 +749,11 @@
   "اعتزاله نهايه": 1795964742,
   "مانويل": 1795964742,
   "امكانيه": 1795964742,
-  "اعتزاله": 1795964742
+  "اعتزاله": 1795964742,
+  "البريميرليغ بالتتابع": 1795965030,
+  "لمباريات": 1795965030,
+  "البريميرليغ": 1795965030,
+  "بالتتابع": 1795965030
  },
  "match_glossary": {
   "Paris Saint-Germain": 1795902045.3887818,
@@ -958,7 +958,6 @@
   "Manchester City": 1795964751.387659
  },
  "parent_en": {
-  "392198": "Mbappé hesitant, fiiinii plans a pass",
   "392199": "Goal  • Goal scored.",
   "392200": "Alavés score first goal  • Alavés scored the first goal.",
   "392201": "Mariano Díaz  • Mariano Díaz.",
@@ -1157,15 +1156,10 @@
   "392435": "Newcastle lead 1-0 at half-time  ⚽ Harvey Barnes scored a penalty for Newcastle.",
   "392436": "Fulham 1-1 Bournemouth at half-time  ⚽ Rodrigo Muniz scored a penalty for Fulham. ⚽ Marcus Tavernier scored, assisted by Evanilson.",
   "392437": "Manuel Neuer hints at retirement • Manuel Neuer confirms he could retire at the end of the current season.",
-  "392438": "David Raya starts against Manchester City"
+  "392438": "David Raya starts against Manchester City",
+  "392439": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches."
  },
  "sent_recent": {
-  "392209": {
-   "msg_id": 15738,
-   "is_media": true,
-   "src_hash": "5016e9cf7981",
-   "body_hash": "4383f885f26c"
-  },
   "392210": {
    "msg_id": 15739,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "ed7b1636006c",
    "body_hash": "2b9ba47ed8fb"
+  },
+  "392439": {
+   "msg_id": 15959,
+   "is_media": false,
+   "src_hash": "16cc04b76faa",
+   "body_hash": "0449674d8eab"
   }
  },
  "daily_clubs": {
