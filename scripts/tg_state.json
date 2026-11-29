@@ -1,9 +1,6 @@
 {
- "offside": 392776,
+ "offside": 392777,
  "seen": [
-  "53717fb9992a",
-  "s:f59004dc0973",
-  "s:d0375a2211a7",
   "fa4ad829cb21",
   "a2f275361fcc",
   "c5832343805b",
@@ -300,13 +297,15 @@
   "4bc076722735",
   "4517e63e90fe",
   "09085988eba3",
-  "b490c0514e8b"
+  "b490c0514e8b",
+  "02a96e14d351",
+  "adf774ce2793",
+  "edd22e4faa88"
  ],
  "seo_msg": 16272,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392535": 16054,
   "392536": 16055,
   "392537": 16056,
   "392538": 16057,
@@ -505,7 +504,8 @@
   "392772": 16268,
   "392774": 16269,
   "392775": 16270,
-  "392776": 16271
+  "392776": 16271,
+  "392777": 16274
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -514,52 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 52,
-   "fail": 7
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
-   "fail": 34
+   "ok": 23,
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 42
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 41
+   "fail": 42
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 29
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 26
   }
  },
  "unknown_ar_names": {
-  "كارثي": 1795975421,
-  "فرصصه سهله": 1795975417,
-  "ايها السويدي": 1795975417,
-  "يضيعها بغرابه": 1795975417,
-  "السويدي": 1795975417,
-  "يضيعها": 1795975417,
   "يضييع التعادل": 1795975413,
   "يضييع": 1795975413,
   "تبديلان": 1795975409,
@@ -753,7 +747,13 @@
   "ايزيكييل": 1795983415,
   "ازيكويل فيرنانديز": 1795983410,
   "ازيكويل": 1795983410,
-  "ريمونتادا": 1795983387
+  "ريمونتادا": 1795983387,
+  "يصدر بيانا": 1795983669,
+  "علي القرارات": 1795983669,
+  "يشعر النادي": 1795983669,
+  "بخيبه امل": 1795983669,
+  "كبيره ازاء": 1795983669,
+  "القرارات التي": 1795983669
  },
  "match_glossary": {
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -874,7 +874,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795978909.6655684,
+  "Manchester City": 1795983672.7170436,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -958,7 +958,6 @@
   "Ezequiel Fernández": 1795983452.2986126
  },
  "parent_en": {
-  "392525": "Deportivo La Coruna 1-2 Barcelona at half-time  ⚽ Pierre-Emerick Aubameyang scored twice. ⚽ Lamine Yamal scored, assisted by Pedri González.",
   "392526": "Bournemouth reach 11 consecutive wins",
   "392527": "Sixth consecutive Premier League defeat for Crystal Palace  • Crystal Palace sit bottom of the table with just 7 points from their first 36 ",
   "392528": "Players take to the Emirates Stadium pitch  • The players are walking out onto the Emirates Stadium pitch.",
@@ -1157,15 +1156,10 @@
   "392772": "Sevilla take early lead against Real Sociedad  • Félix Correia scored the opening goal for Sevilla against Real Sociedad in the 2nd minute, ",
   "392774": "Bayer Leverkusen complete 2-1 comeback against Borussia Dortmund",
   "392775": "Ezequiel Fernández",
-  "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia"
+  "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia",
+  "392777": "Manchester City issues statement protesting Arsenal match refereeing  • The club expressed deep disappointment at several refereeing decisio"
  },
  "sent_recent": {
-  "392535": {
-   "msg_id": 16054,
-   "is_media": true,
-   "src_hash": "87e2ab61c2e7",
-   "body_hash": "c081082e6536"
-  },
   "392536": {
    "msg_id": 16055,
    "is_media": false,
@@ -2351,14 +2345,20 @@
   "392775": {
    "msg_id": 16270,
    "is_media": false,
-   "src_hash": "4bc076722735",
-   "body_hash": "4517e63e90fe"
+   "src_hash": "998b11412491",
+   "body_hash": "deb8fd7fe17d"
   },
   "392776": {
    "msg_id": 16271,
    "is_media": true,
    "src_hash": "09085988eba3",
    "body_hash": "b490c0514e8b"
+  },
+  "392777": {
+   "msg_id": 16274,
+   "is_media": true,
+   "src_hash": "adf774ce2793",
+   "body_hash": "edd22e4faa88"
   }
  },
  "daily_clubs": {
