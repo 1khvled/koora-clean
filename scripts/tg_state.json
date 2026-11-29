@@ -1,16 +1,6 @@
 {
- "offside": 392392,
+ "offside": 392397,
  "seen": [
-  "3855515c6049",
-  "d3077c29bec3",
-  "ef781b2e1d22",
-  "8993159ae606",
-  "12d2e4deadba",
-  "4543d69729b9",
-  "c2e16f587a44",
-  "a487b48ac945",
-  "37c8fb32561d",
-  "3754bc4af7ec",
   "03b087707354",
   "b4458422f8c2",
   "49b2f7ca4324",
@@ -300,17 +290,22 @@
   "34c3e4505bb7",
   "8a5b43da775f",
   "b80b0628bf00",
-  "48183b6942d1"
+  "48183b6942d1",
+  "e4cd9cbb418b",
+  "1608a0800671",
+  "f9e7a0ea0ff3",
+  "c8da75e18011",
+  "8af1355fff66",
+  "366652d61698",
+  "6546f7897ab9",
+  "ebf024c40b5e",
+  "ddf4872786f4",
+  "47d49b9b573d"
  ],
  "seo_msg": 15901,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392164": 15691,
-  "392165": 15692,
-  "392166": 15693,
-  "392167": 15694,
-  "392169": 15695,
   "392170": 15696,
   "392171": 15697,
   "392172": 15698,
@@ -505,7 +500,12 @@
   "392389": 15908,
   "392390": 15909,
   "392391": 15910,
-  "392392": 15911
+  "392392": 15911,
+  "392393": 15912,
+  "392394": 15913,
+  "392395": 15914,
+  "392396": 15915,
+  "392397": 15916
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 9
+   "ok": 49,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 34
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 25,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 35
+   "fail": 36
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 11,
+   "ok": 13,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجبهه اليسري": 1795902048,
-  "رايعع": 1795902048,
-  "الجبهه": 1795902048,
-  "اليسري": 1795902048,
-  "نهايه المباراه": 1795903000,
-  "نهايه": 1795956635,
-  "المباراه": 1795955471,
-  "يغادر": 1795902038,
-  "تسديدات متتاليه": 1795902034,
-  "لكن دفاع": 1795902034,
-  "يواصل الصمموود": 1795902034,
-  "تسديدات": 1795902034,
-  "متتاليه": 1795902034,
-  "يواصل": 1795902034,
-  "يهاجم بكل": 1795902031,
-  "يهاجم": 1795902031,
-  "لاعبيه": 1795902031,
   "ديومانددي عرضيه": 1795902024,
   "لكنه يتعثر": 1795902024,
   "وتصل سهله": 1795902024,
@@ -696,7 +679,7 @@
   "جيريمي فريمبونغ": 1795955479,
   "التعادل": 1795955479,
   "جيريمي": 1795955479,
-  "فريمبونغ": 1795955479,
+  "فريمبونغ": 1795959396,
   "اسيست دوسبري": 1795955475,
   "هول فانتازيا": 1795955475,
   "دوسبري": 1795955475,
@@ -753,7 +736,24 @@
   "غريليتش": 1795959038,
   "وبيكفووردد يتصصددي": 1795959033,
   "وبيكفووردد": 1795959033,
-  "يتصصددي": 1795959033
+  "يتصصددي": 1795959033,
+  "تبديلان": 1795959396,
+  "باركولا": 1795959396,
+  "مونيوز": 1795959396,
+  "ديبلينغ": 1795959392,
+  "هاكني": 1795959392,
+  "ارمسترونغ": 1795959392,
+  "كادد هددف": 1795959369,
+  "خطيرره": 1795959369,
+  "عكسسي": 1795959369,
+  "باري يدافع": 1795959338,
+  "يدافع": 1795959338,
+  "بارري يممنع": 1795959332,
+  "الهددف الثااني": 1795959332,
+  "بارري": 1795959332,
+  "يممنع": 1795959332,
+  "الهددف": 1795959332,
+  "الثااني": 1795959332
  },
  "match_glossary": {
   "Racing Santander": 1795815955.9951434,
@@ -958,11 +958,6 @@
   "Jack Grealish": 1795959038.9081798
  },
  "parent_en": {
-  "392151": "Goal for Buba Sangaré  • Buba Sangaré scored, assisted by Germán Valera.",
-  "392152": "Elche extend lead over Atlético Madrid  • The second goal for Elche against Atlético Madrid came in the 49th minute, making it 2-3. ⚽ Buba S",
-  "392153": "Elche goal replay",
-  "392154": "Real Madrid starting lineup announced  • Real Madrid revealed their official starting lineup to face Alavés.",
-  "392155": "Ipswich Town and Aston Villa draw  • Ipswich Town and Aston Villa played out a 2-2 draw.",
   "392156": "Davies scored, assisted by Julio Enciso",
   "392157": "Ipswich Town draw level against Aston Villa  ⚽ Leif Davis scored the 57th-minute equalising goal for Ipswich Town, assisted by Julio Enciso ",
   "392159": "Real Madrid lineup for Deportivo Alavés",
@@ -1157,39 +1152,14 @@
   "392389": "Wirtz close to scoring as Jordan Pickford denies him  • Florian Wirtz went close with an effort, but Jordan Pickford pulled off a fine save.",
   "392390": "Jack Grealish booked  • Jack Grealish received a yellow card.",
   "392391": "Easy Wirtz",
-  "392392": "Khalil Al-Balooshi criticizes Spanish tactical influence on Premier League blockbusters  • Khalil Al-Balooshi claimed that the arrival of Sp"
+  "392392": "Khalil Al-Balooshi criticizes Spanish tactical influence on Premier League blockbusters  • Khalil Al-Balooshi claimed that the arrival of Sp",
+  "392393": "Barry denies Everton a second goal",
+  "392394": "Barry defends the Liverpool goal",
+  "392395": "Everton scare through van Dijk  • Everton nearly scored an own goal through van Dijk.",
+  "392396": "Everton make two changes at 73'  • Debleing and Hacking off, George and Armstrong on.",
+  "392397": "Liverpool make two changes at 74'  • Parkoula and Frimpong off, Munoz and Araújo on."
  },
  "sent_recent": {
-  "392164": {
-   "msg_id": 15691,
-   "is_media": false,
-   "src_hash": "7890e23bd430",
-   "body_hash": "1e302e6f4f85"
-  },
-  "392165": {
-   "msg_id": 15692,
-   "is_media": true,
-   "src_hash": "3341493a6bcb",
-   "body_hash": "a91c1d3c7aa2"
-  },
-  "392166": {
-   "msg_id": 15693,
-   "is_media": true,
-   "src_hash": "2809e45e0250",
-   "body_hash": "57382e29d0bf"
-  },
-  "392167": {
-   "msg_id": 15694,
-   "is_media": false,
-   "src_hash": "ca5f07e5bc9c",
-   "body_hash": "a2ddcd248d0a"
-  },
-  "392169": {
-   "msg_id": 15695,
-   "is_media": true,
-   "src_hash": "a8be9d571a22",
-   "body_hash": "647e905d9bbb"
-  },
   "392170": {
    "msg_id": 15696,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "b80b0628bf00",
    "body_hash": "48183b6942d1"
+  },
+  "392393": {
+   "msg_id": 15912,
+   "is_media": false,
+   "src_hash": "e4cd9cbb418b",
+   "body_hash": "1608a0800671"
+  },
+  "392394": {
+   "msg_id": 15913,
+   "is_media": true,
+   "src_hash": "f9e7a0ea0ff3",
+   "body_hash": "c8da75e18011"
+  },
+  "392395": {
+   "msg_id": 15914,
+   "is_media": false,
+   "src_hash": "8af1355fff66",
+   "body_hash": "366652d61698"
+  },
+  "392396": {
+   "msg_id": 15915,
+   "is_media": false,
+   "src_hash": "6546f7897ab9",
+   "body_hash": "ebf024c40b5e"
+  },
+  "392397": {
+   "msg_id": 15916,
+   "is_media": false,
+   "src_hash": "ddf4872786f4",
+   "body_hash": "47d49b9b573d"
   }
  },
  "daily_clubs": {
