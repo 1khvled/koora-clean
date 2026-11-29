@@ -1,16 +1,6 @@
 {
- "offside": 392357,
+ "offside": 392363,
  "seen": [
-  "fddaa840b851",
-  "96d89671ae19",
-  "5df7061e86bd",
-  "5168a24e83f9",
-  "eec532d1b458",
-  "34b775a1af55",
-  "78ce38bff3e1",
-  "be662ae9bb59",
-  "fd0214997548",
-  "c72558c0fafd",
   "19e9211b2457",
   "ca1ceac1c019",
   "6f8b2bc93836",
@@ -300,17 +290,22 @@
   "eb83772d155f",
   "d7a2028d00a6",
   "53f82e0cb5da",
-  "0d1dd163619f"
+  "0d1dd163619f",
+  "5511ecd46d4c",
+  "5677090e9275",
+  "6e4c0006fa55",
+  "fe941c36c8f1",
+  "8d754c4abf6a",
+  "9ec17d829f19",
+  "3dbd1e31756b",
+  "1bdda6f0b279",
+  "7f74c55cbfde",
+  "1149270ee316"
  ],
  "seo_msg": 15877,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392131": 15661,
-  "392132": 15662,
-  "392133": 15663,
-  "392134": 15664,
-  "392135": 15665,
   "392136": 15666,
   "392137": 15667,
   "392138": 15668,
@@ -505,7 +500,12 @@
   "392354": 15876,
   "392355": 15879,
   "392356": 15880,
-  "392357": 15881
+  "392357": 15881,
+  "392359": 15882,
+  "392360": 15883,
+  "392361": 15884,
+  "392362": 15885,
+  "392363": 15886
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 11
+   "ok": 43,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
+   "ok": 24,
    "fail": 29
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غفوه دفاعيه": 1795901157,
-  "ينتهزها بيريز": 1795901157,
-  "دفاعيه": 1795901157,
-  "ينتهزها": 1795901157,
-  "ويسكنها": 1795901153,
-  "الشباك": 1795901153,
-  "جود بيلينجهام": 1795901523,
-  "بيلينجهام": 1795902936,
-  "ديوماندي مرور": 1795901519,
-  "بين اللاعبين": 1795901519,
-  "علي الطرف": 1795901519,
-  "عرضييه الي": 1795901519,
-  "يمرر الي": 1795901519,
-  "ويراوغ المدافع": 1795901519,
   "تموييه خيالي": 1795901514,
   "سقف المرمي": 1795901514,
   "تموييه": 1795901514,
@@ -616,7 +602,7 @@
   "اليسري": 1795902048,
   "نهايه المباراه": 1795903000,
   "نهايه": 1795903000,
-  "المباراه": 1795902328,
+  "المباراه": 1795955471,
   "يغادر": 1795902038,
   "تسديدات متتاليه": 1795902034,
   "لكن دفاع": 1795902034,
@@ -638,7 +624,7 @@
   "سبيي بالقايم": 1795902376,
   "بالقايم": 1795902376,
   "كانت اسيست": 1795954280,
-  "اسيست": 1795954280,
+  "اسيست": 1795955475,
   "راسيه كادت": 1795902343,
   "لكن باحضان": 1795902343,
   "باحضان": 1795902343,
@@ -753,12 +739,23 @@
   "تسديده فرييمبوونغ": 1795955133,
   "بعييدده جدا": 1795955133,
   "فرييمبوونغ": 1795955133,
-  "بعييدده": 1795955133
+  "بعييدده": 1795955133,
+  "جيريمي فريمبونغ": 1795955479,
+  "التعادل": 1795955479,
+  "جيريمي": 1795955479,
+  "فريمبونغ": 1795955479,
+  "اسيست دوسبري": 1795955475,
+  "هول فانتازيا": 1795955475,
+  "دوسبري": 1795955475,
+  "فانتازيا": 1795955475,
+  "التوفيز يعوودوون": 1795955471,
+  "الي المباراه": 1795955471,
+  "التوفيز": 1795955471,
+  "يعوودوون": 1795955471,
+  "فرريمبوونغ": 1795955466,
+  "التعاددل": 1795955459
  },
  "match_glossary": {
-  "City Ground": 1795817453.027277,
-  "Amer Al-Khudairi": 1795895468.248621,
-  "Igor Jesus": 1795816593.5803924,
   "Daniel Muñoz": 1795816593.5803924,
   "Liam Delap": 1795813839.2383745,
   "Morgan Gibbs-White": 1795817453.027277,
@@ -955,14 +952,12 @@
   "Powerful Szoboszlai": 1795954248.2211957,
   "Dominik Szoboszlai": 1795954277.2368743,
   "Florian Wirtz": 1795954280.8813448,
-  "Jeremie Frimpong's": 1795955135.2174633
+  "Jeremie Frimpong's": 1795955135.2174633,
+  "Jeremie Frimpong": 1795955533.0642626,
+  "The Toffees": 1795955471.9134877,
+  "Kiernan Dewsbury-Hall": 1795955476.0032883
  },
  "parent_en": {
-  "392121": "Aston Villa goal footage",
-  "392122": "Goal in Ipswich Town vs Aston Villa  ⚽ Ipswich Town scored against Aston Villa",
-  "392123": "Emmerson",
-  "392124": "Ipswich Town level against Aston Villa  ⚽ Emerson scored the equalizer in the 18th minute to make it 1-1.",
-  "392125": "🚨⚽️| End of the first half [Italian Serie A - Matchday 13]:  • [⚽️] Torino 0-2 Lazio [⚽️]  ⚽️⚽️ Oliver Provestgaard A️ Mattia Zaccagni. ⚽️⚽️",
   "392126": "Ipswich Town goal footage",
   "392127": "Aston Villa second goal against Ipswich Town • Aston Villa scored their second goal against Ipswich Town, assisted by Pau Torres.",
   "392128": "Aston Villa take the lead against Ipswich Town  • 27th minute: Second goal for Aston Villa against Ipswich Town [2-1]. ⚽️ João Gomes scored,",
@@ -1157,39 +1152,14 @@
   "392353": "Liverpool early pressure  • Liverpool applied intense pressure in the opening minutes.",
   "392355": "Full replay of the opening Liverpool goal",
   "392356": "Calm descends on the derby  • The derby has entered a quiet period.",
-  "392357": "Frimpong shot flies wide  • Jeremie Frimpong's long-range shot flew miles off target."
+  "392357": "Frimpong shot flies wide  • Jeremie Frimpong's long-range shot flew miles off target.",
+  "392359": "Everton draw  • Everton drew",
+  "392360": "Frimpong cross  • Jeremie Frimpong provided a cross.",
+  "392361": "The Toffees are back in the game",
+  "392362": "Dewsbury-Hall fantasy assist  • Kiernan Dewsbury-Hall provided a brilliant assist.",
+  "392363": "Everton draw level against Liverpool  • ⚽️ Jeremie Frimpong scored an own goal in the 25th minute to make it Everton 1-1 Liverpool."
  },
  "sent_recent": {
-  "392131": {
-   "msg_id": 15661,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
-  "392132": {
-   "msg_id": 15662,
-   "is_media": false,
-   "src_hash": "48726e3685e7",
-   "body_hash": "b0f43c7ae6e5"
-  },
-  "392133": {
-   "msg_id": 15663,
-   "is_media": false,
-   "src_hash": "0f14d0df9ce6",
-   "body_hash": "15ef5dce2a9e"
-  },
-  "392134": {
-   "msg_id": 15664,
-   "is_media": true,
-   "src_hash": "da2ddca6fa9e",
-   "body_hash": "c44c0bc28837"
-  },
-  "392135": {
-   "msg_id": 15665,
-   "is_media": false,
-   "src_hash": "532725a0cb53",
-   "body_hash": "16c84616c0c6"
-  },
   "392136": {
    "msg_id": 15666,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "53f82e0cb5da",
    "body_hash": "0d1dd163619f"
+  },
+  "392359": {
+   "msg_id": 15882,
+   "is_media": false,
+   "src_hash": "5511ecd46d4c",
+   "body_hash": "5677090e9275"
+  },
+  "392360": {
+   "msg_id": 15883,
+   "is_media": false,
+   "src_hash": "6e4c0006fa55",
+   "body_hash": "fe941c36c8f1"
+  },
+  "392361": {
+   "msg_id": 15884,
+   "is_media": false,
+   "src_hash": "8d754c4abf6a",
+   "body_hash": "9ec17d829f19"
+  },
+  "392362": {
+   "msg_id": 15885,
+   "is_media": false,
+   "src_hash": "3dbd1e31756b",
+   "body_hash": "1bdda6f0b279"
+  },
+  "392363": {
+   "msg_id": 15886,
+   "is_media": true,
+   "src_hash": "7f74c55cbfde",
+   "body_hash": "1149270ee316"
   }
  },
  "daily_clubs": {
