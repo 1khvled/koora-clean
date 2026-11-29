@@ -1,8 +1,6 @@
 {
- "offside": 392748,
+ "offside": 392750,
  "seen": [
-  "d57904b8790e",
-  "fbb6c3514f0c",
   "1c2414b783cd",
   "0edac51a9335",
   "b5aa7216f160",
@@ -300,13 +298,14 @@
   "22571fae3b28",
   "84431dd59073",
   "f81e5d3d7900",
-  "0e57d02b7f10"
+  "0e57d02b7f10",
+  "66755546fd07",
+  "d3d2fcff1d76"
  ],
  "seo_msg": 16228,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392510": 16030,
   "392511": 16031,
   "392512": 16032,
   "392513": 16033,
@@ -505,7 +504,8 @@
   "392745": 16244,
   "392746": 16245,
   "392747": 16246,
-  "392748": 16247
+  "392748": 16247,
+  "392750": 16248
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست كوني": 1795974040,
-  "الثالث": 1795974490,
-  "اسيسست": 1795974040,
   "هينكابي": 1795974032,
   "كالافيوري": 1795974032,
   "ندياي يضيع": 1795974518,
@@ -753,7 +750,10 @@
   "تحتسب": 1795978896,
   "مباراه": 1795978896,
   "خاضها": 1795978896,
-  "البريميرليغ": 1795978896
+  "البريميرليغ": 1795978896,
+  "تشكيله كومو": 1795979142,
+  "تشكيله": 1795979142,
+  "الرسميه": 1795979142
  },
  "match_glossary": {
   "Luis Potter": 1795883573.1561415,
@@ -958,7 +958,6 @@
   "Daniele Giallardi": 1795978958.0003533
  },
  "parent_en": {
-  "392500": "Missed chance for Barcelona  • Barcelona missed a chance to score their 3rd goal.",
   "392501": "From Gerard Deulofeu",
   "392502": "Sassuolo and Napoli share the spoils  • Sassuolo and Napoli played out a 0-0 draw.",
   "392503": "Barcelona miss a third goal  • Barcelona missed a chance for a third goal.",
@@ -1157,15 +1156,10 @@
   "392745": "Roma fourth goal  ⚽ Santiago Castro scored, assisted by Gilardi",
   "392746": "Arsenal home penalty run  • Arsenal have not conceded a single penalty in their last [53] Premier League home matches.",
   "392747": "VAR upholds Manchester City penalty call  • VAR confirmed the referee's decision not to award a penalty to Manchester City after a potential",
-  "392748": "Roma 4-0 Monza  ⚽ Donyell Malen scored, assisted by Rodrigo Mora. ⚽ Matías Soulé scored, assisted by Donyell Malen. ⚽ Matías Soulé scored, a"
+  "392748": "Roma 4-0 Monza  ⚽ Donyell Malen scored, assisted by Rodrigo Mora. ⚽ Matías Soulé scored, assisted by Donyell Malen. ⚽ Matías Soulé scored, a",
+  "392750": "Como and Juventus starting XIs  • Como and Juventus announced their official starting lineups."
  },
  "sent_recent": {
-  "392510": {
-   "msg_id": 16030,
-   "is_media": true,
-   "src_hash": "a44094a69fe6",
-   "body_hash": "b82a5a688bd5"
-  },
   "392511": {
    "msg_id": 16031,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f81e5d3d7900",
    "body_hash": "0e57d02b7f10"
+  },
+  "392750": {
+   "msg_id": 16248,
+   "is_media": true,
+   "src_hash": "66755546fd07",
+   "body_hash": "d3d2fcff1d76"
   }
  },
  "daily_clubs": {
