@@ -1,11 +1,6 @@
 {
- "offside": 392767,
+ "offside": 392770,
  "seen": [
-  "d1316ea7a52d",
-  "767b6bb7f673",
-  "152f898bacb5",
-  "0cfc46a7ed49",
-  "6798f40f3a55",
   "0b4424ad7290",
   "24cfd6c9c6d2",
   "e883e86f4698",
@@ -300,14 +295,17 @@
   "d65e2be72c01",
   "a47bdd97876a",
   "d791173bdaee",
-  "0331d503a648"
+  "0331d503a648",
+  "87c93bf6cdca",
+  "bbd722bd9e6b",
+  "cc8ed62323e5",
+  "d49d67040d0b",
+  "56469c3908d9"
  ],
  "seo_msg": 16250,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392526": 16045,
-  "392527": 16048,
   "392528": 16049,
   "392530": 16050,
   "392531": 16051,
@@ -505,7 +503,9 @@
   "392764": 16261,
   "392765": 16262,
   "392766": 16263,
-  "392767": 16264
+  "392767": 16264,
+  "392768": 16265,
+  "392769": 16266
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 5
+   "ok": 47,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
    "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
+   "ok": 24,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,18 +554,12 @@
   }
  },
  "unknown_ar_names": {
-  "يلمسها": 1795974970,
-  "القايم": 1795974970,
-  "انقذها": 1795974970,
-  "وقبلها انقاذ": 1795974967,
-  "وقبلها": 1795974967,
-  "تارييخيي": 1795974967,
   "ماذا اضعتت": 1795974963,
   "اضعتت": 1795974963,
   "كيف ضاعت": 1795974959,
   "ماتياس سولي": 1795978955,
   "مانو كونيه": 1795978955,
-  "الجوله": 1795980101,
+  "الجوله": 1795982790,
   "غيوكريس يضيع": 1795975648,
   "غيوكريس": 1795980094,
   "كانت اسيست": 1795975421,
@@ -733,11 +727,11 @@
   "هذه وضعيه": 1795980640,
   "طبيعيه لحارس": 1795980640,
   "وليست لمهاجم": 1795980640,
-  "بدايه المباراه": 1795981841,
+  "بدايه المباراه": 1795982790,
   "منقوله عبر": 1795981841,
   "فارس عوض": 1795981841,
-  "بدايه": 1795981841,
-  "المباراه": 1795981841,
+  "بدايه": 1795982790,
+  "المباراه": 1795982790,
   "الدقيقه الخامسه": 1795982142,
   "البطاقه الحمراء": 1795982142,
   "الدقيقه": 1795982142,
@@ -749,15 +743,19 @@
   "يتعادل امام": 1795982454,
   "طريق باتريك": 1795982454,
   "يتعادل": 1795982454,
-  "باتريك": 1795982454,
+  "باتريك": 1795982747,
   "ضرب اليكس": 1795982448,
   "فالي بالبوكس": 1795982448,
-  "اليكس": 1795982448,
-  "بالبوكس": 1795982448
+  "اليكس": 1795982747,
+  "بالبوكس": 1795982448,
+  "الجوله الرابعه": 1795982790,
+  "محمد بركات": 1795982790,
+  "باتريك تشيك": 1795982747,
+  "اليكس غارسيا": 1795982747,
+  "التعادل": 1795982747,
+  "غارسيا": 1795982747
  },
  "match_glossary": {
-  "Crystal Palace": 1795969234.7328637,
-  "Hull City": 1795968395.590544,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -837,7 +835,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795903840.5378609,
+  "Real Sociedad": 1795982791.3632998,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -942,24 +940,24 @@
   "Jurriën Timber": 1795977133.768733,
   "The Gunners": 1795976147.6034431,
   "Dangerous City": 1795976765.7317605,
-  "Borussia Dortmund": 1795982456.1501822,
+  "Borussia Dortmund": 1795982785.478613,
   "Felix Nmecha": 1795980103.4257534,
   "Konstantinos Karitasis": 1795978034.3432214,
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
   "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1795982456.1501822,
+  "Bayer Leverkusen": 1795982785.478613,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
   "Stadio Giuseppe Sinigaglia": 1795981843.3955615,
   "The French": 1795982142.6006324,
   "Kolo Muani": 1795982138.908251,
-  "Patrik Schick": 1795982456.1501822
+  "Patrik Schick": 1795982785.478613,
+  "Mohamed Barakat": 1795982791.3632998,
+  "Aleix Garcia": 1795982785.478613
  },
  "parent_en": {
-  "392516": "🚨🚨🚨🚨🚨 3+.",
-  "392518": "Kluivert sent off and scores",
   "392519": "Fulham 1-2 Bournemouth  ⚽️ Rodrigo Muniz scored a penalty for Fulham. ⚽️ Marcos Tavernier scored, assisted by Evanilson. ⚽️ Justin Kluivert ",
   "392520": "VAR review for Barcelona penalty check  • VAR is reviewing a potential penalty for Barcelona.",
   "392521": "Everything's clear.",
@@ -1157,21 +1155,11 @@
   "392764": "Kolo Muani sent off",
   "392765": "Early red card for the Frenchman  • The French player was sent off in the 5th minute.",
   "392766": "Álex Valle punched with a fist",
-  "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet."
+  "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet.",
+  "392768": "Bayer Leverkusen equalize against Borussia Dortmund  • ⚽️ Patrik Schick scored in the 69th minute, assisted by Aleix Garcia, making it 1-1 a",
+  "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen"
  },
  "sent_recent": {
-  "392526": {
-   "msg_id": 16045,
-   "is_media": true,
-   "src_hash": "2f5e1921b9c3",
-   "body_hash": "d8f1ccc45baa"
-  },
-  "392527": {
-   "msg_id": 16048,
-   "is_media": true,
-   "src_hash": "061e1110b3f8",
-   "body_hash": "0e980ea254ca"
-  },
   "392528": {
    "msg_id": 16049,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "d791173bdaee",
    "body_hash": "0331d503a648"
+  },
+  "392768": {
+   "msg_id": 16265,
+   "is_media": true,
+   "src_hash": "bbd722bd9e6b",
+   "body_hash": "cc8ed62323e5"
+  },
+  "392769": {
+   "msg_id": 16266,
+   "is_media": false,
+   "src_hash": "d49d67040d0b",
+   "body_hash": "56469c3908d9"
   }
  },
  "daily_clubs": {
