@@ -1,8 +1,6 @@
 {
- "offside": 392406,
+ "offside": 392407,
  "seen": [
-  "2271bc58e00a",
-  "1addfc1b98b9",
   "02a96e14d351",
   "a1efc7ee630f",
   "336541ee07a9",
@@ -300,13 +298,14 @@
   "45fdc3ba84a3",
   "3b28c9e6d739",
   "73caef8b9ed8",
-  "a9bc8d2d4c00"
+  "a9bc8d2d4c00",
+  "2ebeb411e02a",
+  "89486c61794b"
  ],
  "seo_msg": 15926,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392179": 15707,
   "392180": 15708,
   "392181": 15709,
   "392182": 15710,
@@ -505,7 +504,8 @@
   "392403": 15922,
   "392404": 15923,
   "392405": 15924,
-  "392406": 15925
+  "392406": 15925,
+  "392407": 15928
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لكن باحضان": 1795902343,
-  "باحضان": 1795902343,
-  "سيفييررا": 1795902343,
-  "يسدد لكن": 1795902339,
   "سهله عند": 1795902339,
   "سيفييرا": 1795902339,
   "يمنع فرصصه": 1795902335,
@@ -753,7 +749,11 @@
   "جونسون": 1795960245,
   "نهايه المباراه": 1795960569,
   "نهايه": 1795960569,
-  "المباراه": 1795960569
+  "المباراه": 1795960569,
+  "ديبورتيفو لاكورونيا": 1795961164,
+  "تشكيله": 1795961164,
+  "ديبورتيفو": 1795961164,
+  "لاكورونيا": 1795961164
  },
  "match_glossary": {
   "Pedro Neto": 1795816272.9077563,
@@ -958,7 +958,6 @@
   "Late Everton": 1795960245.907339
  },
  "parent_en": {
-  "392167": "Dangerous cross goes begging  • Manzambi delivers a dangerous cross that somehow flashes right past Jackson. • The Senegal forward was left ",
   "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal.",
   "392170": "Replay",
   "392171": "Unai Emery subs off Jackson after missed chance  • Unai Emery reacts to the missed chance by replacing Jackson with the incoming Bryan Madjo",
@@ -1157,15 +1156,10 @@
   "392403": "Late substitution for Liverpool  • 89th minute: Koumas replaced Wirtz for Liverpool.",
   "392404": "+3 added minutes in the Merseyside derby  • Three minutes of stoppage time added at the end of the Merseyside derby.",
   "392405": "Everton substitution in added time  • Everton made a substitution in the 90+3rd minute, with Röhl coming on to replace Barry.",
-  "392406": "Everton 1-1 Liverpool  ⚽ Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz."
+  "392406": "Everton 1-1 Liverpool  ⚽ Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz.",
+  "392407": "Barcelona lineup confirmed  • Barcelona team news for the match against Deportivo de La Coruña."
  },
  "sent_recent": {
-  "392179": {
-   "msg_id": 15707,
-   "is_media": true,
-   "src_hash": "27876bc352ba",
-   "body_hash": "19eb5726e76a"
-  },
   "392180": {
    "msg_id": 15708,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "73caef8b9ed8",
    "body_hash": "a9bc8d2d4c00"
+  },
+  "392407": {
+   "msg_id": 15928,
+   "is_media": true,
+   "src_hash": "2ebeb411e02a",
+   "body_hash": "89486c61794b"
   }
  },
  "daily_clubs": {
