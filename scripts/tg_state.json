@@ -1,10 +1,6 @@
 {
- "offside": 392801,
+ "offside": 392803,
  "seen": [
-  "c3cd48f46dbd",
-  "99c6ae44365b",
-  "056211d80cf6",
-  "09b0b1666a0f",
   "baf9b82dcb10",
   "1d795166b21d",
   "b04cce83bab9",
@@ -300,14 +296,16 @@
   "4a840d5998bf",
   "a0aa2824ecd5",
   "a680c65bcc9e",
-  "2f9e60e694b3"
+  "2f9e60e694b3",
+  "aba6cdbebab7",
+  "0bafb1cc048d",
+  "88ac23525a3b",
+  "9d51b664c777"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392563": 16079,
-  "392564": 16080,
   "392565": 16081,
   "392566": 16082,
   "392567": 16083,
@@ -505,7 +503,9 @@
   "392798": 16293,
   "392799": 16294,
   "392800": 16295,
-  "392801": 16296
+  "392801": 16296,
+  "392802": 16299,
+  "392803": 16300
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 50,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فولاذ اويسترستيل": 1795975790,
-  "غيهي تدخل": 1795975867,
-  "التوقف المناسب": 1795975867,
-  "ينقذ التعاددل": 1795975867,
   "التوقف": 1795975867,
   "المناسب": 1795975867,
   "التعاددل": 1795975867,
@@ -747,13 +743,17 @@
   "متقنه": 1795985440,
   "اناستاسيووس دوفيكاس": 1795986661,
   "اناستاسيووس": 1795986661,
-  "دوفيكاس": 1795986661,
+  "دوفيكاس": 1795987535,
   "اويارزابال": 1795986953,
   "لوكا سوتشيتش": 1795986953,
   "سوتشيتش": 1795986953,
   "ميكيل اويارزابال": 1795986953,
   "ميكيل": 1795986953,
-  "اسيسست اويارزابال": 1795986949
+  "اسيسست اويارزابال": 1795986949,
+  "دوفيكاس ثناييه": 1795987535,
+  "ثناييه": 1795987535,
+  "جول \r\n\r\nالثالث": 1795987530,
+  "الثالث": 1795987530
  },
  "match_glossary": {
   "Liga Matchday": 1795896360.9294717,
@@ -953,13 +953,11 @@
   "Rubén Vargas": 1795985743.8951068,
   "Juan Iglesias": 1795985743.8951068,
   "Felix Correa": 1795985743.8951068,
-  "Anastasiou Dovikas": 1795986662.2888005,
+  "Anastasiou Dovikas": 1795987535.7686846,
   "Luka Sučić": 1795986973.1023302,
   "Mikel Oyarzabal": 1795986973.1023302
  },
  "parent_en": {
-  "392555": "Arteta also booked  • Arteta received a yellow card.",
-  "392556": "Donnarumma makes brilliant save against Timber",
   "392557": "Madueke close call  • Madueke missed the target just wide of the post.",
   "392560": "Mikel Arteta to miss Brentford clash  • Mikel Arteta will be absent from the dugout against Brentford on Wednesday after picking up his thir",
   "392561": "Timber pulls Doku's hair",
@@ -1157,21 +1155,11 @@
   "392798": "Real Sociedad vs Sevilla 1-2  ⚽️ Luka Sučić scored the first goal for Real Sociedad.",
   "392799": "Oyarzabal assist",
   "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
-  "392801": "Goal replay"
+  "392801": "Goal replay",
+  "392802": "Como 3-0 Juventus  • Third goal for Como against Juventus [3-0]",
+  "392803": "Dovikas brace  • Anastasiou Dovikas scored a brace."
  },
  "sent_recent": {
-  "392563": {
-   "msg_id": 16079,
-   "is_media": false,
-   "src_hash": "fbb6c3514f0c",
-   "body_hash": "1c2414b783cd"
-  },
-  "392564": {
-   "msg_id": 16080,
-   "is_media": false,
-   "src_hash": "0edac51a9335",
-   "body_hash": "b5aa7216f160"
-  },
   "392565": {
    "msg_id": 16081,
    "is_media": true,
@@ -2339,8 +2327,8 @@
   "392798": {
    "msg_id": 16293,
    "is_media": false,
-   "src_hash": "27e13ac1a9b6",
-   "body_hash": "09108126ecf8"
+   "src_hash": "5c1d3517f90b",
+   "body_hash": "afc863ec6dab"
   },
   "392799": {
    "msg_id": 16294,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "a680c65bcc9e",
    "body_hash": "2f9e60e694b3"
+  },
+  "392802": {
+   "msg_id": 16299,
+   "is_media": false,
+   "src_hash": "aba6cdbebab7",
+   "body_hash": "0bafb1cc048d"
+  },
+  "392803": {
+   "msg_id": 16300,
+   "is_media": false,
+   "src_hash": "88ac23525a3b",
+   "body_hash": "9d51b664c777"
   }
  },
  "daily_clubs": {
