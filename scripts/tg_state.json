@@ -1,11 +1,6 @@
 {
- "offside": 392533,
+ "offside": 392536,
  "seen": [
-  "8d754c4abf6a",
-  "9ec17d829f19",
-  "3dbd1e31756b",
-  "1bdda6f0b279",
-  "7f74c55cbfde",
   "1149270ee316",
   "1d617107a413",
   "c09cda23cc93",
@@ -300,14 +295,17 @@
   "d136a41ca250",
   "564ac671baf1",
   "fa467c3ad940",
-  "5d4c1743d8aa"
+  "5d4c1743d8aa",
+  "d7a2028d00a6",
+  "87e2ab61c2e7",
+  "c081082e6536",
+  "57a3ae89aed6",
+  "85a3c7b8bfb2"
  ],
  "seo_msg": 16046,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392308": 15831,
-  "392309": 15834,
   "392310": 15835,
   "392311": 15836,
   "392312": 15837,
@@ -505,7 +503,9 @@
   "392530": 16050,
   "392531": 16051,
   "392532": 16052,
-  "392533": 16053
+  "392533": 16053,
+  "392535": 16054,
+  "392536": 16055
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 10
+   "ok": 46,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 48
+   "fail": 49
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 47
+   "fail": 48
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
+   "ok": 29,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,18 +554,13 @@
   }
  },
  "unknown_ar_names": {
-  "فاان دايك": 1795959627,
-  "بدل ضايع": 1795960254,
-  "لنهايه ديربي": 1795960254,
-  "لنهايه": 1795960254,
-  "ديربي": 1795960254,
   "كوماس": 1795960250,
   "دوسبري هول": 1795960245,
   "الكاراز": 1795960245,
   "جونسون": 1795960245,
   "نهايه المباراه": 1795968643,
   "نهايه": 1795968752,
-  "المباراه": 1795968388,
+  "المباراه": 1795970152,
   "ديبورتيفو لاكورونيا": 1795969858,
   "تشكيله": 1795965636,
   "ديبورتيفو": 1795969858,
@@ -574,11 +569,11 @@
   "عامر الخوذيري": 1795961475,
   "بكر علوان": 1795961475,
   "سيلهرست بارك": 1795961475,
-  "بدايه المباراه": 1795965667,
+  "بدايه المباراه": 1795970152,
   "الجوله الثالثه": 1795967784,
   "منقوله عبر": 1795961468,
   "عيسي الحربين": 1795961468,
-  "بدايه": 1795965667,
+  "بدايه": 1795970152,
   "علامه الجزاء": 1795961777,
   "بارنز": 1795961777,
   "علامه": 1795961777,
@@ -713,7 +708,7 @@
   "كوينتن": 1795968054,
   "جول\r\n\r\nالاوول": 1795968034,
   "الاوول": 1795968034,
-  "الجوله الثانيه": 1795968643,
+  "الجوله الثانيه": 1795970152,
   "ادم وارتون": 1795968393,
   "كونتين تيمبير": 1795968393,
   "تسدديدده بججانب": 1795968384,
@@ -753,10 +748,14 @@
   "الي ارضيه": 1795969836,
   "اللاعبين": 1795969836,
   "ارضيه": 1795969836,
-  "الامارات": 1795969836
+  "الامارات": 1795969836,
+  "تسديدده بعييدده": 1795970159,
+  "تسديدده": 1795970159,
+  "بعييدده": 1795970159,
+  "علي سعيد": 1795970152,
+  "الممتاز": 1795970152
  },
  "match_glossary": {
-  "Ahmed Safwat": 1795874739.028699,
   "Al-Hazem": 1795875345.5660841,
   "Samu Costa": 1795875345.5660841,
   "Medhat Shalabi": 1795875940.0459876,
@@ -930,7 +929,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795965643.7546477,
+  "Manchester City": 1795970156.2160382,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -955,11 +954,10 @@
   "Crystal Palace's": 1795968381.3820906,
   "Rrafa Yihdder": 1795968352.6048458,
   "Marcos Tavernier": 1795968646.2275927,
-  "Emirates Stadium": 1795969839.042108
+  "Emirates Stadium": 1795970156.2160382,
+  "Ali Saeed Al-Kaabi": 1795970156.2160382
  },
  "parent_en": {
-  "392300": "Cucurella stops counter  • Cucurella halted a counter-attacking chance.",
-  "392301": "Mbappé shot saved by Civiervia  • Mbappé took a shot, but it was an easy save for Civiervia.",
   "392302": "Carlos Espí header saved",
   "392303": "Vinícius provided the assist",
   "392304": "Carlos Espí chance",
@@ -1157,21 +1155,11 @@
   "392530": "Third goal for Barcelona",
   "392531": "Raphinha",
   "392532": "Lamine Yamal assist  • Lamine Yamal provided an assist",
-  "392533": "Barcelona extend lead against Deportivo La Coruña  • 50th minute: Raphinha scored the third goal for Barcelona, assisted by Lamine Yamal [3-"
+  "392533": "Barcelona extend lead against Deportivo La Coruña  • 50th minute: Raphinha scored the third goal for Barcelona, assisted by Lamine Yamal [3-",
+  "392535": "Arsenal vs Manchester City kicks off  • Premier League, Matchday 12, at the Emirates Stadium. • Broadcast on beIN SPORTS 1 with commentary b",
+  "392536": "Raphinha long-range shot"
  },
  "sent_recent": {
-  "392308": {
-   "msg_id": 15831,
-   "is_media": true,
-   "src_hash": "7d11e2eb864e",
-   "body_hash": "95d422bcaca3"
-  },
-  "392309": {
-   "msg_id": 15834,
-   "is_media": false,
-   "src_hash": "0d14d9a56fb4",
-   "body_hash": "a62b9c55bfd7"
-  },
   "392310": {
    "msg_id": 15835,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "fa467c3ad940",
    "body_hash": "5d4c1743d8aa"
+  },
+  "392535": {
+   "msg_id": 16054,
+   "is_media": true,
+   "src_hash": "87e2ab61c2e7",
+   "body_hash": "c081082e6536"
+  },
+  "392536": {
+   "msg_id": 16055,
+   "is_media": false,
+   "src_hash": "57a3ae89aed6",
+   "body_hash": "85a3c7b8bfb2"
   }
  },
  "daily_clubs": {
