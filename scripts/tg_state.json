@@ -1,12 +1,6 @@
 {
- "offside": 392503,
+ "offside": 392506,
  "seen": [
-  "65b81fa27ffe",
-  "672cbd5eb757",
-  "c2a2d843b42d",
-  "cc617d6c70d1",
-  "5e5dee6c5aa0",
-  "a7ac7d36325d",
   "7f5b691b4d67",
   "c00517ffb89e",
   "bd20714657bd",
@@ -300,15 +294,18 @@
   "e27b42037a8b",
   "a2758ba86310",
   "76926d9c3728",
-  "d4afd09039f1"
+  "d4afd09039f1",
+  "0ad23736a5a8",
+  "c9983ca652d4",
+  "9ea2c429ca06",
+  "16d66d685ff1",
+  "9f50d0c8e0b2",
+  "fc6f20def0f5"
  ],
  "seo_msg": 16022,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392279": 15801,
-  "392280": 15802,
-  "392281": 15803,
   "392282": 15806,
   "392283": 15807,
   "392284": 15808,
@@ -505,7 +502,10 @@
   "392500": 16018,
   "392501": 16019,
   "392502": 16020,
-  "392503": 16021
+  "392503": 16021,
+  "392504": 16024,
+  "392505": 16025,
+  "392506": 16026
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 7
+   "ok": 47,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
-   "fail": 35
+   "ok": 21,
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 44
+   "fail": 45
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 7,
+   "ok": 8,
    "fail": 29
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,17 +554,13 @@
   }
  },
  "unknown_ar_names": {
-  "يصصوب بججواار": 1795956342,
-  "اليسستر": 1795956342,
-  "يصصوب": 1795956342,
-  "بججواار": 1795956342,
   "القايمم": 1795956342,
   "جيريمي فيرمبونغ": 1795956635,
   "الممتاز": 1795964233,
   "الجوله": 1795967784,
   "الثانيه": 1795964226,
   "هوتسبر": 1795956957,
-  "هال سيتي": 1795967491,
+  "هال سيتي": 1795968054,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
   "تبديل": 1795960534,
@@ -753,12 +749,13 @@
   "ييعترضضها": 1795967754,
   "باصص غريب": 1795967728,
   "بعييدد": 1795967728,
-  "ررافا": 1795967728
+  "ررافا": 1795967728,
+  "اعاده": 1795968077,
+  "كوينتن": 1795968054,
+  "جول\r\n\r\nالاوول": 1795968034,
+  "الاوول": 1795968034
  },
  "match_glossary": {
-  "Al-Ettifaq": 1795878728.1894045,
-  "Bayern Munich": 1795883252.9471095,
-  "Bruno Fernandes": 1795873534.3733978,
   "Solhe Toxoe": 1795873534.3733978,
   "Bryan Mbeumo": 1795873856.5211258,
   "Matheus Cunha": 1795873856.5211258,
@@ -818,8 +815,8 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795967516.8954053,
-  "Hull City": 1795967516.8954053,
+  "Crystal Palace": 1795968100.660302,
+  "Hull City": 1795968074.3427851,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -955,12 +952,12 @@
   "Dani Olmo": 1795967730.6309323,
   "Anthony Gordon": 1795966979.464716,
   "Oliver McBurnie": 1795967516.8954053,
-  "From Gerard Deulofeu": 1795967780.8443944
+  "From Gerard Deulofeu": 1795967780.8443944,
+  "Jørgen Strand Larsen": 1795968074.3427851,
+  "Quentin Timber": 1795968074.3427851,
+  "Strand Larsen": 1795968036.443425
  },
  "parent_en": {
-  "392271": "Vinícius denied by stubborn Alavés defence  • Vinícius tries to score, but Alavés put up incredible defensive resistance.",
-  "392273": "Carlos Espí header goes close  • Carlos Espí's header nearly sailed over the bar.",
-  "392274": "Carlos Espí misses target  • Carlos Espí sent an effort wide.",
   "392276": "The first is Madrid.",
   "392277": "Mbappé",
   "392278": "Bellingham assist  • Bellingham provided an assist.",
@@ -1157,27 +1154,12 @@
   "392500": "Missed chance for Barcelona  • Barcelona missed a chance to score their 3rd goal.",
   "392501": "From Gerard Deulofeu",
   "392502": "Sassuolo and Napoli share the spoils  • Sassuolo and Napoli played out a 0-0 draw.",
-  "392503": "Barcelona miss a third goal  • Barcelona missed a chance for a third goal."
+  "392503": "Barcelona miss a third goal  • Barcelona missed a chance for a third goal.",
+  "392504": "Crystal Palace lead Hull City  • Strand Larsen scored the first goal for Crystal Palace against Hull City [3-1]",
+  "392505": "Crystal Palace 1-3 Hull City  ⚽ Jørgen Strand Larsen scored in the 90th minute, assisted by Quentin Timber.",
+  "392506": "Goal replay for Crystal Palace  • Goal replay for Crystal Palace."
  },
  "sent_recent": {
-  "392279": {
-   "msg_id": 15801,
-   "is_media": false,
-   "src_hash": "4cb8a5f6b406",
-   "body_hash": "869826063150"
-  },
-  "392280": {
-   "msg_id": 15802,
-   "is_media": false,
-   "src_hash": "7faf9bfc07c3",
-   "body_hash": "eff90ec7af01"
-  },
-  "392281": {
-   "msg_id": 15803,
-   "is_media": true,
-   "src_hash": "ce69040110da",
-   "body_hash": "91e50be3ef40"
-  },
   "392282": {
    "msg_id": 15806,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "76926d9c3728",
    "body_hash": "d4afd09039f1"
+  },
+  "392504": {
+   "msg_id": 16024,
+   "is_media": false,
+   "src_hash": "0ad23736a5a8",
+   "body_hash": "c9983ca652d4"
+  },
+  "392505": {
+   "msg_id": 16025,
+   "is_media": true,
+   "src_hash": "9ea2c429ca06",
+   "body_hash": "16d66d685ff1"
+  },
+  "392506": {
+   "msg_id": 16026,
+   "is_media": true,
+   "src_hash": "9f50d0c8e0b2",
+   "body_hash": "fc6f20def0f5"
   }
  },
  "daily_clubs": {
