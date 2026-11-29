@@ -1,8 +1,6 @@
 {
- "offside": 392786,
+ "offside": 392787,
  "seen": [
-  "2472afd4da0e",
-  "8f56ce4e9ef9",
   "s:01cf7b42e4d7",
   "s:62e4a953e9a9",
   "4e870ed461cf",
@@ -300,13 +298,14 @@
   "s:b03a9786d816",
   "s:bd652ae43a46",
   "bd995cae99f4",
-  "8600c5537897"
+  "8600c5537897",
+  "482ee7d6106b",
+  "74d18bba6f93"
  ],
  "seo_msg": 16272,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392548": 16064,
   "392549": 16065,
   "392551": 16066,
   "392552": 16067,
@@ -505,7 +504,8 @@
   "392783": 16280,
   "392784": 16281,
   "392785": 16282,
-  "392786": 16283
+  "392786": 16283,
+  "392787": 16284
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "موجود": 1795975710,
-  "غيماريشش سددها": 1795975804,
   "وغيرت اتجاهها": 1795975804,
   "غيماريشش": 1795975804,
   "سددها": 1795975804,
@@ -630,7 +628,7 @@
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
   "نهايه المباراه": 1795984251,
-  "نهايه": 1795980101,
+  "نهايه": 1795984844,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
   "يراجع": 1795977090,
@@ -651,7 +649,7 @@
   "الرابع": 1795978623,
   "سانتياغو": 1795978623,
   "كاسترو": 1795978623,
-  "الجوله الثالثه": 1795981841,
+  "الجوله الثالثه": 1795984844,
   "سانتياغو كاسترو": 1795978955,
   "تقنيه الفيديو": 1795978908,
   "توكد صحه": 1795978908,
@@ -753,7 +751,9 @@
   "كوومو": 1795984577,
   "جونيور يسجل": 1795984567,
   "جونيور": 1795984567,
-  "مسيرته": 1795984567
+  "مسيرته": 1795984567,
+  "الجوله": 1795984844,
+  "الثالثه": 1795984844
  },
  "match_glossary": {
   "Sulaiman Al-Sharif": 1795887341.1511514,
@@ -955,10 +955,9 @@
   "Ezequiel Fernández": 1795983452.2986126,
   "Bayern Munich": 1795984262.859987,
   "Konstantinos Karatzas": 1795984254.4810965,
-  "Nico Paz": 1795984581.7521677
+  "Nico Paz": 1795984846.4439209
  },
  "parent_en": {
-  "392537": "Double substitution in the 57th minute  • João Cancelo and Olmo came off, with Gavi and Rodri coming on in the 57th minute.",
   "392538": "Deportivo de La Coruña 1-3 Barcelona in the 57th minute",
   "392539": "Lamine Yamal fourth goal ruled out  • Lamine Yamal scored a fourth goal, but it was disallowed.",
   "392541": "Brilliant Lamine Yamal goal ruled out for offside  • Lamine Yamal scored a stunning goal, but it was disallowed for offside.",
@@ -1157,15 +1156,10 @@
   "392783": "Neymar reaches milestone  • Neymar scored his 500th career goal.",
   "392784": "Como pull ahead against Juventus  • Como scored their first goal against Juventus, making it 1-0",
   "392785": "Nico Paz",
-  "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick."
+  "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick.",
+  "392787": "Half-time lead for Como against Juventus  • ⚽️ Nico Paz scored to put Como 1-0 up against Juventus in the 13th round of Serie A."
  },
  "sent_recent": {
-  "392548": {
-   "msg_id": 16064,
-   "is_media": false,
-   "src_hash": "94155a5921d1",
-   "body_hash": "d232f4f567cb"
-  },
   "392549": {
    "msg_id": 16065,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "bd995cae99f4",
    "body_hash": "8600c5537897"
+  },
+  "392787": {
+   "msg_id": 16284,
+   "is_media": false,
+   "src_hash": "482ee7d6106b",
+   "body_hash": "74d18bba6f93"
   }
  },
  "daily_clubs": {
