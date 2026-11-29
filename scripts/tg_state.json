@@ -1,22 +1,6 @@
 {
- "offside": 392536,
+ "offside": 392546,
  "seen": [
-  "1149270ee316",
-  "1d617107a413",
-  "c09cda23cc93",
-  "f9f7067a5a4c",
-  "000b855d0643",
-  "9926821cfbea",
-  "39defa74d2a3",
-  "9f0bc777a4cc",
-  "bcf12c0b0edd",
-  "303f642916ea",
-  "5292950434d9",
-  "0934a1717093",
-  "233f62592cbb",
-  "06aa9185b774",
-  "a75b214ecf66",
-  "71a4f64c1a9e",
   "d818db1267af",
   "bedb7e29c329",
   "fa6db8bbeae4",
@@ -300,20 +284,28 @@
   "87e2ab61c2e7",
   "c081082e6536",
   "57a3ae89aed6",
-  "85a3c7b8bfb2"
+  "85a3c7b8bfb2",
+  "4dbd0a27d7fb",
+  "04a0aa648865",
+  "0efa7d02418f",
+  "a02ae3cd8579",
+  "718614f48c71",
+  "a609cec3ce6d",
+  "d2f438f75099",
+  "774cbd17aa03",
+  "88dc449ae5d6",
+  "b413a85e8604",
+  "6b49ff88d21d",
+  "c399a36048c4",
+  "b2a248e249d2",
+  "e2c30efb5ec9",
+  "7eab4e070010",
+  "719aa6f2fc29"
  ],
  "seo_msg": 16046,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392310": 15835,
-  "392311": 15836,
-  "392312": 15837,
-  "392313": 15838,
-  "392314": 15839,
-  "392315": 15840,
-  "392316": 15841,
-  "392317": 15842,
   "392318": 15843,
   "392319": 15844,
   "392320": 15845,
@@ -505,7 +497,15 @@
   "392532": 16052,
   "392533": 16053,
   "392535": 16054,
-  "392536": 16055
+  "392536": 16055,
+  "392537": 16056,
+  "392538": 16057,
+  "392539": 16058,
+  "392541": 16059,
+  "392542": 16060,
+  "392543": 16061,
+  "392544": 16062,
+  "392546": 16063
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 46,
-   "fail": 11
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
@@ -554,22 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كوماس": 1795960250,
-  "دوسبري هول": 1795960245,
-  "الكاراز": 1795960245,
-  "جونسون": 1795960245,
-  "نهايه المباراه": 1795968643,
-  "نهايه": 1795968752,
-  "المباراه": 1795970152,
-  "ديبورتيفو لاكورونيا": 1795969858,
-  "تشكيله": 1795965636,
-  "ديبورتيفو": 1795969858,
-  "لاكورونيا": 1795969858,
-  "بدايه المباريات": 1795961475,
-  "عامر الخوذيري": 1795961475,
-  "بكر علوان": 1795961475,
-  "سيلهرست بارك": 1795961475,
-  "بدايه المباراه": 1795970152,
   "الجوله الثالثه": 1795967784,
   "منقوله عبر": 1795961468,
   "عيسي الحربين": 1795961468,
@@ -624,8 +608,8 @@
   "فرصصه": 1795965804,
   "البارسسا": 1795967758,
   "يسججل": 1795965804,
-  "لامين": 1795965796,
-  "الملغي": 1795965720,
+  "لامين": 1795970474,
+  "الملغي": 1795970474,
   "الجوله الرابعه": 1795968752,
   "كروبي جونيور": 1795965663,
   "كروبي": 1795965663,
@@ -648,7 +632,7 @@
   "التعادل ديبورتييفو": 1795966240,
   "ديبورتييفو": 1795966240,
   "لامميين ييسدد": 1795966608,
-  "لامميين": 1795967754,
+  "لامميين": 1795970440,
   "ييسدد": 1795967172,
   "بالددفاعع": 1795966608,
   "اليكس سكوت": 1795968643,
@@ -667,7 +651,7 @@
   "النتيججه": 1795966950,
   "ضدد لاكوورونييا": 1795966947,
   "لاكوورونييا": 1795966947,
-  "الدقيقه": 1795967483,
+  "الدقيقه": 1795970433,
   "ركنيه مباشره": 1795966842,
   "ركنيه": 1795966842,
   "مباشره": 1795966842,
@@ -727,7 +711,7 @@
   "الجوله": 1795968752,
   "الرابعه": 1795968752,
   "بعيده غارسيا": 1795968702,
-  "بعيده": 1795968702,
+  "بعيده": 1795970445,
   "تسدديدده غارسييا": 1795968693,
   "فوق المرممي": 1795968693,
   "المرممي": 1795968693,
@@ -753,11 +737,25 @@
   "تسديدده": 1795970159,
   "بعييدده": 1795970159,
   "علي سعيد": 1795970152,
-  "الممتاز": 1795970152
+  "الممتاز": 1795970152,
+  "يتجاوز رونالدينيو": 1795970468,
+  "ويصبح رابع": 1795970468,
+  "افضل هداف": 1795970468,
+  "تاريخي": 1795970468,
+  "يتجاوز": 1795970468,
+  "رونالدينيو": 1795970468,
+  "هددف عالممي": 1795970440,
+  "لامميين ولكن": 1795970440,
+  "عالممي": 1795970440,
+  "تسسلل": 1795970440,
+  "الررابع لامميين": 1795970436,
+  "ولكن ييلغي": 1795970436,
+  "الررابع": 1795970436,
+  "ييلغي": 1795970436,
+  "خروج كانسيلو": 1795970427,
+  "كانسيلو": 1795970427
  },
  "match_glossary": {
-  "Al-Hazem": 1795875345.5660841,
-  "Samu Costa": 1795875345.5660841,
   "Medhat Shalabi": 1795875940.0459876,
   "Ego Stadium": 1795875940.0459876,
   "Bundesliga Round": 1795876576.3414004,
@@ -934,7 +932,7 @@
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
   "Kroby Junior": 1795965664.406286,
-  "Lamine Yamal": 1795969886.9146094,
+  "Lamine Yamal": 1795970441.2053964,
   "Pedri González": 1795968754.977835,
   "Justin Kluivert": 1795968646.2275927,
   "Pierre-Emerick Aubameyang": 1795968754.977835,
@@ -955,17 +953,11 @@
   "Rrafa Yihdder": 1795968352.6048458,
   "Marcos Tavernier": 1795968646.2275927,
   "Emirates Stadium": 1795970156.2160382,
-  "Ali Saeed Al-Kaabi": 1795970156.2160382
+  "Ali Saeed Al-Kaabi": 1795970156.2160382,
+  "Brilliant Lamine Yamal": 1795970441.2053964,
+  "João Cancelo": 1795970429.78992
  },
  "parent_en": {
-  "392302": "Carlos Espí header saved",
-  "392303": "Vinícius provided the assist",
-  "392304": "Carlos Espí chance",
-  "392305": "Carlos Espí hits the post",
-  "392306": "Carlos header hits the post",
-  "392307": "Bad luck for Carlos Espí  • Carlos Espí had no luck today.",
-  "392308": "Carlos Espí close to scoring",
-  "392309": "Madrid Penalty",
   "392310": "Jude wins it  • Jude secured the win.",
   "392311": "Bellingham wins a clever foul • Bellingham shows great skill to win the ball.",
   "392312": "Penalty awarded to Bellingham",
@@ -1157,57 +1149,17 @@
   "392532": "Lamine Yamal assist  • Lamine Yamal provided an assist",
   "392533": "Barcelona extend lead against Deportivo La Coruña  • 50th minute: Raphinha scored the third goal for Barcelona, assisted by Lamine Yamal [3-",
   "392535": "Arsenal vs Manchester City kicks off  • Premier League, Matchday 12, at the Emirates Stadium. • Broadcast on beIN SPORTS 1 with commentary b",
-  "392536": "Raphinha long-range shot"
+  "392536": "Raphinha long-range shot",
+  "392537": "Double substitution in the 57th minute  • João Cancelo and Olmo came off, with Gavi and Rodri coming on in the 57th minute.",
+  "392538": "Deportivo de La Coruña 1-3 Barcelona in the 57th minute",
+  "392539": "Lamine Yamal fourth goal ruled out  • Lamine Yamal scored a fourth goal, but it was disallowed.",
+  "392541": "Brilliant Lamine Yamal goal ruled out for offside  • Lamine Yamal scored a stunning goal, but it was disallowed for offside.",
+  "392542": "Raphinha effort wide  • Shot from Raphinha sails off target.",
+  "392543": "Raphinha surpasses Ronaldinho milestone  • Raphinha has overtaken Ronaldinho to become the 4th highest Brazilian goalscorer in Barcelona his",
+  "392544": "Lamine disallowed goal",
+  "392546": "Arsenal take the lead  • Arsenal scored the opening goal"
  },
  "sent_recent": {
-  "392310": {
-   "msg_id": 15835,
-   "is_media": false,
-   "src_hash": "c9d729abb0d0",
-   "body_hash": "467745460b54"
-  },
-  "392311": {
-   "msg_id": 15836,
-   "is_media": false,
-   "src_hash": "e41d462496ee",
-   "body_hash": "b0952c0ab902"
-  },
-  "392312": {
-   "msg_id": 15837,
-   "is_media": true,
-   "src_hash": "e7c8f1d2c434",
-   "body_hash": "5ec960cd8234"
-  },
-  "392313": {
-   "msg_id": 15838,
-   "is_media": false,
-   "src_hash": "dcca1a16b4aa",
-   "body_hash": "3f4d09777f15"
-  },
-  "392314": {
-   "msg_id": 15839,
-   "is_media": false,
-   "src_hash": "ff6d890471d8",
-   "body_hash": "2b607e52d87b"
-  },
-  "392315": {
-   "msg_id": 15840,
-   "is_media": true,
-   "src_hash": "e0911dbd8c49",
-   "body_hash": "e5eb89b63c9b"
-  },
-  "392316": {
-   "msg_id": 15841,
-   "is_media": false,
-   "src_hash": "41316831a832",
-   "body_hash": "d1a8c6afd657"
-  },
-  "392317": {
-   "msg_id": 15842,
-   "is_media": false,
-   "src_hash": "cff97ab91a88",
-   "body_hash": "a328e77ec8a3"
-  },
   "392318": {
    "msg_id": 15843,
    "is_media": false,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "57a3ae89aed6",
    "body_hash": "85a3c7b8bfb2"
+  },
+  "392537": {
+   "msg_id": 16056,
+   "is_media": false,
+   "src_hash": "4dbd0a27d7fb",
+   "body_hash": "04a0aa648865"
+  },
+  "392538": {
+   "msg_id": 16057,
+   "is_media": false,
+   "src_hash": "0efa7d02418f",
+   "body_hash": "a02ae3cd8579"
+  },
+  "392539": {
+   "msg_id": 16058,
+   "is_media": false,
+   "src_hash": "718614f48c71",
+   "body_hash": "a609cec3ce6d"
+  },
+  "392541": {
+   "msg_id": 16059,
+   "is_media": false,
+   "src_hash": "d2f438f75099",
+   "body_hash": "774cbd17aa03"
+  },
+  "392542": {
+   "msg_id": 16060,
+   "is_media": true,
+   "src_hash": "88dc449ae5d6",
+   "body_hash": "b413a85e8604"
+  },
+  "392543": {
+   "msg_id": 16061,
+   "is_media": true,
+   "src_hash": "6b49ff88d21d",
+   "body_hash": "c399a36048c4"
+  },
+  "392544": {
+   "msg_id": 16062,
+   "is_media": true,
+   "src_hash": "b2a248e249d2",
+   "body_hash": "e2c30efb5ec9"
+  },
+  "392546": {
+   "msg_id": 16063,
+   "is_media": false,
+   "src_hash": "7eab4e070010",
+   "body_hash": "719aa6f2fc29"
   }
  },
  "daily_clubs": {
