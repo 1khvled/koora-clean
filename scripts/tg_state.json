@@ -1,10 +1,6 @@
 {
- "offside": 392695,
+ "offside": 392697,
  "seen": [
-  "d915448f39fe",
-  "f051e1cbf218",
-  "af7bbc3117f4",
-  "8ec9d1c26c2a",
   "95800aa3fdc0",
   "95daf71a73b0",
   "a44094a69fe6",
@@ -300,14 +296,16 @@
   "fab6a9f3c990",
   "62b00e48954a",
   "f1b0b4514f8b",
-  "16c3ec71f132"
+  "16c3ec71f132",
+  "545a1a27e558",
+  "27c5d598b6bf",
+  "e0233036966a",
+  "cf19d609887d"
  ],
- "seo_msg": 16195,
+ "seo_msg": 16199,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392460": 15979,
-  "392461": 15980,
   "392462": 15981,
   "392463": 15982,
   "392464": 15983,
@@ -505,7 +503,9 @@
   "392692": 16191,
   "392693": 16192,
   "392694": 16193,
-  "392695": 16194
+  "392695": 16194,
+  "392696": 16197,
+  "392697": 16198
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 6
+   "ok": 51,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
    "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
+   "ok": 22,
    "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "للدفاع": 1795971700,
-  "نيدياي يحاول": 1795971658,
-  "نيدياي": 1795971658,
-  "يحاول": 1795971658,
-  "ديبورتيفو لاكورونيا": 1795972763,
-  "ديبورتيفو": 1795972625,
-  "لاكورونيا": 1795972625,
-  "دخول اديمي": 1795971959,
   "اديمي": 1795971959,
   "بدايه المباراه": 1795971941,
   "الجوله الثالثه": 1795975299,
@@ -745,7 +737,7 @@
   "يتصدي": 1795975801,
   "لتسديده": 1795975801,
   "غيمارييشش": 1795975801,
-  "تبديل": 1795975794,
+  "تبديل": 1795975862,
   "كوفاشيتش": 1795975794,
   "ندياي": 1795975794,
   "رتم المباراه": 1795975790,
@@ -753,7 +745,15 @@
   "ماستر والتي": 1795975790,
   "تقدر قيمتها": 1795975790,
   "خلال مباراه": 1795975790,
-  "فولاذ اويسترستيل": 1795975790
+  "فولاذ اويسترستيل": 1795975790,
+  "غيهي تدخل": 1795975867,
+  "التوقف المناسب": 1795975867,
+  "ينقذ التعاددل": 1795975867,
+  "التوقف": 1795975867,
+  "المناسب": 1795975867,
+  "التعاددل": 1795975867,
+  "دومان": 1795975862,
+  "مادويكي": 1795975862
  },
  "match_glossary": {
   "Caoimhín Kelleher": 1795882606.169406,
@@ -958,8 +958,6 @@
   "Dangerous Arsenal": 1795975787.5997002
  },
  "parent_en": {
-  "392451": "joule",
-  "392452": "Lamine",
   "392453": "Barcelona's first goal",
   "392454": "Barcelona score from their first chance  ⚽ Barcelona scored from their first opportunity.",
   "392455": "Pedri assist",
@@ -1157,21 +1155,11 @@
   "392692": "Second half underway",
   "392693": "Donnarumma denies Guimaraes  • Donnarumma saved a shot from Guimaraes.",
   "392694": "Donnarumma denies Guimaraes  • Donnarumma brilliantly stopped a deflected shot from Guimaraes.",
-  "392695": "Donnarumma makes a save"
+  "392695": "Donnarumma makes a save",
+  "392696": "Arsenal substitution  • Douman comes on for Madueke.",
+  "392697": "Guéhi crucial intervention saves the draw  • Guéhi made a timely tackle to preserve the draw."
  },
  "sent_recent": {
-  "392460": {
-   "msg_id": 15979,
-   "is_media": false,
-   "src_hash": "b87774b758aa",
-   "body_hash": "c465efa852f2"
-  },
-  "392461": {
-   "msg_id": 15980,
-   "is_media": true,
-   "src_hash": "569d6ca463ae",
-   "body_hash": "8e0169a2a4a2"
-  },
   "392462": {
    "msg_id": 15981,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "f1b0b4514f8b",
    "body_hash": "16c3ec71f132"
+  },
+  "392696": {
+   "msg_id": 16197,
+   "is_media": false,
+   "src_hash": "545a1a27e558",
+   "body_hash": "27c5d598b6bf"
+  },
+  "392697": {
+   "msg_id": 16198,
+   "is_media": false,
+   "src_hash": "e0233036966a",
+   "body_hash": "cf19d609887d"
   }
  },
  "daily_clubs": {
