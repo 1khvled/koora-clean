@@ -1,10 +1,6 @@
 {
- "offside": 392407,
+ "offside": 392409,
  "seen": [
-  "02a96e14d351",
-  "a1efc7ee630f",
-  "336541ee07a9",
-  "3e6ddefff93c",
   "e07d114795f6",
   "s:356a192b7913",
   "901460cc0086",
@@ -300,14 +296,16 @@
   "73caef8b9ed8",
   "a9bc8d2d4c00",
   "2ebeb411e02a",
-  "89486c61794b"
+  "89486c61794b",
+  "d9dee887896c",
+  "62d132b988ca",
+  "a4c1e4da3be2",
+  "2e979ba4b50e"
  ],
  "seo_msg": 15926,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392180": 15708,
-  "392181": 15709,
   "392182": 15710,
   "392183": 15711,
   "392184": 15712,
@@ -505,7 +503,9 @@
   "392404": 15923,
   "392405": 15924,
   "392406": 15925,
-  "392407": 15928
+  "392407": 15928,
+  "392408": 15929,
+  "392409": 15930
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سهله عند": 1795902339,
-  "سيفييرا": 1795902339,
-  "يمنع فرصصه": 1795902335,
-  "مرتده": 1795902335,
-  "ذهب لمشاهدتها": 1795902774,
-  "لمشاهدتها": 1795902774,
-  "راح للشاشه": 1795902770,
-  "ولم يشاهدها": 1795902770,
-  "للشاشه": 1795902770,
   "يشاهدها": 1795902770,
   "ذهب لمشاهده": 1795902707,
   "لمشاهده": 1795902707,
@@ -638,7 +629,7 @@
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
   "بدايه ديربي": 1795953944,
-  "الجوله الثانيه": 1795960569,
+  "الجوله الثانيه": 1795961475,
   "خليل البلوشي": 1795959073,
   "ضضغط قووي": 1795954283,
   "اول الدقايق": 1795954283,
@@ -703,7 +694,7 @@
   "الجوله": 1795956635,
   "الثانيه": 1795956635,
   "هوتسبر": 1795956957,
-  "هال سيتي": 1795956941,
+  "هال سيتي": 1795961475,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
   "تبديل": 1795960534,
@@ -749,18 +740,22 @@
   "جونسون": 1795960245,
   "نهايه المباراه": 1795960569,
   "نهايه": 1795960569,
-  "المباراه": 1795960569,
+  "المباراه": 1795961468,
   "ديبورتيفو لاكورونيا": 1795961164,
   "تشكيله": 1795961164,
   "ديبورتيفو": 1795961164,
-  "لاكورونيا": 1795961164
+  "لاكورونيا": 1795961164,
+  "بدايه المباريات": 1795961475,
+  "عامر الخوذيري": 1795961475,
+  "بكر علوان": 1795961475,
+  "سيلهرست بارك": 1795961475,
+  "بدايه المباراه": 1795961468,
+  "الجوله الثالثه": 1795961468,
+  "منقوله عبر": 1795961468,
+  "عيسي الحربين": 1795961468,
+  "بدايه": 1795961468
  },
  "match_glossary": {
-  "Pedro Neto": 1795816272.9077563,
-  "Emmanuel Imega": 1795816593.5803924,
-  "Erling Haaland": 1795816839.2497551,
-  "João Pedro": 1795817459.360277,
-  "Xabi Alonso": 1795818370.1622863,
   "Real Madrid": 1795904750.1615036,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
@@ -851,8 +846,8 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795956946.5966728,
-  "Hull City": 1795956946.5966728,
+  "Crystal Palace": 1795961475.9734306,
+  "Hull City": 1795961475.9734306,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -955,11 +950,14 @@
   "Khalil Al-Balooshi": 1795959074.5298464,
   "Easy Wirtz": 1795959070.723649,
   "Jack Grealish": 1795960245.907339,
-  "Late Everton": 1795960245.907339
+  "Late Everton": 1795960245.907339,
+  "Tottenham Hotspur": 1795961475.9734306,
+  "Amer Al-Khodari": 1795961475.9734306,
+  "Selhurst Park": 1795961475.9734306,
+  "Bakr Alwan": 1795961475.9734306,
+  "Mapei Stadium": 1795961471.464372
  },
  "parent_en": {
-  "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal.",
-  "392170": "Replay",
   "392171": "Unai Emery subs off Jackson after missed chance  • Unai Emery reacts to the missed chance by replacing Jackson with the incoming Bryan Madjo",
   "392172": "Plank",
   "392174": "Al Ahli 3-1 Al Taawoun  • Third goal for Al Ahli against Al Taawoun [3-1] • Matheus Gonçalves",
@@ -1157,21 +1155,11 @@
   "392404": "+3 added minutes in the Merseyside derby  • Three minutes of stoppage time added at the end of the Merseyside derby.",
   "392405": "Everton substitution in added time  • Everton made a substitution in the 90+3rd minute, with Röhl coming on to replace Barry.",
   "392406": "Everton 1-1 Liverpool  ⚽ Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz.",
-  "392407": "Barcelona lineup confirmed  • Barcelona team news for the match against Deportivo de La Coruña."
+  "392407": "Barcelona lineup confirmed  • Barcelona team news for the match against Deportivo de La Coruña.",
+  "392408": "Sassuolo vs Napoli underway  • Sassuolo face Napoli at Mapei Stadium in Serie A week 13.",
+  "392409": "Premier League matches kick off in round 12  • Sunderland face Tottenham Hotspur at the Stadium of Light, live on beIN SPORTS 1 with comment"
  },
  "sent_recent": {
-  "392180": {
-   "msg_id": 15708,
-   "is_media": true,
-   "src_hash": "f80eeefaf253",
-   "body_hash": "fddaa840b851"
-  },
-  "392181": {
-   "msg_id": 15709,
-   "is_media": false,
-   "src_hash": "45b9960bb3fa",
-   "body_hash": "34b775a1af55"
-  },
   "392182": {
    "msg_id": 15710,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "2ebeb411e02a",
    "body_hash": "89486c61794b"
+  },
+  "392408": {
+   "msg_id": 15929,
+   "is_media": false,
+   "src_hash": "d9dee887896c",
+   "body_hash": "62d132b988ca"
+  },
+  "392409": {
+   "msg_id": 15930,
+   "is_media": false,
+   "src_hash": "a4c1e4da3be2",
+   "body_hash": "2e979ba4b50e"
   }
  },
  "daily_clubs": {
