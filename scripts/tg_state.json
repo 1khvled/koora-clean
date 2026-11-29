@@ -1,10 +1,6 @@
 {
- "offside": 392454,
+ "offside": 392456,
  "seen": [
-  "8baf88004916",
-  "2fe8927881eb",
-  "88e7e4ca4310",
-  "ac552d97d7ed",
   "4f7fe19c4da4",
   "1587773401e2",
   "b32b2a76122f",
@@ -300,14 +296,16 @@
   "747317d1c3ce",
   "43d336e1bf18",
   "f18b02a93e12",
-  "748021af6010"
+  "748021af6010",
+  "1981874bcd7d",
+  "6beabeb956d5",
+  "e67fdab8cfe7",
+  "c487b9645830"
  ],
  "seo_msg": 15973,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392227": 15754,
-  "392228": 15755,
   "392229": 15756,
   "392230": 15757,
   "392231": 15758,
@@ -505,7 +503,9 @@
   "392451": 15969,
   "392452": 15970,
   "392453": 15971,
-  "392454": 15972
+  "392454": 15972,
+  "392455": 15975,
+  "392456": 15976
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,49 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 8
+   "ok": 50,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 40
+   "fail": 41
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 5,
-   "fail": 25
+   "fail": 26
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 25
+   "fail": 26
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 4,
-   "fail": 18
+   "fail": 19
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 3,
-   "fail": 18
+   "fail": 19
   }
  },
  "unknown_ar_names": {
-  "يعجبني اداء": 1795905949,
-  "لكن اريد": 1795905949,
   "اوضح امرا": 1795905949,
   "نخسر بسبب": 1795905949,
   "خسرنا بسبب": 1795905949,
@@ -684,10 +682,10 @@
   "نهايه المباراه": 1795960569,
   "نهايه": 1795964233,
   "المباراه": 1795965667,
-  "ديبورتيفو لاكورونيا": 1795965667,
+  "ديبورتيفو لاكورونيا": 1795965984,
   "تشكيله": 1795965636,
-  "ديبورتيفو": 1795961164,
-  "لاكورونيا": 1795961164,
+  "ديبورتيفو": 1795965984,
+  "لاكورونيا": 1795965984,
   "بدايه المباريات": 1795961475,
   "عامر الخوذيري": 1795961475,
   "بكر علوان": 1795961475,
@@ -753,11 +751,11 @@
   "كروبي جونيور": 1795965663,
   "كروبي": 1795965663,
   "جونيور": 1795965663,
-  "الرسميه": 1795965636
+  "الرسميه": 1795965636,
+  "غونزاليس": 1795965984,
+  "اسيسست": 1795965946
  },
  "match_glossary": {
-  "Alejandro Balde": 1795860648.184114,
-  "Jorge Mendes": 1795860648.184114,
   "Saudi Pro League": 1795890342.1275563,
   "King Abdullah Stadium": 1795868439.3363397,
   "Khalid Al-Mudaifer": 1795868439.3363397,
@@ -955,11 +953,11 @@
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
-  "Kroby Junior": 1795965664.406286
+  "Kroby Junior": 1795965664.406286,
+  "Lamine Yamal": 1795966023.9368234,
+  "Pedri González": 1795966023.9368234
  },
  "parent_en": {
-  "392215": "Third goal for Inter Milan against Genoa  • Federico Dimarco scored the third goal for Inter Milan against Genoa.",
-  "392216": "Half-time: Paris Saint-Germain 1-0 Lorient  ⚽ Senny Mayulu scored, assisted by Drew Fernández.",
   "392217": "Real Madrid trail Deportivo Alavés  • Real Madrid trail Deportivo Alavés 0-1 in the 30th minute.",
   "392218": "Goal disallowed  • The goal was disallowed.",
   "392220": "Penalty awarded to Inter  • Penalty awarded to Inter.",
@@ -1157,21 +1155,11 @@
   "392451": "joule",
   "392452": "Lamine",
   "392453": "Barcelona's first goal",
-  "392454": "Barcelona score from their first chance  ⚽ Barcelona scored from their first opportunity."
+  "392454": "Barcelona score from their first chance  ⚽ Barcelona scored from their first opportunity.",
+  "392455": "Pedri assist",
+  "392456": "2' | Barcelona's first goal against Deportivo La Coruña. [1-0]  ⚽️ Lamine Yamal. 🎯 Pedri González."
  },
  "sent_recent": {
-  "392227": {
-   "msg_id": 15754,
-   "is_media": false,
-   "src_hash": "b501c4fe42cf",
-   "body_hash": "ddc48120ba25"
-  },
-  "392228": {
-   "msg_id": 15755,
-   "is_media": true,
-   "src_hash": "2271bc58e00a",
-   "body_hash": "1addfc1b98b9"
-  },
   "392229": {
    "msg_id": 15756,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "f18b02a93e12",
    "body_hash": "748021af6010"
+  },
+  "392455": {
+   "msg_id": 15975,
+   "is_media": false,
+   "src_hash": "1981874bcd7d",
+   "body_hash": "6beabeb956d5"
+  },
+  "392456": {
+   "msg_id": 15976,
+   "is_media": true,
+   "src_hash": "e67fdab8cfe7",
+   "body_hash": "c487b9645830"
   }
  },
  "daily_clubs": {
