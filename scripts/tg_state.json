@@ -1,12 +1,6 @@
 {
- "offside": 392635,
+ "offside": 392638,
  "seen": [
-  "0f04bd0347d8",
-  "cbe21d240a7f",
-  "afae853ea3b0",
-  "c45065782a2f",
-  "18f295dc6143",
-  "17bea0ded27b",
   "e328e8db5f01",
   "ec3deafe6a38",
   "e46bd87d8229",
@@ -300,15 +294,18 @@
   "1d795166b21d",
   "b04cce83bab9",
   "bd9abcf84e6e",
-  "dfc04b3bf401"
+  "dfc04b3bf401",
+  "5b8a4b255753",
+  "9836ce262c58",
+  "896b12ffbfab",
+  "00966c334d9e",
+  "808e325fcb85",
+  "838a100caf64"
  ],
  "seo_msg": 16122,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392397": 15916,
-  "392398": 15917,
-  "392399": 15918,
   "392400": 15919,
   "392401": 15920,
   "392402": 15921,
@@ -505,7 +502,10 @@
   "392632": 16130,
   "392633": 16131,
   "392634": 16132,
-  "392635": 16133
+  "392635": 16133,
+  "392636": 16134,
+  "392637": 16135,
+  "392638": 16136
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 8
+   "ok": 50,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
    "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 19,
+   "ok": 21,
    "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لامميين بالقايم": 1795967427,
-  "بالقايم": 1795967427,
-  "ضاع الثالث": 1795968399,
-  "الثالثه": 1795967784,
-  "جييراردد": 1795967780,
-  "ضضاعع الثالث": 1795967758,
-  "ضضاعع": 1795967758,
-  "لامميين عرضييهه": 1795967754,
   "ولكن الددفاعع": 1795967754,
   "عرضييهه": 1795967754,
   "الددفاعع": 1795967754,
@@ -573,7 +565,7 @@
   "كوينتن": 1795968054,
   "جول\r\n\r\nالاوول": 1795968034,
   "الاوول": 1795968034,
-  "الجوله الثانيه": 1795970152,
+  "الجوله الثانيه": 1795973137,
   "ادم وارتون": 1795968393,
   "كونتين تيمبير": 1795968393,
   "تسدديدده بججانب": 1795968384,
@@ -589,7 +581,7 @@
   "انتصارا": 1795968758,
   "متتاليا": 1795968758,
   "المسابقات": 1795968758,
-  "الجوله": 1795968752,
+  "الجوله": 1795973137,
   "الرابعه": 1795968752,
   "بعيده غارسيا": 1795968702,
   "بعيده": 1795970445,
@@ -618,7 +610,7 @@
   "تسديدده": 1795973078,
   "بعييدده": 1795970159,
   "علي سعيد": 1795970152,
-  "الممتاز": 1795970152,
+  "الممتاز": 1795973137,
   "يتجاوز رونالدينيو": 1795970468,
   "ويصبح رابع": 1795970468,
   "افضل هداف": 1795970468,
@@ -725,7 +717,7 @@
   "نهايه المباراه": 1795972763,
   "الجوله الرابعه": 1795972763,
   "بيير ايمريك": 1795972763,
-  "نهايه": 1795973088,
+  "نهايه": 1795973137,
   "الخامس": 1795972725,
   "اسيست ميرينو": 1795972721,
   "بالراس كذذلك": 1795972721,
@@ -749,17 +741,21 @@
   "تسديدده سهله": 1795973078,
   "باحضان": 1795973078,
   "رجل المباراه": 1795972913,
-  "ميكيل ميرينو": 1795972854,
+  "ميكيل ميرينو": 1795973137,
   "ميكيل": 1795972854,
   "انذذارر علي": 1795972829,
   "انذذارر": 1795972829,
-  "لامميين": 1795972829
+  "لامميين": 1795972829,
+  "روما\r\n\r\nسولي": 1795973154,
+  "يصبح اكثر": 1795973148,
+  "مدرب تحقيقا": 1795973148,
+  "عبر التاريخ": 1795973148,
+  "زين الدين": 1795973148,
+  "هانسي": 1795973148,
+  "تحقيقا": 1795973148,
+  "الثانيه": 1795973137
  },
  "match_glossary": {
-  "Dangerous Manchester United": 1795879293.80822,
-  "Joshua Kimmich": 1795883238.88752,
-  "Full Brentford": 1795879728.4015596,
-  "Dango Ouattara": 1795885005.413125,
   "Dominic Calvert-Lewin": 1795884943.476013,
   "Sean Longstaff": 1795884943.476013,
   "Sergej Milinković-Savić": 1795880805.6450837,
@@ -873,7 +869,7 @@
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
   "Real Sociedad": 1795903840.5378609,
-  "José Mourinho": 1795905951.0534358,
+  "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
   "Arda Güler": 1795905945.9292188,
@@ -913,7 +909,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795972909.95429,
+  "Manchester City": 1795973141.8771749,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -948,19 +944,20 @@
   "Enzo Fernández": 1795971388.3184397,
   "Stadio Olimpico": 1795971941.9331229,
   "Manchester City's": 1795972544.3006084,
-  "Erling Haaland": 1795972269.7023592,
-  "Joško Gvardiol": 1795972269.7023592,
+  "Erling Haaland": 1795973141.8771749,
+  "Joško Gvardiol": 1795973141.8771749,
   "Pedri Gonzalez": 1795972765.8295846,
   "The Garbage Man": 1795972714.1108558,
   "Bruno Guimarães": 1795973093.2515085,
-  "Kai Havertz": 1795973084.8751402,
+  "Kai Havertz": 1795973141.8771749,
   "Rodrigo Mora": 1795973075.2654042,
-  "Mikel Merino": 1795972909.95429
+  "Mikel Merino": 1795973141.8771749,
+  "Hansi Flick": 1795973150.450267,
+  "Pep Guardiola": 1795973150.450267,
+  "Carlo Ancelotti": 1795973150.450267,
+  "Zinedine Zidane": 1795973150.450267
  },
  "parent_en": {
-  "392389": "Wirtz close to scoring as Jordan Pickford denies him  • Florian Wirtz went close with an effort, but Jordan Pickford pulled off a fine save.",
-  "392390": "Jack Grealish booked  • Jack Grealish received a yellow card.",
-  "392391": "Easy Wirtz",
   "392392": "Khalil Al-Balooshi criticizes Spanish tactical influence on Premier League blockbusters  • Khalil Al-Balooshi claimed that the arrival of Sp",
   "392393": "Barry denies Everton a second goal",
   "392394": "Barry defends the Liverpool goal",
@@ -1157,27 +1154,12 @@
   "392632": "Haaland shot saved by Raya  • Haaland hit a comfortable shot straight into the arms of Raya.",
   "392633": "Kai Havertz delivers again in a big game  • Kai Havertz scores in another marquee fixture.",
   "392634": "First half stoppage time announced  • 3 minutes of added time at the end of the first half.",
-  "392635": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card."
+  "392635": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
+  "392636": "Arsenal and Manchester City level at half-time  • Arsenal 1-1 Manchester City at the interval in the Premier League. ⚽ Kai Havertz scored, a",
+  "392637": "Hansi Flick sets new La Liga record  • Hansi Flick has become the manager with the most wins in his first 90 La Liga matches, securing 72 vi",
+  "392638": "Roma's second goal  • Soully scored Roma's second goal."
  },
  "sent_recent": {
-  "392397": {
-   "msg_id": 15916,
-   "is_media": false,
-   "src_hash": "ddf4872786f4",
-   "body_hash": "47d49b9b573d"
-  },
-  "392398": {
-   "msg_id": 15917,
-   "is_media": false,
-   "src_hash": "9bd7b747c565",
-   "body_hash": "dec8a9564b1e"
-  },
-  "392399": {
-   "msg_id": 15918,
-   "is_media": true,
-   "src_hash": "30b4815c6064",
-   "body_hash": "3abfef8ecc05"
-  },
   "392400": {
    "msg_id": 15919,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "bd9abcf84e6e",
    "body_hash": "dfc04b3bf401"
+  },
+  "392636": {
+   "msg_id": 16134,
+   "is_media": true,
+   "src_hash": "5b8a4b255753",
+   "body_hash": "9836ce262c58"
+  },
+  "392637": {
+   "msg_id": 16135,
+   "is_media": true,
+   "src_hash": "896b12ffbfab",
+   "body_hash": "00966c334d9e"
+  },
+  "392638": {
+   "msg_id": 16136,
+   "is_media": false,
+   "src_hash": "808e325fcb85",
+   "body_hash": "838a100caf64"
   }
  },
  "daily_clubs": {
