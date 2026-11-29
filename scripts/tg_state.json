@@ -1,14 +1,6 @@
 {
- "offside": 392481,
+ "offside": 392485,
  "seen": [
-  "ffbe4612b3b7",
-  "7d11e2eb864e",
-  "95d422bcaca3",
-  "0d14d9a56fb4",
-  "a62b9c55bfd7",
-  "c9d729abb0d0",
-  "467745460b54",
-  "e41d462496ee",
   "b0952c0ab902",
   "e7c8f1d2c434",
   "5ec960cd8234",
@@ -300,16 +292,20 @@
   "41901d5dc803",
   "8799bd4cb123",
   "e05f845975ec",
-  "d4a0c8a41e92"
+  "d4a0c8a41e92",
+  "7123ca05941a",
+  "6c638517e8fb",
+  "14fbfcde55e0",
+  "50b0ae811def",
+  "4a4a1a5baaa6",
+  "742e074af6b2",
+  "30596d52fbc5",
+  "bf8efe53b391"
  ],
  "seo_msg": 15999,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392256": 15780,
-  "392257": 15781,
-  "392258": 15782,
-  "392259": 15783,
   "392261": 15784,
   "392262": 15785,
   "392263": 15786,
@@ -505,7 +501,11 @@
   "392478": 15995,
   "392479": 15996,
   "392480": 15997,
-  "392481": 15998
+  "392481": 15998,
+  "392482": 16001,
+  "392483": 16002,
+  "392484": 16003,
+  "392485": 16004
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 49,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التعادل": 1795966253,
-  "جيريمي": 1795955479,
-  "فريمبونغ": 1795959396,
-  "اسيست دوسبري": 1795955475,
-  "هول فانتازيا": 1795955475,
-  "دوسبري": 1795960245,
-  "فانتازيا": 1795955475,
-  "التوفيز يعوودوون": 1795955471,
   "الي المباراه": 1795955471,
   "التوفيز": 1795955471,
   "يعوودوون": 1795955471,
@@ -570,7 +562,7 @@
   "تسديده جيمس": 1795956191,
   "غارنر": 1795956191,
   "اعاده فرصه": 1795956164,
-  "اعاده": 1795965720,
+  "اعاده": 1795967137,
   "تسديده قوويه": 1795956037,
   "غارنرر ولكن": 1795956037,
   "قوويه": 1795956037,
@@ -644,10 +636,10 @@
   "نهايه المباراه": 1795960569,
   "نهايه": 1795964233,
   "المباراه": 1795965667,
-  "ديبورتيفو لاكورونيا": 1795966961,
+  "ديبورتيفو لاكورونيا": 1795967131,
   "تشكيله": 1795965636,
-  "ديبورتيفو": 1795966961,
-  "لاكورونيا": 1795966961,
+  "ديبورتيفو": 1795967131,
+  "لاكورونيا": 1795967131,
   "بدايه المباريات": 1795961475,
   "عامر الخوذيري": 1795961475,
   "بكر علوان": 1795961475,
@@ -732,7 +724,7 @@
   "ديبورتييفو": 1795966240,
   "لامميين ييسدد": 1795966608,
   "لامميين": 1795966608,
-  "ييسدد": 1795966608,
+  "ييسدد": 1795967172,
   "بالددفاعع": 1795966608,
   "اليكس سكوت": 1795966575,
   "اليكس": 1795966575,
@@ -742,7 +734,7 @@
   "تصدي ررايع": 1795966529,
   "رراسييهه اسونج": 1795966529,
   "ررايع": 1795966529,
-  "غارسييا": 1795966529,
+  "غارسييا": 1795967168,
   "رراسييهه": 1795966950,
   "اسونج": 1795966529,
   "تضضاعف النتيججه": 1795966950,
@@ -750,10 +742,18 @@
   "النتيججه": 1795966950,
   "ضدد لاكوورونييا": 1795966947,
   "لاكوورونييا": 1795966947,
-  "الدقيقه": 1795966895,
+  "الدقيقه": 1795967131,
   "ركنيه مباشره": 1795966842,
   "ركنيه": 1795966842,
-  "مباشره": 1795966842
+  "مباشره": 1795966842,
+  "كانسيلوو ييسدد": 1795967172,
+  "كانسيلوو": 1795967172,
+  "بعييددا": 1795967172,
+  "غارسييا ييعرضض": 1795967168,
+  "ييعرضض": 1795967168,
+  "وتبعدد": 1795967168,
+  "السايبورغ يضاعف": 1795967131,
+  "النتيجه ويامنها": 1795967131
  },
  "match_glossary": {
   "Samy Costa": 1795870034.740319,
@@ -958,10 +958,6 @@
   "Anthony Gordon": 1795966979.464716
  },
  "parent_en": {
-  "392250": "Goal replay for Paris Saint-Germain",
-  "392251": "Mbappé misses a chance",
-  "392252": "Kylian Mbappé solo run and shot",
-  "392253": "Mbappé chance",
   "392254": "Real Madrid miss golden equalizer chance  • Cucurella whipped in a cross that the Alavés keeper gathered before spilling it, only for Bellin",
   "392255": "Alavés denied a second goal  • Ibáñez missed a chance to score the second goal for Alavés. • Cucurella made a crucial intervention to save t",
   "392256": "Cucurella makes crucial clearance  • Cucurella made a vital goal-line clearance.",
@@ -1157,33 +1153,13 @@
   "392478": "Lacoronia sent off",
   "392479": "Olmo's header doubles the lead",
   "392480": "Gordon established  • Gordon founded the club.",
-  "392481": "Barcelona go 2-1 up with second goal  ⚽ Dani Olmo scored, assisted by Anthony Gordon, in the 20th minute."
+  "392481": "Barcelona go 2-1 up with second goal  ⚽ Dani Olmo scored, assisted by Anthony Gordon, in the 20th minute.",
+  "392482": "Deportivo La Coruña 1-2 Barcelona  • Deportivo La Coruña 1-2 Barcelona in the 19th minute",
+  "392483": "Goal replay for Olmo",
+  "392484": "Garcia blocked and cleared",
+  "392485": "Cancelo misses from distance • Cancelo fired a long-range shot off target."
  },
  "sent_recent": {
-  "392256": {
-   "msg_id": 15780,
-   "is_media": true,
-   "src_hash": "11a895117978",
-   "body_hash": "0de85ced4209"
-  },
-  "392257": {
-   "msg_id": 15781,
-   "is_media": false,
-   "src_hash": "bf0c66c8a251",
-   "body_hash": "c21ec70e356e"
-  },
-  "392258": {
-   "msg_id": 15782,
-   "is_media": false,
-   "src_hash": "c80d8a9352c9",
-   "body_hash": "29ca64191c90"
-  },
-  "392259": {
-   "msg_id": 15783,
-   "is_media": false,
-   "src_hash": "8fae32097fca",
-   "body_hash": "bbb683e2ff5c"
-  },
   "392261": {
    "msg_id": 15784,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "e05f845975ec",
    "body_hash": "d4a0c8a41e92"
+  },
+  "392482": {
+   "msg_id": 16001,
+   "is_media": false,
+   "src_hash": "7123ca05941a",
+   "body_hash": "6c638517e8fb"
+  },
+  "392483": {
+   "msg_id": 16002,
+   "is_media": true,
+   "src_hash": "14fbfcde55e0",
+   "body_hash": "50b0ae811def"
+  },
+  "392484": {
+   "msg_id": 16003,
+   "is_media": false,
+   "src_hash": "4a4a1a5baaa6",
+   "body_hash": "742e074af6b2"
+  },
+  "392485": {
+   "msg_id": 16004,
+   "is_media": false,
+   "src_hash": "30596d52fbc5",
+   "body_hash": "bf8efe53b391"
   }
  },
  "daily_clubs": {
