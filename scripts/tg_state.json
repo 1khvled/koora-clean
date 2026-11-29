@@ -1,8 +1,6 @@
 {
- "offside": 392740,
+ "offside": 392742,
  "seen": [
-  "3664eb385845",
-  "a49cdad21157",
   "8311cbe7ffee",
   "aa872321fa20",
   "921298a74f53",
@@ -300,14 +298,14 @@
   "331973a730ba",
   "1435ef51e7ca",
   "3c898db7b8b3",
-  "b2077f71361d"
+  "b2077f71361d",
+  "s:31bb469a4452",
+  "0c2152de7390"
  ],
  "seo_msg": 16228,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392502": 16020,
-  "392503": 16021,
   "392504": 16024,
   "392505": 16025,
   "392506": 16026,
@@ -505,7 +503,9 @@
   "392736": 16236,
   "392738": 16237,
   "392739": 16238,
-  "392740": 16239
+  "392740": 16239,
+  "392741": 16240,
+  "392742": 16241
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,43 +513,43 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 53,
-   "fail": 7
+   "ok": 45,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 44
+   "ok": 13,
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 3,
-   "fail": 57
+   "ok": 2,
+   "fail": 49
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 38
+   "fail": 39
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 27
+   "fail": 28
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 6,
+   "ok": 7,
    "fail": 25
   }
  },
@@ -958,7 +958,6 @@
   "Dangerous City": 1795976765.7317605
  },
  "parent_en": {
-  "392491": "Raphinha misses chance for third  • Raphinha missed a chance to score the third, firing just wide of the post.",
   "392492": "Deportivo La Coruña 1-2 Barcelona  • Barcelona lead 2-1 at the 30th minute.",
   "392493": "Cubarsí goes close to a third  • Cubarsí almost scored the third goal.",
   "392494": "Hull City extend their lead against Crystal Palace  • Hull City's third goal scored by Regan Slater in the 80th minute against Crystal Palac",
@@ -1157,21 +1156,10 @@
   "392735": "Referee reviewing the incident",
   "392738": "No penalty given  • No penalty awarded.",
   "392739": "Referee saves Gyökeres",
-  "392740": "Arsenal 2-2 Manchester City  ⚽ Kai Havertz scored, assisted by Mikel Merino. ⚽ Jurriën Timber scored, assisted by Eberechi Eze. ⚽ Erling Haa"
+  "392740": "Arsenal 2-2 Manchester City  ⚽ Kai Havertz scored, assisted by Mikel Merino. ⚽ Jurriën Timber scored, assisted by Eberechi Eze. ⚽ Erling Haa",
+  "392741": "No punishment  ⚽️ No card issued"
  },
  "sent_recent": {
-  "392502": {
-   "msg_id": 16020,
-   "is_media": true,
-   "src_hash": "e27b42037a8b",
-   "body_hash": "a2758ba86310"
-  },
-  "392503": {
-   "msg_id": 16021,
-   "is_media": true,
-   "src_hash": "76926d9c3728",
-   "body_hash": "d4afd09039f1"
-  },
   "392504": {
    "msg_id": 16024,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "3c898db7b8b3",
    "body_hash": "b2077f71361d"
+  },
+  "392741": {
+   "msg_id": 16240,
+   "is_media": true,
+   "src_hash": "s:31bb469a4452",
+   "body_hash": "0c2152de7390"
+  },
+  "392742": {
+   "msg_id": 16241,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
