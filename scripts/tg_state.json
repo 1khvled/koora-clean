@@ -1,14 +1,6 @@
 {
- "offside": 392797,
+ "offside": 392801,
  "seen": [
-  "627571ea3182",
-  "820863949443",
-  "aaf8296c045b",
-  "33ece8a38cf2",
-  "e179bbeea2df",
-  "s:4a38aeeda797",
-  "s:c292de9b5377",
-  "efb2d5620623",
   "c3cd48f46dbd",
   "99c6ae44365b",
   "056211d80cf6",
@@ -300,16 +292,20 @@
   "a8b15d80a045",
   "dfd3f176eddb",
   "18cf3d614224",
-  "8d17b97502ae"
+  "8d17b97502ae",
+  "27e13ac1a9b6",
+  "09108126ecf8",
+  "1694ffdfeeba",
+  "e02925e64f93",
+  "4a840d5998bf",
+  "a0aa2824ecd5",
+  "a680c65bcc9e",
+  "2f9e60e694b3"
  ],
- "seo_msg": 16272,
+ "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392558": 16075,
-  "392560": 16076,
-  "392561": 16077,
-  "392562": 16078,
   "392563": 16079,
   "392564": 16080,
   "392565": 16081,
@@ -505,7 +501,11 @@
   "392792": 16289,
   "392794": 16290,
   "392796": 16291,
-  "392797": 16292
+  "392797": 16292,
+  "392798": 16293,
+  "392799": 16294,
+  "392800": 16295,
+  "392801": 16296
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 8
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
+   "ok": 22,
    "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ندياي": 1795975794,
-  "رتم المباراه": 1795975790,
-  "يرتدي ساعه": 1795975790,
-  "ماستر والتي": 1795975790,
-  "تقدر قيمتها": 1795975790,
-  "خلال مباراه": 1795975790,
   "فولاذ اويسترستيل": 1795975790,
   "غيهي تدخل": 1795975867,
   "التوقف المناسب": 1795975867,
@@ -628,7 +622,7 @@
   "جددا تنتهي": 1795977033,
   "تنتهي": 1795977033,
   "بابعادد": 1795977033,
-  "اعاده": 1795985440,
+  "اعاده": 1795986975,
   "كونستانتينوس كاريتساس": 1795984251,
   "كونستانتينوس": 1795980101,
   "كاريتساس": 1795978031,
@@ -746,18 +740,22 @@
   "روبن فارغاس": 1795985739,
   "اسيسست خوان": 1795985171,
   "فارغاس": 1795985178,
-  "اسيسست": 1795985171,
+  "اسيسست": 1795986949,
   "اغليسياس": 1795985440,
   "بعد عرضيه": 1795985440,
   "خوان اغليسياس": 1795985739,
   "متقنه": 1795985440,
   "اناستاسيووس دوفيكاس": 1795986661,
   "اناستاسيووس": 1795986661,
-  "دوفيكاس": 1795986661
+  "دوفيكاس": 1795986661,
+  "اويارزابال": 1795986953,
+  "لوكا سوتشيتش": 1795986953,
+  "سوتشيتش": 1795986953,
+  "ميكيل اويارزابال": 1795986953,
+  "ميكيل": 1795986953,
+  "اسيسست اويارزابال": 1795986949
  },
  "match_glossary": {
-  "Alekhandru Ghrimaldu": 1795887729.5814764,
-  "Lee Kang-in": 1795894038.0895324,
   "Liga Matchday": 1795896360.9294717,
   "Manuel Martínez Valero": 1795887650.717739,
   "Mohamed Mbarouki": 1795887650.717739,
@@ -826,7 +824,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795985743.8951068,
+  "Real Sociedad": 1795986973.1023302,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -955,13 +953,11 @@
   "Rubén Vargas": 1795985743.8951068,
   "Juan Iglesias": 1795985743.8951068,
   "Felix Correa": 1795985743.8951068,
-  "Anastasiou Dovikas": 1795986662.2888005
+  "Anastasiou Dovikas": 1795986662.2888005,
+  "Luka Sučić": 1795986973.1023302,
+  "Mikel Oyarzabal": 1795986973.1023302
  },
  "parent_en": {
-  "392549": "Havertz goal details  • Havertz scored the goal.",
-  "392551": "Arsenal goal disallowed",
-  "392553": "de Jong and Garcia off, Christensen and Koundé on at 65'",
-  "392554": "Merino and Calafiori booked  • Merino and Calafiori received yellow cards.",
   "392555": "Arteta also booked  • Arteta received a yellow card.",
   "392556": "Donnarumma makes brilliant save against Timber",
   "392557": "Madueke close call  • Madueke missed the target just wide of the post.",
@@ -1157,33 +1153,13 @@
   "392792": "Neymar scores from the spot  • Neymar converted a penalty kick.",
   "392794": "Half-time: Real Sociedad 0-2 Sevilla  ⚽️ Felix Correa scored twice. ⚽️ Rubén Vargas scored, assisted by Juan Iglesias.",
   "392796": "Como double their lead against Juventus  • Juventus conceded a second goal to Como, making it 2-0.",
-  "392797": "Anastasiou Dovikas"
+  "392797": "Anastasiou Dovikas",
+  "392798": "Real Sociedad vs Sevilla 1-2  ⚽️ Luka Sučić scored the first goal for Real Sociedad.",
+  "392799": "Oyarzabal assist",
+  "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
+  "392801": "Goal replay"
  },
  "sent_recent": {
-  "392558": {
-   "msg_id": 16075,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392560": {
-   "msg_id": 16076,
-   "is_media": true,
-   "src_hash": "85ccb3c81722",
-   "body_hash": "ccac2e3ebf96"
-  },
-  "392561": {
-   "msg_id": 16077,
-   "is_media": true,
-   "src_hash": "3b225a1b8c18",
-   "body_hash": "cd7392ecfbf9"
-  },
-  "392562": {
-   "msg_id": 16078,
-   "is_media": false,
-   "src_hash": "4d0f8ee49bf7",
-   "body_hash": "d57904b8790e"
-  },
   "392563": {
    "msg_id": 16079,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "18cf3d614224",
    "body_hash": "8d17b97502ae"
+  },
+  "392798": {
+   "msg_id": 16293,
+   "is_media": false,
+   "src_hash": "27e13ac1a9b6",
+   "body_hash": "09108126ecf8"
+  },
+  "392799": {
+   "msg_id": 16294,
+   "is_media": false,
+   "src_hash": "1694ffdfeeba",
+   "body_hash": "e02925e64f93"
+  },
+  "392800": {
+   "msg_id": 16295,
+   "is_media": true,
+   "src_hash": "4a840d5998bf",
+   "body_hash": "a0aa2824ecd5"
+  },
+  "392801": {
+   "msg_id": 16296,
+   "is_media": true,
+   "src_hash": "a680c65bcc9e",
+   "body_hash": "2f9e60e694b3"
   }
  },
  "daily_clubs": {
