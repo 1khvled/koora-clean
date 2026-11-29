@@ -1,8 +1,6 @@
 {
- "offside": 392826,
+ "offside": 392827,
  "seen": [
-  "ad258f483d8b",
-  "607eb5c3999b",
   "80dc7b328138",
   "2adb90206426",
   "e806fee6a1f3",
@@ -300,13 +298,14 @@
   "c93195b324a8",
   "b203d06bc3e2",
   "8e937ea7d1fd",
-  "26f32dbb128d"
+  "26f32dbb128d",
+  "3d43f6d43fbf",
+  "6e83d73874ed"
  ],
  "seo_msg": 16318,
  "last_promo": 1795994440.132695,
  "post_retry": {},
  "msgmap": {
-  "392584": 16098,
   "392585": 16099,
   "392593": 16102,
   "392594": 16103,
@@ -505,7 +504,8 @@
   "392822": 16314,
   "392824": 16315,
   "392825": 16316,
-  "392826": 16317
+  "392826": 16317,
+  "392827": 16321
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795994440.132695,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اندرسون مستحيل": 1795976769,
-  "فاول خطير": 1795976765,
-  "نهايه المباراه": 1795990019,
-  "نهايه": 1795988458,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
   "يراجع": 1795977090,
@@ -742,21 +738,24 @@
   "تدريبات النصر": 1795992028,
   "للمره الاولي": 1795992028,
   "الي جانب": 1795992028,
-  "المستشار تركي": 1795992932,
+  "المستشار تركي": 1795995338,
   "الشيخ سيمنح": 1795992932,
   "الضوء الاخضر": 1795992932,
   "المصري الممتاز": 1795992932,
-  "ابراهيم فايق": 1795992932,
+  "ابراهيم فايق": 1795995338,
   "الاتفاق": 1795992932,
   "عروض فرانشيسكو": 1795993550,
   "فاريولي المميزه": 1795993550,
   "بورتو تستمر": 1795993550,
   "ويفوز بثناييه": 1795993550,
   "بعد التتويج": 1795993550,
-  "نجح فريق": 1795993550
+  "نجح فريق": 1795993550,
+  "اعلامي مصري": 1795995338,
+  "المستثمر القادم": 1795995338,
+  "لنادي الاسماعيلي": 1795995338,
+  "اعطي موافقته": 1795995338
  },
  "match_glossary": {
-  "Eduard Spertsyan": 1795894260.1269453,
   "Yoann Manzampe": 1795890069.675539,
   "Che Adams": 1795892149.3832583,
   "Alejandro Grimaldo": 1795894038.0895324,
@@ -951,14 +950,14 @@
   "Ange Postecoglou": 1795992031.7318835,
   "Cristiano Junior": 1795992031.7318835,
   "Cristiano Ronaldo": 1795992031.7318835,
-  "Luka Modrić": 1795992936.231347,
-  "Egyptian Premier League": 1795992936.231347,
-  "Ibrahim Fayek": 1795992936.231347,
+  "Luka Modrić": 1795995343.226056,
+  "Egyptian Premier League": 1795995343.226056,
+  "Ibrahim Fayek": 1795995343.226056,
   "Franshisku Farioli's": 1795993553.0773194,
-  "Ghabri Figha": 1795993553.0773194
+  "Ghabri Figha": 1795993553.0773194,
+  "Turki Alalshikh": 1795995343.226056
  },
  "parent_en": {
-  "392578": "Arsenal and Manchester City locked in stalemate  • Arsenal 0-0 Manchester City at the 30th minute",
   "392579": "Gordon assist  • Gordon provided an assist.",
   "392580": "World-class effort from Antony  • Antony produced a world-class piece of play.",
   "392581": "Roma vs Monza underway  • Roma face Monza at Stadio Olimpico in Serie A.",
@@ -1157,15 +1156,10 @@
   "392822": "Sevilla 4-2 Real Sociedad  ⚽ Luka Sutchich scored, assisted by Mikel Oyarzabal. ⚽ Dani Díaz scored, assisted by Mikel Oyarzabal. ⚽ Felix Kur",
   "392824": "Ange Postecoglou calls up Cristiano Junior to Al Nassr training  • Ange Postecoglou has decided to call up Cristiano Junior to take part in ",
   "392825": "Turki Al Alshikh plans Luka Modrić talks if Ismaily reach top flight  • Turki Al Alshikh will greenlight negotiations to sign Luka Modrić fr",
-  "392826": "Franshisku Farioli's brace lifts Porto past Sporting CP  • Porto have won all 12 league games this season after clinching the title last sea"
+  "392826": "Franshisku Farioli's brace lifts Porto past Sporting CP  • Porto have won all 12 league games this season after clinching the title last sea",
+  "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo"
  },
  "sent_recent": {
-  "392584": {
-   "msg_id": 16098,
-   "is_media": true,
-   "src_hash": "0b3f9326840c",
-   "body_hash": "0d44d771f075"
-  },
   "392585": {
    "msg_id": 16099,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b203d06bc3e2",
    "body_hash": "8e937ea7d1fd"
+  },
+  "392827": {
+   "msg_id": 16321,
+   "is_media": true,
+   "src_hash": "3d43f6d43fbf",
+   "body_hash": "6e83d73874ed"
   }
  },
  "daily_clubs": {
