@@ -1,20 +1,6 @@
 {
- "offside": 392562,
+ "offside": 392569,
  "seen": [
-  "069cccda24b2",
-  "af385d6e10df",
-  "098c8340407a",
-  "34c3e4505bb7",
-  "8a5b43da775f",
-  "b80b0628bf00",
-  "48183b6942d1",
-  "e4cd9cbb418b",
-  "1608a0800671",
-  "f9e7a0ea0ff3",
-  "c8da75e18011",
-  "8af1355fff66",
-  "366652d61698",
-  "6546f7897ab9",
   "ebf024c40b5e",
   "ddf4872786f4",
   "47d49b9b573d",
@@ -300,19 +286,26 @@
   "3b225a1b8c18",
   "cd7392ecfbf9",
   "4d0f8ee49bf7",
-  "d57904b8790e"
+  "d57904b8790e",
+  "fbb6c3514f0c",
+  "1c2414b783cd",
+  "0edac51a9335",
+  "b5aa7216f160",
+  "1c145bd564eb",
+  "ac2073bf644d",
+  "a8845cf27a0e",
+  "38d34df3d454",
+  "71238cd8e169",
+  "f6855fa5e51b",
+  "3bf67a9fc755",
+  "01e5b92329ce",
+  "7155a6ceabec",
+  "f84b0df2688c"
  ],
  "seo_msg": 16072,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392333": 15858,
-  "392334": 15859,
-  "392337": 15862,
-  "392339": 15864,
-  "392341": 15865,
-  "392343": 15866,
-  "392344": 15867,
   "392346": 15868,
   "392347": 15869,
   "392348": 15870,
@@ -505,7 +498,14 @@
   "392558": 16075,
   "392560": 16076,
   "392561": 16077,
-  "392562": 16078
+  "392562": 16078,
+  "392563": 16079,
+  "392564": 16080,
+  "392565": 16081,
+  "392566": 16082,
+  "392567": 16083,
+  "392568": 16084,
+  "392569": 16085
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,23 +513,23 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 8
+   "ok": 50,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
    "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 2,
+   "ok": 3,
    "fail": 50
   },
   "groq:qwen/qwen3.8-27b": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اوليفر ماكبورني": 1795964212,
-  "توماس مونييه": 1795968388,
-  "مانويل نوير": 1795964742,
-  "يوكد امكانيه": 1795964742,
-  "اعتزاله نهايه": 1795964742,
-  "مانويل": 1795964742,
-  "امكانيه": 1795964742,
-  "اعتزاله": 1795964742,
-  "البريميرليغ بالتتابع": 1795965030,
-  "لمباريات": 1795965030,
-  "البريميرليغ": 1795965030,
-  "بالتتابع": 1795965030,
-  "جول\r\n\r\nالثانيي": 1795968339,
-  "سوربا توماس": 1795965375,
-  "الثانيي": 1795968339,
   "سوربا": 1795965375,
   "توماس": 1795965375,
   "اوول فرصصه": 1795965804,
@@ -730,7 +715,7 @@
   "البطاقه": 1795970832,
   "الصفراء": 1795970832,
   "انذار ميرينو": 1795970828,
-  "انذار": 1795970828,
+  "انذار": 1795971387,
   "ميرينو": 1795970828,
   "وكالافيوري": 1795970828,
   "دخول كريستنسن": 1795970824,
@@ -753,12 +738,24 @@
   "مباراه": 1795971041,
   "مادويكي بجوار": 1795971030,
   "مادويكي": 1795971030,
-  "بجوار": 1795971030
+  "بجوار": 1795971030,
+  "ندياي": 1795971435,
+  "ندياي مرور": 1795971435,
+  "عالميي وتسديدده": 1795971435,
+  "يتصدي لها": 1795971435,
+  "عالميي": 1795971435,
+  "وتسديدده": 1795971435,
+  "تسديده": 1795971406,
+  "انذار انزو": 1795971387,
+  "فيرنانديز": 1795971387,
+  "اليمان ندياي": 1795971339,
+  "اليمان": 1795971339,
+  "وتصددي الحارسس": 1795971334,
+  "كاددت": 1795971334,
+  "وتصددي": 1795971334,
+  "الحارسس": 1795971334
  },
  "match_glossary": {
-  "Ego Stadium": 1795875940.0459876,
-  "Bundesliga Round": 1795876576.3414004,
-  "Essam Abdo": 1795876576.3414004,
   "Disallowed Al-Hilal": 1795876567.6568952,
   "Ollie Watkins": 1795882614.4995112,
   "Mohamed Mahzri": 1795878728.1894045,
@@ -955,16 +952,12 @@
   "Ali Saeed Al-Kaabi": 1795970156.2160382,
   "Brilliant Lamine Yamal": 1795970441.2053964,
   "João Cancelo": 1795970429.78992,
-  "Mikel Arteta": 1795971043.4591079
+  "Mikel Arteta": 1795971043.4591079,
+  "Al-Yaman Ndiaye": 1795971436.1657183,
+  "Brilliant Al-Yaman Ndiaye": 1795971436.1657183,
+  "Enzo Fernández": 1795971388.3184397
  },
  "parent_en": {
-  "392321": "Stoppage time underway  • 5 minutes of stoppage time remaining.",
-  "392322": "Carlos Espí close with backheel",
-  "392323": "Carlos Espí effort goes wide  • Carlos Espí missed the target.",
-  "392324": "Real Madrid 1-2 Deportivo Alavés  ⚽ Kylian Mbappé scored, assisted by Jude Bellingham. • Jude Bellingham was sent off. ⚽ Toni Martínez score",
-  "392325": "Full-time whistle",
-  "392326": "Bellingham and Konaté miss out for Real Madrid  • Jude Bellingham and Konaté will miss Real Madrid's upcoming match against Real Sociedad.",
-  "392328": "José Mourinho spoke a week ago",
   "392330": "Brazilian dominance in the Copa Libertadores  • Brazilian teams have won 9 of the last 10 editions of the Copa Libertadores.",
   "392331": "Historic Deportivo Alavés win at Real Madrid  • Deportivo Alavés beat Real Madrid away in La Liga for the first time since May 2000.",
   "392332": "José Mourinho takes full blame for defeat • José Mourinho: \"I take full responsibility for everything that happened tonight, I am the one wh",
@@ -1157,51 +1150,16 @@
   "392557": "Madueke close call  • Madueke missed the target just wide of the post.",
   "392560": "Mikel Arteta to miss Brentford clash  • Mikel Arteta will be absent from the dugout against Brentford on Wednesday after picking up his thir",
   "392561": "Timber pulls Doku's hair",
-  "392562": "de Jong heads down the tunnel  • de Jong left for the dressing room."
+  "392562": "de Jong heads down the tunnel  • de Jong left for the dressing room.",
+  "392563": "Gordon chance denied  • Gordon came close, but the goalkeeper made the save.",
+  "392564": "Al-Yaman Ndiaye misses a clear chance  • Al-Yaman Ndiaye squandered a golden scoring opportunity.",
+  "392565": "Easy work for Arsenal",
+  "392566": "Arsenal posing the greater threat  • Arsenal are looking much more dangerous.",
+  "392567": "Enzo Fernández booked  • Enzo Fernández was shown a yellow card.",
+  "392568": "Gordon's effort  • Gordon's shot",
+  "392569": "Brilliant Al-Yaman Ndiaye skill creates a chance  • Al-Yaman Ndiaye produced a superb piece of skill and let fly with a shot that was blocke"
  },
  "sent_recent": {
-  "392333": {
-   "msg_id": 15858,
-   "is_media": true,
-   "src_hash": "56dbb0e0df0e",
-   "body_hash": "87fbb8935bec"
-  },
-  "392334": {
-   "msg_id": 15859,
-   "is_media": true,
-   "src_hash": "02ee8043070c",
-   "body_hash": "b66c07b250cf"
-  },
-  "392337": {
-   "msg_id": 15862,
-   "is_media": true,
-   "src_hash": "fdc28c5bdf5f",
-   "body_hash": "ebaf84538172"
-  },
-  "392339": {
-   "msg_id": 15864,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392341": {
-   "msg_id": 15865,
-   "is_media": true,
-   "src_hash": "61c0ae2fc3f7",
-   "body_hash": "7ce10ef2059d"
-  },
-  "392343": {
-   "msg_id": 15866,
-   "is_media": false,
-   "src_hash": "b057d2752e4c",
-   "body_hash": "9980a39a887d"
-  },
-  "392344": {
-   "msg_id": 15867,
-   "is_media": false,
-   "src_hash": "7b3fa97319a4",
-   "body_hash": "27c8d4a24067"
-  },
   "392346": {
    "msg_id": 15868,
    "is_media": false,
@@ -2359,6 +2317,48 @@
    "is_media": false,
    "src_hash": "4d0f8ee49bf7",
    "body_hash": "d57904b8790e"
+  },
+  "392563": {
+   "msg_id": 16079,
+   "is_media": false,
+   "src_hash": "fbb6c3514f0c",
+   "body_hash": "1c2414b783cd"
+  },
+  "392564": {
+   "msg_id": 16080,
+   "is_media": false,
+   "src_hash": "0edac51a9335",
+   "body_hash": "b5aa7216f160"
+  },
+  "392565": {
+   "msg_id": 16081,
+   "is_media": true,
+   "src_hash": "1c145bd564eb",
+   "body_hash": "ac2073bf644d"
+  },
+  "392566": {
+   "msg_id": 16082,
+   "is_media": false,
+   "src_hash": "a8845cf27a0e",
+   "body_hash": "38d34df3d454"
+  },
+  "392567": {
+   "msg_id": 16083,
+   "is_media": false,
+   "src_hash": "71238cd8e169",
+   "body_hash": "f6855fa5e51b"
+  },
+  "392568": {
+   "msg_id": 16084,
+   "is_media": true,
+   "src_hash": "3bf67a9fc755",
+   "body_hash": "01e5b92329ce"
+  },
+  "392569": {
+   "msg_id": 16085,
+   "is_media": false,
+   "src_hash": "7155a6ceabec",
+   "body_hash": "f84b0df2688c"
   }
  },
  "daily_clubs": {
