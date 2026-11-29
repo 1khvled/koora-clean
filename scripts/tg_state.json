@@ -1,8 +1,6 @@
 {
- "offside": 392770,
+ "offside": 392773,
  "seen": [
-  "0b4424ad7290",
-  "24cfd6c9c6d2",
   "e883e86f4698",
   "741b6226c2d3",
   "0b3f9326840c",
@@ -300,13 +298,16 @@
   "bbd722bd9e6b",
   "cc8ed62323e5",
   "d49d67040d0b",
-  "56469c3908d9"
+  "56469c3908d9",
+  "03d7ddcb0086",
+  "915f91f347c5"
  ],
  "seo_msg": 16250,
  "last_promo": 1795951239.975821,
- "post_retry": {},
+ "post_retry": {
+  "392772": 1
+ },
  "msgmap": {
-  "392528": 16049,
   "392530": 16050,
   "392531": 16051,
   "392532": 16052,
@@ -505,7 +506,8 @@
   "392766": 16263,
   "392767": 16264,
   "392768": 16265,
-  "392769": 16266
+  "392769": 16266,
+  "392771": 16267
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +515,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 49,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "ماذا اضعتت": 1795974963,
-  "اضعتت": 1795974963,
-  "كيف ضاعت": 1795974959,
-  "ماتياس سولي": 1795978955,
-  "مانو كونيه": 1795978955,
   "الجوله": 1795982790,
   "غيوكريس يضيع": 1795975648,
   "غيوكريس": 1795980094,
@@ -753,10 +750,14 @@
   "باتريك تشيك": 1795982747,
   "اليكس غارسيا": 1795982747,
   "التعادل": 1795982747,
-  "غارسيا": 1795982747
+  "غارسيا": 1795982747,
+  "كوريا": 1795983049,
+  "فيليكس كوريا": 1795983049,
+  "فيليكس": 1795983049,
+  "فيلييكس كوريا": 1795983043,
+  "فيلييكس": 1795983043
  },
  "match_glossary": {
-  "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
   "Portman Road": 1795887358.7563317,
@@ -835,7 +836,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795982791.3632998,
+  "Real Sociedad": 1795983045.5580654,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -955,10 +956,10 @@
   "Kolo Muani": 1795982138.908251,
   "Patrik Schick": 1795982785.478613,
   "Mohamed Barakat": 1795982791.3632998,
-  "Aleix Garcia": 1795982785.478613
+  "Aleix Garcia": 1795982785.478613,
+  "Félix Correia": 1795983045.5580654
  },
  "parent_en": {
-  "392519": "Fulham 1-2 Bournemouth  ⚽️ Rodrigo Muniz scored a penalty for Fulham. ⚽️ Marcos Tavernier scored, assisted by Evanilson. ⚽️ Justin Kluivert ",
   "392520": "VAR review for Barcelona penalty check  • VAR is reviewing a potential penalty for Barcelona.",
   "392521": "Everything's clear.",
   "392522": "Garcia's shot flew well over the bar",
@@ -1157,15 +1158,10 @@
   "392766": "Álex Valle punched with a fist",
   "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet.",
   "392768": "Bayer Leverkusen equalize against Borussia Dortmund  • ⚽️ Patrik Schick scored in the 69th minute, assisted by Aleix Garcia, making it 1-1 a",
-  "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen"
+  "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen",
+  "392771": "Sevilla trail Real Sociedad  • Félix Correia scored the first goal for Sevilla against Real Sociedad"
  },
  "sent_recent": {
-  "392528": {
-   "msg_id": 16049,
-   "is_media": false,
-   "src_hash": "7e31cd0e66fa",
-   "body_hash": "c91e6097043e"
-  },
   "392530": {
    "msg_id": 16050,
    "is_media": false,
@@ -2359,6 +2355,12 @@
    "is_media": false,
    "src_hash": "d49d67040d0b",
    "body_hash": "56469c3908d9"
+  },
+  "392771": {
+   "msg_id": 16267,
+   "is_media": false,
+   "src_hash": "03d7ddcb0086",
+   "body_hash": "915f91f347c5"
   }
  },
  "daily_clubs": {
