@@ -1,8 +1,6 @@
 {
- "offside": 392808,
+ "offside": 392810,
  "seen": [
-  "808e325fcb85",
-  "838a100caf64",
   "eb73eed961eb",
   "9a489dab16ee",
   "a956e185e0c2",
@@ -300,13 +298,14 @@
   "9d2193755197",
   "685ed156c950",
   "94155a5921d1",
-  "c0af6b39129b"
+  "c0af6b39129b",
+  "b1c43d32782f",
+  "59a801cdccc6"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392569": 16085,
   "392570": 16086,
   "392571": 16087,
   "392572": 16088,
@@ -505,7 +504,8 @@
   "392804": 16301,
   "392805": 16302,
   "392806": 16303,
-  "392808": 16304
+  "392808": 16304,
+  "392810": 16305
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 8
+   "ok": 46,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 28,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 29
+   "fail": 30
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 10,
-   "fail": 26
+   "fail": 27
   }
  },
  "unknown_ar_names": {
-  "الي الفار": 1795976203,
-  "الفار": 1795976203,
-  "عرضيه مرت": 1795976195,
   "فوق يدي": 1795976195,
   "عرضيه": 1795985440,
   "ملوك الركنيات": 1795976150,
@@ -601,8 +598,8 @@
   "بجوار": 1795976773,
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
-  "نهايه المباراه": 1795984251,
-  "نهايه": 1795985739,
+  "نهايه المباراه": 1795988458,
+  "نهايه": 1795988458,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
   "يراجع": 1795977090,
@@ -623,7 +620,7 @@
   "الرابع": 1795978623,
   "سانتياغو": 1795978623,
   "كاسترو": 1795978623,
-  "الجوله الثالثه": 1795984844,
+  "الجوله الثالثه": 1795988458,
   "سانتياغو كاسترو": 1795978955,
   "تقنيه الفيديو": 1795978908,
   "توكد صحه": 1795978908,
@@ -672,7 +669,7 @@
   "منقوله عبر": 1795981841,
   "فارس عوض": 1795981841,
   "بدايه": 1795982790,
-  "المباراه": 1795982790,
+  "المباراه": 1795988459,
   "الدقيقه الخامسه": 1795982142,
   "البطاقه الحمراء": 1795982142,
   "الدقيقه": 1795982142,
@@ -753,7 +750,10 @@
   "خواان": 1795987832,
   "فابريغاس يعنف": 1795987827,
   "فابريغاس": 1795987827,
-  "سباليتيي": 1795987827
+  "سباليتيي": 1795987827,
+  "رجل المباراه": 1795988459,
+  "الارجنتيني": 1795988459,
+  "اناستاسيوس دوفيكاس": 1795988458
  },
  "match_glossary": {
   "Mohamed Mbarouki": 1795887650.717739,
@@ -947,7 +947,7 @@
   "Ezequiel Fernández": 1795983452.2986126,
   "Bayern Munich": 1795984262.859987,
   "Konstantinos Karatzas": 1795984254.4810965,
-  "Nico Paz": 1795984846.4439209,
+  "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
   "Juan Iglesias": 1795987859.2377715,
   "Felix Correa": 1795985743.8951068,
@@ -958,7 +958,6 @@
   "Luciano Spalletti": 1795987829.6157312
  },
  "parent_en": {
-  "392563": "Gordon chance denied  • Gordon came close, but the goalkeeper made the save.",
   "392564": "Al-Yaman Ndiaye misses a clear chance  • Al-Yaman Ndiaye squandered a golden scoring opportunity.",
   "392565": "Easy work for Arsenal",
   "392566": "Arsenal posing the greater threat  • Arsenal are looking much more dangerous.",
@@ -1157,15 +1156,10 @@
   "392804": "Cesc Fàbregas slams Luciano Spalletti",
   "392805": "Sevilla extend lead against Real Sociedad  • Sevilla score their 3rd goal against Real Sociedad, making it 3-1, scored by Juan Iglesias.",
   "392806": "Sevilla extend lead against Real Sociedad  • Third goal for Sevilla against Real Sociedad in the 64th minute [3-1] ⚽ Juan Iglesias scored.",
-  "392808": "Goal disallowed  • Goal replay"
+  "392808": "Goal disallowed  • Goal replay",
+  "392810": "Nico Paz named man of the match"
  },
  "sent_recent": {
-  "392569": {
-   "msg_id": 16085,
-   "is_media": false,
-   "src_hash": "7155a6ceabec",
-   "body_hash": "f84b0df2688c"
-  },
   "392570": {
    "msg_id": 16086,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "94155a5921d1",
    "body_hash": "c0af6b39129b"
+  },
+  "392810": {
+   "msg_id": 16305,
+   "is_media": false,
+   "src_hash": "b1c43d32782f",
+   "body_hash": "59a801cdccc6"
   }
  },
  "daily_clubs": {
