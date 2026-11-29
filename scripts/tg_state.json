@@ -1,10 +1,6 @@
 {
- "offside": 392763,
+ "offside": 392765,
  "seen": [
-  "699328c6b3e9",
-  "c35009c9dbbb",
-  "59f277db12fd",
-  "ecd3976b0b8f",
   "610ac95e1e3a",
   "968bc36dc839",
   "f3e1c5313ef6",
@@ -300,14 +296,16 @@
   "f1b7c85f02b0",
   "f83783330701",
   "604df6d82b66",
-  "e301177923f9"
+  "e301177923f9",
+  "e5933460ddb8",
+  "fd53bf6f9ac4",
+  "208db3cee704",
+  "255310f7fa1b"
  ],
  "seo_msg": 16250,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392522": 16041,
-  "392523": 16042,
   "392524": 16043,
   "392525": 16044,
   "392526": 16045,
@@ -505,7 +503,9 @@
   "392759": 16257,
   "392760": 16258,
   "392761": 16259,
-  "392763": 16260
+  "392763": 16260,
+  "392764": 16261,
+  "392765": 16262
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
+   "ok": 52,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دفاعي رايعع": 1795974672,
-  "امام هافييرتز": 1795974672,
-  "دفاعي": 1795974672,
-  "رايعع": 1795976834,
-  "قادم\r\nلويس": 1795974668,
-  "سكيلي قادم": 1795974668,
-  "التعادل ضاع": 1795974663,
-  "شالها": 1795974663,
   "الخطط": 1795974663,
   "ركنيه": 1795976479,
   "تصدي عالممي": 1795974659,
@@ -753,11 +745,17 @@
   "منقوله عبر": 1795981841,
   "فارس عوض": 1795981841,
   "بدايه": 1795981841,
-  "المباراه": 1795981841
+  "المباراه": 1795981841,
+  "الدقيقه الخامسه": 1795982142,
+  "البطاقه الحمراء": 1795982142,
+  "الدقيقه": 1795982142,
+  "الخامسه": 1795982142,
+  "البطاقه": 1795982142,
+  "الحمراء": 1795982142,
+  "طردد كولو": 1795982137,
+  "مواني": 1795982137
  },
  "match_glossary": {
-  "Michael Carrick": 1795884996.5298598,
-  "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
   "Crystal Palace": 1795969234.7328637,
   "Hull City": 1795968395.590544,
@@ -955,11 +953,11 @@
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
-  "Stadio Giuseppe Sinigaglia": 1795981843.3955615
+  "Stadio Giuseppe Sinigaglia": 1795981843.3955615,
+  "The French": 1795982142.6006324,
+  "Kolo Muani": 1795982138.908251
  },
  "parent_en": {
-  "392511": "Shot wide of the post by Ibn Al-Silissa",
-  "392512": "Sunderland 0-2 Tottenham Hotspur  ⚽ Thomas Meunier scored for Tottenham Hotspur. ⚽ James Maddison scored, assisted by Andrew Robertson. ⚽ Ja",
   "392513": "Crystal Palace 2-3 Hull City  ⚽ Jørgen Strand Larsen scored, assisted by Conté Timbé. ⚽ Adam Wharton scored. ⚽ Oliver McBurnie scored, assis",
   "392514": "Raphinha misses a third  • Raphinha failed to convert a chance for a third goal.",
   "392516": "🚨🚨🚨🚨🚨 3+.",
@@ -1157,21 +1155,11 @@
   "392759": "Mikel Arteta speaks on Gyökeres handball  • Mikel Arteta admitted he did not see the Gyökeres handball incident and hoped the referee made t",
   "392760": "Half-time: Borussia Dortmund 1-0 Bayer Leverkusen  ⚽️ Felix Nmecha scored, assisted by Konstantinos Karetsas.",
   "392761": "Enzo Maresca questions referee over handball decision  • Enzo Maresca questioned the referee regarding a handball incident and was told it w",
-  "392763": "Como faces Juventus in Serie A action  • Como take on Juventus in round 13 of Serie A at the Stadio Giuseppe Sinigaglia."
+  "392763": "Como faces Juventus in Serie A action  • Como take on Juventus in round 13 of Serie A at the Stadio Giuseppe Sinigaglia.",
+  "392764": "Kolo Muani sent off",
+  "392765": "Early red card for the Frenchman  • The French player was sent off in the 5th minute."
  },
  "sent_recent": {
-  "392522": {
-   "msg_id": 16041,
-   "is_media": false,
-   "src_hash": "9ddbfaaf61aa",
-   "body_hash": "5c54097feb4d"
-  },
-  "392523": {
-   "msg_id": 16042,
-   "is_media": true,
-   "src_hash": "ea155070a245",
-   "body_hash": "33d118f67703"
-  },
   "392524": {
    "msg_id": 16043,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "604df6d82b66",
    "body_hash": "e301177923f9"
+  },
+  "392764": {
+   "msg_id": 16261,
+   "is_media": false,
+   "src_hash": "e5933460ddb8",
+   "body_hash": "fd53bf6f9ac4"
+  },
+  "392765": {
+   "msg_id": 16262,
+   "is_media": false,
+   "src_hash": "208db3cee704",
+   "body_hash": "255310f7fa1b"
   }
  },
  "daily_clubs": {
