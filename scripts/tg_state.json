@@ -1,12 +1,6 @@
 {
- "offside": 392397,
+ "offside": 392400,
  "seen": [
-  "03b087707354",
-  "b4458422f8c2",
-  "49b2f7ca4324",
-  "e4ad3bda80d2",
-  "94155a5921d1",
-  "142b5415050c",
   "2c4d6320afe4",
   "91c947c5988c",
   "a0f3702e9a1a",
@@ -300,15 +294,18 @@
   "6546f7897ab9",
   "ebf024c40b5e",
   "ddf4872786f4",
-  "47d49b9b573d"
+  "47d49b9b573d",
+  "9bd7b747c565",
+  "dec8a9564b1e",
+  "30b4815c6064",
+  "3abfef8ecc05",
+  "d70fbe6aac5e",
+  "ad96252b17c0"
  ],
  "seo_msg": 15901,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392170": 15696,
-  "392171": 15697,
-  "392172": 15698,
   "392173": 15701,
   "392174": 15702,
   "392175": 15703,
@@ -505,7 +502,10 @@
   "392394": 15913,
   "392395": 15914,
   "392396": 15915,
-  "392397": 15916
+  "392397": 15916,
+  "392398": 15917,
+  "392399": 15918,
+  "392400": 15919
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 10
+   "ok": 44,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ديومانددي عرضيه": 1795902024,
-  "لكنه يتعثر": 1795902024,
   "وتصل سهله": 1795902024,
   "يحالف": 1795902383,
   "كارلوس والقايم": 1795902379,
@@ -660,7 +658,7 @@
   "ضضغط قووي": 1795954283,
   "اول الدقايق": 1795954283,
   "الدقايق": 1795954283,
-  "تسديده": 1795956191,
+  "تسديده": 1795959632,
   "الدفاع": 1795954280,
   "الششباك": 1795954247,
   "اسييسست": 1795954244,
@@ -732,7 +730,7 @@
   "البلوشي": 1795959073,
   "المدرسه": 1795959073,
   "جاك غريليتش": 1795959038,
-  "انذار": 1795959038,
+  "انذار": 1795959657,
   "غريليتش": 1795959038,
   "وبيكفووردد يتصصددي": 1795959033,
   "وبيكفووردد": 1795959033,
@@ -753,7 +751,9 @@
   "بارري": 1795959332,
   "يممنع": 1795959332,
   "الهددف": 1795959332,
-  "الثااني": 1795959332
+  "الثااني": 1795959332,
+  "ميكولينكو": 1795959657,
+  "فاان دايك": 1795959627
  },
  "match_glossary": {
   "Racing Santander": 1795815955.9951434,
@@ -958,9 +958,6 @@
   "Jack Grealish": 1795959038.9081798
  },
  "parent_en": {
-  "392156": "Davies scored, assisted by Julio Enciso",
-  "392157": "Ipswich Town draw level against Aston Villa  ⚽ Leif Davis scored the 57th-minute equalising goal for Ipswich Town, assisted by Julio Enciso ",
-  "392159": "Real Madrid lineup for Deportivo Alavés",
   "392161": "Lazio seal vital win to extend lead  • 4 minutes of added time remain as Lazio close in on victory. • Lazio sit top of Serie A with a 5-poin",
   "392162": "Torino 1-2 Lazio full-time  • Che Adams scored, assisted by Gvidas Gineitis. • Oliver Provstgaard scored, assisted by Mattia Zaccagni. • Gus",
   "392163": "Disallowed goal for Atlético Madrid",
@@ -1157,27 +1154,12 @@
   "392394": "Barry defends the Liverpool goal",
   "392395": "Everton scare through van Dijk  • Everton nearly scored an own goal through van Dijk.",
   "392396": "Everton make two changes at 73'  • Debleing and Hacking off, George and Armstrong on.",
-  "392397": "Liverpool make two changes at 74'  • Parkoula and Frimpong off, Munoz and Araújo on."
+  "392397": "Liverpool make two changes at 74'  • Parkoula and Frimpong off, Munoz and Araújo on.",
+  "392398": "van Dijk nearly adds a second  • van Dijk went close to scoring a second.",
+  "392399": "Shot by van Dijk",
+  "392400": "Yellow card for Mykolenko"
  },
  "sent_recent": {
-  "392170": {
-   "msg_id": 15696,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "392171": {
-   "msg_id": 15697,
-   "is_media": false,
-   "src_hash": "b48a7d8281f9",
-   "body_hash": "547c867f4121"
-  },
-  "392172": {
-   "msg_id": 15698,
-   "is_media": true,
-   "src_hash": "s:2d46d6467d75",
-   "body_hash": "s:11b6815edebc"
-  },
   "392173": {
    "msg_id": 15701,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "ddf4872786f4",
    "body_hash": "47d49b9b573d"
+  },
+  "392398": {
+   "msg_id": 15917,
+   "is_media": false,
+   "src_hash": "9bd7b747c565",
+   "body_hash": "dec8a9564b1e"
+  },
+  "392399": {
+   "msg_id": 15918,
+   "is_media": true,
+   "src_hash": "30b4815c6064",
+   "body_hash": "3abfef8ecc05"
+  },
+  "392400": {
+   "msg_id": 15919,
+   "is_media": false,
+   "src_hash": "d70fbe6aac5e",
+   "body_hash": "ad96252b17c0"
   }
  },
  "daily_clubs": {
