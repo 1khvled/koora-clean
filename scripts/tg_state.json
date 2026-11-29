@@ -1,10 +1,6 @@
 {
- "offside": 392794,
+ "offside": 392797,
  "seen": [
-  "14165bc74005",
-  "884f491567a4",
-  "fe74d2ddfc48",
-  "4e4e1f5a2ae5",
   "627571ea3182",
   "820863949443",
   "aaf8296c045b",
@@ -300,14 +296,16 @@
   "46aafc752f24",
   "7d31a72fb9d3",
   "04a999dd7cbb",
-  "07c01af0fd4f"
+  "07c01af0fd4f",
+  "a8b15d80a045",
+  "dfd3f176eddb",
+  "18cf3d614224",
+  "8d17b97502ae"
  ],
  "seo_msg": 16272,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392556": 16071,
-  "392557": 16074,
   "392558": 16075,
   "392560": 16076,
   "392561": 16077,
@@ -505,7 +503,9 @@
   "392790": 16287,
   "392791": 16288,
   "392792": 16289,
-  "392794": 16290
+  "392794": 16290,
+  "392796": 16291,
+  "392797": 16292
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 7
+   "ok": 45,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 21,
-   "fail": 30
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 28,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 42
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 29
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 9,
+   "ok": 10,
    "fail": 26
   }
  },
  "unknown_ar_names": {
-  "غيمارييشش": 1795975801,
-  "تبديل": 1795975862,
-  "كوفاشيتش": 1795975794,
   "ندياي": 1795975794,
   "رتم المباراه": 1795975790,
   "يرتدي ساعه": 1795975790,
@@ -753,10 +750,12 @@
   "اغليسياس": 1795985440,
   "بعد عرضيه": 1795985440,
   "خوان اغليسياس": 1795985739,
-  "متقنه": 1795985440
+  "متقنه": 1795985440,
+  "اناستاسيووس دوفيكاس": 1795986661,
+  "اناستاسيووس": 1795986661,
+  "دوفيكاس": 1795986661
  },
  "match_glossary": {
-  "Alekhandru Ghrimaldu's": 1795887729.5814764,
   "Alekhandru Ghrimaldu": 1795887729.5814764,
   "Lee Kang-in": 1795894038.0895324,
   "Liga Matchday": 1795896360.9294717,
@@ -955,11 +954,10 @@
   "Nico Paz": 1795984846.4439209,
   "Rubén Vargas": 1795985743.8951068,
   "Juan Iglesias": 1795985743.8951068,
-  "Felix Correa": 1795985743.8951068
+  "Felix Correa": 1795985743.8951068,
+  "Anastasiou Dovikas": 1795986662.2888005
  },
  "parent_en": {
-  "392546": "Arsenal take the lead  • Arsenal scored the opening goal",
-  "392548": "Goal disallowed  • The goal has been disallowed",
   "392549": "Havertz goal details  • Havertz scored the goal.",
   "392551": "Arsenal goal disallowed",
   "392553": "de Jong and Garcia off, Christensen and Koundé on at 65'",
@@ -1157,21 +1155,11 @@
   "392790": "Goal replay for Sevilla  • Goal replay for Sevilla following a precise cross from Juan Iglesias.",
   "392791": "Neymar hits milestone 501st career goal  • Neymar scored his 501st career goal from the penalty spot.",
   "392792": "Neymar scores from the spot  • Neymar converted a penalty kick.",
-  "392794": "Half-time: Real Sociedad 0-2 Sevilla  ⚽️ Felix Correa scored twice. ⚽️ Rubén Vargas scored, assisted by Juan Iglesias."
+  "392794": "Half-time: Real Sociedad 0-2 Sevilla  ⚽️ Felix Correa scored twice. ⚽️ Rubén Vargas scored, assisted by Juan Iglesias.",
+  "392796": "Como double their lead against Juventus  • Juventus conceded a second goal to Como, making it 2-0.",
+  "392797": "Anastasiou Dovikas"
  },
  "sent_recent": {
-  "392556": {
-   "msg_id": 16071,
-   "is_media": false,
-   "src_hash": "1cd85da31a13",
-   "body_hash": "e23821bd1fca"
-  },
-  "392557": {
-   "msg_id": 16074,
-   "is_media": false,
-   "src_hash": "de5f2822f8aa",
-   "body_hash": "757e25210853"
-  },
   "392558": {
    "msg_id": 16075,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "04a999dd7cbb",
    "body_hash": "07c01af0fd4f"
+  },
+  "392796": {
+   "msg_id": 16291,
+   "is_media": false,
+   "src_hash": "a8b15d80a045",
+   "body_hash": "dfd3f176eddb"
+  },
+  "392797": {
+   "msg_id": 16292,
+   "is_media": false,
+   "src_hash": "18cf3d614224",
+   "body_hash": "8d17b97502ae"
   }
  },
  "daily_clubs": {
