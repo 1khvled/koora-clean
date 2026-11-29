@@ -1,10 +1,6 @@
 {
- "offside": 392742,
+ "offside": 392744,
  "seen": [
-  "8311cbe7ffee",
-  "aa872321fa20",
-  "921298a74f53",
-  "1cd85da31a13",
   "e23821bd1fca",
   "de5f2822f8aa",
   "757e25210853",
@@ -300,14 +296,16 @@
   "3c898db7b8b3",
   "b2077f71361d",
   "s:31bb469a4452",
-  "0c2152de7390"
+  "0c2152de7390",
+  "2fe030f1d8c9",
+  "a71dad0b5390",
+  "03a6527272bd",
+  "1f0488366efe"
  ],
  "seo_msg": 16228,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392504": 16024,
-  "392505": 16025,
   "392506": 16026,
   "392507": 16027,
   "392508": 16028,
@@ -505,7 +503,9 @@
   "392739": 16238,
   "392740": 16239,
   "392741": 16240,
-  "392742": 16241
+  "392742": 16241,
+  "392743": 16242,
+  "392744": 16243
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,51 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 6
+   "ok": 46,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 30
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 49
+   "fail": 50
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 39
+   "fail": 40
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 28
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 7,
+   "ok": 8,
    "fail": 25
   }
  },
  "unknown_ar_names": {
-  "عبر التاريخ": 1795973148,
-  "زين الدين": 1795973148,
-  "هانسي": 1795973148,
-  "تحقيقا": 1795973148,
   "الثانيه": 1795974514,
   "كينغسلي كومان": 1795973735,
   "لاعب النصر": 1795973735,
@@ -753,12 +749,13 @@
   "فرصصه خطيره": 1795977033,
   "جددا تنتهي": 1795977033,
   "تنتهي": 1795977033,
-  "بابعادد": 1795977033
+  "بابعادد": 1795977033,
+  "اعاده": 1795978044,
+  "كونستانتينوس كاريتساس": 1795978031,
+  "كونستانتينوس": 1795978031,
+  "كاريتساس": 1795978031
  },
  "match_glossary": {
-  "Sir Alex Ferguson": 1795882869.420808,
-  "Aston Villa": 1795893974.1735537,
-  "Ipswich Town": 1795893974.1735537,
   "Albert Gudmundsson": 1795883246.8877757,
   "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
@@ -955,11 +952,12 @@
   "Dangerous Arsenal": 1795976822.0751517,
   "Jurriën Timber": 1795977133.768733,
   "The Gunners": 1795976147.6034431,
-  "Dangerous City": 1795976765.7317605
+  "Dangerous City": 1795976765.7317605,
+  "Borussia Dortmund": 1795978134.0451171,
+  "Felix Nmecha": 1795978034.3432214,
+  "Konstantinos Karitasis": 1795978034.3432214
  },
  "parent_en": {
-  "392492": "Deportivo La Coruña 1-2 Barcelona  • Barcelona lead 2-1 at the 30th minute.",
-  "392493": "Cubarsí goes close to a third  • Cubarsí almost scored the third goal.",
   "392494": "Hull City extend their lead against Crystal Palace  • Hull City's third goal scored by Regan Slater in the 80th minute against Crystal Palac",
   "392495": "Cubarsí almost scored",
   "392496": "Dani Olmo stray pass  • Dani Olmo played a wayward pass far away from Rafa.",
@@ -1157,21 +1155,11 @@
   "392738": "No penalty given  • No penalty awarded.",
   "392739": "Referee saves Gyökeres",
   "392740": "Arsenal 2-2 Manchester City  ⚽ Kai Havertz scored, assisted by Mikel Merino. ⚽ Jurriën Timber scored, assisted by Eberechi Eze. ⚽ Erling Haa",
-  "392741": "No punishment  ⚽️ No card issued"
+  "392741": "No punishment  ⚽️ No card issued",
+  "392743": "Dortmund 1-0 Leverkusen  ⚽ Felix Nmecha scored the opening goal for Dortmund in the 8th minute. 🎯 Konstantinos Karitasis assisted.",
+  "392744": "Goal replay for Borussia Dortmund  • Goal replay for Borussia Dortmund."
  },
  "sent_recent": {
-  "392504": {
-   "msg_id": 16024,
-   "is_media": false,
-   "src_hash": "0ad23736a5a8",
-   "body_hash": "c9983ca652d4"
-  },
-  "392505": {
-   "msg_id": 16025,
-   "is_media": true,
-   "src_hash": "9ea2c429ca06",
-   "body_hash": "16d66d685ff1"
-  },
   "392506": {
    "msg_id": 16026,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "392743": {
+   "msg_id": 16242,
+   "is_media": true,
+   "src_hash": "2fe030f1d8c9",
+   "body_hash": "a71dad0b5390"
+  },
+  "392744": {
+   "msg_id": 16243,
+   "is_media": true,
+   "src_hash": "03a6527272bd",
+   "body_hash": "1f0488366efe"
   }
  },
  "daily_clubs": {
