@@ -1,14 +1,6 @@
 {
- "offside": 392400,
+ "offside": 392404,
  "seen": [
-  "2c4d6320afe4",
-  "91c947c5988c",
-  "a0f3702e9a1a",
-  "6bb24e5855a1",
-  "6764159438b4",
-  "e819276ec2f5",
-  "9b762d9a6064",
-  "de0fe8f59af0",
   "65ead0306d66",
   "2f1cbea4b088",
   "b501c4fe42cf",
@@ -300,16 +292,20 @@
   "30b4815c6064",
   "3abfef8ecc05",
   "d70fbe6aac5e",
-  "ad96252b17c0"
+  "ad96252b17c0",
+  "8a225ee4b10a",
+  "92dad8342499",
+  "13bc9821f384",
+  "85ccfd4d53e0",
+  "42875209a2f6",
+  "1f42143009e7",
+  "665f9854cc28",
+  "dc9383f29646"
  ],
  "seo_msg": 15901,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392173": 15701,
-  "392174": 15702,
-  "392175": 15703,
-  "392176": 15704,
   "392177": 15705,
   "392178": 15706,
   "392179": 15707,
@@ -505,7 +501,11 @@
   "392397": 15916,
   "392398": 15917,
   "392399": 15918,
-  "392400": 15919
+  "392400": 15919,
+  "392401": 15920,
+  "392402": 15921,
+  "392403": 15922,
+  "392404": 15923
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 8
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
+   "ok": 19,
    "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 25,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وتصل سهله": 1795902024,
-  "يحالف": 1795902383,
-  "كارلوس والقايم": 1795902379,
-  "كارلوس": 1795902379,
-  "والقايم": 1795902379,
-  "يرفضها": 1795902379,
-  "سبيي بالقايم": 1795902376,
-  "بالقايم": 1795902376,
   "كانت اسيست": 1795954280,
   "اسيست": 1795955475,
   "راسيه كادت": 1795902343,
@@ -595,9 +587,9 @@
   "بتسديدده بالككععب": 1795902965,
   "بتسديدده": 1795902965,
   "بالككععب": 1795902965,
-  "دقايق وقت": 1795902961,
+  "دقايق وقت": 1795960254,
   "اضافي علي": 1795902961,
-  "دقايق": 1795902961,
+  "دقايق": 1795960254,
   "اضافي": 1795902961,
   "ركله الجززاء": 1795902930,
   "وانذار ثاني": 1795902930,
@@ -680,7 +672,7 @@
   "فريمبونغ": 1795959396,
   "اسيست دوسبري": 1795955475,
   "هول فانتازيا": 1795955475,
-  "دوسبري": 1795955475,
+  "دوسبري": 1795960245,
   "فانتازيا": 1795955475,
   "التوفيز يعوودوون": 1795955471,
   "الي المباراه": 1795955471,
@@ -721,21 +713,21 @@
   "هال سيتي": 1795956941,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
-  "تبديل": 1795958433,
+  "تبديل": 1795960250,
   "نغوموها": 1795958433,
-  "نيوني": 1795958433,
+  "نيوني": 1795960239,
   "دخول المدرسه": 1795959073,
   "الاسبانيه جعلت": 1795959073,
   "القمم اكثر": 1795959073,
   "البلوشي": 1795959073,
   "المدرسه": 1795959073,
   "جاك غريليتش": 1795959038,
-  "انذار": 1795959657,
-  "غريليتش": 1795959038,
+  "انذار": 1795960239,
+  "غريليتش": 1795960245,
   "وبيكفووردد يتصصددي": 1795959033,
   "وبيكفووردد": 1795959033,
   "يتصصددي": 1795959033,
-  "تبديلان": 1795959396,
+  "تبديلان": 1795960245,
   "باركولا": 1795959396,
   "مونيوز": 1795959396,
   "ديبلينغ": 1795959392,
@@ -753,10 +745,17 @@
   "الهددف": 1795959332,
   "الثااني": 1795959332,
   "ميكولينكو": 1795959657,
-  "فاان دايك": 1795959627
+  "فاان دايك": 1795959627,
+  "بدل ضايع": 1795960254,
+  "لنهايه ديربي": 1795960254,
+  "لنهايه": 1795960254,
+  "ديربي": 1795960254,
+  "كوماس": 1795960250,
+  "دوسبري هول": 1795960245,
+  "الكاراز": 1795960245,
+  "جونسون": 1795960245
  },
  "match_glossary": {
-  "Racing Santander": 1795815955.9951434,
   "Pedro Neto": 1795816272.9077563,
   "Emmanuel Imega": 1795816593.5803924,
   "Erling Haaland": 1795816839.2497551,
@@ -947,7 +946,7 @@
   "Jeremie Frimpong's": 1795955135.2174633,
   "Jeremie Frimpong": 1795956639.513715,
   "The Toffees": 1795955471.9134877,
-  "Kiernan Dewsbury-Hall": 1795955476.0032883,
+  "Kiernan Dewsbury-Hall": 1795960245.907339,
   "Jordan Pickford": 1795959035.2054176,
   "James Garner": 1795956213.9555304,
   "Mac Allister": 1795956345.3015995,
@@ -955,13 +954,10 @@
   "Rio Ngumoha": 1795958434.8309422,
   "Khalil Al-Balooshi": 1795959074.5298464,
   "Easy Wirtz": 1795959070.723649,
-  "Jack Grealish": 1795959038.9081798
+  "Jack Grealish": 1795960245.907339,
+  "Late Everton": 1795960245.907339
  },
  "parent_en": {
-  "392161": "Lazio seal vital win to extend lead  • 4 minutes of added time remain as Lazio close in on victory. • Lazio sit top of Serie A with a 5-poin",
-  "392162": "Torino 1-2 Lazio full-time  • Che Adams scored, assisted by Gvidas Gineitis. • Oliver Provstgaard scored, assisted by Mattia Zaccagni. • Gus",
-  "392163": "Disallowed goal for Atlético Madrid",
-  "392164": "Al Ahli edge ahead against Al Taawoun  • Ivan Toney scored Al Ahli's second goal from the penalty spot to make it 2-1",
   "392165": "Penalty incident for Al Ahly",
   "392166": "Al Ahli take the lead against Al Taawoun  • 72nd minute: Ivan Toney scores Al Ahli's second goal from a penalty, making it 2-1.",
   "392167": "Dangerous cross goes begging  • Manzambi delivers a dangerous cross that somehow flashes right past Jackson. • The Senegal forward was left ",
@@ -1157,33 +1153,13 @@
   "392397": "Liverpool make two changes at 74'  • Parkoula and Frimpong off, Munoz and Araújo on.",
   "392398": "van Dijk nearly adds a second  • van Dijk went close to scoring a second.",
   "392399": "Shot by van Dijk",
-  "392400": "Yellow card for Mykolenko"
+  "392400": "Yellow card for Mykolenko",
+  "392401": "Yellow card for Nyoni",
+  "392402": "Late Everton double substitution  • Everton made a double substitution in the 89th minute, bringing on Alcaraz and Johnson for Kiernan Dewsb",
+  "392403": "Late substitution for Liverpool  • 89th minute: Koumas replaced Wirtz for Liverpool.",
+  "392404": "+3 added minutes in the Merseyside derby  • Three minutes of stoppage time added at the end of the Merseyside derby."
  },
  "sent_recent": {
-  "392173": {
-   "msg_id": 15701,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392174": {
-   "msg_id": 15702,
-   "is_media": false,
-   "src_hash": "c45252269c75",
-   "body_hash": "9322ea5baaa4"
-  },
-  "392175": {
-   "msg_id": 15703,
-   "is_media": true,
-   "src_hash": "09075bba9201",
-   "body_hash": "1b8359726f29"
-  },
-  "392176": {
-   "msg_id": 15704,
-   "is_media": true,
-   "src_hash": "443cc582601f",
-   "body_hash": "44e1bd0e486d"
-  },
   "392177": {
    "msg_id": 15705,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "d70fbe6aac5e",
    "body_hash": "ad96252b17c0"
+  },
+  "392401": {
+   "msg_id": 15920,
+   "is_media": false,
+   "src_hash": "8a225ee4b10a",
+   "body_hash": "92dad8342499"
+  },
+  "392402": {
+   "msg_id": 15921,
+   "is_media": false,
+   "src_hash": "13bc9821f384",
+   "body_hash": "85ccfd4d53e0"
+  },
+  "392403": {
+   "msg_id": 15922,
+   "is_media": false,
+   "src_hash": "42875209a2f6",
+   "body_hash": "1f42143009e7"
+  },
+  "392404": {
+   "msg_id": 15923,
+   "is_media": false,
+   "src_hash": "665f9854cc28",
+   "body_hash": "dc9383f29646"
   }
  },
  "daily_clubs": {
