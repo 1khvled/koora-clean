@@ -1,16 +1,6 @@
 {
- "offside": 392464,
+ "offside": 392470,
  "seen": [
-  "37b91142f791",
-  "bf4ef70aa559",
-  "089530651195",
-  "336ba8b7a62a",
-  "11530f75893f",
-  "673ddbd2668e",
-  "1557b5b996f1",
-  "a90e37e08865",
-  "2c67334332e2",
-  "505bc4a60c5f",
   "929608856c54",
   "6b93ff14f9d6",
   "01e44ba0c372",
@@ -300,17 +290,22 @@
   "1f27f2ac712c",
   "d6613c723fd1",
   "dfd36a21e95f",
-  "6364b3dd9859"
+  "6364b3dd9859",
+  "62150257b5cd",
+  "a11cc6effe9e",
+  "857415315102",
+  "c7e0b095ccee",
+  "2bf4141ebcc7",
+  "6ac1b9e83f49",
+  "f1358d9dcdca",
+  "f2422fe55c55",
+  "c43c391132ae",
+  "fda923ccf695"
  ],
  "seo_msg": 15973,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392238": 15763,
-  "392239": 15764,
-  "392242": 15765,
-  "392243": 15766,
-  "392244": 15767,
   "392245": 15768,
   "392246": 15769,
   "392247": 15770,
@@ -505,7 +500,12 @@
   "392461": 15980,
   "392462": 15981,
   "392463": 15982,
-  "392464": 15983
+  "392464": 15983,
+  "392465": 15984,
+  "392466": 15985,
+  "392468": 15986,
+  "392469": 15987,
+  "392470": 15988
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 8
+   "ok": 51,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 41
+   "fail": 42
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 5,
+   "ok": 6,
    "fail": 26
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينقذذ": 1795953953,
-  "بدايه ديربي": 1795953944,
-  "الجوله الثانيه": 1795964233,
-  "خليل البلوشي": 1795959073,
-  "ضضغط قووي": 1795954283,
-  "اول الدقايق": 1795954283,
-  "الدقايق": 1795954283,
-  "تسديده": 1795959632,
-  "الدفاع": 1795954280,
-  "الششباك": 1795954247,
-  "اسييسست": 1795954244,
-  "المججرري يتقدم": 1795954240,
-  "المججرري": 1795954240,
-  "يتقدم": 1795954240,
-  "للريدزز": 1795954240,
   "كاملا": 1795956066,
   "هدوء كبير": 1795954832,
   "الديربي الان": 1795954832,
@@ -753,12 +738,24 @@
   "سريعا": 1795966249,
   "اوباميانغ": 1795966246,
   "التعادل ديبورتييفو": 1795966240,
-  "ديبورتييفو": 1795966240
+  "ديبورتييفو": 1795966240,
+  "لامميين ييسدد": 1795966608,
+  "لامميين": 1795966608,
+  "ييسدد": 1795966608,
+  "بالددفاعع": 1795966608,
+  "اليكس سكوت": 1795966575,
+  "اليكس": 1795966575,
+  "تصدي غارسيا": 1795966535,
+  "غارسيا": 1795966535,
+  "الرايع": 1795966535,
+  "تصدي ررايع": 1795966529,
+  "رراسييهه اسونج": 1795966529,
+  "ررايع": 1795966529,
+  "غارسييا": 1795966529,
+  "رراسييهه": 1795966529,
+  "اسونج": 1795966529
  },
  "match_glossary": {
-  "Khalid Al-Mudaifer": 1795868439.3363397,
-  "Fares Awad": 1795868439.3363397,
-  "Al-Nassr": 1795875345.5660841,
   "Al-Hazm": 1795871158.8101308,
   "Samuel Costa": 1795871158.8101308,
   "Samy Costa": 1795870034.740319,
@@ -952,17 +949,15 @@
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
   "Kroby Junior": 1795965664.406286,
-  "Lamine Yamal": 1795966023.9368234,
+  "Lamine Yamal": 1795966608.5697868,
   "Pedri González": 1795966023.9368234,
-  "Justin Kluivert": 1795966314.139107,
-  "Pierre-Emerick Aubameyang": 1795966270.5451365
+  "Justin Kluivert": 1795966600.1938107,
+  "Pierre-Emerick Aubameyang": 1795966270.5451365,
+  "Second Tottenham": 1795966604.82481,
+  "Justin Kluivert's": 1795966600.1938107,
+  "Alex Scott": 1795966600.1938107
  },
  "parent_en": {
-  "392227": "Mbappé misses a chance to equalize",
-  "392228": "Mbappé close to scoring  • Mbappé nearly found the back of the net.",
-  "392229": "Mourinho booked  • Mourinho received a yellow card.",
-  "392230": "Mourinho furious with referee",
-  "392231": "🚨🚨🚨🚨 +1.",
   "392235": "Real Madrid trail Deportivo Alavés at half-time  • Real Madrid 0-1 Deportivo Alavés at the break ⚽ Toni Martínez scored for Deportivo Alavés",
   "392236": "Mourinho cautioned  • Mourinho received a yellow card.",
   "392237": "Bernardo Silva prepares to come on  • Bernardo Silva is getting ready to enter the match.",
@@ -1157,39 +1152,14 @@
   "392461": "Deportivo de La Coruña equalize against Barcelona  • ⚽️ Pierre-Emerick Aubameyang scored the 9th-minute equalizer for Deportivo de La Coruña",
   "392462": "Those who used to strike them yesterday are not spared from his blows today",
   "392463": "Goal replays",
-  "392464": "Bournemouth take the lead against Fulham  ⚽ Justin Kluivert scored, assisted by Scott to make it 2-1."
+  "392464": "Bournemouth take the lead against Fulham  ⚽ Justin Kluivert scored, assisted by Scott to make it 2-1.",
+  "392465": "Brilliant save by Garcia  • Garcia made a brilliant save to deny a header from Essong.",
+  "392466": "Brilliant save by García  • García pulled off a stunning save.",
+  "392468": "Justin Kluivert's second goal gives Bournemouth 2-1 win over Fulham  ⚽ Justin Kluivert scored the second goal in the 62nd minute, assisted b",
+  "392469": "Tottenham double their lead against Sunderland  • Second Tottenham goal against Sunderland [2-0] scored by Maddison.",
+  "392470": "Lamine Yamal shot blocked"
  },
  "sent_recent": {
-  "392238": {
-   "msg_id": 15763,
-   "is_media": false,
-   "src_hash": "68ad238c9379",
-   "body_hash": "24d022acc12c"
-  },
-  "392239": {
-   "msg_id": 15764,
-   "is_media": false,
-   "src_hash": "97de352e37fa",
-   "body_hash": "62ce76d6ea2c"
-  },
-  "392242": {
-   "msg_id": 15765,
-   "is_media": false,
-   "src_hash": "9cda61316745",
-   "body_hash": "c8db3e7a080e"
-  },
-  "392243": {
-   "msg_id": 15766,
-   "is_media": false,
-   "src_hash": "76f0caf2d52d",
-   "body_hash": "856807b4c177"
-  },
-  "392244": {
-   "msg_id": 15767,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "392245": {
    "msg_id": 15768,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "dfd36a21e95f",
    "body_hash": "6364b3dd9859"
+  },
+  "392465": {
+   "msg_id": 15984,
+   "is_media": false,
+   "src_hash": "62150257b5cd",
+   "body_hash": "a11cc6effe9e"
+  },
+  "392466": {
+   "msg_id": 15985,
+   "is_media": true,
+   "src_hash": "857415315102",
+   "body_hash": "c7e0b095ccee"
+  },
+  "392468": {
+   "msg_id": 15986,
+   "is_media": true,
+   "src_hash": "2bf4141ebcc7",
+   "body_hash": "6ac1b9e83f49"
+  },
+  "392469": {
+   "msg_id": 15987,
+   "is_media": false,
+   "src_hash": "f1358d9dcdca",
+   "body_hash": "f2422fe55c55"
+  },
+  "392470": {
+   "msg_id": 15988,
+   "is_media": false,
+   "src_hash": "c43c391132ae",
+   "body_hash": "fda923ccf695"
   }
  },
  "daily_clubs": {
