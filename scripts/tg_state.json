@@ -1,14 +1,6 @@
 {
- "offside": 392773,
+ "offside": 392776,
  "seen": [
-  "e883e86f4698",
-  "741b6226c2d3",
-  "0b3f9326840c",
-  "0d44d771f075",
-  "c154cf84b1f3",
-  "e3675a104463",
-  "02a96e14d351",
-  "49e03f2c3391",
   "53717fb9992a",
   "s:f59004dc0973",
   "s:d0375a2211a7",
@@ -300,18 +292,20 @@
   "d49d67040d0b",
   "56469c3908d9",
   "03d7ddcb0086",
-  "915f91f347c5"
+  "915f91f347c5",
+  "f16f3853f484",
+  "66662e7ddeb2",
+  "195375eb5b6a",
+  "6b85334e883a",
+  "4bc076722735",
+  "4517e63e90fe",
+  "09085988eba3",
+  "b490c0514e8b"
  ],
- "seo_msg": 16250,
+ "seo_msg": 16272,
  "last_promo": 1795951239.975821,
- "post_retry": {
-  "392772": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "392530": 16050,
-  "392531": 16051,
-  "392532": 16052,
-  "392533": 16053,
   "392535": 16054,
   "392536": 16055,
   "392537": 16056,
@@ -507,7 +501,11 @@
   "392767": 16264,
   "392768": 16265,
   "392769": 16266,
-  "392771": 16267
+  "392771": 16267,
+  "392772": 16268,
+  "392774": 16269,
+  "392775": 16270,
+  "392776": 16271
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -515,53 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 6
+   "ok": 52,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 40
+   "fail": 41
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 28
+   "fail": 29
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 8,
-   "fail": 25
+   "fail": 26
   }
  },
  "unknown_ar_names": {
-  "الجوله": 1795982790,
-  "غيوكريس يضيع": 1795975648,
-  "غيوكريس": 1795980094,
-  "كانت اسيست": 1795975421,
-  "مادويكي وانهاء": 1795975421,
-  "وانهاء": 1795975421,
   "كارثي": 1795975421,
   "فرصصه سهله": 1795975417,
   "ايها السويدي": 1795975417,
@@ -751,14 +743,19 @@
   "اليكس غارسيا": 1795982747,
   "التعادل": 1795982747,
   "غارسيا": 1795982747,
-  "كوريا": 1795983049,
-  "فيليكس كوريا": 1795983049,
-  "فيليكس": 1795983049,
+  "كوريا": 1795983342,
+  "فيليكس كوريا": 1795983342,
+  "فيليكس": 1795983342,
   "فيلييكس كوريا": 1795983043,
-  "فيلييكس": 1795983043
+  "فيلييكس": 1795983043,
+  "فيرنانديز": 1795983415,
+  "ايزيكييل فيرنانديز": 1795983415,
+  "ايزيكييل": 1795983415,
+  "ازيكويل فيرنانديز": 1795983410,
+  "ازيكويل": 1795983410,
+  "ريمونتادا": 1795983387
  },
  "match_glossary": {
-  "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
   "Portman Road": 1795887358.7563317,
   "Ahmad Al-Balushi": 1795887358.7563317,
@@ -836,7 +833,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795983045.5580654,
+  "Real Sociedad": 1795983383.3397334,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -941,13 +938,13 @@
   "Jurriën Timber": 1795977133.768733,
   "The Gunners": 1795976147.6034431,
   "Dangerous City": 1795976765.7317605,
-  "Borussia Dortmund": 1795982785.478613,
+  "Borussia Dortmund": 1795983452.2986126,
   "Felix Nmecha": 1795980103.4257534,
   "Konstantinos Karitasis": 1795978034.3432214,
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
   "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1795982785.478613,
+  "Bayer Leverkusen": 1795983452.2986126,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
@@ -957,13 +954,10 @@
   "Patrik Schick": 1795982785.478613,
   "Mohamed Barakat": 1795982791.3632998,
   "Aleix Garcia": 1795982785.478613,
-  "Félix Correia": 1795983045.5580654
+  "Félix Correia": 1795983383.3397334,
+  "Ezequiel Fernández": 1795983452.2986126
  },
  "parent_en": {
-  "392520": "VAR review for Barcelona penalty check  • VAR is reviewing a potential penalty for Barcelona.",
-  "392521": "Everything's clear.",
-  "392522": "Garcia's shot flew well over the bar",
-  "392523": "Garcia's long-range effort  • Garcia fired a shot from distance.",
   "392525": "Deportivo La Coruna 1-2 Barcelona at half-time  ⚽ Pierre-Emerick Aubameyang scored twice. ⚽ Lamine Yamal scored, assisted by Pedri González.",
   "392526": "Bournemouth reach 11 consecutive wins",
   "392527": "Sixth consecutive Premier League defeat for Crystal Palace  • Crystal Palace sit bottom of the table with just 7 points from their first 36 ",
@@ -1159,33 +1153,13 @@
   "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet.",
   "392768": "Bayer Leverkusen equalize against Borussia Dortmund  • ⚽️ Patrik Schick scored in the 69th minute, assisted by Aleix Garcia, making it 1-1 a",
   "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen",
-  "392771": "Sevilla trail Real Sociedad  • Félix Correia scored the first goal for Sevilla against Real Sociedad"
+  "392771": "Sevilla trail Real Sociedad  • Félix Correia scored the first goal for Sevilla against Real Sociedad",
+  "392772": "Sevilla take early lead against Real Sociedad  • Félix Correia scored the opening goal for Sevilla against Real Sociedad in the 2nd minute, ",
+  "392774": "Bayer Leverkusen complete 2-1 comeback against Borussia Dortmund",
+  "392775": "Ezequiel Fernández",
+  "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia"
  },
  "sent_recent": {
-  "392530": {
-   "msg_id": 16050,
-   "is_media": false,
-   "src_hash": "6f96afc9b8c4",
-   "body_hash": "d9aa08d60c42"
-  },
-  "392531": {
-   "msg_id": 16051,
-   "is_media": false,
-   "src_hash": "s:15c69c8c030d",
-   "body_hash": "86ff9bed1ca8"
-  },
-  "392532": {
-   "msg_id": 16052,
-   "is_media": false,
-   "src_hash": "d136a41ca250",
-   "body_hash": "564ac671baf1"
-  },
-  "392533": {
-   "msg_id": 16053,
-   "is_media": true,
-   "src_hash": "fa467c3ad940",
-   "body_hash": "5d4c1743d8aa"
-  },
   "392535": {
    "msg_id": 16054,
    "is_media": true,
@@ -2361,6 +2335,30 @@
    "is_media": false,
    "src_hash": "03d7ddcb0086",
    "body_hash": "915f91f347c5"
+  },
+  "392772": {
+   "msg_id": 16268,
+   "is_media": true,
+   "src_hash": "f16f3853f484",
+   "body_hash": "66662e7ddeb2"
+  },
+  "392774": {
+   "msg_id": 16269,
+   "is_media": false,
+   "src_hash": "195375eb5b6a",
+   "body_hash": "6b85334e883a"
+  },
+  "392775": {
+   "msg_id": 16270,
+   "is_media": false,
+   "src_hash": "4bc076722735",
+   "body_hash": "4517e63e90fe"
+  },
+  "392776": {
+   "msg_id": 16271,
+   "is_media": true,
+   "src_hash": "09085988eba3",
+   "body_hash": "b490c0514e8b"
   }
  },
  "daily_clubs": {
