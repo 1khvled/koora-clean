@@ -1,26 +1,6 @@
 {
- "offside": 392442,
+ "offside": 392454,
  "seen": [
-  "b3e9e06884ec",
-  "5ef55d4387da",
-  "e0ea03e8d405",
-  "8ba1a1eaad1f",
-  "e60e331a73f0",
-  "ca6b5238d469",
-  "7cdd871937bc",
-  "ea4c00b0f755",
-  "77b5fa5667b5",
-  "s:82bd1b18b5f8",
-  "s:0333f657fd03",
-  "a90ab40d4486",
-  "8711245926f8",
-  "4cb8a5f6b406",
-  "869826063150",
-  "7faf9bfc07c3",
-  "eff90ec7af01",
-  "ce69040110da",
-  "91e50be3ef40",
-  "bf6898e62d82",
   "8baf88004916",
   "2fe8927881eb",
   "88e7e4ca4310",
@@ -300,22 +280,32 @@
   "54d9b111e7f5",
   "d3af57b2843a",
   "ee4c6ddf4554",
-  "710ec53ce995"
+  "710ec53ce995",
+  "1f0278cdf3a4",
+  "0f04bd0347d8",
+  "cbe21d240a7f",
+  "afae853ea3b0",
+  "c45065782a2f",
+  "18f295dc6143",
+  "17bea0ded27b",
+  "e328e8db5f01",
+  "ec3deafe6a38",
+  "e46bd87d8229",
+  "f89d50e9abc9",
+  "aae227b5e7e1",
+  "s:ea6f9aa39701",
+  "s:c7bc9bc7d04d",
+  "s:5df454901f00",
+  "s:85e0dd0da960",
+  "747317d1c3ce",
+  "43d336e1bf18",
+  "f18b02a93e12",
+  "748021af6010"
  ],
- "seo_msg": 15950,
+ "seo_msg": 15973,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392214": 15742,
-  "392215": 15743,
-  "392216": 15744,
-  "392217": 15745,
-  "392218": 15746,
-  "392220": 15747,
-  "392221": 15748,
-  "392222": 15749,
-  "392224": 15750,
-  "392226": 15751,
   "392227": 15754,
   "392228": 15755,
   "392229": 15756,
@@ -505,7 +495,17 @@
   "392439": 15959,
   "392440": 15960,
   "392441": 15961,
-  "392442": 15962
+  "392442": 15962,
+  "392443": 15963,
+  "392445": 15964,
+  "392446": 15965,
+  "392448": 15966,
+  "392449": 15967,
+  "392450": 15968,
+  "392451": 15969,
+  "392452": 15970,
+  "392453": 15971,
+  "392454": 15972
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,59 +513,47 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 7
+   "ok": 49,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 30
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 39
+   "fail": 40
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
-   "fail": 28
+   "ok": 24,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 4,
-   "fail": 23
+   "ok": 5,
+   "fail": 25
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 23
+   "fail": 25
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 4,
-   "fail": 16
+   "fail": 18
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 3,
-   "fail": 16
+   "fail": 18
   }
  },
  "unknown_ar_names": {
-  "اخر عشر": 1795904739,
-  "كوبا ليبرتادورس": 1795904739,
-  "استطاعت الفرق": 1795904739,
-  "البرازيليه تحقيق": 1795904739,
-  "ليبرتادورس": 1795904739,
-  "استطاعت": 1795904739,
-  "انا اتحمل": 1795905659,
-  "المسووليه كامله": 1795905659,
-  "حدث الليله": 1795905659,
-  "اتخذ تلك": 1795905659,
-  "اتحمل": 1795905659,
-  "المسووليه": 1795905659,
   "يعجبني اداء": 1795905949,
   "لكن اريد": 1795905949,
   "اوضح امرا": 1795905949,
@@ -578,8 +566,8 @@
   "يكن يجد": 1795905942,
   "فقد رايت": 1795905942,
   "امامي خيارين": 1795905942,
-  "تشكيله الفريقين": 1795956963,
-  "الفريقين": 1795956963,
+  "تشكيله الفريقين": 1795965636,
+  "الفريقين": 1795965636,
   "كااددت": 1795959033,
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
@@ -622,7 +610,7 @@
   "تسديده جيمس": 1795956191,
   "غارنر": 1795956191,
   "اعاده فرصه": 1795956164,
-  "اعاده": 1795962664,
+  "اعاده": 1795965720,
   "تسديده قوويه": 1795956037,
   "غارنرر ولكن": 1795956037,
   "قوويه": 1795956037,
@@ -646,7 +634,7 @@
   "القايمم": 1795956342,
   "جيريمي فيرمبونغ": 1795956635,
   "الممتاز": 1795964233,
-  "الجوله": 1795964233,
+  "الجوله": 1795965667,
   "الثانيه": 1795964226,
   "هوتسبر": 1795956957,
   "هال سيتي": 1795965375,
@@ -695,20 +683,20 @@
   "جونسون": 1795960245,
   "نهايه المباراه": 1795960569,
   "نهايه": 1795964233,
-  "المباراه": 1795961468,
-  "ديبورتيفو لاكورونيا": 1795961164,
-  "تشكيله": 1795961164,
+  "المباراه": 1795965667,
+  "ديبورتيفو لاكورونيا": 1795965667,
+  "تشكيله": 1795965636,
   "ديبورتيفو": 1795961164,
   "لاكورونيا": 1795961164,
   "بدايه المباريات": 1795961475,
   "عامر الخوذيري": 1795961475,
   "بكر علوان": 1795961475,
   "سيلهرست بارك": 1795961475,
-  "بدايه المباراه": 1795961468,
+  "بدايه المباراه": 1795965667,
   "الجوله الثالثه": 1795961468,
   "منقوله عبر": 1795961468,
   "عيسي الحربين": 1795961468,
-  "بدايه": 1795965030,
+  "بدايه": 1795965667,
   "علامه الجزاء": 1795961777,
   "بارنز": 1795961777,
   "علامه": 1795961777,
@@ -749,16 +737,25 @@
   "لمباريات": 1795965030,
   "البريميرليغ": 1795965030,
   "بالتتابع": 1795965030,
-  "جول\r\n\r\nالثانيي": 1795965368,
+  "جول\r\n\r\nالثانيي": 1795965663,
   "سوربا توماس": 1795965375,
-  "الثانيي": 1795965368,
+  "الثانيي": 1795965663,
   "سوربا": 1795965375,
-  "توماس": 1795965375
+  "توماس": 1795965375,
+  "اوول فرصصه": 1795965804,
+  "البارسسا يسججل": 1795965804,
+  "فرصصه": 1795965804,
+  "البارسسا": 1795965804,
+  "يسججل": 1795965804,
+  "لامين": 1795965796,
+  "الملغي": 1795965720,
+  "الجوله الرابعه": 1795965667,
+  "كروبي جونيور": 1795965663,
+  "كروبي": 1795965663,
+  "جونيور": 1795965663,
+  "الرسميه": 1795965636
  },
  "match_glossary": {
-  "Brazilian Estêvão": 1795857650.692421,
-  "Nicolò Schira": 1795857650.692421,
-  "Hamza Abdelkarim": 1795860642.8283212,
   "Alejandro Balde": 1795860648.184114,
   "Jorge Mendes": 1795860648.184114,
   "Saudi Pro League": 1795890342.1275563,
@@ -954,20 +951,13 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795963893.354422,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795964751.387659,
-  "Sorba Thomas": 1795965413.5570245
+  "Manchester City": 1795965643.7546477,
+  "Sorba Thomas": 1795965413.5570245,
+  "Issam Chaouali": 1795965668.4154613,
+  "Riazor Stadium": 1795965668.4154613,
+  "Kroby Junior": 1795965664.406286
  },
  "parent_en": {
-  "392202": "Away opener at the Santiago Bernabéu  • The away side scored the opening goal at the Santiago Bernabéu.",
-  "392203": "Refuses to celebrate",
-  "392206": "Howson catastrophic error",
-  "392207": "Toni Martínez goal check",
-  "392208": "Deportivo Alavés lead Real Madrid  • Toni Martínez scored the opening goal in the 22nd minute to put Deportivo Alavés 1-0 up against Real Ma",
-  "392209": "Mariano Díaz apologizes for a goal he never scored  • Mariano Díaz apologized for a goal that was never scored.",
-  "392210": "Deportivo Alavés goal  • Full goal for Deportivo Alavés",
-  "392212": "Inter Milan second goal against Genoa  • Marcus Thuram scored the second goal for Inter Milan.",
-  "392213": "Alavés shock Real Madrid at the Santiago Bernabéu  • Deportivo Alavés took the lead against Real Madrid in the 27th minute to make it 0-1.",
-  "392214": "Mbappé shot blocked by the defense",
   "392215": "Third goal for Inter Milan against Genoa  • Federico Dimarco scored the third goal for Inter Milan against Genoa.",
   "392216": "Half-time: Paris Saint-Germain 1-0 Lorient  ⚽ Senny Mayulu scored, assisted by Drew Fernández.",
   "392217": "Real Madrid trail Deportivo Alavés  • Real Madrid trail Deportivo Alavés 0-1 in the 30th minute.",
@@ -1157,69 +1147,19 @@
   "392439": "Second half gets underway in the Premier League  • The second half has kicked off across the Premier League matches.",
   "392440": "Hull City double lead against Crystal Palace  • Second goal Hull City against Crystal Palace scored by Sorba Thomas.",
   "392441": "Hull City double lead against Crystal Palace  ⚽ Sorba Thomas scored the second goal for Hull City in the 49th minute, making it 2-0.",
-  "392442": "Full build-up to the second Hull City goal"
+  "392442": "Full build-up to the second Hull City goal",
+  "392443": "Arsenal and Manchester City lineups confirmed  • Official starting XIs announced for Arsenal against Manchester City",
+  "392445": "Bournemouth's second goal vs Fulham  ⚽ Kroby Junior scored the second goal for Bournemouth against Fulham.",
+  "392446": "Kick-off: Deportivo La Coruna vs Barcelona  • La Liga, Matchday 14 • Broadcast on beIN SPORTS 2, commentary by Issam Chaouali • Venue: Riazo",
+  "392448": "Bournemouth goal disallowed  • Bournemouth's goal was ruled out.",
+  "392449": "Bournemouth goal disallowed • ❌ A Bournemouth goal was ruled out.",
+  "392450": "Disallowed goal replay",
+  "392451": "joule",
+  "392452": "Lamine",
+  "392453": "Barcelona's first goal",
+  "392454": "Barcelona score from their first chance  ⚽ Barcelona scored from their first opportunity."
  },
  "sent_recent": {
-  "392214": {
-   "msg_id": 15742,
-   "is_media": false,
-   "src_hash": "c2e16f587a44",
-   "body_hash": "a487b48ac945"
-  },
-  "392215": {
-   "msg_id": 15743,
-   "is_media": false,
-   "src_hash": "37c8fb32561d",
-   "body_hash": "3754bc4af7ec"
-  },
-  "392216": {
-   "msg_id": 15744,
-   "is_media": true,
-   "src_hash": "03b087707354",
-   "body_hash": "b4458422f8c2"
-  },
-  "392217": {
-   "msg_id": 15745,
-   "is_media": false,
-   "src_hash": "49b2f7ca4324",
-   "body_hash": "e4ad3bda80d2"
-  },
-  "392218": {
-   "msg_id": 15746,
-   "is_media": false,
-   "src_hash": "94155a5921d1",
-   "body_hash": "142b5415050c"
-  },
-  "392220": {
-   "msg_id": 15747,
-   "is_media": false,
-   "src_hash": "2c4d6320afe4",
-   "body_hash": "91c947c5988c"
-  },
-  "392221": {
-   "msg_id": 15748,
-   "is_media": false,
-   "src_hash": "a0f3702e9a1a",
-   "body_hash": "6bb24e5855a1"
-  },
-  "392222": {
-   "msg_id": 15749,
-   "is_media": false,
-   "src_hash": "6764159438b4",
-   "body_hash": "e819276ec2f5"
-  },
-  "392224": {
-   "msg_id": 15750,
-   "is_media": false,
-   "src_hash": "9b762d9a6064",
-   "body_hash": "de0fe8f59af0"
-  },
-  "392226": {
-   "msg_id": 15751,
-   "is_media": false,
-   "src_hash": "65ead0306d66",
-   "body_hash": "2f1cbea4b088"
-  },
   "392227": {
    "msg_id": 15754,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "ee4c6ddf4554",
    "body_hash": "710ec53ce995"
+  },
+  "392443": {
+   "msg_id": 15963,
+   "is_media": true,
+   "src_hash": "1f0278cdf3a4",
+   "body_hash": "0f04bd0347d8"
+  },
+  "392445": {
+   "msg_id": 15964,
+   "is_media": false,
+   "src_hash": "cbe21d240a7f",
+   "body_hash": "afae853ea3b0"
+  },
+  "392446": {
+   "msg_id": 15965,
+   "is_media": false,
+   "src_hash": "c45065782a2f",
+   "body_hash": "18f295dc6143"
+  },
+  "392448": {
+   "msg_id": 15966,
+   "is_media": false,
+   "src_hash": "17bea0ded27b",
+   "body_hash": "e328e8db5f01"
+  },
+  "392449": {
+   "msg_id": 15967,
+   "is_media": true,
+   "src_hash": "ec3deafe6a38",
+   "body_hash": "e46bd87d8229"
+  },
+  "392450": {
+   "msg_id": 15968,
+   "is_media": true,
+   "src_hash": "f89d50e9abc9",
+   "body_hash": "aae227b5e7e1"
+  },
+  "392451": {
+   "msg_id": 15969,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "s:c7bc9bc7d04d"
+  },
+  "392452": {
+   "msg_id": 15970,
+   "is_media": false,
+   "src_hash": "s:5df454901f00",
+   "body_hash": "s:85e0dd0da960"
+  },
+  "392453": {
+   "msg_id": 15971,
+   "is_media": false,
+   "src_hash": "747317d1c3ce",
+   "body_hash": "43d336e1bf18"
+  },
+  "392454": {
+   "msg_id": 15972,
+   "is_media": false,
+   "src_hash": "f18b02a93e12",
+   "body_hash": "748021af6010"
   }
  },
  "daily_clubs": {
