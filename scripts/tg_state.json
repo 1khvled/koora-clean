@@ -1,10 +1,6 @@
 {
- "offside": 392404,
+ "offside": 392406,
  "seen": [
-  "65ead0306d66",
-  "2f1cbea4b088",
-  "b501c4fe42cf",
-  "ddc48120ba25",
   "2271bc58e00a",
   "1addfc1b98b9",
   "02a96e14d351",
@@ -300,14 +296,16 @@
   "42875209a2f6",
   "1f42143009e7",
   "665f9854cc28",
-  "dc9383f29646"
+  "dc9383f29646",
+  "45fdc3ba84a3",
+  "3b28c9e6d739",
+  "73caef8b9ed8",
+  "a9bc8d2d4c00"
  ],
- "seo_msg": 15901,
+ "seo_msg": 15926,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392177": 15705,
-  "392178": 15706,
   "392179": 15707,
   "392180": 15708,
   "392181": 15709,
@@ -505,7 +503,9 @@
   "392401": 15920,
   "392402": 15921,
   "392403": 15922,
-  "392404": 15923
+  "392404": 15923,
+  "392405": 15924,
+  "392406": 15925
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 9
+   "ok": 48,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 25,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 36
+   "fail": 37
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 13,
+   "ok": 14,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كانت اسيست": 1795954280,
-  "اسيست": 1795955475,
-  "راسيه كادت": 1795902343,
   "لكن باحضان": 1795902343,
   "باحضان": 1795902343,
   "سيفييررا": 1795902343,
@@ -645,7 +642,7 @@
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
   "بدايه ديربي": 1795953944,
-  "الجوله الثانيه": 1795956635,
+  "الجوله الثانيه": 1795960569,
   "خليل البلوشي": 1795959073,
   "ضضغط قووي": 1795954283,
   "اول الدقايق": 1795954283,
@@ -666,7 +663,7 @@
   "بعييدده جدا": 1795955133,
   "فرييمبوونغ": 1795955133,
   "بعييدده": 1795955133,
-  "جيريمي فريمبونغ": 1795955479,
+  "جيريمي فريمبونغ": 1795960569,
   "التعادل": 1795955479,
   "جيريمي": 1795955479,
   "فريمبونغ": 1795959396,
@@ -706,14 +703,14 @@
   "بججواار": 1795956342,
   "القايمم": 1795956342,
   "جيريمي فيرمبونغ": 1795956635,
-  "الممتاز": 1795956635,
+  "الممتاز": 1795960569,
   "الجوله": 1795956635,
   "الثانيه": 1795956635,
   "هوتسبر": 1795956957,
   "هال سيتي": 1795956941,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
-  "تبديل": 1795960250,
+  "تبديل": 1795960534,
   "نغوموها": 1795958433,
   "نيوني": 1795960239,
   "دخول المدرسه": 1795959073,
@@ -753,7 +750,10 @@
   "كوماس": 1795960250,
   "دوسبري هول": 1795960245,
   "الكاراز": 1795960245,
-  "جونسون": 1795960245
+  "جونسون": 1795960245,
+  "نهايه المباراه": 1795960569,
+  "نهايه": 1795960569,
+  "المباراه": 1795960569
  },
  "match_glossary": {
   "Pedro Neto": 1795816272.9077563,
@@ -941,10 +941,10 @@
   "Khalil Al-Balushi": 1795953949.864497,
   "Hill Dickinson": 1795953949.864497,
   "Powerful Szoboszlai": 1795954248.2211957,
-  "Dominik Szoboszlai": 1795956639.513715,
-  "Florian Wirtz": 1795959035.2054176,
+  "Dominik Szoboszlai": 1795960572.5867214,
+  "Florian Wirtz": 1795960572.5867214,
   "Jeremie Frimpong's": 1795955135.2174633,
-  "Jeremie Frimpong": 1795956639.513715,
+  "Jeremie Frimpong": 1795960572.5867214,
   "The Toffees": 1795955471.9134877,
   "Kiernan Dewsbury-Hall": 1795960245.907339,
   "Jordan Pickford": 1795959035.2054176,
@@ -958,8 +958,6 @@
   "Late Everton": 1795960245.907339
  },
  "parent_en": {
-  "392165": "Penalty incident for Al Ahly",
-  "392166": "Al Ahli take the lead against Al Taawoun  • 72nd minute: Ivan Toney scores Al Ahli's second goal from a penalty, making it 2-1.",
   "392167": "Dangerous cross goes begging  • Manzambi delivers a dangerous cross that somehow flashes right past Jackson. • The Senegal forward was left ",
   "392169": "Jackson misses from close range  • Jackson missed a chance from an open goal.",
   "392170": "Replay",
@@ -1157,21 +1155,11 @@
   "392401": "Yellow card for Nyoni",
   "392402": "Late Everton double substitution  • Everton made a double substitution in the 89th minute, bringing on Alcaraz and Johnson for Kiernan Dewsb",
   "392403": "Late substitution for Liverpool  • 89th minute: Koumas replaced Wirtz for Liverpool.",
-  "392404": "+3 added minutes in the Merseyside derby  • Three minutes of stoppage time added at the end of the Merseyside derby."
+  "392404": "+3 added minutes in the Merseyside derby  • Three minutes of stoppage time added at the end of the Merseyside derby.",
+  "392405": "Everton substitution in added time  • Everton made a substitution in the 90+3rd minute, with Röhl coming on to replace Barry.",
+  "392406": "Everton 1-1 Liverpool  ⚽ Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz."
  },
  "sent_recent": {
-  "392177": {
-   "msg_id": 15705,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
-  "392178": {
-   "msg_id": 15706,
-   "is_media": true,
-   "src_hash": "3e1b6762b235",
-   "body_hash": "78f1b89637a0"
-  },
   "392179": {
    "msg_id": 15707,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "665f9854cc28",
    "body_hash": "dc9383f29646"
+  },
+  "392405": {
+   "msg_id": 15924,
+   "is_media": false,
+   "src_hash": "45fdc3ba84a3",
+   "body_hash": "3b28c9e6d739"
+  },
+  "392406": {
+   "msg_id": 15925,
+   "is_media": true,
+   "src_hash": "73caef8b9ed8",
+   "body_hash": "a9bc8d2d4c00"
   }
  },
  "daily_clubs": {
