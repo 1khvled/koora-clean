@@ -1,13 +1,6 @@
 {
- "offside": 392803,
+ "offside": 392807,
  "seen": [
-  "baf9b82dcb10",
-  "1d795166b21d",
-  "b04cce83bab9",
-  "bd9abcf84e6e",
-  "dfc04b3bf401",
-  "5b8a4b255753",
-  "9836ce262c58",
   "896b12ffbfab",
   "00966c334d9e",
   "808e325fcb85",
@@ -300,15 +293,19 @@
   "aba6cdbebab7",
   "0bafb1cc048d",
   "88ac23525a3b",
-  "9d51b664c777"
+  "9d51b664c777",
+  "afc863ec6dab",
+  "a44c90695067",
+  "f4927df5991b",
+  "6e3622d991d5",
+  "9eeeb6d16e3f",
+  "9d2193755197",
+  "685ed156c950"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392565": 16081,
-  "392566": 16082,
-  "392567": 16083,
   "392568": 16084,
   "392569": 16085,
   "392570": 16086,
@@ -505,7 +502,10 @@
   "392800": 16295,
   "392801": 16296,
   "392802": 16299,
-  "392803": 16300
+  "392803": 16300,
+  "392804": 16301,
+  "392805": 16302,
+  "392806": 16303
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 45,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التوقف": 1795975867,
-  "المناسب": 1795975867,
-  "التعاددل": 1795975867,
-  "دومان": 1795975862,
-  "مادويكي": 1795975862,
   "الي الفار": 1795976203,
   "الفار": 1795976203,
   "عرضيه مرت": 1795976195,
@@ -737,9 +732,9 @@
   "اسيسست خوان": 1795985171,
   "فارغاس": 1795985178,
   "اسيسست": 1795986949,
-  "اغليسياس": 1795985440,
+  "اغليسياس": 1795987836,
   "بعد عرضيه": 1795985440,
-  "خوان اغليسياس": 1795985739,
+  "خوان اغليسياس": 1795987836,
   "متقنه": 1795985440,
   "اناستاسيووس دوفيكاس": 1795986661,
   "اناستاسيووس": 1795986661,
@@ -752,12 +747,15 @@
   "اسيسست اويارزابال": 1795986949,
   "دوفيكاس ثناييه": 1795987535,
   "ثناييه": 1795987535,
-  "جول \r\n\r\nالثالث": 1795987530,
-  "الثالث": 1795987530
+  "جول \r\n\r\nالثالث": 1795987832,
+  "الثالث": 1795987832,
+  "خواان اغليسياس": 1795987832,
+  "خواان": 1795987832,
+  "فابريغاس يعنف": 1795987827,
+  "فابريغاس": 1795987827,
+  "سباليتيي": 1795987827
  },
  "match_glossary": {
-  "Liga Matchday": 1795896360.9294717,
-  "Manuel Martínez Valero": 1795887650.717739,
   "Mohamed Mbarouki": 1795887650.717739,
   "Oliver Provost": 1795888138.7920775,
   "Mattia Zaccani": 1795888265.3092773,
@@ -824,7 +822,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795986973.1023302,
+  "Real Sociedad": 1795987859.2377715,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -951,16 +949,15 @@
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795984846.4439209,
   "Rubén Vargas": 1795985743.8951068,
-  "Juan Iglesias": 1795985743.8951068,
+  "Juan Iglesias": 1795987859.2377715,
   "Felix Correa": 1795985743.8951068,
   "Anastasiou Dovikas": 1795987535.7686846,
   "Luka Sučić": 1795986973.1023302,
-  "Mikel Oyarzabal": 1795986973.1023302
+  "Mikel Oyarzabal": 1795986973.1023302,
+  "Cesc Fàbregas": 1795987829.6157312,
+  "Luciano Spalletti": 1795987829.6157312
  },
  "parent_en": {
-  "392557": "Madueke close call  • Madueke missed the target just wide of the post.",
-  "392560": "Mikel Arteta to miss Brentford clash  • Mikel Arteta will be absent from the dugout against Brentford on Wednesday after picking up his thir",
-  "392561": "Timber pulls Doku's hair",
   "392562": "de Jong heads down the tunnel  • de Jong left for the dressing room.",
   "392563": "Gordon chance denied  • Gordon came close, but the goalkeeper made the save.",
   "392564": "Al-Yaman Ndiaye misses a clear chance  • Al-Yaman Ndiaye squandered a golden scoring opportunity.",
@@ -1157,27 +1154,12 @@
   "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
   "392801": "Goal replay",
   "392802": "Como 3-0 Juventus  • Third goal for Como against Juventus [3-0]",
-  "392803": "Dovikas brace  • Anastasiou Dovikas scored a brace."
+  "392803": "Dovikas brace  • Anastasiou Dovikas scored a brace.",
+  "392804": "Cesc Fàbregas slams Luciano Spalletti",
+  "392805": "Sevilla extend lead against Real Sociedad  • Sevilla score their 3rd goal against Real Sociedad, making it 3-1, scored by Juan Iglesias.",
+  "392806": "Sevilla extend lead against Real Sociedad  • Third goal for Sevilla against Real Sociedad in the 64th minute [3-1] ⚽ Juan Iglesias scored."
  },
  "sent_recent": {
-  "392565": {
-   "msg_id": 16081,
-   "is_media": true,
-   "src_hash": "1c145bd564eb",
-   "body_hash": "ac2073bf644d"
-  },
-  "392566": {
-   "msg_id": 16082,
-   "is_media": false,
-   "src_hash": "a8845cf27a0e",
-   "body_hash": "38d34df3d454"
-  },
-  "392567": {
-   "msg_id": 16083,
-   "is_media": false,
-   "src_hash": "71238cd8e169",
-   "body_hash": "f6855fa5e51b"
-  },
   "392568": {
    "msg_id": 16084,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "88ac23525a3b",
    "body_hash": "9d51b664c777"
+  },
+  "392804": {
+   "msg_id": 16301,
+   "is_media": false,
+   "src_hash": "a44c90695067",
+   "body_hash": "f4927df5991b"
+  },
+  "392805": {
+   "msg_id": 16302,
+   "is_media": false,
+   "src_hash": "6e3622d991d5",
+   "body_hash": "9eeeb6d16e3f"
+  },
+  "392806": {
+   "msg_id": 16303,
+   "is_media": true,
+   "src_hash": "9d2193755197",
+   "body_hash": "685ed156c950"
   }
  },
  "daily_clubs": {
