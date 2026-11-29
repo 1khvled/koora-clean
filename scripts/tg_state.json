@@ -1,14 +1,6 @@
 {
- "offside": 392373,
+ "offside": 392382,
  "seen": [
-  "385dbe5daea0",
-  "019fece4b5eb",
-  "2332eaee39c1",
-  "39cd84d20511",
-  "7e24e9165bce",
-  "641f75b62467",
-  "s:ea6f9aa39701",
-  "46ea57d9b1e1",
   "6313094b0412",
   "fd2c4d19b889",
   "f37f5774ccce",
@@ -300,16 +292,20 @@
   "bedb7e29c329",
   "fa6db8bbeae4",
   "f9b7243147d8",
-  "ad1aa59dd0bf"
+  "ad1aa59dd0bf",
+  "668dd2193d84",
+  "57b362c50060",
+  "ae8693d110c9",
+  "9ff380825ab8",
+  "f5f0ee16df1a",
+  "975bc36498e9",
+  "025db28874db",
+  "105730fe5b05"
  ],
  "seo_msg": 15877,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392146": 15676,
-  "392150": 15679,
-  "392151": 15680,
-  "392152": 15681,
   "392153": 15682,
   "392154": 15683,
   "392155": 15684,
@@ -505,7 +501,11 @@
   "392370": 15893,
   "392371": 15894,
   "392372": 15895,
-  "392373": 15896
+  "392373": 15896,
+  "392376": 15897,
+  "392378": 15898,
+  "392380": 15899,
+  "392382": 15900
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 47,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
+   "ok": 18,
    "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 30
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "باحضان الحاررسس": 1795901826,
-  "يحاوول": 1795901826,
   "بالحل": 1795901826,
   "اعادات": 1795901737,
   "جود ضاعت": 1795902077,
@@ -679,10 +677,10 @@
   "يكن يجد": 1795905942,
   "فقد رايت": 1795905942,
   "امامي خيارين": 1795905942,
-  "تشكيله الفريقين": 1795949565,
-  "تشكيله": 1795949565,
-  "الفريقين": 1795949565,
-  "الرسميه": 1795949565,
+  "تشكيله الفريقين": 1795956963,
+  "تشكيله": 1795956963,
+  "الفريقين": 1795956963,
+  "الرسميه": 1795956963,
   "كااددت": 1795953957,
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
@@ -753,10 +751,11 @@
   "جيريمي فيرمبونغ": 1795956635,
   "الممتاز": 1795956635,
   "الجوله": 1795956635,
-  "الثانيه": 1795956635
+  "الثانيه": 1795956635,
+  "هوتسبر": 1795956957,
+  "هال سيتي": 1795956941
  },
  "match_glossary": {
-  "Imamouil Imega": 1795816272.9077563,
   "Imamaouil Imega": 1795814223.0547702,
   "Third Nottingham Forest": 1795815408.481817,
   "Xaver Schlager": 1795816593.5803924,
@@ -857,8 +856,8 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795885236.867805,
-  "Hull City": 1795885236.867805,
+  "Crystal Palace": 1795956946.5966728,
+  "Hull City": 1795956946.5966728,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -955,13 +954,10 @@
   "Kiernan Dewsbury-Hall": 1795955476.0032883,
   "Jordan Pickford": 1795956025.5811083,
   "James Garner": 1795956213.9555304,
-  "Mac Allister": 1795956345.3015995
+  "Mac Allister": 1795956345.3015995,
+  "Newcastle United": 1795956965.629427
  },
  "parent_en": {
-  "392136": "Atlético Madrid extend lead over Elche  • 41st minute: Atlético Madrid score their third goal against Elche [3-1]. ⚽ Julián Álvarez scored, ",
-  "392137": "Atlético Madrid goal replay",
-  "392138": "Al-Ahli and Al-Taawoun draw  • Al-Ahli draw 1-1 against Al-Taawoun.",
-  "392139": "Ivan Toney",
   "392140": "Half-time: Ipswich Town 1-2 Aston Villa  ⚽ Ipswich Town 1-2 Aston Villa ⚽️ Emerson scored. ⚽ Alisson scored, assisted by Yoann Manzampe. ⚽ J",
   "392141": "Al-Ahli level against Al-Taawoun  • ⚽️ Ivan Toney scored Al-Ahli's 45+2nd-minute equalising goal, assisted by Eduard Spertsyan, making it 1-",
   "392142": "Al-Ahli 1-1 Al-Taawoun half-time score  • Al-Ahli 1-1 Al-Taawoun in the Saudi Pro League Round 13. ⚽️ Ivan Toney scored, assisted by Eduard ",
@@ -1157,33 +1153,13 @@
   "392370": "Replay of Isak chance",
   "392371": "James Garner shot",
   "392372": "Mac Allister shot wide  • Mac Allister fires an effort just past the post.",
-  "392373": "Everton 1-1 Liverpool at half-time  • Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz."
+  "392373": "Everton 1-1 Liverpool at half-time  • Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz.",
+  "392376": "Official lineups for Crystal Palace vs Hull City  • The starting XIs for Crystal Palace and Hull City have been confirmed.",
+  "392378": "Fulham and Bournemouth starting XIs announced  • Official starting lineups confirmed for Fulham against Bournemouth",
+  "392380": "Confirmed starting lineups announced  • Official lineups confirmed for Tottenham and Sunderland.",
+  "392382": "Official starting lineups for Brighton and Newcastle United  • Confirmed starting XIs announced for Brighton against Newcastle United."
  },
  "sent_recent": {
-  "392146": {
-   "msg_id": 15676,
-   "is_media": false,
-   "src_hash": "a3002de6e1c1",
-   "body_hash": "13a7d5746371"
-  },
-  "392150": {
-   "msg_id": 15679,
-   "is_media": false,
-   "src_hash": "f1a00aafc843",
-   "body_hash": "8c0b3ff28e15"
-  },
-  "392151": {
-   "msg_id": 15680,
-   "is_media": false,
-   "src_hash": "8388bf02e365",
-   "body_hash": "53298652b499"
-  },
-  "392152": {
-   "msg_id": 15681,
-   "is_media": true,
-   "src_hash": "2299574ebb94",
-   "body_hash": "9d64e56e8613"
-  },
   "392153": {
    "msg_id": 15682,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "f9b7243147d8",
    "body_hash": "ad1aa59dd0bf"
+  },
+  "392376": {
+   "msg_id": 15897,
+   "is_media": true,
+   "src_hash": "668dd2193d84",
+   "body_hash": "57b362c50060"
+  },
+  "392378": {
+   "msg_id": 15898,
+   "is_media": true,
+   "src_hash": "ae8693d110c9",
+   "body_hash": "9ff380825ab8"
+  },
+  "392380": {
+   "msg_id": 15899,
+   "is_media": true,
+   "src_hash": "f5f0ee16df1a",
+   "body_hash": "975bc36498e9"
+  },
+  "392382": {
+   "msg_id": 15900,
+   "is_media": true,
+   "src_hash": "025db28874db",
+   "body_hash": "105730fe5b05"
   }
  },
  "daily_clubs": {
