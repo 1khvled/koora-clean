@@ -1,12 +1,6 @@
 {
- "offside": 392789,
+ "offside": 392792,
  "seen": [
-  "1586211ea0f8",
-  "f7be96fc6fb8",
-  "6ccc59c7e6e1",
-  "39676748d215",
-  "ce77318e3414",
-  "1ca2bc59b498",
   "517b82a6a1e1",
   "3e9468d82d93",
   "14165bc74005",
@@ -300,15 +294,18 @@
   "d4b9e689a2ff",
   "774ebcac750f",
   "cc308e997ef0",
-  "b59cd88d3278"
+  "b59cd88d3278",
+  "f145b5e6fcd2",
+  "c22b3fc44a03",
+  "12c167b7af17",
+  "820a9ee221f6",
+  "46aafc752f24",
+  "7d31a72fb9d3"
  ],
  "seo_msg": 16272,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392552": 16067,
-  "392553": 16068,
-  "392554": 16069,
   "392555": 16070,
   "392556": 16071,
   "392557": 16074,
@@ -505,7 +502,10 @@
   "392786": 16283,
   "392787": 16284,
   "392788": 16285,
-  "392789": 16286
+  "392789": 16286,
+  "392790": 16287,
+  "392791": 16288,
+  "392792": 16289
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 52,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتصدي لتسديده": 1795975801,
-  "يتصدي": 1795975801,
-  "لتسديده": 1795975801,
   "غيمارييشش": 1795975801,
   "تبديل": 1795975862,
   "كوفاشيتش": 1795975794,
@@ -579,7 +576,7 @@
   "الفار": 1795976203,
   "عرضيه مرت": 1795976195,
   "فوق يدي": 1795976195,
-  "عرضيه": 1795976821,
+  "عرضيه": 1795985440,
   "ملوك الركنيات": 1795976150,
   "الركنيات": 1795976150,
   "الركنيه يعود": 1795976146,
@@ -634,7 +631,7 @@
   "جددا تنتهي": 1795977033,
   "تنتهي": 1795977033,
   "بابعادد": 1795977033,
-  "اعاده": 1795978044,
+  "اعاده": 1795985440,
   "كونستانتينوس كاريتساس": 1795984251,
   "كونستانتينوس": 1795980101,
   "كاريتساس": 1795978031,
@@ -744,16 +741,19 @@
   "يتقلص": 1795984262,
   "باتريك شيك": 1795984251,
   "كوومو": 1795984577,
-  "جونيور يسجل": 1795984567,
-  "جونيور": 1795984567,
-  "مسيرته": 1795984567,
+  "جونيور يسجل": 1795985520,
+  "جونيور": 1795985520,
+  "مسيرته": 1795985516,
   "الجوله": 1795984844,
   "الثالثه": 1795984844,
   "روبن فارغاس": 1795985178,
   "اسيسست خوان": 1795985171,
   "فارغاس": 1795985178,
   "اسيسست": 1795985171,
-  "اغليسياس": 1795985171
+  "اغليسياس": 1795985440,
+  "بعد عرضيه": 1795985440,
+  "خوان اغليسياس": 1795985440,
+  "متقنه": 1795985440
  },
  "match_glossary": {
   "Atlético Madrid": 1795894038.0895324,
@@ -955,12 +955,9 @@
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795984846.4439209,
   "Rubén Vargas": 1795985215.5665758,
-  "Juan Iglesias": 1795985174.2630239
+  "Juan Iglesias": 1795985512.7443566
  },
  "parent_en": {
-  "392541": "Brilliant Lamine Yamal goal ruled out for offside  • Lamine Yamal scored a stunning goal, but it was disallowed for offside.",
-  "392542": "Raphinha effort wide  • Shot from Raphinha sails off target.",
-  "392543": "Raphinha surpasses Ronaldinho milestone  • Raphinha has overtaken Ronaldinho to become the 4th highest Brazilian goalscorer in Barcelona his",
   "392544": "Lamine disallowed goal",
   "392546": "Arsenal take the lead  • Arsenal scored the opening goal",
   "392548": "Goal disallowed  • The goal has been disallowed",
@@ -1157,27 +1154,12 @@
   "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick.",
   "392787": "Half-time lead for Como against Juventus  • ⚽️ Nico Paz scored to put Como 1-0 up against Juventus in the 13th round of Serie A.",
   "392788": "Sevilla double their lead  ⚽ Rubén Vargas scored, assisted by Juan Iglesias.",
-  "392789": "Sevilla double their lead against Real Sociedad  • ⚽️ Rubén Vargas scored the second goal for Sevilla in the 37th minute to make it 2-0."
+  "392789": "Sevilla double their lead against Real Sociedad  • ⚽️ Rubén Vargas scored the second goal for Sevilla in the 37th minute to make it 2-0.",
+  "392790": "Goal replay for Sevilla  • Goal replay for Sevilla following a precise cross from Juan Iglesias.",
+  "392791": "Neymar hits milestone 501st career goal  • Neymar scored his 501st career goal from the penalty spot.",
+  "392792": "Neymar scores from the spot  • Neymar converted a penalty kick."
  },
  "sent_recent": {
-  "392552": {
-   "msg_id": 16067,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392553": {
-   "msg_id": 16068,
-   "is_media": false,
-   "src_hash": "36503c6ae8bb",
-   "body_hash": "3664eb385845"
-  },
-  "392554": {
-   "msg_id": 16069,
-   "is_media": false,
-   "src_hash": "a49cdad21157",
-   "body_hash": "8311cbe7ffee"
-  },
   "392555": {
    "msg_id": 16070,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "cc308e997ef0",
    "body_hash": "b59cd88d3278"
+  },
+  "392790": {
+   "msg_id": 16287,
+   "is_media": true,
+   "src_hash": "f145b5e6fcd2",
+   "body_hash": "c22b3fc44a03"
+  },
+  "392791": {
+   "msg_id": 16288,
+   "is_media": false,
+   "src_hash": "12c167b7af17",
+   "body_hash": "820a9ee221f6"
+  },
+  "392792": {
+   "msg_id": 16289,
+   "is_media": true,
+   "src_hash": "46aafc752f24",
+   "body_hash": "7d31a72fb9d3"
   }
  },
  "daily_clubs": {
