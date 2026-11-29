@@ -1,22 +1,6 @@
 {
- "offside": 392363,
+ "offside": 392371,
  "seen": [
-  "19e9211b2457",
-  "ca1ceac1c019",
-  "6f8b2bc93836",
-  "c9b57c0e0be7",
-  "38b87a5286e3",
-  "ee8d332b2b49",
-  "e0ac90838ece",
-  "d9034a1df4fd",
-  "b011c7df47c7",
-  "00845492c401",
-  "b3e1b6726557",
-  "790a05e95b54",
-  "9194b2324d7a",
-  "a6b0b4ce83d7",
-  "c437219e4726",
-  "544569d00430",
   "dd48100a79d1",
   "963cb3f54fd9",
   "682d74b3be26",
@@ -300,20 +284,28 @@
   "3dbd1e31756b",
   "1bdda6f0b279",
   "7f74c55cbfde",
-  "1149270ee316"
+  "1149270ee316",
+  "1d617107a413",
+  "c09cda23cc93",
+  "f9f7067a5a4c",
+  "000b855d0643",
+  "9926821cfbea",
+  "39defa74d2a3",
+  "9f0bc777a4cc",
+  "bcf12c0b0edd",
+  "303f642916ea",
+  "5292950434d9",
+  "0934a1717093",
+  "233f62592cbb",
+  "06aa9185b774",
+  "a75b214ecf66",
+  "71a4f64c1a9e",
+  "d818db1267af"
  ],
  "seo_msg": 15877,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392136": 15666,
-  "392137": 15667,
-  "392138": 15668,
-  "392139": 15669,
-  "392140": 15670,
-  "392141": 15671,
-  "392142": 15672,
-  "392143": 15673,
   "392144": 15674,
   "392145": 15675,
   "392146": 15676,
@@ -505,7 +497,15 @@
   "392360": 15883,
   "392361": 15884,
   "392362": 15885,
-  "392363": 15886
+  "392363": 15886,
+  "392364": 15887,
+  "392365": 15888,
+  "392366": 15889,
+  "392367": 15890,
+  "392368": 15891,
+  "392369": 15892,
+  "392370": 15893,
+  "392371": 15894
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 10
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
-   "fail": 41
+   "ok": 17,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 29
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,25 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تموييه خيالي": 1795901514,
-  "سقف المرمي": 1795901514,
-  "تموييه": 1795901514,
-  "خيالي": 1795901514,
-  "ويضعها": 1795901514,
-  "المرمي": 1795901514,
-  "بعيده": 1795902970,
-  "اسبيي كادت": 1795901445,
-  "تمر فوق": 1795901445,
-  "راسيه": 1795902379,
-  "اسبيي": 1795901445,
-  "المررمي": 1795955133,
-  "فيني يحاول": 1795901434,
-  "التسجيل لكن": 1795901434,
-  "صمود دفاعيي": 1795901434,
-  "يحاول": 1795901434,
-  "التسجيل": 1795901434,
-  "دفاعيي": 1795901434,
-  "اللاعبين": 1795901835,
   "مناوشات بين": 1795901835,
   "مناوشات": 1795901835,
   "عركه بين": 1795901830,
@@ -724,7 +705,7 @@
   "ضضغط قووي": 1795954283,
   "اول الدقايق": 1795954283,
   "الدقايق": 1795954283,
-  "تسديده": 1795955133,
+  "تسديده": 1795956191,
   "الدفاع": 1795954280,
   "الششباك": 1795954247,
   "اسييسست": 1795954244,
@@ -732,7 +713,7 @@
   "المججرري": 1795954240,
   "يتقدم": 1795954240,
   "للريدزز": 1795954240,
-  "كاملا": 1795954538,
+  "كاملا": 1795956066,
   "هدوء كبير": 1795954832,
   "الديربي الان": 1795954832,
   "الديربي": 1795954832,
@@ -753,11 +734,28 @@
   "التوفيز": 1795955471,
   "يعوودوون": 1795955471,
   "فرريمبوونغ": 1795955466,
-  "التعاددل": 1795955459
+  "التعاددل": 1795955459,
+  "تسديده جيمس": 1795956191,
+  "غارنر": 1795956191,
+  "اعاده فرصه": 1795956164,
+  "اعاده": 1795956164,
+  "تسديده قوويه": 1795956037,
+  "غارنرر ولكن": 1795956037,
+  "قوويه": 1795956037,
+  "غارنرر": 1795956037,
+  "اماام المررمي": 1795956032,
+  "بغررابه شديدده": 1795956032,
+  "اماام": 1795956032,
+  "ضيعها": 1795956032,
+  "بغررابه": 1795956032,
+  "مسستحيل كيف": 1795956028,
+  "مسستحيل": 1795956028,
+  "ضضيعها": 1795956028,
+  "خططييره": 1795956023,
+  "وبيكفوورد": 1795956023,
+  "التصصددي": 1795956023
  },
  "match_glossary": {
-  "Daniel Muñoz": 1795816593.5803924,
-  "Liam Delap": 1795813839.2383745,
   "Morgan Gibbs-White": 1795817453.027277,
   "Imamouil Imega": 1795816272.9077563,
   "Imamaouil Imega": 1795814223.0547702,
@@ -951,21 +949,15 @@
   "Hill Dickinson": 1795953949.864497,
   "Powerful Szoboszlai": 1795954248.2211957,
   "Dominik Szoboszlai": 1795954277.2368743,
-  "Florian Wirtz": 1795954280.8813448,
+  "Florian Wirtz": 1795956025.5811083,
   "Jeremie Frimpong's": 1795955135.2174633,
   "Jeremie Frimpong": 1795955533.0642626,
   "The Toffees": 1795955471.9134877,
-  "Kiernan Dewsbury-Hall": 1795955476.0032883
+  "Kiernan Dewsbury-Hall": 1795955476.0032883,
+  "Jordan Pickford": 1795956025.5811083,
+  "James Garner": 1795956213.9555304
  },
  "parent_en": {
-  "392126": "Ipswich Town goal footage",
-  "392127": "Aston Villa second goal against Ipswich Town • Aston Villa scored their second goal against Ipswich Town, assisted by Pau Torres.",
-  "392128": "Aston Villa take the lead against Ipswich Town  • 27th minute: Second goal for Aston Villa against Ipswich Town [2-1]. ⚽️ João Gomes scored,",
-  "392129": "Aston Villa goal replay",
-  "392130": "Elche trail Atlético Madrid  • 27th minute: Martim Neto scored the first goal for Elche against Atlético Madrid, making it 1-2.",
-  "392131": "Second half underway",
-  "392132": "Al Taawoun lead Al Ahli  • Al Taawoun scored the first goal against Al Ahli, making it 1-0.",
-  "392133": "Nadim Bajrami",
   "392134": "Al-Taawoun take the lead against Al Ahli  • Al-Taawoun scored their first goal in the 39th minute against Al Ahli, making it 1-0. ⚽️ Nadim B",
   "392135": "Atlético Madrid third goal  ⚽️ Julián Álvarez scored Atlético Madrid's 3rd goal.",
   "392136": "Atlético Madrid extend lead over Elche  • 41st minute: Atlético Madrid score their third goal against Elche [3-1]. ⚽ Julián Álvarez scored, ",
@@ -1157,57 +1149,17 @@
   "392360": "Frimpong cross  • Jeremie Frimpong provided a cross.",
   "392361": "The Toffees are back in the game",
   "392362": "Dewsbury-Hall fantasy assist  • Kiernan Dewsbury-Hall provided a brilliant assist.",
-  "392363": "Everton draw level against Liverpool  • ⚽️ Jeremie Frimpong scored an own goal in the 25th minute to make it Everton 1-1 Liverpool."
+  "392363": "Everton draw level against Liverpool  • ⚽️ Jeremie Frimpong scored an own goal in the 25th minute to make it Everton 1-1 Liverpool.",
+  "392364": "Wirtz chance denied by Pickford  • Florian Wirtz went close with a dangerous effort, but Jordan Pickford made a brilliant save.",
+  "392365": "Incredible miss from Isak  • Isak missed an unbelievable chance.",
+  "392366": "Isak misses sitter in front of goal  • Isak missed an incredible chance right in front of goal.",
+  "392367": "Garner fires wide  • Garner unleashed a powerful shot, but it went off target.",
+  "392368": "Isak misses chance",
+  "392369": "Everton goal footage  • Full replay of the Everton goal.",
+  "392370": "Replay of Isak chance",
+  "392371": "James Garner shot"
  },
  "sent_recent": {
-  "392136": {
-   "msg_id": 15666,
-   "is_media": true,
-   "src_hash": "1bd6b4965c8d",
-   "body_hash": "42229dfc4914"
-  },
-  "392137": {
-   "msg_id": 15667,
-   "is_media": true,
-   "src_hash": "67a08ac2b6f1",
-   "body_hash": "01a351ce0d2a"
-  },
-  "392138": {
-   "msg_id": 15668,
-   "is_media": false,
-   "src_hash": "cfb73d178e2a",
-   "body_hash": "1cd6270f4ab8"
-  },
-  "392139": {
-   "msg_id": 15669,
-   "is_media": false,
-   "src_hash": "1be6bf6a3387",
-   "body_hash": "8749061ebd54"
-  },
-  "392140": {
-   "msg_id": 15670,
-   "is_media": true,
-   "src_hash": "480804feb28d",
-   "body_hash": "d3c839fb9140"
-  },
-  "392141": {
-   "msg_id": 15671,
-   "is_media": true,
-   "src_hash": "2eb9e9fa2543",
-   "body_hash": "c6969e929282"
-  },
-  "392142": {
-   "msg_id": 15672,
-   "is_media": true,
-   "src_hash": "29df9d63967b",
-   "body_hash": "d4926a714a1c"
-  },
-  "392143": {
-   "msg_id": 15673,
-   "is_media": true,
-   "src_hash": "49af3354d58d",
-   "body_hash": "5360aa3c2949"
-  },
   "392144": {
    "msg_id": 15674,
    "is_media": false,
@@ -2359,6 +2311,54 @@
    "is_media": true,
    "src_hash": "7f74c55cbfde",
    "body_hash": "1149270ee316"
+  },
+  "392364": {
+   "msg_id": 15887,
+   "is_media": false,
+   "src_hash": "1d617107a413",
+   "body_hash": "c09cda23cc93"
+  },
+  "392365": {
+   "msg_id": 15888,
+   "is_media": false,
+   "src_hash": "f9f7067a5a4c",
+   "body_hash": "000b855d0643"
+  },
+  "392366": {
+   "msg_id": 15889,
+   "is_media": false,
+   "src_hash": "9926821cfbea",
+   "body_hash": "39defa74d2a3"
+  },
+  "392367": {
+   "msg_id": 15890,
+   "is_media": false,
+   "src_hash": "9f0bc777a4cc",
+   "body_hash": "bcf12c0b0edd"
+  },
+  "392368": {
+   "msg_id": 15891,
+   "is_media": true,
+   "src_hash": "303f642916ea",
+   "body_hash": "5292950434d9"
+  },
+  "392369": {
+   "msg_id": 15892,
+   "is_media": true,
+   "src_hash": "0934a1717093",
+   "body_hash": "233f62592cbb"
+  },
+  "392370": {
+   "msg_id": 15893,
+   "is_media": true,
+   "src_hash": "06aa9185b774",
+   "body_hash": "a75b214ecf66"
+  },
+  "392371": {
+   "msg_id": 15894,
+   "is_media": true,
+   "src_hash": "71a4f64c1a9e",
+   "body_hash": "d818db1267af"
   }
  },
  "daily_clubs": {
