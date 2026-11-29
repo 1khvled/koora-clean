@@ -1,26 +1,6 @@
 {
- "offside": 392575,
+ "offside": 392585,
  "seen": [
-  "ad96252b17c0",
-  "8a225ee4b10a",
-  "92dad8342499",
-  "13bc9821f384",
-  "85ccfd4d53e0",
-  "42875209a2f6",
-  "1f42143009e7",
-  "665f9854cc28",
-  "dc9383f29646",
-  "45fdc3ba84a3",
-  "3b28c9e6d739",
-  "73caef8b9ed8",
-  "a9bc8d2d4c00",
-  "2ebeb411e02a",
-  "89486c61794b",
-  "d9dee887896c",
-  "62d132b988ca",
-  "a4c1e4da3be2",
-  "2e979ba4b50e",
-  "02a96e14d351",
   "6b1cb7cdc3cf",
   "75f417bba608",
   "6a5cb949a46a",
@@ -300,22 +280,32 @@
   "69d74df4fd02",
   "d0b9ffae381c",
   "86fbc3de1eda",
-  "699328c6b3e9"
+  "699328c6b3e9",
+  "c35009c9dbbb",
+  "59f277db12fd",
+  "ecd3976b0b8f",
+  "610ac95e1e3a",
+  "968bc36dc839",
+  "f3e1c5313ef6",
+  "70d8f1c14145",
+  "d1316ea7a52d",
+  "767b6bb7f673",
+  "152f898bacb5",
+  "0cfc46a7ed49",
+  "6798f40f3a55",
+  "0b4424ad7290",
+  "24cfd6c9c6d2",
+  "e883e86f4698",
+  "741b6226c2d3",
+  "0b3f9326840c",
+  "0d44d771f075",
+  "c154cf84b1f3",
+  "e3675a104463"
  ],
- "seo_msg": 16072,
+ "seo_msg": 16100,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392350": 15872,
-  "392351": 15873,
-  "392352": 15874,
-  "392353": 15875,
-  "392354": 15876,
-  "392355": 15879,
-  "392356": 15880,
-  "392357": 15881,
-  "392359": 15882,
-  "392360": 15883,
   "392361": 15884,
   "392362": 15885,
   "392363": 15886,
@@ -505,7 +495,17 @@
   "392570": 16086,
   "392571": 16087,
   "392572": 16088,
-  "392573": 16089
+  "392573": 16089,
+  "392576": 16090,
+  "392577": 16091,
+  "392578": 16092,
+  "392579": 16093,
+  "392580": 16094,
+  "392581": 16095,
+  "392582": 16096,
+  "392583": 16097,
+  "392584": 16098,
+  "392585": 16099
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 7
+   "ok": 52,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 3,
-   "fail": 50
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
-   "fail": 26
+   "ok": 30,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 9,
+   "ok": 11,
    "fail": 32
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,25 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جونيور": 1795965663,
-  "الرسميه": 1795965636,
-  "غونزاليس": 1795965984,
-  "اسيسست": 1795966955,
-  "اسيست سكوت": 1795966313,
-  "اعادات": 1795966898,
-  "كان يضرب": 1795966273,
-  "لهم بالامس": 1795966273,
-  "بالامس": 1795966273,
-  "يسلمون": 1795966273,
-  "ضرباته": 1795966273,
-  "بيير ايمريك": 1795968752,
-  "ايمريك": 1795966253,
-  "التعادل ياتي": 1795966249,
-  "سريعا": 1795966249,
-  "اوباميانغ": 1795966246,
-  "التعادل ديبورتييفو": 1795966240,
-  "ديبورتييفو": 1795966240,
-  "لامميين ييسدد": 1795966608,
   "لامميين": 1795970440,
   "ييسدد": 1795967172,
   "بالددفاعع": 1795966608,
@@ -592,7 +573,7 @@
   "النتيججه": 1795966950,
   "ضدد لاكوورونييا": 1795966947,
   "لاكوورونييا": 1795966947,
-  "الدقيقه": 1795970433,
+  "الدقيقه": 1795971929,
   "ركنيه مباشره": 1795966842,
   "ركنيه": 1795966842,
   "مباشره": 1795966842,
@@ -687,7 +668,7 @@
   "رونالدينيو": 1795970468,
   "هددف عالممي": 1795970440,
   "لامميين ولكن": 1795970440,
-  "عالممي": 1795970440,
+  "عالممي": 1795971937,
   "تسسلل": 1795970440,
   "الررابع لامميين": 1795970436,
   "ولكن ييلغي": 1795970436,
@@ -743,20 +724,38 @@
   "وتصددي": 1795971334,
   "الحارسس": 1795971334,
   "كادد الرابع": 1795971709,
-  "الرابع": 1795971709,
+  "الرابع": 1795971920,
   "للباررسسا": 1795971709,
   "اجواء المباراه": 1795971704,
   "اجواء": 1795971704,
-  "المباراه": 1795971704,
+  "المباراه": 1795971941,
   "عوده رايعه": 1795971700,
   "رايعه": 1795971700,
   "للدفاع": 1795971700,
   "نيدياي يحاول": 1795971658,
   "نيدياي": 1795971658,
-  "يحاول": 1795971658
+  "يحاول": 1795971658,
+  "ديبورتيفو لاكورونيا": 1795971990,
+  "ديبورتيفو": 1795971990,
+  "لاكورونيا": 1795971990,
+  "دخول اديمي": 1795971959,
+  "اديمي": 1795971959,
+  "بدايه المباراه": 1795971941,
+  "الجوله الثالثه": 1795971941,
+  "منقوله عبر": 1795971941,
+  "محمد الشامسي": 1795971941,
+  "بدايه": 1795971941,
+  "مججهودد عالممي": 1795971937,
+  "مججهودد": 1795971937,
+  "انثووني": 1795971937,
+  "ررافاا ييضضاعف": 1795971925,
+  "حصييله اهدافه": 1795971925,
+  "ررافاا": 1795971925,
+  "ييضضاعف": 1795971925,
+  "حصييله": 1795971925,
+  "اهدافه": 1795971925
  },
  "match_glossary": {
-  "Disallowed Al-Hilal": 1795876567.6568952,
   "Ollie Watkins": 1795882614.4995112,
   "Mohamed Mahzri": 1795878728.1894045,
   "Old Trafford": 1795885541.2915385,
@@ -923,7 +922,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795971705.7979763,
+  "Manchester City": 1795972044.3396974,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -955,19 +954,10 @@
   "Mikel Arteta": 1795971043.4591079,
   "Al-Yaman Ndiaye": 1795971697.2743964,
   "Brilliant Al-Yaman Ndiaye": 1795971436.1657183,
-  "Enzo Fernández": 1795971388.3184397
+  "Enzo Fernández": 1795971388.3184397,
+  "Stadio Olimpico": 1795971941.9331229
  },
  "parent_en": {
-  "392334": "José Mourinho on referee performance  • José Mourinho stated that he was unhappy with the referee's performance, but clarified that they los",
-  "392337": "Confirmed starting lineups for Liverpool and Everton  • Official starting XIs announced for Liverpool against Everton.",
-  "392341": "Merseyside Derby kickoff [Premier League - Matchday 12]  • Everton vs Liverpool • beIN SPORTS 1 will broadcast the match. • Khalil Al-Balush",
-  "392343": "Alisson denies Liverpool the opening goal  • Alisson makes a crucial save to prevent Liverpool from conceding first.",
-  "392344": "Garner nearly scores  • Garner came close to scoring.",
-  "392346": "Liverpool take the lead  • Liverpool scored the first goal.",
-  "392347": "Szoboszlai",
-  "392348": "Magical goal puts the Reds ahead",
-  "392349": "Wirtz assist",
-  "392350": "Powerful Szoboszlai strike",
   "392351": "Liverpool lead Everton early  ⚽ Dominik Szoboszlai scored the opening goal for Liverpool in the 5th minute against Everton, assisted by Flor",
   "392352": "Isak shot blocked by the defense following Wirtz assist  • Isak had a shot blocked by the defense, assisted by Florian Wirtz.",
   "392353": "Liverpool early pressure  • Liverpool applied intense pressure in the opening minutes.",
@@ -1157,69 +1147,19 @@
   "392570": "Al-Yaman Ndiaye attempts a shot",
   "392571": "Brilliant defensive recovery from Martin Ødegaard  • Martin Ødegaard tracked back brilliantly to make a crucial defensive recovery.",
   "392572": "Manchester City settling into the game  • Manchester City are getting into the rhythm of the match.",
-  "392573": "Barça close to a fourth  • Barça nearly grabbed their fourth goal."
+  "392573": "Barça close to a fourth  • Barça nearly grabbed their fourth goal.",
+  "392576": "Barcelona fourth goal",
+  "392577": "Rafa extends his goal tally today",
+  "392578": "Arsenal and Manchester City locked in stalemate  • Arsenal 0-0 Manchester City at the 30th minute",
+  "392579": "Gordon assist  • Gordon provided an assist.",
+  "392580": "World-class effort from Antony  • Antony produced a world-class piece of play.",
+  "392581": "Roma vs Monza underway  • Roma face Monza at Stadio Olimpico in Serie A.",
+  "392582": "Gordon off, Ademiy on • Gordon was substituted for Ademiy in the 84th minute.",
+  "392583": "Gordon misses  • Gordon missed a chance.",
+  "392584": "Raphinha's fourth goal powers Barcelona to 4-1 win over Deportivo La Coruña  ⚽ Raphinha scored the fourth goal for Barcelona in the 83rd min",
+  "392585": "Manchester City came close"
  },
  "sent_recent": {
-  "392350": {
-   "msg_id": 15872,
-   "is_media": false,
-   "src_hash": "e4f4c85bbdf1",
-   "body_hash": "daffb2cac676"
-  },
-  "392351": {
-   "msg_id": 15873,
-   "is_media": true,
-   "src_hash": "2a0a0f056cb1",
-   "body_hash": "10e68daf8512"
-  },
-  "392352": {
-   "msg_id": 15874,
-   "is_media": false,
-   "src_hash": "5ef268be275f",
-   "body_hash": "e6c49def56b3"
-  },
-  "392353": {
-   "msg_id": 15875,
-   "is_media": false,
-   "src_hash": "b24fa27bdf48",
-   "body_hash": "96604b251f81"
-  },
-  "392354": {
-   "msg_id": 15876,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392355": {
-   "msg_id": 15879,
-   "is_media": true,
-   "src_hash": "5804c28d4d20",
-   "body_hash": "d177187e1a25"
-  },
-  "392356": {
-   "msg_id": 15880,
-   "is_media": false,
-   "src_hash": "e411179e2ff1",
-   "body_hash": "eb83772d155f"
-  },
-  "392357": {
-   "msg_id": 15881,
-   "is_media": false,
-   "src_hash": "53f82e0cb5da",
-   "body_hash": "0d1dd163619f"
-  },
-  "392359": {
-   "msg_id": 15882,
-   "is_media": false,
-   "src_hash": "5511ecd46d4c",
-   "body_hash": "5677090e9275"
-  },
-  "392360": {
-   "msg_id": 15883,
-   "is_media": false,
-   "src_hash": "6e4c0006fa55",
-   "body_hash": "fe941c36c8f1"
-  },
   "392361": {
    "msg_id": 15884,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "86fbc3de1eda",
    "body_hash": "699328c6b3e9"
+  },
+  "392576": {
+   "msg_id": 16090,
+   "is_media": false,
+   "src_hash": "c35009c9dbbb",
+   "body_hash": "59f277db12fd"
+  },
+  "392577": {
+   "msg_id": 16091,
+   "is_media": false,
+   "src_hash": "ecd3976b0b8f",
+   "body_hash": "610ac95e1e3a"
+  },
+  "392578": {
+   "msg_id": 16092,
+   "is_media": false,
+   "src_hash": "968bc36dc839",
+   "body_hash": "f3e1c5313ef6"
+  },
+  "392579": {
+   "msg_id": 16093,
+   "is_media": false,
+   "src_hash": "70d8f1c14145",
+   "body_hash": "d1316ea7a52d"
+  },
+  "392580": {
+   "msg_id": 16094,
+   "is_media": false,
+   "src_hash": "767b6bb7f673",
+   "body_hash": "152f898bacb5"
+  },
+  "392581": {
+   "msg_id": 16095,
+   "is_media": false,
+   "src_hash": "0cfc46a7ed49",
+   "body_hash": "6798f40f3a55"
+  },
+  "392582": {
+   "msg_id": 16096,
+   "is_media": false,
+   "src_hash": "0b4424ad7290",
+   "body_hash": "24cfd6c9c6d2"
+  },
+  "392583": {
+   "msg_id": 16097,
+   "is_media": true,
+   "src_hash": "e883e86f4698",
+   "body_hash": "741b6226c2d3"
+  },
+  "392584": {
+   "msg_id": 16098,
+   "is_media": true,
+   "src_hash": "0b3f9326840c",
+   "body_hash": "0d44d771f075"
+  },
+  "392585": {
+   "msg_id": 16099,
+   "is_media": true,
+   "src_hash": "c154cf84b1f3",
+   "body_hash": "e3675a104463"
   }
  },
  "daily_clubs": {
