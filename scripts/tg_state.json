@@ -1,10 +1,6 @@
 {
- "offside": 392415,
+ "offside": 392417,
  "seen": [
-  "62ce76d6ea2c",
-  "9cda61316745",
-  "c8db3e7a080e",
-  "76f0caf2d52d",
   "856807b4c177",
   "4b94fa7cb1a9",
   "33fd4e108499",
@@ -300,14 +296,16 @@
   "212e8376b676",
   "f8a766d7a86e",
   "c9bbb5fdd576",
-  "2b1de9d33eee"
+  "2b1de9d33eee",
+  "d07986f9a566",
+  "a767df6fe806",
+  "a4b4815a6c52",
+  "f736373b3441"
  ],
  "seo_msg": 15926,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392187": 15715,
-  "392188": 15716,
   "392189": 15717,
   "392190": 15718,
   "392191": 15719,
@@ -505,7 +503,9 @@
   "392412": 15932,
   "392413": 15933,
   "392414": 15934,
-  "392415": 15935
+  "392415": 15935,
+  "392416": 15936,
+  "392417": 15937
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 50,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتاكد": 1795902703,
-  "ببراعه كبيره": 1795902657,
-  "ببراعه": 1795902657,
   "كبيره": 1795902657,
   "يكسبها": 1795902657,
   "كسبها جود": 1795902653,
@@ -753,10 +750,12 @@
   "علامه الجزاء": 1795961777,
   "بارنز": 1795961777,
   "علامه": 1795961777,
-  "الجزاء": 1795961777
+  "الجزاء": 1795961777,
+  "بالكامل": 1795962037,
+  "مونييه لاعب": 1795962032,
+  "مونييه": 1795962032
  },
  "match_glossary": {
-  "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
   "Columbus Crew": 1795835471.1089652,
@@ -955,11 +954,10 @@
   "Selhurst Park": 1795961475.9734306,
   "Bakr Alwan": 1795961475.9734306,
   "Mapei Stadium": 1795961471.464372,
-  "Harvey Barnes": 1795961808.0713162
+  "Harvey Barnes": 1795961808.0713162,
+  "Thomas Meunier": 1795962034.3990288
  },
  "parent_en": {
-  "392177": "Goal replay",
-  "392178": "Elche 2-3 Atlético Madrid  ⚽ Elche scored twice through Martim Neto. ⚽ Buba Sangari scored, assisted by Germán Valera. ⚽ Atlético Madrid sco",
   "392179": "Julián Álvarez wins man of the match",
   "392180": "Al Ahli claim 3-1 win over Al Taawoun  • Ivan Toney scored, assisted by Eduard Spertsyan. • Ivan Toney scored a penalty. • Matheus Gonçalves",
   "392181": "Inter Milan face Genoa at Stadio Giuseppe Meazza  • Inter Milan play Genoa in round 13 of Serie A.",
@@ -1157,21 +1155,11 @@
   "392412": "Newcastle penalty",
   "392413": "Newcastle United lead Brighton  • Barnes scored the first goal for Newcastle United against Brighton from the penalty spot to make it 1-0",
   "392414": "Early breakthrough for Newcastle United  • 8' Harvey Barnes scored a penalty to give Newcastle United the lead against Brighton, making it 1",
-  "392415": "Newcastle United opening goal replay"
+  "392415": "Newcastle United opening goal replay",
+  "392416": "Thomas Meunier sent off for Sunderland",
+  "392417": "The red card incident"
  },
  "sent_recent": {
-  "392187": {
-   "msg_id": 15715,
-   "is_media": true,
-   "src_hash": "6f8b2bc93836",
-   "body_hash": "c9b57c0e0be7"
-  },
-  "392188": {
-   "msg_id": 15716,
-   "is_media": false,
-   "src_hash": "38b87a5286e3",
-   "body_hash": "ee8d332b2b49"
-  },
   "392189": {
    "msg_id": 15717,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "c9bbb5fdd576",
    "body_hash": "2b1de9d33eee"
+  },
+  "392416": {
+   "msg_id": 15936,
+   "is_media": false,
+   "src_hash": "d07986f9a566",
+   "body_hash": "a767df6fe806"
+  },
+  "392417": {
+   "msg_id": 15937,
+   "is_media": true,
+   "src_hash": "a4b4815a6c52",
+   "body_hash": "f736373b3441"
   }
  },
  "daily_clubs": {
