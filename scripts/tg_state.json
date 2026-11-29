@@ -1,10 +1,6 @@
 {
- "offside": 392818,
+ "offside": 392820,
  "seen": [
-  "9ec1f2875b7f",
-  "c733f1d6dd65",
-  "86728cebfb42",
-  "7ec7652cdf23",
   "eac6dd14da8f",
   "8943c78d11c2",
   "d816e15e0f80",
@@ -300,14 +296,16 @@
   "9e83c356ed60",
   "8c46978b8287",
   "6a7f2a771ab9",
-  "da6bd8340996"
+  "da6bd8340996",
+  "cbbafb6c2321",
+  "de1eae3889a3",
+  "49cfcefbd389",
+  "98b099b49987"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392577": 16091,
-  "392578": 16092,
   "392579": 16093,
   "392580": 16094,
   "392581": 16095,
@@ -505,7 +503,9 @@
   "392812": 16307,
   "392813": 16308,
   "392815": 16309,
-  "392817": 16310
+  "392817": 16310,
+  "392819": 16311,
+  "392820": 16312
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 43,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
+   "ok": 29,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مطالبه بلمسه": 1795976436,
-  "مطالبه": 1795976436,
-  "بلمسه": 1795976436,
-  "ممكن لمسه": 1795977085,
-  "لكن الزوايا": 1795976430,
-  "توضح ذلك": 1795976430,
   "الزوايا": 1795976430,
   "المعروضه": 1795976430,
   "انقاذ رايعع": 1795976834,
@@ -711,7 +705,7 @@
   "روبن فارغاس": 1795985739,
   "اسيسست خوان": 1795985171,
   "فارغاس": 1795985178,
-  "اسيسست": 1795989033,
+  "اسيسست": 1795989658,
   "اغليسياس": 1795987836,
   "بعد عرضيه": 1795985440,
   "خوان اغليسياس": 1795987836,
@@ -753,10 +747,15 @@
   "الثااني": 1795989333,
   "رياال": 1795989333,
   "دانيي": 1795989333,
-  "ديااز": 1795989333
+  "ديااز": 1795989333,
+  "اسيسست بيكيه": 1795989658,
+  "بيكيه": 1795989658,
+  "فيرناندييز": 1795989658,
+  "جول \r\n\r\nالراابع": 1795989652,
+  "الراابع": 1795989652,
+  "روميرو": 1795989652
  },
  "match_glossary": {
-  "Atlético Madrid's": 1795889765.4433236,
   "Yohan Manzambi": 1795888305.833683,
   "Gustav Isaksen": 1795892149.3832583,
   "Italian Serie": 1795975301.7304997,
@@ -819,7 +818,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795989361.506686,
+  "Real Sociedad": 1795989654.8084152,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -955,11 +954,10 @@
   "Luciano Spalletti": 1795987829.6157312,
   "Lucian Agoumé": 1795989061.0433726,
   "Youssouf Fofana": 1795989061.0433726,
-  "Dani Díaz": 1795989361.506686
+  "Dani Díaz": 1795989361.506686,
+  "Piqué Fernández": 1795989658.8304982
  },
  "parent_en": {
-  "392569": "Brilliant Al-Yaman Ndiaye skill creates a chance  • Al-Yaman Ndiaye produced a superb piece of skill and let fly with a shot that was blocke",
-  "392570": "Al-Yaman Ndiaye attempts a shot",
   "392571": "Brilliant defensive recovery from Martin Ødegaard  • Martin Ødegaard tracked back brilliantly to make a crucial defensive recovery.",
   "392572": "Manchester City settling into the game  • Manchester City are getting into the rhythm of the match.",
   "392573": "Barça close to a fourth  • Barça nearly grabbed their fourth goal.",
@@ -1157,21 +1155,11 @@
   "392812": "Lucian Agoumé assist",
   "392813": "Sevilla extend lead against Real Sociedad  • Youssouf Fofana scored the 3rd goal for Sevilla against Real Sociedad in the 84th minute to mak",
   "392815": "Real Sociedad 2-3 Sevilla  ⚽️ Dani Díaz scored the second goal for Real Sociedad.",
-  "392817": "Real Sociedad take the lead late on against Sevilla  • ⚽️ Dani Díaz scored the second goal for Real Sociedad in the 90th minute, assisted by"
+  "392817": "Real Sociedad take the lead late on against Sevilla  • ⚽️ Dani Díaz scored the second goal for Real Sociedad in the 90th minute, assisted by",
+  "392819": "Real Sociedad extend lead to 4-2  ⚽ Isak scored, assisted by Romero.",
+  "392820": "Piqué Fernández assist"
  },
  "sent_recent": {
-  "392577": {
-   "msg_id": 16091,
-   "is_media": false,
-   "src_hash": "ecd3976b0b8f",
-   "body_hash": "610ac95e1e3a"
-  },
-  "392578": {
-   "msg_id": 16092,
-   "is_media": false,
-   "src_hash": "968bc36dc839",
-   "body_hash": "f3e1c5313ef6"
-  },
   "392579": {
    "msg_id": 16093,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "6a7f2a771ab9",
    "body_hash": "da6bd8340996"
+  },
+  "392819": {
+   "msg_id": 16311,
+   "is_media": false,
+   "src_hash": "cbbafb6c2321",
+   "body_hash": "de1eae3889a3"
+  },
+  "392820": {
+   "msg_id": 16312,
+   "is_media": false,
+   "src_hash": "49cfcefbd389",
+   "body_hash": "98b099b49987"
   }
  },
  "daily_clubs": {
