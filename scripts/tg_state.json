@@ -1,10 +1,6 @@
 {
- "offside": 392436,
+ "offside": 392438,
  "seen": [
-  "c05cb286d559",
-  "2c3d1d940d1c",
-  "d1d665d4750d",
-  "0324d708a3d3",
   "2eebf2d4680d",
   "e797021a50c0",
   "4634e6e6f6ce",
@@ -300,14 +296,16 @@
   "7044f8405fed",
   "3c1c0d209268",
   "a975a600fd0d",
-  "ee907e96a584"
+  "ee907e96a584",
+  "97559e84c080",
+  "733646911001",
+  "ed7b1636006c",
+  "2b9ba47ed8fb"
  ],
  "seo_msg": 15950,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392207": 15736,
-  "392208": 15737,
   "392209": 15738,
   "392210": 15739,
   "392212": 15740,
@@ -505,7 +503,9 @@
   "392433": 15953,
   "392434": 15954,
   "392435": 15955,
-  "392436": 15956
+  "392436": 15956,
+  "392437": 15957,
+  "392438": 15958
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "القادمه": 1795903837,
-  "قبل اسبوع": 1795904141,
-  "اسبوع": 1795904141,
-  "نادي بالميراس": 1795904467,
-  "البرازيلي بطلا": 1795904467,
-  "لكوبا ليبرتادورس": 1795904467,
   "للمره الرابعه": 1795904467,
   "تاريخه بعد": 1795904467,
   "الفوز علي": 1795904467,
@@ -753,11 +747,15 @@
   "روبرتسون": 1795963544,
   "رودريغير مونيز": 1795964233,
   "اوليفر ماكبورني": 1795964212,
-  "توماس مونييه": 1795964204
+  "توماس مونييه": 1795964204,
+  "مانويل نوير": 1795964742,
+  "يوكد امكانيه": 1795964742,
+  "اعتزاله نهايه": 1795964742,
+  "مانويل": 1795964742,
+  "امكانيه": 1795964742,
+  "اعتزاله": 1795964742
  },
  "match_glossary": {
-  "Anass Zaroury": 1795835471.1089652,
-  "Santi Rodríguez": 1795835435.2456553,
   "Paris Saint-Germain": 1795902045.3887818,
   "Brazilian Estêvão": 1795857650.692421,
   "Nicolò Schira": 1795857650.692421,
@@ -812,7 +810,7 @@
   "Jamal Musiala": 1795881735.8316054,
   "Serge Gnabry": 1795881735.8316054,
   "Ismail Saibari": 1795881735.8316054,
-  "Manuel Neuer": 1795881735.8316054,
+  "Manuel Neuer": 1795964747.9440303,
   "Joshua Zirkzee": 1795882245.1168635,
   "Leny Yoro": 1795882237.498201,
   "Mohammed Mahzari": 1795882614.4995112,
@@ -955,11 +953,11 @@
   "James Maddison": 1795964208.9243248,
   "Andrew Robertson": 1795964208.9243248,
   "First Tottenham": 1795963534.59074,
-  "Hull City's": 1795963893.354422
+  "Hull City's": 1795963893.354422,
+  "David Raya": 1795964751.387659,
+  "Manchester City": 1795964751.387659
  },
  "parent_en": {
-  "392196": "Paris Saint-Germain 1-0 Lorient  ⚽️ Senny Mayulu scored in the 32nd minute, assisted by Drou Fernández.",
-  "392197": "Paris goal replay",
   "392198": "Mbappé hesitant, fiiinii plans a pass",
   "392199": "Goal  • Goal scored.",
   "392200": "Alavés score first goal  • Alavés scored the first goal.",
@@ -1157,21 +1155,11 @@
   "392433": "Sunderland 0-1 Tottenham Hotspur at half-time  ⚽ James Maddison scored, assisted by Andrew Robertson. • Thomas Meunier was sent off.",
   "392434": "Crystal Palace 0-1 Hull City at half-time  ⚽ Oli McBurnie scored, assisted by Regan Slater.",
   "392435": "Newcastle lead 1-0 at half-time  ⚽ Harvey Barnes scored a penalty for Newcastle.",
-  "392436": "Fulham 1-1 Bournemouth at half-time  ⚽ Rodrigo Muniz scored a penalty for Fulham. ⚽ Marcus Tavernier scored, assisted by Evanilson."
+  "392436": "Fulham 1-1 Bournemouth at half-time  ⚽ Rodrigo Muniz scored a penalty for Fulham. ⚽ Marcus Tavernier scored, assisted by Evanilson.",
+  "392437": "Manuel Neuer hints at retirement • Manuel Neuer confirms he could retire at the end of the current season.",
+  "392438": "David Raya starts against Manchester City"
  },
  "sent_recent": {
-  "392207": {
-   "msg_id": 15736,
-   "is_media": true,
-   "src_hash": "512c3da249c0",
-   "body_hash": "2fa7587ee5bd"
-  },
-  "392208": {
-   "msg_id": 15737,
-   "is_media": true,
-   "src_hash": "b189dd664f4c",
-   "body_hash": "4f3e25822150"
-  },
   "392209": {
    "msg_id": 15738,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "a975a600fd0d",
    "body_hash": "ee907e96a584"
+  },
+  "392437": {
+   "msg_id": 15957,
+   "is_media": true,
+   "src_hash": "97559e84c080",
+   "body_hash": "733646911001"
+  },
+  "392438": {
+   "msg_id": 15958,
+   "is_media": false,
+   "src_hash": "ed7b1636006c",
+   "body_hash": "2b9ba47ed8fb"
   }
  },
  "daily_clubs": {
