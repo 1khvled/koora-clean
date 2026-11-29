@@ -1,8 +1,6 @@
 {
- "offside": 392807,
+ "offside": 392808,
  "seen": [
-  "896b12ffbfab",
-  "00966c334d9e",
   "808e325fcb85",
   "838a100caf64",
   "eb73eed961eb",
@@ -300,13 +298,14 @@
   "6e3622d991d5",
   "9eeeb6d16e3f",
   "9d2193755197",
-  "685ed156c950"
+  "685ed156c950",
+  "94155a5921d1",
+  "c0af6b39129b"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392568": 16084,
   "392569": 16085,
   "392570": 16086,
   "392571": 16087,
@@ -505,7 +504,8 @@
   "392803": 16300,
   "392804": 16301,
   "392805": 16302,
-  "392806": 16303
+  "392806": 16303,
+  "392808": 16304
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -514,14 +514,14 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 7
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -958,7 +958,6 @@
   "Luciano Spalletti": 1795987829.6157312
  },
  "parent_en": {
-  "392562": "de Jong heads down the tunnel  • de Jong left for the dressing room.",
   "392563": "Gordon chance denied  • Gordon came close, but the goalkeeper made the save.",
   "392564": "Al-Yaman Ndiaye misses a clear chance  • Al-Yaman Ndiaye squandered a golden scoring opportunity.",
   "392565": "Easy work for Arsenal",
@@ -1157,15 +1156,10 @@
   "392803": "Dovikas brace  • Anastasiou Dovikas scored a brace.",
   "392804": "Cesc Fàbregas slams Luciano Spalletti",
   "392805": "Sevilla extend lead against Real Sociedad  • Sevilla score their 3rd goal against Real Sociedad, making it 3-1, scored by Juan Iglesias.",
-  "392806": "Sevilla extend lead against Real Sociedad  • Third goal for Sevilla against Real Sociedad in the 64th minute [3-1] ⚽ Juan Iglesias scored."
+  "392806": "Sevilla extend lead against Real Sociedad  • Third goal for Sevilla against Real Sociedad in the 64th minute [3-1] ⚽ Juan Iglesias scored.",
+  "392808": "Goal disallowed  • Goal replay"
  },
  "sent_recent": {
-  "392568": {
-   "msg_id": 16084,
-   "is_media": true,
-   "src_hash": "3bf67a9fc755",
-   "body_hash": "01e5b92329ce"
-  },
   "392569": {
    "msg_id": 16085,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9d2193755197",
    "body_hash": "685ed156c950"
+  },
+  "392808": {
+   "msg_id": 16304,
+   "is_media": false,
+   "src_hash": "94155a5921d1",
+   "body_hash": "c0af6b39129b"
   }
  },
  "daily_clubs": {
