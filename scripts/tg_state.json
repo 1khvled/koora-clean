@@ -1,22 +1,6 @@
 {
- "offside": 392344,
+ "offside": 392354,
  "seen": [
-  "a2ddcd248d0a",
-  "a8be9d571a22",
-  "647e905d9bbb",
-  "s:aaa3d5e34bd2",
-  "s:341d953e69dd",
-  "b48a7d8281f9",
-  "547c867f4121",
-  "s:2d46d6467d75",
-  "s:11b6815edebc",
-  "c45252269c75",
-  "9322ea5baaa4",
-  "09075bba9201",
-  "1b8359726f29",
-  "443cc582601f",
-  "44e1bd0e486d",
-  "a680c65bcc9e",
   "2f9e60e694b3",
   "3e1b6762b235",
   "78f1b89637a0",
@@ -300,21 +284,28 @@
   "b057d2752e4c",
   "9980a39a887d",
   "7b3fa97319a4",
-  "27c8d4a24067"
+  "27c8d4a24067",
+  "a01628713e32",
+  "aa2d9aad3fbc",
+  "2aa7cd774504",
+  "f8857ef463b4",
+  "b61064abc66e",
+  "18887a98cf9c",
+  "0636385df01b",
+  "26dcceb5088a",
+  "e4f4c85bbdf1",
+  "daffb2cac676",
+  "2a0a0f056cb1",
+  "10e68daf8512",
+  "5ef268be275f",
+  "e6c49def56b3",
+  "b24fa27bdf48",
+  "96604b251f81"
  ],
- "seo_msg": 15853,
+ "seo_msg": 15877,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392118": 15647,
-  "392120": 15648,
-  "392121": 15649,
-  "392122": 15650,
-  "392123": 15651,
-  "392124": 15654,
-  "392125": 15655,
-  "392126": 15656,
-  "392127": 15657,
   "392128": 15658,
   "392129": 15659,
   "392130": 15660,
@@ -505,7 +496,16 @@
   "392339": 15864,
   "392341": 15865,
   "392343": 15866,
-  "392344": 15867
+  "392344": 15867,
+  "392346": 15868,
+  "392347": 15869,
+  "392348": 15870,
+  "392349": 15871,
+  "392350": 15872,
+  "392351": 15873,
+  "392352": 15874,
+  "392353": 15875,
+  "392354": 15876
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 44,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
+   "ok": 19,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 28
+   "fail": 29
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انقاذ": 1795900837,
-  "ايبانيز\r\n\r\nتدخل": 1795900833,
-  "ينقذ المووقف": 1795900833,
-  "ايبانيز": 1795900833,
-  "المووقف": 1795900833,
-  "فرصصه التعادل": 1795902080,
-  "امسك بها": 1795900824,
-  "لكن افلت": 1795900824,
-  "يتدخل عليه": 1795900824,
-  "فرصصه": 1795902335,
-  "كادت سيلفا": 1795901328,
   "برناردو يسدد": 1795901200,
   "وتجاوور القايم": 1795901200,
   "وتجاوور": 1795901200,
@@ -656,8 +645,8 @@
   "يرفضها": 1795902379,
   "سبيي بالقايم": 1795902376,
   "بالقايم": 1795902376,
-  "كانت اسيست": 1795902346,
-  "اسيست": 1795902346,
+  "كانت اسيست": 1795954280,
+  "اسيست": 1795954280,
   "راسيه كادت": 1795902343,
   "لكن باحضان": 1795902343,
   "باحضان": 1795902343,
@@ -753,12 +742,20 @@
   "خليل البلوشي": 1795953944,
   "بدايه": 1795953944,
   "ديربي": 1795953944,
-  "الميرسيسايد": 1795953944
+  "الميرسيسايد": 1795953944,
+  "ضضغط قووي": 1795954283,
+  "اول الدقايق": 1795954283,
+  "الدقايق": 1795954283,
+  "تسديده": 1795954280,
+  "الدفاع": 1795954280,
+  "الششباك": 1795954247,
+  "اسييسست": 1795954244,
+  "المججرري يتقدم": 1795954240,
+  "المججرري": 1795954240,
+  "يتقدم": 1795954240,
+  "للريدزز": 1795954240
  },
  "match_glossary": {
-  "Al-Ittihad": 1795807824.5010211,
-  "Youssef En-Nesyri": 1795807824.5010211,
-  "Houssem Aouar": 1795807824.5010211,
   "Nottingham Forest": 1795816593.5803924,
   "City Ground": 1795817453.027277,
   "Amer Al-Khudairi": 1795895468.248621,
@@ -955,17 +952,12 @@
   "Arda Güler": 1795905945.9292188,
   "Merseyside Derby": 1795953949.864497,
   "Khalil Al-Balushi": 1795953949.864497,
-  "Hill Dickinson": 1795953949.864497
+  "Hill Dickinson": 1795953949.864497,
+  "Powerful Szoboszlai": 1795954248.2211957,
+  "Dominik Szoboszlai": 1795954277.2368743,
+  "Florian Wirtz": 1795954280.8813448
  },
  "parent_en": {
-  "392109": "Atlético Madrid score their second  ⚽ Lee Kang-in",
-  "392110": "Alekhandru Ghrimaldu's penalty gives Atlético Madrid 1-0 win over Elche  ⚽ Alekhandru Ghrimaldu scored a penalty in the 4th minute for Atlét",
-  "392111": "Atlético Madrid double lead against Elche  • ⚽ Lee Kang-in scored the second goal for Atlético Madrid in the 7th minute [2-0].",
-  "392112": "Atlético Madrid opening goal  • Full build-up to the first goal for Atlético Madrid.",
-  "392113": "Full replay of Atlético Madrid's second goal",
-  "392114": "Lazio take the lead against Torino  • 1st Lazio goal against Torino [1-0]",
-  "392115": "Oliver Provost scored, assisted by Mattia Zaccani",
-  "392116": "Lazio lead Torino 2-0  ⚽ Lazio scored their second goal to take a 2-0 lead over Torino.",
   "392117": "Gustav Isaksen scored, assisted by Mattia Zaccani  ⚽️ Gustav Isaksen scored, assisted by Mattia Zaccani.",
   "392118": "Aston Villa concede first goal  • Alisson scored the opening goal for Aston Villa, assisted by Manzambi.",
   "392120": "Aston Villa take the lead against Ipswich Town  • 16th minute: First goal for Aston Villa against Ipswich Town [1-0]. ⚽ Alisson scored, assi",
@@ -1157,63 +1149,17 @@
   "392337": "Confirmed starting lineups for Liverpool and Everton  • Official starting XIs announced for Liverpool against Everton.",
   "392341": "Merseyside Derby kickoff [Premier League - Matchday 12]  • Everton vs Liverpool • beIN SPORTS 1 will broadcast the match. • Khalil Al-Balush",
   "392343": "Alisson denies Liverpool the opening goal  • Alisson makes a crucial save to prevent Liverpool from conceding first.",
-  "392344": "Garner nearly scores  • Garner came close to scoring."
+  "392344": "Garner nearly scores  • Garner came close to scoring.",
+  "392346": "Liverpool take the lead  • Liverpool scored the first goal.",
+  "392347": "Szoboszlai",
+  "392348": "Magical goal puts the Reds ahead",
+  "392349": "Wirtz assist",
+  "392350": "Powerful Szoboszlai strike",
+  "392351": "Liverpool lead Everton early  ⚽ Dominik Szoboszlai scored the opening goal for Liverpool in the 5th minute against Everton, assisted by Flor",
+  "392352": "Isak shot blocked by the defense following Wirtz assist  • Isak had a shot blocked by the defense, assisted by Florian Wirtz.",
+  "392353": "Liverpool early pressure  • Liverpool applied intense pressure in the opening minutes."
  },
  "sent_recent": {
-  "392118": {
-   "msg_id": 15647,
-   "is_media": false,
-   "src_hash": "da24ed605a50",
-   "body_hash": "e9f3e108b5fe"
-  },
-  "392120": {
-   "msg_id": 15648,
-   "is_media": true,
-   "src_hash": "8553ad366919",
-   "body_hash": "2467b3d7821a"
-  },
-  "392121": {
-   "msg_id": 15649,
-   "is_media": true,
-   "src_hash": "3ab0ac51ddab",
-   "body_hash": "694380a407b3"
-  },
-  "392122": {
-   "msg_id": 15650,
-   "is_media": false,
-   "src_hash": "85ba448de1d1",
-   "body_hash": "1c3289a5e317"
-  },
-  "392123": {
-   "msg_id": 15651,
-   "is_media": false,
-   "src_hash": "51ce9a5d8c98",
-   "body_hash": "2476b9858c77"
-  },
-  "392124": {
-   "msg_id": 15654,
-   "is_media": true,
-   "src_hash": "050374b15b18",
-   "body_hash": "096a6b5317e3"
-  },
-  "392125": {
-   "msg_id": 15655,
-   "is_media": true,
-   "src_hash": "b9990ca0712f",
-   "body_hash": "8496fdeb9969"
-  },
-  "392126": {
-   "msg_id": 15656,
-   "is_media": true,
-   "src_hash": "459f2b782f27",
-   "body_hash": "8d51153490c2"
-  },
-  "392127": {
-   "msg_id": 15657,
-   "is_media": false,
-   "src_hash": "063dc8bf8276",
-   "body_hash": "9d014d6fe5af"
-  },
   "392128": {
    "msg_id": 15658,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": false,
    "src_hash": "7b3fa97319a4",
    "body_hash": "27c8d4a24067"
+  },
+  "392346": {
+   "msg_id": 15868,
+   "is_media": false,
+   "src_hash": "a01628713e32",
+   "body_hash": "aa2d9aad3fbc"
+  },
+  "392347": {
+   "msg_id": 15869,
+   "is_media": false,
+   "src_hash": "2aa7cd774504",
+   "body_hash": "f8857ef463b4"
+  },
+  "392348": {
+   "msg_id": 15870,
+   "is_media": false,
+   "src_hash": "b61064abc66e",
+   "body_hash": "18887a98cf9c"
+  },
+  "392349": {
+   "msg_id": 15871,
+   "is_media": false,
+   "src_hash": "0636385df01b",
+   "body_hash": "26dcceb5088a"
+  },
+  "392350": {
+   "msg_id": 15872,
+   "is_media": false,
+   "src_hash": "e4f4c85bbdf1",
+   "body_hash": "daffb2cac676"
+  },
+  "392351": {
+   "msg_id": 15873,
+   "is_media": true,
+   "src_hash": "2a0a0f056cb1",
+   "body_hash": "10e68daf8512"
+  },
+  "392352": {
+   "msg_id": 15874,
+   "is_media": false,
+   "src_hash": "5ef268be275f",
+   "body_hash": "e6c49def56b3"
+  },
+  "392353": {
+   "msg_id": 15875,
+   "is_media": false,
+   "src_hash": "b24fa27bdf48",
+   "body_hash": "96604b251f81"
+  },
+  "392354": {
+   "msg_id": 15876,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
