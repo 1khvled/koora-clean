@@ -1,8 +1,6 @@
 {
- "offside": 392372,
+ "offside": 392373,
  "seen": [
-  "682d74b3be26",
-  "f7b4cf9ff921",
   "385dbe5daea0",
   "019fece4b5eb",
   "2332eaee39c1",
@@ -300,13 +298,14 @@
   "71a4f64c1a9e",
   "d818db1267af",
   "bedb7e29c329",
-  "fa6db8bbeae4"
+  "fa6db8bbeae4",
+  "f9b7243147d8",
+  "ad1aa59dd0bf"
  ],
  "seo_msg": 15877,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392145": 15675,
   "392146": 15676,
   "392150": 15679,
   "392151": 15680,
@@ -505,7 +504,8 @@
   "392369": 15892,
   "392370": 15893,
   "392371": 15894,
-  "392372": 15895
+  "392372": 15895,
+  "392373": 15896
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيفيرا": 1795901830,
-  "يحاوول بالحل": 1795901826,
-  "الفرددي مجددا": 1795901826,
-  "وعرضييه سهله": 1795901826,
   "باحضان الحاررسس": 1795901826,
   "يحاوول": 1795901826,
   "بالحل": 1795901826,
@@ -576,7 +572,7 @@
   "الجبهه": 1795902048,
   "اليسري": 1795902048,
   "نهايه المباراه": 1795903000,
-  "نهايه": 1795903000,
+  "نهايه": 1795956635,
   "المباراه": 1795955471,
   "يغادر": 1795902038,
   "تسديدات متتاليه": 1795902034,
@@ -691,7 +687,7 @@
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
   "بدايه ديربي": 1795953944,
-  "الجوله الثانيه": 1795953944,
+  "الجوله الثانيه": 1795956635,
   "خليل البلوشي": 1795953944,
   "بدايه": 1795953944,
   "ديربي": 1795953944,
@@ -753,7 +749,11 @@
   "اليسستر": 1795956342,
   "يصصوب": 1795956342,
   "بججواار": 1795956342,
-  "القايمم": 1795956342
+  "القايمم": 1795956342,
+  "جيريمي فيرمبونغ": 1795956635,
+  "الممتاز": 1795956635,
+  "الجوله": 1795956635,
+  "الثانيه": 1795956635
  },
  "match_glossary": {
   "Imamouil Imega": 1795816272.9077563,
@@ -947,10 +947,10 @@
   "Khalil Al-Balushi": 1795953949.864497,
   "Hill Dickinson": 1795953949.864497,
   "Powerful Szoboszlai": 1795954248.2211957,
-  "Dominik Szoboszlai": 1795954277.2368743,
-  "Florian Wirtz": 1795956025.5811083,
+  "Dominik Szoboszlai": 1795956639.513715,
+  "Florian Wirtz": 1795956639.513715,
   "Jeremie Frimpong's": 1795955135.2174633,
-  "Jeremie Frimpong": 1795955533.0642626,
+  "Jeremie Frimpong": 1795956639.513715,
   "The Toffees": 1795955471.9134877,
   "Kiernan Dewsbury-Hall": 1795955476.0032883,
   "Jordan Pickford": 1795956025.5811083,
@@ -958,7 +958,6 @@
   "Mac Allister": 1795956345.3015995
  },
  "parent_en": {
-  "392135": "Atlético Madrid third goal  ⚽️ Julián Álvarez scored Atlético Madrid's 3rd goal.",
   "392136": "Atlético Madrid extend lead over Elche  • 41st minute: Atlético Madrid score their third goal against Elche [3-1]. ⚽ Julián Álvarez scored, ",
   "392137": "Atlético Madrid goal replay",
   "392138": "Al-Ahli and Al-Taawoun draw  • Al-Ahli draw 1-1 against Al-Taawoun.",
@@ -1157,15 +1156,10 @@
   "392369": "Everton goal footage  • Full replay of the Everton goal.",
   "392370": "Replay of Isak chance",
   "392371": "James Garner shot",
-  "392372": "Mac Allister shot wide  • Mac Allister fires an effort just past the post."
+  "392372": "Mac Allister shot wide  • Mac Allister fires an effort just past the post.",
+  "392373": "Everton 1-1 Liverpool at half-time  • Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz."
  },
  "sent_recent": {
-  "392145": {
-   "msg_id": 15675,
-   "is_media": false,
-   "src_hash": "s:4902f377de26",
-   "body_hash": "s:343afb87df4a"
-  },
   "392146": {
    "msg_id": 15676,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "bedb7e29c329",
    "body_hash": "fa6db8bbeae4"
+  },
+  "392373": {
+   "msg_id": 15896,
+   "is_media": true,
+   "src_hash": "f9b7243147d8",
+   "body_hash": "ad1aa59dd0bf"
   }
  },
  "daily_clubs": {
