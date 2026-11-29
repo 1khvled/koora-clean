@@ -1,12 +1,6 @@
 {
- "offside": 392745,
+ "offside": 392748,
  "seen": [
-  "757e25210853",
-  "85ccb3c81722",
-  "ccac2e3ebf96",
-  "3b225a1b8c18",
-  "cd7392ecfbf9",
-  "4d0f8ee49bf7",
   "d57904b8790e",
   "fbb6c3514f0c",
   "1c2414b783cd",
@@ -300,15 +294,18 @@
   "03a6527272bd",
   "1f0488366efe",
   "8c4e7191c9fe",
-  "dee64e5f1219"
+  "dee64e5f1219",
+  "6323fce7ff2d",
+  "7543b9b7bf0a",
+  "22571fae3b28",
+  "84431dd59073",
+  "f81e5d3d7900",
+  "0e57d02b7f10"
  ],
  "seo_msg": 16228,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392507": 16027,
-  "392508": 16028,
-  "392509": 16029,
   "392510": 16030,
   "392511": 16031,
   "392512": 16032,
@@ -505,7 +502,10 @@
   "392742": 16241,
   "392743": 16242,
   "392744": 16243,
-  "392745": 16244
+  "392745": 16244,
+  "392746": 16245,
+  "392747": 16246,
+  "392748": 16247
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 7
+   "ok": 49,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 50
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "النصر": 1795973735,
-  "انزو فيرنانديز": 1795977131,
-  "ايوب بوعدي": 1795977131,
-  "بوعدي": 1795975710,
-  "المغربي بمهاره": 1795974090,
-  "المغربي": 1795974090,
-  "بمهاره": 1795974090,
-  "كبيره": 1795974676,
-  "افضل مبارياته": 1795974086,
-  "مبارياته": 1795974086,
-  "مجهود فردي": 1795974082,
-  "مجهود": 1795974082,
-  "بووعددي": 1795974082,
-  "جول \r\n\r\nالثالث": 1795974040,
   "اسيسست كوني": 1795974040,
   "الثالث": 1795974490,
   "اسيسست": 1795974040,
@@ -629,8 +615,8 @@
   "ماذا اضعتت": 1795974963,
   "اضعتت": 1795974963,
   "كيف ضاعت": 1795974959,
-  "ماتياس سولي": 1795975299,
-  "مانو كونيه": 1795975299,
+  "ماتياس سولي": 1795978955,
+  "مانو كونيه": 1795978955,
   "الجوله": 1795975299,
   "غيوكريس يضيع": 1795975648,
   "غيوكريس": 1795975648,
@@ -732,7 +718,7 @@
   "بجوار": 1795976773,
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
-  "نهايه المباراه": 1795977131,
+  "نهايه المباراه": 1795978955,
   "نهايه": 1795977131,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
@@ -753,10 +739,23 @@
   "كاسترو\r\nاسيسست": 1795978623,
   "الرابع": 1795978623,
   "سانتياغو": 1795978623,
-  "كاسترو": 1795978623
+  "كاسترو": 1795978623,
+  "الجوله الثالثه": 1795978955,
+  "سانتياغو كاسترو": 1795978955,
+  "تقنيه الفيديو": 1795978908,
+  "توكد صحه": 1795978908,
+  "بعدم احتساب": 1795978908,
+  "بسبب لمسه": 1795978908,
+  "بعدما تبين": 1795978908,
+  "يده اليسري": 1795978908,
+  "مباراه خاضها": 1795978896,
+  "علي ارضه": 1795978896,
+  "تحتسب": 1795978896,
+  "مباراه": 1795978896,
+  "خاضها": 1795978896,
+  "البريميرليغ": 1795978896
  },
  "match_glossary": {
-  "World-class Euro": 1795883144.8766758,
   "Luis Potter": 1795883573.1561415,
   "Gabriel Gudmundsson": 1795884943.476013,
   "Caoimhin Kelleher": 1795884043.6725929,
@@ -888,7 +887,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795977133.768733,
+  "Manchester City": 1795978909.6655684,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -929,7 +928,7 @@
   "The Garbage Man": 1795972714.1108558,
   "Bruno Guimarães": 1795974511.1733043,
   "Kai Havertz": 1795977133.768733,
-  "Rodrigo Mora": 1795975301.7304997,
+  "Rodrigo Mora": 1795978958.0003533,
   "Mikel Merino": 1795977133.768733,
   "Hansi Flick": 1795973150.450267,
   "Pep Guardiola": 1795973150.450267,
@@ -942,9 +941,9 @@
   "The Swede": 1795975418.015009,
   "Crucial Gvardiol": 1795975309.9176702,
   "Donyell Malen Assist": 1795975301.7304997,
-  "Matías Soulé": 1795975301.7304997,
-  "Donyell Malen": 1795975301.7304997,
-  "Manu Koné": 1795975301.7304997,
+  "Matías Soulé": 1795978958.0003533,
+  "Donyell Malen": 1795978958.0003533,
+  "Manu Koné": 1795978958.0003533,
   "Viktor Gyökeres": 1795975702.330788,
   "Mateo Kovačić": 1795975795.2153738,
   "Rolex GMT-Master": 1795975791.7313638,
@@ -955,12 +954,10 @@
   "Borussia Dortmund": 1795978134.0451171,
   "Felix Nmecha": 1795978034.3432214,
   "Konstantinos Karitasis": 1795978034.3432214,
-  "Santiago Castro": 1795978625.9935646
+  "Santiago Castro": 1795978958.0003533,
+  "Daniele Giallardi": 1795978958.0003533
  },
  "parent_en": {
-  "392495": "Cubarsí almost scored",
-  "392496": "Dani Olmo stray pass  • Dani Olmo played a wayward pass far away from Rafa.",
-  "392499": "Olmo cross cut out  • Olmo sent a cross into the box, but the defense intercepted it.",
   "392500": "Missed chance for Barcelona  • Barcelona missed a chance to score their 3rd goal.",
   "392501": "From Gerard Deulofeu",
   "392502": "Sassuolo and Napoli share the spoils  • Sassuolo and Napoli played out a 0-0 draw.",
@@ -1157,27 +1154,12 @@
   "392741": "No punishment  ⚽️ No card issued",
   "392743": "Dortmund 1-0 Leverkusen  ⚽ Felix Nmecha scored the opening goal for Dortmund in the 8th minute. 🎯 Konstantinos Karitasis assisted.",
   "392744": "Goal replay for Borussia Dortmund  • Goal replay for Borussia Dortmund.",
-  "392745": "Roma fourth goal  ⚽ Santiago Castro scored, assisted by Gilardi"
+  "392745": "Roma fourth goal  ⚽ Santiago Castro scored, assisted by Gilardi",
+  "392746": "Arsenal home penalty run  • Arsenal have not conceded a single penalty in their last [53] Premier League home matches.",
+  "392747": "VAR upholds Manchester City penalty call  • VAR confirmed the referee's decision not to award a penalty to Manchester City after a potential",
+  "392748": "Roma 4-0 Monza  ⚽ Donyell Malen scored, assisted by Rodrigo Mora. ⚽ Matías Soulé scored, assisted by Donyell Malen. ⚽ Matías Soulé scored, a"
  },
  "sent_recent": {
-  "392507": {
-   "msg_id": 16027,
-   "is_media": false,
-   "src_hash": "d915448f39fe",
-   "body_hash": "f051e1cbf218"
-  },
-  "392508": {
-   "msg_id": 16028,
-   "is_media": true,
-   "src_hash": "af7bbc3117f4",
-   "body_hash": "8ec9d1c26c2a"
-  },
-  "392509": {
-   "msg_id": 16029,
-   "is_media": false,
-   "src_hash": "95800aa3fdc0",
-   "body_hash": "95daf71a73b0"
-  },
   "392510": {
    "msg_id": 16030,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "8c4e7191c9fe",
    "body_hash": "dee64e5f1219"
+  },
+  "392746": {
+   "msg_id": 16245,
+   "is_media": true,
+   "src_hash": "6323fce7ff2d",
+   "body_hash": "7543b9b7bf0a"
+  },
+  "392747": {
+   "msg_id": 16246,
+   "is_media": true,
+   "src_hash": "22571fae3b28",
+   "body_hash": "84431dd59073"
+  },
+  "392748": {
+   "msg_id": 16247,
+   "is_media": true,
+   "src_hash": "f81e5d3d7900",
+   "body_hash": "0e57d02b7f10"
   }
  },
  "daily_clubs": {
