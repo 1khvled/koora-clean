@@ -1,14 +1,6 @@
 {
- "offside": 392432,
+ "offside": 392436,
  "seen": [
-  "29ca64191c90",
-  "8fae32097fca",
-  "bbb683e2ff5c",
-  "acf326d658b0",
-  "6b23fa468e44",
-  "35a7593050df",
-  "c12bb1f6b31d",
-  "a345ca48759e",
   "c05cb286d559",
   "2c3d1d940d1c",
   "d1d665d4750d",
@@ -300,16 +292,20 @@
   "296629f67956",
   "b53d1936c817",
   "21b6133413d1",
-  "80fad589441b"
+  "80fad589441b",
+  "b935ff9b4b8c",
+  "de15baad557f",
+  "a3d7b1f736bf",
+  "9860c05e1f0f",
+  "7044f8405fed",
+  "3c1c0d209268",
+  "a975a600fd0d",
+  "ee907e96a584"
  ],
  "seo_msg": 15950,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392202": 15732,
-  "392203": 15733,
-  "392204": 15734,
-  "392206": 15735,
   "392207": 15736,
   "392208": 15737,
   "392209": 15738,
@@ -505,7 +501,11 @@
   "392427": 15947,
   "392429": 15948,
   "392431": 15949,
-  "392432": 15952
+  "392432": 15952,
+  "392433": 15953,
+  "392434": 15954,
+  "392435": 15955,
+  "392436": 15956
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 50,
-   "fail": 8
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 38
+   "fail": 39
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 14,
+   "ok": 18,
    "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "النهايه": 1795903247,
-  "القادمه امام": 1795903837,
-  "مباراه": 1795903837,
   "القادمه": 1795903837,
   "قبل اسبوع": 1795904141,
   "اسبوع": 1795904141,
@@ -602,7 +599,7 @@
   "غاارنرر": 1795953957,
   "ينقذذ": 1795953953,
   "بدايه ديربي": 1795953944,
-  "الجوله الثانيه": 1795961475,
+  "الجوله الثانيه": 1795964233,
   "خليل البلوشي": 1795959073,
   "ضضغط قووي": 1795954283,
   "اول الدقايق": 1795954283,
@@ -663,11 +660,11 @@
   "بججواار": 1795956342,
   "القايمم": 1795956342,
   "جيريمي فيرمبونغ": 1795956635,
-  "الممتاز": 1795960569,
-  "الجوله": 1795956635,
-  "الثانيه": 1795956635,
+  "الممتاز": 1795964233,
+  "الجوله": 1795964233,
+  "الثانيه": 1795964226,
   "هوتسبر": 1795956957,
-  "هال سيتي": 1795963595,
+  "هال سيتي": 1795964212,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
   "تبديل": 1795960534,
@@ -712,7 +709,7 @@
   "الكاراز": 1795960245,
   "جونسون": 1795960245,
   "نهايه المباراه": 1795960569,
-  "نهايه": 1795960569,
+  "نهايه": 1795964233,
   "المباراه": 1795961468,
   "ديبورتيفو لاكورونيا": 1795961164,
   "تشكيله": 1795961164,
@@ -734,7 +731,7 @@
   "بالكامل": 1795962037,
   "مونييه لاعب": 1795962032,
   "مونييه": 1795962032,
-  "ماركوس تافرنييه": 1795962640,
+  "ماركوس تافرنييه": 1795964233,
   "ماركوس": 1795962640,
   "تافرنييه": 1795962640,
   "تافيرنييه اسيست": 1795962634,
@@ -746,14 +743,17 @@
   "جززاء": 1795962934,
   "الاعاده": 1795963233,
   "اولي مكبرني": 1795963595,
-  "ريغان سلاتر": 1795963595,
+  "ريغان سلاتر": 1795964212,
   "مكبرني": 1795963595,
   "ريغان": 1795963595,
   "سلاتر": 1795963595,
   "ماكبيرني": 1795963590,
-  "اندرو روبرتسون": 1795963544,
+  "اندرو روبرتسون": 1795964204,
   "اندرو": 1795963544,
-  "روبرتسون": 1795963544
+  "روبرتسون": 1795963544,
+  "رودريغير مونيز": 1795964233,
+  "اوليفر ماكبورني": 1795964212,
+  "توماس مونييه": 1795964204
  },
  "match_glossary": {
   "Anass Zaroury": 1795835471.1089652,
@@ -835,8 +835,8 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795963621.3285117,
-  "Hull City": 1795963621.3285117,
+  "Crystal Palace": 1795964214.892843,
+  "Hull City": 1795964214.892843,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -940,28 +940,24 @@
   "Easy Wirtz": 1795959070.723649,
   "Jack Grealish": 1795960245.907339,
   "Late Everton": 1795960245.907339,
-  "Tottenham Hotspur": 1795963569.6442468,
+  "Tottenham Hotspur": 1795964208.9243248,
   "Amer Al-Khodari": 1795961475.9734306,
   "Selhurst Park": 1795961475.9734306,
   "Bakr Alwan": 1795961475.9734306,
   "Mapei Stadium": 1795961471.464372,
-  "Harvey Barnes": 1795961808.0713162,
-  "Thomas Meunier": 1795962034.3990288,
-  "Marcus Tavernier": 1795962661.704338,
-  "Rodrigo Muniz": 1795962958.463022,
-  "Oli McBurnie": 1795963621.3285117,
-  "Regan Slater": 1795963621.3285117,
+  "Harvey Barnes": 1795964229.5428503,
+  "Thomas Meunier": 1795964208.9243248,
+  "Marcus Tavernier": 1795964235.5632315,
+  "Rodrigo Muniz": 1795964235.5632315,
+  "Oli McBurnie": 1795964214.892843,
+  "Regan Slater": 1795964214.892843,
   "Hal City": 1795963591.0262778,
-  "James Maddison": 1795963569.6442468,
-  "Andrew Robertson": 1795963569.6442468,
+  "James Maddison": 1795964208.9243248,
+  "Andrew Robertson": 1795964208.9243248,
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795963893.354422
  },
  "parent_en": {
-  "392192": "Easy save from Mbappé  • Mbappé hit a comfortable shot straight at the goalkeeper.",
-  "392193": "Inter Milan's first goal against Genoa  ⚽ Lautaro Martínez scored Inter Milan's first goal against Genoa.",
-  "392194": "Mbappé makes it look easy",
-  "392195": "Senny Mayulu scores first for Paris Saint-Germain against Lorient  • Senny Mayulu scored the first goal for Paris Saint-Germain against Lori",
   "392196": "Paris Saint-Germain 1-0 Lorient  ⚽️ Senny Mayulu scored in the 32nd minute, assisted by Drou Fernández.",
   "392197": "Paris goal replay",
   "392198": "Mbappé hesitant, fiiinii plans a pass",
@@ -1157,33 +1153,13 @@
   "392427": "Tottenham Hotspur take the lead against Sunderland  • James Maddison scored the first goal for Tottenham Hotspur in the 35th minute, assiste",
   "392429": "Hal City take first over Crystal Palace  ⚽ Makbirni scored for Hal City.",
   "392431": "Hull City take the lead against Crystal Palace  • Oli McBurnie scored the opening goal for Hull City in the 37th minute, assisted by Regan S",
-  "392432": "Full build-up to Hull City's opening goal"
+  "392432": "Full build-up to Hull City's opening goal",
+  "392433": "Sunderland 0-1 Tottenham Hotspur at half-time  ⚽ James Maddison scored, assisted by Andrew Robertson. • Thomas Meunier was sent off.",
+  "392434": "Crystal Palace 0-1 Hull City at half-time  ⚽ Oli McBurnie scored, assisted by Regan Slater.",
+  "392435": "Newcastle lead 1-0 at half-time  ⚽ Harvey Barnes scored a penalty for Newcastle.",
+  "392436": "Fulham 1-1 Bournemouth at half-time  ⚽ Rodrigo Muniz scored a penalty for Fulham. ⚽ Marcus Tavernier scored, assisted by Evanilson."
  },
  "sent_recent": {
-  "392202": {
-   "msg_id": 15732,
-   "is_media": false,
-   "src_hash": "9c339ac1ab4e",
-   "body_hash": "8545dc506199"
-  },
-  "392203": {
-   "msg_id": 15733,
-   "is_media": false,
-   "src_hash": "5738ff55b237",
-   "body_hash": "22743eee8ef0"
-  },
-  "392204": {
-   "msg_id": 15734,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392206": {
-   "msg_id": 15735,
-   "is_media": false,
-   "src_hash": "6248670f83d4",
-   "body_hash": "f11470de99d1"
-  },
   "392207": {
    "msg_id": 15736,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "21b6133413d1",
    "body_hash": "80fad589441b"
+  },
+  "392433": {
+   "msg_id": 15953,
+   "is_media": true,
+   "src_hash": "b935ff9b4b8c",
+   "body_hash": "de15baad557f"
+  },
+  "392434": {
+   "msg_id": 15954,
+   "is_media": true,
+   "src_hash": "a3d7b1f736bf",
+   "body_hash": "9860c05e1f0f"
+  },
+  "392435": {
+   "msg_id": 15955,
+   "is_media": true,
+   "src_hash": "7044f8405fed",
+   "body_hash": "3c1c0d209268"
+  },
+  "392436": {
+   "msg_id": 15956,
+   "is_media": true,
+   "src_hash": "a975a600fd0d",
+   "body_hash": "ee907e96a584"
   }
  },
  "daily_clubs": {
