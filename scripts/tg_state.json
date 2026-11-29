@@ -1,10 +1,6 @@
 {
- "offside": 392820,
+ "offside": 392823,
  "seen": [
-  "eac6dd14da8f",
-  "8943c78d11c2",
-  "d816e15e0f80",
-  "08eec9149656",
   "74c4f2ee4a91",
   "97e9dc7183dd",
   "a6c86135bc76",
@@ -300,14 +296,16 @@
   "cbbafb6c2321",
   "de1eae3889a3",
   "49cfcefbd389",
-  "98b099b49987"
+  "98b099b49987",
+  "9bfd466b3a2f",
+  "6ecd1a63f365",
+  "2cce4280faa7",
+  "10dd700e1956"
  ],
  "seo_msg": 16297,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392579": 16093,
-  "392580": 16094,
   "392581": 16095,
   "392582": 16096,
   "392583": 16097,
@@ -505,7 +503,9 @@
   "392815": 16309,
   "392817": 16310,
   "392819": 16311,
-  "392820": 16312
+  "392820": 16312,
+  "392821": 16313,
+  "392822": 16314
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -514,47 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 9
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 14,
-   "fail": 46
+   "ok": 11,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 24,
-   "fail": 33
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 2,
-   "fail": 57
+   "ok": 1,
+   "fail": 50
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 29,
-   "fail": 31
+   "ok": 25,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 45
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 4,
-   "fail": 44
+   "ok": 5,
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 30
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 10,
-   "fail": 27
+   "fail": 28
   }
  },
  "unknown_ar_names": {
-  "الزوايا": 1795976430,
   "المعروضه": 1795976430,
   "انقاذ رايعع": 1795976834,
   "كوونسا يمنع": 1795976834,
@@ -575,7 +574,7 @@
   "بجوار": 1795976773,
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
-  "نهايه المباراه": 1795988458,
+  "نهايه المباراه": 1795990019,
   "نهايه": 1795988458,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
@@ -663,7 +662,7 @@
   "فالي بالبوكس": 1795982448,
   "اليكس": 1795982747,
   "بالبوكس": 1795982448,
-  "الجوله الرابعه": 1795985739,
+  "الجوله الرابعه": 1795990019,
   "محمد بركات": 1795982790,
   "باتريك تشيك": 1795982747,
   "اليكس غارسيا": 1795984251,
@@ -674,7 +673,7 @@
   "فيليكس": 1795983342,
   "فيلييكس كوريا": 1795983043,
   "فيلييكس": 1795983043,
-  "فيرنانديز": 1795983415,
+  "فيرنانديز": 1795989975,
   "ايزيكييل فيرنانديز": 1795984251,
   "ايزيكييل": 1795983415,
   "ازيكويل فيرنانديز": 1795983410,
@@ -714,9 +713,9 @@
   "اناستاسيووس": 1795986661,
   "دوفيكاس": 1795987535,
   "اويارزابال": 1795989339,
-  "لوكا سوتشيتش": 1795986953,
+  "لوكا سوتشيتش": 1795990019,
   "سوتشيتش": 1795986953,
-  "ميكيل اويارزابال": 1795989339,
+  "ميكيل اويارزابال": 1795990019,
   "ميكيل": 1795989339,
   "اسيسست اويارزابال": 1795986949,
   "دوفيكاس ثناييه": 1795987535,
@@ -741,7 +740,7 @@
   "اغوميي": 1795989033,
   "يوسف فوفاانا": 1795989029,
   "فوفاانا": 1795989029,
-  "داني دياز": 1795989339,
+  "داني دياز": 1795990019,
   "جول \r\n\r\nالثااني": 1795989333,
   "دانيي ديااز": 1795989333,
   "الثااني": 1795989333,
@@ -749,17 +748,14 @@
   "دانيي": 1795989333,
   "ديااز": 1795989333,
   "اسيسست بيكيه": 1795989658,
-  "بيكيه": 1795989658,
+  "بيكيه": 1795989975,
   "فيرناندييز": 1795989658,
   "جول \r\n\r\nالراابع": 1795989652,
   "الراابع": 1795989652,
-  "روميرو": 1795989652
+  "روميرو": 1795989652,
+  "بيكيه فيرنانديز": 1795989975
  },
  "match_glossary": {
-  "Yohan Manzambi": 1795888305.833683,
-  "Gustav Isaksen": 1795892149.3832583,
-  "Italian Serie": 1795975301.7304997,
-  "Oliver Provestgaard": 1795888671.327271,
   "Mattia Zaccagni": 1795892149.3832583,
   "Martim Neto": 1795894038.0895324,
   "Pau Torres": 1795890069.675539,
@@ -818,7 +814,7 @@
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
-  "Real Sociedad": 1795989654.8084152,
+  "Real Sociedad": 1795990022.0481195,
   "José Mourinho": 1795973150.450267,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
@@ -949,17 +945,19 @@
   "Felix Correa": 1795985743.8951068,
   "Anastasiou Dovikas": 1795987535.7686846,
   "Luka Sučić": 1795986973.1023302,
-  "Mikel Oyarzabal": 1795989361.506686,
+  "Mikel Oyarzabal": 1795990022.0481195,
   "Cesc Fàbregas": 1795987829.6157312,
   "Luciano Spalletti": 1795987829.6157312,
   "Lucian Agoumé": 1795989061.0433726,
   "Youssouf Fofana": 1795989061.0433726,
-  "Dani Díaz": 1795989361.506686,
-  "Piqué Fernández": 1795989658.8304982
+  "Dani Díaz": 1795990022.0481195,
+  "Piqué Fernández": 1795990008.2358003,
+  "Luka Sutchich": 1795990022.0481195,
+  "Felix Kuria": 1795990022.0481195,
+  "Robin Vargas": 1795990022.0481195,
+  "Isaac Romero": 1795990008.2358003
  },
  "parent_en": {
-  "392571": "Brilliant defensive recovery from Martin Ødegaard  • Martin Ødegaard tracked back brilliantly to make a crucial defensive recovery.",
-  "392572": "Manchester City settling into the game  • Manchester City are getting into the rhythm of the match.",
   "392573": "Barça close to a fourth  • Barça nearly grabbed their fourth goal.",
   "392576": "Barcelona fourth goal",
   "392577": "Rafa extends his goal tally today",
@@ -1157,21 +1155,11 @@
   "392815": "Real Sociedad 2-3 Sevilla  ⚽️ Dani Díaz scored the second goal for Real Sociedad.",
   "392817": "Real Sociedad take the lead late on against Sevilla  • ⚽️ Dani Díaz scored the second goal for Real Sociedad in the 90th minute, assisted by",
   "392819": "Real Sociedad extend lead to 4-2  ⚽ Isak scored, assisted by Romero.",
-  "392820": "Piqué Fernández assist"
+  "392820": "Piqué Fernández assist",
+  "392821": "Sevilla score fourth in 90+6' to lead Real Sociedad 4-2 • Isaac Romero scored, assisted by Piqué Fernández.",
+  "392822": "Sevilla 4-2 Real Sociedad  ⚽ Luka Sutchich scored, assisted by Mikel Oyarzabal. ⚽ Dani Díaz scored, assisted by Mikel Oyarzabal. ⚽ Felix Kur"
  },
  "sent_recent": {
-  "392579": {
-   "msg_id": 16093,
-   "is_media": false,
-   "src_hash": "70d8f1c14145",
-   "body_hash": "d1316ea7a52d"
-  },
-  "392580": {
-   "msg_id": 16094,
-   "is_media": false,
-   "src_hash": "767b6bb7f673",
-   "body_hash": "152f898bacb5"
-  },
   "392581": {
    "msg_id": 16095,
    "is_media": false,
@@ -2351,14 +2339,26 @@
   "392819": {
    "msg_id": 16311,
    "is_media": false,
-   "src_hash": "cbbafb6c2321",
-   "body_hash": "de1eae3889a3"
+   "src_hash": "f08aee8aa63b",
+   "body_hash": "c99b5d9b1c71"
   },
   "392820": {
    "msg_id": 16312,
    "is_media": false,
    "src_hash": "49cfcefbd389",
    "body_hash": "98b099b49987"
+  },
+  "392821": {
+   "msg_id": 16313,
+   "is_media": true,
+   "src_hash": "9bfd466b3a2f",
+   "body_hash": "6ecd1a63f365"
+  },
+  "392822": {
+   "msg_id": 16314,
+   "is_media": true,
+   "src_hash": "2cce4280faa7",
+   "body_hash": "10dd700e1956"
   }
  },
  "daily_clubs": {
