@@ -1,8 +1,6 @@
 {
- "offside": 392526,
+ "offside": 392527,
  "seen": [
-  "96604b251f81",
-  "5804c28d4d20",
   "d177187e1a25",
   "e411179e2ff1",
   "eb83772d155f",
@@ -300,13 +298,14 @@
   "a83ac32f6498",
   "86c72ffc3c5b",
   "2f5e1921b9c3",
-  "d8f1ccc45baa"
+  "d8f1ccc45baa",
+  "061e1110b3f8",
+  "0e980ea254ca"
  ],
  "seo_msg": 16046,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392302": 15825,
   "392303": 15826,
   "392304": 15827,
   "392305": 15828,
@@ -505,7 +504,8 @@
   "392523": 16042,
   "392524": 16043,
   "392525": 16044,
-  "392526": 16045
+  "392526": 16045,
+  "392527": 16048
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خطيرره": 1795959369,
-  "عكسسي": 1795959369,
-  "باري يدافع": 1795959338,
-  "يدافع": 1795959338,
-  "بارري يممنع": 1795959332,
-  "الهددف الثااني": 1795959332,
   "بارري": 1795959332,
   "يممنع": 1795959332,
   "الهددف": 1795959332,
@@ -753,7 +747,13 @@
   "ممكن ركله": 1795968649,
   "مراجعه": 1795968649,
   "الفار": 1795968649,
-  "كلوويفرت": 1795968635
+  "كلوويفرت": 1795968635,
+  "يتلقي الهزيمه": 1795969231,
+  "السادسه تواليا": 1795969231,
+  "يتذيل ترتيب": 1795969231,
+  "نقاط فقط": 1795969231,
+  "يتلقي": 1795969231,
+  "الهزيمه": 1795969231
  },
  "match_glossary": {
   "Coventry City": 1795884943.476013,
@@ -809,7 +809,7 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795968395.590544,
+  "Crystal Palace": 1795969234.7328637,
   "Hull City": 1795968395.590544,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
@@ -958,7 +958,6 @@
   "Marcos Tavernier": 1795968646.2275927
  },
  "parent_en": {
-  "392293": "Diomande shines down the left flank  • Diomande puts in a brilliant performance on the left wing.",
   "392294": "Vini breaks down the wing  • Vini makes a surging run and fires in a cross that is turned out for a corner.",
   "392295": "Bailey almost scored",
   "392296": "Joud's header",
@@ -1157,15 +1156,10 @@
   "392522": "Garcia's shot flew well over the bar",
   "392523": "Garcia's long-range effort  • Garcia fired a shot from distance.",
   "392525": "Deportivo La Coruna 1-2 Barcelona at half-time  ⚽ Pierre-Emerick Aubameyang scored twice. ⚽ Lamine Yamal scored, assisted by Pedri González.",
-  "392526": "Bournemouth reach 11 consecutive wins"
+  "392526": "Bournemouth reach 11 consecutive wins",
+  "392527": "Sixth consecutive Premier League defeat for Crystal Palace  • Crystal Palace sit bottom of the table with just 7 points from their first 36 "
  },
  "sent_recent": {
-  "392302": {
-   "msg_id": 15825,
-   "is_media": false,
-   "src_hash": "42ec05afdf17",
-   "body_hash": "280f8216fe9b"
-  },
   "392303": {
    "msg_id": 15826,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "2f5e1921b9c3",
    "body_hash": "d8f1ccc45baa"
+  },
+  "392527": {
+   "msg_id": 16048,
+   "is_media": true,
+   "src_hash": "061e1110b3f8",
+   "body_hash": "0e980ea254ca"
   }
  },
  "daily_clubs": {
