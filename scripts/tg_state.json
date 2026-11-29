@@ -1,18 +1,6 @@
 {
- "offside": 392753,
+ "offside": 392760,
  "seen": [
-  "ac2073bf644d",
-  "a8845cf27a0e",
-  "38d34df3d454",
-  "71238cd8e169",
-  "f6855fa5e51b",
-  "3bf67a9fc755",
-  "01e5b92329ce",
-  "7155a6ceabec",
-  "f84b0df2688c",
-  "3ec7b0de9784",
-  "f13f46f20c46",
-  "1834f3aea49a",
   "3f612bf132e6",
   "69d74df4fd02",
   "d0b9ffae381c",
@@ -300,18 +288,24 @@
   "ef1621603c2c",
   "cb161e7bc3eb",
   "fa1f2f9e7397",
-  "56489a6f17d7"
+  "56489a6f17d7",
+  "a3aedf0d54ac",
+  "0b2739f931b5",
+  "a3aecfe17066",
+  "28b0f451c12d",
+  "47b751c9ce8c",
+  "96390c5aad8b",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "1d0186a9acb2",
+  "f15b6d183dca",
+  "e3a378bc08e4",
+  "814b5f66582e"
  ],
  "seo_msg": 16250,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392513": 16033,
-  "392514": 16034,
-  "392515": 16035,
-  "392516": 16036,
-  "392518": 16037,
-  "392519": 16038,
   "392520": 16039,
   "392521": 16040,
   "392522": 16041,
@@ -505,7 +499,13 @@
   "392748": 16247,
   "392750": 16248,
   "392752": 16249,
-  "392753": 16252
+  "392753": 16252,
+  "392754": 16253,
+  "392755": 16254,
+  "392757": 16255,
+  "392758": 16256,
+  "392759": 16257,
+  "392760": 16258
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 8
+   "ok": 48,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
    "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
+   "ok": 23,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,19 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مباراه خياليه": 1795974506,
-  "خياليه": 1795974506,
-  "اندرسسون سييه": 1795974501,
-  "مرمي ررايا": 1795974501,
-  "اندرسسون": 1795974685,
-  "وبعيده": 1795974501,
-  "ررايا": 1795974501,
-  "يسيطر": 1795974497,
-  "يهيممن": 1795974497,
-  "انقاذ": 1795976834,
-  "كوونسا": 1795976834,
-  "مستحيل كيف": 1795974490,
-  "ضاع الثالث": 1795974490,
   "مستحيل": 1795976769,
   "الدقيقه": 1795974689,
   "ماددويكي يسدد": 1795974685,
@@ -605,9 +592,9 @@
   "كيف ضاعت": 1795974959,
   "ماتياس سولي": 1795978955,
   "مانو كونيه": 1795978955,
-  "الجوله": 1795975299,
+  "الجوله": 1795980101,
   "غيوكريس يضيع": 1795975648,
-  "غيوكريس": 1795975648,
+  "غيوكريس": 1795980094,
   "كانت اسيست": 1795975421,
   "مادويكي وانهاء": 1795975421,
   "وانهاء": 1795975421,
@@ -707,7 +694,7 @@
   "اندرسون مستحيل": 1795976769,
   "فاول خطير": 1795976765,
   "نهايه المباراه": 1795978955,
-  "نهايه": 1795977131,
+  "نهايه": 1795980101,
   "الجوله الثانيه": 1795977131,
   "يوجد ركله": 1795977099,
   "يراجع": 1795977090,
@@ -719,8 +706,8 @@
   "تنتهي": 1795977033,
   "بابعادد": 1795977033,
   "اعاده": 1795978044,
-  "كونستانتينوس كاريتساس": 1795978031,
-  "كونستانتينوس": 1795978031,
+  "كونستانتينوس كاريتساس": 1795980101,
+  "كونستانتينوس": 1795980101,
   "كاريتساس": 1795978031,
   "جول \r\n\r\nالرابع": 1795978623,
   "روما\r\n\r\nسانتياغو": 1795978623,
@@ -753,12 +740,22 @@
   "لكن هذه": 1795979742,
   "كره القدم": 1795979742,
   "بحمايه": 1795979742,
-  "كبيره": 1795979742
+  "كبيره": 1795979742,
+  "الجوله الحاديه": 1795980101,
+  "الحاديه": 1795980101,
+  "بالنسبه للركله": 1795980094,
+  "كنت بوضوح": 1795980094,
+  "قلقا جدا": 1795980094,
+  "اتخذ القرار": 1795980094,
+  "اراها": 1795980094,
+  "الاعاده": 1795980070,
+  "سجله نيكو": 1795980038,
+  "شلوتربيك": 1795980038,
+  "راسيه": 1795980038,
+  "جول \r\n\r\nالثانيي": 1795980033,
+  "الثانيي": 1795980033
  },
  "match_glossary": {
-  "Gabriel Gudmundsson": 1795884943.476013,
-  "Caoimhin Kelleher": 1795884043.6725929,
-  "Kristoffer Ajer": 1795884370.2286115,
   "Michael Kayode": 1795885005.413125,
   "Christopher Ajer": 1795885005.413125,
   "Michael Carrick": 1795884996.5298598,
@@ -915,7 +912,7 @@
   "Ali Saeed Al-Kaabi": 1795970156.2160382,
   "Brilliant Lamine Yamal": 1795970441.2053964,
   "João Cancelo": 1795970429.78992,
-  "Mikel Arteta": 1795975791.7313638,
+  "Mikel Arteta": 1795980096.0139248,
   "Al-Yaman Ndiaye": 1795971697.2743964,
   "Brilliant Al-Yaman Ndiaye": 1795971436.1657183,
   "Enzo Fernández": 1795974507.5217602,
@@ -950,20 +947,17 @@
   "Jurriën Timber": 1795977133.768733,
   "The Gunners": 1795976147.6034431,
   "Dangerous City": 1795976765.7317605,
-  "Borussia Dortmund": 1795978134.0451171,
-  "Felix Nmecha": 1795978034.3432214,
+  "Borussia Dortmund": 1795980103.4257534,
+  "Felix Nmecha": 1795980103.4257534,
   "Konstantinos Karitasis": 1795978034.3432214,
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
-  "Elliot Anderson": 1795979745.724096
+  "Elliot Anderson": 1795979745.724096,
+  "Bayer Leverkusen": 1795980103.4257534,
+  "Konstantinos Karetsas": 1795980103.4257534,
+  "Nico Schlotterbeck's": 1795980039.0038226
  },
  "parent_en": {
-  "392503": "Barcelona miss a third goal  • Barcelona missed a chance for a third goal.",
-  "392504": "Crystal Palace lead Hull City  • Strand Larsen scored the first goal for Crystal Palace against Hull City [3-1]",
-  "392505": "Crystal Palace 1-3 Hull City  ⚽ Jørgen Strand Larsen scored in the 90th minute, assisted by Quentin Timber.",
-  "392506": "Goal replay for Crystal Palace  • Goal replay for Crystal Palace.",
-  "392507": "Crystal Palace 3-2 Hull City  ⚽ Adam Wharton scored Crystal Palace's second goal.",
-  "392508": "Brighton 0-1 Newcastle  ⚽ Harvey Barnes scored a penalty for Newcastle.",
   "392509": "Rrafa Yihdder the third",
   "392510": "Crystal Palace 2-3 Hull City  ⚽ Adam Wharton scored Crystal Palace's second goal in the 90+5th minute.",
   "392511": "Shot wide of the post by Ibn Al-Silissa",
@@ -1157,45 +1151,15 @@
   "392748": "Roma 4-0 Monza  ⚽ Donyell Malen scored, assisted by Rodrigo Mora. ⚽ Matías Soulé scored, assisted by Donyell Malen. ⚽ Matías Soulé scored, a",
   "392750": "Como and Juventus starting XIs  • Como and Juventus announced their official starting lineups.",
   "392752": "Erling Haaland speaks out on Snapchat  • Erling Haaland posted on Snapchat: \"I prefer not to speak.\"",
-  "392753": "Elliot Anderson hits out at Arsenal refereeing  • Elliot Anderson claimed that Arsenal received heavy protection from the officials."
+  "392753": "Elliot Anderson hits out at Arsenal refereeing  • Elliot Anderson claimed that Arsenal received heavy protection from the officials.",
+  "392754": "Borussia Dortmund score their second",
+  "392755": "Goal disallowed  • Nico Schlotterbeck's header is ruled out.",
+  "392757": "Borussia Dortmund goal disallowed",
+  "392758": "Replay",
+  "392759": "Mikel Arteta speaks on Gyökeres handball  • Mikel Arteta admitted he did not see the Gyökeres handball incident and hoped the referee made t",
+  "392760": "Half-time: Borussia Dortmund 1-0 Bayer Leverkusen  ⚽️ Felix Nmecha scored, assisted by Konstantinos Karetsas."
  },
  "sent_recent": {
-  "392513": {
-   "msg_id": 16033,
-   "is_media": true,
-   "src_hash": "621d65c08bb1",
-   "body_hash": "e9a3821e18c4"
-  },
-  "392514": {
-   "msg_id": 16034,
-   "is_media": true,
-   "src_hash": "ebbcb5d12561",
-   "body_hash": "2d013a23afa4"
-  },
-  "392515": {
-   "msg_id": 16035,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392516": {
-   "msg_id": 16036,
-   "is_media": false,
-   "src_hash": "s:77de68daecd8",
-   "body_hash": "s:77de68daecd8"
-  },
-  "392518": {
-   "msg_id": 16037,
-   "is_media": false,
-   "src_hash": "1200b5e25813",
-   "body_hash": "6162199cde12"
-  },
-  "392519": {
-   "msg_id": 16038,
-   "is_media": true,
-   "src_hash": "dff51f1a975f",
-   "body_hash": "b8c19f35b2c7"
-  },
   "392520": {
    "msg_id": 16039,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "fa1f2f9e7397",
    "body_hash": "56489a6f17d7"
+  },
+  "392754": {
+   "msg_id": 16253,
+   "is_media": false,
+   "src_hash": "a3aedf0d54ac",
+   "body_hash": "0b2739f931b5"
+  },
+  "392755": {
+   "msg_id": 16254,
+   "is_media": false,
+   "src_hash": "a3aecfe17066",
+   "body_hash": "28b0f451c12d"
+  },
+  "392757": {
+   "msg_id": 16255,
+   "is_media": true,
+   "src_hash": "47b751c9ce8c",
+   "body_hash": "96390c5aad8b"
+  },
+  "392758": {
+   "msg_id": 16256,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "392759": {
+   "msg_id": 16257,
+   "is_media": true,
+   "src_hash": "1d0186a9acb2",
+   "body_hash": "f15b6d183dca"
+  },
+  "392760": {
+   "msg_id": 16258,
+   "is_media": true,
+   "src_hash": "e3a378bc08e4",
+   "body_hash": "814b5f66582e"
   }
  },
  "daily_clubs": {
