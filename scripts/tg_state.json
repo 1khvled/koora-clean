@@ -1,17 +1,6 @@
 {
- "offside": 392409,
+ "offside": 392415,
  "seen": [
-  "e07d114795f6",
-  "s:356a192b7913",
-  "901460cc0086",
-  "32d8a1150f01",
-  "28643e048fa9",
-  "cc3f0ecc3235",
-  "9c352fb22b54",
-  "584269be8440",
-  "68ad238c9379",
-  "24d022acc12c",
-  "97de352e37fa",
   "62ce76d6ea2c",
   "9cda61316745",
   "c8db3e7a080e",
@@ -300,17 +289,23 @@
   "d9dee887896c",
   "62d132b988ca",
   "a4c1e4da3be2",
-  "2e979ba4b50e"
+  "2e979ba4b50e",
+  "02a96e14d351",
+  "6b1cb7cdc3cf",
+  "75f417bba608",
+  "6a5cb949a46a",
+  "9187cad6f075",
+  "7ff727e0c8e0",
+  "de778183ff47",
+  "212e8376b676",
+  "f8a766d7a86e",
+  "c9bbb5fdd576",
+  "2b1de9d33eee"
  ],
  "seo_msg": 15926,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392182": 15710,
-  "392183": 15711,
-  "392184": 15712,
-  "392185": 15713,
-  "392186": 15714,
   "392187": 15715,
   "392188": 15716,
   "392189": 15717,
@@ -505,7 +500,12 @@
   "392406": 15925,
   "392407": 15928,
   "392408": 15929,
-  "392409": 15930
+  "392409": 15930,
+  "392411": 15931,
+  "392412": 15932,
+  "392413": 15933,
+  "392414": 15934,
+  "392415": 15935
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 48,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يشاهدها": 1795902770,
-  "ذهب لمشاهده": 1795902707,
-  "لمشاهده": 1795902707,
-  "اللقطه": 1795902707,
   "يتاكد": 1795902703,
   "ببراعه كبيره": 1795902657,
   "ببراعه": 1795902657,
@@ -753,10 +749,13 @@
   "الجوله الثالثه": 1795961468,
   "منقوله عبر": 1795961468,
   "عيسي الحربين": 1795961468,
-  "بدايه": 1795961468
+  "بدايه": 1795961468,
+  "علامه الجزاء": 1795961777,
+  "بارنز": 1795961777,
+  "علامه": 1795961777,
+  "الجزاء": 1795961777
  },
  "match_glossary": {
-  "Real Madrid": 1795904750.1615036,
   "David Raya": 1795818048.8192234,
   "Manchester City": 1795874739.028699,
   "Inter Miami": 1795835476.8808134,
@@ -945,7 +944,7 @@
   "Jordan Pickford": 1795959035.2054176,
   "James Garner": 1795956213.9555304,
   "Mac Allister": 1795956345.3015995,
-  "Newcastle United": 1795956965.629427,
+  "Newcastle United": 1795961920.4557672,
   "Rio Ngumoha": 1795958434.8309422,
   "Khalil Al-Balooshi": 1795959074.5298464,
   "Easy Wirtz": 1795959070.723649,
@@ -955,14 +954,10 @@
   "Amer Al-Khodari": 1795961475.9734306,
   "Selhurst Park": 1795961475.9734306,
   "Bakr Alwan": 1795961475.9734306,
-  "Mapei Stadium": 1795961471.464372
+  "Mapei Stadium": 1795961471.464372,
+  "Harvey Barnes": 1795961808.0713162
  },
  "parent_en": {
-  "392171": "Unai Emery subs off Jackson after missed chance  • Unai Emery reacts to the missed chance by replacing Jackson with the incoming Bryan Madjo",
-  "392172": "Plank",
-  "392174": "Al Ahli 3-1 Al Taawoun  • Third goal for Al Ahli against Al Taawoun [3-1] • Matheus Gonçalves",
-  "392175": "Al Ahli extend lead against Al Taawoun  • ⚽️ Matheus Gonçalves scored the third goal for Al Ahli in the 89th minute, assisted by Ivan Toney,",
-  "392176": "Ipswich Town 2-2 Aston Villa  ⚽️ Emerson scored for Ipswich Town. ⚽️ Lief Davies scored, assisted by Julio Enciso. ⚽️ Alisson scored, assist",
   "392177": "Goal replay",
   "392178": "Elche 2-3 Atlético Madrid  ⚽ Elche scored twice through Martim Neto. ⚽ Buba Sangari scored, assisted by Germán Valera. ⚽ Atlético Madrid sco",
   "392179": "Julián Álvarez wins man of the match",
@@ -1157,39 +1152,14 @@
   "392406": "Everton 1-1 Liverpool  ⚽ Jeremie Frimpong scored an own goal. ⚽ Dominik Szoboszlai scored, assisted by Florian Wirtz.",
   "392407": "Barcelona lineup confirmed  • Barcelona team news for the match against Deportivo de La Coruña.",
   "392408": "Sassuolo vs Napoli underway  • Sassuolo face Napoli at Mapei Stadium in Serie A week 13.",
-  "392409": "Premier League matches kick off in round 12  • Sunderland face Tottenham Hotspur at the Stadium of Light, live on beIN SPORTS 1 with comment"
+  "392409": "Premier League matches kick off in round 12  • Sunderland face Tottenham Hotspur at the Stadium of Light, live on beIN SPORTS 1 with comment",
+  "392411": "Newcastle United penalty",
+  "392412": "Newcastle penalty",
+  "392413": "Newcastle United lead Brighton  • Barnes scored the first goal for Newcastle United against Brighton from the penalty spot to make it 1-0",
+  "392414": "Early breakthrough for Newcastle United  • 8' Harvey Barnes scored a penalty to give Newcastle United the lead against Brighton, making it 1",
+  "392415": "Newcastle United opening goal replay"
  },
  "sent_recent": {
-  "392182": {
-   "msg_id": 15710,
-   "is_media": false,
-   "src_hash": "5168a24e83f9",
-   "body_hash": "eec532d1b458"
-  },
-  "392183": {
-   "msg_id": 15711,
-   "is_media": false,
-   "src_hash": "78ce38bff3e1",
-   "body_hash": "be662ae9bb59"
-  },
-  "392184": {
-   "msg_id": 15712,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392185": {
-   "msg_id": 15713,
-   "is_media": false,
-   "src_hash": "fd0214997548",
-   "body_hash": "c72558c0fafd"
-  },
-  "392186": {
-   "msg_id": 15714,
-   "is_media": false,
-   "src_hash": "19e9211b2457",
-   "body_hash": "ca1ceac1c019"
-  },
   "392187": {
    "msg_id": 15715,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "a4c1e4da3be2",
    "body_hash": "2e979ba4b50e"
+  },
+  "392411": {
+   "msg_id": 15931,
+   "is_media": false,
+   "src_hash": "6b1cb7cdc3cf",
+   "body_hash": "75f417bba608"
+  },
+  "392412": {
+   "msg_id": 15932,
+   "is_media": true,
+   "src_hash": "6a5cb949a46a",
+   "body_hash": "9187cad6f075"
+  },
+  "392413": {
+   "msg_id": 15933,
+   "is_media": false,
+   "src_hash": "7ff727e0c8e0",
+   "body_hash": "de778183ff47"
+  },
+  "392414": {
+   "msg_id": 15934,
+   "is_media": true,
+   "src_hash": "212e8376b676",
+   "body_hash": "f8a766d7a86e"
+  },
+  "392415": {
+   "msg_id": 15935,
+   "is_media": true,
+   "src_hash": "c9bbb5fdd576",
+   "body_hash": "2b1de9d33eee"
   }
  },
  "daily_clubs": {
