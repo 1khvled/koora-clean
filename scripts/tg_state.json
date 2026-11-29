@@ -1,14 +1,6 @@
 {
- "offside": 392424,
+ "offside": 392431,
  "seen": [
-  "0422b3f3e32a",
-  "b0a723aeccd2",
-  "7f062975e996",
-  "2de76a1654ab",
-  "afc870bd7e98",
-  "11a895117978",
-  "0de85ced4209",
-  "bf0c66c8a251",
   "c21ec70e356e",
   "c80d8a9352c9",
   "29ca64191c90",
@@ -300,17 +292,20 @@
   "e1687bb36ca0",
   "c46cb06c8f0b",
   "s:aaa3d5e34bd2",
-  "s:341d953e69dd"
+  "s:341d953e69dd",
+  "7d495fc19f0c",
+  "3d797fc2c451",
+  "cc1fd54b74e1",
+  "9f0f92db945e",
+  "16568b818ec7",
+  "a7fe5d2af348",
+  "296629f67956",
+  "b53d1936c817"
  ],
- "seo_msg": 15926,
+ "seo_msg": 15950,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392196": 15724,
-  "392197": 15725,
-  "392198": 15728,
-  "392199": 15729,
-  "392200": 15730,
   "392201": 15731,
   "392202": 15732,
   "392203": 15733,
@@ -505,7 +500,12 @@
   "392421": 15941,
   "392422": 15942,
   "392423": 15943,
-  "392424": 15944
+  "392424": 15944,
+  "392425": 15945,
+  "392426": 15946,
+  "392427": 15947,
+  "392429": 15948,
+  "392431": 15949
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 6
+   "ok": 49,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 37
+   "fail": 38
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 14,
-   "fail": 27
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 3,
+   "ok": 4,
    "fail": 23
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اضافي علي": 1795902961,
-  "دقايق": 1795960254,
-  "اضافي": 1795902961,
-  "ركله الجززاء": 1795902930,
-  "وانذار ثاني": 1795902930,
-  "بسبب التمثيل": 1795902930,
-  "الجززاء": 1795902930,
-  "وانذار": 1795902930,
-  "التمثيل": 1795902930,
   "النهايه": 1795903247,
   "القادمه امام": 1795903837,
   "مباراه": 1795903837,
@@ -676,7 +667,7 @@
   "الجوله": 1795956635,
   "الثانيه": 1795956635,
   "هوتسبر": 1795956957,
-  "هال سيتي": 1795961475,
+  "هال سيتي": 1795963595,
   "تغييرات": 1795957534,
   "ريو نغوموها": 1795958433,
   "تبديل": 1795960534,
@@ -753,15 +744,18 @@
   "ركله جززاء": 1795962934,
   "مونيز": 1795962934,
   "جززاء": 1795962934,
-  "الاعاده": 1795963233
+  "الاعاده": 1795963233,
+  "اولي مكبرني": 1795963595,
+  "ريغان سلاتر": 1795963595,
+  "مكبرني": 1795963595,
+  "ريغان": 1795963595,
+  "سلاتر": 1795963595,
+  "ماكبيرني": 1795963590,
+  "اندرو روبرتسون": 1795963544,
+  "اندرو": 1795963544,
+  "روبرتسون": 1795963544
  },
  "match_glossary": {
-  "Columbus Crew": 1795835471.1089652,
-  "Eastern Conference": 1795828843.5704262,
-  "Inter Miami's": 1795835435.2456553,
-  "MLS Cup Playoffs": 1795835476.8808134,
-  "Round One": 1795831555.8748884,
-  "Champions Cup": 1795835476.8808134,
   "Santiago Rodríguez": 1795835471.1089652,
   "Anass Zaroury": 1795835471.1089652,
   "Santi Rodríguez": 1795835435.2456553,
@@ -842,8 +836,8 @@
   "Michael Carrick": 1795884996.5298598,
   "Manchester United's": 1795885248.6501875,
   "Second World War": 1795885248.6501875,
-  "Crystal Palace": 1795961475.9734306,
-  "Hull City": 1795961475.9734306,
+  "Crystal Palace": 1795963621.3285117,
+  "Hull City": 1795963621.3285117,
   "Historic Brentford": 1795885541.2915385,
   "Angry Manchester United": 1795885842.4810982,
   "Stadio Olimpico Grande": 1795885837.321566,
@@ -947,7 +941,7 @@
   "Easy Wirtz": 1795959070.723649,
   "Jack Grealish": 1795960245.907339,
   "Late Everton": 1795960245.907339,
-  "Tottenham Hotspur": 1795961475.9734306,
+  "Tottenham Hotspur": 1795963569.6442468,
   "Amer Al-Khodari": 1795961475.9734306,
   "Selhurst Park": 1795961475.9734306,
   "Bakr Alwan": 1795961475.9734306,
@@ -955,13 +949,15 @@
   "Harvey Barnes": 1795961808.0713162,
   "Thomas Meunier": 1795962034.3990288,
   "Marcus Tavernier": 1795962661.704338,
-  "Rodrigo Muniz": 1795962958.463022
+  "Rodrigo Muniz": 1795962958.463022,
+  "Oli McBurnie": 1795963621.3285117,
+  "Regan Slater": 1795963621.3285117,
+  "Hal City": 1795963591.0262778,
+  "James Maddison": 1795963569.6442468,
+  "Andrew Robertson": 1795963569.6442468,
+  "First Tottenham": 1795963534.59074
  },
  "parent_en": {
-  "392187": "Dangerous chance for Mbappé",
-  "392188": "Vinícius Jr missed chance",
-  "392189": "Sensational goalkeeping display  • The goalkeeper put in an incredible performance.",
-  "392190": "World-class save denies Vinícius  • A world-class save denied Vinícius.",
   "392191": "Vini chance goes begging",
   "392192": "Easy save from Mbappé  • Mbappé hit a comfortable shot straight at the goalkeeper.",
   "392193": "Inter Milan's first goal against Genoa  ⚽ Lautaro Martínez scored Inter Milan's first goal against Genoa.",
@@ -1157,39 +1153,13 @@
   "392421": "Fulham penalty against Bournemouth",
   "392422": "Fulham draw level against Bournemouth  • Rodrigo Muniz scored from the penalty spot to make it 1-1 against Bournemouth.",
   "392423": "Fulham draw level against Bournemouth  ⚽ Rodrigo Muniz scored a penalty for Fulham in the 28th minute to make it 1-1.",
-  "392424": "Replay"
+  "392424": "Replay",
+  "392425": "Tottenham lead Sunderland  • First Tottenham goal against Sunderland [1-0]: Maddison scored.",
+  "392427": "Tottenham Hotspur take the lead against Sunderland  • James Maddison scored the first goal for Tottenham Hotspur in the 35th minute, assiste",
+  "392429": "Hal City take first over Crystal Palace  ⚽ Makbirni scored for Hal City.",
+  "392431": "Hull City take the lead against Crystal Palace  • Oli McBurnie scored the opening goal for Hull City in the 37th minute, assisted by Regan S"
  },
  "sent_recent": {
-  "392196": {
-   "msg_id": 15724,
-   "is_media": true,
-   "src_hash": "385dbe5daea0",
-   "body_hash": "019fece4b5eb"
-  },
-  "392197": {
-   "msg_id": 15725,
-   "is_media": true,
-   "src_hash": "2332eaee39c1",
-   "body_hash": "39cd84d20511"
-  },
-  "392198": {
-   "msg_id": 15728,
-   "is_media": false,
-   "src_hash": "7e24e9165bce",
-   "body_hash": "641f75b62467"
-  },
-  "392199": {
-   "msg_id": 15729,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "46ea57d9b1e1"
-  },
-  "392200": {
-   "msg_id": 15730,
-   "is_media": false,
-   "src_hash": "6313094b0412",
-   "body_hash": "fd2c4d19b889"
-  },
   "392201": {
    "msg_id": 15731,
    "is_media": false,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "s:aaa3d5e34bd2",
    "body_hash": "s:341d953e69dd"
+  },
+  "392425": {
+   "msg_id": 15945,
+   "is_media": false,
+   "src_hash": "7d495fc19f0c",
+   "body_hash": "3d797fc2c451"
+  },
+  "392426": {
+   "msg_id": 15946,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "392427": {
+   "msg_id": 15947,
+   "is_media": true,
+   "src_hash": "cc1fd54b74e1",
+   "body_hash": "9f0f92db945e"
+  },
+  "392429": {
+   "msg_id": 15948,
+   "is_media": false,
+   "src_hash": "16568b818ec7",
+   "body_hash": "a7fe5d2af348"
+  },
+  "392431": {
+   "msg_id": 15949,
+   "is_media": true,
+   "src_hash": "296629f67956",
+   "body_hash": "b53d1936c817"
   }
  },
  "daily_clubs": {
