@@ -1,22 +1,6 @@
 {
- "offside": 392697,
+ "offside": 392706,
  "seen": [
-  "95800aa3fdc0",
-  "95daf71a73b0",
-  "a44094a69fe6",
-  "b82a5a688bd5",
-  "e60059834a88",
-  "64e561400283",
-  "173b79e3390c",
-  "b2a60841fe06",
-  "621d65c08bb1",
-  "e9a3821e18c4",
-  "ebbcb5d12561",
-  "2d013a23afa4",
-  "s:77de68daecd8",
-  "1200b5e25813",
-  "6162199cde12",
-  "dff51f1a975f",
   "b8c19f35b2c7",
   "1d5cf451b883",
   "da8bdaa79205",
@@ -300,20 +284,28 @@
   "545a1a27e558",
   "27c5d598b6bf",
   "e0233036966a",
-  "cf19d609887d"
+  "cf19d609887d",
+  "s:ea6f9aa39701",
+  "46ea57d9b1e1",
+  "s:5c8ce68c7a3b",
+  "s:e4651c9ffca8",
+  "ca4976aabb7b",
+  "d8337393b767",
+  "c85b9607668e",
+  "0b11bab7dd22",
+  "4228fe30ec55",
+  "8d8bcdae97b9",
+  "340d897fb0ea",
+  "c7d0bd50af4d",
+  "62065576d392",
+  "54863b7dd61f",
+  "e61a485e251e",
+  "e24b05b480d3"
  ],
  "seo_msg": 16199,
  "last_promo": 1795951239.975821,
  "post_retry": {},
  "msgmap": {
-  "392462": 15981,
-  "392463": 15982,
-  "392464": 15983,
-  "392465": 15984,
-  "392466": 15985,
-  "392468": 15986,
-  "392469": 15987,
-  "392470": 15988,
   "392471": 15989,
   "392472": 15990,
   "392473": 15991,
@@ -505,7 +497,15 @@
   "392694": 16193,
   "392695": 16194,
   "392696": 16197,
-  "392697": 16198
+  "392697": 16198,
+  "392698": 16201,
+  "392699": 16202,
+  "392701": 16203,
+  "392702": 16204,
+  "392703": 16205,
+  "392704": 16206,
+  "392705": 16207,
+  "392706": 16208
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795951239.975821,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261129",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
+   "ok": 48,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -521,7 +521,7 @@
    "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
+   "ok": 24,
    "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,24 +554,14 @@
   }
  },
  "unknown_ar_names": {
-  "اديمي": 1795971959,
-  "بدايه المباراه": 1795971941,
-  "الجوله الثالثه": 1795975299,
-  "منقوله عبر": 1795971941,
-  "محمد الشامسي": 1795971941,
-  "بدايه": 1795975797,
-  "مججهودد عالممي": 1795971937,
-  "مججهودد": 1795971937,
-  "انثووني": 1795971937,
-  "ررافاا ييضضاعف": 1795971925,
   "حصييله اهدافه": 1795971925,
   "ررافاا": 1795971925,
   "ييضضاعف": 1795971925,
   "حصييله": 1795971925,
   "اهدافه": 1795971925,
   "ضاع التعادل": 1795972548,
-  "التعادل": 1795975413,
-  "اسيست": 1795975421,
+  "التعادل": 1795976155,
+  "اسيست": 1795976195,
   "ايرلينغ يسجل": 1795972229,
   "ايرلينغ": 1795972229,
   "القممه": 1795972229,
@@ -753,11 +743,19 @@
   "المناسب": 1795975867,
   "التعاددل": 1795975867,
   "دومان": 1795975862,
-  "مادويكي": 1795975862
+  "مادويكي": 1795975862,
+  "الي الفار": 1795976203,
+  "الفار": 1795976203,
+  "عرضيه مرت": 1795976195,
+  "فوق يدي": 1795976195,
+  "عرضيه": 1795976195,
+  "ملوك الركنيات": 1795976150,
+  "الركنيات": 1795976150,
+  "الركنيه يعود": 1795976146,
+  "الركنيه": 1795976146,
+  "المدفعجيه": 1795976146
  },
  "match_glossary": {
-  "Caoimhín Kelleher": 1795882606.169406,
-  "Kevin Schade": 1795885005.413125,
   "Harry Maguire": 1795884643.793189,
   "Sir Alex Ferguson": 1795882869.420808,
   "Aston Villa": 1795893974.1735537,
@@ -895,7 +893,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795975795.2153738,
+  "Manchester City": 1795976191.6160467,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -944,7 +942,7 @@
   "Zinedine Zidane": 1795973150.450267,
   "Kingsley Coman": 1795973739.4417038,
   "Ayoub Bouaddi": 1795974673.443938,
-  "Eberechi Eze": 1795974682.4583755,
+  "Eberechi Eze": 1795976195.8527942,
   "Luis Scally": 1795974669.4627495,
   "The Swede": 1795975418.015009,
   "Crucial Gvardiol": 1795975309.9176702,
@@ -955,17 +953,11 @@
   "Viktor Gyökeres": 1795975702.330788,
   "Mateo Kovačić": 1795975795.2153738,
   "Rolex GMT-Master": 1795975791.7313638,
-  "Dangerous Arsenal": 1795975787.5997002
+  "Dangerous Arsenal": 1795975787.5997002,
+  "Jurriën Timber": 1795976191.6160467,
+  "The Gunners": 1795976147.6034431
  },
  "parent_en": {
-  "392453": "Barcelona's first goal",
-  "392454": "Barcelona score from their first chance  ⚽ Barcelona scored from their first opportunity.",
-  "392455": "Pedri assist",
-  "392456": "2' | Barcelona's first goal against Deportivo La Coruña. [1-0]  ⚽️ Lamine Yamal. 🎯 Pedri González.",
-  "392458": "Deportivo draw",
-  "392459": "Pierre-Emerick Aubameyang",
-  "392460": "An immediate equalizer  • The equalizer comes quickly",
-  "392461": "Deportivo de La Coruña equalize against Barcelona  • ⚽️ Pierre-Emerick Aubameyang scored the 9th-minute equalizer for Deportivo de La Coruña",
   "392462": "Those who used to strike them yesterday are not spared from his blows today",
   "392463": "Goal replays",
   "392464": "Bournemouth take the lead against Fulham  ⚽ Justin Kluivert scored, assisted by Scott to make it 2-1.",
@@ -1157,57 +1149,17 @@
   "392694": "Donnarumma denies Guimaraes  • Donnarumma brilliantly stopped a deflected shot from Guimaraes.",
   "392695": "Donnarumma makes a save",
   "392696": "Arsenal substitution  • Douman comes on for Madueke.",
-  "392697": "Guéhi crucial intervention saves the draw  • Guéhi made a timely tackle to preserve the draw."
+  "392697": "Guéhi crucial intervention saves the draw  • Guéhi made a timely tackle to preserve the draw.",
+  "392698": "Goal  • Goal scored.",
+  "392699": "Timber",
+  "392701": "The Gunners return from a corner  • The Gunners return from a corner.",
+  "392702": "The corner kings are here",
+  "392703": "Arsenal grab late equalizer against Manchester City  • Jurriën Timber scored in the 84th minute to make it 2-2 for Arsenal against Mancheste",
+  "392704": "Eberechi Eze assist  • Eberechi Eze provided an assist with a cross that sailed past Donnarumma's hands.",
+  "392705": "Donnarumma injury blow  • Donnarumma is injured.",
+  "392706": "Referee reviews the incident on the pitchside monitor"
  },
  "sent_recent": {
-  "392462": {
-   "msg_id": 15981,
-   "is_media": false,
-   "src_hash": "0fa12a6c78b4",
-   "body_hash": "f6e96db3b040"
-  },
-  "392463": {
-   "msg_id": 15982,
-   "is_media": true,
-   "src_hash": "1f27f2ac712c",
-   "body_hash": "d6613c723fd1"
-  },
-  "392464": {
-   "msg_id": 15983,
-   "is_media": false,
-   "src_hash": "dfd36a21e95f",
-   "body_hash": "6364b3dd9859"
-  },
-  "392465": {
-   "msg_id": 15984,
-   "is_media": false,
-   "src_hash": "62150257b5cd",
-   "body_hash": "a11cc6effe9e"
-  },
-  "392466": {
-   "msg_id": 15985,
-   "is_media": true,
-   "src_hash": "857415315102",
-   "body_hash": "c7e0b095ccee"
-  },
-  "392468": {
-   "msg_id": 15986,
-   "is_media": true,
-   "src_hash": "2bf4141ebcc7",
-   "body_hash": "6ac1b9e83f49"
-  },
-  "392469": {
-   "msg_id": 15987,
-   "is_media": false,
-   "src_hash": "f1358d9dcdca",
-   "body_hash": "f2422fe55c55"
-  },
-  "392470": {
-   "msg_id": 15988,
-   "is_media": false,
-   "src_hash": "c43c391132ae",
-   "body_hash": "fda923ccf695"
-  },
   "392471": {
    "msg_id": 15989,
    "is_media": false,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "e0233036966a",
    "body_hash": "cf19d609887d"
+  },
+  "392698": {
+   "msg_id": 16201,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "46ea57d9b1e1"
+  },
+  "392699": {
+   "msg_id": 16202,
+   "is_media": false,
+   "src_hash": "s:5c8ce68c7a3b",
+   "body_hash": "s:e4651c9ffca8"
+  },
+  "392701": {
+   "msg_id": 16203,
+   "is_media": false,
+   "src_hash": "ca4976aabb7b",
+   "body_hash": "d8337393b767"
+  },
+  "392702": {
+   "msg_id": 16204,
+   "is_media": false,
+   "src_hash": "c85b9607668e",
+   "body_hash": "0b11bab7dd22"
+  },
+  "392703": {
+   "msg_id": 16205,
+   "is_media": true,
+   "src_hash": "4228fe30ec55",
+   "body_hash": "8d8bcdae97b9"
+  },
+  "392704": {
+   "msg_id": 16206,
+   "is_media": false,
+   "src_hash": "340d897fb0ea",
+   "body_hash": "c7d0bd50af4d"
+  },
+  "392705": {
+   "msg_id": 16207,
+   "is_media": false,
+   "src_hash": "62065576d392",
+   "body_hash": "54863b7dd61f"
+  },
+  "392706": {
+   "msg_id": 16208,
+   "is_media": false,
+   "src_hash": "e61a485e251e",
+   "body_hash": "e24b05b480d3"
   }
  },
  "daily_clubs": {
