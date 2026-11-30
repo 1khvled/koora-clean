@@ -1,18 +1,6 @@
 {
- "offside": 392873,
+ "offside": 392875,
  "seen": [
-  "debd854093f6",
-  "0a2a288dfa65",
-  "8b602df8614a",
-  "cb2be5ce2f77",
-  "fab6a9f3c990",
-  "62b00e48954a",
-  "f1b0b4514f8b",
-  "16c3ec71f132",
-  "545a1a27e558",
-  "27c5d598b6bf",
-  "e0233036966a",
-  "cf19d609887d",
   "s:ea6f9aa39701",
   "46ea57d9b1e1",
   "s:5c8ce68c7a3b",
@@ -300,23 +288,24 @@
   "2fcd3764e886",
   "f527f2a254de",
   "eff36d2d0e6d",
-  "7f1ac25ff12d"
+  "7f1ac25ff12d",
+  "9308d1ac5639",
+  "c0d3896e8fc7",
+  "4b8560251283",
+  "05659600fdf7",
+  "abe84f3ad951",
+  "728faa62f57c",
+  "114c200f2e11",
+  "577aa7e3b734",
+  "ff302626ea67",
+  "11101e3f7a2a",
+  "6ec68bd8a06c",
+  "5c2731d8d16f"
  ],
  "seo_msg": 16361,
  "last_promo": 1796037938.325922,
- "post_retry": {
-  "392867": 3,
-  "392869": 2,
-  "392870": 1,
-  "392873": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "392641": 16138,
-  "392642": 16139,
-  "392644": 16140,
-  "392645": 16141,
-  "392646": 16142,
-  "392647": 16143,
   "392648": 16144,
   "392649": 16145,
   "392650": 16146,
@@ -510,7 +499,13 @@
   "392864": 16357,
   "392868": 16358,
   "392871": 16359,
-  "392872": 16360
+  "392872": 16360,
+  "392867": 16363,
+  "392869": 16364,
+  "392870": 16365,
+  "392873": 16366,
+  "392874": 16367,
+  "392875": 16368
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -518,8 +513,8 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 11
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -559,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد عرضيه": 1795985440,
-  "خوان اغليسياس": 1795987836,
-  "متقنه": 1795985440,
-  "اناستاسيووس دوفيكاس": 1795986661,
-  "اناستاسيووس": 1795986661,
-  "دوفيكاس": 1795987535,
   "اويارزابال": 1795989339,
   "لوكا سوتشيتش": 1795990019,
   "سوتشيتش": 1795986953,
@@ -681,10 +670,10 @@
   "التركي": 1796061898,
   "الممتاز": 1796057749,
   "تشكيله الفريقين": 1796058350,
-  "تشكيله": 1796058350,
+  "تشكيله": 1796064574,
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
-  "بشكتاش": 1796064242,
+  "بشكتاش": 1796064456,
   "طرابزون": 1796058989,
   "غوزتيبي": 1796058952,
   "طرابزون بصناعه": 1796058989,
@@ -736,35 +725,37 @@
   "باريش البير": 1796063869,
   "باريش": 1796063869,
   "البير": 1796063869,
-  "يلماز": 1796064143,
+  "يلماز": 1796064430,
   "يلماز بعد": 1796062875,
   "خطا فادح": 1796062875,
   "ويلفريد نديدي": 1796062875,
-  "شاكير يتصدي": 1796063962,
-  "شاكير": 1796063962,
-  "يتصدي": 1796063962,
-  "للتعادل": 1796063962,
-  "لوكاس توريرا": 1796064053,
-  "لوكاس": 1796064053,
-  "توريرا": 1796064053,
-  "كاملا": 1796063617,
-  "التعادل": 1796064242,
-  "اوركون كوكتشو": 1796064242,
-  "اوركون": 1796064242,
-  "كوكتشو": 1796064242,
+  "شاكير يتصدي": 1796064381,
+  "شاكير": 1796064381,
+  "يتصدي": 1796064381,
+  "للتعادل": 1796064381,
+  "لوكاس توريرا": 1796064408,
+  "لوكاس": 1796064408,
+  "توريرا": 1796064408,
+  "كاملا": 1796064483,
+  "التعادل": 1796064483,
+  "اوركون كوكتشو": 1796064456,
+  "اوركون": 1796064456,
+  "كوكتشو": 1796064456,
   "علي الطايير": 1796064237,
   "الطايير": 1796064237,
   "جول \r\n\r\nالتعادل": 1796064232,
-  "خطا اخر": 1796064143,
-  "بشكتاش لكن": 1796064143,
-  "يلماز يضيع": 1796064143,
-  "بغرابه": 1796064143
+  "خطا اخر": 1796064430,
+  "بشكتاش لكن": 1796064430,
+  "يلماز يضيع": 1796064430,
+  "بغرابه": 1796064430,
+  "تشكيله ايه": 1796064574,
+  "لمواجهه كالياري": 1796064574,
+  "لمواجهه": 1796064574,
+  "كالياري": 1796064574,
+  "لبشكتاش كاملا": 1796064483,
+  "لبشكتاش": 1796064483
  },
  "match_glossary": {
-  "Deportivo Alavés Kick-Off": 1795896360.9294717,
-  "Santiago Bernabéu": 1795897944.4395962,
-  "Ali Mohamed Ali": 1795896360.9294717,
-  "Senny Mayulu": 1795902045.3887818,
   "Drou Fernández": 1795897338.385049,
   "Inter Milan's": 1795897265.4243636,
   "Lautaro Martínez": 1795902332.3641334,
@@ -960,15 +951,13 @@
   "Tüpraş Stadium": 1796062365.3692071,
   "Free Palestine": 1796061870.7819571,
   "Barış Alper Yılmaz": 1796062876.2509134,
-  "Wilfred Ndidi": 1796062876.2509134
+  "Wilfred Ndidi": 1796062876.2509134,
+  "Dušan Vlahović": 1796064479.8200011,
+  "Orkun Kökçü": 1796064479.8200011,
+  "Another Besiktas": 1796064453.0563066,
+  "Lucas Torreira": 1796064427.177781
  },
  "parent_en": {
-  "392635": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
-  "392636": "Arsenal and Manchester City level at half-time  • Arsenal 1-1 Manchester City at the interval in the Premier League. ⚽ Kai Havertz scored, a",
-  "392637": "Hansi Flick sets new La Liga record  • Hansi Flick has become the manager with the most wins in his first 90 La Liga matches, securing 72 vi",
-  "392638": "Roma's second goal  • Soully scored Roma's second goal.",
-  "392640": "Kingsley Coman converts to Islam  • Kingsley Coman, the Al Nassr player, has embraced Islam.",
-  "392641": "Second half underway  • Hincapié comes on, replacing Calafiori.",
   "392642": "Roma net third goal  ⚽️ Soulé scored, assisted by Koné.",
   "392644": "Manchester City second goal",
   "392645": "Anzo  ⚽ Anzo scored for Anzo",
@@ -1162,45 +1151,15 @@
   "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error",
   "392868": "Full replay of the first Galatasaray goal",
   "392871": "Galatasaray level things against Beşiktaş  • Beşiktaş conceded an equalizer against Galatasaray.",
-  "392872": "Vlahović volley"
+  "392872": "Vlahović volley",
+  "392867": "Şakır denies Beşiktaş an equalizer",
+  "392869": "Lucas Torreira misses chance for Galatasaray",
+  "392870": "Defensive error lets Yılmaz miss • Another Besiktas error presented Yılmaz with a chance, but he wasted it bizarrely.",
+  "392873": "Besiktas equalize against Galatasaray  • 31st minute: Dušan Vlahović scored for Besiktas, assisted by Orkun Kökçü, making it 1-1.",
+  "392874": "Besiktas equalizer • The complete build-up and finish for the Besiktas equalizer.",
+  "392875": "Milan lineup announced for Cagliari clash  • AC Milan unveiled their starting lineup to face Cagliari."
  },
  "sent_recent": {
-  "392641": {
-   "msg_id": 16138,
-   "is_media": false,
-   "src_hash": "850aa8680559",
-   "body_hash": "864df4054423"
-  },
-  "392642": {
-   "msg_id": 16139,
-   "is_media": false,
-   "src_hash": "75997dad1ceb",
-   "body_hash": "5786939c5a2e"
-  },
-  "392644": {
-   "msg_id": 16140,
-   "is_media": false,
-   "src_hash": "744382146275",
-   "body_hash": "d57ea6e1dc8b"
-  },
-  "392645": {
-   "msg_id": 16141,
-   "is_media": false,
-   "src_hash": "s:9a8fefe16980",
-   "body_hash": "9ec1f2875b7f"
-  },
-  "392646": {
-   "msg_id": 16142,
-   "is_media": false,
-   "src_hash": "c733f1d6dd65",
-   "body_hash": "86728cebfb42"
-  },
-  "392647": {
-   "msg_id": 16143,
-   "is_media": false,
-   "src_hash": "7ec7652cdf23",
-   "body_hash": "eac6dd14da8f"
-  },
   "392648": {
    "msg_id": 16144,
    "is_media": false,
@@ -2364,6 +2323,42 @@
    "is_media": false,
    "src_hash": "eff36d2d0e6d",
    "body_hash": "7f1ac25ff12d"
+  },
+  "392867": {
+   "msg_id": 16363,
+   "is_media": true,
+   "src_hash": "9308d1ac5639",
+   "body_hash": "c0d3896e8fc7"
+  },
+  "392869": {
+   "msg_id": 16364,
+   "is_media": true,
+   "src_hash": "4b8560251283",
+   "body_hash": "05659600fdf7"
+  },
+  "392870": {
+   "msg_id": 16365,
+   "is_media": true,
+   "src_hash": "abe84f3ad951",
+   "body_hash": "728faa62f57c"
+  },
+  "392873": {
+   "msg_id": 16366,
+   "is_media": true,
+   "src_hash": "114c200f2e11",
+   "body_hash": "577aa7e3b734"
+  },
+  "392874": {
+   "msg_id": 16367,
+   "is_media": true,
+   "src_hash": "ff302626ea67",
+   "body_hash": "11101e3f7a2a"
+  },
+  "392875": {
+   "msg_id": 16368,
+   "is_media": true,
+   "src_hash": "6ec68bd8a06c",
+   "body_hash": "5c2731d8d16f"
   }
  },
  "daily_clubs": {
