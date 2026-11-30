@@ -1,12 +1,6 @@
 {
- "offside": 392848,
+ "offside": 392851,
  "seen": [
-  "848f9325c1e7",
-  "cb47c2ffbcf6",
-  "be22d2988bd4",
-  "6f0e7637323e",
-  "b2c868046d94",
-  "a4654041e9ca",
   "c00ee28339a8",
   "3dc5c5f01574",
   "bcbc4cff455d",
@@ -300,15 +294,18 @@
   "34c0a264a7f4",
   "98dbb02bbba5",
   "f415a6610d43",
-  "469698dc7236"
+  "469698dc7236",
+  "4965ea3c0943",
+  "affc0f0f9a3a",
+  "431c9ff3ce9b",
+  "661df9e6707a",
+  "8299f0fbd8c5",
+  "04decb5ab029"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392621": 16118,
-  "392622": 16119,
-  "392623": 16120,
   "392624": 16121,
   "392625": 16124,
   "392626": 16125,
@@ -505,7 +502,10 @@
   "392843": 16337,
   "392844": 16338,
   "392845": 16341,
-  "392848": 16342
+  "392848": 16342,
+  "392849": 16343,
+  "392850": 16344,
+  "392851": 16345
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 47,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جول \r\n\r\nالثانيي": 1795980033,
-  "الثانيي": 1795980033,
-  "لمسه اليد": 1795980640,
-  "فاخبرني بانها": 1795980640,
-  "وضعيه طبيعيه": 1795980640,
-  "هذه وضعيه": 1795980640,
-  "طبيعيه لحارس": 1795980640,
   "وليست لمهاجم": 1795980640,
   "بدايه المباراه": 1796054783,
   "منقوله عبر": 1795981841,
@@ -734,7 +727,7 @@
   "الي دعم": 1796053054,
   "بعد عشره": 1796053054,
   "الجوله الثالثه": 1796057749,
-  "طرابزون سبور": 1796057749,
+  "طرابزون سبور": 1796058952,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
   "الملك": 1796055640,
@@ -752,11 +745,17 @@
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
   "بشكتاش": 1796058350,
-  "طرابزون": 1796058649,
-  "غوزتيبي": 1796058649
+  "طرابزون": 1796058989,
+  "غوزتيبي": 1796058952,
+  "طرابزون بصناعه": 1796058989,
+  "اعادات": 1796058989,
+  "بصناعه": 1796058989,
+  "ارنست موتشي": 1796058952,
+  "ارنست": 1796058952,
+  "موتشي": 1796058952,
+  "اسيست": 1796058944
  },
  "match_glossary": {
-  "Bryan Madjo": 1795893387.5610023,
   "Buba Sangari": 1795894038.0895324,
   "Lief Davies": 1795893974.1735537,
   "Yohann Manzambi": 1795893974.1735537,
@@ -948,19 +947,17 @@
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
-  "Mohamed Salah": 1796055695.0665264,
+  "Mohamed Salah": 1796059061.3300118,
   "Mauricio Pochettino": 1796053058.13368,
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
   "Paris Saint-Germain": 1796057138.6892807,
   "Désiré Doué": 1796057138.6892807,
-  "Turkish Super Lig": 1796057753.7301853
+  "Turkish Super Lig": 1796057753.7301853,
+  "Ernest Muçi": 1796058985.806947
  },
  "parent_en": {
-  "392616": "Raphinha's 90+1' strike seals 5-1 Barcelona win  ⚽ Raphinha scored at 90+1', assisted by Lamine Yamal.",
-  "392617": "Arsenal draw",
-  "392618": "Havertz",
   "392619": "The Garbage Man",
   "392620": "Header text required",
   "392621": "Merino's headed assist  • Merino provided an assist with a header.",
@@ -1157,27 +1154,12 @@
   "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn ",
   "392844": "HT: Goztepe 0-0 Trabzonspor  • Goztepe and Trabzonspor go in level at the break in the Turkish Super Lig.",
   "392845": "Confirmed starting lineups for Beşiktaş against Galatasaray  • Official starting XIs announced for Beşiktaş versus Galatasaray.",
-  "392848": "Trabzonspor lead Göztepe  • Trabzonspor scored the first goal against Göztepe to make it 1-0."
+  "392848": "Trabzonspor lead Göztepe  • Trabzonspor scored the first goal against Göztepe to make it 1-0.",
+  "392849": "Ernest Muçi scores, assisted by Mohamed Salah  • Ernest Muçi scored, assisted by Mohamed Salah",
+  "392850": "Trabzonspor take the lead against Göztepe  • Ernest Muçi scored the opening goal in the 47th minute, assisted by Mohamed Salah, making it 1-",
+  "392851": "Replay of Trabzonspor goal created by Mohamed Salah  • Goal replay featuring the assist by Mohamed Salah"
  },
  "sent_recent": {
-  "392621": {
-   "msg_id": 16118,
-   "is_media": false,
-   "src_hash": "f7be96fc6fb8",
-   "body_hash": "6ccc59c7e6e1"
-  },
-  "392622": {
-   "msg_id": 16119,
-   "is_media": true,
-   "src_hash": "39676748d215",
-   "body_hash": "ce77318e3414"
-  },
-  "392623": {
-   "msg_id": 16120,
-   "is_media": true,
-   "src_hash": "1ca2bc59b498",
-   "body_hash": "517b82a6a1e1"
-  },
   "392624": {
    "msg_id": 16121,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "f415a6610d43",
    "body_hash": "469698dc7236"
+  },
+  "392849": {
+   "msg_id": 16343,
+   "is_media": false,
+   "src_hash": "4965ea3c0943",
+   "body_hash": "affc0f0f9a3a"
+  },
+  "392850": {
+   "msg_id": 16344,
+   "is_media": true,
+   "src_hash": "431c9ff3ce9b",
+   "body_hash": "661df9e6707a"
+  },
+  "392851": {
+   "msg_id": 16345,
+   "is_media": true,
+   "src_hash": "8299f0fbd8c5",
+   "body_hash": "04decb5ab029"
   }
  },
  "daily_clubs": {
