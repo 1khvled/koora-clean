@@ -1,10 +1,6 @@
 {
- "offside": 392862,
+ "offside": 392865,
  "seen": [
-  "fd34b42f0b49",
-  "6784f41ba036",
-  "769f86055de2",
-  "4f465c5f5084",
   "32f752d2b73f",
   "55fa29f1c541",
   "5b495b53436e",
@@ -300,14 +296,18 @@
   "6981fe805b72",
   "41acecf619a7",
   "583005ebb1f8",
-  "4d6081900414"
+  "4d6081900414",
+  "4ae9d8fdf662",
+  "8ad8923020cb",
+  "8964587dff03",
+  "e2d07918cab3"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
- "post_retry": {},
+ "post_retry": {
+  "392865": 1
+ },
  "msgmap": {
-  "392635": 16133,
-  "392636": 16134,
   "392637": 16135,
   "392638": 16136,
   "392640": 16137,
@@ -505,7 +505,9 @@
   "392856": 16352,
   "392860": 16353,
   "392861": 16354,
-  "392862": 16355
+  "392862": 16355,
+  "392863": 16356,
+  "392864": 16357
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,32 +515,32 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 42,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 45
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 20,
-   "fail": 34
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
-   "fail": 29
+   "ok": 29,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 48
+   "ok": 11,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
@@ -554,13 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "يصدر بيانا": 1795983669,
-  "علي القرارات": 1795983669,
-  "يشعر النادي": 1795983669,
-  "بخيبه امل": 1795983669,
-  "كبيره ازاء": 1795983669,
-  "القرارات التي": 1795983669,
-  "ركله حره": 1795984585,
   "مباشره": 1795984266,
   "سانتوس": 1795984266,
   "الفارق يتقلص": 1795984262,
@@ -705,7 +700,7 @@
   "تشكيله": 1796058350,
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
-  "بشكتاش": 1796062475,
+  "بشكتاش": 1796062897,
   "طرابزون": 1796058989,
   "غوزتيبي": 1796058952,
   "طرابزون بصناعه": 1796058989,
@@ -753,11 +748,16 @@
   "شوارع": 1796062414,
   "خطيره بشكتاش": 1796062369,
   "لكن تسلل": 1796062369,
-  "خطيره": 1796062369
+  "خطيره": 1796062369,
+  "باريش البير": 1796062897,
+  "باريش": 1796062897,
+  "البير": 1796062897,
+  "يلماز": 1796062897,
+  "يلماز بعد": 1796062875,
+  "خطا فادح": 1796062875,
+  "ويلفريد نديدي": 1796062875
  },
  "match_glossary": {
-  "Inter Milan": 1795902332.3641334,
-  "Stadio Giuseppe Meazza": 1795895449.4645739,
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
   "Santiago Bernabéu": 1795897944.4395962,
   "Ali Mohamed Ali": 1795896360.9294717,
@@ -955,11 +955,11 @@
   "Istanbul Derby Kicks": 1796061909.3718083,
   "Jaouad Badda": 1796061909.3718083,
   "Tüpraş Stadium": 1796062365.3692071,
-  "Free Palestine": 1796061870.7819571
+  "Free Palestine": 1796061870.7819571,
+  "Barış Alper Yılmaz": 1796062876.2509134,
+  "Wilfred Ndidi": 1796062876.2509134
  },
  "parent_en": {
-  "392630": "Malen",
-  "392631": "Rodrigo Mora assist",
   "392632": "Haaland shot saved by Raya  • Haaland hit a comfortable shot straight into the arms of Raya.",
   "392633": "Kai Havertz delivers again in a big game  • Kai Havertz scores in another marquee fixture.",
   "392634": "First half stoppage time announced  • 3 minutes of added time at the end of the first half.",
@@ -1157,21 +1157,11 @@
   "392856": "Atmosphere builds ahead of the Istanbul derby  • Electric atmosphere at Tüpraş Stadium ahead of the Istanbul derby between Beşiktaş and Gala",
   "392860": "Besiktas dangerous attack flagged offside  • Besiktas threatened, but the flag went up for offside.",
   "392861": "Galatasaray defence in shambles",
-  "392862": "Beşiktaş reach the penalty area  • Beşiktaş entered the penalty area for the third time."
+  "392862": "Beşiktaş reach the penalty area  • Beşiktaş entered the penalty area for the third time.",
+  "392863": "First goal Galatasaray vs Besiktas",
+  "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error"
  },
  "sent_recent": {
-  "392635": {
-   "msg_id": 16133,
-   "is_media": false,
-   "src_hash": "bd9abcf84e6e",
-   "body_hash": "dfc04b3bf401"
-  },
-  "392636": {
-   "msg_id": 16134,
-   "is_media": true,
-   "src_hash": "5b8a4b255753",
-   "body_hash": "9836ce262c58"
-  },
   "392637": {
    "msg_id": 16135,
    "is_media": true,
@@ -2359,6 +2349,18 @@
    "is_media": true,
    "src_hash": "583005ebb1f8",
    "body_hash": "4d6081900414"
+  },
+  "392863": {
+   "msg_id": 16356,
+   "is_media": false,
+   "src_hash": "4ae9d8fdf662",
+   "body_hash": "8ad8923020cb"
+  },
+  "392864": {
+   "msg_id": 16357,
+   "is_media": false,
+   "src_hash": "8964587dff03",
+   "body_hash": "e2d07918cab3"
   }
  },
  "daily_clubs": {
