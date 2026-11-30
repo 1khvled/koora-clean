@@ -1,8 +1,6 @@
 {
- "offside": 392852,
+ "offside": 392854,
  "seen": [
-  "c00ee28339a8",
-  "3dc5c5f01574",
   "bcbc4cff455d",
   "f7fea3771593",
   "36873fdd7ac6",
@@ -300,13 +298,14 @@
   "431c9ff3ce9b",
   "661df9e6707a",
   "8299f0fbd8c5",
-  "04decb5ab029"
+  "04decb5ab029",
+  "55287146d2f0",
+  "bb568450cf12"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392625": 16124,
   "392626": 16125,
   "392627": 16126,
   "392629": 16127,
@@ -505,7 +504,8 @@
   "392849": 16343,
   "392850": 16344,
   "392851": 16345,
-  "392852": 16346
+  "392852": 16346,
+  "392854": 16347
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وليست لمهاجم": 1795980640,
-  "بدايه المباراه": 1796054783,
-  "منقوله عبر": 1795981841,
-  "فارس عوض": 1795981841,
-  "بدايه": 1796054783,
-  "المباراه": 1796054783,
   "الدقيقه الخامسه": 1795982142,
   "البطاقه الحمراء": 1795982142,
   "الدقيقه": 1795982142,
@@ -753,7 +747,13 @@
   "ارنست موتشي": 1796058952,
   "ارنست": 1796058952,
   "موتشي": 1796058952,
-  "اسيست": 1796058944
+  "اسيست": 1796058944,
+  "اربعه دقايق": 1796061036,
+  "ثلاثه": 1796061036,
+  "اربعه": 1796061036,
+  "دقايق": 1796061036,
+  "مباراه": 1796061036,
+  "وليتشي": 1796061036
  },
  "match_glossary": {
   "Buba Sangari": 1795894038.0895324,
@@ -958,7 +958,6 @@
   "Ernest Muçi": 1796058985.806947
  },
  "parent_en": {
-  "392620": "Header text required",
   "392621": "Merino's headed assist  • Merino provided an assist with a header.",
   "392622": "Goal replay for Barcelona's fifth  • Replay of the 5th goal for Barcelona.",
   "392623": "Barcelona cruise to victory over Deportivo La Coruña  • Deportivo La Coruña 1-5 Barcelona • Pierre-Emerick Aubameyang scored twice for Depor",
@@ -1157,15 +1156,10 @@
   "392849": "Ernest Muçi scores, assisted by Mohamed Salah  • Ernest Muçi scored, assisted by Mohamed Salah",
   "392850": "Trabzonspor take the lead against Göztepe  • Ernest Muçi scored the opening goal in the 47th minute, assisted by Mohamed Salah, making it 1-",
   "392851": "Replay of Trabzonspor goal created by Mohamed Salah  • Goal replay featuring the assist by Mohamed Salah",
-  "392852": "❤️❤️"
+  "392852": "❤️❤️",
+  "392854": "Three goals in under four minutes in Atalanta and Lecce game  • Three goals were scored in under four minutes during the match between Atala"
  },
  "sent_recent": {
-  "392625": {
-   "msg_id": 16124,
-   "is_media": false,
-   "src_hash": "884f491567a4",
-   "body_hash": "fe74d2ddfc48"
-  },
   "392626": {
    "msg_id": 16125,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "392854": {
+   "msg_id": 16347,
+   "is_media": true,
+   "src_hash": "55287146d2f0",
+   "body_hash": "bb568450cf12"
   }
  },
  "daily_clubs": {
