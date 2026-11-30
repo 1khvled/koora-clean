@@ -1,8 +1,6 @@
 {
- "offside": 392831,
+ "offside": 392833,
  "seen": [
-  "d6c856917bff",
-  "e9d98180086a",
   "f77f44ab433c",
   "bcf3314c58a9",
   "caac78656720",
@@ -300,13 +298,14 @@
   "d4549980c436",
   "6e601cce47a6",
   "590872e228d7",
-  "5085ef410bd9"
+  "5085ef410bd9",
+  "49722f7e8bf9",
+  "0248970ae3c7"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392596": 16105,
   "392597": 16106,
   "392600": 16107,
   "392601": 16108,
@@ -505,7 +504,8 @@
   "392828": 16323,
   "392829": 16325,
   "392830": 16326,
-  "392831": 16327
+  "392831": 16327,
+  "392833": 16328
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سانتياغو": 1795978623,
-  "كاسترو": 1795978623,
-  "الجوله الثالثه": 1795988458,
   "سانتياغو كاسترو": 1795978955,
   "تقنيه الفيديو": 1795978908,
   "توكد صحه": 1795978908,
@@ -753,7 +750,10 @@
   "لجايزه": 1796043750,
   "كريستيانو": 1796044354,
   "تدريبات": 1796044354,
-  "النصر": 1796044354
+  "النصر": 1796044354,
+  "يرحب بابنه": 1796044941,
+  "الاسطوره": 1796044941,
+  "بابنه": 1796044941
  },
  "match_glossary": {
   "Germán Valera": 1795894038.0895324,
@@ -943,7 +943,7 @@
   "Isaac Romero": 1795990008.2358003,
   "Ange Postecoglou": 1795992031.7318835,
   "Cristiano Junior": 1796044361.0910673,
-  "Cristiano Ronaldo": 1795992031.7318835,
+  "Cristiano Ronaldo": 1796044946.7315166,
   "Luka Modrić": 1795995343.226056,
   "Egyptian Premier League": 1795995343.226056,
   "Ibrahim Fayek": 1795995343.226056,
@@ -958,7 +958,6 @@
   "Ibrahim Maza": 1796039446.466218
  },
  "parent_en": {
-  "392583": "Gordon misses  • Gordon missed a chance.",
   "392584": "Raphinha's fourth goal powers Barcelona to 4-1 win over Deportivo La Coruña  ⚽ Raphinha scored the fourth goal for Barcelona in the 83rd min",
   "392585": "Manchester City came close",
   "392593": "Manchester City opening goal  • Manchester City scored the first goal.",
@@ -1157,15 +1156,10 @@
   "392828": "Referee appointments for Wednesday fixtures  • Chris Kavanagh will referee Manchester City against Leeds on Wednesday. • Darren England will",
   "392829": "Ibrahim Maza commits future to Bayer Leverkusen  • Ibrahim Maza has signed a contract extension with Bayer Leverkusen running until 2031.",
   "392830": "Premier League round 12 player of the week nominees announced",
-  "392831": "Cristiano Junior in training  • Cristiano Junior during Al Nassr training today."
+  "392831": "Cristiano Junior in training  • Cristiano Junior during Al Nassr training today.",
+  "392833": "Cristiano Ronaldo welcomes his son  • Cristiano Ronaldo welcomes his son."
  },
  "sent_recent": {
-  "392596": {
-   "msg_id": 16105,
-   "is_media": false,
-   "src_hash": "c5832343805b",
-   "body_hash": "addc8b8301c1"
-  },
   "392597": {
    "msg_id": 16106,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "590872e228d7",
    "body_hash": "5085ef410bd9"
+  },
+  "392833": {
+   "msg_id": 16328,
+   "is_media": true,
+   "src_hash": "49722f7e8bf9",
+   "body_hash": "0248970ae3c7"
   }
  },
  "daily_clubs": {
