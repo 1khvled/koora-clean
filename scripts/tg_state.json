@@ -1,8 +1,6 @@
 {
- "offside": 392829,
+ "offside": 392830,
  "seen": [
-  "02e0d2dddd37",
-  "aebea3693aa6",
   "61dd1cb87a30",
   "9c4ca12626ba",
   "d6c856917bff",
@@ -300,13 +298,14 @@
   "1be9e5147d45",
   "74f6bbda97e3",
   "8a64fe931784",
-  "ad59e6eae930"
+  "ad59e6eae930",
+  "d4549980c436",
+  "6e601cce47a6"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392594": 16103,
   "392595": 16104,
   "392596": 16105,
   "392597": 16106,
@@ -505,7 +504,8 @@
   "392826": 16317,
   "392827": 16321,
   "392828": 16323,
-  "392829": 16325
+  "392829": 16325,
+  "392830": 16326
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعاده": 1795986975,
-  "كونستانتينوس كاريتساس": 1795984251,
-  "كونستانتينوس": 1795980101,
-  "كاريتساس": 1795978031,
-  "جول \r\n\r\nالرابع": 1795978623,
   "روما\r\n\r\nسانتياغو": 1795978623,
   "كاسترو\r\nاسيسست": 1795978623,
   "الرابع": 1795978623,
@@ -667,7 +662,7 @@
   "جونيور يسجل": 1795985520,
   "جونيور": 1795985520,
   "مسيرته": 1795985516,
-  "الجوله": 1795985739,
+  "الجوله": 1796043750,
   "الثالثه": 1795984844,
   "روبن فارغاس": 1795985739,
   "اسيسست خوان": 1795985171,
@@ -753,7 +748,12 @@
   "ابراهيم مازا": 1796039440,
   "يجدد عقده": 1796039440,
   "حتي عام": 1796039440,
-  "غييرمو": 1796039440
+  "غييرمو": 1796039440,
+  "المرشحون لجايزه": 1796043750,
+  "لاعب الجوله": 1796043750,
+  "الثانيه عشر": 1796043750,
+  "المرشحون": 1796043750,
+  "لجايزه": 1796043750
  },
  "match_glossary": {
   "Germán Valera": 1795894038.0895324,
@@ -958,7 +958,6 @@
   "Ibrahim Maza": 1796039446.466218
  },
  "parent_en": {
-  "392581": "Roma vs Monza underway  • Roma face Monza at Stadio Olimpico in Serie A.",
   "392582": "Gordon off, Ademiy on • Gordon was substituted for Ademiy in the 84th minute.",
   "392583": "Gordon misses  • Gordon missed a chance.",
   "392584": "Raphinha's fourth goal powers Barcelona to 4-1 win over Deportivo La Coruña  ⚽ Raphinha scored the fourth goal for Barcelona in the 83rd min",
@@ -1157,15 +1156,10 @@
   "392826": "Franshisku Farioli's brace lifts Porto past Sporting CP  • Porto have won all 12 league games this season after clinching the title last sea",
   "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo",
   "392828": "Referee appointments for Wednesday fixtures  • Chris Kavanagh will referee Manchester City against Leeds on Wednesday. • Darren England will",
-  "392829": "Ibrahim Maza commits future to Bayer Leverkusen  • Ibrahim Maza has signed a contract extension with Bayer Leverkusen running until 2031."
+  "392829": "Ibrahim Maza commits future to Bayer Leverkusen  • Ibrahim Maza has signed a contract extension with Bayer Leverkusen running until 2031.",
+  "392830": "Premier League round 12 player of the week nominees announced"
  },
  "sent_recent": {
-  "392594": {
-   "msg_id": 16103,
-   "is_media": false,
-   "src_hash": "s:f59004dc0973",
-   "body_hash": "s:d0375a2211a7"
-  },
   "392595": {
    "msg_id": 16104,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "8a64fe931784",
    "body_hash": "ad59e6eae930"
+  },
+  "392830": {
+   "msg_id": 16326,
+   "is_media": true,
+   "src_hash": "d4549980c436",
+   "body_hash": "6e601cce47a6"
   }
  },
  "daily_clubs": {
