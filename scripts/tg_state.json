@@ -1,8 +1,6 @@
 {
- "offside": 392844,
+ "offside": 392845,
  "seen": [
-  "95e70305c2e5",
-  "12430a4037e1",
   "78bba6b93d0f",
   "f6a5f7c1958f",
   "848f9325c1e7",
@@ -300,13 +298,14 @@
   "deec73f6cacd",
   "82046ff23d8d",
   "4c3996cd1a1a",
-  "8592e71a3df6"
+  "8592e71a3df6",
+  "34c0a264a7f4",
+  "98dbb02bbba5"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392619": 16116,
   "392620": 16117,
   "392621": 16118,
   "392622": 16119,
@@ -505,7 +504,8 @@
   "392841": 16335,
   "392842": 16336,
   "392843": 16337,
-  "392844": 16338
+  "392844": 16338,
+  "392845": 16341
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قلقا جدا": 1795980094,
-  "اتخذ القرار": 1795980094,
-  "اراها": 1795980094,
-  "الاعاده": 1795980070,
-  "سجله نيكو": 1795980038,
   "شلوتربيك": 1795980038,
   "راسيه": 1795980038,
   "جول \r\n\r\nالثانيي": 1795980033,
@@ -753,7 +748,12 @@
   "الان مرحله": 1796057135,
   "نهايه": 1796057749,
   "التركي": 1796057749,
-  "الممتاز": 1796057749
+  "الممتاز": 1796057749,
+  "تشكيله الفريقين": 1796058350,
+  "تشكيله": 1796058350,
+  "الفريقين": 1796058350,
+  "الرسميه": 1796058350,
+  "بشكتاش": 1796058350
  },
  "match_glossary": {
   "Bryan Madjo": 1795893387.5610023,
@@ -958,7 +958,6 @@
   "Turkish Super Lig": 1796057753.7301853
  },
  "parent_en": {
-  "392604": "Roma take the lead  • Roma scored their first goal.",
   "392614": "Lamine and Raphinha lead the way  • Lamine Yamal contributed three goal involvements. • Raphinha scored a hat-trick.",
   "392616": "Raphinha's 90+1' strike seals 5-1 Barcelona win  ⚽ Raphinha scored at 90+1', assisted by Lamine Yamal.",
   "392617": "Arsenal draw",
@@ -1157,15 +1156,10 @@
   "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by",
   "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah.",
   "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn ",
-  "392844": "HT: Goztepe 0-0 Trabzonspor  • Goztepe and Trabzonspor go in level at the break in the Turkish Super Lig."
+  "392844": "HT: Goztepe 0-0 Trabzonspor  • Goztepe and Trabzonspor go in level at the break in the Turkish Super Lig.",
+  "392845": "Confirmed starting lineups for Beşiktaş against Galatasaray  • Official starting XIs announced for Beşiktaş versus Galatasaray."
  },
  "sent_recent": {
-  "392619": {
-   "msg_id": 16116,
-   "is_media": false,
-   "src_hash": "s:62e4a953e9a9",
-   "body_hash": "4e870ed461cf"
-  },
   "392620": {
    "msg_id": 16117,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "4c3996cd1a1a",
    "body_hash": "8592e71a3df6"
+  },
+  "392845": {
+   "msg_id": 16341,
+   "is_media": true,
+   "src_hash": "34c0a264a7f4",
+   "body_hash": "98dbb02bbba5"
   }
  },
  "daily_clubs": {
