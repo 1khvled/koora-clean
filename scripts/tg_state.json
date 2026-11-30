@@ -1,8 +1,6 @@
 {
- "offside": 392888,
+ "offside": 392889,
  "seen": [
-  "s:9a1b4b69283e",
-  "d0080c162d9f",
   "2065396260c5",
   "1cc58db4d289",
   "cbae44d7caa3",
@@ -300,13 +298,14 @@
   "ed893015e2bb",
   "291886a6aac8",
   "19d92e57da1c",
-  "6fc740d9c9b8"
+  "6fc740d9c9b8",
+  "b939d666c533",
+  "5af784c67a70"
  ],
  "seo_msg": 16361,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392659": 16156,
   "392660": 16157,
   "392661": 16158,
   "392662": 16159,
@@ -505,7 +504,8 @@
   "392883": 16375,
   "392886": 16376,
   "392887": 16377,
-  "392888": 16378
+  "392888": 16378,
+  "392889": 16379
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست لوسين": 1795989033,
-  "لوسين": 1795989033,
   "اغوميي": 1795989033,
   "يوسف فوفاانا": 1795989029,
   "فوفاانا": 1795989029,
@@ -643,8 +641,8 @@
   "تمزق الرباط": 1796057135,
   "الصليبي وبدا": 1796057135,
   "الان مرحله": 1796057135,
-  "نهايه": 1796068851,
-  "التركي": 1796064673,
+  "نهايه": 1796069144,
+  "التركي": 1796069144,
   "الممتاز": 1796064673,
   "تشكيله الفريقين": 1796058350,
   "تشكيله": 1796064574,
@@ -676,8 +674,8 @@
   "بدايه": 1796068445,
   "ديربي": 1796068851,
   "اسطنبول": 1796061898,
-  "نهايه المباراه": 1796061874,
-  "المباراه": 1796061874,
+  "نهايه المباراه": 1796069144,
+  "المباراه": 1796069144,
   "ترفع لافته": 1796061867,
   "الحريه لفلسطين": 1796061867,
   "جماهير": 1796061867,
@@ -753,7 +751,9 @@
   "اونيبول دوموس": 1796068445,
   "بعد خطا": 1796068737,
   "حارس كالياري": 1796068737,
-  "نهايه ديربي": 1796068851
+  "نهايه ديربي": 1796068851,
+  "التركي بعد": 1796069144,
+  "ترتيب": 1796069144
  },
  "match_glossary": {
   "Mariano Díaz": 1795903002.5285814,
@@ -938,7 +938,7 @@
   "Amer Al-Khudairi": 1796055695.0665264,
   "Paris Saint-Germain": 1796057138.6892807,
   "Désiré Doué": 1796057138.6892807,
-  "Turkish Super Lig": 1796061909.3718083,
+  "Turkish Super Lig": 1796069148.5117137,
   "Ernest Muçi": 1796061876.8565543,
   "Renato Veiga": 1796061352.822522,
   "Renato Veiga's": 1796061352.822522,
@@ -958,7 +958,6 @@
   "Adrien Rabiot": 1796068737.8626668
  },
  "parent_en": {
-  "392654": "Crucial defensive block denies Timber  • Quansah made a vital clearance to stop Timber.",
   "392655": "Manchester City dominate",
   "392656": "Anderson misses the target  • Andersson fired a poor shot wide of Raya's goal.",
   "392658": "Enzo Fernández masterclass  • Enzo Fernández put in a brilliant display.",
@@ -1157,15 +1156,10 @@
   "392883": "Shaqiri denies Trossard shot  • Shaqiri pulls off a save to deny Trossard's shot.",
   "392886": "Uğurcan Çakır claims man of the match",
   "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper.",
-  "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored."
+  "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored.",
+  "392889": "Turkish Super Lig standings update  • Latest league standings following the match."
  },
  "sent_recent": {
-  "392659": {
-   "msg_id": 16156,
-   "is_media": false,
-   "src_hash": "33c299f7a4af",
-   "body_hash": "96e7b3f658fa"
-  },
   "392660": {
    "msg_id": 16157,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "19d92e57da1c",
    "body_hash": "6fc740d9c9b8"
+  },
+  "392889": {
+   "msg_id": 16379,
+   "is_media": true,
+   "src_hash": "b939d666c533",
+   "body_hash": "5af784c67a70"
   }
  },
  "daily_clubs": {
