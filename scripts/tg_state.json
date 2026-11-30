@@ -1,8 +1,6 @@
 {
- "offside": 392887,
+ "offside": 392888,
  "seen": [
-  "0a507ad4231d",
-  "e28bbd5a5491",
   "s:9a1b4b69283e",
   "d0080c162d9f",
   "2065396260c5",
@@ -300,13 +298,14 @@
   "b612a5fe9ccc",
   "f7036c8a52da",
   "ed893015e2bb",
-  "291886a6aac8"
+  "291886a6aac8",
+  "19d92e57da1c",
+  "6fc740d9c9b8"
  ],
  "seo_msg": 16361,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392658": 16155,
   "392659": 16156,
   "392660": 16157,
   "392661": 16158,
@@ -505,7 +504,8 @@
   "392882": 16374,
   "392883": 16375,
   "392886": 16376,
-  "392887": 16377
+  "392887": 16377,
+  "392888": 16378
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 8
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 22,
-   "fail": 38
+   "ok": 19,
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اغومي": 1795989038,
   "اسيسست لوسين": 1795989033,
   "لوسين": 1795989033,
   "اغوميي": 1795989033,
@@ -633,7 +632,7 @@
   "اننا بحاجه": 1796053054,
   "الي دعم": 1796053054,
   "بعد عشره": 1796053054,
-  "الجوله الثالثه": 1796068445,
+  "الجوله الثالثه": 1796068851,
   "طرابزون سبور": 1796061874,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
@@ -644,7 +643,7 @@
   "تمزق الرباط": 1796057135,
   "الصليبي وبدا": 1796057135,
   "الان مرحله": 1796057135,
-  "نهايه": 1796064673,
+  "نهايه": 1796068851,
   "التركي": 1796064673,
   "الممتاز": 1796064673,
   "تشكيله الفريقين": 1796058350,
@@ -675,7 +674,7 @@
   "يراقب": 1796061346,
   "بدايه ديربي": 1796061898,
   "بدايه": 1796068445,
-  "ديربي": 1796061898,
+  "ديربي": 1796068851,
   "اسطنبول": 1796061898,
   "نهايه المباراه": 1796061874,
   "المباراه": 1796061874,
@@ -700,7 +699,7 @@
   "خطيره بشكتاش": 1796062369,
   "لكن تسلل": 1796062369,
   "خطيره": 1796062369,
-  "باريش البير": 1796064673,
+  "باريش البير": 1796068851,
   "باريش": 1796063869,
   "البير": 1796063869,
   "يلماز": 1796064430,
@@ -716,7 +715,7 @@
   "توريرا": 1796065579,
   "كاملا": 1796064483,
   "التعادل": 1796064483,
-  "اوركون كوكتشو": 1796064673,
+  "اوركون كوكتشو": 1796068851,
   "اوركون": 1796064456,
   "كوكتشو": 1796064456,
   "علي الطايير": 1796064237,
@@ -753,7 +752,8 @@
   "عامر عبد": 1796068445,
   "اونيبول دوموس": 1796068445,
   "بعد خطا": 1796068737,
-  "حارس كالياري": 1796068737
+  "حارس كالياري": 1796068737,
+  "نهايه ديربي": 1796068851
  },
  "match_glossary": {
   "Mariano Díaz": 1795903002.5285814,
@@ -946,10 +946,10 @@
   "Jaouad Badda": 1796061909.3718083,
   "Tüpraş Stadium": 1796062365.3692071,
   "Free Palestine": 1796061870.7819571,
-  "Barış Alper Yılmaz": 1796064680.4020002,
+  "Barış Alper Yılmaz": 1796068860.3479168,
   "Wilfred Ndidi": 1796065615.6440716,
-  "Dušan Vlahović": 1796064680.4020002,
-  "Orkun Kökçü": 1796064680.4020002,
+  "Dušan Vlahović": 1796068860.3479168,
+  "Orkun Kökçü": 1796068860.3479168,
   "Another Besiktas": 1796064453.0563066,
   "Lucas Torreira": 1796065611.1416886,
   "Junior Olayitan": 1796065615.6440716,
@@ -958,7 +958,6 @@
   "Adrien Rabiot": 1796068737.8626668
  },
  "parent_en": {
-  "392653": "Unbelievable miss for Manchester City  • Manchester City somehow squandered the chance to score a third goal.",
   "392654": "Crucial defensive block denies Timber  • Quansah made a vital clearance to stop Timber.",
   "392655": "Manchester City dominate",
   "392656": "Anderson misses the target  • Andersson fired a poor shot wide of Raya's goal.",
@@ -1157,15 +1156,10 @@
   "392882": "Besiktas miss a second goal  • Besiktas missed a chance to score their second goal.",
   "392883": "Shaqiri denies Trossard shot  • Shaqiri pulls off a save to deny Trossard's shot.",
   "392886": "Uğurcan Çakır claims man of the match",
-  "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper."
+  "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper.",
+  "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored."
  },
  "sent_recent": {
-  "392658": {
-   "msg_id": 16155,
-   "is_media": true,
-   "src_hash": "2adb90206426",
-   "body_hash": "e806fee6a1f3"
-  },
   "392659": {
    "msg_id": 16156,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "ed893015e2bb",
    "body_hash": "291886a6aac8"
+  },
+  "392888": {
+   "msg_id": 16378,
+   "is_media": true,
+   "src_hash": "19d92e57da1c",
+   "body_hash": "6fc740d9c9b8"
   }
  },
  "daily_clubs": {
