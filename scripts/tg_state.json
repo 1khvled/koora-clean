@@ -1,8 +1,6 @@
 {
- "offside": 392843,
+ "offside": 392844,
  "seen": [
-  "0aa4471059db",
-  "a34e3aaacdcf",
   "95e70305c2e5",
   "12430a4037e1",
   "78bba6b93d0f",
@@ -300,13 +298,14 @@
   "f8e64c834757",
   "8a32649b9b0d",
   "deec73f6cacd",
-  "82046ff23d8d"
+  "82046ff23d8d",
+  "4c3996cd1a1a",
+  "8592e71a3df6"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392618": 16115,
   "392619": 16116,
   "392620": 16117,
   "392621": 16118,
@@ -505,7 +504,8 @@
   "392840": 16334,
   "392841": 16335,
   "392842": 16336,
-  "392843": 16337
+  "392843": 16337,
+  "392844": 16338
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحاديه": 1795980101,
-  "بالنسبه للركله": 1795980094,
-  "كنت بوضوح": 1795980094,
   "قلقا جدا": 1795980094,
   "اتخذ القرار": 1795980094,
   "اراها": 1795980094,
@@ -629,7 +626,7 @@
   "كوومو": 1795984577,
   "جونيور يسجل": 1795985520,
   "مسيرته": 1795985516,
-  "الجوله": 1796043750,
+  "الجوله": 1796057749,
   "الثالثه": 1795984844,
   "روبن فارغاس": 1795985739,
   "اسيسست خوان": 1795985171,
@@ -743,8 +740,8 @@
   "اننا بحاجه": 1796053054,
   "الي دعم": 1796053054,
   "بعد عشره": 1796053054,
-  "الجوله الثالثه": 1796054783,
-  "طرابزون سبور": 1796054783,
+  "الجوله الثالثه": 1796057749,
+  "طرابزون سبور": 1796057749,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
   "الملك": 1796055640,
@@ -753,10 +750,12 @@
   "ناجحه لعلاج": 1796057135,
   "تمزق الرباط": 1796057135,
   "الصليبي وبدا": 1796057135,
-  "الان مرحله": 1796057135
+  "الان مرحله": 1796057135,
+  "نهايه": 1796057749,
+  "التركي": 1796057749,
+  "الممتاز": 1796057749
  },
  "match_glossary": {
-  "Unai Emery": 1795893387.5610023,
   "Bryan Madjo": 1795893387.5610023,
   "Buba Sangari": 1795894038.0895324,
   "Lief Davies": 1795893974.1735537,
@@ -955,10 +954,10 @@
   "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
   "Paris Saint-Germain": 1796057138.6892807,
-  "Désiré Doué": 1796057138.6892807
+  "Désiré Doué": 1796057138.6892807,
+  "Turkish Super Lig": 1796057753.7301853
  },
  "parent_en": {
-  "392603": "Havertz misses equaliser  • Havertz missed a chance to equalise.",
   "392604": "Roma take the lead  • Roma scored their first goal.",
   "392614": "Lamine and Raphinha lead the way  • Lamine Yamal contributed three goal involvements. • Raphinha scored a hat-trick.",
   "392616": "Raphinha's 90+1' strike seals 5-1 Barcelona win  ⚽ Raphinha scored at 90+1', assisted by Lamine Yamal.",
@@ -1157,15 +1156,10 @@
   "392840": "Mauricio Pochettino calls for fan backing  • Mauricio Pochettino said that after ten days he cannot claim to love the club more than anyone ",
   "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by",
   "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah.",
-  "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn "
+  "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn ",
+  "392844": "HT: Goztepe 0-0 Trabzonspor  • Goztepe and Trabzonspor go in level at the break in the Turkish Super Lig."
  },
  "sent_recent": {
-  "392618": {
-   "msg_id": 16115,
-   "is_media": false,
-   "src_hash": "8f56ce4e9ef9",
-   "body_hash": "s:01cf7b42e4d7"
-  },
   "392619": {
    "msg_id": 16116,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "deec73f6cacd",
    "body_hash": "82046ff23d8d"
+  },
+  "392844": {
+   "msg_id": 16338,
+   "is_media": true,
+   "src_hash": "4c3996cd1a1a",
+   "body_hash": "8592e71a3df6"
   }
  },
  "daily_clubs": {
