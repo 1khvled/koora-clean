@@ -1,8 +1,6 @@
 {
- "offside": 392842,
+ "offside": 392843,
  "seen": [
-  "30e1fd2d3432",
-  "2060b5b9c988",
   "0aa4471059db",
   "a34e3aaacdcf",
   "95e70305c2e5",
@@ -300,13 +298,14 @@
   "7078e14155ea",
   "eec4e918afab",
   "f8e64c834757",
-  "8a32649b9b0d"
+  "8a32649b9b0d",
+  "deec73f6cacd",
+  "82046ff23d8d"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392617": 16114,
   "392618": 16115,
   "392619": 16116,
   "392620": 16117,
@@ -505,7 +504,8 @@
   "392839": 16333,
   "392840": 16334,
   "392841": 16335,
-  "392842": 16336
+  "392842": 16336,
+  "392843": 16337
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بحمايه كبيره": 1795979742,
-  "لكن هذه": 1795979742,
-  "كره القدم": 1795979742,
-  "بحمايه": 1795979742,
-  "كبيره": 1795979742,
-  "الجوله الحاديه": 1795984251,
   "الحاديه": 1795980101,
   "بالنسبه للركله": 1795980094,
   "كنت بوضوح": 1795980094,
@@ -753,11 +747,15 @@
   "طرابزون سبور": 1796054783,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
-  "الملك": 1796055640
+  "الملك": 1796055640,
+  "يعلن خضوع": 1796057135,
+  "لعمليه جراحيه": 1796057135,
+  "ناجحه لعلاج": 1796057135,
+  "تمزق الرباط": 1796057135,
+  "الصليبي وبدا": 1796057135,
+  "الان مرحله": 1796057135
  },
  "match_glossary": {
-  "Oliver Provstgaard": 1795892149.3832583,
-  "The Senegal": 1795893031.528564,
   "Unai Emery": 1795893387.5610023,
   "Bryan Madjo": 1795893387.5610023,
   "Buba Sangari": 1795894038.0895324,
@@ -955,10 +953,11 @@
   "Mauricio Pochettino": 1796053058.13368,
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
-  "Amer Al-Khudairi": 1796055695.0665264
+  "Amer Al-Khudairi": 1796055695.0665264,
+  "Paris Saint-Germain": 1796057138.6892807,
+  "Désiré Doué": 1796057138.6892807
  },
  "parent_en": {
-  "392602": "Full replay of Manchester City's first goal",
   "392603": "Havertz misses equaliser  • Havertz missed a chance to equalise.",
   "392604": "Roma take the lead  • Roma scored their first goal.",
   "392614": "Lamine and Raphinha lead the way  • Lamine Yamal contributed three goal involvements. • Raphinha scored a hat-trick.",
@@ -1157,15 +1156,10 @@
   "392839": "Mauricio Pochettino reflects on defeat  • Mauricio Pochettino admitted his side must analyze the reasons behind the loss and how it unfolded",
   "392840": "Mauricio Pochettino calls for fan backing  • Mauricio Pochettino said that after ten days he cannot claim to love the club more than anyone ",
   "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by",
-  "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah."
+  "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah.",
+  "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn "
  },
  "sent_recent": {
-  "392617": {
-   "msg_id": 16114,
-   "is_media": false,
-   "src_hash": "d7e2e72d1c3c",
-   "body_hash": "2472afd4da0e"
-  },
   "392618": {
    "msg_id": 16115,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f8e64c834757",
    "body_hash": "8a32649b9b0d"
+  },
+  "392843": {
+   "msg_id": 16337,
+   "is_media": true,
+   "src_hash": "deec73f6cacd",
+   "body_hash": "82046ff23d8d"
   }
  },
  "daily_clubs": {
