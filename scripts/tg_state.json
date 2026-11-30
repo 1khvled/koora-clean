@@ -1,8 +1,6 @@
 {
- "offside": 392891,
+ "offside": 392892,
  "seen": [
-  "04df5e314860",
-  "f4f47264949d",
   "431592a470a9",
   "c9ba678bea2d",
   "91523cf5f2aa",
@@ -300,13 +298,14 @@
   "e6c0f223e41d",
   "16014aa36014",
   "e20493fde917",
-  "7f367641c302"
+  "7f367641c302",
+  "1f122d173a11",
+  "59b849ded602"
  ],
  "seo_msg": 16382,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392662": 16159,
   "392663": 16160,
   "392664": 16161,
   "392665": 16162,
@@ -505,7 +504,8 @@
   "392888": 16378,
   "392889": 16379,
   "392890": 16380,
-  "392891": 16381
+  "392891": 16381,
+  "392892": 16384
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ديااز": 1795989333,
-  "اسيسست بيكيه": 1795989658,
-  "بيكيه": 1795989975,
   "فيرناندييز": 1795989658,
   "جول \r\n\r\nالراابع": 1795989652,
   "الراابع": 1795989652,
@@ -621,7 +618,7 @@
   "اننا بحاجه": 1796053054,
   "الي دعم": 1796053054,
   "بعد عشره": 1796053054,
-  "الجوله الثالثه": 1796068851,
+  "الجوله الثالثه": 1796070973,
   "طرابزون سبور": 1796061874,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
@@ -632,7 +629,7 @@
   "تمزق الرباط": 1796057135,
   "الصليبي وبدا": 1796057135,
   "الان مرحله": 1796057135,
-  "نهايه": 1796069144,
+  "نهايه": 1796070973,
   "التركي": 1796069144,
   "الممتاز": 1796064673,
   "تشكيله الفريقين": 1796058350,
@@ -717,7 +714,7 @@
   "تشكيله ايه": 1796064574,
   "لمواجهه كالياري": 1796064574,
   "لمواجهه": 1796064574,
-  "كالياري": 1796068737,
+  "كالياري": 1796070973,
   "لبشكتاش كاملا": 1796064483,
   "لبشكتاش": 1796065614,
   "تسديده قويه": 1796065579,
@@ -753,7 +750,10 @@
   "اضاع هذه": 1796069745,
   "غونزالرو": 1796069745,
   "راموس": 1796069745,
-  "الفرصه": 1796069745
+  "الفرصه": 1796069745,
+  "الجوله": 1796070973,
+  "الثالثه": 1796070973,
+  "اللقاء": 1796070973
  },
  "match_glossary": {
   "Drew Fernández": 1795902045.3887818,
@@ -953,12 +953,11 @@
   "Junior Olayitan": 1796065615.6440716,
   "Unipol Domus": 1796068448.2212749,
   "Italian League": 1796068448.2212749,
-  "Adrien Rabiot": 1796068737.8626668,
+  "Adrien Rabiot": 1796070978.4485145,
   "Young Maldini": 1796069444.9287162,
   "Gonçalo Ramos": 1796069749.9490056
  },
  "parent_en": {
-  "392658": "Enzo Fernández masterclass  • Enzo Fernández put in a brilliant display.",
   "392659": "Bruno Guimarães pulls Doku hair",
   "392660": "Belgian's hair pulled for the second time",
   "392661": "Ndiaye misses a chance",
@@ -1157,15 +1156,10 @@
   "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored.",
   "392889": "Turkish Super Lig standings update  • Latest league standings following the match.",
   "392890": "Young Maldini almost scores against Milan  • Young Maldini nearly found the net against Milan.",
-  "392891": "Gonçalo Ramos misses chance"
+  "392891": "Gonçalo Ramos misses chance",
+  "392892": "Adrien Rabiot fires Milan ahead at half-time  • ⚽️ Cagliari 0-1 Milan: Adrien Rabiot scored the opening goal in the first half."
  },
  "sent_recent": {
-  "392662": {
-   "msg_id": 16159,
-   "is_media": false,
-   "src_hash": "d6c856917bff",
-   "body_hash": "e9d98180086a"
-  },
   "392663": {
    "msg_id": 16160,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "901c31296add",
    "body_hash": "7f367641c302"
+  },
+  "392892": {
+   "msg_id": 16384,
+   "is_media": true,
+   "src_hash": "1f122d173a11",
+   "body_hash": "59b849ded602"
   }
  },
  "daily_clubs": {
