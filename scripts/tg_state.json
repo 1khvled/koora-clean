@@ -1,8 +1,6 @@
 {
- "offside": 392830,
+ "offside": 392831,
  "seen": [
-  "61dd1cb87a30",
-  "9c4ca12626ba",
   "d6c856917bff",
   "e9d98180086a",
   "f77f44ab433c",
@@ -300,13 +298,14 @@
   "8a64fe931784",
   "ad59e6eae930",
   "d4549980c436",
-  "6e601cce47a6"
+  "6e601cce47a6",
+  "590872e228d7",
+  "5085ef410bd9"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392595": 16104,
   "392596": 16105,
   "392597": 16106,
   "392600": 16107,
@@ -505,7 +504,8 @@
   "392827": 16321,
   "392828": 16323,
   "392829": 16325,
-  "392830": 16326
+  "392830": 16326,
+  "392831": 16327
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "روما\r\n\r\nسانتياغو": 1795978623,
-  "كاسترو\r\nاسيسست": 1795978623,
-  "الرابع": 1795978623,
   "سانتياغو": 1795978623,
   "كاسترو": 1795978623,
   "الجوله الثالثه": 1795988458,
@@ -660,7 +657,7 @@
   "باتريك شيك": 1795984251,
   "كوومو": 1795984577,
   "جونيور يسجل": 1795985520,
-  "جونيور": 1795985520,
+  "جونيور": 1796044354,
   "مسيرته": 1795985516,
   "الجوله": 1796043750,
   "الثالثه": 1795984844,
@@ -719,8 +716,8 @@
   "بيكيه فيرنانديز": 1795989975,
   "انج بوستيكوغلو": 1795992028,
   "يقرر استدعاء": 1795992028,
-  "كريستيانو جونيور": 1795992028,
-  "تدريبات النصر": 1795992028,
+  "كريستيانو جونيور": 1796044354,
+  "تدريبات النصر": 1796044354,
   "للمره الاولي": 1795992028,
   "الي جانب": 1795992028,
   "المستشار تركي": 1795995338,
@@ -753,7 +750,10 @@
   "لاعب الجوله": 1796043750,
   "الثانيه عشر": 1796043750,
   "المرشحون": 1796043750,
-  "لجايزه": 1796043750
+  "لجايزه": 1796043750,
+  "كريستيانو": 1796044354,
+  "تدريبات": 1796044354,
+  "النصر": 1796044354
  },
  "match_glossary": {
   "Germán Valera": 1795894038.0895324,
@@ -942,7 +942,7 @@
   "Robin Vargas": 1795990022.0481195,
   "Isaac Romero": 1795990008.2358003,
   "Ange Postecoglou": 1795992031.7318835,
-  "Cristiano Junior": 1795992031.7318835,
+  "Cristiano Junior": 1796044361.0910673,
   "Cristiano Ronaldo": 1795992031.7318835,
   "Luka Modrić": 1795995343.226056,
   "Egyptian Premier League": 1795995343.226056,
@@ -958,7 +958,6 @@
   "Ibrahim Maza": 1796039446.466218
  },
  "parent_en": {
-  "392582": "Gordon off, Ademiy on • Gordon was substituted for Ademiy in the 84th minute.",
   "392583": "Gordon misses  • Gordon missed a chance.",
   "392584": "Raphinha's fourth goal powers Barcelona to 4-1 win over Deportivo La Coruña  ⚽ Raphinha scored the fourth goal for Barcelona in the 83rd min",
   "392585": "Manchester City came close",
@@ -1157,15 +1156,10 @@
   "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo",
   "392828": "Referee appointments for Wednesday fixtures  • Chris Kavanagh will referee Manchester City against Leeds on Wednesday. • Darren England will",
   "392829": "Ibrahim Maza commits future to Bayer Leverkusen  • Ibrahim Maza has signed a contract extension with Bayer Leverkusen running until 2031.",
-  "392830": "Premier League round 12 player of the week nominees announced"
+  "392830": "Premier League round 12 player of the week nominees announced",
+  "392831": "Cristiano Junior in training  • Cristiano Junior during Al Nassr training today."
  },
  "sent_recent": {
-  "392595": {
-   "msg_id": 16104,
-   "is_media": false,
-   "src_hash": "fa4ad829cb21",
-   "body_hash": "a2f275361fcc"
-  },
   "392596": {
    "msg_id": 16105,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d4549980c436",
    "body_hash": "6e601cce47a6"
+  },
+  "392831": {
+   "msg_id": 16327,
+   "is_media": true,
+   "src_hash": "590872e228d7",
+   "body_hash": "5085ef410bd9"
   }
  },
  "daily_clubs": {
