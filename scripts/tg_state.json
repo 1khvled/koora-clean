@@ -1,10 +1,6 @@
 {
- "offside": 392837,
+ "offside": 392839,
  "seen": [
-  "31416a8cc3c9",
-  "f59ce166172e",
-  "9334e0c43dc6",
-  "3cab90b19ed5",
   "2d97d123c633",
   "38e52be50ee3",
   "5357e11db8a0",
@@ -300,14 +296,16 @@
   "38f7bad687e0",
   "1f51e4442ab2",
   "a6cd34654fab",
-  "c2bcfd7e6498"
+  "c2bcfd7e6498",
+  "a793e3ce8c46",
+  "5d5925c3295e",
+  "602a74165830",
+  "c8c2218555de"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392602": 16109,
-  "392603": 16110,
   "392604": 16111,
   "392614": 16112,
   "392616": 16113,
@@ -505,7 +503,9 @@
   "392833": 16328,
   "392834": 16329,
   "392835": 16330,
-  "392837": 16331
+  "392837": 16331,
+  "392838": 16332,
+  "392839": 16333
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 12
+   "ok": 46,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
+   "ok": 12,
    "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 20,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -739,10 +739,21 @@
   "كريستيانو": 1796044354,
   "تدريبات": 1796044354,
   "النصر": 1796044354,
-  "اسابيع": 1796052461
+  "اسابيع": 1796052461,
+  "نفهم اسباب": 1796052772,
+  "الخساره وكيف": 1796052772,
+  "حدث ذلك": 1796052772,
+  "لاننا واجهنا": 1796052772,
+  "فريقا يتمتع": 1796052772,
+  "بثقه كبيره": 1796052772,
+  "لاعبين بمهام": 1796052764,
+  "دفاعيه بالاضافه": 1796052764,
+  "الي حارس": 1796052764,
+  "سيجعلك تستقبل": 1796052764,
+  "اهدافا اقل": 1796052764,
+  "بعض الاحيان": 1796052764
  },
  "match_glossary": {
-  "Deportivo Alavés": 1795904750.1615036,
   "Julio Enciso": 1795893974.1735537,
   "Leif Davis": 1795891856.6045792,
   "Gvidas Gineitis": 1795892149.3832583,
@@ -941,11 +952,10 @@
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
-  "Mohamed Salah": 1796051243.7790375
+  "Mohamed Salah": 1796051243.7790375,
+  "Mauricio Pochettino": 1796052774.2760863
  },
  "parent_en": {
-  "392594": "Haaland",
-  "392595": "Erling Haaland scores in the big match  • Erling Haaland scored in the top-of-the-table clash.",
   "392596": "Gvardiol assist  • Gvardiol provided an assist.",
   "392597": "Manchester City take the lead against Arsenal  • Erling Haaland scored the opening goal for Manchester City in the 35th minute, assisted by ",
   "392600": "Goal replay Raphinha",
@@ -1143,21 +1153,11 @@
   "392833": "Cristiano Ronaldo welcomes his son  • Cristiano Ronaldo welcomes his son.",
   "392834": "Kylian Mbappé receives Pichichi trophy  • Kylian Mbappé received the Pichichi award as La Liga top scorer for the 25/26 season, his second c",
   "392835": "Mohamed Salah leads Trabzonspor against Göztepe",
-  "392837": "Frenkie de Jong out for 5 weeks • Frenkie de Jong is set to miss 5 weeks, according to TV3."
+  "392837": "Frenkie de Jong out for 5 weeks • Frenkie de Jong is set to miss 5 weeks, according to TV3.",
+  "392838": "Mauricio Pochettino on defensive balance  • Mauricio Pochettino: \"I don't think playing 11 players, or 10 players with defensive duties plus",
+  "392839": "Mauricio Pochettino reflects on defeat  • Mauricio Pochettino admitted his side must analyze the reasons behind the loss and how it unfolded"
  },
  "sent_recent": {
-  "392602": {
-   "msg_id": 16109,
-   "is_media": true,
-   "src_hash": "3033d3c7a220",
-   "body_hash": "e6ff8d63fcee"
-  },
-  "392603": {
-   "msg_id": 16110,
-   "is_media": false,
-   "src_hash": "df0b9404ccbc",
-   "body_hash": "f33a9f412e51"
-  },
   "392604": {
    "msg_id": 16111,
    "is_media": false,
@@ -2345,6 +2345,18 @@
    "is_media": true,
    "src_hash": "a6cd34654fab",
    "body_hash": "c2bcfd7e6498"
+  },
+  "392838": {
+   "msg_id": 16332,
+   "is_media": true,
+   "src_hash": "a793e3ce8c46",
+   "body_hash": "5d5925c3295e"
+  },
+  "392839": {
+   "msg_id": 16333,
+   "is_media": true,
+   "src_hash": "602a74165830",
+   "body_hash": "c8c2218555de"
   }
  },
  "daily_clubs": {
