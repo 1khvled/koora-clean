@@ -1,8 +1,6 @@
 {
- "offside": 392867,
+ "offside": 392869,
  "seen": [
-  "32f752d2b73f",
-  "55fa29f1c541",
   "5b495b53436e",
   "4a82722bbb03",
   "1a743c6af10f",
@@ -300,16 +298,18 @@
   "4ae9d8fdf662",
   "8ad8923020cb",
   "8964587dff03",
-  "e2d07918cab3"
+  "e2d07918cab3",
+  "022f2f0c14b7",
+  "49078dd5040e"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
  "post_retry": {
-  "392865": 2,
-  "392867": 1
+  "392865": 3,
+  "392867": 2,
+  "392869": 1
  },
  "msgmap": {
-  "392637": 16135,
   "392638": 16136,
   "392640": 16137,
   "392641": 16138,
@@ -508,7 +508,8 @@
   "392861": 16354,
   "392862": 16355,
   "392863": 16356,
-  "392864": 16357
+  "392864": 16357,
+  "392868": 16358
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -516,15 +517,15 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 11
+   "ok": 46,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
    "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 20,
+   "ok": 21,
    "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -557,10 +558,6 @@
   }
  },
  "unknown_ar_names": {
-  "الي نقطه": 1795984262,
-  "واحده فقط": 1795984262,
-  "الفارق": 1795984262,
-  "يتقلص": 1795984262,
   "باتريك شيك": 1795984251,
   "كوومو": 1795984577,
   "جونيور يسجل": 1795985520,
@@ -697,7 +694,7 @@
   "تشكيله": 1796058350,
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
-  "بشكتاش": 1796063249,
+  "بشكتاش": 1796063530,
   "طرابزون": 1796058989,
   "غوزتيبي": 1796058952,
   "طرابزون بصناعه": 1796058989,
@@ -746,17 +743,21 @@
   "خطيره بشكتاش": 1796062369,
   "لكن تسلل": 1796062369,
   "خطيره": 1796062369,
-  "باريش البير": 1796063160,
-  "باريش": 1796063160,
-  "البير": 1796063160,
-  "يلماز": 1796063160,
+  "باريش البير": 1796063440,
+  "باريش": 1796063440,
+  "البير": 1796063440,
+  "يلماز": 1796063440,
   "يلماز بعد": 1796062875,
   "خطا فادح": 1796062875,
   "ويلفريد نديدي": 1796062875,
-  "شاكير يتصدي": 1796063249,
-  "شاكير": 1796063249,
-  "يتصدي": 1796063249,
-  "للتعادل": 1796063249
+  "شاكير يتصدي": 1796063530,
+  "شاكير": 1796063530,
+  "يتصدي": 1796063530,
+  "للتعادل": 1796063530,
+  "لوكاس توريرا": 1796063719,
+  "لوكاس": 1796063719,
+  "توريرا": 1796063719,
+  "كاملا": 1796063617
  },
  "match_glossary": {
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
@@ -961,7 +962,6 @@
   "Wilfred Ndidi": 1796062876.2509134
  },
  "parent_en": {
-  "392632": "Haaland shot saved by Raya  • Haaland hit a comfortable shot straight into the arms of Raya.",
   "392633": "Kai Havertz delivers again in a big game  • Kai Havertz scores in another marquee fixture.",
   "392634": "First half stoppage time announced  • 3 minutes of added time at the end of the first half.",
   "392635": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
@@ -1160,15 +1160,10 @@
   "392861": "Galatasaray defence in shambles",
   "392862": "Beşiktaş reach the penalty area  • Beşiktaş entered the penalty area for the third time.",
   "392863": "First goal Galatasaray vs Besiktas",
-  "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error"
+  "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error",
+  "392868": "Full replay of the first Galatasaray goal"
  },
  "sent_recent": {
-  "392637": {
-   "msg_id": 16135,
-   "is_media": true,
-   "src_hash": "896b12ffbfab",
-   "body_hash": "00966c334d9e"
-  },
   "392638": {
    "msg_id": 16136,
    "is_media": false,
@@ -2362,6 +2357,12 @@
    "is_media": false,
    "src_hash": "8964587dff03",
    "body_hash": "e2d07918cab3"
+  },
+  "392868": {
+   "msg_id": 16358,
+   "is_media": true,
+   "src_hash": "022f2f0c14b7",
+   "body_hash": "49078dd5040e"
   }
  },
  "daily_clubs": {
