@@ -1,14 +1,6 @@
 {
- "offside": 392886,
+ "offside": 392887,
  "seen": [
-  "340d897fb0ea",
-  "c7d0bd50af4d",
-  "62065576d392",
-  "54863b7dd61f",
-  "e61a485e251e",
-  "e24b05b480d3",
-  "ad5c5f5d24b9",
-  "a49afc1c6826",
   "0a507ad4231d",
   "e28bbd5a5491",
   "s:9a1b4b69283e",
@@ -300,20 +292,20 @@
   "2759df5a57e8",
   "b00693da80a3",
   "06e1335e54ee",
-  "83ac3c838618"
+  "83ac3c838618",
+  "ace37a127ed1",
+  "2da1e6c8fbad",
+  "b03b80e4cfcf",
+  "98d74a8f2298",
+  "b612a5fe9ccc",
+  "f7036c8a52da",
+  "ed893015e2bb",
+  "291886a6aac8"
  ],
  "seo_msg": 16361,
  "last_promo": 1796037938.325922,
- "post_retry": {
-  "392882": 3,
-  "392883": 2,
-  "392886": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "392653": 16151,
-  "392654": 16152,
-  "392655": 16153,
-  "392656": 16154,
   "392658": 16155,
   "392659": 16156,
   "392660": 16157,
@@ -509,7 +501,11 @@
   "392877": 16370,
   "392879": 16371,
   "392880": 16372,
-  "392885": 16373
+  "392885": 16373,
+  "392882": 16374,
+  "392883": 16375,
+  "392886": 16376,
+  "392887": 16377
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -517,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 52,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -558,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فوفانا": 1795989038,
-  "لوسيان": 1795989038,
   "اغومي": 1795989038,
   "اسيسست لوسين": 1795989033,
   "لوسين": 1795989033,
@@ -657,7 +651,7 @@
   "تشكيله": 1796064574,
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
-  "بشكتاش": 1796068247,
+  "بشكتاش": 1796068625,
   "طرابزون": 1796058989,
   "غوزتيبي": 1796058952,
   "طرابزون بصناعه": 1796058989,
@@ -713,9 +707,9 @@
   "يلماز بعد": 1796062875,
   "خطا فادح": 1796062875,
   "ويلفريد نديدي": 1796065614,
-  "شاكير يتصدي": 1796068350,
-  "شاكير": 1796068350,
-  "يتصدي": 1796068350,
+  "شاكير يتصدي": 1796068665,
+  "شاكير": 1796068665,
+  "يتصدي": 1796068665,
   "للتعادل": 1796064381,
   "لوكاس توريرا": 1796065579,
   "لوكاس": 1796065579,
@@ -735,7 +729,7 @@
   "تشكيله ايه": 1796064574,
   "لمواجهه كالياري": 1796064574,
   "لمواجهه": 1796064574,
-  "كالياري": 1796064574,
+  "كالياري": 1796068737,
   "لبشكتاش كاملا": 1796064483,
   "لبشكتاش": 1796065614,
   "تسديده قويه": 1796065579,
@@ -744,23 +738,24 @@
   "تبديل لبشكتاش": 1796065614,
   "اولايتان بدلا": 1796065614,
   "تبديل": 1796065614,
-  "بشكتاش يضيع": 1796068247,
+  "بشكتاش يضيع": 1796068625,
   "انفرادين": 1796067345,
-  "لتسديده تروسارد": 1796068350,
-  "لتسديده": 1796068350,
-  "تروسارد": 1796068350,
-  "رجل الليله": 1796068452,
-  "اوغورجان تشاكير": 1796068452,
-  "الليله": 1796068452,
-  "اوغورجان": 1796068452,
-  "تشاكير": 1796068452,
+  "لتسديده تروسارد": 1796068665,
+  "لتسديده": 1796068665,
+  "تروسارد": 1796068665,
+  "رجل الليله": 1796068698,
+  "اوغورجان تشاكير": 1796068698,
+  "الليله": 1796068698,
+  "اوغورجان": 1796068698,
+  "تشاكير": 1796068698,
   "بدايه المباراه": 1796068445,
   "منقوله عبر": 1796068445,
   "عامر عبد": 1796068445,
-  "اونيبول دوموس": 1796068445
+  "اونيبول دوموس": 1796068445,
+  "بعد خطا": 1796068737,
+  "حارس كالياري": 1796068737
  },
  "match_glossary": {
-  "Toni Martínez": 1795903002.5285814,
   "Mariano Díaz": 1795903002.5285814,
   "Marcus Thuram": 1795902332.3641334,
   "Drew Fernández": 1795902045.3887818,
@@ -959,13 +954,10 @@
   "Lucas Torreira": 1796065611.1416886,
   "Junior Olayitan": 1796065615.6440716,
   "Unipol Domus": 1796068448.2212749,
-  "Italian League": 1796068448.2212749
+  "Italian League": 1796068448.2212749,
+  "Adrien Rabiot": 1796068737.8626668
  },
  "parent_en": {
-  "392648": "Skilful assist from the Moroccan player",
-  "392649": "Manchester City take lead against Arsenal  • 47th minute: Second goal for Manchester City against Arsenal [2-1] ⚽️ Enzo Fernández scored, as",
-  "392651": "Full replay of Manchester City's second goal",
-  "392652": "🤩🤩🤩🔥🔥🔥",
   "392653": "Unbelievable miss for Manchester City  • Manchester City somehow squandered the chance to score a third goal.",
   "392654": "Crucial defensive block denies Timber  • Quansah made a vital clearance to stop Timber.",
   "392655": "Manchester City dominate",
@@ -1161,33 +1153,13 @@
   "392877": "Lucas Torreira fires late warning  • Lucas Torreira unleashed a powerful shot just before the interval.",
   "392879": "Second half underway in Istanbul  • Beşiktaş made a substitution at the start of the second half, with Junior Olayitan replacing Wilfred Ndi",
   "392880": "Besiktas miss two clear chances  • Besiktas squandered two one-on-one opportunities.",
-  "392885": "Cagliari host Milan in Serie A  • Cagliari face Milan at the Unipol Domus in round 13 of the Italian League."
+  "392885": "Cagliari host Milan in Serie A  • Cagliari face Milan at the Unipol Domus in round 13 of the Italian League.",
+  "392882": "Besiktas miss a second goal  • Besiktas missed a chance to score their second goal.",
+  "392883": "Shaqiri denies Trossard shot  • Shaqiri pulls off a save to deny Trossard's shot.",
+  "392886": "Uğurcan Çakır claims man of the match",
+  "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper."
  },
  "sent_recent": {
-  "392653": {
-   "msg_id": 16151,
-   "is_media": false,
-   "src_hash": "70bd93bc50d8",
-   "body_hash": "509559253f09"
-  },
-  "392654": {
-   "msg_id": 16152,
-   "is_media": false,
-   "src_hash": "690f1d96340c",
-   "body_hash": "5ce40f6e434f"
-  },
-  "392655": {
-   "msg_id": 16153,
-   "is_media": false,
-   "src_hash": "07f8fddcee18",
-   "body_hash": "ad258f483d8b"
-  },
-  "392656": {
-   "msg_id": 16154,
-   "is_media": false,
-   "src_hash": "607eb5c3999b",
-   "body_hash": "80dc7b328138"
-  },
   "392658": {
    "msg_id": 16155,
    "is_media": true,
@@ -2363,6 +2335,30 @@
    "is_media": true,
    "src_hash": "06e1335e54ee",
    "body_hash": "83ac3c838618"
+  },
+  "392882": {
+   "msg_id": 16374,
+   "is_media": true,
+   "src_hash": "ace37a127ed1",
+   "body_hash": "2da1e6c8fbad"
+  },
+  "392883": {
+   "msg_id": 16375,
+   "is_media": true,
+   "src_hash": "b03b80e4cfcf",
+   "body_hash": "98d74a8f2298"
+  },
+  "392886": {
+   "msg_id": 16376,
+   "is_media": true,
+   "src_hash": "b612a5fe9ccc",
+   "body_hash": "f7036c8a52da"
+  },
+  "392887": {
+   "msg_id": 16377,
+   "is_media": false,
+   "src_hash": "ed893015e2bb",
+   "body_hash": "291886a6aac8"
   }
  },
  "daily_clubs": {
