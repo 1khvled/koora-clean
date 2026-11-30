@@ -1,8 +1,6 @@
 {
- "offside": 392840,
+ "offside": 392841,
  "seen": [
-  "5357e11db8a0",
-  "8b96fb2ddf93",
   "4050d25af2eb",
   "f52edcef9100",
   "30e1fd2d3432",
@@ -300,13 +298,14 @@
   "602a74165830",
   "c8c2218555de",
   "a37c2893db93",
-  "b511709579a3"
+  "b511709579a3",
+  "7078e14155ea",
+  "eec4e918afab"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392614": 16112,
   "392616": 16113,
   "392617": 16114,
   "392618": 16115,
@@ -505,7 +504,8 @@
   "392837": 16331,
   "392838": 16332,
   "392839": 16333,
-  "392840": 16334
+  "392840": 16334,
+  "392841": 16335
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 20,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
+   "ok": 27,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الرسميه": 1795979142,
-  "عبر سناب": 1795979444,
-  "افضل عدم": 1795979444,
   "الحديث": 1795979444,
   "لقد حظي": 1795979742,
   "بحمايه كبيره": 1795979742,
@@ -583,11 +580,11 @@
   "هذه وضعيه": 1795980640,
   "طبيعيه لحارس": 1795980640,
   "وليست لمهاجم": 1795980640,
-  "بدايه المباراه": 1795982790,
+  "بدايه المباراه": 1796054783,
   "منقوله عبر": 1795981841,
   "فارس عوض": 1795981841,
-  "بدايه": 1795982790,
-  "المباراه": 1795988459,
+  "بدايه": 1796054783,
+  "المباراه": 1796054783,
   "الدقيقه الخامسه": 1795982142,
   "البطاقه الحمراء": 1795982142,
   "الدقيقه": 1795982142,
@@ -753,12 +750,12 @@
   "الايام العشره": 1796053054,
   "اننا بحاجه": 1796053054,
   "الي دعم": 1796053054,
-  "بعد عشره": 1796053054
+  "بعد عشره": 1796053054,
+  "الجوله الثالثه": 1796054783,
+  "طرابزون سبور": 1796054783,
+  "عامر الخوذيري": 1796054783
  },
  "match_glossary": {
-  "Julio Enciso": 1795893974.1735537,
-  "Leif Davis": 1795891856.6045792,
-  "Gvidas Gineitis": 1795892149.3832583,
   "Oliver Provstgaard": 1795892149.3832583,
   "The Senegal": 1795893031.528564,
   "Unai Emery": 1795893387.5610023,
@@ -955,10 +952,12 @@
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
   "Mohamed Salah": 1796051243.7790375,
-  "Mauricio Pochettino": 1796053058.13368
+  "Mauricio Pochettino": 1796053058.13368,
+  "Turkish Süper Lig": 1796054787.8870792,
+  "Gürsel Aksel Stadium": 1796054787.8870792,
+  "Amer Al-Khudairi": 1796054787.8870792
  },
  "parent_en": {
-  "392597": "Manchester City take the lead against Arsenal  • Erling Haaland scored the opening goal for Manchester City in the 35th minute, assisted by ",
   "392600": "Goal replay Raphinha",
   "392602": "Full replay of Manchester City's first goal",
   "392603": "Havertz misses equaliser  • Havertz missed a chance to equalise.",
@@ -1157,15 +1156,10 @@
   "392837": "Frenkie de Jong out for 5 weeks • Frenkie de Jong is set to miss 5 weeks, according to TV3.",
   "392838": "Mauricio Pochettino on defensive balance  • Mauricio Pochettino: \"I don't think playing 11 players, or 10 players with defensive duties plus",
   "392839": "Mauricio Pochettino reflects on defeat  • Mauricio Pochettino admitted his side must analyze the reasons behind the loss and how it unfolded",
-  "392840": "Mauricio Pochettino calls for fan backing  • Mauricio Pochettino said that after ten days he cannot claim to love the club more than anyone "
+  "392840": "Mauricio Pochettino calls for fan backing  • Mauricio Pochettino said that after ten days he cannot claim to love the club more than anyone ",
+  "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by"
  },
  "sent_recent": {
-  "392614": {
-   "msg_id": 16112,
-   "is_media": false,
-   "src_hash": "7abb48068e20",
-   "body_hash": "e5dae3d65fba"
-  },
   "392616": {
    "msg_id": 16113,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a37c2893db93",
    "body_hash": "b511709579a3"
+  },
+  "392841": {
+   "msg_id": 16335,
+   "is_media": true,
+   "src_hash": "7078e14155ea",
+   "body_hash": "eec4e918afab"
   }
  },
  "daily_clubs": {
