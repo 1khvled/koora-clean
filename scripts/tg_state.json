@@ -1,8 +1,6 @@
 {
- "offside": 392836,
+ "offside": 392837,
  "seen": [
-  "a7c3134ec19d",
-  "1d0f8f96ea7b",
   "31416a8cc3c9",
   "f59ce166172e",
   "9334e0c43dc6",
@@ -300,13 +298,14 @@
   "bb56461c6512",
   "b4a6077cb2d7",
   "38f7bad687e0",
-  "1f51e4442ab2"
+  "1f51e4442ab2",
+  "a6cd34654fab",
+  "c2bcfd7e6498"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392601": 16108,
   "392602": 16109,
   "392603": 16110,
   "392604": 16111,
@@ -505,7 +504,8 @@
   "392831": 16327,
   "392833": 16328,
   "392834": 16329,
-  "392835": 16330
+  "392835": 16330,
+  "392837": 16331
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 24,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -738,7 +738,8 @@
   "لجايزه": 1796043750,
   "كريستيانو": 1796044354,
   "تدريبات": 1796044354,
-  "النصر": 1796044354
+  "النصر": 1796044354,
+  "اسابيع": 1796052461
  },
  "match_glossary": {
   "Deportivo Alavés": 1795904750.1615036,
@@ -943,7 +944,6 @@
   "Mohamed Salah": 1796051243.7790375
  },
  "parent_en": {
-  "392593": "Manchester City opening goal  • Manchester City scored the first goal.",
   "392594": "Haaland",
   "392595": "Erling Haaland scores in the big match  • Erling Haaland scored in the top-of-the-table clash.",
   "392596": "Gvardiol assist  • Gvardiol provided an assist.",
@@ -1142,15 +1142,10 @@
   "392831": "Cristiano Junior in training  • Cristiano Junior during Al Nassr training today.",
   "392833": "Cristiano Ronaldo welcomes his son  • Cristiano Ronaldo welcomes his son.",
   "392834": "Kylian Mbappé receives Pichichi trophy  • Kylian Mbappé received the Pichichi award as La Liga top scorer for the 25/26 season, his second c",
-  "392835": "Mohamed Salah leads Trabzonspor against Göztepe"
+  "392835": "Mohamed Salah leads Trabzonspor against Göztepe",
+  "392837": "Frenkie de Jong out for 5 weeks • Frenkie de Jong is set to miss 5 weeks, according to TV3."
  },
  "sent_recent": {
-  "392601": {
-   "msg_id": 16108,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "392602": {
    "msg_id": 16109,
    "is_media": true,
@@ -2344,6 +2339,12 @@
    "is_media": true,
    "src_hash": "38f7bad687e0",
    "body_hash": "1f51e4442ab2"
+  },
+  "392837": {
+   "msg_id": 16331,
+   "is_media": true,
+   "src_hash": "a6cd34654fab",
+   "body_hash": "c2bcfd7e6498"
   }
  },
  "daily_clubs": {
