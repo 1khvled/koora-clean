@@ -1,8 +1,6 @@
 {
- "offside": 392827,
+ "offside": 392828,
  "seen": [
-  "2adb90206426",
-  "e806fee6a1f3",
   "33c299f7a4af",
   "96e7b3f658fa",
   "02e0d2dddd37",
@@ -300,13 +298,14 @@
   "26f32dbb128d",
   "3d43f6d43fbf",
   "6e83d73874ed",
-  "a43d8b1a90cc"
+  "a43d8b1a90cc",
+  "1be9e5147d45",
+  "74f6bbda97e3"
  ],
  "seo_msg": 16318,
  "last_promo": 1795994440.132695,
  "post_retry": {},
  "msgmap": {
-  "392585": 16099,
   "392593": 16102,
   "392594": 16103,
   "392595": 16104,
@@ -505,7 +504,8 @@
   "392824": 16315,
   "392825": 16316,
   "392826": 16317,
-  "392827": 16321
+  "392827": 16321,
+  "392828": 16323
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1795994440.132695,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله الثانيه": 1795977131,
-  "يوجد ركله": 1795977099,
-  "يراجع": 1795977090,
-  "علي غيويكريس": 1795977085,
   "غيويكريس": 1795977085,
   "انذار غيهي": 1795977041,
   "فرصصه خطيره": 1795977033,
@@ -753,14 +749,13 @@
   "اعلامي مصري": 1795995338,
   "المستثمر القادم": 1795995338,
   "لنادي الاسماعيلي": 1795995338,
-  "اعطي موافقته": 1795995338
+  "اعطي موافقته": 1795995338,
+  "كريس كافاناه": 1796037335,
+  "حكما لمباراه": 1796037335,
+  "يوم الاربعاء": 1796037335,
+  "دارين انجلاند": 1796037335
  },
  "match_glossary": {
-  "Yoann Manzampe": 1795890069.675539,
-  "Che Adams": 1795892149.3832583,
-  "Alejandro Grimaldo": 1795894038.0895324,
-  "Alex Baena": 1795890347.0256982,
-  "Nedim Bajrami": 1795894260.1269453,
   "Buba Sangaré": 1795891580.7709315,
   "Germán Valera": 1795894038.0895324,
   "Deportivo Alavés": 1795904750.1615036,
@@ -846,7 +841,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1795983672.7170436,
+  "Manchester City": 1796037337.6767795,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -955,10 +950,14 @@
   "Ibrahim Fayek": 1795995343.226056,
   "Franshisku Farioli's": 1795993553.0773194,
   "Ghabri Figha": 1795993553.0773194,
-  "Turki Alalshikh": 1795995343.226056
+  "Turki Alalshikh": 1795995343.226056,
+  "Chris Kavanagh": 1796037337.6767795,
+  "Darren England": 1796037337.6767795,
+  "Manchester United": 1796037337.6767795,
+  "Lewis Smith": 1796037337.6767795,
+  "Samuel Barrott": 1796037337.6767795
  },
  "parent_en": {
-  "392579": "Gordon assist  • Gordon provided an assist.",
   "392580": "World-class effort from Antony  • Antony produced a world-class piece of play.",
   "392581": "Roma vs Monza underway  • Roma face Monza at Stadio Olimpico in Serie A.",
   "392582": "Gordon off, Ademiy on • Gordon was substituted for Ademiy in the 84th minute.",
@@ -1157,15 +1156,10 @@
   "392824": "Ange Postecoglou calls up Cristiano Junior to Al Nassr training  • Ange Postecoglou has decided to call up Cristiano Junior to take part in ",
   "392825": "Turki Al Alshikh plans Luka Modrić talks if Ismaily reach top flight  • Turki Al Alshikh will greenlight negotiations to sign Luka Modrić fr",
   "392826": "Franshisku Farioli's brace lifts Porto past Sporting CP  • Porto have won all 12 league games this season after clinching the title last sea",
-  "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo"
+  "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo",
+  "392828": "Referee appointments for Wednesday fixtures  • Chris Kavanagh will referee Manchester City against Leeds on Wednesday. • Darren England will"
  },
  "sent_recent": {
-  "392585": {
-   "msg_id": 16099,
-   "is_media": true,
-   "src_hash": "c154cf84b1f3",
-   "body_hash": "e3675a104463"
-  },
   "392593": {
    "msg_id": 16102,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "3d43f6d43fbf",
    "body_hash": "6e83d73874ed"
+  },
+  "392828": {
+   "msg_id": 16323,
+   "is_media": false,
+   "src_hash": "1be9e5147d45",
+   "body_hash": "74f6bbda97e3"
   }
  },
  "daily_clubs": {
