@@ -1,12 +1,6 @@
 {
- "offside": 392855,
+ "offside": 392859,
  "seen": [
-  "36873fdd7ac6",
-  "b2a9b01d96c8",
-  "9e2bd0cdaebe",
-  "ae671c870c21",
-  "1f40a676a630",
-  "7d4c4812fd97",
   "b8d7b91ec9c7",
   "086fa6fbc13b",
   "003cf491e31a",
@@ -300,15 +294,20 @@
   "55287146d2f0",
   "bb568450cf12",
   "1a50919eccd6",
-  "c133e71872aa"
+  "c133e71872aa",
+  "39625cd6ce3c",
+  "ef475542be92",
+  "8d11a267c3ab",
+  "b97c2244b0dc",
+  "bc72b0b5f00c",
+  "85d191be136b"
  ],
  "seo_msg": 16339,
  "last_promo": 1796037938.325922,
- "post_retry": {},
+ "post_retry": {
+  "392856": 1
+ },
  "msgmap": {
-  "392627": 16126,
-  "392629": 16127,
-  "392630": 16128,
   "392631": 16129,
   "392632": 16130,
   "392633": 16131,
@@ -505,7 +504,10 @@
   "392851": 16345,
   "392852": 16346,
   "392854": 16347,
-  "392855": 16348
+  "392855": 16348,
+  "392857": 16349,
+  "392858": 16350,
+  "392859": 16351
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,27 +515,27 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 44,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 20,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
+   "ok": 28,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,24 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "طردد كولو": 1795982137,
-  "مواني": 1795982137,
-  "يتعادل امام": 1795982454,
-  "طريق باتريك": 1795982454,
-  "يتعادل": 1795982454,
-  "باتريك": 1795982747,
-  "ضرب اليكس": 1795982448,
-  "فالي بالبوكس": 1795982448,
-  "اليكس": 1795982747,
-  "بالبوكس": 1795982448,
-  "الجوله الرابعه": 1795990019,
-  "محمد بركات": 1795982790,
-  "باتريك تشيك": 1795982747,
-  "اليكس غارسيا": 1795984251,
-  "التعادل": 1795982747,
-  "غارسيا": 1795982747,
-  "كوريا": 1795983342,
-  "فيليكس كوريا": 1795985739,
   "فيليكس": 1795983342,
   "فيلييكس كوريا": 1795983043,
   "فيلييكس": 1795983043,
@@ -714,8 +698,8 @@
   "اننا بحاجه": 1796053054,
   "الي دعم": 1796053054,
   "بعد عشره": 1796053054,
-  "الجوله الثالثه": 1796057749,
-  "طرابزون سبور": 1796058952,
+  "الجوله الثالثه": 1796061898,
+  "طرابزون سبور": 1796061874,
   "عامر الخوذيري": 1796055640,
   "الخوذيري": 1796055640,
   "الملك": 1796055640,
@@ -725,8 +709,8 @@
   "تمزق الرباط": 1796057135,
   "الصليبي وبدا": 1796057135,
   "الان مرحله": 1796057135,
-  "نهايه": 1796057749,
-  "التركي": 1796057749,
+  "نهايه": 1796061874,
+  "التركي": 1796061898,
   "الممتاز": 1796057749,
   "تشكيله الفريقين": 1796058350,
   "تشكيله": 1796058350,
@@ -738,7 +722,7 @@
   "طرابزون بصناعه": 1796058989,
   "اعادات": 1796058989,
   "بصناعه": 1796058989,
-  "ارنست موتشي": 1796058952,
+  "ارنست موتشي": 1796061874,
   "ارنست": 1796058952,
   "موتشي": 1796058952,
   "اسيست": 1796058944,
@@ -753,13 +737,27 @@
   "ريناتو فيغا": 1796061346,
   "تمهيدا للتعاقد": 1796061346,
   "يناير القادم": 1796061346,
-  "يراقب": 1796061346
+  "يراقب": 1796061346,
+  "بدايه ديربي": 1796061898,
+  "بدايه": 1796061898,
+  "ديربي": 1796061898,
+  "اسطنبول": 1796061898,
+  "نهايه المباراه": 1796061874,
+  "المباراه": 1796061874,
+  "ترفع لافته": 1796061867,
+  "الحريه لفلسطين": 1796061867,
+  "جماهير": 1796061867,
+  "لافته": 1796061867,
+  "الحريه": 1796061867,
+  "لفلسطين": 1796061867,
+  "اجواء رايعه": 1796061745,
+  "قبل بدايه": 1796061745,
+  "ديربي اسطنبول": 1796061745,
+  "بين بشكتاش": 1796061745,
+  "اجواء": 1796061745,
+  "رايعه": 1796061745
  },
  "match_glossary": {
-  "Yohann Manzambi": 1795893974.1735537,
-  "Joao Gomes": 1795893974.1735537,
-  "Matheus Gonçalves": 1795894260.1269453,
-  "Match Kick-Off": 1795895468.248621,
   "Inter Milan": 1795902332.3641334,
   "Stadio Giuseppe Meazza": 1795895449.4645739,
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
@@ -945,22 +943,23 @@
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
-  "Mohamed Salah": 1796059061.3300118,
+  "Mohamed Salah": 1796061876.8565543,
   "Mauricio Pochettino": 1796053058.13368,
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
   "Paris Saint-Germain": 1796057138.6892807,
   "Désiré Doué": 1796057138.6892807,
-  "Turkish Super Lig": 1796057753.7301853,
-  "Ernest Muçi": 1796058985.806947,
+  "Turkish Super Lig": 1796061909.3718083,
+  "Ernest Muçi": 1796061876.8565543,
   "Renato Veiga": 1796061352.822522,
-  "Renato Veiga's": 1796061352.822522
+  "Renato Veiga's": 1796061352.822522,
+  "Istanbul Derby Kicks": 1796061909.3718083,
+  "Jaouad Badda": 1796061909.3718083,
+  "Tüpraş Stadium": 1796061909.3718083,
+  "Free Palestine": 1796061870.7819571
  },
  "parent_en": {
-  "392622": "Goal replay for Barcelona's fifth  • Replay of the 5th goal for Barcelona.",
-  "392623": "Barcelona cruise to victory over Deportivo La Coruña  • Deportivo La Coruña 1-5 Barcelona • Pierre-Emerick Aubameyang scored twice for Depor",
-  "392624": "Arteta wild equalizer celebration",
   "392625": "Yellow card for Lamine",
   "392626": "Arsenal level at 1-1 against Manchester City • Kai Havertz scored the equaliser in the 41st minute, assisted by Mikel Merino.",
   "392627": "Lamine Yamal named man of the match",
@@ -1157,27 +1156,12 @@
   "392851": "Replay of Trabzonspor goal created by Mohamed Salah  • Goal replay featuring the assist by Mohamed Salah",
   "392852": "❤️❤️",
   "392854": "Three goals in under four minutes in Atalanta and Lecce game  • Three goals were scored in under four minutes during the match between Atala",
-  "392855": "Manchester United monitor Renato Veiga ahead of January move  • Manchester United are monitoring Renato Veiga's situation with a view to sig"
+  "392855": "Manchester United monitor Renato Veiga ahead of January move  • Manchester United are monitoring Renato Veiga's situation with a view to sig",
+  "392857": "Galatasaray fans display Free Palestine banner",
+  "392858": "Trabzonspor edge Göztepe away  • Ernest Muçi scored, assisted by Mohamed Salah, as Trabzonspor defeated Göztepe 1-0.",
+  "392859": "Istanbul Derby Kicks Off  • Beşiktaş vs Galatasaray, Turkish Super Lig Matchday 13. • Broadcast on beIN SPORTS 1 with commentary by Jaouad B"
  },
  "sent_recent": {
-  "392627": {
-   "msg_id": 16126,
-   "is_media": false,
-   "src_hash": "820863949443",
-   "body_hash": "aaf8296c045b"
-  },
-  "392629": {
-   "msg_id": 16127,
-   "is_media": true,
-   "src_hash": "33ece8a38cf2",
-   "body_hash": "e179bbeea2df"
-  },
-  "392630": {
-   "msg_id": 16128,
-   "is_media": false,
-   "src_hash": "s:4a38aeeda797",
-   "body_hash": "s:c292de9b5377"
-  },
   "392631": {
    "msg_id": 16129,
    "is_media": false,
@@ -2359,6 +2343,24 @@
    "is_media": true,
    "src_hash": "1a50919eccd6",
    "body_hash": "c133e71872aa"
+  },
+  "392857": {
+   "msg_id": 16349,
+   "is_media": true,
+   "src_hash": "39625cd6ce3c",
+   "body_hash": "ef475542be92"
+  },
+  "392858": {
+   "msg_id": 16350,
+   "is_media": true,
+   "src_hash": "8d11a267c3ab",
+   "body_hash": "b97c2244b0dc"
+  },
+  "392859": {
+   "msg_id": 16351,
+   "is_media": true,
+   "src_hash": "bc72b0b5f00c",
+   "body_hash": "85d191be136b"
   }
  },
  "daily_clubs": {
