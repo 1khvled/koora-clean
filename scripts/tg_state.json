@@ -1,10 +1,6 @@
 {
- "offside": 392895,
+ "offside": 392897,
  "seen": [
-  "b70ec9bf54ce",
-  "6448a662ef83",
-  "4b4356d764f3",
-  "269d8bd373d0",
   "b99e0f2a5509",
   "52011fce4c9e",
   "5e5d2fc0df1a",
@@ -300,14 +296,16 @@
   "debd854093f6",
   "0a2a288dfa65",
   "85a8ab766ee0",
-  "34074886895f"
+  "34074886895f",
+  "0adf363af2ee",
+  "1fad488c97c8",
+  "d19a26be635a",
+  "25e208ca9812"
  ],
  "seo_msg": 16382,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392665": 16162,
-  "392666": 16163,
   "392667": 16164,
   "392668": 16165,
   "392669": 16166,
@@ -505,7 +503,9 @@
   "392891": 16381,
   "392892": 16384,
   "392893": 16385,
-  "392894": 16386
+  "392894": 16386,
+  "392896": 16387,
+  "392897": 16388
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
+   "ok": 53,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فيرناندييز": 1795989658,
-  "جول \r\n\r\nالراابع": 1795989652,
-  "الراابع": 1795989652,
-  "روميرو": 1795989652,
-  "بيكيه فيرنانديز": 1795989975,
-  "انج بوستيكوغلو": 1795992028,
-  "يقرر استدعاء": 1795992028,
-  "كريستيانو جونيور": 1796044354,
-  "تدريبات النصر": 1796044354,
-  "للمره الاولي": 1795992028,
-  "الي جانب": 1795992028,
-  "المستشار تركي": 1795995338,
   "الشيخ سيمنح": 1795992932,
   "الضوء الاخضر": 1795992932,
   "المصري الممتاز": 1795992932,
@@ -753,7 +741,19 @@
   "الفرصه": 1796069745,
   "الجوله": 1796074846,
   "الثالثه": 1796074846,
-  "اللقاء": 1796070973
+  "اللقاء": 1796070973,
+  "بعد هدفه": 1796075138,
+  "شباك كالياري": 1796075138,
+  "رصيده هذا": 1796075138,
+  "تمريرات حاسمه": 1796075138,
+  "اللاعبين الوحيدين": 1796075138,
+  "اللذين سجلا": 1796075138,
+  "يحقق فوزه": 1796075131,
+  "الرابع علي": 1796075131,
+  "وينضم الي": 1796075131,
+  "رباعي المقدمه": 1796075131,
+  "الرابع": 1796075131,
+  "التوالي": 1796075131
  },
  "match_glossary": {
   "Drew Fernández": 1795902045.3887818,
@@ -818,7 +818,7 @@
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
   "Kroby Junior": 1795965664.406286,
-  "Lamine Yamal": 1795972914.4948976,
+  "Lamine Yamal": 1796075139.6004965,
   "Pedri González": 1795968754.977835,
   "Justin Kluivert": 1795968646.2275927,
   "Pierre-Emerick Aubameyang": 1795972765.8295846,
@@ -952,14 +952,12 @@
   "Lucas Torreira": 1796065611.1416886,
   "Junior Olayitan": 1796065615.6440716,
   "Unipol Domus": 1796068448.2212749,
-  "Italian League": 1796068448.2212749,
-  "Adrien Rabiot": 1796074851.4156625,
+  "Italian League": 1796075134.6356936,
+  "Adrien Rabiot": 1796075139.6004965,
   "Young Maldini": 1796069444.9287162,
   "Gonçalo Ramos": 1796069749.9490056
  },
  "parent_en": {
-  "392661": "Ndiaye misses a chance",
-  "392662": "Raya denies the Senegalese forward  • Raya makes a crucial save to deny the Senegalese player's chance.",
   "392663": "Ndiaye shot",
   "392664": "Brilliant save by Donnarumma  • Donnarumma pulled off a world-class save.",
   "392665": "Donnarumma brilliant goal-line clearance denies equalizer • Donnarumma cleared the ball off the line to save a corner.",
@@ -1157,21 +1155,11 @@
   "392891": "Gonçalo Ramos misses chance",
   "392892": "Adrien Rabiot fires Milan ahead at half-time  • ⚽️ Cagliari 0-1 Milan: Adrien Rabiot scored the opening goal in the first half.",
   "392893": "Second half underway",
-  "392894": "Milan defeat Cagliari away in Serie A  • Adrien Rabiot scored for Milan to secure a 1-0 win against Cagliari."
+  "392894": "Milan defeat Cagliari away in Serie A  • Adrien Rabiot scored for Milan to secure a 1-0 win against Cagliari.",
+  "392896": "Milan make it 4 wins in a row  • Milan secured their fourth consecutive win to move into the top four in the Italian League, sitting 5 point",
+  "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists "
  },
  "sent_recent": {
-  "392665": {
-   "msg_id": 16162,
-   "is_media": false,
-   "src_hash": "a7c3134ec19d",
-   "body_hash": "1d0f8f96ea7b"
-  },
-  "392666": {
-   "msg_id": 16163,
-   "is_media": false,
-   "src_hash": "31416a8cc3c9",
-   "body_hash": "f59ce166172e"
-  },
   "392667": {
    "msg_id": 16164,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "85a8ab766ee0",
    "body_hash": "34074886895f"
+  },
+  "392896": {
+   "msg_id": 16387,
+   "is_media": true,
+   "src_hash": "0adf363af2ee",
+   "body_hash": "1fad488c97c8"
+  },
+  "392897": {
+   "msg_id": 16388,
+   "is_media": true,
+   "src_hash": "d19a26be635a",
+   "body_hash": "25e208ca9812"
   }
  },
  "daily_clubs": {
