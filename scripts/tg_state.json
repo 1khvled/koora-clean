@@ -1,8 +1,6 @@
 {
- "offside": 392889,
+ "offside": 392890,
  "seen": [
-  "2065396260c5",
-  "1cc58db4d289",
   "cbae44d7caa3",
   "a892e311aa3f",
   "b02742c5a173",
@@ -300,13 +298,14 @@
   "19d92e57da1c",
   "6fc740d9c9b8",
   "b939d666c533",
-  "5af784c67a70"
+  "5af784c67a70",
+  "a69232a0f8db",
+  "dc5807ef3921"
  ],
  "seo_msg": 16361,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392660": 16157,
   "392661": 16158,
   "392662": 16159,
   "392663": 16160,
@@ -505,7 +504,8 @@
   "392886": 16376,
   "392887": 16377,
   "392888": 16378,
-  "392889": 16379
+  "392889": 16379,
+  "392890": 16380
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اغوميي": 1795989033,
-  "يوسف فوفاانا": 1795989029,
-  "فوفاانا": 1795989029,
-  "داني دياز": 1795990019,
   "جول \r\n\r\nالثااني": 1795989333,
   "دانيي ديااز": 1795989333,
   "الثااني": 1795989333,
@@ -753,10 +749,13 @@
   "حارس كالياري": 1796068737,
   "نهايه ديربي": 1796068851,
   "التركي بعد": 1796069144,
-  "ترتيب": 1796069144
+  "ترتيب": 1796069144,
+  "مالديني الصغير": 1796069441,
+  "كاد يسجل": 1796069441,
+  "مالديني": 1796069441,
+  "الصغير": 1796069441
  },
  "match_glossary": {
-  "Mariano Díaz": 1795903002.5285814,
   "Marcus Thuram": 1795902332.3641334,
   "Drew Fernández": 1795902045.3887818,
   "Federico Dimarco": 1795898133.060433,
@@ -955,10 +954,10 @@
   "Junior Olayitan": 1796065615.6440716,
   "Unipol Domus": 1796068448.2212749,
   "Italian League": 1796068448.2212749,
-  "Adrien Rabiot": 1796068737.8626668
+  "Adrien Rabiot": 1796068737.8626668,
+  "Young Maldini": 1796069444.9287162
  },
  "parent_en": {
-  "392655": "Manchester City dominate",
   "392656": "Anderson misses the target  • Andersson fired a poor shot wide of Raya's goal.",
   "392658": "Enzo Fernández masterclass  • Enzo Fernández put in a brilliant display.",
   "392659": "Bruno Guimarães pulls Doku hair",
@@ -1157,15 +1156,10 @@
   "392886": "Uğurcan Çakır claims man of the match",
   "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper.",
   "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored.",
-  "392889": "Turkish Super Lig standings update  • Latest league standings following the match."
+  "392889": "Turkish Super Lig standings update  • Latest league standings following the match.",
+  "392890": "Young Maldini almost scores against Milan  • Young Maldini nearly found the net against Milan."
  },
  "sent_recent": {
-  "392660": {
-   "msg_id": 16157,
-   "is_media": false,
-   "src_hash": "02e0d2dddd37",
-   "body_hash": "aebea3693aa6"
-  },
   "392661": {
    "msg_id": 16158,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b939d666c533",
    "body_hash": "5af784c67a70"
+  },
+  "392890": {
+   "msg_id": 16380,
+   "is_media": true,
+   "src_hash": "a69232a0f8db",
+   "body_hash": "dc5807ef3921"
   }
  },
  "daily_clubs": {
