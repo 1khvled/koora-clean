@@ -1,10 +1,6 @@
 {
- "offside": 392869,
+ "offside": 392873,
  "seen": [
-  "5b495b53436e",
-  "4a82722bbb03",
-  "1a743c6af10f",
-  "8d23c2f5509f",
   "debd854093f6",
   "0a2a288dfa65",
   "8b602df8614a",
@@ -300,18 +296,21 @@
   "8964587dff03",
   "e2d07918cab3",
   "022f2f0c14b7",
-  "49078dd5040e"
+  "49078dd5040e",
+  "2fcd3764e886",
+  "f527f2a254de",
+  "eff36d2d0e6d",
+  "7f1ac25ff12d"
  ],
- "seo_msg": 16339,
+ "seo_msg": 16361,
  "last_promo": 1796037938.325922,
  "post_retry": {
-  "392865": 3,
-  "392867": 2,
-  "392869": 1
+  "392867": 3,
+  "392869": 2,
+  "392870": 1,
+  "392873": 1
  },
  "msgmap": {
-  "392638": 16136,
-  "392640": 16137,
   "392641": 16138,
   "392642": 16139,
   "392644": 16140,
@@ -509,36 +508,38 @@
   "392862": 16355,
   "392863": 16356,
   "392864": 16357,
-  "392868": 16358
+  "392868": 16358,
+  "392871": 16359,
+  "392872": 16360
  },
- "last_err_alert": 1795899320.2077692,
+ "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796037938.325922,
  "site_promo_index": 1,
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 44,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 21,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 30,
-   "fail": 30
+   "ok": 26,
+   "fail": 25
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
@@ -558,17 +559,6 @@
   }
  },
  "unknown_ar_names": {
-  "باتريك شيك": 1795984251,
-  "كوومو": 1795984577,
-  "جونيور يسجل": 1795985520,
-  "مسيرته": 1795985516,
-  "الجوله": 1796057749,
-  "الثالثه": 1795984844,
-  "روبن فارغاس": 1795985739,
-  "اسيسست خوان": 1795985171,
-  "فارغاس": 1795985178,
-  "اسيسست": 1795989658,
-  "اغليسياس": 1795987836,
   "بعد عرضيه": 1795985440,
   "خوان اغليسياس": 1795987836,
   "متقنه": 1795985440,
@@ -694,7 +684,7 @@
   "تشكيله": 1796058350,
   "الفريقين": 1796058350,
   "الرسميه": 1796058350,
-  "بشكتاش": 1796063530,
+  "بشكتاش": 1796064242,
   "طرابزون": 1796058989,
   "غوزتيبي": 1796058952,
   "طرابزون بصناعه": 1796058989,
@@ -743,21 +733,32 @@
   "خطيره بشكتاش": 1796062369,
   "لكن تسلل": 1796062369,
   "خطيره": 1796062369,
-  "باريش البير": 1796063440,
-  "باريش": 1796063440,
-  "البير": 1796063440,
-  "يلماز": 1796063440,
+  "باريش البير": 1796063869,
+  "باريش": 1796063869,
+  "البير": 1796063869,
+  "يلماز": 1796064143,
   "يلماز بعد": 1796062875,
   "خطا فادح": 1796062875,
   "ويلفريد نديدي": 1796062875,
-  "شاكير يتصدي": 1796063530,
-  "شاكير": 1796063530,
-  "يتصدي": 1796063530,
-  "للتعادل": 1796063530,
-  "لوكاس توريرا": 1796063719,
-  "لوكاس": 1796063719,
-  "توريرا": 1796063719,
-  "كاملا": 1796063617
+  "شاكير يتصدي": 1796063962,
+  "شاكير": 1796063962,
+  "يتصدي": 1796063962,
+  "للتعادل": 1796063962,
+  "لوكاس توريرا": 1796064053,
+  "لوكاس": 1796064053,
+  "توريرا": 1796064053,
+  "كاملا": 1796063617,
+  "التعادل": 1796064242,
+  "اوركون كوكتشو": 1796064242,
+  "اوركون": 1796064242,
+  "كوكتشو": 1796064242,
+  "علي الطايير": 1796064237,
+  "الطايير": 1796064237,
+  "جول \r\n\r\nالتعادل": 1796064232,
+  "خطا اخر": 1796064143,
+  "بشكتاش لكن": 1796064143,
+  "يلماز يضيع": 1796064143,
+  "بغرابه": 1796064143
  },
  "match_glossary": {
   "Deportivo Alavés Kick-Off": 1795896360.9294717,
@@ -962,8 +963,6 @@
   "Wilfred Ndidi": 1796062876.2509134
  },
  "parent_en": {
-  "392633": "Kai Havertz delivers again in a big game  • Kai Havertz scores in another marquee fixture.",
-  "392634": "First half stoppage time announced  • 3 minutes of added time at the end of the first half.",
   "392635": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
   "392636": "Arsenal and Manchester City level at half-time  • Arsenal 1-1 Manchester City at the interval in the Premier League. ⚽ Kai Havertz scored, a",
   "392637": "Hansi Flick sets new La Liga record  • Hansi Flick has become the manager with the most wins in his first 90 La Liga matches, securing 72 vi",
@@ -1161,21 +1160,11 @@
   "392862": "Beşiktaş reach the penalty area  • Beşiktaş entered the penalty area for the third time.",
   "392863": "First goal Galatasaray vs Besiktas",
   "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error",
-  "392868": "Full replay of the first Galatasaray goal"
+  "392868": "Full replay of the first Galatasaray goal",
+  "392871": "Galatasaray level things against Beşiktaş  • Beşiktaş conceded an equalizer against Galatasaray.",
+  "392872": "Vlahović volley"
  },
  "sent_recent": {
-  "392638": {
-   "msg_id": 16136,
-   "is_media": false,
-   "src_hash": "6b3f74a39f0d",
-   "body_hash": "eb73eed961eb"
-  },
-  "392640": {
-   "msg_id": 16137,
-   "is_media": true,
-   "src_hash": "9a489dab16ee",
-   "body_hash": "a956e185e0c2"
-  },
   "392641": {
    "msg_id": 16138,
    "is_media": false,
@@ -2363,6 +2352,18 @@
    "is_media": true,
    "src_hash": "022f2f0c14b7",
    "body_hash": "49078dd5040e"
+  },
+  "392871": {
+   "msg_id": 16359,
+   "is_media": false,
+   "src_hash": "2fcd3764e886",
+   "body_hash": "f527f2a254de"
+  },
+  "392872": {
+   "msg_id": 16360,
+   "is_media": false,
+   "src_hash": "eff36d2d0e6d",
+   "body_hash": "7f1ac25ff12d"
   }
  },
  "daily_clubs": {
