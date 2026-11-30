@@ -1,8 +1,6 @@
 {
- "offside": 392841,
+ "offside": 392842,
  "seen": [
-  "4050d25af2eb",
-  "f52edcef9100",
   "30e1fd2d3432",
   "2060b5b9c988",
   "0aa4471059db",
@@ -300,13 +298,14 @@
   "a37c2893db93",
   "b511709579a3",
   "7078e14155ea",
-  "eec4e918afab"
+  "eec4e918afab",
+  "f8e64c834757",
+  "8a32649b9b0d"
  ],
  "seo_msg": 16318,
  "last_promo": 1796037938.325922,
  "post_retry": {},
  "msgmap": {
-  "392616": 16113,
   "392617": 16114,
   "392618": 16115,
   "392619": 16116,
@@ -505,7 +504,8 @@
   "392838": 16332,
   "392839": 16333,
   "392840": 16334,
-  "392841": 16335
+  "392841": 16335,
+  "392842": 16336
  },
  "last_err_alert": 1795899320.2077692,
  "last_site_promo": 1796037938.325922,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261130",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 40,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحديث": 1795979444,
-  "لقد حظي": 1795979742,
   "بحمايه كبيره": 1795979742,
   "لكن هذه": 1795979742,
   "كره القدم": 1795979742,
@@ -753,7 +751,9 @@
   "بعد عشره": 1796053054,
   "الجوله الثالثه": 1796054783,
   "طرابزون سبور": 1796054783,
-  "عامر الخوذيري": 1796054783
+  "عامر الخوذيري": 1796055640,
+  "الخوذيري": 1796055640,
+  "الملك": 1796055640
  },
  "match_glossary": {
   "Oliver Provstgaard": 1795892149.3832583,
@@ -951,14 +951,13 @@
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
-  "Mohamed Salah": 1796051243.7790375,
+  "Mohamed Salah": 1796055695.0665264,
   "Mauricio Pochettino": 1796053058.13368,
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
-  "Amer Al-Khudairi": 1796054787.8870792
+  "Amer Al-Khudairi": 1796055695.0665264
  },
  "parent_en": {
-  "392600": "Goal replay Raphinha",
   "392602": "Full replay of Manchester City's first goal",
   "392603": "Havertz misses equaliser  • Havertz missed a chance to equalise.",
   "392604": "Roma take the lead  • Roma scored their first goal.",
@@ -1157,15 +1156,10 @@
   "392838": "Mauricio Pochettino on defensive balance  • Mauricio Pochettino: \"I don't think playing 11 players, or 10 players with defensive duties plus",
   "392839": "Mauricio Pochettino reflects on defeat  • Mauricio Pochettino admitted his side must analyze the reasons behind the loss and how it unfolded",
   "392840": "Mauricio Pochettino calls for fan backing  • Mauricio Pochettino said that after ten days he cannot claim to love the club more than anyone ",
-  "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by"
+  "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by",
+  "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah."
  },
  "sent_recent": {
-  "392616": {
-   "msg_id": 16113,
-   "is_media": true,
-   "src_hash": "be6980b58e0e",
-   "body_hash": "158d70cd5b3a"
-  },
   "392617": {
    "msg_id": 16114,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7078e14155ea",
    "body_hash": "eec4e918afab"
+  },
+  "392842": {
+   "msg_id": 16336,
+   "is_media": true,
+   "src_hash": "f8e64c834757",
+   "body_hash": "8a32649b9b0d"
   }
  },
  "daily_clubs": {
