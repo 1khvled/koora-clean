@@ -1,14 +1,6 @@
 {
- "offside": 393011,
+ "offside": 393017,
  "seen": [
-  "a793e3ce8c46",
-  "5d5925c3295e",
-  "602a74165830",
-  "c8c2218555de",
-  "a37c2893db93",
-  "b511709579a3",
-  "7078e14155ea",
-  "eec4e918afab",
   "f8e64c834757",
   "8a32649b9b0d",
   "deec73f6cacd",
@@ -300,16 +292,22 @@
   "6d732e752576",
   "3e3b9db1fadc",
   "14d6304de803",
-  "52cd92e6345e"
+  "52cd92e6345e",
+  "ebdf5ee58d3b",
+  "2e4660453005",
+  "9c37029a6c2c",
+  "e679241ba1b7",
+  "a981024848ef",
+  "01564f4ce300",
+  "a595643ee59e",
+  "2344b8fc82e9"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
- "post_retry": {},
+ "post_retry": {
+  "393017": 1
+ },
  "msgmap": {
-  "392776": 16271,
-  "392777": 16274,
-  "392778": 16275,
-  "392779": 16276,
   "392780": 16277,
   "392781": 16278,
   "392782": 16279,
@@ -505,7 +503,11 @@
   "393008": 16493,
   "393009": 16494,
   "393010": 16495,
-  "393011": 16496
+  "393011": 16496,
+  "393013": 16497,
+  "393014": 16498,
+  "393015": 16499,
+  "393016": 16500
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,58 +515,47 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 14
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 17,
-   "fail": 39
+   "ok": 18,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 34
+   "fail": 35
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 14,
-   "fail": 32
+   "fail": 33
   }
  },
  "unknown_ar_names": {
-  "الرسميه المستدعاه": 1796146294,
-  "قايمه": 1796146294,
-  "الرسميه": 1796151401,
-  "المستدعاه": 1796146294,
-  "لمواجهه": 1796146294,
-  "يكشف انه": 1796147801,
-  "كان قريبا": 1796147801,
-  "الانتقال الي": 1796147801,
-  "عقب رحيله": 1796147801,
-  "وكنت قريبا": 1796147801,
-  "الانتقال اليه": 1796147801,
   "كنت ساستمر": 1796147791,
   "دفع النادي": 1796147791,
   "المكافاه المنصوص": 1796147791,
@@ -631,7 +622,7 @@
   "الطريق": 1796150498,
   "نهايي": 1796150498,
   "تشكيله الفريقين": 1796150857,
-  "كوفنتري سيتي": 1796161884,
+  "كوفنتري سيتي": 1796162199,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796161423,
@@ -673,13 +664,13 @@
   "بافلوفييتشش": 1796161051,
   "اسيسست": 1796161880,
   "الثالث": 1796155718,
-  "الجوله الثالثه": 1796158352,
-  "ابسويتش تاون": 1796161884,
+  "الجوله الثالثه": 1796162199,
+  "ابسويتش تاون": 1796162199,
   "عبد الله": 1796155713,
   "كوفنتري بيلدينغ": 1796155713,
   "محمد ابو": 1796155692,
   "جوزيبي مياتزا": 1796155692,
-  "المباراه": 1796155692,
+  "المباراه": 1796162227,
   "القناه": 1796155692,
   "لكوفنتري": 1796156048,
   "توماس اسانتي": 1796156048,
@@ -698,20 +689,20 @@
   "كيفين": 1796157079,
   "اسيسست مختريان": 1796157584,
   "مختريان": 1796157584,
-  "بنجامين بافار": 1796158345,
-  "بنجامين": 1796158345,
+  "بنجامين بافار": 1796162227,
+  "بنجامين": 1796162227,
   "بافار": 1796158345,
   "انترر": 1796157523,
-  "نهايه": 1796158352,
+  "نهايه": 1796162227,
   "كيفن سيسا": 1796157799,
   "سيباستيان غرونينغ": 1796157799,
   "سيباستيان": 1796157799,
   "اعاده": 1796157874,
-  "هنريخ مخيتاريان": 1796158345,
+  "هنريخ مخيتاريان": 1796162227,
   "هنريخ": 1796158345,
   "مخيتاريان": 1796157837,
   "كوفنتري": 1796161884,
-  "براندون توماس": 1796161884,
+  "براندون توماس": 1796162199,
   "براندون": 1796161884,
   "يرااجع": 1796158005,
   "ابسويتش تااون": 1796161871,
@@ -741,23 +732,32 @@
   "دايوت": 1796161022,
   "يغادر": 1796161022,
   "مصابا": 1796161022,
-  "يتاهل الي": 1796161431,
-  "دور ربع": 1796161431,
-  "ليواجه الفايز": 1796161431,
-  "يتاهل": 1796161431,
-  "النهايي": 1796161431,
+  "يتاهل الي": 1796162232,
+  "دور ربع": 1796162232,
+  "ليواجه الفايز": 1796162232,
+  "يتاهل": 1796162232,
+  "النهايي": 1796162232,
   "ليواجه": 1796161431,
-  "نهايه المباراه": 1796161423,
+  "نهايه المباراه": 1796162227,
   "ناثانييل براون": 1796161349,
   "اسيسست رودوني": 1796161880,
   "رودوني": 1796161880,
   "تومااس اسانتي": 1796161876,
   "تومااس": 1796161876,
-  "ثناييه": 1796161876
+  "ثناييه": 1796161876,
+  "بولونيا وباليرمو": 1796162232,
+  "يضيعها ميسياس": 1796162195,
+  "بروفيديل يتصدي": 1796162195,
+  "يضيعها": 1796162195,
+  "ميسياس": 1796162195,
+  "بروفيديل": 1796162195,
+  "يتصدي": 1796162195,
+  "علي يان": 1796162190,
+  "لجنوي": 1796162190,
+  "الدقيقه": 1796162190,
+  "بيسيك": 1796162190
  },
  "match_glossary": {
-  "Jørgen Strand Larsen": 1795968395.590544,
-  "Quentin Timber": 1795968074.3427851,
   "Strand Larsen": 1795968036.443425,
   "Adam Wharton": 1795968395.590544,
   "Conté Timbé": 1795968395.590544,
@@ -918,8 +918,8 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796161906.7187781,
-  "Ipswich Town": 1796161906.7187781,
+  "Coventry City": 1796162201.5652025,
+  "Ipswich Town": 1796162201.5652025,
   "Hertha Berlin": 1796161427.4288285,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -934,19 +934,19 @@
   "Joshua Kimmich": 1796161427.4288285,
   "Coventry Building Society": 1796155713.992529,
   "Abdullah Al-Ghamdi": 1796155713.992529,
-  "Inter Milan": 1796158348.733165,
+  "Inter Milan": 1796162228.7618709,
   "Italy Cup Round": 1796155694.724935,
   "Stadio Giuseppe Meazza": 1796155694.724935,
-  "Jack Rudoni": 1796161906.7187781,
+  "Jack Rudoni": 1796162201.5652025,
   "Thomas Asante": 1796156069.718172,
   "Aleksandr Pavlovich": 1796157519.9313383,
   "Kevin Sessa": 1796157834.0117042,
-  "Henrikh Mkhitaryan": 1796158348.733165,
-  "Benjamin Pavard": 1796158348.733165,
+  "Henrikh Mkhitaryan": 1796162228.7618709,
+  "Benjamin Pavard": 1796162228.7618709,
   "Michael Olise": 1796161427.4288285,
   "Sebastian Grønning": 1796157834.0117042,
-  "Italy Cup": 1796158348.733165,
-  "Brandon Thomas-Asante": 1796161906.7187781,
+  "Italy Cup": 1796162228.7618709,
+  "Brandon Thomas-Asante": 1796162201.5652025,
   "Tom Bissoufs": 1796159856.2055626,
   "Dayot Upamecano's": 1796159851.586264,
   "Dayot Upamecano": 1796161027.889023,
@@ -955,13 +955,11 @@
   "Michael Oulisi": 1796160750.6793542,
   "Germany Cup": 1796161435.831881,
   "Aleksandar Pavlovic": 1796161427.4288285,
-  "Nathaniel Brown": 1796161381.2625296
+  "Nathaniel Brown": 1796161381.2625296,
+  "Junior Messias": 1796162228.7618709,
+  "Jan Bijol": 1796162192.2758427
  },
  "parent_en": {
-  "392775": "Ezequiel Fernández",
-  "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia",
-  "392777": "Manchester City issues statement protesting Arsenal match refereeing  • The club expressed deep disappointment at several refereeing decisio",
-  "392778": "Borussia Dortmund 1-2 Bayer Leverkusen  ⚽ Felix Nmecha scored, assisted by Konstantinos Karatzas. ⚽ Patrik Schick scored, assisted by Aleix ",
   "392779": "Donnarumma on Instagram",
   "392780": "Borussia Dortmund and Bayern Munich separated by just one point  • Borussia Dortmund sit 1st with 24 points. • Bayern Munich are 2nd on 23 p",
   "392781": "Neymar free-kick for Santos  ⚽ Neymar scored from a free kick for Santos.",
@@ -1157,33 +1155,13 @@
   "393008": "Coventry City double their lead against Ipswich Town  • Second goal: Coventry City against Ipswich Town [2-0]",
   "393009": "Brandon Thomas-Asante hits a double  • Brandon Thomas-Asante scored a brace.",
   "393010": "Rodoni assist  • Rudoni provided an assist.",
-  "393011": "Coventry City double lead against Ipswich Town  • Brandon Thomas-Asante scored the second goal for Coventry City against Ipswich Town in the"
+  "393011": "Coventry City double lead against Ipswich Town  • Brandon Thomas-Asante scored the second goal for Coventry City against Ipswich Town in the",
+  "393013": "Penalty for Genoa against Inter Milan in the 90+3 minute  • Handball on Jan Bijol",
+  "393014": "Messias misses from the spot  • Messias misses as Provedel makes the save.",
+  "393015": "Coventry City claim 2-0 win over Ipswich Town  • Brandon Thomas-Asante scored for Coventry City. • Brandon Thomas-Asante scored, assisted by",
+  "393016": "🚨🇮🇹| End of the match [Italy Cup - Round of 16]:  • [⚽️] Inter Milan 1-0 Genoa [⚽️]  🇫🇷⚽️ Benjamin Pavard 🅰 Henrikh Mkhitaryan.  ⚽️📊 Junior "
  },
  "sent_recent": {
-  "392776": {
-   "msg_id": 16271,
-   "is_media": true,
-   "src_hash": "09085988eba3",
-   "body_hash": "b490c0514e8b"
-  },
-  "392777": {
-   "msg_id": 16274,
-   "is_media": true,
-   "src_hash": "adf774ce2793",
-   "body_hash": "edd22e4faa88"
-  },
-  "392778": {
-   "msg_id": 16275,
-   "is_media": true,
-   "src_hash": "8d441083b27b",
-   "body_hash": "914540b1152f"
-  },
-  "392779": {
-   "msg_id": 16276,
-   "is_media": true,
-   "src_hash": "2c0e4df0b1db",
-   "body_hash": "9b8fde8e0d87"
-  },
   "392780": {
    "msg_id": 16277,
    "is_media": false,
@@ -2359,6 +2337,30 @@
    "is_media": true,
    "src_hash": "14d6304de803",
    "body_hash": "52cd92e6345e"
+  },
+  "393013": {
+   "msg_id": 16497,
+   "is_media": false,
+   "src_hash": "ebdf5ee58d3b",
+   "body_hash": "2e4660453005"
+  },
+  "393014": {
+   "msg_id": 16498,
+   "is_media": false,
+   "src_hash": "9c37029a6c2c",
+   "body_hash": "e679241ba1b7"
+  },
+  "393015": {
+   "msg_id": 16499,
+   "is_media": true,
+   "src_hash": "a981024848ef",
+   "body_hash": "01564f4ce300"
+  },
+  "393016": {
+   "msg_id": 16500,
+   "is_media": true,
+   "src_hash": "a595643ee59e",
+   "body_hash": "2344b8fc82e9"
   }
  },
  "daily_clubs": {
