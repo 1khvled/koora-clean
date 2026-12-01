@@ -1,8 +1,6 @@
 {
- "offside": 392958,
+ "offside": 392959,
  "seen": [
-  "cc308e997ef0",
-  "b59cd88d3278",
   "f145b5e6fcd2",
   "c22b3fc44a03",
   "12c167b7af17",
@@ -300,13 +298,14 @@
   "b55830224f1e",
   "31d257cd54ed",
   "b25c0eb2f054",
-  "6e7477b4465c"
+  "6e7477b4465c",
+  "2130e3c8ef41",
+  "e1121a22bb25"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392728": 16226,
   "392729": 16227,
   "392730": 16230,
   "392731": 16231,
@@ -505,7 +504,8 @@
   "392954": 16448,
   "392955": 16449,
   "392957": 16450,
-  "392958": 16451
+  "392958": 16451,
+  "392959": 16452
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قضيه نيغريرا": 1796136205,
-  "فالجميع يعرف": 1796136205,
-  "اريد العوده": 1796136205,
   "بعيدا الي": 1796136205,
   "ننظر الي": 1796136205,
   "بعد مباراه": 1796136200,
@@ -722,9 +719,9 @@
   "كوفنتري سيتي": 1796150857,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
-  "هيرتا برلين": 1796154880,
-  "هيرتا": 1796154880,
-  "برلين": 1796154880,
+  "هيرتا برلين": 1796155281,
+  "هيرتا": 1796155281,
+  "برلين": 1796155281,
   "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
@@ -753,7 +750,10 @@
   "ماييكل": 1796154875,
   "اوليسسيي": 1796154875,
   "عالمي": 1796155104,
-  "للباييررن": 1796155098
+  "للباييررن": 1796155098,
+  "جوشوا كيميتش": 1796155281,
+  "جوشوا": 1796155281,
+  "كيميتش": 1796155281
  },
  "match_glossary": {
   "Oli McBurnie": 1795964214.892843,
@@ -846,7 +846,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796154906.954651,
+  "Bayern Munich": 1796155306.1326802,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -944,7 +944,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796150863.270798,
   "Ipswich Town": 1796150863.270798,
-  "Hertha Berlin": 1796154906.954651,
+  "Hertha Berlin": 1796155306.1326802,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -955,10 +955,9 @@
   "Michael Oliseh": 1796154906.954651,
   "First Bayern": 1796154813.9717677,
   "World-class Kimmich": 1796155104.6921585,
-  "Joshua Kimmich": 1796155104.6921585
+  "Joshua Kimmich": 1796155306.1326802
  },
  "parent_en": {
-  "392723": "Close call for Anderson",
   "392726": "Dangerous Arsenal cross misses everyone  • A dangerous cross flashed across the Arsenal box and eluded everyone.",
   "392727": "Two minutes remaining",
   "392728": "Incredible tackle by Konsa  • Konsa makes a stunning defensive challenge.",
@@ -1157,15 +1156,10 @@
   "392953": "Michael Oliseh",
   "392954": "Michael Oliseh stuns Bayern Munich with early goal  ⚽ Michael Oliseh scored the first goal for Bayern Munich in the 2nd minute, giving them ",
   "392957": "Second goal for Bayern  • Second goal for Bayern.",
-  "392958": "World-class Kimmich  • Joshua Kimmich put in a world-class display."
+  "392958": "World-class Kimmich  • Joshua Kimmich put in a world-class display.",
+  "392959": "Bayern Munich double their lead against Hertha Berlin  • Joshua Kimmich scored the second goal for Bayern Munich in the 12th minute, making "
  },
  "sent_recent": {
-  "392728": {
-   "msg_id": 16226,
-   "is_media": false,
-   "src_hash": "72f2cf3120ec",
-   "body_hash": "8983d299e5b0"
-  },
   "392729": {
    "msg_id": 16227,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "b25c0eb2f054",
    "body_hash": "6e7477b4465c"
+  },
+  "392959": {
+   "msg_id": 16452,
+   "is_media": true,
+   "src_hash": "2130e3c8ef41",
+   "body_hash": "e1121a22bb25"
   }
  },
  "daily_clubs": {
