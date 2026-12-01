@@ -1,12 +1,6 @@
 {
- "offside": 393002,
+ "offside": 393006,
  "seen": [
-  "8a64fe931784",
-  "ad59e6eae930",
-  "d4549980c436",
-  "6e601cce47a6",
-  "590872e228d7",
-  "5085ef410bd9",
   "49722f7e8bf9",
   "0248970ae3c7",
   "bb56461c6512",
@@ -300,15 +294,18 @@
   "s:b43820c088ac",
   "s:04053a7b8a69",
   "d656cad96eae",
-  "8d070d195cb7"
+  "8d070d195cb7",
+  "25b0a5b9edc9",
+  "f852f5f34523",
+  "f2b124ec424a",
+  "c27b22831dad",
+  "2806a3750e82",
+  "c327baec777d"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392767": 16264,
-  "392768": 16265,
-  "392769": 16266,
   "392771": 16267,
   "392772": 16268,
   "392774": 16269,
@@ -505,7 +502,10 @@
   "392997": 16486,
   "392999": 16487,
   "393001": 16488,
-  "393002": 16489
+  "393002": 16489,
+  "393003": 16490,
+  "393005": 16491,
+  "393006": 16492
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,55 +513,47 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 15
+   "ok": 38,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
-   "fail": 47
+   "ok": 10,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 37
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 32
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 41
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 7,
-   "fail": 52
+   "ok": 6,
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 33
+   "fail": 34
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 14,
-   "fail": 31
+   "fail": 32
   }
  },
  "unknown_ar_names": {
-  "نجاح القناه": 1796142199,
-  "الادمن محمد": 1796142199,
-  "افضل لاعب": 1796142206,
-  "الليغا تحت": 1796142206,
-  "عام لشهر": 1796142206,
-  "جايزه": 1796142206,
-  "الليغا": 1796142206,
-  "رفض استيناف": 1796145810,
   "بشان البطاقه": 1796145810,
   "سيتقدم النادي": 1796145810,
   "باستيناف اخر": 1796145810,
@@ -647,9 +639,9 @@
   "كوفنتري سيتي": 1796158352,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
-  "هيرتا برلين": 1796160725,
-  "هيرتا": 1796160725,
-  "برلين": 1796160725,
+  "هيرتا برلين": 1796161423,
+  "هيرتا": 1796161349,
+  "برلين": 1796161349,
   "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
@@ -671,7 +663,7 @@
   "ابو ظبي": 1796154395,
   "عيسي الحربين": 1796154395,
   "بدايه": 1796159221,
-  "مايكل اوليسي": 1796160725,
+  "مايكل اوليسي": 1796161423,
   "مايكل": 1796154880,
   "اوليسي": 1796154880,
   "ماييكل اوليسسيي": 1796154875,
@@ -702,8 +694,8 @@
   "اسيست": 1796156048,
   "كاد يسجل": 1796156020,
   "ابسويتش": 1796159221,
-  "الكسندر بافلوفيتش": 1796160725,
-  "الكسندر": 1796160725,
+  "الكسندر بافلوفيتش": 1796161423,
+  "الكسندر": 1796161349,
   "برليين ضدد": 1796157079,
   "كيفين سيسا": 1796157513,
   "هررتا": 1796157079,
@@ -742,7 +734,7 @@
   "يحتسب": 1796159855,
   "لمسته": 1796159855,
   "الكره": 1796159855,
-  "توم بيشوف": 1796159812,
+  "توم بيشوف": 1796161423,
   "بيشوف": 1796159812,
   "الخخاممسس": 1796160383,
   "بافلوفييتشش ثناييهه": 1796160716,
@@ -753,12 +745,17 @@
   "يغادر مصابا": 1796161022,
   "دايوت": 1796161022,
   "يغادر": 1796161022,
-  "مصابا": 1796161022
+  "مصابا": 1796161022,
+  "يتاهل الي": 1796161431,
+  "دور ربع": 1796161431,
+  "ليواجه الفايز": 1796161431,
+  "يتاهل": 1796161431,
+  "النهايي": 1796161431,
+  "ليواجه": 1796161431,
+  "نهايه المباراه": 1796161423,
+  "ناثانييل براون": 1796161349
  },
  "match_glossary": {
-  "Anthony Gordon": 1795972765.8295846,
-  "Oliver McBurnie": 1795968395.590544,
-  "From Gerard Deulofeu": 1795967780.8443944,
   "Jørgen Strand Larsen": 1795968395.590544,
   "Quentin Timber": 1795968074.3427851,
   "Strand Larsen": 1795968036.443425,
@@ -813,7 +810,7 @@
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
   "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1796039446.466218,
+  "Bayer Leverkusen": 1796161435.831881,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
@@ -825,7 +822,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796159851.586264,
+  "Bayern Munich": 1796161435.831881,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -923,7 +920,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796159524.4296477,
   "Ipswich Town": 1796159224.1237388,
-  "Hertha Berlin": 1796160750.6793542,
+  "Hertha Berlin": 1796161427.4288285,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -934,7 +931,7 @@
   "Michael Oliseh": 1796154906.954651,
   "First Bayern": 1796154813.9717677,
   "World-class Kimmich": 1796155104.6921585,
-  "Joshua Kimmich": 1796157519.9313383,
+  "Joshua Kimmich": 1796161427.4288285,
   "Coventry Building Society": 1796155713.992529,
   "Abdullah Al-Ghamdi": 1796155713.992529,
   "Inter Milan": 1796158348.733165,
@@ -946,7 +943,7 @@
   "Kevin Sessa": 1796157834.0117042,
   "Henrikh Mkhitaryan": 1796158348.733165,
   "Benjamin Pavard": 1796158348.733165,
-  "Michael Olise": 1796157519.9313383,
+  "Michael Olise": 1796161427.4288285,
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796158348.733165,
   "Brandon Thomas-Asante": 1796158356.1440125,
@@ -954,13 +951,13 @@
   "Dayot Upamecano's": 1796159851.586264,
   "Dayot Upamecano": 1796161027.889023,
   "Bayern Munich's": 1796160750.6793542,
-  "Alexander Pavlovic": 1796161052.6419113,
-  "Michael Oulisi": 1796160750.6793542
+  "Alexander Pavlovic": 1796161381.2625296,
+  "Michael Oulisi": 1796160750.6793542,
+  "Germany Cup": 1796161435.831881,
+  "Aleksandar Pavlovic": 1796161427.4288285,
+  "Nathaniel Brown": 1796161381.2625296
  },
  "parent_en": {
-  "392766": "Álex Valle punched with a fist",
-  "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet.",
-  "392768": "Bayer Leverkusen equalize against Borussia Dortmund  • ⚽️ Patrik Schick scored in the 69th minute, assisted by Aleix Garcia, making it 1-1 a",
   "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen",
   "392771": "Sevilla trail Real Sociedad  • Félix Correia scored the first goal for Sevilla against Real Sociedad",
   "392772": "Sevilla take early lead against Real Sociedad  • Félix Correia scored the opening goal for Sevilla against Real Sociedad in the 2nd minute, ",
@@ -1157,27 +1154,12 @@
   "392997": "Bayern Munich's fifth goal caps 5-1 win over Hertha Berlin  ⚽ Alexander Pavlovic scored in the 82nd minute, assisted by Michael Oulisi.",
   "392999": "Dayot Upamecano forced off with injury  • Dayot Upamecano left the pitch injured.",
   "393001": "Sixth",
-  "393002": "Pavlovic hat-trick heroics  • Alexander Pavlovic scored a hat-trick."
+  "393002": "Pavlovic hat-trick heroics  • Alexander Pavlovic scored a hat-trick.",
+  "393003": "Alexander Pavlovic scores sixth goal as Bayern Munich beat Hertha Berlin 6-1 in 90+1  ⚽ Alexander Pavlovic scored, assisted by Nathaniel Bro",
+  "393005": "🚨🇩🇪| End of the match [Germany Cup - Round of 16]:  • [🇩🇪] Bayern Munich 6-1 Hertha Berlin [🇩🇪]  🇫🇷⚽️ Michael Olise. 🇩🇪⚽️ Joshua Kimmich. 🇩🇪",
+  "393006": "Bayern Munich reach Germany Cup quarter-finals  • Bayern Munich advance to the quarter-finals of the Germany Cup to face the winner of Bayer"
  },
  "sent_recent": {
-  "392767": {
-   "msg_id": 16264,
-   "is_media": false,
-   "src_hash": "d791173bdaee",
-   "body_hash": "0331d503a648"
-  },
-  "392768": {
-   "msg_id": 16265,
-   "is_media": true,
-   "src_hash": "bbd722bd9e6b",
-   "body_hash": "cc8ed62323e5"
-  },
-  "392769": {
-   "msg_id": 16266,
-   "is_media": false,
-   "src_hash": "d49d67040d0b",
-   "body_hash": "56469c3908d9"
-  },
   "392771": {
    "msg_id": 16267,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "d656cad96eae",
    "body_hash": "8d070d195cb7"
+  },
+  "393003": {
+   "msg_id": 16490,
+   "is_media": true,
+   "src_hash": "25b0a5b9edc9",
+   "body_hash": "f852f5f34523"
+  },
+  "393005": {
+   "msg_id": 16491,
+   "is_media": true,
+   "src_hash": "f2b124ec424a",
+   "body_hash": "c27b22831dad"
+  },
+  "393006": {
+   "msg_id": 16492,
+   "is_media": true,
+   "src_hash": "2806a3750e82",
+   "body_hash": "c327baec777d"
   }
  },
  "daily_clubs": {
