@@ -1,8 +1,6 @@
 {
- "offside": 392900,
+ "offside": 392901,
  "seen": [
-  "3cf04b1875ee",
-  "45cc6f2afcec",
   "d463ea003314",
   "72f2cf3120ec",
   "8983d299e5b0",
@@ -300,13 +298,14 @@
   "f1a3853759fa",
   "208ba16fba89",
   "b92ec308fe21",
-  "7295967a8435"
+  "7295967a8435",
+  "4d91dd617eb5",
+  "c3ebc01328d9"
  ],
  "seo_msg": 16382,
  "last_promo": 1796081432.776137,
  "post_retry": {},
  "msgmap": {
-  "392669": 16166,
   "392670": 16167,
   "392671": 16168,
   "392673": 16171,
@@ -505,7 +504,8 @@
   "392896": 16387,
   "392897": 16388,
   "392899": 16391,
-  "392900": 16392
+  "392900": 16392,
+  "392901": 16393
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796081432.776137,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "المستثمر القادم": 1795995338,
-  "لنادي الاسماعيلي": 1795995338,
-  "اعطي موافقته": 1795995338,
-  "كريس كافاناه": 1796037335,
-  "حكما لمباراه": 1796037335,
-  "يوم الاربعاء": 1796037335,
   "دارين انجلاند": 1796037335,
   "غييرمو راي": 1796039440,
   "الموهبه الجزايريه": 1796039440,
@@ -753,11 +747,15 @@
   "تجاهلوا تعليماته": 1796116263,
   "واصفا الهزيمه": 1796116263,
   "بانها وصمه": 1796116263,
-  "ليس افضل": 1796116263
+  "ليس افضل": 1796116263,
+  "فلوريان بليتنيبيرغ": 1796124400,
+  "الملاعب لمده": 1796124400,
+  "تصل الي": 1796124400,
+  "اسابيع بعد": 1796124400,
+  "انتكاسه اصابه": 1796124400,
+  "فخذه الايمن": 1796124400
  },
  "match_glossary": {
-  "Bernardo Silva": 1795901200.8861518,
-  "Kylian Mbappé": 1796049156.9779167,
   "Ousmane Dembélé": 1795902045.3887818,
   "Mika Guet": 1795900587.9762802,
   "Carlos Espí": 1795902995.1501286,
@@ -955,10 +953,11 @@
   "Young Maldini": 1796069444.9287162,
   "Gonçalo Ramos": 1796069749.9490056,
   "Sol Campbell": 1796112646.0745075,
-  "Premier League Hall": 1796112646.0745075
+  "Premier League Hall": 1796112646.0745075,
+  "Florian Plettenberg": 1796124405.0188286,
+  "Jamal Musiala": 1796124405.0188286
  },
  "parent_en": {
-  "392665": "Donnarumma brilliant goal-line clearance denies equalizer • Donnarumma cleared the ball off the line to save a corner.",
   "392666": "Gyökeres, Eberechi Eze, and Luis Scally incoming",
   "392667": "Ayoub Bouaddi shuts down Havertz  • Ayoub Bouaddi put in a stellar defensive shift against Havertz.",
   "392668": "Strong display from Ayoub",
@@ -1157,15 +1156,10 @@
   "392896": "Milan make it 4 wins in a row  • Milan secured their fourth consecutive win to move into the top four in the Italian League, sitting 5 point",
   "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists ",
   "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. ",
-  "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat "
+  "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat ",
+  "392901": "Florian Plettenberg injury update on Jamal Musiala  • Jamal Musiala could face up to 8 weeks out after a right thigh injury setback, longer "
  },
  "sent_recent": {
-  "392669": {
-   "msg_id": 16166,
-   "is_media": false,
-   "src_hash": "5357e11db8a0",
-   "body_hash": "8b96fb2ddf93"
-  },
   "392670": {
    "msg_id": 16167,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b92ec308fe21",
    "body_hash": "7295967a8435"
+  },
+  "392901": {
+   "msg_id": 16393,
+   "is_media": true,
+   "src_hash": "4d91dd617eb5",
+   "body_hash": "c3ebc01328d9"
   }
  },
  "daily_clubs": {
