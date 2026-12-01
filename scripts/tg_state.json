@@ -1,10 +1,6 @@
 {
- "offside": 392945,
+ "offside": 392947,
  "seen": [
-  "2c0e4df0b1db",
-  "9b8fde8e0d87",
-  "52be4f3bfb44",
-  "407ed234b0d0",
   "602924df02ed",
   "7332a61b3212",
   "57ff37f37bc6",
@@ -300,14 +296,16 @@
   "0d56f71f3449",
   "02a96e14d351",
   "4502bdb56fcc",
-  "978a40a55f22"
+  "978a40a55f22",
+  "843a5f78c94d",
+  "4b03a5fd4117",
+  "9a22d2f3346e",
+  "422aec9a40d7"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392715": 16215,
-  "392716": 16216,
   "392718": 16217,
   "392719": 16218,
   "392720": 16219,
@@ -505,7 +503,9 @@
   "392941": 16437,
   "392942": 16438,
   "392943": 16439,
-  "392945": 16440
+  "392945": 16440,
+  "392946": 16441,
+  "392947": 16442
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
+   "ok": 53,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "حكام تقنيه": 1796135909,
-  "يصمتوا ويحتسوا": 1796135909,
-  "ساقول لهم": 1796135909,
-  "تتواصلوا معي": 1796135909,
-  "الا اذا": 1796135909,
-  "قررت استدعاء": 1796135901,
-  "جود بيلينجهام": 1796136220,
-  "لمباراه الغد": 1796135901,
-  "رغم ايقافه": 1796135901,
-  "لانني امل": 1796135901,
-  "تتحقق العداله": 1796135901,
   "سيسافر معنا": 1796136220,
   "سنواصل الاستيناف": 1796136220,
   "عقوبه ايقافه": 1796136220,
@@ -753,10 +742,20 @@
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796150831,
   "هيرتا": 1796150831,
-  "برلين": 1796150831
+  "برلين": 1796150831,
+  "بيرس مورغان": 1796153808,
+  "بعد زعمهم": 1796153808,
+  "تعتقدون انكم": 1796153808,
+  "موضع يسمح": 1796153808,
+  "لكم بالشكوي": 1796153808,
+  "تطبيق القواعد": 1796153808,
+  "تقييمه الي": 1796153800,
+  "وقد انكشف": 1796153800,
+  "امره فورا": 1796153800,
+  "مورغان": 1796153800,
+  "اعتقد": 1796153800
  },
  "match_glossary": {
-  "Jack Grealish": 1795960245.907339,
   "Late Everton": 1795960245.907339,
   "Tottenham Hotspur": 1795968390.0847387,
   "Amer Al-Khodari": 1795961475.9734306,
@@ -775,7 +774,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1796147803.975788,
+  "Manchester City": 1796153810.0207164,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -955,11 +954,10 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796150863.270798,
   "Ipswich Town": 1796150863.270798,
-  "Hertha Berlin": 1796150841.1044858
+  "Hertha Berlin": 1796150841.1044858,
+  "Piers Morgan": 1796153810.0207164
  },
  "parent_en": {
-  "392712": "Valid goal awarded  • The referee confirmed the goal after a VAR review.",
-  "392713": "Hincapié shot deflected behind  • Hincapié fired a shot that went out for a corner.",
   "392714": "Donnarumma blocks the danger  • Donnarumma punches the ball away.",
   "392715": "Arsenal let the win slip",
   "392716": "Donnarumma booked after clash with Havertz  • Donnarumma received a yellow card following an altercation with Kai Havertz.",
@@ -1157,21 +1155,11 @@
   "392941": "Road to the Under-17 World Cup final after the round of 32",
   "392942": "Bayern Munich official lineup vs Hertha Berlin",
   "392943": "Coventry City vs Ipswich Town lineups confirmed  • Official starting XIs announced for Coventry City and Ipswich Town.",
-  "392945": "Inter starting lineup announced  • Inter released their official starting lineup to face Genoa."
+  "392945": "Inter starting lineup announced  • Inter released their official starting lineup to face Genoa.",
+  "392946": "Piers Morgan slams Alonso  • Piers Morgan claimed that Alonso is massively overrated and has been found out immediately.",
+  "392947": "Piers Morgan mocks Manchester City fans over VAR complaints  • Piers Morgan mocked Manchester City fans for claiming VAR wronged them over t"
  },
  "sent_recent": {
-  "392715": {
-   "msg_id": 16215,
-   "is_media": false,
-   "src_hash": "b02742c5a173",
-   "body_hash": "abfb05fcbdb1"
-  },
-  "392716": {
-   "msg_id": 16216,
-   "is_media": false,
-   "src_hash": "04df5e314860",
-   "body_hash": "f4f47264949d"
-  },
   "392718": {
    "msg_id": 16217,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "4502bdb56fcc",
    "body_hash": "978a40a55f22"
+  },
+  "392946": {
+   "msg_id": 16441,
+   "is_media": true,
+   "src_hash": "843a5f78c94d",
+   "body_hash": "4b03a5fd4117"
+  },
+  "392947": {
+   "msg_id": 16442,
+   "is_media": true,
+   "src_hash": "9a22d2f3346e",
+   "body_hash": "422aec9a40d7"
   }
  },
  "daily_clubs": {
