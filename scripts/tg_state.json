@@ -1,8 +1,6 @@
 {
- "offside": 392922,
+ "offside": 392923,
  "seen": [
-  "a3aedf0d54ac",
-  "0b2739f931b5",
   "a3aecfe17066",
   "28b0f451c12d",
   "47b751c9ce8c",
@@ -300,13 +298,14 @@
   "f89207c15cb7",
   "99f8bf920a42",
   "f1980bd7aff4",
-  "1b55f8cd69b5"
+  "1b55f8cd69b5",
+  "3838da37b335",
+  "cdd9355181b0"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392691": 16190,
   "392692": 16191,
   "392693": 16192,
   "392694": 16193,
@@ -505,7 +504,8 @@
   "392919": 16414,
   "392920": 16415,
   "392921": 16416,
-  "392922": 16417
+  "392922": 16417,
+  "392923": 16418
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 51,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جول \r\n\r\nالتعادل": 1796064232,
-  "خطا اخر": 1796064430,
-  "بشكتاش لكن": 1796064430,
-  "يلماز يضيع": 1796064430,
   "بغرابه": 1796064430,
   "تشكيله ايه": 1796064574,
   "لمواجهه كالياري": 1796064574,
@@ -637,12 +633,12 @@
   "راوم قبل": 1796125015,
   "انطلاق سوق": 1796125015,
   "الانتقالات الشتويه": 1796125015,
-  "جيسون ويلكوكس": 1796127350,
+  "جيسون ويلكوكس": 1796139397,
   "يترك منصبه": 1796127350,
   "كمدير لشوون": 1796127350,
   "كره القدم": 1796127350,
   "بعد تعرضه": 1796127350,
-  "جيسون": 1796127350,
+  "جيسون": 1796139397,
   "خوسيه البيرتو": 1796130160,
   "مدرب نادي": 1796130160,
   "ريسينغ سانتاندير": 1796130160,
@@ -753,7 +749,11 @@
   "يعاني المدافع": 1796139100,
   "العضله النعليه": 1796139100,
   "بالساق اليسري": 1796139100,
-  "ميغيل": 1796139100
+  "ميغيل": 1796139100,
+  "باتفاق متبادل": 1796139397,
+  "بين الطرفين": 1796139397,
+  "ورسميا": 1796139397,
+  "ويلكوكس": 1796139397
  },
  "match_glossary": {
   "José Mourinho": 1796136536.3442864,
@@ -908,7 +908,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796138331.0310602,
+  "Manchester United": 1796139405.6182268,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -946,7 +946,7 @@
   "David Raum": 1796125017.9653788,
   "David Raum's": 1796125017.9653788,
   "David Ornstein": 1796127356.4872353,
-  "Jason Wilcox": 1796131853.1173558,
+  "Jason Wilcox": 1796139405.6182268,
   "José Alberto López": 1796130163.635495,
   "Racing Santander": 1796130163.635495,
   "Sir Jim Ratcliffe": 1796131853.1173558,
@@ -958,7 +958,6 @@
   "Journalist Miguel": 1796139103.854854
  },
  "parent_en": {
-  "392688": "Manchester City wide free-kick",
   "392689": "Kai Havertz clears the danger",
   "392680": "Dangerous Arsenal attack",
   "392690": "Mikel Arteta wears Rolex watch against Manchester City  • Mikel Arteta wore a Rolex GMT-Master estimated at $20,450 during the Manchester Ci",
@@ -1157,15 +1156,10 @@
   "392919": "Hugo Ekitike suffers injury setback  • Hugo Ekitike faces a major setback with his return delayed from December until February, according to",
   "392920": "Bayern Munich target Rio Ngumoha  • Bayern Munich have made Rio Ngumoha their top transfer target, and while the Bavarians know signing a Li",
   "392921": "Manchester United open to Matthijs de Ligt sale  • Manchester United are prepared to offload Matthijs de Ligt in the upcoming transfer windo",
-  "392922": "Ibrahima Konaté ruled out of Real Sociedad clash  • Journalist Miguel Ángel Díaz reports that Ibrahima Konaté will miss the Real Sociedad ma"
+  "392922": "Ibrahima Konaté ruled out of Real Sociedad clash  • Journalist Miguel Ángel Díaz reports that Ibrahima Konaté will miss the Real Sociedad ma",
+  "392923": "Jason Wilcox leaves Manchester United"
  },
  "sent_recent": {
-  "392691": {
-   "msg_id": 16190,
-   "is_media": false,
-   "src_hash": "1a743c6af10f",
-   "body_hash": "8d23c2f5509f"
-  },
   "392692": {
    "msg_id": 16191,
    "is_media": false,
@@ -2351,14 +2345,20 @@
   "392921": {
    "msg_id": 16416,
    "is_media": true,
-   "src_hash": "f89207c15cb7",
-   "body_hash": "99f8bf920a42"
+   "src_hash": "5a5263a343b2",
+   "body_hash": "4ee6df620b52"
   },
   "392922": {
    "msg_id": 16417,
    "is_media": true,
    "src_hash": "f1980bd7aff4",
    "body_hash": "1b55f8cd69b5"
+  },
+  "392923": {
+   "msg_id": 16418,
+   "is_media": true,
+   "src_hash": "3838da37b335",
+   "body_hash": "cdd9355181b0"
   }
  },
  "daily_clubs": {
