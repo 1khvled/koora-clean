@@ -1,8 +1,6 @@
 {
- "offside": 392923,
+ "offside": 392925,
  "seen": [
-  "47b751c9ce8c",
-  "96390c5aad8b",
   "s:aaa3d5e34bd2",
   "s:341d953e69dd",
   "1d0186a9acb2",
@@ -300,13 +298,16 @@
   "3838da37b335",
   "cdd9355181b0",
   "4ee6df620b52",
-  "814c6d3094e6"
+  "814c6d3094e6",
+  "8593623a24cb",
+  "3dbb0cd13da1"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
- "post_retry": {},
+ "post_retry": {
+  "392924": 1
+ },
  "msgmap": {
-  "392692": 16191,
   "392693": 16192,
   "392694": 16193,
   "392695": 16194,
@@ -505,7 +506,8 @@
   "392920": 16415,
   "392921": 16416,
   "392922": 16417,
-  "392923": 16418
+  "392923": 16418,
+  "392925": 16419
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +515,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 54,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "بغرابه": 1796064430,
-  "تشكيله ايه": 1796064574,
-  "لمواجهه كالياري": 1796064574,
-  "لمواجهه": 1796064574,
-  "كالياري": 1796070973,
-  "لبشكتاش كاملا": 1796064483,
-  "لبشكتاش": 1796065614,
-  "تسديده قويه": 1796065579,
-  "قبل نهايه": 1796065579,
   "تسديده": 1796065579,
   "تبديل لبشكتاش": 1796065614,
   "اولايتان بدلا": 1796065614,
@@ -753,12 +746,18 @@
   "باتفاق متبادل": 1796139397,
   "بين الطرفين": 1796139397,
   "ورسميا": 1796139397,
-  "ويلكوكس": 1796139397
+  "ويلكوكس": 1796139397,
+  "تشكيله": 1796141926,
+  "الامريكي": 1796141926,
+  "بتواجد": 1796141926,
+  "يوم ميلاد": 1796141919,
+  "سعيد لواحد": 1796141919,
+  "اقدم المشرفين": 1796141919,
+  "واهم اسباب": 1796141919,
+  "نجاح القناه": 1796141919,
+  "الادمن محمد": 1796141919
  },
  "match_glossary": {
-  "José Mourinho": 1796136536.3442864,
-  "Historic Deportivo Alavés": 1795904750.1615036,
-  "Copa Libertadores": 1795904743.4990482,
   "Arda Güler": 1795905945.9292188,
   "Merseyside Derby": 1795953949.864497,
   "Khalil Al-Balushi": 1795953949.864497,
@@ -955,10 +954,12 @@
   "Hugo Ekitike": 1796138001.5856345,
   "The Dutch": 1796138331.0310602,
   "Ibrahima Konaté": 1796139103.854854,
-  "Journalist Miguel": 1796139103.854854
+  "Journalist Miguel": 1796139103.854854,
+  "MLS Team": 1796141930.496458,
+  "Lionel Messi": 1796141930.496458,
+  "Antoine Griezmann": 1796141930.496458
  },
  "parent_en": {
-  "392689": "Kai Havertz clears the danger",
   "392680": "Dangerous Arsenal attack",
   "392690": "Mikel Arteta wears Rolex watch against Manchester City  • Mikel Arteta wore a Rolex GMT-Master estimated at $20,450 during the Manchester Ci",
   "392691": "Manchester City substitution  • Mateo Kovačić came on for Ndiaye.",
@@ -1157,15 +1158,10 @@
   "392920": "Bayern Munich target Rio Ngumoha  • Bayern Munich have made Rio Ngumoha their top transfer target, and while the Bavarians know signing a Li",
   "392921": "Manchester United open to Matthijs de Ligt sale  • Manchester United are prepared to offload Matthijs de Ligt in the upcoming transfer windo",
   "392922": "Ibrahima Konaté ruled out of Real Sociedad clash  • Journalist Miguel Ángel Díaz reports that Ibrahima Konaté will miss the Real Sociedad ma",
-  "392923": "Jason Wilcox leaves Manchester United"
+  "392923": "Jason Wilcox leaves Manchester United",
+  "392925": "MLS Team of the Season features Lionel Messi and Antoine Griezmann"
  },
  "sent_recent": {
-  "392692": {
-   "msg_id": 16191,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
   "392693": {
    "msg_id": 16192,
    "is_media": false,
@@ -2359,6 +2355,12 @@
    "is_media": true,
    "src_hash": "3838da37b335",
    "body_hash": "cdd9355181b0"
+  },
+  "392925": {
+   "msg_id": 16419,
+   "is_media": true,
+   "src_hash": "8593623a24cb",
+   "body_hash": "3dbb0cd13da1"
   }
  },
  "daily_clubs": {
