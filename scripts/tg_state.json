@@ -1,10 +1,6 @@
 {
- "offside": 392929,
+ "offside": 392931,
  "seen": [
-  "604df6d82b66",
-  "e301177923f9",
-  "e5933460ddb8",
-  "fd53bf6f9ac4",
   "208db3cee704",
   "255310f7fa1b",
   "d65e2be72c01",
@@ -300,14 +296,16 @@
   "06521dcf5224",
   "b63615b9cbc8",
   "77df1d101c66",
-  "ddb1425f7bc6"
+  "ddb1425f7bc6",
+  "a827bc7c0a57",
+  "30c6117a3de4",
+  "f7687b39a092",
+  "c792e01776ad"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392697": 16198,
-  "392698": 16201,
   "392699": 16202,
   "392701": 16203,
   "392702": 16204,
@@ -505,7 +503,9 @@
   "392924": 16420,
   "392926": 16421,
   "392927": 16422,
-  "392929": 16423
+  "392929": 16423,
+  "392930": 16424,
+  "392931": 16425
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 51,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عامر عبد": 1796068445,
-  "اونيبول دوموس": 1796068445,
-  "بعد خطا": 1796068737,
-  "حارس كالياري": 1796068737,
-  "نهايه ديربي": 1796068851,
-  "التركي بعد": 1796069144,
-  "ترتيب": 1796069144,
-  "مالديني الصغير": 1796069441,
-  "كاد يسجل": 1796069441,
-  "مالديني": 1796069441,
-  "الصغير": 1796069441,
-  "غونزالرو راموس": 1796069745,
   "اضاع هذه": 1796069745,
   "غونزالرو": 1796069745,
   "راموس": 1796069745,
@@ -753,11 +741,21 @@
   "قايمه": 1796146294,
   "الرسميه": 1796146294,
   "المستدعاه": 1796146294,
-  "لمواجهه": 1796146294
+  "لمواجهه": 1796146294,
+  "يكشف انه": 1796147801,
+  "كان قريبا": 1796147801,
+  "الانتقال الي": 1796147801,
+  "عقب رحيله": 1796147801,
+  "وكنت قريبا": 1796147801,
+  "الانتقال اليه": 1796147801,
+  "كنت ساستمر": 1796147791,
+  "دفع النادي": 1796147791,
+  "المكافاه المنصوص": 1796147791,
+  "كنت ستبقي": 1796147791,
+  "كنت سابقي": 1796147791,
+  "اكن ارغب": 1796147791
  },
  "match_glossary": {
-  "Jeremie Frimpong": 1795960572.5867214,
-  "The Toffees": 1795955471.9134877,
   "Kiernan Dewsbury-Hall": 1795960245.907339,
   "Jordan Pickford": 1795959035.2054176,
   "James Garner": 1795956213.9555304,
@@ -785,7 +783,7 @@
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
-  "Manchester City": 1796037337.6767795,
+  "Manchester City": 1796147803.975788,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -906,7 +904,7 @@
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
-  "Paris Saint-Germain": 1796057138.6892807,
+  "Paris Saint-Germain": 1796147803.975788,
   "Désiré Doué": 1796057138.6892807,
   "Turkish Super Lig": 1796069148.5117137,
   "Ernest Muçi": 1796061876.8565543,
@@ -955,11 +953,11 @@
   "Real Madrid's": 1796145817.4973998,
   "Jude Bellingham's": 1796145817.4973998,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796146298.600895
+  "Real Sociedad": 1796146298.600895,
+  "Neymar Junior": 1796147803.975788,
+  "Financial Fair Play": 1796147803.975788
  },
  "parent_en": {
-  "392693": "Donnarumma denies Guimaraes  • Donnarumma saved a shot from Guimaraes.",
-  "392694": "Donnarumma denies Guimaraes  • Donnarumma brilliantly stopped a deflected shot from Guimaraes.",
   "392695": "Donnarumma makes a save",
   "392696": "Arsenal substitution  • Douman comes on for Madueke.",
   "392697": "Guéhi crucial intervention saves the draw  • Guéhi made a timely tackle to preserve the draw.",
@@ -1157,21 +1155,11 @@
   "392924": "Happy birthday to admin Mohamed  • Wishing a happy birthday and thanking longtime admin Mohamed for his great efforts in running the channel",
   "392926": "Fermín López wins La Liga Under-23 Player of the Month  • Fermín López has been named La Liga's Under-23 Player of the Month for November 20",
   "392927": "Real Madrid appeal rejected for Jude Bellingham red card  • Real Madrid's appeal against Jude Bellingham's red card has been rejected, with ",
-  "392929": "Real Madrid squad announced to face Real Sociedad  • Real Madrid revealed their official squad list for the upcoming fixture against Real So"
+  "392929": "Real Madrid squad announced to face Real Sociedad  • Real Madrid revealed their official squad list for the upcoming fixture against Real So",
+  "392930": "Neymar Junior reveals Barcelona exit reason  • Neymar Junior stated he would have stayed at Barcelona if the club had paid his contractual b",
+  "392931": "Neymar Junior reveals collapsed Manchester City transfer  • Neymar Junior revealed he was very close to joining Manchester City after leavin"
  },
  "sent_recent": {
-  "392697": {
-   "msg_id": 16198,
-   "is_media": false,
-   "src_hash": "e0233036966a",
-   "body_hash": "cf19d609887d"
-  },
-  "392698": {
-   "msg_id": 16201,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "46ea57d9b1e1"
-  },
   "392699": {
    "msg_id": 16202,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "77df1d101c66",
    "body_hash": "ddb1425f7bc6"
+  },
+  "392930": {
+   "msg_id": 16424,
+   "is_media": true,
+   "src_hash": "a827bc7c0a57",
+   "body_hash": "30c6117a3de4"
+  },
+  "392931": {
+   "msg_id": 16425,
+   "is_media": true,
+   "src_hash": "f7687b39a092",
+   "body_hash": "c792e01776ad"
   }
  },
  "daily_clubs": {
