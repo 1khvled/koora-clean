@@ -1,8 +1,6 @@
 {
- "offside": 392947,
+ "offside": 392948,
  "seen": [
-  "602924df02ed",
-  "7332a61b3212",
   "57ff37f37bc6",
   "26806c724565",
   "a2bbbf18b3b4",
@@ -300,13 +298,14 @@
   "843a5f78c94d",
   "4b03a5fd4117",
   "9a22d2f3346e",
-  "422aec9a40d7"
+  "422aec9a40d7",
+  "80a8b343d67d",
+  "86faeb218db7"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392718": 16217,
   "392719": 16218,
   "392720": 16219,
   "392721": 16220,
@@ -505,7 +504,8 @@
   "392943": 16439,
   "392945": 16440,
   "392946": 16441,
-  "392947": 16442
+  "392947": 16442,
+  "392948": 16443
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 53,
+   "ok": 54,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيسافر معنا": 1796136220,
-  "سنواصل الاستيناف": 1796136220,
-  "عقوبه ايقافه": 1796136220,
-  "حتي النهايه": 1796136220,
-  "واذا رفضوا": 1796136220,
-  "يعتقد المشجعون": 1796136215,
   "اردا لاعب": 1796136215,
   "يمكن المساس": 1796136215,
   "اكثر مما": 1796136215,
@@ -753,12 +747,15 @@
   "وقد انكشف": 1796153800,
   "امره فورا": 1796153800,
   "مورغان": 1796153800,
-  "اعتقد": 1796153800
+  "اعتقد": 1796153800,
+  "ومانويل نوير": 1796154118,
+  "اليانز ارينا": 1796154118,
+  "ومانويل": 1796154118,
+  "حاضران": 1796154118,
+  "اليانز": 1796154118,
+  "ارينا": 1796154118
  },
  "match_glossary": {
-  "Late Everton": 1795960245.907339,
-  "Tottenham Hotspur": 1795968390.0847387,
-  "Amer Al-Khodari": 1795961475.9734306,
   "Selhurst Park": 1795961475.9734306,
   "Bakr Alwan": 1795961475.9734306,
   "Mapei Stadium": 1795961471.464372,
@@ -955,10 +952,12 @@
   "Coventry City": 1796150863.270798,
   "Ipswich Town": 1796150863.270798,
   "Hertha Berlin": 1796150841.1044858,
-  "Piers Morgan": 1796153810.0207164
+  "Piers Morgan": 1796153810.0207164,
+  "Harry Kane": 1796154121.4538243,
+  "Manuel Neuer": 1796154121.4538243,
+  "Allianz Arena": 1796154121.4538243
  },
  "parent_en": {
-  "392714": "Donnarumma blocks the danger  • Donnarumma punches the ball away.",
   "392715": "Arsenal let the win slip",
   "392716": "Donnarumma booked after clash with Havertz  • Donnarumma received a yellow card following an altercation with Kai Havertz.",
   "392718": "Timber booked  • Timber received a yellow card.",
@@ -1157,15 +1156,10 @@
   "392943": "Coventry City vs Ipswich Town lineups confirmed  • Official starting XIs announced for Coventry City and Ipswich Town.",
   "392945": "Inter starting lineup announced  • Inter released their official starting lineup to face Genoa.",
   "392946": "Piers Morgan slams Alonso  • Piers Morgan claimed that Alonso is massively overrated and has been found out immediately.",
-  "392947": "Piers Morgan mocks Manchester City fans over VAR complaints  • Piers Morgan mocked Manchester City fans for claiming VAR wronged them over t"
+  "392947": "Piers Morgan mocks Manchester City fans over VAR complaints  • Piers Morgan mocked Manchester City fans for claiming VAR wronged them over t",
+  "392948": "Harry Kane and Manuel Neuer at the Allianz Arena"
  },
  "sent_recent": {
-  "392718": {
-   "msg_id": 16217,
-   "is_media": false,
-   "src_hash": "431592a470a9",
-   "body_hash": "c9ba678bea2d"
-  },
   "392719": {
    "msg_id": 16218,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9a22d2f3346e",
    "body_hash": "422aec9a40d7"
+  },
+  "392948": {
+   "msg_id": 16443,
+   "is_media": true,
+   "src_hash": "80a8b343d67d",
+   "body_hash": "86faeb218db7"
   }
  },
  "daily_clubs": {
