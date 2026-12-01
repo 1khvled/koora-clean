@@ -1,8 +1,6 @@
 {
- "offside": 392940,
+ "offside": 392941,
  "seen": [
-  "4517e63e90fe",
-  "09085988eba3",
   "b490c0514e8b",
   "02a96e14d351",
   "adf774ce2793",
@@ -300,13 +298,14 @@
   "e88bb1a00fe2",
   "ac8285490174",
   "9612ccd79f77",
-  "cf0f8cda1174"
+  "cf0f8cda1174",
+  "aae16f4ee4cd",
+  "d16f09f877dc"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392709": 16211,
   "392712": 16212,
   "392713": 16213,
   "392714": 16214,
@@ -505,7 +504,8 @@
   "392937": 16431,
   "392938": 16432,
   "392939": 16433,
-  "392940": 16436
+  "392940": 16436,
+  "392941": 16437
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خوسيه": 1796130160,
-  "السير جيم": 1796131850,
-  "اتخذ قرار": 1796131850,
-  "اقاله جيسون": 1796131850,
-  "اليكس": 1796131850,
-  "السير": 1796131850,
   "لقد نظرت": 1796134603,
   "حدث خلال": 1796134603,
   "والي موقع": 1796134603,
@@ -753,7 +747,13 @@
   "لكاس العالم": 1796149412,
   "ضمك الي": 1796149412,
   "كيف سيكون": 1796149412,
-  "شعورك اذا": 1796149412
+  "شعورك اذا": 1796149412,
+  "الطريق الي": 1796150498,
+  "العالم تحت": 1796150498,
+  "سنه بعد": 1796150498,
+  "نهايه دور": 1796150498,
+  "الطريق": 1796150498,
+  "نهايي": 1796150498
  },
  "match_glossary": {
   "Rio Ngumoha": 1796138324.8636081,
@@ -958,7 +958,6 @@
   "Brazil World Cup": 1796149422.2584305
  },
  "parent_en": {
-  "392705": "Donnarumma injury blow  • Donnarumma is injured.",
   "392706": "Referee reviews the incident on the pitchside monitor",
   "392707": "Possible handball by Jurriën Timber but camera angles are inconclusive  • Replays fail to provide a clear view of a potential handball by Ju",
   "392708": "Penalty appeal claimed",
@@ -1157,15 +1156,10 @@
   "392937": "Neymar names Luis Enrique as the best manager of his career  • Neymar stated that he wanted to stay at Paris Saint-Germain, but the club did",
   "392938": "Neymar reveals the massive salary gap between Barcelona and Paris Saint-Germain in 2017  • Neymar stated that one year at Paris Saint-Germai",
   "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • ",
-  "392940": "Neymar Junior reveals Carlo Ancelotti World Cup call  • Neymar Junior revealed that Carlo Ancelotti called him three days before the Brazil "
+  "392940": "Neymar Junior reveals Carlo Ancelotti World Cup call  • Neymar Junior revealed that Carlo Ancelotti called him three days before the Brazil ",
+  "392941": "Road to the Under-17 World Cup final after the round of 32"
  },
  "sent_recent": {
-  "392709": {
-   "msg_id": 16211,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "392712": {
    "msg_id": 16212,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9612ccd79f77",
    "body_hash": "cf0f8cda1174"
+  },
+  "392941": {
+   "msg_id": 16437,
+   "is_media": true,
+   "src_hash": "aae16f4ee4cd",
+   "body_hash": "d16f09f877dc"
   }
  },
  "daily_clubs": {
