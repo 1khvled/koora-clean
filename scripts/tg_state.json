@@ -1,8 +1,6 @@
 {
- "offside": 392969,
+ "offside": 392970,
  "seen": [
-  "1694ffdfeeba",
-  "e02925e64f93",
   "4a840d5998bf",
   "a0aa2824ecd5",
   "a680c65bcc9e",
@@ -300,13 +298,14 @@
   "069a24e8c16c",
   "39bba153e896",
   "15a218f9c9f9",
-  "bf2cbf86a9ee"
+  "bf2cbf86a9ee",
+  "949018689ac3",
+  "77fb2a03659d"
  ],
  "seo_msg": 16460,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392736": 16236,
   "392738": 16237,
   "392739": 16238,
   "392740": 16239,
@@ -505,7 +504,8 @@
   "392965": 16456,
   "392966": 16457,
   "392968": 16458,
-  "392969": 16459
+  "392969": 16459,
+  "392970": 16462
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التوقف الدولي": 1796136529,
-  "علي الاطلاق": 1796136529,
-  "لقد حققنا": 1796136529,
-  "انتصارات متتاليه": 1796136529,
-  "اشركت ديوماندي": 1796136523,
   "مركز الجناح": 1796136523,
   "الايسر امام": 1796136523,
   "لانني كنت": 1796136523,
@@ -753,10 +748,14 @@
   "كاد يسجل": 1796156020,
   "ابسويتش": 1796156020,
   "الكسندر بافلوفيتش": 1796155989,
-  "الكسندر": 1796155989
+  "الكسندر": 1796155989,
+  "برليين ضدد": 1796157079,
+  "كيفين سيسا": 1796157079,
+  "هررتا": 1796157079,
+  "برليين": 1796157079,
+  "كيفين": 1796157079
  },
  "match_glossary": {
-  "Manchester City": 1796153810.0207164,
   "Sorba Thomas": 1795965413.5570245,
   "Issam Chaouali": 1795965668.4154613,
   "Riazor Stadium": 1795965668.4154613,
@@ -838,7 +837,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796156015.786889,
+  "Bayern Munich": 1796157081.7801967,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -936,7 +935,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796156045.0280998,
   "Ipswich Town": 1796156045.0280998,
-  "Hertha Berlin": 1796156015.786889,
+  "Hertha Berlin": 1796157081.7801967,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -955,10 +954,10 @@
   "Stadio Giuseppe Meazza": 1796155694.724935,
   "Jack Rudoni": 1796156069.718172,
   "Thomas Asante": 1796156069.718172,
-  "Aleksandr Pavlovich": 1796156015.786889
+  "Aleksandr Pavlovich": 1796156015.786889,
+  "Kevin Sessa": 1796157081.7801967
  },
  "parent_en": {
-  "392733": "Manchester City chance",
   "392734": "Possible handball appeal against Gyökeres",
   "392735": "Referee reviewing the incident",
   "392738": "No penalty given  • No penalty awarded.",
@@ -1157,15 +1156,10 @@
   "392965": "Pavlovic scored, assisted by Kimmich",
   "392966": "Bayern Munich extend lead against Hertha Berlin  ⚽ Aleksandr Pavlovich scored the third goal for Bayern Munich in the 22nd minute, assisted ",
   "392968": "Jack Rudoni close for Coventry City  • Jack Rudoni nearly opened the scoring for Coventry City against Ipswich Town.",
-  "392969": "Coventry close to the opener  • Thomas Asante came close to scoring Coventry's first goal, assisted by Jack Rudoni."
+  "392969": "Coventry close to the opener  • Thomas Asante came close to scoring Coventry's first goal, assisted by Jack Rudoni.",
+  "392970": "Hertha Berlin goal against Bayern Munich  • Kevin Sessa scored the first goal for Hertha Berlin against Bayern Munich"
  },
  "sent_recent": {
-  "392736": {
-   "msg_id": 16236,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "392738": {
    "msg_id": 16237,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "15a218f9c9f9",
    "body_hash": "bf2cbf86a9ee"
+  },
+  "392970": {
+   "msg_id": 16462,
+   "is_media": false,
+   "src_hash": "949018689ac3",
+   "body_hash": "77fb2a03659d"
   }
  },
  "daily_clubs": {
