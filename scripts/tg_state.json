@@ -1,8 +1,6 @@
 {
- "offside": 392901,
+ "offside": 392902,
  "seen": [
-  "d463ea003314",
-  "72f2cf3120ec",
   "8983d299e5b0",
   "49686476e279",
   "b941814f24a0",
@@ -300,13 +298,14 @@
   "b92ec308fe21",
   "7295967a8435",
   "4d91dd617eb5",
-  "c3ebc01328d9"
+  "c3ebc01328d9",
+  "d32b5a700807",
+  "ccf78aae0cf9"
  ],
  "seo_msg": 16382,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392670": 16167,
   "392671": 16168,
   "392673": 16171,
   "392674": 16172,
@@ -505,7 +504,8 @@
   "392897": 16388,
   "392899": 16391,
   "392900": 16392,
-  "392901": 16393
+  "392901": 16393,
+  "392902": 16395
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 47,
-   "fail": 5
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
+   "ok": 11,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دارين انجلاند": 1796037335,
-  "غييرمو راي": 1796039440,
-  "الموهبه الجزايريه": 1796039440,
-  "ابراهيم مازا": 1796039440,
-  "يجدد عقده": 1796039440,
   "حتي عام": 1796039440,
   "غييرمو": 1796039440,
   "المرشحون لجايزه": 1796043750,
@@ -623,7 +618,7 @@
   "مباراه": 1796061036,
   "وليتشي": 1796061036,
   "سولي توكز": 1796061346,
-  "يراقب وضع": 1796061346,
+  "يراقب وضع": 1796125015,
   "ريناتو فيغا": 1796061346,
   "تمهيدا للتعاقد": 1796061346,
   "يناير القادم": 1796061346,
@@ -753,11 +748,14 @@
   "تصل الي": 1796124400,
   "اسابيع بعد": 1796124400,
   "انتكاسه اصابه": 1796124400,
-  "فخذه الايمن": 1796124400
+  "فخذه الايمن": 1796124400,
+  "اليكس كروك": 1796125015,
+  "عقد الظهير": 1796125015,
+  "راوم قبل": 1796125015,
+  "انطلاق سوق": 1796125015,
+  "الانتقالات الشتويه": 1796125015
  },
  "match_glossary": {
-  "Ousmane Dembélé": 1795902045.3887818,
-  "Mika Guet": 1795900587.9762802,
   "Carlos Espí": 1795902995.1501286,
   "Almost Silva": 1795901353.4139962,
   "Full Alavés": 1795901324.4986484,
@@ -921,7 +919,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796061352.822522,
+  "Manchester United": 1796125017.9653788,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -955,10 +953,11 @@
   "Sol Campbell": 1796112646.0745075,
   "Premier League Hall": 1796112646.0745075,
   "Florian Plettenberg": 1796124405.0188286,
-  "Jamal Musiala": 1796124405.0188286
+  "Jamal Musiala": 1796124405.0188286,
+  "David Raum": 1796125017.9653788,
+  "David Raum's": 1796125017.9653788
  },
  "parent_en": {
-  "392666": "Gyökeres, Eberechi Eze, and Luis Scally incoming",
   "392667": "Ayoub Bouaddi shuts down Havertz  • Ayoub Bouaddi put in a stellar defensive shift against Havertz.",
   "392668": "Strong display from Ayoub",
   "392669": "Arsenal substitutions  • Scally, Eberechi Eze, and Gyökeres come on for Arsenal. • Merino, Ødegaard, and Tzoliss are substituted off.",
@@ -1157,15 +1156,10 @@
   "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists ",
   "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. ",
   "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat ",
-  "392901": "Florian Plettenberg injury update on Jamal Musiala  • Jamal Musiala could face up to 8 weeks out after a right thigh injury setback, longer "
+  "392901": "Florian Plettenberg injury update on Jamal Musiala  • Jamal Musiala could face up to 8 weeks out after a right thigh injury setback, longer ",
+  "392902": "Manchester United monitoring David Raum contract situation  • Manchester United are tracking the contract status of left-back David Raum ahe"
  },
  "sent_recent": {
-  "392670": {
-   "msg_id": 16167,
-   "is_media": false,
-   "src_hash": "4050d25af2eb",
-   "body_hash": "f52edcef9100"
-  },
   "392671": {
    "msg_id": 16168,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "4d91dd617eb5",
    "body_hash": "c3ebc01328d9"
+  },
+  "392902": {
+   "msg_id": 16395,
+   "is_media": true,
+   "src_hash": "d32b5a700807",
+   "body_hash": "ccf78aae0cf9"
   }
  },
  "daily_clubs": {
