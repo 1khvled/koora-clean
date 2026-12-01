@@ -1,10 +1,6 @@
 {
- "offside": 392919,
+ "offside": 392921,
  "seen": [
-  "66755546fd07",
-  "d3d2fcff1d76",
-  "ef1621603c2c",
-  "cb161e7bc3eb",
   "fa1f2f9e7397",
   "56489a6f17d7",
   "a3aedf0d54ac",
@@ -300,14 +296,16 @@
   "fcc1e17176cc",
   "2fac703b363e",
   "5bebf89671af",
-  "b618bb62ec44"
+  "b618bb62ec44",
+  "fd6cf7a8ea15",
+  "9ed793174603",
+  "f89207c15cb7",
+  "99f8bf920a42"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392689": 16187,
-  "392680": 16188,
   "392690": 16189,
   "392691": 16190,
   "392692": 16191,
@@ -505,7 +503,9 @@
   "392916": 16409,
   "392917": 16410,
   "392918": 16411,
-  "392919": 16414
+  "392919": 16414,
+  "392920": 16415,
+  "392921": 16416
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 48,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يلماز": 1796064430,
-  "يلماز بعد": 1796062875,
-  "خطا فادح": 1796062875,
-  "ويلفريد نديدي": 1796065614,
-  "شاكير يتصدي": 1796068665,
-  "شاكير": 1796068665,
-  "يتصدي": 1796068665,
-  "للتعادل": 1796064381,
-  "لوكاس توريرا": 1796065579,
-  "لوكاس": 1796065579,
-  "توريرا": 1796065579,
-  "كاملا": 1796064483,
   "التعادل": 1796064483,
   "اوركون كوكتشو": 1796068851,
   "اوركون": 1796064456,
@@ -753,10 +741,21 @@
   "ومن المتوقع": 1796137995,
   "فبراير بدلا": 1796137995,
   "ايكيتيكي": 1796137995,
-  "يتعرض": 1796137995
+  "يتعرض": 1796137995,
+  "مستعد للتخلي": 1796138328,
+  "ليخت خلال": 1796138328,
+  "فتره الانتقالات": 1796138328,
+  "يسمحون للمدافع": 1796138328,
+  "الهولندي بالرحيل": 1796138328,
+  "مقابل مبلغ": 1796138328,
+  "يستهدف ريو": 1796138318,
+  "نغوموها كهدف": 1796138318,
+  "اول للتعاقد": 1796138318,
+  "يدرك البا": 1796138318,
+  "امر صعب": 1796138318,
+  "لكنهم يضغطون": 1796138318
  },
  "match_glossary": {
-  "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
   "Real Sociedad": 1796136222.205398,
   "José Mourinho": 1796136536.3442864,
@@ -777,7 +776,7 @@
   "James Garner": 1795956213.9555304,
   "Mac Allister": 1795956345.3015995,
   "Newcastle United": 1795961920.4557672,
-  "Rio Ngumoha": 1795958434.8309422,
+  "Rio Ngumoha": 1796138324.8636081,
   "Khalil Al-Balooshi": 1795959074.5298464,
   "Easy Wirtz": 1795959070.723649,
   "Jack Grealish": 1795960245.907339,
@@ -881,7 +880,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1795984262.859987,
+  "Bayern Munich": 1796138324.8636081,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -911,7 +910,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796127356.4872353,
+  "Manchester United": 1796138331.0310602,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -944,7 +943,7 @@
   "Gonçalo Ramos": 1796069749.9490056,
   "Sol Campbell": 1796112646.0745075,
   "Premier League Hall": 1796112646.0745075,
-  "Florian Plettenberg": 1796124405.0188286,
+  "Florian Plettenberg": 1796138324.8636081,
   "Jamal Musiala": 1796124405.0188286,
   "David Raum": 1796125017.9653788,
   "David Raum's": 1796125017.9653788,
@@ -955,11 +954,10 @@
   "Sir Jim Ratcliffe": 1796131853.1173558,
   "Jude Bellingham": 1796136222.205398,
   "Camp Nou": 1796136519.6866255,
-  "Hugo Ekitike": 1796138001.5856345
+  "Hugo Ekitike": 1796138001.5856345,
+  "The Dutch": 1796138331.0310602
  },
  "parent_en": {
-  "392685": "Viktor Gyökeres misses chance",
-  "392686": "Arsenal applying pressure",
   "392687": "Bouadi is everywhere  • Bouadi is everywhere.",
   "392688": "Manchester City wide free-kick",
   "392689": "Kai Havertz clears the danger",
@@ -1157,21 +1155,11 @@
   "392916": "José Mourinho explains tactical setup  • José Mourinho explained that he used Diomande at left wing against Alavés because he felt he was be",
   "392917": "José Mourinho takes the blame for Alavés defeat  • José Mourinho insisted his team did not lose focus after the international break, pointin",
   "392918": "José Mourinho reacts to shifting criticism  • José Mourinho noted that people called them the best in the world last week, but now claim the",
-  "392919": "Hugo Ekitike suffers injury setback  • Hugo Ekitike faces a major setback with his return delayed from December until February, according to"
+  "392919": "Hugo Ekitike suffers injury setback  • Hugo Ekitike faces a major setback with his return delayed from December until February, according to",
+  "392920": "Bayern Munich target Rio Ngumoha  • Bayern Munich have made Rio Ngumoha their top transfer target, and while the Bavarians know signing a Li",
+  "392921": "Manchester United open to Matthijs de Ligt sale  • Manchester United are prepared to offload Matthijs de Ligt in the upcoming transfer windo"
  },
  "sent_recent": {
-  "392689": {
-   "msg_id": 16187,
-   "is_media": false,
-   "src_hash": "769f86055de2",
-   "body_hash": "4f465c5f5084"
-  },
-  "392680": {
-   "msg_id": 16188,
-   "is_media": true,
-   "src_hash": "32f752d2b73f",
-   "body_hash": "55fa29f1c541"
-  },
   "392690": {
    "msg_id": 16189,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "5bebf89671af",
    "body_hash": "b618bb62ec44"
+  },
+  "392920": {
+   "msg_id": 16415,
+   "is_media": true,
+   "src_hash": "fd6cf7a8ea15",
+   "body_hash": "9ed793174603"
+  },
+  "392921": {
+   "msg_id": 16416,
+   "is_media": true,
+   "src_hash": "f89207c15cb7",
+   "body_hash": "99f8bf920a42"
   }
  },
  "daily_clubs": {
