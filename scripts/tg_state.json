@@ -1,8 +1,6 @@
 {
- "offside": 392926,
+ "offside": 392928,
  "seen": [
-  "e3a378bc08e4",
-  "814b5f66582e",
   "f1b7c85f02b0",
   "f83783330701",
   "604df6d82b66",
@@ -300,13 +298,14 @@
   "61de5b4db393",
   "1520a074f6f5",
   "98fb4051ec60",
-  "04d6efcba5ef"
+  "04d6efcba5ef",
+  "06521dcf5224",
+  "b63615b9cbc8"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392695": 16194,
   "392696": 16197,
   "392697": 16198,
   "392698": 16201,
@@ -505,7 +504,8 @@
   "392923": 16418,
   "392925": 16419,
   "392924": 16420,
-  "392926": 16421
+  "392926": 16421,
+  "392927": 16422
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انفرادين": 1796067345,
-  "لتسديده تروسارد": 1796068665,
-  "لتسديده": 1796068665,
-  "تروسارد": 1796068665,
-  "رجل الليله": 1796068698,
-  "اوغورجان تشاكير": 1796068698,
   "الليله": 1796068698,
   "اوغورجان": 1796068698,
   "تشاكير": 1796068698,
@@ -753,13 +747,15 @@
   "الليغا تحت": 1796142206,
   "عام لشهر": 1796142206,
   "جايزه": 1796142206,
-  "الليغا": 1796142206
+  "الليغا": 1796142206,
+  "رفض استيناف": 1796145810,
+  "بشان البطاقه": 1796145810,
+  "سيتقدم النادي": 1796145810,
+  "باستيناف اخر": 1796145810,
+  "البيرتو بيريرو": 1796145810,
+  "استيناف": 1796145810
  },
  "match_glossary": {
-  "Hill Dickinson": 1795953949.864497,
-  "Powerful Szoboszlai": 1795954248.2211957,
-  "Dominik Szoboszlai": 1795960572.5867214,
-  "Florian Wirtz": 1795960572.5867214,
   "Jeremie Frimpong's": 1795955135.2174633,
   "Jeremie Frimpong": 1795960572.5867214,
   "The Toffees": 1795955471.9134877,
@@ -944,7 +940,7 @@
   "José Alberto López": 1796130163.635495,
   "Racing Santander": 1796130163.635495,
   "Sir Jim Ratcliffe": 1796131853.1173558,
-  "Jude Bellingham": 1796136222.205398,
+  "Jude Bellingham": 1796145817.4973998,
   "Camp Nou": 1796136519.6866255,
   "Hugo Ekitike": 1796138001.5856345,
   "The Dutch": 1796138331.0310602,
@@ -955,10 +951,13 @@
   "Antoine Griezmann": 1796141930.496458,
   "Fermín López": 1796142207.9249759,
   "Liga Under-": 1796142207.9249759,
-  "Liga's Under-": 1796142207.9249759
+  "Liga's Under-": 1796142207.9249759,
+  "Real Madrid": 1796145817.4973998,
+  "Real Madrid's": 1796145817.4973998,
+  "Jude Bellingham's": 1796145817.4973998,
+  "Alberto Pereiro": 1796145817.4973998
  },
  "parent_en": {
-  "392691": "Manchester City substitution  • Mateo Kovačić came on for Ndiaye.",
   "392692": "Second half underway",
   "392693": "Donnarumma denies Guimaraes  • Donnarumma saved a shot from Guimaraes.",
   "392694": "Donnarumma denies Guimaraes  • Donnarumma brilliantly stopped a deflected shot from Guimaraes.",
@@ -1157,15 +1156,10 @@
   "392923": "Jason Wilcox leaves Manchester United",
   "392925": "MLS Team of the Season features Lionel Messi and Antoine Griezmann",
   "392924": "Happy birthday to admin Mohamed  • Wishing a happy birthday and thanking longtime admin Mohamed for his great efforts in running the channel",
-  "392926": "Fermín López wins La Liga Under-23 Player of the Month  • Fermín López has been named La Liga's Under-23 Player of the Month for November 20"
+  "392926": "Fermín López wins La Liga Under-23 Player of the Month  • Fermín López has been named La Liga's Under-23 Player of the Month for November 20",
+  "392927": "Real Madrid appeal rejected for Jude Bellingham red card  • Real Madrid's appeal against Jude Bellingham's red card has been rejected, with "
  },
  "sent_recent": {
-  "392695": {
-   "msg_id": 16194,
-   "is_media": true,
-   "src_hash": "f1b0b4514f8b",
-   "body_hash": "16c3ec71f132"
-  },
   "392696": {
    "msg_id": 16197,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "98fb4051ec60",
    "body_hash": "04d6efcba5ef"
+  },
+  "392927": {
+   "msg_id": 16422,
+   "is_media": true,
+   "src_hash": "06521dcf5224",
+   "body_hash": "b63615b9cbc8"
   }
  },
  "daily_clubs": {
