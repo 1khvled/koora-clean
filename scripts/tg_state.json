@@ -1,8 +1,6 @@
 {
- "offside": 392902,
+ "offside": 392903,
  "seen": [
-  "8983d299e5b0",
-  "49686476e279",
   "b941814f24a0",
   "d7a2028d00a6",
   "b1718f04ac31",
@@ -300,13 +298,14 @@
   "4d91dd617eb5",
   "c3ebc01328d9",
   "d32b5a700807",
-  "ccf78aae0cf9"
+  "ccf78aae0cf9",
+  "09d15a02f239",
+  "78e6204c23d9"
  ],
  "seo_msg": 16382,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392671": 16168,
   "392673": 16171,
   "392674": 16172,
   "392675": 16173,
@@ -505,7 +504,8 @@
   "392899": 16391,
   "392900": 16392,
   "392901": 16393,
-  "392902": 16395
+  "392902": 16395,
+  "392903": 16396
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,52 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 47,
-   "fail": 6
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 25
+   "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 30
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 10,
+   "ok": 11,
    "fail": 28
   }
  },
  "unknown_ar_names": {
-  "حتي عام": 1796039440,
-  "غييرمو": 1796039440,
-  "المرشحون لجايزه": 1796043750,
-  "لاعب الجوله": 1796043750,
-  "الثانيه عشر": 1796043750,
-  "المرشحون": 1796043750,
   "لجايزه": 1796043750,
   "كريستيانو": 1796044354,
   "تدريبات": 1796044354,
@@ -753,11 +747,15 @@
   "عقد الظهير": 1796125015,
   "راوم قبل": 1796125015,
   "انطلاق سوق": 1796125015,
-  "الانتقالات الشتويه": 1796125015
+  "الانتقالات الشتويه": 1796125015,
+  "جيسون ويلكوكس": 1796127350,
+  "يترك منصبه": 1796127350,
+  "كمدير لشوون": 1796127350,
+  "كره القدم": 1796127350,
+  "بعد تعرضه": 1796127350,
+  "جيسون": 1796127350
  },
  "match_glossary": {
-  "Carlos Espí": 1795902995.1501286,
-  "Almost Silva": 1795901353.4139962,
   "Full Alavés": 1795901324.4986484,
   "Ankhel Perez": 1795901192.7077699,
   "Jude Bellingham": 1795903840.5378609,
@@ -919,7 +917,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796125017.9653788,
+  "Manchester United": 1796127356.4872353,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -955,10 +953,11 @@
   "Florian Plettenberg": 1796124405.0188286,
   "Jamal Musiala": 1796124405.0188286,
   "David Raum": 1796125017.9653788,
-  "David Raum's": 1796125017.9653788
+  "David Raum's": 1796125017.9653788,
+  "David Ornstein": 1796127356.4872353,
+  "Jason Wilcox": 1796127356.4872353
  },
  "parent_en": {
-  "392667": "Ayoub Bouaddi shuts down Havertz  • Ayoub Bouaddi put in a stellar defensive shift against Havertz.",
   "392668": "Strong display from Ayoub",
   "392669": "Arsenal substitutions  • Scally, Eberechi Eze, and Gyökeres come on for Arsenal. • Merino, Ødegaard, and Tzoliss are substituted off.",
   "392670": "Madueke shot blocked by Andersson",
@@ -1157,15 +1156,10 @@
   "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. ",
   "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat ",
   "392901": "Florian Plettenberg injury update on Jamal Musiala  • Jamal Musiala could face up to 8 weeks out after a right thigh injury setback, longer ",
-  "392902": "Manchester United monitoring David Raum contract situation  • Manchester United are tracking the contract status of left-back David Raum ahe"
+  "392902": "Manchester United monitoring David Raum contract situation  • Manchester United are tracking the contract status of left-back David Raum ahe",
+  "392903": "David Ornstein reports  • Jason Wilcox leaves Manchester United football director role after heavy pressure"
  },
  "sent_recent": {
-  "392671": {
-   "msg_id": 16168,
-   "is_media": false,
-   "src_hash": "30e1fd2d3432",
-   "body_hash": "2060b5b9c988"
-  },
   "392673": {
    "msg_id": 16171,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d32b5a700807",
    "body_hash": "ccf78aae0cf9"
+  },
+  "392903": {
+   "msg_id": 16396,
+   "is_media": true,
+   "src_hash": "09d15a02f239",
+   "body_hash": "78e6204c23d9"
   }
  },
  "daily_clubs": {
