@@ -1,8 +1,6 @@
 {
- "offside": 392986,
+ "offside": 392987,
  "seen": [
-  "da6bd8340996",
-  "cbbafb6c2321",
   "de1eae3889a3",
   "49cfcefbd389",
   "98b099b49987",
@@ -300,13 +298,14 @@
   "84cc0a439cd2",
   "8006f783382f",
   "f55047c4b56d",
-  "574fd5c1f0da"
+  "574fd5c1f0da",
+  "bb706bc91af4",
+  "1bf02c12be2d"
  ],
  "seo_msg": 16460,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392754": 16253,
   "392755": 16254,
   "392757": 16255,
   "392758": 16256,
@@ -505,7 +504,8 @@
   "392983": 16473,
   "392982": 16474,
   "392984": 16475,
-  "392985": 16476
+  "392985": 16476,
+  "392987": 16477
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 49,
-   "fail": 10
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
+   "ok": 11,
    "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مقابل مبلغ": 1796138328,
-  "يستهدف ريو": 1796138318,
-  "نغوموها كهدف": 1796138318,
   "اول للتعاقد": 1796138318,
   "يدرك البا": 1796138318,
   "امر صعب": 1796138318,
@@ -694,7 +691,7 @@
   "بدايه المباراه": 1796155713,
   "ابو ظبي": 1796154395,
   "عيسي الحربين": 1796154395,
-  "بدايه": 1796155692,
+  "بدايه": 1796159221,
   "مايكل اوليسي": 1796157513,
   "مايكل": 1796154880,
   "اوليسي": 1796154880,
@@ -711,7 +708,7 @@
   "اسيسست": 1796157584,
   "الثالث": 1796155718,
   "الجوله الثالثه": 1796158352,
-  "ابسويتش تاون": 1796158352,
+  "ابسويتش تاون": 1796159221,
   "عبد الله": 1796155713,
   "كوفنتري بيلدينغ": 1796155713,
   "محمد ابو": 1796155692,
@@ -725,7 +722,7 @@
   "اسانتي": 1796158000,
   "اسيست": 1796156048,
   "كاد يسجل": 1796156020,
-  "ابسويتش": 1796158285,
+  "ابسويتش": 1796159221,
   "الكسندر بافلوفيتش": 1796157513,
   "الكسندر": 1796155989,
   "برليين ضدد": 1796157079,
@@ -753,7 +750,10 @@
   "يرااجع": 1796158005,
   "ابسويتش تااون": 1796157979,
   "تااون": 1796157979,
-  "الممتاز": 1796158352
+  "الممتاز": 1796158352,
+  "وكوفنتري سيتي": 1796159221,
+  "لمباراتي": 1796159221,
+  "وكوفنتري": 1796159221
  },
  "match_glossary": {
   "Justin Kluivert": 1795968646.2275927,
@@ -927,8 +927,8 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796158356.1440125,
-  "Ipswich Town": 1796158356.1440125,
+  "Coventry City": 1796159224.1237388,
+  "Ipswich Town": 1796159224.1237388,
   "Hertha Berlin": 1796157834.0117042,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -958,7 +958,6 @@
   "Brandon Thomas-Asante": 1796158356.1440125
  },
  "parent_en": {
-  "392753": "Elliot Anderson hits out at Arsenal refereeing  • Elliot Anderson claimed that Arsenal received heavy protection from the officials.",
   "392754": "Borussia Dortmund score their second",
   "392755": "Goal disallowed  • Nico Schlotterbeck's header is ruled out.",
   "392757": "Borussia Dortmund goal disallowed",
@@ -1157,15 +1156,10 @@
   "392983": "Goal stands  • The referee awards the goal after review.",
   "392982": "Brandon Thomas-Asante gives Coventry City the lead  ⚽ Brandon Thomas-Asante scored the opening goal for Coventry City against Ipswich Town i",
   "392984": "Inter Milan 1-0 Genoa  • Inter Milan led 1-0 at the end of the first half in the Italy Cup round of 16 • Benjamin Pavard assisted Henrikh Mk",
-  "392985": "Coventry City lead Ipswich Town at half-time  • Coventry City 1-0 Ipswich Town at the break ⚽ Brandon Thomas-Asante scored for Coventry City"
+  "392985": "Coventry City lead Ipswich Town at half-time  • Coventry City 1-0 Ipswich Town at the break ⚽ Brandon Thomas-Asante scored for Coventry City",
+  "392987": "Second half kicks off in Inter vs Genoa and Coventry City vs Ipswich Town"
  },
  "sent_recent": {
-  "392754": {
-   "msg_id": 16253,
-   "is_media": false,
-   "src_hash": "a3aedf0d54ac",
-   "body_hash": "0b2739f931b5"
-  },
   "392755": {
    "msg_id": 16254,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f55047c4b56d",
    "body_hash": "574fd5c1f0da"
+  },
+  "392987": {
+   "msg_id": 16477,
+   "is_media": false,
+   "src_hash": "bb706bc91af4",
+   "body_hash": "1bf02c12be2d"
   }
  },
  "daily_clubs": {
