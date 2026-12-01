@@ -1,14 +1,6 @@
 {
- "offside": 393006,
+ "offside": 393011,
  "seen": [
-  "49722f7e8bf9",
-  "0248970ae3c7",
-  "bb56461c6512",
-  "b4a6077cb2d7",
-  "38f7bad687e0",
-  "1f51e4442ab2",
-  "a6cd34654fab",
-  "c2bcfd7e6498",
   "a793e3ce8c46",
   "5d5925c3295e",
   "602a74165830",
@@ -300,16 +292,20 @@
   "f2b124ec424a",
   "c27b22831dad",
   "2806a3750e82",
-  "c327baec777d"
+  "c327baec777d",
+  "071d09730d73",
+  "286f1d6bfd2e",
+  "21a02560101d",
+  "3b0082d5ed2b",
+  "6d732e752576",
+  "3e3b9db1fadc",
+  "14d6304de803",
+  "52cd92e6345e"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392771": 16267,
-  "392772": 16268,
-  "392774": 16269,
-  "392775": 16270,
   "392776": 16271,
   "392777": 16274,
   "392778": 16275,
@@ -505,7 +501,11 @@
   "393002": 16489,
   "393003": 16490,
   "393005": 16491,
-  "393006": 16492
+  "393006": 16492,
+  "393008": 16493,
+  "393009": 16494,
+  "393010": 16495,
+  "393011": 16496
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
+   "ok": 42,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بشان البطاقه": 1796145810,
-  "سيتقدم النادي": 1796145810,
-  "باستيناف اخر": 1796145810,
-  "البيرتو بيريرو": 1796145810,
-  "استيناف": 1796145810,
   "الرسميه المستدعاه": 1796146294,
   "قايمه": 1796146294,
   "الرسميه": 1796151401,
@@ -636,7 +631,7 @@
   "الطريق": 1796150498,
   "نهايي": 1796150498,
   "تشكيله الفريقين": 1796150857,
-  "كوفنتري سيتي": 1796158352,
+  "كوفنتري سيتي": 1796161884,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796161423,
@@ -676,10 +671,10 @@
   "كيميتش": 1796155281,
   "بافلوفييتشش\r\nاسيسست": 1796155723,
   "بافلوفييتشش": 1796161051,
-  "اسيسست": 1796157584,
+  "اسيسست": 1796161880,
   "الثالث": 1796155718,
   "الجوله الثالثه": 1796158352,
-  "ابسويتش تاون": 1796159221,
+  "ابسويتش تاون": 1796161884,
   "عبد الله": 1796155713,
   "كوفنتري بيلدينغ": 1796155713,
   "محمد ابو": 1796155692,
@@ -690,10 +685,10 @@
   "توماس اسانتي": 1796156048,
   "كانت اسيست": 1796156048,
   "توماس": 1796156048,
-  "اسانتي": 1796158000,
+  "اسانتي": 1796161876,
   "اسيست": 1796156048,
   "كاد يسجل": 1796156020,
-  "ابسويتش": 1796159221,
+  "ابسويتش": 1796161884,
   "الكسندر بافلوفيتش": 1796161423,
   "الكسندر": 1796161349,
   "برليين ضدد": 1796157079,
@@ -715,12 +710,12 @@
   "هنريخ مخيتاريان": 1796158345,
   "هنريخ": 1796158345,
   "مخيتاريان": 1796157837,
-  "كوفنتري": 1796158285,
-  "براندون توماس": 1796158352,
-  "براندون": 1796158285,
+  "كوفنتري": 1796161884,
+  "براندون توماس": 1796161884,
+  "براندون": 1796161884,
   "يرااجع": 1796158005,
-  "ابسويتش تااون": 1796157979,
-  "تااون": 1796157979,
+  "ابسويتش تااون": 1796161871,
+  "تااون": 1796161871,
   "الممتاز": 1796158352,
   "وكوفنتري سيتي": 1796159221,
   "لمباراتي": 1796159221,
@@ -753,7 +748,12 @@
   "النهايي": 1796161431,
   "ليواجه": 1796161431,
   "نهايه المباراه": 1796161423,
-  "ناثانييل براون": 1796161349
+  "ناثانييل براون": 1796161349,
+  "اسيسست رودوني": 1796161880,
+  "رودوني": 1796161880,
+  "تومااس اسانتي": 1796161876,
+  "تومااس": 1796161876,
+  "ثناييه": 1796161876
  },
  "match_glossary": {
   "Jørgen Strand Larsen": 1795968395.590544,
@@ -918,8 +918,8 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796159524.4296477,
-  "Ipswich Town": 1796159224.1237388,
+  "Coventry City": 1796161906.7187781,
+  "Ipswich Town": 1796161906.7187781,
   "Hertha Berlin": 1796161427.4288285,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -937,7 +937,7 @@
   "Inter Milan": 1796158348.733165,
   "Italy Cup Round": 1796155694.724935,
   "Stadio Giuseppe Meazza": 1796155694.724935,
-  "Jack Rudoni": 1796156069.718172,
+  "Jack Rudoni": 1796161906.7187781,
   "Thomas Asante": 1796156069.718172,
   "Aleksandr Pavlovich": 1796157519.9313383,
   "Kevin Sessa": 1796157834.0117042,
@@ -946,7 +946,7 @@
   "Michael Olise": 1796161427.4288285,
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796158348.733165,
-  "Brandon Thomas-Asante": 1796158356.1440125,
+  "Brandon Thomas-Asante": 1796161906.7187781,
   "Tom Bissoufs": 1796159856.2055626,
   "Dayot Upamecano's": 1796159851.586264,
   "Dayot Upamecano": 1796161027.889023,
@@ -958,10 +958,6 @@
   "Nathaniel Brown": 1796161381.2625296
  },
  "parent_en": {
-  "392769": "Match kick-off: Real Sociedad vs Sevilla  • Real Sociedad face Sevilla in La Liga. • The match is being broadcast on beIN SPORTS 6. • Commen",
-  "392771": "Sevilla trail Real Sociedad  • Félix Correia scored the first goal for Sevilla against Real Sociedad",
-  "392772": "Sevilla take early lead against Real Sociedad  • Félix Correia scored the opening goal for Sevilla against Real Sociedad in the 2nd minute, ",
-  "392774": "Bayer Leverkusen complete 2-1 comeback against Borussia Dortmund",
   "392775": "Ezequiel Fernández",
   "392776": "Bayer Leverkusen take late lead against Borussia Dortmund  • Ezequiel Fernández scored the second goal for Bayer Leverkusen against Borussia",
   "392777": "Manchester City issues statement protesting Arsenal match refereeing  • The club expressed deep disappointment at several refereeing decisio",
@@ -1157,33 +1153,13 @@
   "393002": "Pavlovic hat-trick heroics  • Alexander Pavlovic scored a hat-trick.",
   "393003": "Alexander Pavlovic scores sixth goal as Bayern Munich beat Hertha Berlin 6-1 in 90+1  ⚽ Alexander Pavlovic scored, assisted by Nathaniel Bro",
   "393005": "🚨🇩🇪| End of the match [Germany Cup - Round of 16]:  • [🇩🇪] Bayern Munich 6-1 Hertha Berlin [🇩🇪]  🇫🇷⚽️ Michael Olise. 🇩🇪⚽️ Joshua Kimmich. 🇩🇪",
-  "393006": "Bayern Munich reach Germany Cup quarter-finals  • Bayern Munich advance to the quarter-finals of the Germany Cup to face the winner of Bayer"
+  "393006": "Bayern Munich reach Germany Cup quarter-finals  • Bayern Munich advance to the quarter-finals of the Germany Cup to face the winner of Bayer",
+  "393008": "Coventry City double their lead against Ipswich Town  • Second goal: Coventry City against Ipswich Town [2-0]",
+  "393009": "Brandon Thomas-Asante hits a double  • Brandon Thomas-Asante scored a brace.",
+  "393010": "Rodoni assist  • Rudoni provided an assist.",
+  "393011": "Coventry City double lead against Ipswich Town  • Brandon Thomas-Asante scored the second goal for Coventry City against Ipswich Town in the"
  },
  "sent_recent": {
-  "392771": {
-   "msg_id": 16267,
-   "is_media": false,
-   "src_hash": "03d7ddcb0086",
-   "body_hash": "915f91f347c5"
-  },
-  "392772": {
-   "msg_id": 16268,
-   "is_media": true,
-   "src_hash": "f16f3853f484",
-   "body_hash": "66662e7ddeb2"
-  },
-  "392774": {
-   "msg_id": 16269,
-   "is_media": false,
-   "src_hash": "195375eb5b6a",
-   "body_hash": "6b85334e883a"
-  },
-  "392775": {
-   "msg_id": 16270,
-   "is_media": false,
-   "src_hash": "998b11412491",
-   "body_hash": "deb8fd7fe17d"
-  },
   "392776": {
    "msg_id": 16271,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "2806a3750e82",
    "body_hash": "c327baec777d"
+  },
+  "393008": {
+   "msg_id": 16493,
+   "is_media": false,
+   "src_hash": "071d09730d73",
+   "body_hash": "286f1d6bfd2e"
+  },
+  "393009": {
+   "msg_id": 16494,
+   "is_media": false,
+   "src_hash": "21a02560101d",
+   "body_hash": "3b0082d5ed2b"
+  },
+  "393010": {
+   "msg_id": 16495,
+   "is_media": false,
+   "src_hash": "6d732e752576",
+   "body_hash": "3e3b9db1fadc"
+  },
+  "393011": {
+   "msg_id": 16496,
+   "is_media": true,
+   "src_hash": "14d6304de803",
+   "body_hash": "52cd92e6345e"
   }
  },
  "daily_clubs": {
