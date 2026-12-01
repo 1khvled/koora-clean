@@ -1,12 +1,6 @@
 {
- "offside": 392998,
+ "offside": 393002,
  "seen": [
-  "26f32dbb128d",
-  "3d43f6d43fbf",
-  "6e83d73874ed",
-  "a43d8b1a90cc",
-  "1be9e5147d45",
-  "74f6bbda97e3",
   "8a64fe931784",
   "ad59e6eae930",
   "d4549980c436",
@@ -300,15 +294,18 @@
   "ae01bad019e3",
   "3cc0b068ec38",
   "51ad2d5d2863",
-  "ba68e89df097"
+  "ba68e89df097",
+  "83e94451a899",
+  "69af3be7acc0",
+  "s:b43820c088ac",
+  "s:04053a7b8a69",
+  "d656cad96eae",
+  "8d070d195cb7"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392764": 16261,
-  "392765": 16262,
-  "392766": 16263,
   "392767": 16264,
   "392768": 16265,
   "392769": 16266,
@@ -505,7 +502,10 @@
   "392992": 16481,
   "392995": 16484,
   "392996": 16485,
-  "392997": 16486
+  "392997": 16486,
+  "392999": 16487,
+  "393001": 16488,
+  "393002": 16489
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 14
+   "ok": 44,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 32
+   "fail": 33
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 14,
-   "fail": 30
+   "fail": 31
   }
  },
  "unknown_ar_names": {
-  "تشكيله": 1796151401,
-  "الامريكي": 1796141926,
-  "بتواجد": 1796141926,
-  "يوم ميلاد": 1796142199,
-  "سعيد لواحد": 1796142199,
-  "اقدم المشرفين": 1796142199,
-  "واهم اسباب": 1796142199,
   "نجاح القناه": 1796142199,
   "الادمن محمد": 1796142199,
   "افضل لاعب": 1796142206,
@@ -690,7 +683,7 @@
   "جوشوا": 1796155281,
   "كيميتش": 1796155281,
   "بافلوفييتشش\r\nاسيسست": 1796155723,
-  "بافلوفييتشش": 1796160716,
+  "بافلوفييتشش": 1796161051,
   "اسيسست": 1796157584,
   "الثالث": 1796155718,
   "الجوله الثالثه": 1796158352,
@@ -753,7 +746,14 @@
   "بيشوف": 1796159812,
   "الخخاممسس": 1796160383,
   "بافلوفييتشش ثناييهه": 1796160716,
-  "ثناييهه": 1796160716
+  "ثناييهه": 1796160716,
+  "هاتريكك بافلوفييتشش": 1796161051,
+  "هاتريكك": 1796161051,
+  "الساددس": 1796161048,
+  "يغادر مصابا": 1796161022,
+  "دايوت": 1796161022,
+  "يغادر": 1796161022,
+  "مصابا": 1796161022
  },
  "match_glossary": {
   "Anthony Gordon": 1795972765.8295846,
@@ -952,15 +952,12 @@
   "Brandon Thomas-Asante": 1796158356.1440125,
   "Tom Bissoufs": 1796159856.2055626,
   "Dayot Upamecano's": 1796159851.586264,
-  "Dayot Upamecano": 1796159856.2055626,
+  "Dayot Upamecano": 1796161027.889023,
   "Bayern Munich's": 1796160750.6793542,
-  "Alexander Pavlovic": 1796160750.6793542,
+  "Alexander Pavlovic": 1796161052.6419113,
   "Michael Oulisi": 1796160750.6793542
  },
  "parent_en": {
-  "392763": "Como faces Juventus in Serie A action  • Como take on Juventus in round 13 of Serie A at the Stadio Giuseppe Sinigaglia.",
-  "392764": "Kolo Muani sent off",
-  "392765": "Early red card for the Frenchman  • The French player was sent off in the 5th minute.",
   "392766": "Álex Valle punched with a fist",
   "392767": "Bayer Leverkusen hold Borussia Dortmund to a draw  • Bayer Leverkusen draw 1-1 with Borussia Dortmund, with Patrik Schick on the scoresheet.",
   "392768": "Bayer Leverkusen equalize against Borussia Dortmund  • ⚽️ Patrik Schick scored in the 69th minute, assisted by Aleix Garcia, making it 1-1 a",
@@ -1157,27 +1154,12 @@
   "392992": "Upamecano awarded goal after late touch  • ⚽️ Dayot Upamecano scored after getting the final touch before the ball went in, assisted by Tom ",
   "392995": "Fifth goal for Bayern",
   "392996": "baflovfiyatshsh double",
-  "392997": "Bayern Munich's fifth goal caps 5-1 win over Hertha Berlin  ⚽ Alexander Pavlovic scored in the 82nd minute, assisted by Michael Oulisi."
+  "392997": "Bayern Munich's fifth goal caps 5-1 win over Hertha Berlin  ⚽ Alexander Pavlovic scored in the 82nd minute, assisted by Michael Oulisi.",
+  "392999": "Dayot Upamecano forced off with injury  • Dayot Upamecano left the pitch injured.",
+  "393001": "Sixth",
+  "393002": "Pavlovic hat-trick heroics  • Alexander Pavlovic scored a hat-trick."
  },
  "sent_recent": {
-  "392764": {
-   "msg_id": 16261,
-   "is_media": false,
-   "src_hash": "e5933460ddb8",
-   "body_hash": "fd53bf6f9ac4"
-  },
-  "392765": {
-   "msg_id": 16262,
-   "is_media": false,
-   "src_hash": "208db3cee704",
-   "body_hash": "255310f7fa1b"
-  },
-  "392766": {
-   "msg_id": 16263,
-   "is_media": true,
-   "src_hash": "d65e2be72c01",
-   "body_hash": "a47bdd97876a"
-  },
   "392767": {
    "msg_id": 16264,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "51ad2d5d2863",
    "body_hash": "ba68e89df097"
+  },
+  "392999": {
+   "msg_id": 16487,
+   "is_media": true,
+   "src_hash": "83e94451a899",
+   "body_hash": "69af3be7acc0"
+  },
+  "393001": {
+   "msg_id": 16488,
+   "is_media": false,
+   "src_hash": "s:b43820c088ac",
+   "body_hash": "s:04053a7b8a69"
+  },
+  "393002": {
+   "msg_id": 16489,
+   "is_media": false,
+   "src_hash": "d656cad96eae",
+   "body_hash": "8d070d195cb7"
   }
  },
  "daily_clubs": {
