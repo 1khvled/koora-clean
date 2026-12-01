@@ -1,8 +1,6 @@
 {
- "offside": 392928,
+ "offside": 392929,
  "seen": [
-  "f1b7c85f02b0",
-  "f83783330701",
   "604df6d82b66",
   "e301177923f9",
   "e5933460ddb8",
@@ -300,13 +298,14 @@
   "98fb4051ec60",
   "04d6efcba5ef",
   "06521dcf5224",
-  "b63615b9cbc8"
+  "b63615b9cbc8",
+  "77df1d101c66",
+  "ddb1425f7bc6"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392696": 16197,
   "392697": 16198,
   "392698": 16201,
   "392699": 16202,
@@ -505,7 +504,8 @@
   "392925": 16419,
   "392924": 16420,
   "392926": 16421,
-  "392927": 16422
+  "392927": 16422,
+  "392929": 16423
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الليله": 1796068698,
-  "اوغورجان": 1796068698,
-  "تشاكير": 1796068698,
-  "بدايه المباراه": 1796068445,
-  "منقوله عبر": 1796068445,
   "عامر عبد": 1796068445,
   "اونيبول دوموس": 1796068445,
   "بعد خطا": 1796068737,
@@ -753,10 +748,14 @@
   "سيتقدم النادي": 1796145810,
   "باستيناف اخر": 1796145810,
   "البيرتو بيريرو": 1796145810,
-  "استيناف": 1796145810
+  "استيناف": 1796145810,
+  "الرسميه المستدعاه": 1796146294,
+  "قايمه": 1796146294,
+  "الرسميه": 1796146294,
+  "المستدعاه": 1796146294,
+  "لمواجهه": 1796146294
  },
  "match_glossary": {
-  "Jeremie Frimpong's": 1795955135.2174633,
   "Jeremie Frimpong": 1795960572.5867214,
   "The Toffees": 1795955471.9134877,
   "Kiernan Dewsbury-Hall": 1795960245.907339,
@@ -952,13 +951,13 @@
   "Fermín López": 1796142207.9249759,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796145817.4973998,
+  "Real Madrid": 1796146298.600895,
   "Real Madrid's": 1796145817.4973998,
   "Jude Bellingham's": 1796145817.4973998,
-  "Alberto Pereiro": 1796145817.4973998
+  "Alberto Pereiro": 1796145817.4973998,
+  "Real Sociedad": 1796146298.600895
  },
  "parent_en": {
-  "392692": "Second half underway",
   "392693": "Donnarumma denies Guimaraes  • Donnarumma saved a shot from Guimaraes.",
   "392694": "Donnarumma denies Guimaraes  • Donnarumma brilliantly stopped a deflected shot from Guimaraes.",
   "392695": "Donnarumma makes a save",
@@ -1157,15 +1156,10 @@
   "392925": "MLS Team of the Season features Lionel Messi and Antoine Griezmann",
   "392924": "Happy birthday to admin Mohamed  • Wishing a happy birthday and thanking longtime admin Mohamed for his great efforts in running the channel",
   "392926": "Fermín López wins La Liga Under-23 Player of the Month  • Fermín López has been named La Liga's Under-23 Player of the Month for November 20",
-  "392927": "Real Madrid appeal rejected for Jude Bellingham red card  • Real Madrid's appeal against Jude Bellingham's red card has been rejected, with "
+  "392927": "Real Madrid appeal rejected for Jude Bellingham red card  • Real Madrid's appeal against Jude Bellingham's red card has been rejected, with ",
+  "392929": "Real Madrid squad announced to face Real Sociedad  • Real Madrid revealed their official squad list for the upcoming fixture against Real So"
  },
  "sent_recent": {
-  "392696": {
-   "msg_id": 16197,
-   "is_media": false,
-   "src_hash": "545a1a27e558",
-   "body_hash": "27c5d598b6bf"
-  },
   "392697": {
    "msg_id": 16198,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "06521dcf5224",
    "body_hash": "b63615b9cbc8"
+  },
+  "392929": {
+   "msg_id": 16423,
+   "is_media": true,
+   "src_hash": "77df1d101c66",
+   "body_hash": "ddb1425f7bc6"
   }
  },
  "daily_clubs": {
