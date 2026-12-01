@@ -1,14 +1,6 @@
 {
- "offside": 392914,
+ "offside": 392918,
  "seen": [
-  "a71dad0b5390",
-  "03a6527272bd",
-  "1f0488366efe",
-  "8c4e7191c9fe",
-  "dee64e5f1219",
-  "6323fce7ff2d",
-  "7543b9b7bf0a",
-  "22571fae3b28",
   "84431dd59073",
   "f81e5d3d7900",
   "0e57d02b7f10",
@@ -300,16 +292,20 @@
   "fb7d93040c4d",
   "8d99f224585b",
   "8034549e5b70",
-  "28e15cc46b19"
+  "28e15cc46b19",
+  "e5ceb5678b1a",
+  "f90aa434a874",
+  "cf5fdb93b962",
+  "184a3a1c1603",
+  "b06c170e747c",
+  "5b1880d30ce9",
+  "336148f32b96",
+  "fcc1e17176cc"
  ],
- "seo_msg": 16382,
+ "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392684": 16182,
-  "392685": 16183,
-  "392686": 16184,
-  "392687": 16185,
   "392688": 16186,
   "392689": 16187,
   "392680": 16188,
@@ -505,7 +501,11 @@
   "392911": 16404,
   "392912": 16405,
   "392913": 16406,
-  "392914": 16407
+  "392914": 16407,
+  "392915": 16408,
+  "392916": 16409,
+  "392917": 16410,
+  "392918": 16411
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 54,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,29 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1796071841,
-  "ديربي": 1796068851,
-  "اسطنبول": 1796061898,
-  "نهايه المباراه": 1796074846,
-  "المباراه": 1796074846,
-  "ترفع لافته": 1796061867,
-  "الحريه لفلسطين": 1796061867,
-  "جماهير": 1796061867,
-  "لافته": 1796061867,
-  "الحريه": 1796061867,
-  "لفلسطين": 1796061867,
-  "اجواء رايعه": 1796062287,
-  "قبل بدايه": 1796062287,
-  "ديربي اسطنبول": 1796062287,
-  "بين بشكتاش": 1796062287,
-  "اجواء": 1796062287,
-  "رايعه": 1796062287,
-  "بشكتاش يصل": 1796062475,
-  "لمنطقه الجزاء": 1796062475,
-  "للمره الثالثه": 1796062475,
-  "لمنطقه": 1796062475,
-  "الجزاء": 1796062475,
-  "شوارع": 1796062414,
   "خطيره بشكتاش": 1796062369,
   "لكن تسلل": 1796062369,
   "خطيره": 1796062369,
@@ -753,15 +730,37 @@
   "فساتعرض للايقاف": 1796136193,
   "لذلك افضل": 1796136193,
   "الا اقول": 1796136193,
-  "فساتعرض": 1796136193
+  "فساتعرض": 1796136193,
+  "الاسبوع الماضي": 1796136534,
+  "قال الناس": 1796136534,
+  "اننا الافضل": 1796136534,
+  "والان يقولون": 1796136534,
+  "اننا سييون": 1796136534,
+  "لكن هذا": 1796136534,
+  "فقدنا تركيزنا": 1796136529,
+  "بعد فتره": 1796136529,
+  "التوقف الدولي": 1796136529,
+  "علي الاطلاق": 1796136529,
+  "لقد حققنا": 1796136529,
+  "انتصارات متتاليه": 1796136529,
+  "اشركت ديوماندي": 1796136523,
+  "مركز الجناح": 1796136523,
+  "الايسر امام": 1796136523,
+  "لانني كنت": 1796136523,
+  "اعتقد انه": 1796136523,
+  "الانسب لهذا": 1796136523,
+  "يقول البعض": 1796136515,
+  "يقاتل حتي": 1796136515,
+  "بينما نحن": 1796136515,
+  "نفعل ذلك": 1796136515,
+  "النهايه امامنا": 1796136515
  },
  "match_glossary": {
-  "Mika Gauts": 1795902045.3887818,
   "Petar Sučić": 1795902332.3641334,
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
   "Real Sociedad": 1796136222.205398,
-  "José Mourinho": 1796136222.205398,
+  "José Mourinho": 1796136536.3442864,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
   "Arda Güler": 1795905945.9292188,
@@ -955,13 +954,10 @@
   "José Alberto López": 1796130163.635495,
   "Racing Santander": 1796130163.635495,
   "Sir Jim Ratcliffe": 1796131853.1173558,
-  "Jude Bellingham": 1796136222.205398
+  "Jude Bellingham": 1796136222.205398,
+  "Camp Nou": 1796136519.6866255
  },
  "parent_en": {
-  "392679": "Crucial Gvardiol intervention  • Gvardiol made a timely defensive intervention.",
-  "392681": "Manchester City make double change  • Manchester City brought on O'Reilly and Foden, replacing Enzo and Doku.",
-  "392682": "Gyökeres misses equaliser  • Gyökeres missed a chance to equalise.",
-  "392683": "Huge missed chance by the Swede  • The Swede missed a golden chance in bizarre fashion.",
   "392684": "Madueke assist wasted  • Madueke provided an assist that was poorly finished.",
   "392685": "Viktor Gyökeres misses chance",
   "392686": "Arsenal applying pressure",
@@ -1157,33 +1153,13 @@
   "392911": "José Mourinho questions VAR over Jude Bellingham red card  • José Mourinho refused to comment on the Negreira case, stating that everyone al",
   "392912": "José Mourinho speaks out on corruption  • José Mourinho stated that he believes everyone is innocent until proven guilty, though corruption ",
   "392913": "José Mourinho defends tactical decisions on Arda  • José Mourinho stated that he makes the team decisions despite fans viewing Arda as untou",
-  "392914": "José Mourinho gives Jude Bellingham update  • José Mourinho confirmed that Jude Bellingham will travel with the squad to face Real Sociedad."
+  "392914": "José Mourinho gives Jude Bellingham update  • José Mourinho confirmed that Jude Bellingham will travel with the squad to face Real Sociedad.",
+  "392915": "José Mourinho questions Barcelona claim  • José Mourinho questioned the narrative that Barcelona always fight until the end, pointing out th",
+  "392916": "José Mourinho explains tactical setup  • José Mourinho explained that he used Diomande at left wing against Alavés because he felt he was be",
+  "392917": "José Mourinho takes the blame for Alavés defeat  • José Mourinho insisted his team did not lose focus after the international break, pointin",
+  "392918": "José Mourinho reacts to shifting criticism  • José Mourinho noted that people called them the best in the world last week, but now claim the"
  },
  "sent_recent": {
-  "392684": {
-   "msg_id": 16182,
-   "is_media": false,
-   "src_hash": "b8d7b91ec9c7",
-   "body_hash": "086fa6fbc13b"
-  },
-  "392685": {
-   "msg_id": 16183,
-   "is_media": true,
-   "src_hash": "003cf491e31a",
-   "body_hash": "cb05ca90934e"
-  },
-  "392686": {
-   "msg_id": 16184,
-   "is_media": false,
-   "src_hash": "ca6cb3b835a8",
-   "body_hash": "e9c2c47998ab"
-  },
-  "392687": {
-   "msg_id": 16185,
-   "is_media": false,
-   "src_hash": "428485146f54",
-   "body_hash": "dbff99dfe908"
-  },
   "392688": {
    "msg_id": 16186,
    "is_media": false,
@@ -2357,8 +2333,32 @@
   "392914": {
    "msg_id": 16407,
    "is_media": true,
-   "src_hash": "8034549e5b70",
-   "body_hash": "28e15cc46b19"
+   "src_hash": "ab2743192f50",
+   "body_hash": "2fac703b363e"
+  },
+  "392915": {
+   "msg_id": 16408,
+   "is_media": true,
+   "src_hash": "e5ceb5678b1a",
+   "body_hash": "f90aa434a874"
+  },
+  "392916": {
+   "msg_id": 16409,
+   "is_media": true,
+   "src_hash": "cf5fdb93b962",
+   "body_hash": "184a3a1c1603"
+  },
+  "392917": {
+   "msg_id": 16410,
+   "is_media": true,
+   "src_hash": "b06c170e747c",
+   "body_hash": "5b1880d30ce9"
+  },
+  "392918": {
+   "msg_id": 16411,
+   "is_media": true,
+   "src_hash": "336148f32b96",
+   "body_hash": "fcc1e17176cc"
   }
  },
  "daily_clubs": {
