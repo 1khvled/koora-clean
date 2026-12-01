@@ -1,10 +1,6 @@
 {
- "offside": 392995,
+ "offside": 392998,
  "seen": [
-  "cd9135a8c055",
-  "c93195b324a8",
-  "b203d06bc3e2",
-  "8e937ea7d1fd",
   "26f32dbb128d",
   "3d43f6d43fbf",
   "6e83d73874ed",
@@ -300,14 +296,16 @@
   "a032edb217be",
   "f87c6c988e48",
   "0c055fcde699",
-  "a35de21a325d"
+  "a35de21a325d",
+  "ae01bad019e3",
+  "3cc0b068ec38",
+  "51ad2d5d2863",
+  "ba68e89df097"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392761": 16259,
-  "392763": 16260,
   "392764": 16261,
   "392765": 16262,
   "392766": 16263,
@@ -505,7 +503,9 @@
   "392990": 16479,
   "392991": 16480,
   "392992": 16481,
-  "392995": 16484
+  "392995": 16484,
+  "392996": 16485,
+  "392997": 16486
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,34 +514,34 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 13
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 29
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
-   "fail": 46
+   "ok": 12,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ورسميا": 1796139397,
-  "ويلكوكس": 1796139397,
   "تشكيله": 1796151401,
   "الامريكي": 1796141926,
   "بتواجد": 1796141926,
@@ -656,9 +654,9 @@
   "كوفنتري سيتي": 1796158352,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
-  "هيرتا برلين": 1796159812,
-  "هيرتا": 1796159812,
-  "برلين": 1796159812,
+  "هيرتا برلين": 1796160725,
+  "هيرتا": 1796160725,
+  "برلين": 1796160725,
   "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
@@ -680,7 +678,7 @@
   "ابو ظبي": 1796154395,
   "عيسي الحربين": 1796154395,
   "بدايه": 1796159221,
-  "مايكل اوليسي": 1796157513,
+  "مايكل اوليسي": 1796160725,
   "مايكل": 1796154880,
   "اوليسي": 1796154880,
   "ماييكل اوليسسيي": 1796154875,
@@ -692,7 +690,7 @@
   "جوشوا": 1796155281,
   "كيميتش": 1796155281,
   "بافلوفييتشش\r\nاسيسست": 1796155723,
-  "بافلوفييتشش": 1796155723,
+  "بافلوفييتشش": 1796160716,
   "اسيسست": 1796157584,
   "الثالث": 1796155718,
   "الجوله الثالثه": 1796158352,
@@ -711,8 +709,8 @@
   "اسيست": 1796156048,
   "كاد يسجل": 1796156020,
   "ابسويتش": 1796159221,
-  "الكسندر بافلوفيتش": 1796157513,
-  "الكسندر": 1796155989,
+  "الكسندر بافلوفيتش": 1796160725,
+  "الكسندر": 1796160725,
   "برليين ضدد": 1796157079,
   "كيفين سيسا": 1796157513,
   "هررتا": 1796157079,
@@ -753,12 +751,11 @@
   "الكره": 1796159855,
   "توم بيشوف": 1796159812,
   "بيشوف": 1796159812,
-  "الخخاممسس": 1796160383
+  "الخخاممسس": 1796160383,
+  "بافلوفييتشش ثناييهه": 1796160716,
+  "ثناييهه": 1796160716
  },
  "match_glossary": {
-  "Justin Kluivert's": 1795966600.1938107,
-  "Alex Scott": 1795968646.2275927,
-  "Dani Olmo": 1795972765.8295846,
   "Anthony Gordon": 1795972765.8295846,
   "Oliver McBurnie": 1795968395.590544,
   "From Gerard Deulofeu": 1795967780.8443944,
@@ -926,7 +923,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796159524.4296477,
   "Ipswich Town": 1796159224.1237388,
-  "Hertha Berlin": 1796159851.586264,
+  "Hertha Berlin": 1796160750.6793542,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -955,11 +952,12 @@
   "Brandon Thomas-Asante": 1796158356.1440125,
   "Tom Bissoufs": 1796159856.2055626,
   "Dayot Upamecano's": 1796159851.586264,
-  "Dayot Upamecano": 1796159856.2055626
+  "Dayot Upamecano": 1796159856.2055626,
+  "Bayern Munich's": 1796160750.6793542,
+  "Alexander Pavlovic": 1796160750.6793542,
+  "Michael Oulisi": 1796160750.6793542
  },
  "parent_en": {
-  "392760": "Half-time: Borussia Dortmund 1-0 Bayer Leverkusen  ⚽️ Felix Nmecha scored, assisted by Konstantinos Karetsas.",
-  "392761": "Enzo Maresca questions referee over handball decision  • Enzo Maresca questioned the referee regarding a handball incident and was told it w",
   "392763": "Como faces Juventus in Serie A action  • Como take on Juventus in round 13 of Serie A at the Stadio Giuseppe Sinigaglia.",
   "392764": "Kolo Muani sent off",
   "392765": "Early red card for the Frenchman  • The French player was sent off in the 5th minute.",
@@ -1157,21 +1155,11 @@
   "392990": "Tom Bissoufs  • Tom Bissoufs linked with Coventry City",
   "392991": "Dayot Upamecano's 67th‑minute strike seals Bayern Munich 4-1 win over Hertha Berlin  ⚽ Dayot Upamecano scored, assisted by Tom Bissoufs.",
   "392992": "Upamecano awarded goal after late touch  • ⚽️ Dayot Upamecano scored after getting the final touch before the ball went in, assisted by Tom ",
-  "392995": "Fifth goal for Bayern"
+  "392995": "Fifth goal for Bayern",
+  "392996": "baflovfiyatshsh double",
+  "392997": "Bayern Munich's fifth goal caps 5-1 win over Hertha Berlin  ⚽ Alexander Pavlovic scored in the 82nd minute, assisted by Michael Oulisi."
  },
  "sent_recent": {
-  "392761": {
-   "msg_id": 16259,
-   "is_media": true,
-   "src_hash": "f1b7c85f02b0",
-   "body_hash": "f83783330701"
-  },
-  "392763": {
-   "msg_id": 16260,
-   "is_media": false,
-   "src_hash": "dea5d5444d65",
-   "body_hash": "87c93bf6cdca"
-  },
   "392764": {
    "msg_id": 16261,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "0c055fcde699",
    "body_hash": "a35de21a325d"
+  },
+  "392996": {
+   "msg_id": 16485,
+   "is_media": false,
+   "src_hash": "ae01bad019e3",
+   "body_hash": "3cc0b068ec38"
+  },
+  "392997": {
+   "msg_id": 16486,
+   "is_media": true,
+   "src_hash": "51ad2d5d2863",
+   "body_hash": "ba68e89df097"
   }
  },
  "daily_clubs": {
