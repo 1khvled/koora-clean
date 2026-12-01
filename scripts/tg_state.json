@@ -1,8 +1,6 @@
 {
- "offside": 392898,
+ "offside": 392899,
  "seen": [
-  "52011fce4c9e",
-  "5e5d2fc0df1a",
   "6061f1cd1d2e",
   "93eccf1e9f77",
   "3cf04b1875ee",
@@ -300,13 +298,14 @@
   "1fad488c97c8",
   "d19a26be635a",
   "25e208ca9812",
-  "d7e78e70859c"
+  "d7e78e70859c",
+  "f1a3853759fa",
+  "208ba16fba89"
  ],
  "seo_msg": 16382,
  "last_promo": 1796081432.776137,
  "post_retry": {},
  "msgmap": {
-  "392667": 16164,
   "392668": 16165,
   "392669": 16166,
   "392670": 16167,
@@ -505,7 +504,8 @@
   "392893": 16385,
   "392894": 16386,
   "392896": 16387,
-  "392897": 16388
+  "392897": 16388,
+  "392899": 16391
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796081432.776137,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 53,
-   "fail": 7
+   "ok": 45,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الشيخ سيمنح": 1795992932,
-  "الضوء الاخضر": 1795992932,
-  "المصري الممتاز": 1795992932,
-  "ابراهيم فايق": 1795995338,
-  "الاتفاق": 1795992932,
-  "عروض فرانشيسكو": 1795993550,
   "فاريولي المميزه": 1795993550,
   "بورتو تستمر": 1795993550,
   "ويفوز بثناييه": 1795993550,
@@ -753,11 +747,15 @@
   "وينضم الي": 1796075131,
   "رباعي المقدمه": 1796075131,
   "الرابع": 1796075131,
-  "التوالي": 1796075131
+  "التوالي": 1796075131,
+  "سول كامبل": 1796112641,
+  "ينضم بشكل": 1796112641,
+  "رسمي الي": 1796112641,
+  "قايمه اساطير": 1796112641,
+  "البريميرليغ تاريخيا": 1796112641,
+  "يتم الاعلان": 1796112641
  },
  "match_glossary": {
-  "Drew Fernández": 1795902045.3887818,
-  "Federico Dimarco": 1795898133.060433,
   "Bernardo Silva": 1795901200.8861518,
   "Kylian Mbappé": 1796049156.9779167,
   "Ousmane Dembélé": 1795902045.3887818,
@@ -955,10 +953,11 @@
   "Italian League": 1796075134.6356936,
   "Adrien Rabiot": 1796075139.6004965,
   "Young Maldini": 1796069444.9287162,
-  "Gonçalo Ramos": 1796069749.9490056
+  "Gonçalo Ramos": 1796069749.9490056,
+  "Sol Campbell": 1796112646.0745075,
+  "Premier League Hall": 1796112646.0745075
  },
  "parent_en": {
-  "392663": "Ndiaye shot",
   "392664": "Brilliant save by Donnarumma  • Donnarumma pulled off a world-class save.",
   "392665": "Donnarumma brilliant goal-line clearance denies equalizer • Donnarumma cleared the ball off the line to save a corner.",
   "392666": "Gyökeres, Eberechi Eze, and Luis Scally incoming",
@@ -1157,15 +1156,10 @@
   "392893": "Second half underway",
   "392894": "Milan defeat Cagliari away in Serie A  • Adrien Rabiot scored for Milan to secure a 1-0 win against Cagliari.",
   "392896": "Milan make it 4 wins in a row  • Milan secured their fourth consecutive win to move into the top four in the Italian League, sitting 5 point",
-  "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists "
+  "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists ",
+  "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. "
  },
  "sent_recent": {
-  "392667": {
-   "msg_id": 16164,
-   "is_media": false,
-   "src_hash": "9334e0c43dc6",
-   "body_hash": "3cab90b19ed5"
-  },
   "392668": {
    "msg_id": 16165,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d19a26be635a",
    "body_hash": "25e208ca9812"
+  },
+  "392899": {
+   "msg_id": 16391,
+   "is_media": true,
+   "src_hash": "f1a3853759fa",
+   "body_hash": "208ba16fba89"
   }
  },
  "daily_clubs": {
