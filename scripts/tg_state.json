@@ -1,14 +1,6 @@
 {
- "offside": 392977,
+ "offside": 392983,
  "seen": [
-  "685ed156c950",
-  "94155a5921d1",
-  "c0af6b39129b",
-  "b1c43d32782f",
-  "59a801cdccc6",
-  "fc841857f0e8",
-  "116503714a65",
-  "e6f3bb84fdb0",
   "1ebabb061ddf",
   "8ad8047ca603",
   "a3a3b4cd67b1",
@@ -300,16 +292,22 @@
   "b778dfc8d36d",
   "9592e24e121f",
   "a680c65bcc9e",
-  "2f9e60e694b3"
+  "2f9e60e694b3",
+  "0d11f33f4952",
+  "ed07ad607f74",
+  "s:2b861b6ff9f8",
+  "d5384ea76e7a",
+  "3912f0f36a8b",
+  "fc01e3f91ea0",
+  "3ff56cfee4ab",
+  "8feccc001299"
  ],
  "seo_msg": 16460,
  "last_promo": 1796124764.79733,
- "post_retry": {},
+ "post_retry": {
+  "392982": 1
+ },
  "msgmap": {
-  "392745": 16244,
-  "392746": 16245,
-  "392747": 16246,
-  "392748": 16247,
   "392750": 16248,
   "392752": 16249,
   "392753": 16252,
@@ -505,7 +503,11 @@
   "392975": 16466,
   "392971": 16467,
   "392976": 16468,
-  "392977": 16469
+  "392977": 16469,
+  "392978": 16470,
+  "392979": 16471,
+  "392981": 16472,
+  "392983": 16473
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,53 +515,47 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 8
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 30,
-   "fail": 30
+   "ok": 25,
+   "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 32
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 11,
+   "ok": 12,
    "fail": 30
   }
  },
  "unknown_ar_names": {
-  "ايكيتيكي": 1796137995,
-  "يتعرض": 1796137995,
-  "مستعد للتخلي": 1796138328,
-  "ليخت خلال": 1796138328,
-  "فتره الانتقالات": 1796138328,
-  "يسمحون للمدافع": 1796138328,
   "الهولندي بالرحيل": 1796138328,
   "مقابل مبلغ": 1796138328,
   "يستهدف ريو": 1796138318,
@@ -675,7 +671,7 @@
   "الطريق": 1796150498,
   "نهايي": 1796150498,
   "تشكيله الفريقين": 1796150857,
-  "كوفنتري سيتي": 1796155713,
+  "كوفنتري سيتي": 1796158011,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796157799,
@@ -718,7 +714,7 @@
   "اسيسست": 1796157584,
   "الثالث": 1796155718,
   "الجوله الثالثه": 1796155713,
-  "ابسويتش تاون": 1796155713,
+  "ابسويتش تاون": 1796158011,
   "عبد الله": 1796155713,
   "كوفنتري بيلدينغ": 1796155713,
   "محمد ابو": 1796155692,
@@ -729,10 +725,10 @@
   "توماس اسانتي": 1796156048,
   "كانت اسيست": 1796156048,
   "توماس": 1796156048,
-  "اسانتي": 1796156048,
+  "اسانتي": 1796158000,
   "اسيست": 1796156048,
   "كاد يسجل": 1796156020,
-  "ابسويتش": 1796156020,
+  "ابسويتش": 1796158011,
   "الكسندر بافلوفيتش": 1796157513,
   "الكسندر": 1796155989,
   "برليين ضدد": 1796157079,
@@ -753,7 +749,13 @@
   "اعاده": 1796157874,
   "هنريخ مخيتاريان": 1796157837,
   "هنريخ": 1796157837,
-  "مخيتاريان": 1796157837
+  "مخيتاريان": 1796157837,
+  "كوفنتري": 1796158011,
+  "براندون توماس": 1796158011,
+  "براندون": 1796158011,
+  "يرااجع": 1796158005,
+  "ابسويتش تااون": 1796157979,
+  "تااون": 1796157979
  },
  "match_glossary": {
   "Lamine Yamal": 1796075139.6004965,
@@ -929,8 +931,8 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796156045.0280998,
-  "Ipswich Town": 1796156045.0280998,
+  "Coventry City": 1796158001.1121726,
+  "Ipswich Town": 1796157982.5248146,
   "Hertha Berlin": 1796157834.0117042,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -958,10 +960,6 @@
   "Sebastian Grønning": 1796157834.0117042
  },
  "parent_en": {
-  "392744": "Goal replay for Borussia Dortmund  • Goal replay for Borussia Dortmund.",
-  "392745": "Roma fourth goal  ⚽ Santiago Castro scored, assisted by Gilardi",
-  "392746": "Arsenal home penalty run  • Arsenal have not conceded a single penalty in their last [53] Premier League home matches.",
-  "392747": "VAR upholds Manchester City penalty call  • VAR confirmed the referee's decision not to award a penalty to Manchester City after a potential",
   "392748": "Roma 4-0 Monza  ⚽ Donyell Malen scored, assisted by Rodrigo Mora. ⚽ Matías Soulé scored, assisted by Donyell Malen. ⚽ Matías Soulé scored, a",
   "392750": "Como and Juventus starting XIs  • Como and Juventus announced their official starting lineups.",
   "392752": "Erling Haaland speaks out on Snapchat  • Erling Haaland posted on Snapchat: \"I prefer not to speak.\"",
@@ -1157,33 +1155,13 @@
   "392975": "Mkitaryan assist  • Henrikh Mkhitaryan provided an assist.",
   "392971": "Hertha Berlin pull one back against Bayern Munich  • 45' Hertha Berlin scored their first goal against Bayern Munich to make it 1-3, scored ",
   "392976": "Inter Milan lead Genoa in the 33rd minute  • Benjamin Pavard scored the opening goal for Inter Milan in the 33rd minute, assisted by Henrikh",
-  "392977": "Goal replay"
+  "392977": "Goal replay",
+  "392978": "Coventry City take the lead against Ipswich Town  • Coventry City lead Ipswich Town 1-0 after scoring the first goal.",
+  "392979": "Asanti  ⚽ Asanti scored for Coventry City.",
+  "392981": "Referee reviewing the goal",
+  "392983": "Goal stands  • The referee awards the goal after review."
  },
  "sent_recent": {
-  "392745": {
-   "msg_id": 16244,
-   "is_media": false,
-   "src_hash": "8c4e7191c9fe",
-   "body_hash": "dee64e5f1219"
-  },
-  "392746": {
-   "msg_id": 16245,
-   "is_media": true,
-   "src_hash": "6323fce7ff2d",
-   "body_hash": "7543b9b7bf0a"
-  },
-  "392747": {
-   "msg_id": 16246,
-   "is_media": true,
-   "src_hash": "22571fae3b28",
-   "body_hash": "84431dd59073"
-  },
-  "392748": {
-   "msg_id": 16247,
-   "is_media": true,
-   "src_hash": "f81e5d3d7900",
-   "body_hash": "0e57d02b7f10"
-  },
   "392750": {
    "msg_id": 16248,
    "is_media": true,
@@ -2359,6 +2337,30 @@
    "is_media": true,
    "src_hash": "a680c65bcc9e",
    "body_hash": "2f9e60e694b3"
+  },
+  "392978": {
+   "msg_id": 16470,
+   "is_media": false,
+   "src_hash": "0d11f33f4952",
+   "body_hash": "ed07ad607f74"
+  },
+  "392979": {
+   "msg_id": 16471,
+   "is_media": false,
+   "src_hash": "s:2b861b6ff9f8",
+   "body_hash": "d5384ea76e7a"
+  },
+  "392981": {
+   "msg_id": 16472,
+   "is_media": false,
+   "src_hash": "3912f0f36a8b",
+   "body_hash": "fc01e3f91ea0"
+  },
+  "392983": {
+   "msg_id": 16473,
+   "is_media": false,
+   "src_hash": "3ff56cfee4ab",
+   "body_hash": "8feccc001299"
   }
  },
  "daily_clubs": {
