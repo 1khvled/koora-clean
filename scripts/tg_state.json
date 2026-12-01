@@ -1,12 +1,6 @@
 {
- "offside": 392931,
+ "offside": 392934,
  "seen": [
-  "208db3cee704",
-  "255310f7fa1b",
-  "d65e2be72c01",
-  "a47bdd97876a",
-  "d791173bdaee",
-  "0331d503a648",
   "87c93bf6cdca",
   "bbd722bd9e6b",
   "cc8ed62323e5",
@@ -300,15 +294,18 @@
   "a827bc7c0a57",
   "30c6117a3de4",
   "f7687b39a092",
-  "c792e01776ad"
+  "c792e01776ad",
+  "30687b43b1cd",
+  "962505cc7f89",
+  "5235631d6ea1",
+  "539f50bb65c1",
+  "0b5f72b99ab7",
+  "40e742384e5b"
  ],
  "seo_msg": 16412,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392699": 16202,
-  "392701": 16203,
-  "392702": 16204,
   "392703": 16205,
   "392704": 16206,
   "392705": 16207,
@@ -505,7 +502,10 @@
   "392927": 16422,
   "392929": 16423,
   "392930": 16424,
-  "392931": 16425
+  "392931": 16425,
+  "392932": 16426,
+  "392933": 16427,
+  "392934": 16428
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 4
+   "ok": 53,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
-   "fail": 59
+   "ok": 0,
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 27,
-   "fail": 26
+   "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,24 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اضاع هذه": 1796069745,
-  "غونزالرو": 1796069745,
-  "راموس": 1796069745,
-  "الفرصه": 1796069745,
-  "الجوله": 1796074846,
-  "الثالثه": 1796074846,
-  "اللقاء": 1796070973,
-  "بعد هدفه": 1796075138,
-  "شباك كالياري": 1796075138,
-  "رصيده هذا": 1796075138,
-  "تمريرات حاسمه": 1796075138,
-  "اللاعبين الوحيدين": 1796075138,
-  "اللذين سجلا": 1796075138,
-  "يحقق فوزه": 1796075131,
-  "الرابع علي": 1796075131,
-  "وينضم الي": 1796075131,
-  "رباعي المقدمه": 1796075131,
-  "الرابع": 1796075131,
   "التوالي": 1796075131,
   "سول كامبل": 1796112641,
   "ينضم بشكل": 1796112641,
@@ -753,10 +735,27 @@
   "المكافاه المنصوص": 1796147791,
   "كنت ستبقي": 1796147791,
   "كنت سابقي": 1796147791,
-  "اكن ارغب": 1796147791
+  "اكن ارغب": 1796147791,
+  "كنت مصابا": 1796148240,
+  "تعرضت للاصابه": 1796148240,
+  "تعتقدون انني": 1796148240,
+  "كنت ارغب": 1796148240,
+  "التعرض للاصابه": 1796148240,
+  "خلال عيد": 1796148240,
+  "يستعيد ذكرياته": 1796148233,
+  "عاما بعد": 1796148233,
+  "عام بشان": 1796148233,
+  "المباريات خلال": 1796148233,
+  "فتره عيد": 1796148233,
+  "ميلاد شقيقته": 1796148233,
+  "كامل احترامي": 1796148201,
+  "انا اعرف": 1796148201,
+  "اكون وما": 1796148201,
+  "يمكنني تقديمه": 1796148201,
+  "واعلم انني": 1796148201,
+  "كنت متاحا": 1796148201
  },
  "match_glossary": {
-  "Kiernan Dewsbury-Hall": 1795960245.907339,
   "Jordan Pickford": 1795959035.2054176,
   "James Garner": 1795956213.9555304,
   "Mac Allister": 1795956345.3015995,
@@ -954,13 +953,11 @@
   "Jude Bellingham's": 1796145817.4973998,
   "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796146298.600895,
-  "Neymar Junior": 1796147803.975788,
-  "Financial Fair Play": 1796147803.975788
+  "Neymar Junior": 1796148241.8310306,
+  "Financial Fair Play": 1796147803.975788,
+  "Luis Enrique": 1796148236.2687252
  },
  "parent_en": {
-  "392695": "Donnarumma makes a save",
-  "392696": "Arsenal substitution  • Douman comes on for Madueke.",
-  "392697": "Guéhi crucial intervention saves the draw  • Guéhi made a timely tackle to preserve the draw.",
   "392698": "Goal  • Goal scored.",
   "392699": "Timber",
   "392701": "The Gunners return from a corner  • The Gunners return from a corner.",
@@ -1157,27 +1154,12 @@
   "392927": "Real Madrid appeal rejected for Jude Bellingham red card  • Real Madrid's appeal against Jude Bellingham's red card has been rejected, with ",
   "392929": "Real Madrid squad announced to face Real Sociedad  • Real Madrid revealed their official squad list for the upcoming fixture against Real So",
   "392930": "Neymar Junior reveals Barcelona exit reason  • Neymar Junior stated he would have stayed at Barcelona if the club had paid his contractual b",
-  "392931": "Neymar Junior reveals collapsed Manchester City transfer  • Neymar Junior revealed he was very close to joining Manchester City after leavin"
+  "392931": "Neymar Junior reveals collapsed Manchester City transfer  • Neymar Junior revealed he was very close to joining Manchester City after leavin",
+  "392932": "Neymar Junior opens up on Brazil absence  • Neymar Junior stated that with all due respect, he knows who he is and what he can offer, and be",
+  "392933": "Neymar recalls missing matches during sister's birthday  • Neymar was absent from matches in 2015. • He played in 2016, having completed 9 c",
+  "392934": "Neymar Junior defends carnival visits  • Neymar Junior said injuries in 2017 and 2018 meant he missed matches, but he never wanted to get hu"
  },
  "sent_recent": {
-  "392699": {
-   "msg_id": 16202,
-   "is_media": false,
-   "src_hash": "s:5c8ce68c7a3b",
-   "body_hash": "s:e4651c9ffca8"
-  },
-  "392701": {
-   "msg_id": 16203,
-   "is_media": false,
-   "src_hash": "ca4976aabb7b",
-   "body_hash": "d8337393b767"
-  },
-  "392702": {
-   "msg_id": 16204,
-   "is_media": false,
-   "src_hash": "c85b9607668e",
-   "body_hash": "0b11bab7dd22"
-  },
   "392703": {
    "msg_id": 16205,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "f7687b39a092",
    "body_hash": "c792e01776ad"
+  },
+  "392932": {
+   "msg_id": 16426,
+   "is_media": true,
+   "src_hash": "30687b43b1cd",
+   "body_hash": "962505cc7f89"
+  },
+  "392933": {
+   "msg_id": 16427,
+   "is_media": true,
+   "src_hash": "5235631d6ea1",
+   "body_hash": "539f50bb65c1"
+  },
+  "392934": {
+   "msg_id": 16428,
+   "is_media": true,
+   "src_hash": "0b5f72b99ab7",
+   "body_hash": "40e742384e5b"
   }
  },
  "daily_clubs": {
