@@ -1,10 +1,6 @@
 {
- "offside": 392987,
+ "offside": 392990,
  "seen": [
-  "de1eae3889a3",
-  "49cfcefbd389",
-  "98b099b49987",
-  "9bfd466b3a2f",
   "6ecd1a63f365",
   "2cce4280faa7",
   "10dd700e1956",
@@ -300,14 +296,16 @@
   "f55047c4b56d",
   "574fd5c1f0da",
   "bb706bc91af4",
-  "1bf02c12be2d"
+  "1bf02c12be2d",
+  "43ea4a195b72",
+  "39b5831f65bd",
+  "40b3e325c5cd",
+  "27107887432c"
  ],
  "seo_msg": 16460,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392755": 16254,
-  "392757": 16255,
   "392758": 16256,
   "392759": 16257,
   "392760": 16258,
@@ -505,7 +503,9 @@
   "392982": 16474,
   "392984": 16475,
   "392985": 16476,
-  "392987": 16477
+  "392987": 16477,
+  "392989": 16478,
+  "392990": 16479
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 19,
-   "fail": 39
+   "ok": 20,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 27
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 32
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 13,
+   "ok": 14,
    "fail": 30
   }
  },
  "unknown_ar_names": {
-  "اول للتعاقد": 1796138318,
-  "يدرك البا": 1796138318,
-  "امر صعب": 1796138318,
   "لكنهم يضغطون": 1796138318,
   "ميغيل انخيل": 1796139100,
   "صحفي اسباني": 1796139100,
@@ -753,10 +750,12 @@
   "الممتاز": 1796158352,
   "وكوفنتري سيتي": 1796159221,
   "لمباراتي": 1796159221,
-  "وكوفنتري": 1796159221
+  "وكوفنتري": 1796159221,
+  "توم بيششووف": 1796159523,
+  "بيششووف": 1796159523,
+  "الرابع": 1796159501
  },
  "match_glossary": {
-  "Justin Kluivert": 1795968646.2275927,
   "Pierre-Emerick Aubameyang": 1795972765.8295846,
   "Second Tottenham": 1795966604.82481,
   "Justin Kluivert's": 1795966600.1938107,
@@ -927,7 +926,7 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796159224.1237388,
+  "Coventry City": 1796159524.4296477,
   "Ipswich Town": 1796159224.1237388,
   "Hertha Berlin": 1796157834.0117042,
   "Piers Morgan": 1796153810.0207164,
@@ -955,11 +954,10 @@
   "Michael Olise": 1796157519.9313383,
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796158348.733165,
-  "Brandon Thomas-Asante": 1796158356.1440125
+  "Brandon Thomas-Asante": 1796158356.1440125,
+  "Tom Bissoufs": 1796159524.4296477
  },
  "parent_en": {
-  "392754": "Borussia Dortmund score their second",
-  "392755": "Goal disallowed  • Nico Schlotterbeck's header is ruled out.",
   "392757": "Borussia Dortmund goal disallowed",
   "392758": "Replay",
   "392759": "Mikel Arteta speaks on Gyökeres handball  • Mikel Arteta admitted he did not see the Gyökeres handball incident and hoped the referee made t",
@@ -1157,21 +1155,11 @@
   "392982": "Brandon Thomas-Asante gives Coventry City the lead  ⚽ Brandon Thomas-Asante scored the opening goal for Coventry City against Ipswich Town i",
   "392984": "Inter Milan 1-0 Genoa  • Inter Milan led 1-0 at the end of the first half in the Italy Cup round of 16 • Benjamin Pavard assisted Henrikh Mk",
   "392985": "Coventry City lead Ipswich Town at half-time  • Coventry City 1-0 Ipswich Town at the break ⚽ Brandon Thomas-Asante scored for Coventry City",
-  "392987": "Second half kicks off in Inter vs Genoa and Coventry City vs Ipswich Town"
+  "392987": "Second half kicks off in Inter vs Genoa and Coventry City vs Ipswich Town",
+  "392989": "Bayern's fourth goal  • Bayern scored their fourth goal.",
+  "392990": "Tom Bissoufs  • Tom Bissoufs linked with Coventry City"
  },
  "sent_recent": {
-  "392755": {
-   "msg_id": 16254,
-   "is_media": false,
-   "src_hash": "a3aecfe17066",
-   "body_hash": "28b0f451c12d"
-  },
-  "392757": {
-   "msg_id": 16255,
-   "is_media": true,
-   "src_hash": "47b751c9ce8c",
-   "body_hash": "96390c5aad8b"
-  },
   "392758": {
    "msg_id": 16256,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "bb706bc91af4",
    "body_hash": "1bf02c12be2d"
+  },
+  "392989": {
+   "msg_id": 16478,
+   "is_media": false,
+   "src_hash": "43ea4a195b72",
+   "body_hash": "39b5831f65bd"
+  },
+  "392990": {
+   "msg_id": 16479,
+   "is_media": false,
+   "src_hash": "40b3e325c5cd",
+   "body_hash": "27107887432c"
   }
  },
  "daily_clubs": {
