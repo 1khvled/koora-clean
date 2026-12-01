@@ -1,10 +1,6 @@
 {
- "offside": 392990,
+ "offside": 392993,
  "seen": [
-  "6ecd1a63f365",
-  "2cce4280faa7",
-  "10dd700e1956",
-  "c99b5d9b1c71",
   "074fc9589d22",
   "dc4f230b3621",
   "cd9135a8c055",
@@ -300,14 +296,16 @@
   "43ea4a195b72",
   "39b5831f65bd",
   "40b3e325c5cd",
-  "27107887432c"
+  "27107887432c",
+  "e81341cebf9c",
+  "ca0ccd68983d",
+  "a032edb217be",
+  "f87c6c988e48"
  ],
- "seo_msg": 16460,
+ "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392758": 16256,
-  "392759": 16257,
   "392760": 16258,
   "392761": 16259,
   "392763": 16260,
@@ -505,7 +503,9 @@
   "392985": 16476,
   "392987": 16477,
   "392989": 16478,
-  "392990": 16479
+  "392990": 16479,
+  "392991": 16480,
+  "392992": 16481
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 11
+   "ok": 42,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
-   "fail": 59
+   "ok": 0,
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 28
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 13,
+   "ok": 14,
    "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لكنهم يضغطون": 1796138318,
-  "ميغيل انخيل": 1796139100,
-  "صحفي اسباني": 1796139100,
-  "يعاني المدافع": 1796139100,
-  "العضله النعليه": 1796139100,
-  "بالساق اليسري": 1796139100,
-  "ميغيل": 1796139100,
-  "باتفاق متبادل": 1796139397,
   "بين الطرفين": 1796139397,
   "ورسميا": 1796139397,
   "ويلكوكس": 1796139397,
@@ -665,9 +657,9 @@
   "كوفنتري سيتي": 1796158352,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
-  "هيرتا برلين": 1796157799,
-  "هيرتا": 1796157799,
-  "برلين": 1796157799,
+  "هيرتا برلين": 1796159812,
+  "هيرتا": 1796159812,
+  "برلين": 1796159812,
   "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
@@ -753,11 +745,17 @@
   "وكوفنتري": 1796159221,
   "توم بيششووف": 1796159523,
   "بيششووف": 1796159523,
-  "الرابع": 1796159501
+  "الرابع": 1796159501,
+  "بسبب لمسته": 1796159855,
+  "تدخل الكره": 1796159855,
+  "اسيست توم": 1796159855,
+  "يحتسب": 1796159855,
+  "لمسته": 1796159855,
+  "الكره": 1796159855,
+  "توم بيشوف": 1796159812,
+  "بيشوف": 1796159812
  },
  "match_glossary": {
-  "Pierre-Emerick Aubameyang": 1795972765.8295846,
-  "Second Tottenham": 1795966604.82481,
   "Justin Kluivert's": 1795966600.1938107,
   "Alex Scott": 1795968646.2275927,
   "Dani Olmo": 1795972765.8295846,
@@ -830,7 +828,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796157834.0117042,
+  "Bayern Munich": 1796159851.586264,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -928,7 +926,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796159524.4296477,
   "Ipswich Town": 1796159224.1237388,
-  "Hertha Berlin": 1796157834.0117042,
+  "Hertha Berlin": 1796159851.586264,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -955,11 +953,11 @@
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796158348.733165,
   "Brandon Thomas-Asante": 1796158356.1440125,
-  "Tom Bissoufs": 1796159524.4296477
+  "Tom Bissoufs": 1796159856.2055626,
+  "Dayot Upamecano's": 1796159851.586264,
+  "Dayot Upamecano": 1796159856.2055626
  },
  "parent_en": {
-  "392757": "Borussia Dortmund goal disallowed",
-  "392758": "Replay",
   "392759": "Mikel Arteta speaks on Gyökeres handball  • Mikel Arteta admitted he did not see the Gyökeres handball incident and hoped the referee made t",
   "392760": "Half-time: Borussia Dortmund 1-0 Bayer Leverkusen  ⚽️ Felix Nmecha scored, assisted by Konstantinos Karetsas.",
   "392761": "Enzo Maresca questions referee over handball decision  • Enzo Maresca questioned the referee regarding a handball incident and was told it w",
@@ -1157,21 +1155,11 @@
   "392985": "Coventry City lead Ipswich Town at half-time  • Coventry City 1-0 Ipswich Town at the break ⚽ Brandon Thomas-Asante scored for Coventry City",
   "392987": "Second half kicks off in Inter vs Genoa and Coventry City vs Ipswich Town",
   "392989": "Bayern's fourth goal  • Bayern scored their fourth goal.",
-  "392990": "Tom Bissoufs  • Tom Bissoufs linked with Coventry City"
+  "392990": "Tom Bissoufs  • Tom Bissoufs linked with Coventry City",
+  "392991": "Dayot Upamecano's 67th‑minute strike seals Bayern Munich 4-1 win over Hertha Berlin  ⚽ Dayot Upamecano scored, assisted by Tom Bissoufs.",
+  "392992": "Upamecano awarded goal after late touch  • ⚽️ Dayot Upamecano scored after getting the final touch before the ball went in, assisted by Tom "
  },
  "sent_recent": {
-  "392758": {
-   "msg_id": 16256,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "392759": {
-   "msg_id": 16257,
-   "is_media": true,
-   "src_hash": "1d0186a9acb2",
-   "body_hash": "f15b6d183dca"
-  },
   "392760": {
    "msg_id": 16258,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "40b3e325c5cd",
    "body_hash": "27107887432c"
+  },
+  "392991": {
+   "msg_id": 16480,
+   "is_media": true,
+   "src_hash": "e81341cebf9c",
+   "body_hash": "ca0ccd68983d"
+  },
+  "392992": {
+   "msg_id": 16481,
+   "is_media": false,
+   "src_hash": "a032edb217be",
+   "body_hash": "f87c6c988e48"
   }
  },
  "daily_clubs": {
