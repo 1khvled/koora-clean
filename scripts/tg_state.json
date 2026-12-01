@@ -1,8 +1,6 @@
 {
- "offside": 392993,
+ "offside": 392995,
  "seen": [
-  "074fc9589d22",
-  "dc4f230b3621",
   "cd9135a8c055",
   "c93195b324a8",
   "b203d06bc3e2",
@@ -300,13 +298,14 @@
   "e81341cebf9c",
   "ca0ccd68983d",
   "a032edb217be",
-  "f87c6c988e48"
+  "f87c6c988e48",
+  "0c055fcde699",
+  "a35de21a325d"
  ],
  "seo_msg": 16482,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392760": 16258,
   "392761": 16259,
   "392763": 16260,
   "392764": 16261,
@@ -505,7 +504,8 @@
   "392989": 16478,
   "392990": 16479,
   "392991": 16480,
-  "392992": 16481
+  "392992": 16481,
+  "392995": 16484
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
+   "ok": 12,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بين الطرفين": 1796139397,
   "ورسميا": 1796139397,
   "ويلكوكس": 1796139397,
   "تشكيله": 1796151401,
@@ -753,7 +752,8 @@
   "لمسته": 1796159855,
   "الكره": 1796159855,
   "توم بيشوف": 1796159812,
-  "بيشوف": 1796159812
+  "بيشوف": 1796159812,
+  "الخخاممسس": 1796160383
  },
  "match_glossary": {
   "Justin Kluivert's": 1795966600.1938107,
@@ -958,7 +958,6 @@
   "Dayot Upamecano": 1796159856.2055626
  },
  "parent_en": {
-  "392759": "Mikel Arteta speaks on Gyökeres handball  • Mikel Arteta admitted he did not see the Gyökeres handball incident and hoped the referee made t",
   "392760": "Half-time: Borussia Dortmund 1-0 Bayer Leverkusen  ⚽️ Felix Nmecha scored, assisted by Konstantinos Karetsas.",
   "392761": "Enzo Maresca questions referee over handball decision  • Enzo Maresca questioned the referee regarding a handball incident and was told it w",
   "392763": "Como faces Juventus in Serie A action  • Como take on Juventus in round 13 of Serie A at the Stadio Giuseppe Sinigaglia.",
@@ -1157,15 +1156,10 @@
   "392989": "Bayern's fourth goal  • Bayern scored their fourth goal.",
   "392990": "Tom Bissoufs  • Tom Bissoufs linked with Coventry City",
   "392991": "Dayot Upamecano's 67th‑minute strike seals Bayern Munich 4-1 win over Hertha Berlin  ⚽ Dayot Upamecano scored, assisted by Tom Bissoufs.",
-  "392992": "Upamecano awarded goal after late touch  • ⚽️ Dayot Upamecano scored after getting the final touch before the ball went in, assisted by Tom "
+  "392992": "Upamecano awarded goal after late touch  • ⚽️ Dayot Upamecano scored after getting the final touch before the ball went in, assisted by Tom ",
+  "392995": "Fifth goal for Bayern"
  },
  "sent_recent": {
-  "392760": {
-   "msg_id": 16258,
-   "is_media": true,
-   "src_hash": "e3a378bc08e4",
-   "body_hash": "814b5f66582e"
-  },
   "392761": {
    "msg_id": 16259,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "a032edb217be",
    "body_hash": "f87c6c988e48"
+  },
+  "392995": {
+   "msg_id": 16484,
+   "is_media": false,
+   "src_hash": "0c055fcde699",
+   "body_hash": "a35de21a325d"
   }
  },
  "daily_clubs": {
