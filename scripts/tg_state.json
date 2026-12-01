@@ -1,16 +1,6 @@
 {
- "offside": 393017,
+ "offside": 393022,
  "seen": [
-  "f8e64c834757",
-  "8a32649b9b0d",
-  "deec73f6cacd",
-  "82046ff23d8d",
-  "4c3996cd1a1a",
-  "8592e71a3df6",
-  "34c0a264a7f4",
-  "98dbb02bbba5",
-  "f415a6610d43",
-  "469698dc7236",
   "4965ea3c0943",
   "affc0f0f9a3a",
   "431c9ff3ce9b",
@@ -300,19 +290,22 @@
   "a981024848ef",
   "01564f4ce300",
   "a595643ee59e",
-  "2344b8fc82e9"
+  "2344b8fc82e9",
+  "02e94f3407d3",
+  "fa65a90c6854",
+  "72fd06039cee",
+  "cad749a43852",
+  "6816b8754c11",
+  "d57f34280ff0",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "db215e2c743c",
+  "6e13da81ed96"
  ],
- "seo_msg": 16482,
+ "seo_msg": 16506,
  "last_promo": 1796124764.79733,
- "post_retry": {
-  "393017": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "392780": 16277,
-  "392781": 16278,
-  "392782": 16279,
-  "392783": 16280,
-  "392784": 16281,
   "392785": 16282,
   "392786": 16283,
   "392787": 16284,
@@ -507,7 +500,12 @@
   "393013": 16497,
   "393014": 16498,
   "393015": 16499,
-  "393016": 16500
+  "393016": 16500,
+  "393017": 16501,
+  "393018": 16502,
+  "393020": 16503,
+  "393021": 16504,
+  "393022": 16505
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -515,28 +513,28 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 13
+   "ok": 40,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 18,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
-   "fail": 35
+   "ok": 23,
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
@@ -556,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كنت ساستمر": 1796147791,
-  "دفع النادي": 1796147791,
-  "المكافاه المنصوص": 1796147791,
-  "كنت ستبقي": 1796147791,
-  "كنت سابقي": 1796147791,
-  "اكن ارغب": 1796147791,
-  "كنت مصابا": 1796148240,
-  "تعرضت للاصابه": 1796148240,
-  "تعتقدون انني": 1796148240,
-  "كنت ارغب": 1796149122,
   "التعرض للاصابه": 1796148240,
   "خلال عيد": 1796148240,
   "يستعيد ذكرياته": 1796148233,
@@ -649,8 +637,8 @@
   "ابو ظبي": 1796154395,
   "عيسي الحربين": 1796154395,
   "بدايه": 1796159221,
-  "مايكل اوليسي": 1796161423,
-  "مايكل": 1796154880,
+  "مايكل اوليسي": 1796162604,
+  "مايكل": 1796162604,
   "اوليسي": 1796154880,
   "ماييكل اوليسسيي": 1796154875,
   "ماييكل": 1796154875,
@@ -732,11 +720,11 @@
   "دايوت": 1796161022,
   "يغادر": 1796161022,
   "مصابا": 1796161022,
-  "يتاهل الي": 1796162232,
-  "دور ربع": 1796162232,
-  "ليواجه الفايز": 1796162232,
-  "يتاهل": 1796162232,
-  "النهايي": 1796162232,
+  "يتاهل الي": 1796162490,
+  "دور ربع": 1796162490,
+  "ليواجه الفايز": 1796162490,
+  "يتاهل": 1796162490,
+  "النهايي": 1796162490,
   "ليواجه": 1796161431,
   "نهايه المباراه": 1796162227,
   "ناثانييل براون": 1796161349,
@@ -745,21 +733,29 @@
   "تومااس اسانتي": 1796161876,
   "تومااس": 1796161876,
   "ثناييه": 1796161876,
-  "بولونيا وباليرمو": 1796162232,
+  "بولونيا وباليرمو": 1796162490,
   "يضيعها ميسياس": 1796162195,
   "بروفيديل يتصدي": 1796162195,
   "يضيعها": 1796162195,
-  "ميسياس": 1796162195,
+  "ميسياس": 1796162550,
   "بروفيديل": 1796162195,
   "يتصدي": 1796162195,
   "علي يان": 1796162190,
   "لجنوي": 1796162190,
   "الدقيقه": 1796162190,
-  "بيسيك": 1796162190
+  "بيسيك": 1796162190,
+  "يصل الي": 1796162604,
+  "مساهمه تهديفيه": 1796162604,
+  "جميع البطولات": 1796162604,
+  "يتفوق عليه": 1796162604,
+  "الاعاده": 1796162580,
+  "الجزاء": 1796162550,
+  "ميسياس يضيع": 1796162550,
+  "ضربه الجزاء": 1796162550,
+  "لقطه ضربه": 1796162498,
+  "الجزاء علي": 1796162498
  },
  "match_glossary": {
-  "Strand Larsen": 1795968036.443425,
-  "Adam Wharton": 1795968395.590544,
   "Conté Timbé": 1795968395.590544,
   "Ibn Al-Silissa": 1795968384.759372,
   "Crystal Palace's": 1795968381.3820906,
@@ -934,7 +930,7 @@
   "Joshua Kimmich": 1796161427.4288285,
   "Coventry Building Society": 1796155713.992529,
   "Abdullah Al-Ghamdi": 1796155713.992529,
-  "Inter Milan": 1796162228.7618709,
+  "Inter Milan": 1796162494.715231,
   "Italy Cup Round": 1796155694.724935,
   "Stadio Giuseppe Meazza": 1796155694.724935,
   "Jack Rudoni": 1796162201.5652025,
@@ -943,9 +939,9 @@
   "Kevin Sessa": 1796157834.0117042,
   "Henrikh Mkhitaryan": 1796162228.7618709,
   "Benjamin Pavard": 1796162228.7618709,
-  "Michael Olise": 1796161427.4288285,
+  "Michael Olise": 1796162608.6489832,
   "Sebastian Grønning": 1796157834.0117042,
-  "Italy Cup": 1796162228.7618709,
+  "Italy Cup": 1796162494.715231,
   "Brandon Thomas-Asante": 1796162201.5652025,
   "Tom Bissoufs": 1796159856.2055626,
   "Dayot Upamecano's": 1796159851.586264,
@@ -957,14 +953,11 @@
   "Aleksandar Pavlovic": 1796161427.4288285,
   "Nathaniel Brown": 1796161381.2625296,
   "Junior Messias": 1796162228.7618709,
-  "Jan Bijol": 1796162192.2758427
+  "Jan Bijol": 1796162192.2758427,
+  "Only Harry Kane": 1796162608.6489832,
+  "Lamine Yamal": 1796162608.6489832
  },
  "parent_en": {
-  "392779": "Donnarumma on Instagram",
-  "392780": "Borussia Dortmund and Bayern Munich separated by just one point  • Borussia Dortmund sit 1st with 24 points. • Bayern Munich are 2nd on 23 p",
-  "392781": "Neymar free-kick for Santos  ⚽ Neymar scored from a free kick for Santos.",
-  "392782": "Neymar scores  ⚽ Neymar scored.",
-  "392783": "Neymar reaches milestone  • Neymar scored his 500th career goal.",
   "392784": "Como pull ahead against Juventus  • Como scored their first goal against Juventus, making it 1-0",
   "392785": "Nico Paz",
   "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick.",
@@ -1159,39 +1152,14 @@
   "393013": "Penalty for Genoa against Inter Milan in the 90+3 minute  • Handball on Jan Bijol",
   "393014": "Messias misses from the spot  • Messias misses as Provedel makes the save.",
   "393015": "Coventry City claim 2-0 win over Ipswich Town  • Brandon Thomas-Asante scored for Coventry City. • Brandon Thomas-Asante scored, assisted by",
-  "393016": "🚨🇮🇹| End of the match [Italy Cup - Round of 16]:  • [⚽️] Inter Milan 1-0 Genoa [⚽️]  🇫🇷⚽️ Benjamin Pavard 🅰 Henrikh Mkhitaryan.  ⚽️📊 Junior "
+  "393016": "🚨🇮🇹| End of the match [Italy Cup - Round of 16]:  • [⚽️] Inter Milan 1-0 Genoa [⚽️]  🇫🇷⚽️ Benjamin Pavard 🅰 Henrikh Mkhitaryan.  ⚽️📊 Junior ",
+  "393017": "Inter Milan advance in Italy Cup  • Inter Milan reach the quarter-finals of the Italy Cup to face the winner of Bologna and Palermo.",
+  "393018": "Penalty incident against Inter",
+  "393020": "Messias misses penalty",
+  "393021": "Replay",
+  "393022": "Michael Olise reaches 27 goal contributions this season  • Only Harry Kane (30) and Lamine Yamal (35) have more goal contributions across al"
  },
  "sent_recent": {
-  "392780": {
-   "msg_id": 16277,
-   "is_media": false,
-   "src_hash": "52be4f3bfb44",
-   "body_hash": "407ed234b0d0"
-  },
-  "392781": {
-   "msg_id": 16278,
-   "is_media": true,
-   "src_hash": "602924df02ed",
-   "body_hash": "7332a61b3212"
-  },
-  "392782": {
-   "msg_id": 16279,
-   "is_media": true,
-   "src_hash": "57ff37f37bc6",
-   "body_hash": "26806c724565"
-  },
-  "392783": {
-   "msg_id": 16280,
-   "is_media": true,
-   "src_hash": "a2bbbf18b3b4",
-   "body_hash": "9020506d2f3e"
-  },
-  "392784": {
-   "msg_id": 16281,
-   "is_media": false,
-   "src_hash": "fa169dead312",
-   "body_hash": "11f90a38debb"
-  },
   "392785": {
    "msg_id": 16282,
    "is_media": false,
@@ -2361,6 +2329,36 @@
    "is_media": true,
    "src_hash": "a595643ee59e",
    "body_hash": "2344b8fc82e9"
+  },
+  "393017": {
+   "msg_id": 16501,
+   "is_media": true,
+   "src_hash": "02e94f3407d3",
+   "body_hash": "fa65a90c6854"
+  },
+  "393018": {
+   "msg_id": 16502,
+   "is_media": true,
+   "src_hash": "72fd06039cee",
+   "body_hash": "cad749a43852"
+  },
+  "393020": {
+   "msg_id": 16503,
+   "is_media": true,
+   "src_hash": "6816b8754c11",
+   "body_hash": "d57f34280ff0"
+  },
+  "393021": {
+   "msg_id": 16504,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "393022": {
+   "msg_id": 16505,
+   "is_media": true,
+   "src_hash": "db215e2c743c",
+   "body_hash": "6e13da81ed96"
   }
  },
  "daily_clubs": {
