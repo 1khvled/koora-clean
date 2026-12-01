@@ -1,8 +1,6 @@
 {
- "offside": 392905,
+ "offside": 392906,
  "seen": [
-  "b932fc9ca41a",
-  "46bd7a25bf6c",
   "757f502af7d0",
   "eedb0a705e66",
   "48054e8b616f",
@@ -300,13 +298,14 @@
   "43871d57c2d1",
   "d7a2028d00a6",
   "7cc5e7fe47da",
-  "2119bb713143"
+  "2119bb713143",
+  "32f80d29b509",
+  "148cb7a06c7f"
  ],
  "seo_msg": 16382,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392675": 16173,
   "392676": 16174,
   "392677": 16175,
   "392672": 16176,
@@ -505,7 +504,8 @@
   "392902": 16395,
   "392903": 16396,
   "392904": 16397,
-  "392905": 16398
+  "392905": 16398,
+  "392906": 16399
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 49,
-   "fail": 7
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
+   "ok": 27,
    "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لاعبين بمهام": 1796052764,
-  "دفاعيه بالاضافه": 1796052764,
-  "الي حارس": 1796052764,
-  "سيجعلك تستقبل": 1796052764,
-  "اهدافا اقل": 1796052764,
-  "بعض الاحيان": 1796052764,
   "يمكنني قوله": 1796053054,
   "بعد هذه": 1796053054,
   "الايام العشره": 1796053054,
@@ -753,7 +747,13 @@
   "اتخذ قرار": 1796131850,
   "اقاله جيسون": 1796131850,
   "اليكس": 1796131850,
-  "السير": 1796131850
+  "السير": 1796131850,
+  "لقد نظرت": 1796134603,
+  "حدث خلال": 1796134603,
+  "والي موقع": 1796134603,
+  "نادي مقارنه": 1796134603,
+  "بالقرارات التحكيميه": 1796134603,
+  "التي صدرت": 1796134603
  },
  "match_glossary": {
   "Carlos Espí's": 1795901446.567585,
@@ -831,7 +831,7 @@
   "Ali Saeed Al-Kaabi": 1795970156.2160382,
   "Brilliant Lamine Yamal": 1795970441.2053964,
   "João Cancelo": 1795970429.78992,
-  "Mikel Arteta": 1795980096.0139248,
+  "Mikel Arteta": 1796134606.3908103,
   "Al-Yaman Ndiaye": 1795971697.2743964,
   "Brilliant Al-Yaman Ndiaye": 1795971436.1657183,
   "Enzo Fernández": 1795974507.5217602,
@@ -958,7 +958,6 @@
   "Sir Jim Ratcliffe": 1796131853.1173558
  },
  "parent_en": {
-  "392670": "Madueke shot blocked by Andersson",
   "392671": "Arsenal 1-2 Manchester City at the hour mark  • The score stands at Arsenal 1-2 Manchester City in the 60th minute.",
   "392673": "How did Arsenal miss that chance!",
   "392674": "What a miss from Timber",
@@ -1157,15 +1156,10 @@
   "392902": "Manchester United monitoring David Raum contract situation  • Manchester United are tracking the contract status of left-back David Raum ahe",
   "392903": "David Ornstein reports  • Jason Wilcox leaves Manchester United football director role after heavy pressure",
   "392904": "José Alberto López wins November award  • José Alberto López, manager of Racing Santander, has won the Manager of the Month award for Novemb",
-  "392905": "Sir Jim Ratcliffe decides Jason Wilcox dismissal  • Sir Jim Ratcliffe personally made the decision to dismiss Jason Wilcox from his role."
+  "392905": "Sir Jim Ratcliffe decides Jason Wilcox dismissal  • Sir Jim Ratcliffe personally made the decision to dismiss Jason Wilcox from his role.",
+  "392906": "Mikel Arteta on Gyökeres handball: \"Referees still owe us a lot\"  • Arteta: \"I looked at what happened in the last 12 matches and the positi"
  },
  "sent_recent": {
-  "392675": {
-   "msg_id": 16173,
-   "is_media": false,
-   "src_hash": "78bba6b93d0f",
-   "body_hash": "f6a5f7c1958f"
-  },
   "392676": {
    "msg_id": 16174,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "7cc5e7fe47da",
    "body_hash": "2119bb713143"
+  },
+  "392906": {
+   "msg_id": 16399,
+   "is_media": true,
+   "src_hash": "32f80d29b509",
+   "body_hash": "148cb7a06c7f"
   }
  },
  "daily_clubs": {
