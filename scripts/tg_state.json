@@ -1,12 +1,6 @@
 {
- "offside": 392975,
+ "offside": 392977,
  "seen": [
-  "afc863ec6dab",
-  "a44c90695067",
-  "f4927df5991b",
-  "6e3622d991d5",
-  "9eeeb6d16e3f",
-  "9d2193755197",
   "685ed156c950",
   "94155a5921d1",
   "c0af6b39129b",
@@ -300,17 +294,18 @@
   "d15399291a4d",
   "7868a01a570c",
   "a25f3fd36c32",
-  "31d59c259003"
+  "31d59c259003",
+  "6d01d0ae4b52",
+  "6dc948e9cf81",
+  "b778dfc8d36d",
+  "9592e24e121f",
+  "a680c65bcc9e",
+  "2f9e60e694b3"
  ],
  "seo_msg": 16460,
  "last_promo": 1796124764.79733,
- "post_retry": {
-  "392971": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "392742": 16241,
-  "392743": 16242,
-  "392744": 16243,
   "392745": 16244,
   "392746": 16245,
   "392747": 16246,
@@ -507,7 +502,10 @@
   "392972": 16463,
   "392973": 16464,
   "392974": 16465,
-  "392975": 16466
+  "392975": 16466,
+  "392971": 16467,
+  "392976": 16468,
+  "392977": 16469
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -515,8 +513,8 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -556,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هوغو ايكيتيكي": 1796137995,
-  "يتعرض لانتكاسه": 1796137995,
-  "ومن المتوقع": 1796137995,
-  "فبراير بدلا": 1796137995,
   "ايكيتيكي": 1796137995,
   "يتعرض": 1796137995,
   "مستعد للتخلي": 1796138328,
@@ -684,9 +678,9 @@
   "كوفنتري سيتي": 1796155713,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
-  "هيرتا برلين": 1796157513,
-  "هيرتا": 1796157513,
-  "برلين": 1796157402,
+  "هيرتا برلين": 1796157799,
+  "هيرتا": 1796157799,
+  "برلين": 1796157799,
   "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
@@ -748,17 +742,20 @@
   "كيفين": 1796157079,
   "اسيسست مختريان": 1796157584,
   "مختريان": 1796157584,
-  "بنجامين بافار": 1796157580,
-  "بنجامين": 1796157580,
-  "بافار": 1796157580,
+  "بنجامين بافار": 1796157837,
+  "بنجامين": 1796157837,
+  "بافار": 1796157837,
   "انترر": 1796157523,
   "نهايه": 1796157513,
-  "كيفن سيسا": 1796157402,
-  "سيباستيان غرونينغ": 1796157402,
-  "سيباستيان": 1796157402
+  "كيفن سيسا": 1796157799,
+  "سيباستيان غرونينغ": 1796157799,
+  "سيباستيان": 1796157799,
+  "اعاده": 1796157874,
+  "هنريخ مخيتاريان": 1796157837,
+  "هنريخ": 1796157837,
+  "مخيتاريان": 1796157837
  },
  "match_glossary": {
-  "Kroby Junior": 1795965664.406286,
   "Lamine Yamal": 1796075139.6004965,
   "Pedri González": 1795968754.977835,
   "Justin Kluivert": 1795968646.2275927,
@@ -836,7 +833,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796157519.9313383,
+  "Bayern Munich": 1796157834.0117042,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -934,7 +931,7 @@
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796156045.0280998,
   "Ipswich Town": 1796156045.0280998,
-  "Hertha Berlin": 1796157519.9313383,
+  "Hertha Berlin": 1796157834.0117042,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
@@ -948,21 +945,19 @@
   "Joshua Kimmich": 1796157519.9313383,
   "Coventry Building Society": 1796155713.992529,
   "Abdullah Al-Ghamdi": 1796155713.992529,
-  "Inter Milan": 1796157524.2325938,
+  "Inter Milan": 1796157870.6812792,
   "Italy Cup Round": 1796155694.724935,
   "Stadio Giuseppe Meazza": 1796155694.724935,
   "Jack Rudoni": 1796156069.718172,
   "Thomas Asante": 1796156069.718172,
   "Aleksandr Pavlovich": 1796157519.9313383,
-  "Kevin Sessa": 1796157081.7801967,
-  "Henrikh Mkhitaryan": 1796157586.3971086,
-  "Benjamin Pavard": 1796157580.9408653,
-  "Michael Olise": 1796157519.9313383
+  "Kevin Sessa": 1796157834.0117042,
+  "Henrikh Mkhitaryan": 1796157870.6812792,
+  "Benjamin Pavard": 1796157870.6812792,
+  "Michael Olise": 1796157519.9313383,
+  "Sebastian Grønning": 1796157834.0117042
  },
  "parent_en": {
-  "392740": "Arsenal 2-2 Manchester City  ⚽ Kai Havertz scored, assisted by Mikel Merino. ⚽ Jurriën Timber scored, assisted by Eberechi Eze. ⚽ Erling Haa",
-  "392741": "No punishment  ⚽️ No card issued",
-  "392743": "Dortmund 1-0 Leverkusen  ⚽ Felix Nmecha scored the opening goal for Dortmund in the 8th minute. 🎯 Konstantinos Karitasis assisted.",
   "392744": "Goal replay for Borussia Dortmund  • Goal replay for Borussia Dortmund.",
   "392745": "Roma fourth goal  ⚽ Santiago Castro scored, assisted by Gilardi",
   "392746": "Arsenal home penalty run  • Arsenal have not conceded a single penalty in their last [53] Premier League home matches.",
@@ -1159,27 +1154,12 @@
   "392972": "Half-time: Bayern Munich 3-1 Hertha Berlin  ⚽ Bayern Munich 3-1 Hertha Berlin in the Germany Cup Round of 16. ⚽ Michael Olise scored for Bay",
   "392973": "Inter Milan score the opening goal",
   "392974": "Benjamin Pavard",
-  "392975": "Mkitaryan assist  • Henrikh Mkhitaryan provided an assist."
+  "392975": "Mkitaryan assist  • Henrikh Mkhitaryan provided an assist.",
+  "392971": "Hertha Berlin pull one back against Bayern Munich  • 45' Hertha Berlin scored their first goal against Bayern Munich to make it 1-3, scored ",
+  "392976": "Inter Milan lead Genoa in the 33rd minute  • Benjamin Pavard scored the opening goal for Inter Milan in the 33rd minute, assisted by Henrikh",
+  "392977": "Goal replay"
  },
  "sent_recent": {
-  "392742": {
-   "msg_id": 16241,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392743": {
-   "msg_id": 16242,
-   "is_media": true,
-   "src_hash": "2fe030f1d8c9",
-   "body_hash": "a71dad0b5390"
-  },
-  "392744": {
-   "msg_id": 16243,
-   "is_media": true,
-   "src_hash": "03a6527272bd",
-   "body_hash": "1f0488366efe"
-  },
   "392745": {
    "msg_id": 16244,
    "is_media": false,
@@ -2361,6 +2341,24 @@
    "is_media": false,
    "src_hash": "a25f3fd36c32",
    "body_hash": "31d59c259003"
+  },
+  "392971": {
+   "msg_id": 16467,
+   "is_media": true,
+   "src_hash": "6d01d0ae4b52",
+   "body_hash": "6dc948e9cf81"
+  },
+  "392976": {
+   "msg_id": 16468,
+   "is_media": true,
+   "src_hash": "b778dfc8d36d",
+   "body_hash": "9592e24e121f"
+  },
+  "392977": {
+   "msg_id": 16469,
+   "is_media": true,
+   "src_hash": "a680c65bcc9e",
+   "body_hash": "2f9e60e694b3"
   }
  },
  "daily_clubs": {
