@@ -1,8 +1,6 @@
 {
- "offside": 392899,
+ "offside": 392900,
  "seen": [
-  "6061f1cd1d2e",
-  "93eccf1e9f77",
   "3cf04b1875ee",
   "45cc6f2afcec",
   "d463ea003314",
@@ -300,13 +298,14 @@
   "25e208ca9812",
   "d7e78e70859c",
   "f1a3853759fa",
-  "208ba16fba89"
+  "208ba16fba89",
+  "b92ec308fe21",
+  "7295967a8435"
  ],
  "seo_msg": 16382,
  "last_promo": 1796081432.776137,
  "post_retry": {},
  "msgmap": {
-  "392668": 16165,
   "392669": 16166,
   "392670": 16167,
   "392671": 16168,
@@ -505,7 +504,8 @@
   "392894": 16386,
   "392896": 16387,
   "392897": 16388,
-  "392899": 16391
+  "392899": 16391,
+  "392900": 16392
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796081432.776137,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فاريولي المميزه": 1795993550,
-  "بورتو تستمر": 1795993550,
-  "ويفوز بثناييه": 1795993550,
-  "بعد التتويج": 1795993550,
-  "نجح فريق": 1795993550,
-  "اعلامي مصري": 1795995338,
   "المستثمر القادم": 1795995338,
   "لنادي الاسماعيلي": 1795995338,
   "اعطي موافقته": 1795995338,
@@ -753,7 +747,13 @@
   "رسمي الي": 1796112641,
   "قايمه اساطير": 1796112641,
   "البريميرليغ تاريخيا": 1796112641,
-  "يتم الاعلان": 1796112641
+  "يتم الاعلان": 1796112641,
+  "عقب الهزيمه": 1796116263,
+  "لاعبيه بانهم": 1796116263,
+  "تجاهلوا تعليماته": 1796116263,
+  "واصفا الهزيمه": 1796116263,
+  "بانها وصمه": 1796116263,
+  "ليس افضل": 1796116263
  },
  "match_glossary": {
   "Bernardo Silva": 1795901200.8861518,
@@ -771,7 +771,7 @@
   "Madrid Penalty": 1795902649.8878913,
   "Real Madrid's": 1795903840.5378609,
   "Real Sociedad": 1795990022.0481195,
-  "José Mourinho": 1795973150.450267,
+  "José Mourinho": 1796116266.4177926,
   "Historic Deportivo Alavés": 1795904750.1615036,
   "Copa Libertadores": 1795904743.4990482,
   "Arda Güler": 1795905945.9292188,
@@ -958,7 +958,6 @@
   "Premier League Hall": 1796112646.0745075
  },
  "parent_en": {
-  "392664": "Brilliant save by Donnarumma  • Donnarumma pulled off a world-class save.",
   "392665": "Donnarumma brilliant goal-line clearance denies equalizer • Donnarumma cleared the ball off the line to save a corner.",
   "392666": "Gyökeres, Eberechi Eze, and Luis Scally incoming",
   "392667": "Ayoub Bouaddi shuts down Havertz  • Ayoub Bouaddi put in a stellar defensive shift against Havertz.",
@@ -1157,15 +1156,10 @@
   "392894": "Milan defeat Cagliari away in Serie A  • Adrien Rabiot scored for Milan to secure a 1-0 win against Cagliari.",
   "392896": "Milan make it 4 wins in a row  • Milan secured their fourth consecutive win to move into the top four in the Italian League, sitting 5 point",
   "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists ",
-  "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. "
+  "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. ",
+  "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat "
  },
  "sent_recent": {
-  "392668": {
-   "msg_id": 16165,
-   "is_media": false,
-   "src_hash": "2d97d123c633",
-   "body_hash": "38e52be50ee3"
-  },
   "392669": {
    "msg_id": 16166,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f1a3853759fa",
    "body_hash": "208ba16fba89"
+  },
+  "392900": {
+   "msg_id": 16392,
+   "is_media": true,
+   "src_hash": "b92ec308fe21",
+   "body_hash": "7295967a8435"
   }
  },
  "daily_clubs": {
