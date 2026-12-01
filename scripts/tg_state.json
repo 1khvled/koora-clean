@@ -1,14 +1,6 @@
 {
- "offside": 392935,
+ "offside": 392939,
  "seen": [
-  "cc8ed62323e5",
-  "d49d67040d0b",
-  "56469c3908d9",
-  "03d7ddcb0086",
-  "915f91f347c5",
-  "f16f3853f484",
-  "66662e7ddeb2",
-  "195375eb5b6a",
   "6b85334e883a",
   "4bc076722735",
   "4517e63e90fe",
@@ -300,16 +292,20 @@
   "0b5f72b99ab7",
   "40e742384e5b",
   "5638c66c2b70",
-  "f44917f54fb4"
+  "f44917f54fb4",
+  "14057d6ededd",
+  "edc702a06095",
+  "c216ac2c9eb9",
+  "9fc520ed9da5",
+  "d4f259783206",
+  "5cee6ef08e68",
+  "e88bb1a00fe2",
+  "ac8285490174"
  ],
- "seo_msg": 16412,
+ "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392704": 16206,
-  "392705": 16207,
-  "392706": 16208,
-  "392707": 16209,
   "392708": 16210,
   "392709": 16211,
   "392712": 16212,
@@ -505,7 +501,11 @@
   "392932": 16426,
   "392933": 16427,
   "392934": 16428,
-  "392935": 16429
+  "392935": 16429,
+  "392936": 16430,
+  "392937": 16431,
+  "392938": 16432,
+  "392939": 16433
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 54,
+   "ok": 48,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
+   "ok": 28,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,29 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتم الاعلان": 1796112641,
-  "عقب الهزيمه": 1796116263,
-  "لاعبيه بانهم": 1796116263,
-  "تجاهلوا تعليماته": 1796116263,
-  "واصفا الهزيمه": 1796116263,
-  "بانها وصمه": 1796116263,
-  "ليس افضل": 1796116263,
-  "فلوريان بليتنيبيرغ": 1796124400,
-  "الملاعب لمده": 1796124400,
-  "تصل الي": 1796124400,
-  "اسابيع بعد": 1796124400,
-  "انتكاسه اصابه": 1796124400,
-  "فخذه الايمن": 1796124400,
-  "اليكس كروك": 1796131850,
-  "عقد الظهير": 1796125015,
-  "راوم قبل": 1796125015,
-  "انطلاق سوق": 1796125015,
-  "الانتقالات الشتويه": 1796125015,
-  "جيسون ويلكوكس": 1796139397,
-  "يترك منصبه": 1796127350,
-  "كمدير لشوون": 1796127350,
-  "كره القدم": 1796127350,
-  "بعد تعرضه": 1796127350,
   "جيسون": 1796139397,
   "خوسيه البيرتو": 1796130160,
   "مدرب نادي": 1796130160,
@@ -733,7 +710,7 @@
   "كنت مصابا": 1796148240,
   "تعرضت للاصابه": 1796148240,
   "تعتقدون انني": 1796148240,
-  "كنت ارغب": 1796148240,
+  "كنت ارغب": 1796149122,
   "التعرض للاصابه": 1796148240,
   "خلال عيد": 1796148240,
   "يستعيد ذكرياته": 1796148233,
@@ -753,7 +730,30 @@
   "علي مستوي": 1796148688,
   "هذا احد": 1796148688,
   "الامور التي": 1796148688,
-  "تجعلني حزينا": 1796148688
+  "تجعلني حزينا": 1796148688,
+  "يتذكر الناس": 1796149164,
+  "بسبب الثلاثي": 1796149164,
+  "حققناه وقتها": 1796149164,
+  "وجهه نظري": 1796149164,
+  "اعتقد انني": 1796149164,
+  "وصلت الي": 1796149164,
+  "يكشف الفارق": 1796149157,
+  "الراتب بين": 1796149157,
+  "وقت انتقاله": 1796149157,
+  "بذل النادي": 1796149157,
+  "لديه بنسبه": 1796149157,
+  "لما كان": 1796149157,
+  "يختار لويس": 1796149122,
+  "انريكي كافضل": 1796149122,
+  "لكن النادي": 1796149122,
+  "يكن يرغب": 1796149122,
+  "جلست معهم": 1796149122,
+  "بدات الامور": 1796149112,
+  "تصبح اكثر": 1796149112,
+  "بعد وصول": 1796149112,
+  "عندها بدات": 1796149112,
+  "بدانا نلاحظ": 1796149112,
+  "بعض الامور": 1796149112
  },
  "match_glossary": {
   "Mac Allister": 1795956345.3015995,
@@ -901,7 +901,7 @@
   "Turkish Süper Lig": 1796054787.8870792,
   "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
-  "Paris Saint-Germain": 1796148692.3336942,
+  "Paris Saint-Germain": 1796149166.2235591,
   "Désiré Doué": 1796057138.6892807,
   "Turkish Super Lig": 1796069148.5117137,
   "Ernest Muçi": 1796061876.8565543,
@@ -951,17 +951,13 @@
   "Jude Bellingham's": 1796145817.4973998,
   "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796146298.600895,
-  "Neymar Junior": 1796148241.8310306,
+  "Neymar Junior": 1796149166.2235591,
   "Financial Fair Play": 1796147803.975788,
-  "Luis Enrique": 1796148236.2687252,
+  "Luis Enrique": 1796149124.8883128,
   "Kylian Mbappé": 1796148692.3336942,
   "Lionel Messi's": 1796148692.3336942
  },
  "parent_en": {
-  "392699": "Timber",
-  "392701": "The Gunners return from a corner  • The Gunners return from a corner.",
-  "392702": "The corner kings are here",
-  "392703": "Arsenal grab late equalizer against Manchester City  • Jurriën Timber scored in the 84th minute to make it 2-2 for Arsenal against Mancheste",
   "392704": "Eberechi Eze assist  • Eberechi Eze provided an assist with a cross that sailed past Donnarumma's hands.",
   "392705": "Donnarumma injury blow  • Donnarumma is injured.",
   "392706": "Referee reviews the incident on the pitchside monitor",
@@ -1157,33 +1153,13 @@
   "392932": "Neymar Junior opens up on Brazil absence  • Neymar Junior stated that with all due respect, he knows who he is and what he can offer, and be",
   "392933": "Neymar recalls missing matches during sister's birthday  • Neymar was absent from matches in 2015. • He played in 2016, having completed 9 c",
   "392934": "Neymar Junior defends carnival visits  • Neymar Junior said injuries in 2017 and 2018 meant he missed matches, but he never wanted to get hu",
-  "392935": "Neymar opens up on his falling out with Mbappé at Paris Saint-Germain  • Neymar admits his sadness over how his close friendship with Kylian"
+  "392935": "Neymar opens up on his falling out with Mbappé at Paris Saint-Germain  • Neymar admits his sadness over how his close friendship with Kylian",
+  "392936": "Neymar opens up on dressing room friction with Mbappé  • Neymar admits that tensions began to rise with Mbappé following the arrival of Mess",
+  "392937": "Neymar names Luis Enrique as the best manager of his career  • Neymar stated that he wanted to stay at Paris Saint-Germain, but the club did",
+  "392938": "Neymar reveals the massive salary gap between Barcelona and Paris Saint-Germain in 2017  • Neymar stated that one year at Paris Saint-Germai",
+  "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • "
  },
  "sent_recent": {
-  "392704": {
-   "msg_id": 16206,
-   "is_media": false,
-   "src_hash": "340d897fb0ea",
-   "body_hash": "c7d0bd50af4d"
-  },
-  "392705": {
-   "msg_id": 16207,
-   "is_media": false,
-   "src_hash": "62065576d392",
-   "body_hash": "54863b7dd61f"
-  },
-  "392706": {
-   "msg_id": 16208,
-   "is_media": false,
-   "src_hash": "e61a485e251e",
-   "body_hash": "e24b05b480d3"
-  },
-  "392707": {
-   "msg_id": 16209,
-   "is_media": false,
-   "src_hash": "ad5c5f5d24b9",
-   "body_hash": "a49afc1c6826"
-  },
   "392708": {
    "msg_id": 16210,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "5638c66c2b70",
    "body_hash": "f44917f54fb4"
+  },
+  "392936": {
+   "msg_id": 16430,
+   "is_media": true,
+   "src_hash": "14057d6ededd",
+   "body_hash": "edc702a06095"
+  },
+  "392937": {
+   "msg_id": 16431,
+   "is_media": true,
+   "src_hash": "c216ac2c9eb9",
+   "body_hash": "9fc520ed9da5"
+  },
+  "392938": {
+   "msg_id": 16432,
+   "is_media": true,
+   "src_hash": "d4f259783206",
+   "body_hash": "5cee6ef08e68"
+  },
+  "392939": {
+   "msg_id": 16433,
+   "is_media": true,
+   "src_hash": "e88bb1a00fe2",
+   "body_hash": "ac8285490174"
   }
  },
  "daily_clubs": {
