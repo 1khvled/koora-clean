@@ -1,8 +1,6 @@
 {
- "offside": 392939,
+ "offside": 392940,
  "seen": [
-  "6b85334e883a",
-  "4bc076722735",
   "4517e63e90fe",
   "09085988eba3",
   "b490c0514e8b",
@@ -300,13 +298,14 @@
   "d4f259783206",
   "5cee6ef08e68",
   "e88bb1a00fe2",
-  "ac8285490174"
+  "ac8285490174",
+  "9612ccd79f77",
+  "cf0f8cda1174"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392708": 16210,
   "392709": 16211,
   "392712": 16212,
   "392713": 16213,
@@ -505,7 +504,8 @@
   "392936": 16430,
   "392937": 16431,
   "392938": 16432,
-  "392939": 16433
+  "392939": 16433,
+  "392940": 16436
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جيسون": 1796139397,
-  "خوسيه البيرتو": 1796130160,
-  "مدرب نادي": 1796130160,
-  "ريسينغ سانتاندير": 1796130160,
-  "يحقق جايزه": 1796142206,
-  "مدرب شهر": 1796130160,
   "خوسيه": 1796130160,
   "السير جيم": 1796131850,
   "اتخذ قرار": 1796131850,
@@ -753,11 +747,15 @@
   "بعد وصول": 1796149112,
   "عندها بدات": 1796149112,
   "بدانا نلاحظ": 1796149112,
-  "بعض الامور": 1796149112
+  "بعض الامور": 1796149112,
+  "قبل ثلاثه": 1796149412,
+  "اعلان قايمه": 1796149412,
+  "لكاس العالم": 1796149412,
+  "ضمك الي": 1796149412,
+  "كيف سيكون": 1796149412,
+  "شعورك اذا": 1796149412
  },
  "match_glossary": {
-  "Mac Allister": 1795956345.3015995,
-  "Newcastle United": 1795961920.4557672,
   "Rio Ngumoha": 1796138324.8636081,
   "Khalil Al-Balooshi": 1795959074.5298464,
   "Easy Wirtz": 1795959070.723649,
@@ -825,7 +823,7 @@
   "Mikel Merino": 1795977133.768733,
   "Hansi Flick": 1795973150.450267,
   "Pep Guardiola": 1795973150.450267,
-  "Carlo Ancelotti": 1795973150.450267,
+  "Carlo Ancelotti": 1796149422.2584305,
   "Zinedine Zidane": 1795973150.450267,
   "Kingsley Coman": 1795973739.4417038,
   "Ayoub Bouaddi": 1795974673.443938,
@@ -951,14 +949,15 @@
   "Jude Bellingham's": 1796145817.4973998,
   "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796146298.600895,
-  "Neymar Junior": 1796149166.2235591,
+  "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
   "Kylian Mbappé": 1796148692.3336942,
-  "Lionel Messi's": 1796148692.3336942
+  "Lionel Messi's": 1796148692.3336942,
+  "Carlo Ancelotti World": 1796149422.2584305,
+  "Brazil World Cup": 1796149422.2584305
  },
  "parent_en": {
-  "392704": "Eberechi Eze assist  • Eberechi Eze provided an assist with a cross that sailed past Donnarumma's hands.",
   "392705": "Donnarumma injury blow  • Donnarumma is injured.",
   "392706": "Referee reviews the incident on the pitchside monitor",
   "392707": "Possible handball by Jurriën Timber but camera angles are inconclusive  • Replays fail to provide a clear view of a potential handball by Ju",
@@ -1157,15 +1156,10 @@
   "392936": "Neymar opens up on dressing room friction with Mbappé  • Neymar admits that tensions began to rise with Mbappé following the arrival of Mess",
   "392937": "Neymar names Luis Enrique as the best manager of his career  • Neymar stated that he wanted to stay at Paris Saint-Germain, but the club did",
   "392938": "Neymar reveals the massive salary gap between Barcelona and Paris Saint-Germain in 2017  • Neymar stated that one year at Paris Saint-Germai",
-  "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • "
+  "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • ",
+  "392940": "Neymar Junior reveals Carlo Ancelotti World Cup call  • Neymar Junior revealed that Carlo Ancelotti called him three days before the Brazil "
  },
  "sent_recent": {
-  "392708": {
-   "msg_id": 16210,
-   "is_media": true,
-   "src_hash": "0a507ad4231d",
-   "body_hash": "e28bbd5a5491"
-  },
   "392709": {
    "msg_id": 16211,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "e88bb1a00fe2",
    "body_hash": "ac8285490174"
+  },
+  "392940": {
+   "msg_id": 16436,
+   "is_media": true,
+   "src_hash": "9612ccd79f77",
+   "body_hash": "cf0f8cda1174"
   }
  },
  "daily_clubs": {
