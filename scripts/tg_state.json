@@ -1,14 +1,6 @@
 {
- "offside": 392959,
+ "offside": 392965,
  "seen": [
-  "f145b5e6fcd2",
-  "c22b3fc44a03",
-  "12c167b7af17",
-  "820a9ee221f6",
-  "46aafc752f24",
-  "7d31a72fb9d3",
-  "04a999dd7cbb",
-  "07c01af0fd4f",
   "a8b15d80a045",
   "dfd3f176eddb",
   "18cf3d614224",
@@ -300,16 +292,20 @@
   "b25c0eb2f054",
   "6e7477b4465c",
   "2130e3c8ef41",
-  "e1121a22bb25"
+  "e1121a22bb25",
+  "54b1173886ea",
+  "2357f09dabc3",
+  "1567c0bf1de7",
+  "1e96a712524a",
+  "a0fde28276cd",
+  "d17bf9a0f4a6",
+  "ab7b8cb068ed",
+  "2bc7ac5a4870"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392729": 16227,
-  "392730": 16230,
-  "392731": 16231,
-  "392732": 16232,
   "392733": 16233,
   "392734": 16234,
   "392735": 16235,
@@ -505,7 +501,11 @@
   "392955": 16449,
   "392957": 16450,
   "392958": 16451,
-  "392959": 16452
+  "392959": 16452,
+  "392960": 16453,
+  "392961": 16454,
+  "392964": 16455,
+  "392965": 16456
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261201",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 7
+   "ok": 50,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 47
+   "ok": 12,
+   "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
-   "fail": 39
+   "ok": 18,
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 29,
+   "ok": 30,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعيدا الي": 1796136205,
-  "ننظر الي": 1796136205,
-  "بعد مباراه": 1796136200,
-  "قلت اننا": 1796136200,
-  "خسرنا بسبب": 1796136200,
-  "لكنني ادرك": 1796136200,
-  "تاثير كبير": 1796136200,
-  "جود اخبرني": 1796136200,
-  "اذا قلت": 1796136193,
-  "افكر فيه": 1796136193,
-  "فساتعرض للايقاف": 1796136193,
-  "لذلك افضل": 1796136193,
   "الا اقول": 1796136193,
   "فساتعرض": 1796136193,
   "الاسبوع الماضي": 1796136534,
@@ -716,7 +704,7 @@
   "الطريق": 1796150498,
   "نهايي": 1796150498,
   "تشكيله الفريقين": 1796150857,
-  "كوفنتري سيتي": 1796150857,
+  "كوفنتري سيتي": 1796155713,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796155281,
@@ -739,10 +727,10 @@
   "حاضران": 1796154118,
   "اليانز": 1796154118,
   "ارينا": 1796154118,
-  "بدايه المباراه": 1796154395,
+  "بدايه المباراه": 1796155713,
   "ابو ظبي": 1796154395,
   "عيسي الحربين": 1796154395,
-  "بدايه": 1796154395,
+  "بدايه": 1796155692,
   "مايكل اوليسي": 1796154880,
   "مايكل": 1796154880,
   "اوليسي": 1796154880,
@@ -753,14 +741,21 @@
   "للباييررن": 1796155098,
   "جوشوا كيميتش": 1796155281,
   "جوشوا": 1796155281,
-  "كيميتش": 1796155281
+  "كيميتش": 1796155281,
+  "بافلوفييتشش\r\nاسيسست": 1796155723,
+  "بافلوفييتشش": 1796155723,
+  "اسيسست": 1796155723,
+  "الثالث": 1796155718,
+  "الجوله الثالثه": 1796155713,
+  "ابسويتش تاون": 1796155713,
+  "عبد الله": 1796155713,
+  "كوفنتري بيلدينغ": 1796155713,
+  "محمد ابو": 1796155692,
+  "جوزيبي مياتزا": 1796155692,
+  "المباراه": 1796155692,
+  "القناه": 1796155692
  },
  "match_glossary": {
-  "Oli McBurnie": 1795964214.892843,
-  "Regan Slater": 1795967516.8954053,
-  "Hal City": 1795963591.0262778,
-  "James Maddison": 1795968390.0847387,
-  "Andrew Robertson": 1795968390.0847387,
   "First Tottenham": 1795963534.59074,
   "Hull City's": 1795967516.8954053,
   "David Raya": 1795964751.387659,
@@ -846,7 +841,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796155306.1326802,
+  "Bayern Munich": 1796155719.5242717,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -942,8 +937,8 @@
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
-  "Coventry City": 1796150863.270798,
-  "Ipswich Town": 1796150863.270798,
+  "Coventry City": 1796155713.992529,
+  "Ipswich Town": 1796155713.992529,
   "Hertha Berlin": 1796155306.1326802,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -955,13 +950,14 @@
   "Michael Oliseh": 1796154906.954651,
   "First Bayern": 1796154813.9717677,
   "World-class Kimmich": 1796155104.6921585,
-  "Joshua Kimmich": 1796155306.1326802
+  "Joshua Kimmich": 1796155306.1326802,
+  "Coventry Building Society": 1796155713.992529,
+  "Abdullah Al-Ghamdi": 1796155713.992529,
+  "Inter Milan": 1796155694.724935,
+  "Italy Cup Round": 1796155694.724935,
+  "Stadio Giuseppe Meazza": 1796155694.724935
  },
  "parent_en": {
-  "392726": "Dangerous Arsenal cross misses everyone  • A dangerous cross flashed across the Arsenal box and eluded everyone.",
-  "392727": "Two minutes remaining",
-  "392728": "Incredible tackle by Konsa  • Konsa makes a stunning defensive challenge.",
-  "392729": "Konsa denies Haaland  • Brilliant save by Konsa denies Haaland's shot.",
   "392730": "Victory over Manchester City slips away",
   "392731": "Major chance cleared by Kai Havertz",
   "392732": "Guehi booked  • Guehi received a yellow card.",
@@ -1157,33 +1153,13 @@
   "392954": "Michael Oliseh stuns Bayern Munich with early goal  ⚽ Michael Oliseh scored the first goal for Bayern Munich in the 2nd minute, giving them ",
   "392957": "Second goal for Bayern  • Second goal for Bayern.",
   "392958": "World-class Kimmich  • Joshua Kimmich put in a world-class display.",
-  "392959": "Bayern Munich double their lead against Hertha Berlin  • Joshua Kimmich scored the second goal for Bayern Munich in the 12th minute, making "
+  "392959": "Bayern Munich double their lead against Hertha Berlin  • Joshua Kimmich scored the second goal for Bayern Munich in the 12th minute, making ",
+  "392960": "Inter Milan face Genoa in the Italy Cup Round of 16  • The match is underway at the Stadio Giuseppe Meazza.",
+  "392961": "Coventry City vs Ipswich Town kicks off  • Premier League, Matchday 13, at Coventry Building Society Arena. • Broadcast on beIN SPORTS 1 wit",
+  "392964": "Bayern Munich 3rd goal",
+  "392965": "Pavlovic scored, assisted by Kimmich"
  },
  "sent_recent": {
-  "392729": {
-   "msg_id": 16227,
-   "is_media": false,
-   "src_hash": "49686476e279",
-   "body_hash": "b941814f24a0"
-  },
-  "392730": {
-   "msg_id": 16230,
-   "is_media": false,
-   "src_hash": "b1718f04ac31",
-   "body_hash": "fd0f63162b55"
-  },
-  "392731": {
-   "msg_id": 16231,
-   "is_media": false,
-   "src_hash": "51cdb1b17bf8",
-   "body_hash": "b932fc9ca41a"
-  },
-  "392732": {
-   "msg_id": 16232,
-   "is_media": false,
-   "src_hash": "46bd7a25bf6c",
-   "body_hash": "757f502af7d0"
-  },
   "392733": {
    "msg_id": 16233,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "2130e3c8ef41",
    "body_hash": "e1121a22bb25"
+  },
+  "392960": {
+   "msg_id": 16453,
+   "is_media": false,
+   "src_hash": "54b1173886ea",
+   "body_hash": "2357f09dabc3"
+  },
+  "392961": {
+   "msg_id": 16454,
+   "is_media": false,
+   "src_hash": "1567c0bf1de7",
+   "body_hash": "1e96a712524a"
+  },
+  "392964": {
+   "msg_id": 16455,
+   "is_media": false,
+   "src_hash": "a0fde28276cd",
+   "body_hash": "d17bf9a0f4a6"
+  },
+  "392965": {
+   "msg_id": 16456,
+   "is_media": false,
+   "src_hash": "ab7b8cb068ed",
+   "body_hash": "2bc7ac5a4870"
   }
  },
  "daily_clubs": {
