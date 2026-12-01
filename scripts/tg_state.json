@@ -1,10 +1,6 @@
 {
- "offside": 392941,
+ "offside": 392943,
  "seen": [
-  "b490c0514e8b",
-  "02a96e14d351",
-  "adf774ce2793",
-  "edd22e4faa88",
   "deb8fd7fe17d",
   "8d441083b27b",
   "914540b1152f",
@@ -300,14 +296,16 @@
   "9612ccd79f77",
   "cf0f8cda1174",
   "aae16f4ee4cd",
-  "d16f09f877dc"
+  "d16f09f877dc",
+  "8d462ecba1d9",
+  "d07412cd81ba",
+  "78125c362e66",
+  "0d56f71f3449"
  ],
  "seo_msg": 16434,
  "last_promo": 1796124764.79733,
  "post_retry": {},
  "msgmap": {
-  "392712": 16212,
-  "392713": 16213,
   "392714": 16214,
   "392715": 16215,
   "392716": 16216,
@@ -505,7 +503,9 @@
   "392938": 16432,
   "392939": 16433,
   "392940": 16436,
-  "392941": 16437
+  "392941": 16437,
+  "392942": 16438,
+  "392943": 16439
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796124764.79733,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 50,
-   "fail": 5
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 19,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 0,
-   "fail": 52
+   "ok": 1,
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
+   "ok": 29,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لقد نظرت": 1796134603,
-  "حدث خلال": 1796134603,
-  "والي موقع": 1796134603,
-  "نادي مقارنه": 1796134603,
-  "بالقرارات التحكيميه": 1796134603,
-  "التي صدرت": 1796134603,
-  "كنت حكم": 1796135909,
   "حكام تقنيه": 1796135909,
   "يصمتوا ويحتسوا": 1796135909,
   "ساقول لهم": 1796135909,
@@ -658,7 +651,7 @@
   "بين الطرفين": 1796139397,
   "ورسميا": 1796139397,
   "ويلكوكس": 1796139397,
-  "تشكيله": 1796141926,
+  "تشكيله": 1796150857,
   "الامريكي": 1796141926,
   "بتواجد": 1796141926,
   "يوم ميلاد": 1796142199,
@@ -680,7 +673,7 @@
   "استيناف": 1796145810,
   "الرسميه المستدعاه": 1796146294,
   "قايمه": 1796146294,
-  "الرسميه": 1796146294,
+  "الرسميه": 1796150857,
   "المستدعاه": 1796146294,
   "لمواجهه": 1796146294,
   "يكشف انه": 1796147801,
@@ -753,12 +746,16 @@
   "سنه بعد": 1796150498,
   "نهايه دور": 1796150498,
   "الطريق": 1796150498,
-  "نهايي": 1796150498
+  "نهايي": 1796150498,
+  "تشكيله الفريقين": 1796150857,
+  "كوفنتري سيتي": 1796150857,
+  "ايبسويتش تاون": 1796150857,
+  "الفريقين": 1796150857,
+  "هيرتا برلين": 1796150831,
+  "هيرتا": 1796150831,
+  "برلين": 1796150831
  },
  "match_glossary": {
-  "Rio Ngumoha": 1796138324.8636081,
-  "Khalil Al-Balooshi": 1795959074.5298464,
-  "Easy Wirtz": 1795959070.723649,
   "Jack Grealish": 1795960245.907339,
   "Late Everton": 1795960245.907339,
   "Tottenham Hotspur": 1795968390.0847387,
@@ -860,7 +857,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796138324.8636081,
+  "Bayern Munich": 1796150841.1044858,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -955,11 +952,12 @@
   "Kylian Mbappé": 1796148692.3336942,
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
-  "Brazil World Cup": 1796149422.2584305
+  "Brazil World Cup": 1796149422.2584305,
+  "Coventry City": 1796150863.270798,
+  "Ipswich Town": 1796150863.270798,
+  "Hertha Berlin": 1796150841.1044858
  },
  "parent_en": {
-  "392706": "Referee reviews the incident on the pitchside monitor",
-  "392707": "Possible handball by Jurriën Timber but camera angles are inconclusive  • Replays fail to provide a clear view of a potential handball by Ju",
   "392708": "Penalty appeal claimed",
   "392712": "Valid goal awarded  • The referee confirmed the goal after a VAR review.",
   "392713": "Hincapié shot deflected behind  • Hincapié fired a shot that went out for a corner.",
@@ -1157,21 +1155,11 @@
   "392938": "Neymar reveals the massive salary gap between Barcelona and Paris Saint-Germain in 2017  • Neymar stated that one year at Paris Saint-Germai",
   "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • ",
   "392940": "Neymar Junior reveals Carlo Ancelotti World Cup call  • Neymar Junior revealed that Carlo Ancelotti called him three days before the Brazil ",
-  "392941": "Road to the Under-17 World Cup final after the round of 32"
+  "392941": "Road to the Under-17 World Cup final after the round of 32",
+  "392942": "Bayern Munich official lineup vs Hertha Berlin",
+  "392943": "Coventry City vs Ipswich Town lineups confirmed  • Official starting XIs announced for Coventry City and Ipswich Town."
  },
  "sent_recent": {
-  "392712": {
-   "msg_id": 16212,
-   "is_media": false,
-   "src_hash": "s:9a1b4b69283e",
-   "body_hash": "d0080c162d9f"
-  },
-  "392713": {
-   "msg_id": 16213,
-   "is_media": false,
-   "src_hash": "2065396260c5",
-   "body_hash": "1cc58db4d289"
-  },
   "392714": {
    "msg_id": 16214,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "aae16f4ee4cd",
    "body_hash": "d16f09f877dc"
+  },
+  "392942": {
+   "msg_id": 16438,
+   "is_media": true,
+   "src_hash": "8d462ecba1d9",
+   "body_hash": "d07412cd81ba"
+  },
+  "392943": {
+   "msg_id": 16439,
+   "is_media": true,
+   "src_hash": "78125c362e66",
+   "body_hash": "0d56f71f3449"
   }
  },
  "daily_clubs": {
