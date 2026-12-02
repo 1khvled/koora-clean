@@ -1,8 +1,6 @@
 {
- "offside": 393038,
+ "offside": 393039,
  "seen": [
-  "05659600fdf7",
-  "abe84f3ad951",
   "728faa62f57c",
   "114c200f2e11",
   "577aa7e3b734",
@@ -300,13 +298,14 @@
   "dd3a071bf1a9",
   "f7ef0969e6ec",
   "17df95765b08",
-  "ebdee3b59f9a"
+  "ebdee3b59f9a",
+  "6ed253cbc772",
+  "454170ce7280"
  ],
  "seo_msg": 16506,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392801": 16296,
   "392802": 16299,
   "392803": 16300,
   "392804": 16301,
@@ -505,7 +504,8 @@
   "393035": 16520,
   "393036": 16522,
   "393037": 16523,
-  "393038": 16524
+  "393038": 16524,
+  "393039": 16525
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ايبسويتش تاون": 1796150857,
-  "الفريقين": 1796150857,
-  "هيرتا برلين": 1796161423,
-  "هيرتا": 1796161349,
-  "برلين": 1796161349,
-  "بيرس مورغان": 1796153808,
   "بعد زعمهم": 1796153808,
   "تعتقدون انكم": 1796153808,
   "موضع يسمح": 1796153808,
@@ -753,10 +747,15 @@
   "مواجهات بينهما": 1796216185,
   "بجميع المسابقات": 1796216185,
   "انتصارات": 1796216185,
-  "مقابل": 1796216185
+  "مقابل": 1796216185,
+  "لجنه الاستيناف": 1796217815,
+  "ترفض طلب": 1796217815,
+  "لالغاء البطاقه": 1796217815,
+  "الصفراء الثانيه": 1796217815,
+  "ليستمر ايقافه": 1796217815,
+  "مباراه الليله": 1796217815
  },
  "match_glossary": {
-  "The Garbage Man": 1795972714.1108558,
   "Bruno Guimarães": 1795974511.1733043,
   "Kai Havertz": 1795977133.768733,
   "Rodrigo Mora": 1795978958.0003533,
@@ -884,9 +883,9 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796146298.600895,
-  "Real Madrid's": 1796145817.4973998,
-  "Jude Bellingham's": 1796145817.4973998,
+  "Real Madrid": 1796217820.2230613,
+  "Real Madrid's": 1796217820.2230613,
+  "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796146298.600895,
   "Neymar Junior": 1796149422.2584305,
@@ -955,10 +954,10 @@
   "Alejandro Balde": 1796215595.6154184,
   "Marc Bernal": 1796215595.6154184,
   "Xavi Espart": 1796215595.6154184,
-  "Roony Bardghji": 1796215595.6154184
+  "Roony Bardghji": 1796215595.6154184,
+  "The Appeals Committee": 1796217820.2230613
  },
  "parent_en": {
-  "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
   "392801": "Goal replay",
   "392802": "Como 3-0 Juventus  • Third goal for Como against Juventus [3-0]",
   "392803": "Dovikas brace  • Anastasiou Dovikas scored a brace.",
@@ -1157,15 +1156,10 @@
   "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco ",
   "393036": "Barcelona squad confirmed for Atlético Madrid clash  • Alejandro Balde returns to the squad. • Fermín López is out through suspension. • Fre",
   "393037": "Barcelona dominate recent meetings with Atlético Madrid  • Barcelona have won 9 of their last 10 La Liga matches against Atlético Madrid.",
-  "393038": "Barcelona dominance over Atlético Madrid  • Barcelona have won 4 out of the last 5 meetings against Atlético Madrid across all competitions,"
+  "393038": "Barcelona dominance over Atlético Madrid  • Barcelona have won 4 out of the last 5 meetings against Atlético Madrid across all competitions,",
+  "393039": "Appeal rejected for Real Madrid star  • The Appeals Committee has rejected Real Madrid's request to overturn Jude Bellingham's second yellow"
  },
  "sent_recent": {
-  "392801": {
-   "msg_id": 16296,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
   "392802": {
    "msg_id": 16299,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "17df95765b08",
    "body_hash": "ebdee3b59f9a"
+  },
+  "393039": {
+   "msg_id": 16525,
+   "is_media": true,
+   "src_hash": "6ed253cbc772",
+   "body_hash": "454170ce7280"
   }
  },
  "daily_clubs": {
