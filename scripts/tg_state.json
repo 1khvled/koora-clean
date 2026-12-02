@@ -1,18 +1,6 @@
 {
- "offside": 393216,
+ "offside": 393223,
  "seen": [
-  "b44d682990dd",
-  "e945cb787112",
-  "432789cb0435",
-  "a83e449701d0",
-  "c69218a34854",
-  "9e93273ab147",
-  "08413a2b9fb9",
-  "6d7ebf7315dd",
-  "be1856b8e97e",
-  "8ee803343cdc",
-  "d67c86de160a",
-  "10b1abd8fa0d",
   "edbdc7a70ffc",
   "845c33fef86f",
   "0e37d4e9895f",
@@ -300,18 +288,24 @@
   "9f50d0c8e0b2",
   "b5de97ba09ef",
   "27f4eacfd002",
-  "60321effe073"
+  "60321effe073",
+  "e25b90db3e91",
+  "127f6b869fae",
+  "1c630140710b",
+  "a12c31c19d1b",
+  "s:8267dc04327f",
+  "eacb0d1b53a6",
+  "a0ec1cc4765c",
+  "f6c7f4a6320c",
+  "63152ce1dc8d",
+  "1aa50282b5ee",
+  "af1b9f434a90",
+  "0e706ed67fa9"
  ],
  "seo_msg": 16688,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392977": 16469,
-  "392978": 16470,
-  "392979": 16471,
-  "392981": 16472,
-  "392983": 16473,
-  "392982": 16474,
   "392984": 16475,
   "392985": 16476,
   "392987": 16477,
@@ -505,7 +499,13 @@
   "393213": 16684,
   "393214": 16685,
   "393215": 16686,
-  "393216": 16687
+  "393216": 16687,
+  "393217": 16690,
+  "393218": 16691,
+  "393219": 16692,
+  "393221": 16693,
+  "393222": 16694,
+  "393223": 16695
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تسديده ديوماندي": 1796236015,
-  "ابراهيم مازا": 1796240549,
-  "ايزيكييل فيرنانديز": 1796236624,
-  "ابراهيم": 1796236624,
-  "فيرنانديز": 1796241852,
-  "كيليان يسد": 1796236321,
-  "والحارس يتصدي": 1796236321,
-  "كيليان": 1796236321,
-  "والحارس": 1796239286,
-  "انذار هيكتور": 1796236900,
-  "انذار": 1796236900,
-  "هيكتور": 1796236900,
   "روكو ريتز": 1796236874,
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
@@ -591,7 +579,7 @@
   "هنريكس": 1796239337,
   "كان هناك": 1796239290,
   "تسلل قبلها": 1796239290,
-  "قبلها": 1796239290,
+  "قبلها": 1796244390,
   "يسدد والحارس": 1796239286,
   "روديغير": 1796239652,
   "انطونيو روديغير": 1796241542,
@@ -702,9 +690,9 @@
   "برونو": 1796243023,
   "الممتاز": 1796243018,
   "فيكتور مونيوز": 1796243018,
-  "جول\r\n\r\nالتععاددل": 1796243341,
+  "جول\r\n\r\nالتععاددل": 1796244434,
   "اوليفر ماكبورني": 1796243500,
-  "التععاددل": 1796243341,
+  "التععاددل": 1796244434,
   "اوليفر": 1796243511,
   "اوبراين": 1796243239,
   "ثيرنو": 1796243239,
@@ -753,10 +741,21 @@
   "امام بايينا": 1796244092,
   "تغططييهه": 1796244092,
   "ررايعه": 1796244092,
-  "بايينا": 1796244092
+  "بايينا": 1796244092,
+  "نيكولاس جاكسون": 1796244438,
+  "نيكولاس": 1796244438,
+  "جاكسون": 1796244438,
+  "مجهود خرافي": 1796244390,
+  "لامين قبلها": 1796244390,
+  "مجهود": 1796244390,
+  "خرافي": 1796244390,
+  "لامين": 1796244390,
+  "وتصصطدمم بالددفاعع": 1796244383,
+  "تسدديدده": 1796244383,
+  "وتصصطدمم": 1796244383,
+  "بالددفاعع": 1796244383
  },
  "match_glossary": {
-  "Darren England": 1796037337.6767795,
   "Manchester United": 1796244146.4730582,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
@@ -900,7 +899,7 @@
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
-  "Aston Villa": 1796243267.572583,
+  "Aston Villa": 1796244470.7098873,
   "Newcastle United": 1796242774.6882074,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
@@ -955,15 +954,10 @@
   "Mohamed Ouahbi": 1796243811.1936622,
   "African Coach": 1796243811.1936622,
   "Spotify Camp Nou": 1796243804.176433,
-  "Jean-Philippe Mateta": 1796244131.4201028
+  "Jean-Philippe Mateta": 1796244131.4201028,
+  "Nicolas Jackson": 1796244439.524451
  },
  "parent_en": {
-  "392965": "Pavlovic scored, assisted by Kimmich",
-  "392966": "Bayern Munich extend lead against Hertha Berlin  ⚽ Aleksandr Pavlovich scored the third goal for Bayern Munich in the 22nd minute, assisted ",
-  "392968": "Jack Rudoni close for Coventry City  • Jack Rudoni nearly opened the scoring for Coventry City against Ipswich Town.",
-  "392969": "Coventry close to the opener  • Thomas Asante came close to scoring Coventry's first goal, assisted by Jack Rudoni.",
-  "392970": "Hertha Berlin goal against Bayern Munich  • Kevin Sessa scored the first goal for Hertha Berlin against Bayern Munich",
-  "392972": "Half-time: Bayern Munich 3-1 Hertha Berlin  ⚽ Bayern Munich 3-1 Hertha Berlin in the Germany Cup Round of 16. ⚽ Michael Olise scored for Bay",
   "392973": "Inter Milan score the opening goal",
   "392974": "Benjamin Pavard",
   "392975": "Mkitaryan assist  • Henrikh Mkhitaryan provided an assist.",
@@ -1157,45 +1151,15 @@
   "393213": "Olmo cross cleared by Koke",
   "393214": "Manchester United bottom of the table  • Manchester United are currently bottom of the Premier League table based on live scores.",
   "393215": "Goal replay for Crystal Palace",
-  "393216": "Dangerous chance for Newcastle"
+  "393216": "Dangerous chance for Newcastle",
+  "393217": "Pedri shot blocked",
+  "393218": "Incredible build-up from Lamine before that  • Brilliant pre-assist effort by Lamine in the build-up.",
+  "393219": "Barcelona",
+  "393221": "Aston Villa and Everton draw  • Goal replay: Aston Villa level against Everton at 1-1.",
+  "393222": "Nicolas Jackson goal disallowed",
+  "393223": "Disallowed goal for Aston Villa"
  },
  "sent_recent": {
-  "392977": {
-   "msg_id": 16469,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
-  "392978": {
-   "msg_id": 16470,
-   "is_media": false,
-   "src_hash": "0d11f33f4952",
-   "body_hash": "ed07ad607f74"
-  },
-  "392979": {
-   "msg_id": 16471,
-   "is_media": false,
-   "src_hash": "s:2b861b6ff9f8",
-   "body_hash": "d5384ea76e7a"
-  },
-  "392981": {
-   "msg_id": 16472,
-   "is_media": false,
-   "src_hash": "3912f0f36a8b",
-   "body_hash": "fc01e3f91ea0"
-  },
-  "392983": {
-   "msg_id": 16473,
-   "is_media": false,
-   "src_hash": "3ff56cfee4ab",
-   "body_hash": "8feccc001299"
-  },
-  "392982": {
-   "msg_id": 16474,
-   "is_media": true,
-   "src_hash": "29f6a4c4f131",
-   "body_hash": "454a062a039f"
-  },
   "392984": {
    "msg_id": 16475,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "27f4eacfd002",
    "body_hash": "60321effe073"
+  },
+  "393217": {
+   "msg_id": 16690,
+   "is_media": false,
+   "src_hash": "e25b90db3e91",
+   "body_hash": "127f6b869fae"
+  },
+  "393218": {
+   "msg_id": 16691,
+   "is_media": false,
+   "src_hash": "1c630140710b",
+   "body_hash": "a12c31c19d1b"
+  },
+  "393219": {
+   "msg_id": 16692,
+   "is_media": true,
+   "src_hash": "s:8267dc04327f",
+   "body_hash": "eacb0d1b53a6"
+  },
+  "393221": {
+   "msg_id": 16693,
+   "is_media": false,
+   "src_hash": "a0ec1cc4765c",
+   "body_hash": "f6c7f4a6320c"
+  },
+  "393222": {
+   "msg_id": 16694,
+   "is_media": false,
+   "src_hash": "63152ce1dc8d",
+   "body_hash": "1aa50282b5ee"
+  },
+  "393223": {
+   "msg_id": 16695,
+   "is_media": true,
+   "src_hash": "af1b9f434a90",
+   "body_hash": "0e706ed67fa9"
   }
  },
  "daily_clubs": {
