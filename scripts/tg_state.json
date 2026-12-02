@@ -1,8 +1,6 @@
 {
- "offside": 393023,
+ "offside": 393024,
  "seen": [
-  "661df9e6707a",
-  "8299f0fbd8c5",
   "04decb5ab029",
   "55287146d2f0",
   "bb568450cf12",
@@ -300,13 +298,14 @@
   "6e13da81ed96",
   "c636c29ef93e",
   "26f32dbb128d",
-  "d636894b7b5d"
+  "d636894b7b5d",
+  "cf31eb4faaac",
+  "c13bb8a29fc3"
  ],
  "seo_msg": 16506,
  "last_promo": 1796168175.885765,
  "post_retry": {},
  "msgmap": {
-  "392785": 16282,
   "392786": 16283,
   "392787": 16284,
   "392788": 16285,
@@ -505,7 +504,8 @@
   "393018": 16502,
   "393020": 16503,
   "393021": 16504,
-  "393022": 16505
+  "393022": 16505,
+  "393024": 16510
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796168175.885765,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -738,10 +738,15 @@
   "علي يان": 1796162190,
   "لجنوي": 1796162190,
   "الدقيقه": 1796162190,
-  "بيسيك": 1796162190
+  "بيسيك": 1796162190,
+  "فابريس هوكينز": 1796205115,
+  "يتحرك للتعاقد": 1796205115,
+  "كروبي خلال": 1796205115,
+  "فتره الانتقالات": 1796205115,
+  "الصيفيه المقبله": 1796205115,
+  "ومن بين": 1796205115
  },
  "match_glossary": {
-  "Conté Timbé": 1795968395.590544,
   "Ibn Al-Silissa": 1795968384.759372,
   "Crystal Palace's": 1795968381.3820906,
   "Rrafa Yihdder": 1795968352.6048458,
@@ -803,7 +808,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796161435.831881,
+  "Bayern Munich": 1796205118.787037,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -833,7 +838,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796139405.6182268,
+  "Manchester United": 1796205118.787037,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -940,10 +945,10 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796162608.6489832
+  "Lamine Yamal": 1796162608.6489832,
+  "Eli Junior Kroupi": 1796205118.787037
  },
  "parent_en": {
-  "392784": "Como pull ahead against Juventus  • Como scored their first goal against Juventus, making it 1-0",
   "392785": "Nico Paz",
   "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick.",
   "392787": "Half-time lead for Como against Juventus  • ⚽️ Nico Paz scored to put Como 1-0 up against Juventus in the 13th round of Serie A.",
@@ -1142,15 +1147,10 @@
   "393018": "Penalty incident against Inter",
   "393020": "Messias misses penalty",
   "393021": "Replay",
-  "393022": "Michael Olise reaches 27 goal contributions this season  • Only Harry Kane (30) and Lamine Yamal (35) have more goal contributions across al"
+  "393022": "Michael Olise reaches 27 goal contributions this season  • Only Harry Kane (30) and Lamine Yamal (35) have more goal contributions across al",
+  "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl"
  },
  "sent_recent": {
-  "392785": {
-   "msg_id": 16282,
-   "is_media": false,
-   "src_hash": "s:b03a9786d816",
-   "body_hash": "s:bd652ae43a46"
-  },
   "392786": {
    "msg_id": 16283,
    "is_media": false,
@@ -2344,6 +2344,12 @@
    "is_media": true,
    "src_hash": "db215e2c743c",
    "body_hash": "6e13da81ed96"
+  },
+  "393024": {
+   "msg_id": 16510,
+   "is_media": true,
+   "src_hash": "cf31eb4faaac",
+   "body_hash": "c13bb8a29fc3"
   }
  },
  "daily_clubs": {
