@@ -1,10 +1,6 @@
 {
- "offside": 393045,
+ "offside": 393047,
  "seen": [
-  "e25adfefdc80",
-  "4e7767fb908a",
-  "2aa5e2ff178f",
-  "2759df5a57e8",
   "b00693da80a3",
   "06e1335e54ee",
   "83ac3c838618",
@@ -300,14 +296,16 @@
   "c57b1debbefa",
   "56b63e60d75b",
   "266b9e0bda87",
-  "13f9820c136a"
+  "13f9820c136a",
+  "f81bfbff46d9",
+  "274fefb458e4",
+  "fa85321d9427",
+  "e5616b1d177f"
  ],
  "seo_msg": 16527,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392808": 16304,
-  "392810": 16305,
   "392811": 16306,
   "392812": 16307,
   "392813": 16308,
@@ -505,7 +503,9 @@
   "393042": 16529,
   "393043": 16530,
   "393044": 16531,
-  "393045": 16532
+  "393045": 16532,
+  "393046": 16533,
+  "393047": 16534
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -514,50 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 30
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 45
+   "ok": 13,
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 36
+   "fail": 37
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 14,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1796159221,
-  "اوليسي": 1796154880,
-  "ماييكل اوليسسيي": 1796154875,
-  "ماييكل": 1796154875,
   "اوليسسيي": 1796154875,
   "عالمي": 1796155104,
   "للباييررن": 1796155098,
@@ -753,11 +749,13 @@
   "باتريك تشيك": 1796232220,
   "موسي ديابي": 1796232220,
   "باتريك": 1796232220,
-  "ديابي": 1796232220
+  "ديابي": 1796232220,
+  "ايزيكييل بانزوزي": 1796233333,
+  "ايزيكييل": 1796233333,
+  "بانزوزي": 1796233333,
+  "التعادل": 1796233297
  },
  "match_glossary": {
-  "Mikel Merino": 1795977133.768733,
-  "Hansi Flick": 1795973150.450267,
   "Pep Guardiola": 1795973150.450267,
   "Carlo Ancelotti": 1796149422.2584305,
   "Zinedine Zidane": 1795973150.450267,
@@ -784,7 +782,7 @@
   "Santiago Castro": 1795978958.0003533,
   "Daniele Giallardi": 1795978958.0003533,
   "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1796232255.6734,
+  "Bayer Leverkusen": 1796233354.4793794,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
@@ -861,7 +859,7 @@
   "Premier League Hall": 1796112646.0745075,
   "Florian Plettenberg": 1796138324.8636081,
   "Jamal Musiala": 1796124405.0188286,
-  "David Raum": 1796125017.9653788,
+  "David Raum": 1796233320.113644,
   "David Raum's": 1796125017.9653788,
   "David Ornstein": 1796127356.4872353,
   "Jason Wilcox": 1796139405.6182268,
@@ -955,11 +953,11 @@
   "The Appeals Committee": 1796217820.2230613,
   "Giovanni Leoni": 1796223814.4053457,
   "Milan November Player": 1796231922.5616424,
-  "Moussa Diaby": 1796232255.6734
+  "Moussa Diaby": 1796232255.6734,
+  "Antonio Nusa": 1796233354.4793794,
+  "Ezekiel Banzouzi": 1796233354.4793794
  },
  "parent_en": {
-  "392806": "Sevilla extend lead against Real Sociedad  • Third goal for Sevilla against Real Sociedad in the 64th minute [3-1] ⚽ Juan Iglesias scored.",
-  "392808": "Goal disallowed  • Goal replay",
   "392810": "Nico Paz named man of the match",
   "392811": "Third goal for Sevilla against Real Sociedad [1-3]  • Youssouf Fofana scored the third goal for Sevilla against Real Sociedad to make it 3-1",
   "392812": "Lucian Agoumé assist",
@@ -1157,21 +1155,11 @@
   "393042": "Real Madrid starting lineup announced  • Real Madrid announced their official starting lineup to face Real Sociedad.",
   "393043": "Real Sociedad starting lineup against Real Madrid",
   "393044": "AC Milan November Player of the Month nominees",
-  "393045": "Bayer Leverkusen lead RB Leipzig  • Patrik Schick scored the first goal for Bayer Leverkusen against RB Leipzig in the 17th minute, assisted"
+  "393045": "Bayer Leverkusen lead RB Leipzig  • Patrik Schick scored the first goal for Bayer Leverkusen against RB Leipzig in the 17th minute, assisted",
+  "393046": "Antonio Nusa equalises for RB Leipzig  ⚽ Antonio Nusa scored a 37th‑minute equaliser for RB Leipzig, assisted by David Raum, to make it 1-1.",
+  "393047": "38' | Second goal for RB Leipzig against Bayer Leverkusen. [2-1]  ⚽️ Ezekiel Banzouzi. 🎯 Antonio Nusa."
  },
  "sent_recent": {
-  "392808": {
-   "msg_id": 16304,
-   "is_media": false,
-   "src_hash": "94155a5921d1",
-   "body_hash": "c0af6b39129b"
-  },
-  "392810": {
-   "msg_id": 16305,
-   "is_media": false,
-   "src_hash": "b1c43d32782f",
-   "body_hash": "59a801cdccc6"
-  },
   "392811": {
    "msg_id": 16306,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "266b9e0bda87",
    "body_hash": "13f9820c136a"
+  },
+  "393046": {
+   "msg_id": 16533,
+   "is_media": true,
+   "src_hash": "f81bfbff46d9",
+   "body_hash": "274fefb458e4"
+  },
+  "393047": {
+   "msg_id": 16534,
+   "is_media": true,
+   "src_hash": "fa85321d9427",
+   "body_hash": "e5616b1d177f"
   }
  },
  "daily_clubs": {
