@@ -1,8 +1,6 @@
 {
- "offside": 393037,
+ "offside": 393038,
  "seen": [
-  "c0d3896e8fc7",
-  "4b8560251283",
   "05659600fdf7",
   "abe84f3ad951",
   "728faa62f57c",
@@ -300,13 +298,14 @@
   "f539297e1e95",
   "313e826be4ca",
   "dd3a071bf1a9",
-  "f7ef0969e6ec"
+  "f7ef0969e6ec",
+  "17df95765b08",
+  "ebdee3b59f9a"
  ],
  "seo_msg": 16506,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392800": 16295,
   "392801": 16296,
   "392802": 16299,
   "392803": 16300,
@@ -505,7 +504,8 @@
   "393033": 16519,
   "393035": 16520,
   "393036": 16522,
-  "393037": 16523
+  "393037": 16523,
+  "393038": 16524
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سنه بعد": 1796150498,
-  "نهايه دور": 1796150498,
-  "الطريق": 1796150498,
-  "نهايي": 1796150498,
-  "تشكيله الفريقين": 1796150857,
-  "كوفنتري سيتي": 1796162199,
   "ايبسويتش تاون": 1796150857,
   "الفريقين": 1796150857,
   "هيرتا برلين": 1796161423,
@@ -753,7 +747,13 @@
   "بردغجي بسبب": 1796215590,
   "مواجهات امام": 1796215880,
   "الفوز": 1796215880,
-  "مواجهات": 1796215880
+  "مواجهات": 1796215880,
+  "انتصارات مقابل": 1796216185,
+  "انتصار واحد": 1796216185,
+  "مواجهات بينهما": 1796216185,
+  "بجميع المسابقات": 1796216185,
+  "انتصارات": 1796216185,
+  "مقابل": 1796216185
  },
  "match_glossary": {
   "The Garbage Man": 1795972714.1108558,
@@ -945,7 +945,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796215883.790318,
+  "Atlético Madrid": 1796216189.2702098,
   "Florian Wirtz": 1796208996.3077433,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -958,7 +958,6 @@
   "Roony Bardghji": 1796215595.6154184
  },
  "parent_en": {
-  "392799": "Oyarzabal assist",
   "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
   "392801": "Goal replay",
   "392802": "Como 3-0 Juventus  • Third goal for Como against Juventus [3-0]",
@@ -1157,15 +1156,10 @@
   "393033": "AC Milan hit 30 points under Rúben Amorim • AC Milan reached 30 points after 13 matches of the Serie A season, marking their best start sinc",
   "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco ",
   "393036": "Barcelona squad confirmed for Atlético Madrid clash  • Alejandro Balde returns to the squad. • Fermín López is out through suspension. • Fre",
-  "393037": "Barcelona dominate recent meetings with Atlético Madrid  • Barcelona have won 9 of their last 10 La Liga matches against Atlético Madrid."
+  "393037": "Barcelona dominate recent meetings with Atlético Madrid  • Barcelona have won 9 of their last 10 La Liga matches against Atlético Madrid.",
+  "393038": "Barcelona dominance over Atlético Madrid  • Barcelona have won 4 out of the last 5 meetings against Atlético Madrid across all competitions,"
  },
  "sent_recent": {
-  "392800": {
-   "msg_id": 16295,
-   "is_media": true,
-   "src_hash": "4a840d5998bf",
-   "body_hash": "a0aa2824ecd5"
-  },
   "392801": {
    "msg_id": 16296,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "dd3a071bf1a9",
    "body_hash": "f7ef0969e6ec"
+  },
+  "393038": {
+   "msg_id": 16524,
+   "is_media": true,
+   "src_hash": "17df95765b08",
+   "body_hash": "ebdee3b59f9a"
   }
  },
  "daily_clubs": {
