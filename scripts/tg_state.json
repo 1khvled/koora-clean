@@ -1,8 +1,6 @@
 {
- "offside": 393024,
+ "offside": 393025,
  "seen": [
-  "04decb5ab029",
-  "55287146d2f0",
   "bb568450cf12",
   "1a50919eccd6",
   "c133e71872aa",
@@ -300,13 +298,14 @@
   "26f32dbb128d",
   "d636894b7b5d",
   "cf31eb4faaac",
-  "c13bb8a29fc3"
+  "c13bb8a29fc3",
+  "7c22e8715633",
+  "528ea403b99e"
  ],
  "seo_msg": 16506,
  "last_promo": 1796168175.885765,
  "post_retry": {},
  "msgmap": {
-  "392786": 16283,
   "392787": 16284,
   "392788": 16285,
   "392789": 16286,
@@ -505,7 +504,8 @@
   "393020": 16503,
   "393021": 16504,
   "393022": 16505,
-  "393024": 16510
+  "393024": 16510,
+  "393025": 16511
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796168175.885765,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 18,
-   "fail": 42
+   "ok": 16,
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -744,10 +744,15 @@
   "كروبي خلال": 1796205115,
   "فتره الانتقالات": 1796205115,
   "الصيفيه المقبله": 1796205115,
-  "ومن بين": 1796205115
+  "ومن بين": 1796205115,
+  "نادي النصر": 1796205393,
+  "يعلن اصابه": 1796205393,
+  "الجهه الخارجيه": 1796205393,
+  "للركبه اليسري": 1796205393,
+  "ومده الغياب": 1796205393,
+  "اسبوع الي": 1796205393
  },
  "match_glossary": {
-  "Ibn Al-Silissa": 1795968384.759372,
   "Crystal Palace's": 1795968381.3820906,
   "Rrafa Yihdder": 1795968352.6048458,
   "Marcos Tavernier": 1795968646.2275927,
@@ -773,7 +778,7 @@
   "Pep Guardiola": 1795973150.450267,
   "Carlo Ancelotti": 1796149422.2584305,
   "Zinedine Zidane": 1795973150.450267,
-  "Kingsley Coman": 1795973739.4417038,
+  "Kingsley Coman": 1796205397.2881496,
   "Ayoub Bouaddi": 1795974673.443938,
   "Eberechi Eze": 1795977133.768733,
   "Luis Scally": 1795974669.4627495,
@@ -946,10 +951,10 @@
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
   "Lamine Yamal": 1796162608.6489832,
-  "Eli Junior Kroupi": 1796205118.787037
+  "Eli Junior Kroupi": 1796205118.787037,
+  "Iñigo Martínez": 1796205397.2881496
  },
  "parent_en": {
-  "392785": "Nico Paz",
   "392786": "Brilliant free-kick goal  • Scored a superb direct free-kick.",
   "392787": "Half-time lead for Como against Juventus  • ⚽️ Nico Paz scored to put Como 1-0 up against Juventus in the 13th round of Serie A.",
   "392788": "Sevilla double their lead  ⚽ Rubén Vargas scored, assisted by Juan Iglesias.",
@@ -1148,15 +1153,10 @@
   "393020": "Messias misses penalty",
   "393021": "Replay",
   "393022": "Michael Olise reaches 27 goal contributions this season  • Only Harry Kane (30) and Lamine Yamal (35) have more goal contributions across al",
-  "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl"
+  "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl",
+  "393025": "Al Nassr injury update  • Iñigo Martínez has suffered a bruise to the outside of his left knee and is expected to be out for one to two week"
  },
  "sent_recent": {
-  "392786": {
-   "msg_id": 16283,
-   "is_media": false,
-   "src_hash": "bd995cae99f4",
-   "body_hash": "8600c5537897"
-  },
   "392787": {
    "msg_id": 16284,
    "is_media": false,
@@ -2350,6 +2350,12 @@
    "is_media": true,
    "src_hash": "cf31eb4faaac",
    "body_hash": "c13bb8a29fc3"
+  },
+  "393025": {
+   "msg_id": 16511,
+   "is_media": true,
+   "src_hash": "7c22e8715633",
+   "body_hash": "528ea403b99e"
   }
  },
  "daily_clubs": {
