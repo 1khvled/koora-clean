@@ -1,18 +1,6 @@
 {
- "offside": 393167,
+ "offside": 393175,
  "seen": [
-  "b778dfc8d36d",
-  "9592e24e121f",
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "0d11f33f4952",
-  "ed07ad607f74",
-  "s:2b861b6ff9f8",
-  "d5384ea76e7a",
-  "3912f0f36a8b",
-  "fc01e3f91ea0",
-  "3ff56cfee4ab",
-  "8feccc001299",
   "29f6a4c4f131",
   "454a062a039f",
   "84cc0a439cd2",
@@ -300,21 +288,26 @@
   "103c9275c28d",
   "24beb3963e51",
   "f8d62520bc5e",
-  "ac865b0bd1c4"
+  "ac865b0bd1c4",
+  "4c80b342ccd8",
+  "40926ba09a1a",
+  "s:86189fbe8016",
+  "fa0fbbee02cc",
+  "27cb0ad7877c",
+  "d95ddbacce1e",
+  "9586a9463588",
+  "972ad8f714a2",
+  "d4fd6de94897",
+  "990e6a80fe98",
+  "06cba21f5745",
+  "1e384eacacb0"
  ],
  "seo_msg": 16627,
  "last_promo": 1796211471.899008,
  "post_retry": {
-  "393166": 1
+  "393166": 2
  },
  "msgmap": {
-  "392925": 16419,
-  "392924": 16420,
-  "392926": 16421,
-  "392927": 16422,
-  "392929": 16423,
-  "392930": 16424,
-  "392931": 16425,
   "392932": 16426,
   "392933": 16427,
   "392934": 16428,
@@ -507,7 +500,14 @@
   "393163": 16636,
   "393164": 16637,
   "393165": 16638,
-  "393167": 16639
+  "393167": 16639,
+  "393168": 16640,
+  "393169": 16641,
+  "393170": 16642,
+  "393171": 16643,
+  "393172": 16644,
+  "393173": 16645,
+  "393175": 16646
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -515,31 +515,31 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 8
+   "ok": 48,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 49
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 44
+   "ok": 11,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 37
+   "fail": 38
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
@@ -556,14 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "جوله فقط": 1796210597,
-  "محققا افضل": 1796210597,
-  "انطلاقه للفريق": 1796210597,
-  "منذ موسم": 1796210597,
-  "لامين كامارا": 1796211466,
-  "سيكون احد": 1796211466,
-  "الاسماء التي": 1796211466,
-  "تستحق المتابعه": 1796211466,
   "خلال فتره": 1796211466,
   "مقابل غياب": 1796215590,
   "ومارك بيرنال": 1796215590,
@@ -606,7 +598,7 @@
   "ايزيكييل بانزوزي": 1796233333,
   "ايزيكييل": 1796236624,
   "بانزوزي": 1796233333,
-  "التعادل": 1796239876,
+  "التعادل": 1796242377,
   "الاحماء": 1796233581,
   "متواجد": 1796234500,
   "دخول اللاعبين": 1796234493,
@@ -708,7 +700,7 @@
   "غيلا دوي": 1796239876,
   "كريستيان": 1796239876,
   "كوفاني": 1796239876,
-  "اعاده": 1796241895,
+  "اعاده": 1796242407,
   "الرابع مدريد": 1796240342,
   "الرابع": 1796240342,
   "غرودا وميدينا": 1796240298,
@@ -718,15 +710,15 @@
   "المباراه": 1796241549,
   "يحقق جايزه": 1796241556,
   "افضل لاعب": 1796240293,
-  "افريقيا لعام": 1796241890,
-  "ورسميا": 1796241890,
+  "افريقيا لعام": 1796242296,
+  "ورسميا": 1796242296,
   "كريستوفر نكونكو": 1796240263,
   "كريستوفر": 1796240263,
   "نكونكو": 1796240263,
   "بالكامل": 1796240551,
   "يراجع": 1796240694,
   "اسيسست مونوز": 1796240690,
-  "اسيسست": 1796241847,
+  "اسيسست": 1796242371,
   "مونوز": 1796240690,
   "تبديلان": 1796240681,
   "دومفريس": 1796240681,
@@ -749,20 +741,23 @@
   "جايزه": 1796241556,
   "رجل المباراه": 1796241549,
   "وقت بدل": 1796241499,
-  "داونز الجنوب": 1796241890,
-  "افريقي يحقق": 1796241890,
-  "جايزه افضل": 1796241890,
-  "داونز": 1796241890,
+  "داونز الجنوب": 1796242296,
+  "افريقي يحقق": 1796242296,
+  "جايزه افضل": 1796242296,
+  "داونز": 1796242296,
   "انزو فيرنانديز": 1796241852,
   "انزوو فيرنانديز": 1796241843,
-  "انزوو": 1796241843
+  "انزوو": 1796241843,
+  "ايسيدور": 1796242377,
+  "ويلسون ايسيدور": 1796242377,
+  "تراي هيوم": 1796242377,
+  "ويلسون": 1796242377,
+  "اسيسست هيوم": 1796242371,
+  "جوناثان بوركارت": 1796242330,
+  "جوناثان": 1796242330,
+  "بوركارت": 1796242330
  },
  "match_glossary": {
-  "Rubén Vargas": 1795985743.8951068,
-  "Juan Iglesias": 1795987859.2377715,
-  "Felix Correa": 1795985743.8951068,
-  "Anastasiou Dovikas": 1795987535.7686846,
-  "Luka Sučić": 1795986973.1023302,
   "Mikel Oyarzabal": 1795990022.0481195,
   "Cesc Fàbregas": 1795987829.6157312,
   "Luciano Spalletti": 1795987829.6157312,
@@ -957,15 +952,14 @@
   "Yan Diomandi": 1796241545.212045,
   "Antuniyu Rudighir": 1796241545.212045,
   "Enzo Fernández": 1796241885.731268,
-  "Jérémy Doku": 1796241885.731268
+  "Jérémy Doku": 1796241885.731268,
+  "Wilson Isidor": 1796242403.2757158,
+  "Trai Hume": 1796242403.2757158,
+  "Eintracht Frankfurt": 1796242366.6639209,
+  "Borussia Dortmund": 1796242366.6639209,
+  "Jonathan Burkardt": 1796242366.6639209
  },
  "parent_en": {
-  "392914": "José Mourinho gives Jude Bellingham update  • José Mourinho confirmed that Jude Bellingham will travel with the squad to face Real Sociedad.",
-  "392915": "José Mourinho questions Barcelona claim  • José Mourinho questioned the narrative that Barcelona always fight until the end, pointing out th",
-  "392916": "José Mourinho explains tactical setup  • José Mourinho explained that he used Diomande at left wing against Alavés because he felt he was be",
-  "392917": "José Mourinho takes the blame for Alavés defeat  • José Mourinho insisted his team did not lose focus after the international break, pointin",
-  "392918": "José Mourinho reacts to shifting criticism  • José Mourinho noted that people called them the best in the world last week, but now claim the",
-  "392919": "Hugo Ekitike suffers injury setback  • Hugo Ekitike faces a major setback with his return delayed from December until February, according to",
   "392920": "Bayern Munich target Rio Ngumoha  • Bayern Munich have made Rio Ngumoha their top transfer target, and while the Bavarians know signing a Li",
   "392921": "Manchester United open to Matthijs de Ligt sale  • Manchester United are prepared to offload Matthijs de Ligt in the upcoming transfer windo",
   "392922": "Ibrahima Konaté ruled out of Real Sociedad clash  • Journalist Miguel Ángel Díaz reports that Ibrahima Konaté will miss the Real Sociedad ma",
@@ -1159,51 +1153,15 @@
   "393163": "Enzo Fernández",
   "393164": "Doku assist",
   "393165": "Manchester City take the lead against Leeds United  • Enzo Fernández scored the opening goal in the 28th minute for Manchester City against ",
-  "393167": "Goal replay Manchester City"
+  "393167": "Goal replay Manchester City",
+  "393168": "Sunderland level against Liverpool  • First goal Sunderland against Liverpool [1-1]",
+  "393169": "Isidore – Gift of Isis",
+  "393170": "Eintracht Frankfurt take early lead against Borussia Dortmund  • Jonathan Burkardt scored a 15th-minute penalty to put Eintracht Frankfurt 1",
+  "393171": "Hume provides the assist",
+  "393172": "Sunderland equalize against Liverpool  ⚽ Wilson Isidor scored, assisted by Trai Hume in the 33rd minute to make it 1-1.",
+  "393173": "Goal replay for Sunderland  • Goal replay for Sunderland."
  },
  "sent_recent": {
-  "392925": {
-   "msg_id": 16419,
-   "is_media": true,
-   "src_hash": "8593623a24cb",
-   "body_hash": "3dbb0cd13da1"
-  },
-  "392924": {
-   "msg_id": 16420,
-   "is_media": true,
-   "src_hash": "61de5b4db393",
-   "body_hash": "1520a074f6f5"
-  },
-  "392926": {
-   "msg_id": 16421,
-   "is_media": true,
-   "src_hash": "98fb4051ec60",
-   "body_hash": "04d6efcba5ef"
-  },
-  "392927": {
-   "msg_id": 16422,
-   "is_media": true,
-   "src_hash": "06521dcf5224",
-   "body_hash": "b63615b9cbc8"
-  },
-  "392929": {
-   "msg_id": 16423,
-   "is_media": true,
-   "src_hash": "77df1d101c66",
-   "body_hash": "ddb1425f7bc6"
-  },
-  "392930": {
-   "msg_id": 16424,
-   "is_media": true,
-   "src_hash": "a827bc7c0a57",
-   "body_hash": "30c6117a3de4"
-  },
-  "392931": {
-   "msg_id": 16425,
-   "is_media": true,
-   "src_hash": "f7687b39a092",
-   "body_hash": "c792e01776ad"
-  },
   "392932": {
    "msg_id": 16426,
    "is_media": true,
@@ -2361,6 +2319,48 @@
    "is_media": true,
    "src_hash": "f8d62520bc5e",
    "body_hash": "ac865b0bd1c4"
+  },
+  "393168": {
+   "msg_id": 16640,
+   "is_media": false,
+   "src_hash": "4c80b342ccd8",
+   "body_hash": "40926ba09a1a"
+  },
+  "393169": {
+   "msg_id": 16641,
+   "is_media": false,
+   "src_hash": "s:86189fbe8016",
+   "body_hash": "fa0fbbee02cc"
+  },
+  "393170": {
+   "msg_id": 16642,
+   "is_media": true,
+   "src_hash": "27cb0ad7877c",
+   "body_hash": "d95ddbacce1e"
+  },
+  "393171": {
+   "msg_id": 16643,
+   "is_media": false,
+   "src_hash": "9586a9463588",
+   "body_hash": "972ad8f714a2"
+  },
+  "393172": {
+   "msg_id": 16644,
+   "is_media": true,
+   "src_hash": "d4fd6de94897",
+   "body_hash": "990e6a80fe98"
+  },
+  "393173": {
+   "msg_id": 16645,
+   "is_media": true,
+   "src_hash": "06cba21f5745",
+   "body_hash": "1e384eacacb0"
+  },
+  "393175": {
+   "msg_id": 16646,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
