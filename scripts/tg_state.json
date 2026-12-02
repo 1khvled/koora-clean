@@ -1,10 +1,6 @@
 {
- "offside": 393048,
+ "offside": 393050,
  "seen": [
-  "83ac3c838618",
-  "ace37a127ed1",
-  "2da1e6c8fbad",
-  "b03b80e4cfcf",
   "98d74a8f2298",
   "b612a5fe9ccc",
   "f7036c8a52da",
@@ -300,14 +296,16 @@
   "fa85321d9427",
   "e5616b1d177f",
   "6f95e762a1f1",
-  "bcece8f9707d"
+  "bcece8f9707d",
+  "bd3fd70aa382",
+  "2d91d47feb03",
+  "8318377b59f5",
+  "a04592160204"
  ],
  "seo_msg": 16527,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392812": 16307,
-  "392813": 16308,
   "392815": 16309,
   "392817": 16310,
   "392819": 16311,
@@ -505,7 +503,9 @@
   "393045": 16532,
   "393046": 16533,
   "393047": 16534,
-  "393048": 16535
+  "393048": 16535,
+  "393049": 16536,
+  "393050": 16537
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عالمي": 1796155104,
-  "للباييررن": 1796155098,
-  "جوشوا كيميتش": 1796155989,
   "جوشوا": 1796155281,
   "كيميتش": 1796155281,
   "بافلوفييتشش\r\nاسيسست": 1796155723,
@@ -753,7 +750,10 @@
   "ايزيكييل": 1796233333,
   "بانزوزي": 1796233333,
   "التعادل": 1796233297,
-  "الاحماء": 1796233581
+  "الاحماء": 1796233581,
+  "متواجد": 1796234500,
+  "دخول اللاعبين": 1796234493,
+  "اللاعبين": 1796234493
  },
  "match_glossary": {
   "Pep Guardiola": 1795973150.450267,
@@ -958,8 +958,6 @@
   "Ezekiel Banzouzi": 1796233354.4793794
  },
  "parent_en": {
-  "392811": "Third goal for Sevilla against Real Sociedad [1-3]  • Youssouf Fofana scored the third goal for Sevilla against Real Sociedad to make it 3-1",
-  "392812": "Lucian Agoumé assist",
   "392813": "Sevilla extend lead against Real Sociedad  • Youssouf Fofana scored the 3rd goal for Sevilla against Real Sociedad in the 84th minute to mak",
   "392815": "Real Sociedad 2-3 Sevilla  ⚽️ Dani Díaz scored the second goal for Real Sociedad.",
   "392817": "Real Sociedad take the lead late on against Sevilla  • ⚽️ Dani Díaz scored the second goal for Real Sociedad in the 90th minute, assisted by",
@@ -1157,21 +1155,11 @@
   "393045": "Bayer Leverkusen lead RB Leipzig  • Patrik Schick scored the first goal for Bayer Leverkusen against RB Leipzig in the 17th minute, assisted",
   "393046": "Antonio Nusa equalises for RB Leipzig  ⚽ Antonio Nusa scored a 37th‑minute equaliser for RB Leipzig, assisted by David Raum, to make it 1-1.",
   "393047": "38' | Second goal for RB Leipzig against Bayer Leverkusen. [2-1]  ⚽️ Ezekiel Banzouzi. 🎯 Antonio Nusa.",
-  "393048": "Courtois injury concern  • Courtois reportedly picked up an injury during the warm-up."
+  "393048": "Courtois injury concern  • Courtois reportedly picked up an injury during the warm-up.",
+  "393049": "Players take to the pitch  • The players are walking out onto the pitch.",
+  "393050": "Courtois travels with the squad  • Courtois is with the team."
  },
  "sent_recent": {
-  "392812": {
-   "msg_id": 16307,
-   "is_media": false,
-   "src_hash": "e6f3bb84fdb0",
-   "body_hash": "1ebabb061ddf"
-  },
-  "392813": {
-   "msg_id": 16308,
-   "is_media": true,
-   "src_hash": "8ad8047ca603",
-   "body_hash": "a3a3b4cd67b1"
-  },
   "392815": {
    "msg_id": 16309,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "6f95e762a1f1",
    "body_hash": "bcece8f9707d"
+  },
+  "393049": {
+   "msg_id": 16536,
+   "is_media": false,
+   "src_hash": "bd3fd70aa382",
+   "body_hash": "2d91d47feb03"
+  },
+  "393050": {
+   "msg_id": 16537,
+   "is_media": false,
+   "src_hash": "8318377b59f5",
+   "body_hash": "a04592160204"
   }
  },
  "daily_clubs": {
