@@ -1,24 +1,6 @@
 {
- "offside": 393117,
+ "offside": 393129,
  "seen": [
-  "962505cc7f89",
-  "5235631d6ea1",
-  "539f50bb65c1",
-  "0b5f72b99ab7",
-  "40e742384e5b",
-  "5638c66c2b70",
-  "f44917f54fb4",
-  "14057d6ededd",
-  "edc702a06095",
-  "c216ac2c9eb9",
-  "9fc520ed9da5",
-  "d4f259783206",
-  "5cee6ef08e68",
-  "e88bb1a00fe2",
-  "ac8285490174",
-  "9612ccd79f77",
-  "cf0f8cda1174",
-  "aae16f4ee4cd",
   "d16f09f877dc",
   "8d462ecba1d9",
   "d07412cd81ba",
@@ -300,21 +282,30 @@
   "5b5dc521fc8c",
   "61566ffdfd15",
   "5b56132487b6",
-  "10c763ff3ee5"
+  "10c763ff3ee5",
+  "1e6d024ab4a0",
+  "791e567fe0b8",
+  "86b8bc48885f",
+  "ecdf5ea9b062",
+  "s:1d3a0749807f",
+  "s:9b2efc76ae17",
+  "ce7ffeb6e266",
+  "801c9c7c00ff",
+  "4b32bf45323e",
+  "0caf4cd81b54",
+  "19d9c897cd36",
+  "a09f5c165cdf",
+  "20fc242abaa6",
+  "06e71983f9b5",
+  "4c586f04aeed",
+  "4781752627ec",
+  "f2342ea25d29",
+  "9395b33aeb6b"
  ],
- "seo_msg": 16580,
+ "seo_msg": 16604,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392879": 16371,
-  "392880": 16372,
-  "392885": 16373,
-  "392882": 16374,
-  "392883": 16375,
-  "392886": 16376,
-  "392887": 16377,
-  "392888": 16378,
-  "392889": 16379,
   "392890": 16380,
   "392891": 16381,
   "392892": 16384,
@@ -505,7 +496,16 @@
   "393114": 16591,
   "393115": 16592,
   "393116": 16593,
-  "393117": 16594
+  "393117": 16594,
+  "393120": 16595,
+  "393121": 16596,
+  "393123": 16597,
+  "393124": 16598,
+  "393125": 16599,
+  "393126": 16600,
+  "393127": 16601,
+  "393128": 16602,
+  "393129": 16603
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,65 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 46,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 41
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 39
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 15,
+   "ok": 16,
    "fail": 37
   }
  },
  "unknown_ar_names": {
-  "اسيسست رودوني": 1796161880,
-  "رودوني": 1796161880,
-  "تومااس اسانتي": 1796161876,
-  "تومااس": 1796161876,
-  "ثناييه": 1796161876,
-  "بولونيا وباليرمو": 1796162490,
-  "يضيعها ميسياس": 1796162195,
-  "بروفيديل يتصدي": 1796162195,
-  "يضيعها": 1796162195,
-  "بروفيديل": 1796162195,
-  "يتصدي": 1796239286,
-  "علي يان": 1796162190,
-  "لجنوي": 1796162190,
-  "الدقيقه": 1796237201,
-  "بيسيك": 1796162190,
-  "فابريس هوكينز": 1796211466,
-  "يتحرك للتعاقد": 1796205115,
-  "كروبي خلال": 1796205115,
   "فتره الانتقالات": 1796205696,
   "الصيفيه المقبله": 1796205115,
   "ومن بين": 1796205115,
@@ -669,7 +651,7 @@
   "ايزيكييل بانزوزي": 1796233333,
   "ايزيكييل": 1796236624,
   "بانزوزي": 1796233333,
-  "التعادل": 1796236874,
+  "التعادل": 1796239876,
   "الاحماء": 1796233581,
   "متواجد": 1796234500,
   "دخول اللاعبين": 1796234493,
@@ -697,10 +679,10 @@
   "يطلعها": 1796235734,
   "وتصدي الحارس": 1796235975,
   "وتصدي": 1796239580,
-  "الحارس": 1796235975,
+  "الحارس": 1796240000,
   "تشكيله الفريقين": 1796238408,
   "الفريقين": 1796238408,
-  "هال سيتي": 1796235711,
+  "هال سيتي": 1796239966,
   "فوريست": 1796235711,
   "مطالبات بجزاء": 1796236042,
   "مطالبات": 1796236042,
@@ -726,7 +708,7 @@
   "غادر الي": 1796237484,
   "غرفه الملابس": 1796237484,
   "قبل نهايه": 1796237484,
-  "الجوله الثالثه": 1796237478,
+  "الجوله الثالثه": 1796239966,
   "الثالثه": 1796237478,
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
@@ -734,7 +716,7 @@
   "يان ديوماندي": 1796238928,
   "اسييست ديوماندي": 1796239280,
   "اسييست": 1796239280,
-  "مدريد": 1796239642,
+  "مدريد": 1796239940,
   "فيني بجانب": 1796238801,
   "القايم": 1796238801,
   "بنيامين هنريكس": 1796239337,
@@ -753,16 +735,27 @@
   "يسجلها": 1796239620,
   "وتصدي ريميرو": 1796239580,
   "خطيره": 1796239580,
-  "ريميرو": 1796239580
+  "ريميرو": 1796240000,
+  "الحارس ريميرو": 1796240000,
+  "يكتفي بالمشاهده": 1796240000,
+  "يكتفي": 1796240000,
+  "بالمشاهده": 1796240000,
+  "بدايه المباريات": 1796239966,
+  "علي محمد": 1796239966,
+  "ستامفورد بريدج": 1796239966,
+  "احمد عبده": 1796239966,
+  "الثالث مدريد": 1796239940,
+  "الثالث": 1796239940,
+  "ركله حره": 1796239916,
+  "فاول قريب": 1796239907,
+  "للريال": 1796239907,
+  "كريستيان كوفاني": 1796239876,
+  "غيلا دوي": 1796239876,
+  "كريستيان": 1796239876,
+  "كوفاني": 1796239876,
+  "اعاده": 1796239874
  },
  "match_glossary": {
-  "Borussia Dortmund": 1795984262.859987,
-  "Felix Nmecha": 1795984254.4810965,
-  "Konstantinos Karitasis": 1795978034.3432214,
-  "Santiago Castro": 1795978958.0003533,
-  "Daniele Giallardi": 1795978958.0003533,
-  "Elliot Anderson": 1795979745.724096,
-  "Bayer Leverkusen": 1796239366.1345062,
   "Konstantinos Karetsas": 1795980103.4257534,
   "Nico Schlotterbeck's": 1795980039.0038226,
   "Enzo Maresca": 1795980643.9233716,
@@ -820,7 +813,7 @@
   "Renato Veiga": 1796061352.822522,
   "Renato Veiga's": 1796061352.822522,
   "Istanbul Derby Kicks": 1796061909.3718083,
-  "Jaouad Badda": 1796061909.3718083,
+  "Jaouad Badda": 1796239966.7648711,
   "Tüpraş Stadium": 1796062365.3692071,
   "Free Palestine": 1796061870.7819571,
   "Barış Alper Yılmaz": 1796068860.3479168,
@@ -858,11 +851,11 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796239691.8563616,
+  "Real Madrid": 1796239997.2692058,
   "Real Madrid's": 1796217820.2230613,
   "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796239691.8563616,
+  "Real Sociedad": 1796239997.2692058,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
@@ -938,8 +931,8 @@
   "Ezekiel Banzouzi": 1796233354.4793794,
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
-  "Crystal Palace": 1796235727.100767,
-  "Manchester City": 1796235720.6141732,
+  "Crystal Palace": 1796239966.7648711,
+  "Manchester City": 1796239966.7648711,
   "Leeds United": 1796235720.6141732,
   "Hull City": 1796235714.7238739,
   "Nottingham Forest": 1796235714.7238739,
@@ -953,20 +946,18 @@
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
   "Antonio Rüdiger": 1796239691.8563616,
-  "Arda Güler": 1796239691.8563616,
+  "Arda Güler": 1796239997.2692058,
   "The German": 1796239621.2570028,
-  "Dangerous Mbappé": 1796239583.8513997
+  "Dangerous Mbappé": 1796239583.8513997,
+  "Goalkeeper Remiro": 1796240001.1600602,
+  "Premier League Matchday": 1796239966.7648711,
+  "Ali Mohamed Ali": 1796239966.7648711,
+  "Stamford Bridge": 1796239966.7648711,
+  "Brilliant Arda Güler": 1796239920.5797653,
+  "Christian Kofane": 1796239904.527096,
+  "Guela Doué": 1796239904.527096
  },
  "parent_en": {
-  "392869": "Lucas Torreira misses chance for Galatasaray",
-  "392870": "Defensive error lets Yılmaz miss • Another Besiktas error presented Yılmaz with a chance, but he wasted it bizarrely.",
-  "392873": "Besiktas equalize against Galatasaray  • 31st minute: Dušan Vlahović scored for Besiktas, assisted by Orkun Kökçü, making it 1-1.",
-  "392874": "Besiktas equalizer • The complete build-up and finish for the Besiktas equalizer.",
-  "392875": "Milan lineup announced for Cagliari clash  • AC Milan unveiled their starting lineup to face Cagliari.",
-  "392876": "Half-time: Beşiktaş 1-1 Galatasaray  ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored.",
-  "392877": "Lucas Torreira fires late warning  • Lucas Torreira unleashed a powerful shot just before the interval.",
-  "392879": "Second half underway in Istanbul  • Beşiktaş made a substitution at the start of the second half, with Junior Olayitan replacing Wilfred Ndi",
-  "392880": "Besiktas miss two clear chances  • Besiktas squandered two one-on-one opportunities.",
   "392885": "Cagliari host Milan in Serie A  • Cagliari face Milan at the Unipol Domus in round 13 of the Italian League.",
   "392882": "Besiktas miss a second goal  • Besiktas missed a chance to score their second goal.",
   "392883": "Shaqiri denies Trossard shot  • Shaqiri pulls off a save to deny Trossard's shot.",
@@ -1157,63 +1148,18 @@
   "393114": "Header headline  • The German scores with a header.",
   "393115": "Second: Madrid",
   "393116": "Güler assist",
-  "393117": "Real Madrid double lead against Real Sociedad  • ⚽️ Antonio Rüdiger scored the second goal for Real Madrid against Real Sociedad in the 65th"
+  "393117": "Real Madrid double lead against Real Sociedad  • ⚽️ Antonio Rüdiger scored the second goal for Real Madrid against Real Sociedad in the 65th",
+  "393120": "Late equalizer for Bayer Leverkusen  • 113th-minute equalizer for Bayer Leverkusen against RB Leipzig, making it 4-4, with Christian Kofane ",
+  "393121": "Dangerous free-kick awarded to Real Madrid",
+  "393123": "Güler",
+  "393124": "From a free-kick",
+  "393125": "Brilliant Arda Güler  • Arda Güler put in a fantastic performance.",
+  "393126": "Madrid 3  ⚽ Madrid scored their third goal",
+  "393127": "Premier League Matchday 13 Kick-Offs  • Liverpool vs Sunderland: beIN SPORTS 4, Jaouad Badda, Anfield. • Chelsea vs Crystal Palace: beIN SPO",
+  "393128": "Real Madrid extend lead over Real Sociedad  ⚽ Arda Güler scored the 3rd goal for Real Madrid against Real Sociedad in the 71st minute [3-0].",
+  "393129": "Goalkeeper Remiro left watching  • Remiro could only watch as the ball went past him."
  },
  "sent_recent": {
-  "392879": {
-   "msg_id": 16371,
-   "is_media": false,
-   "src_hash": "4e7767fb908a",
-   "body_hash": "2aa5e2ff178f"
-  },
-  "392880": {
-   "msg_id": 16372,
-   "is_media": true,
-   "src_hash": "2759df5a57e8",
-   "body_hash": "b00693da80a3"
-  },
-  "392885": {
-   "msg_id": 16373,
-   "is_media": true,
-   "src_hash": "06e1335e54ee",
-   "body_hash": "83ac3c838618"
-  },
-  "392882": {
-   "msg_id": 16374,
-   "is_media": true,
-   "src_hash": "ace37a127ed1",
-   "body_hash": "2da1e6c8fbad"
-  },
-  "392883": {
-   "msg_id": 16375,
-   "is_media": true,
-   "src_hash": "b03b80e4cfcf",
-   "body_hash": "98d74a8f2298"
-  },
-  "392886": {
-   "msg_id": 16376,
-   "is_media": true,
-   "src_hash": "b612a5fe9ccc",
-   "body_hash": "f7036c8a52da"
-  },
-  "392887": {
-   "msg_id": 16377,
-   "is_media": false,
-   "src_hash": "ed893015e2bb",
-   "body_hash": "291886a6aac8"
-  },
-  "392888": {
-   "msg_id": 16378,
-   "is_media": true,
-   "src_hash": "19d92e57da1c",
-   "body_hash": "6fc740d9c9b8"
-  },
-  "392889": {
-   "msg_id": 16379,
-   "is_media": true,
-   "src_hash": "b939d666c533",
-   "body_hash": "5af784c67a70"
-  },
   "392890": {
    "msg_id": 16380,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": true,
    "src_hash": "5b56132487b6",
    "body_hash": "10c763ff3ee5"
+  },
+  "393120": {
+   "msg_id": 16595,
+   "is_media": true,
+   "src_hash": "1e6d024ab4a0",
+   "body_hash": "791e567fe0b8"
+  },
+  "393121": {
+   "msg_id": 16596,
+   "is_media": false,
+   "src_hash": "86b8bc48885f",
+   "body_hash": "ecdf5ea9b062"
+  },
+  "393123": {
+   "msg_id": 16597,
+   "is_media": false,
+   "src_hash": "s:1d3a0749807f",
+   "body_hash": "s:9b2efc76ae17"
+  },
+  "393124": {
+   "msg_id": 16598,
+   "is_media": false,
+   "src_hash": "ce7ffeb6e266",
+   "body_hash": "801c9c7c00ff"
+  },
+  "393125": {
+   "msg_id": 16599,
+   "is_media": false,
+   "src_hash": "4b32bf45323e",
+   "body_hash": "0caf4cd81b54"
+  },
+  "393126": {
+   "msg_id": 16600,
+   "is_media": false,
+   "src_hash": "19d9c897cd36",
+   "body_hash": "a09f5c165cdf"
+  },
+  "393127": {
+   "msg_id": 16601,
+   "is_media": false,
+   "src_hash": "20fc242abaa6",
+   "body_hash": "06e71983f9b5"
+  },
+  "393128": {
+   "msg_id": 16602,
+   "is_media": true,
+   "src_hash": "4c586f04aeed",
+   "body_hash": "4781752627ec"
+  },
+  "393129": {
+   "msg_id": 16603,
+   "is_media": false,
+   "src_hash": "f2342ea25d29",
+   "body_hash": "9395b33aeb6b"
   }
  },
  "daily_clubs": {
