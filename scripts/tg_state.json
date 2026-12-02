@@ -1,18 +1,6 @@
 {
- "offside": 393109,
+ "offside": 393117,
  "seen": [
-  "1520a074f6f5",
-  "98fb4051ec60",
-  "04d6efcba5ef",
-  "06521dcf5224",
-  "b63615b9cbc8",
-  "77df1d101c66",
-  "ddb1425f7bc6",
-  "a827bc7c0a57",
-  "30c6117a3de4",
-  "f7687b39a092",
-  "c792e01776ad",
-  "30687b43b1cd",
   "962505cc7f89",
   "5235631d6ea1",
   "539f50bb65c1",
@@ -300,18 +288,24 @@
   "a6b1d1668d6b",
   "1c35bcb11a86",
   "049d4b564b44",
-  "fe45246cfc0b"
+  "fe45246cfc0b",
+  "599d233dbb51",
+  "bcc897ec155b",
+  "s:f9279f3daf72",
+  "a65986d9540e",
+  "e9e14ef14b11",
+  "8d331f5e1d5e",
+  "c122ea63f2c3",
+  "7c5b180afa6e",
+  "5b5dc521fc8c",
+  "61566ffdfd15",
+  "5b56132487b6",
+  "10c763ff3ee5"
  ],
  "seo_msg": 16580,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392870": 16365,
-  "392873": 16366,
-  "392874": 16367,
-  "392875": 16368,
-  "392876": 16369,
-  "392877": 16370,
   "392879": 16371,
   "392880": 16372,
   "392885": 16373,
@@ -505,7 +499,13 @@
   "393106": 16585,
   "393107": 16586,
   "393108": 16587,
-  "393109": 16588
+  "393109": 16588,
+  "393111": 16589,
+  "393113": 16590,
+  "393114": 16591,
+  "393115": 16592,
+  "393116": 16593,
+  "393117": 16594
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,57 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 47,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 47
+   "fail": 49
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 39
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 34
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 39
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 49
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 38
+   "fail": 39
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 14,
-   "fail": 36
+   "ok": 15,
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "يغادر مصابا": 1796161022,
-  "دايوت": 1796161022,
-  "يغادر": 1796237473,
-  "مصابا": 1796161022,
-  "ليواجه الفايز": 1796162490,
-  "يتاهل": 1796162490,
-  "النهايي": 1796162490,
-  "ليواجه": 1796161431,
-  "نهايه المباراه": 1796162227,
-  "ناثانييل براون": 1796161349,
   "اسيسست رودوني": 1796161880,
   "رودوني": 1796161880,
   "تومااس اسانتي": 1796161876,
@@ -706,7 +696,7 @@
   "والدفاع": 1796235734,
   "يطلعها": 1796235734,
   "وتصدي الحارس": 1796235975,
-  "وتصدي": 1796235975,
+  "وتصدي": 1796239580,
   "الحارس": 1796235975,
   "تشكيله الفريقين": 1796238408,
   "الفريقين": 1796238408,
@@ -744,7 +734,7 @@
   "يان ديوماندي": 1796238928,
   "اسييست ديوماندي": 1796239280,
   "اسييست": 1796239280,
-  "مدريد": 1796238906,
+  "مدريد": 1796239642,
   "فيني بجانب": 1796238801,
   "القايم": 1796238801,
   "بنيامين هنريكس": 1796239337,
@@ -753,13 +743,19 @@
   "كان هناك": 1796239290,
   "تسلل قبلها": 1796239290,
   "قبلها": 1796239290,
-  "يسدد والحارس": 1796239286
+  "يسدد والحارس": 1796239286,
+  "روديغير": 1796239652,
+  "انطونيو روديغير": 1796239652,
+  "انطونيو": 1796239652,
+  "اسيست": 1796239647,
+  "بالراس يسجلها": 1796239620,
+  "بالراس": 1796239620,
+  "يسجلها": 1796239620,
+  "وتصدي ريميرو": 1796239580,
+  "خطيره": 1796239580,
+  "ريميرو": 1796239580
  },
  "match_glossary": {
-  "Dangerous Arsenal": 1795976822.0751517,
-  "Jurriën Timber": 1795977133.768733,
-  "The Gunners": 1795976147.6034431,
-  "Dangerous City": 1795976765.7317605,
   "Borussia Dortmund": 1795984262.859987,
   "Felix Nmecha": 1795984254.4810965,
   "Konstantinos Karitasis": 1795978034.3432214,
@@ -862,11 +858,11 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796238971.3489585,
+  "Real Madrid": 1796239691.8563616,
   "Real Madrid's": 1796217820.2230613,
   "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796238971.3489585,
+  "Real Sociedad": 1796239691.8563616,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
@@ -955,15 +951,13 @@
   "Newcastle United": 1796238403.8963783,
   "Eduardo Camavinga": 1796238971.3489585,
   "YAN DIOMANDI": 1796238971.3489585,
-  "Benjamin Henrichs": 1796239366.1345062
+  "Benjamin Henrichs": 1796239366.1345062,
+  "Antonio Rüdiger": 1796239691.8563616,
+  "Arda Güler": 1796239691.8563616,
+  "The German": 1796239621.2570028,
+  "Dangerous Mbappé": 1796239583.8513997
  },
  "parent_en": {
-  "392863": "First goal Galatasaray vs Besiktas",
-  "392864": "Barış Alper Yılmaz capitalizes on Wilfred Ndidi error",
-  "392868": "Full replay of the first Galatasaray goal",
-  "392871": "Galatasaray level things against Beşiktaş  • Beşiktaş conceded an equalizer against Galatasaray.",
-  "392872": "Vlahović volley",
-  "392867": "Şakır denies Beşiktaş an equalizer",
   "392869": "Lucas Torreira misses chance for Galatasaray",
   "392870": "Defensive error lets Yılmaz miss • Another Besiktas error presented Yılmaz with a chance, but he wasted it bizarrely.",
   "392873": "Besiktas equalize against Galatasaray  • 31st minute: Dušan Vlahović scored for Besiktas, assisted by Orkun Kökçü, making it 1-1.",
@@ -1157,45 +1151,15 @@
   "393106": "Barcelona starting lineup announced  • Barcelona released their official starting lineup to face Atlético Madrid.",
   "393107": "Mbappé chance ruled out  • Mbappé came close, but the flag went up for offside.",
   "393108": "Atlético Madrid starting lineup announced  • Atlético Madrid announced their official starting lineup to face Barcelona.",
-  "393109": "RB Leipzig grab fourth against Bayer Leverkusen  • 105' | Benjamin Henrichs scored the fourth goal for RB Leipzig against Bayer Leverkusen ["
+  "393109": "RB Leipzig grab fourth against Bayer Leverkusen  • 105' | Benjamin Henrichs scored the fourth goal for RB Leipzig against Bayer Leverkusen [",
+  "393111": "Dangerous Mbappé chance saved by Remiro",
+  "393113": "Rudiiger",
+  "393114": "Header headline  • The German scores with a header.",
+  "393115": "Second: Madrid",
+  "393116": "Güler assist",
+  "393117": "Real Madrid double lead against Real Sociedad  • ⚽️ Antonio Rüdiger scored the second goal for Real Madrid against Real Sociedad in the 65th"
  },
  "sent_recent": {
-  "392870": {
-   "msg_id": 16365,
-   "is_media": true,
-   "src_hash": "abe84f3ad951",
-   "body_hash": "728faa62f57c"
-  },
-  "392873": {
-   "msg_id": 16366,
-   "is_media": true,
-   "src_hash": "114c200f2e11",
-   "body_hash": "577aa7e3b734"
-  },
-  "392874": {
-   "msg_id": 16367,
-   "is_media": true,
-   "src_hash": "ff302626ea67",
-   "body_hash": "11101e3f7a2a"
-  },
-  "392875": {
-   "msg_id": 16368,
-   "is_media": true,
-   "src_hash": "6ec68bd8a06c",
-   "body_hash": "5c2731d8d16f"
-  },
-  "392876": {
-   "msg_id": 16369,
-   "is_media": true,
-   "src_hash": "e1234c084b36",
-   "body_hash": "5893e6ca0a69"
-  },
-  "392877": {
-   "msg_id": 16370,
-   "is_media": true,
-   "src_hash": "bf5ef3fbd330",
-   "body_hash": "e25adfefdc80"
-  },
   "392879": {
    "msg_id": 16371,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "049d4b564b44",
    "body_hash": "fe45246cfc0b"
+  },
+  "393111": {
+   "msg_id": 16589,
+   "is_media": false,
+   "src_hash": "599d233dbb51",
+   "body_hash": "bcc897ec155b"
+  },
+  "393113": {
+   "msg_id": 16590,
+   "is_media": false,
+   "src_hash": "s:f9279f3daf72",
+   "body_hash": "a65986d9540e"
+  },
+  "393114": {
+   "msg_id": 16591,
+   "is_media": false,
+   "src_hash": "e9e14ef14b11",
+   "body_hash": "8d331f5e1d5e"
+  },
+  "393115": {
+   "msg_id": 16592,
+   "is_media": false,
+   "src_hash": "c122ea63f2c3",
+   "body_hash": "7c5b180afa6e"
+  },
+  "393116": {
+   "msg_id": 16593,
+   "is_media": false,
+   "src_hash": "5b5dc521fc8c",
+   "body_hash": "61566ffdfd15"
+  },
+  "393117": {
+   "msg_id": 16594,
+   "is_media": true,
+   "src_hash": "5b56132487b6",
+   "body_hash": "10c763ff3ee5"
   }
  },
  "daily_clubs": {
