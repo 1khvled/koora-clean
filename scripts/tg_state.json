@@ -1,22 +1,6 @@
 {
- "offside": 393183,
+ "offside": 393191,
  "seen": [
-  "ae01bad019e3",
-  "3cc0b068ec38",
-  "51ad2d5d2863",
-  "ba68e89df097",
-  "83e94451a899",
-  "69af3be7acc0",
-  "s:b43820c088ac",
-  "s:04053a7b8a69",
-  "d656cad96eae",
-  "8d070d195cb7",
-  "25b0a5b9edc9",
-  "f852f5f34523",
-  "f2b124ec424a",
-  "c27b22831dad",
-  "2806a3750e82",
-  "c327baec777d",
   "071d09730d73",
   "286f1d6bfd2e",
   "21a02560101d",
@@ -300,20 +284,28 @@
   "1dc3eba306e7",
   "c44aeead7e31",
   "d62bf1ce065e",
-  "2be6c02b8085"
+  "2be6c02b8085",
+  "cf0daec2443d",
+  "e9e0fbab40f8",
+  "f12a19d43cd6",
+  "061275b5fc45",
+  "efcd8c4b5490",
+  "7435a87a8de9",
+  "09f3c18aa2c9",
+  "628ee5089ded",
+  "5d588970fbd1",
+  "08f27eea6313",
+  "200bc04511be",
+  "e63dfe0ace5e",
+  "ac2abeb5cf70",
+  "fc9ee07f2dcb",
+  "11638b35304e",
+  "4f2c949b15df"
  ],
  "seo_msg": 16656,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392941": 16437,
-  "392942": 16438,
-  "392943": 16439,
-  "392945": 16440,
-  "392946": 16441,
-  "392947": 16442,
-  "392948": 16443,
-  "392950": 16444,
   "392951": 16445,
   "392952": 16446,
   "392953": 16447,
@@ -505,7 +497,15 @@
   "393180": 16652,
   "393181": 16653,
   "393182": 16654,
-  "393183": 16655
+  "393183": 16655,
+  "393184": 16658,
+  "393185": 16659,
+  "393186": 16660,
+  "393187": 16661,
+  "393188": 16662,
+  "393189": 16663,
+  "393190": 16664,
+  "393191": 16665
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 42,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
-   "fail": 45
+   "ok": 13,
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 41
+   "ok": 12,
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
+   "ok": 19,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لالغاء البطاقه": 1796217815,
-  "الصفراء الثانيه": 1796217815,
-  "ليستمر ايقافه": 1796217815,
-  "مباراه الليله": 1796217815,
-  "جيوفاني ليوني": 1796223807,
-  "يشارك لمده": 1796223807,
-  "عاما للمره": 1796223807,
-  "الاولي منذ": 1796223807,
-  "اصابه الرباط": 1796223807,
-  "جيوفاني": 1796223807,
   "الرسميه لمواجهه": 1796239332,
   "تشكيله": 1796239332,
   "الرسميه": 1796239332,
@@ -588,8 +578,8 @@
   "بدايه المباراه": 1796234812,
   "خليل البلوشي": 1796234812,
   "بدايه": 1796238413,
-  "الجوله": 1796237478,
-  "بعيده": 1796235123,
+  "الجوله": 1796242904,
+  "بعيده": 1796243023,
   "غاريل كوانساه": 1796240549,
   "اليكس غارسيا": 1796240549,
   "غاريل": 1796235421,
@@ -632,13 +622,13 @@
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
   "غرودا": 1796240298,
-  "نهايه": 1796241542,
+  "نهايه": 1796243018,
   "الملابس": 1796237484,
   "غادر الي": 1796237484,
   "غرفه الملابس": 1796237484,
   "قبل نهايه": 1796237484,
-  "الجوله الثالثه": 1796242774,
-  "الثالثه": 1796237478,
+  "الجوله الثالثه": 1796243018,
+  "الثالثه": 1796242887,
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
   "لغرفه": 1796237473,
@@ -682,7 +672,7 @@
   "غيلا دوي": 1796239876,
   "كريستيان": 1796239876,
   "كوفاني": 1796239876,
-  "اعاده": 1796242695,
+  "اعاده": 1796242990,
   "الرابع مدريد": 1796240342,
   "الرابع": 1796240342,
   "غرودا وميدينا": 1796240298,
@@ -727,12 +717,12 @@
   "افريقي يحقق": 1796242609,
   "جايزه افضل": 1796242609,
   "داونز": 1796242609,
-  "انزو فيرنانديز": 1796241852,
+  "انزو فيرنانديز": 1796242904,
   "انزوو فيرنانديز": 1796241843,
   "انزوو": 1796241843,
   "ايسيدور": 1796242377,
-  "ويلسون ايسيدور": 1796242377,
-  "تراي هيوم": 1796242377,
+  "ويلسون ايسيدور": 1796243018,
+  "تراي هيوم": 1796243018,
   "ويلسون": 1796242377,
   "اسيسست هيوم": 1796242371,
   "جوناثان بوركارت": 1796242330,
@@ -747,17 +737,25 @@
   "مورغان غيبس": 1796242749,
   "اسيست مورغان": 1796242690,
   "غيبس وايت": 1796242690,
-  "اليمان ندياي": 1796242656,
+  "اليمان ندياي": 1796242904,
   "اليمان": 1796242656,
   "ندياي": 1796242656,
   "اسيسست ندديياي": 1796242639,
   "ندديياي": 1796242639,
   "جول\r\n\r\nالثثانيي": 1796242617,
-  "الثثانيي": 1796242617
+  "الثثانيي": 1796242617,
+  "تلغي ضربه": 1796243046,
+  "الجزاء بعد": 1796243046,
+  "العوده الي": 1796243046,
+  "الجزاء": 1796243046,
+  "العوده": 1796243046,
+  "الفار": 1796243046,
+  "بعيده برونو": 1796243023,
+  "برونو": 1796243023,
+  "الممتاز": 1796243018,
+  "فيكتور مونيوز": 1796243018
  },
  "match_glossary": {
-  "Robin Vargas": 1795990022.0481195,
-  "Isaac Romero": 1795990008.2358003,
   "Ange Postecoglou": 1795992031.7318835,
   "Cristiano Junior": 1796044361.0910673,
   "Cristiano Ronaldo": 1796207492.881896,
@@ -885,7 +883,7 @@
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
   "Atlético Madrid": 1796239334.1146407,
-  "Florian Wirtz": 1796241065.5963202,
+  "Florian Wirtz": 1796243019.959525,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
   "Lamine Camara": 1796211469.614614,
@@ -903,11 +901,11 @@
   "Ezekiel Banzouzi": 1796233354.4793794,
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
-  "Crystal Palace": 1796239966.7648711,
-  "Manchester City": 1796242680.3194852,
-  "Leeds United": 1796242680.3194852,
-  "Hull City": 1796242769.1757705,
-  "Nottingham Forest": 1796242769.1757705,
+  "Crystal Palace": 1796242889.5298767,
+  "Manchester City": 1796242908.5751734,
+  "Leeds United": 1796242908.5751734,
+  "Hull City": 1796242986.6840851,
+  "Nottingham Forest": 1796242956.8068998,
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
@@ -924,7 +922,7 @@
   "Goalkeeper Remiro": 1796240001.1600602,
   "Premier League Matchday": 1796242774.6882074,
   "Ali Mohamed Ali": 1796239966.7648711,
-  "Stamford Bridge": 1796239966.7648711,
+  "Stamford Bridge": 1796242889.5298767,
   "Brilliant Arda Güler": 1796239920.5797653,
   "Christian Kofane": 1796239904.527096,
   "Guela Doué": 1796239904.527096,
@@ -940,9 +938,9 @@
   "Fiktor Muniyuth": 1796240953.1208525,
   "Yan Diomandi": 1796241545.212045,
   "Antuniyu Rudighir": 1796241545.212045,
-  "Enzo Fernández": 1796241885.731268,
-  "Jérémy Doku": 1796241885.731268,
-  "Wilson Isidor": 1796242403.2757158,
+  "Enzo Fernández": 1796242908.5751734,
+  "Jérémy Doku": 1796242908.5751734,
+  "Wilson Isidor": 1796243019.959525,
   "Trai Hume": 1796242403.2757158,
   "Eintracht Frankfurt": 1796242366.6639209,
   "Borussia Dortmund": 1796242366.6639209,
@@ -952,20 +950,14 @@
   "Amer Alkhudairy": 1796242774.6882074,
   "Ryan Yates": 1796242769.1757705,
   "Morgan Gibbs-White": 1796242769.1757705,
-  "Erling Haaland": 1796242680.3194852,
-  "Iliman Ndiaye": 1796242680.3194852,
+  "Erling Haaland": 1796242908.5751734,
+  "Iliman Ndiaye": 1796242908.5751734,
   "Mamelodi Sundowns": 1796242613.9082665,
-  "African Club": 1796242613.9082665
+  "African Club": 1796242613.9082665,
+  "Victor Muñoz": 1796243019.959525,
+  "Trey Hume": 1796243019.959525
  },
  "parent_en": {
-  "392930": "Neymar Junior reveals Barcelona exit reason  • Neymar Junior stated he would have stayed at Barcelona if the club had paid his contractual b",
-  "392931": "Neymar Junior reveals collapsed Manchester City transfer  • Neymar Junior revealed he was very close to joining Manchester City after leavin",
-  "392932": "Neymar Junior opens up on Brazil absence  • Neymar Junior stated that with all due respect, he knows who he is and what he can offer, and be",
-  "392933": "Neymar recalls missing matches during sister's birthday  • Neymar was absent from matches in 2015. • He played in 2016, having completed 9 c",
-  "392934": "Neymar Junior defends carnival visits  • Neymar Junior said injuries in 2017 and 2018 meant he missed matches, but he never wanted to get hu",
-  "392935": "Neymar opens up on his falling out with Mbappé at Paris Saint-Germain  • Neymar admits his sadness over how his close friendship with Kylian",
-  "392936": "Neymar opens up on dressing room friction with Mbappé  • Neymar admits that tensions began to rise with Mbappé following the arrival of Mess",
-  "392937": "Neymar names Luis Enrique as the best manager of his career  • Neymar stated that he wanted to stay at Paris Saint-Germain, but the club did",
   "392938": "Neymar reveals the massive salary gap between Barcelona and Paris Saint-Germain in 2017  • Neymar stated that one year at Paris Saint-Germai",
   "392939": "Neymar Junior opens up on his career peak  • Neymar Junior reflects on the unforgettable MSN era at Barcelona and all their achievements. • ",
   "392940": "Neymar Junior reveals Carlo Ancelotti World Cup call  • Neymar Junior revealed that Carlo Ancelotti called him three days before the Brazil ",
@@ -1157,57 +1149,17 @@
   "393180": "Ryan Yates scores, assisted by Morgan Gibbs-White",
   "393181": "Haaland goal replay",
   "393182": "Ryan Yates opens the scoring for Nottingham Forest against Hull City  • ⚽️ Ryan Yates scored in the 43rd minute, assisted by Morgan Gibbs-Wh",
-  "393183": "Premier League Matchday 13 Kick-Offs  • Newcastle United vs Manchester United: beIN SPORTS 2, Hassan Alaidros, St James' Park. • Brentford v"
+  "393183": "Premier League Matchday 13 Kick-Offs  • Newcastle United vs Manchester United: beIN SPORTS 2, Hassan Alaidros, St James' Park. • Brentford v",
+  "393184": "Goalless first half at Stamford Bridge  • Chelsea and Crystal Palace are level at 0-0 at the break.",
+  "393185": "Manchester City 2-0 Leeds United  ⚽ Enzo Fernández scored, assisted by Jérémy Doku. ⚽ Erling Haaland scored, assisted by Iliman Ndiaye.",
+  "393186": "Goal replay for Nottingham Forest  • Goal replay for Nottingham Forest.",
+  "393187": "Hull City penalty awarded",
+  "393188": "Penalty replay for Hull.",
+  "393189": "Half-time: Liverpool 1-1 Sunderland  • Florian Wirtz scored, assisted by Victor Muñoz. • Wilson Isidor scored, assisted by Trey Hume.",
+  "393190": "Bruno's long shot  • Bruno misses the target from distance.",
+  "393191": "Penalty overturned following VAR review  • The penalty was overturned following a VAR review."
  },
  "sent_recent": {
-  "392941": {
-   "msg_id": 16437,
-   "is_media": true,
-   "src_hash": "aae16f4ee4cd",
-   "body_hash": "d16f09f877dc"
-  },
-  "392942": {
-   "msg_id": 16438,
-   "is_media": true,
-   "src_hash": "8d462ecba1d9",
-   "body_hash": "d07412cd81ba"
-  },
-  "392943": {
-   "msg_id": 16439,
-   "is_media": true,
-   "src_hash": "78125c362e66",
-   "body_hash": "0d56f71f3449"
-  },
-  "392945": {
-   "msg_id": 16440,
-   "is_media": true,
-   "src_hash": "4502bdb56fcc",
-   "body_hash": "978a40a55f22"
-  },
-  "392946": {
-   "msg_id": 16441,
-   "is_media": true,
-   "src_hash": "843a5f78c94d",
-   "body_hash": "4b03a5fd4117"
-  },
-  "392947": {
-   "msg_id": 16442,
-   "is_media": true,
-   "src_hash": "9a22d2f3346e",
-   "body_hash": "422aec9a40d7"
-  },
-  "392948": {
-   "msg_id": 16443,
-   "is_media": true,
-   "src_hash": "80a8b343d67d",
-   "body_hash": "86faeb218db7"
-  },
-  "392950": {
-   "msg_id": 16444,
-   "is_media": true,
-   "src_hash": "511234d66a3b",
-   "body_hash": "00ad338c922a"
-  },
   "392951": {
    "msg_id": 16445,
    "is_media": false,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "d62bf1ce065e",
    "body_hash": "2be6c02b8085"
+  },
+  "393184": {
+   "msg_id": 16658,
+   "is_media": false,
+   "src_hash": "cf0daec2443d",
+   "body_hash": "e9e0fbab40f8"
+  },
+  "393185": {
+   "msg_id": 16659,
+   "is_media": true,
+   "src_hash": "f12a19d43cd6",
+   "body_hash": "061275b5fc45"
+  },
+  "393186": {
+   "msg_id": 16660,
+   "is_media": true,
+   "src_hash": "efcd8c4b5490",
+   "body_hash": "7435a87a8de9"
+  },
+  "393187": {
+   "msg_id": 16661,
+   "is_media": true,
+   "src_hash": "09f3c18aa2c9",
+   "body_hash": "628ee5089ded"
+  },
+  "393188": {
+   "msg_id": 16662,
+   "is_media": true,
+   "src_hash": "5d588970fbd1",
+   "body_hash": "08f27eea6313"
+  },
+  "393189": {
+   "msg_id": 16663,
+   "is_media": true,
+   "src_hash": "200bc04511be",
+   "body_hash": "e63dfe0ace5e"
+  },
+  "393190": {
+   "msg_id": 16664,
+   "is_media": true,
+   "src_hash": "ac2abeb5cf70",
+   "body_hash": "fc9ee07f2dcb"
+  },
+  "393191": {
+   "msg_id": 16665,
+   "is_media": false,
+   "src_hash": "11638b35304e",
+   "body_hash": "4f2c949b15df"
   }
  },
  "daily_clubs": {
