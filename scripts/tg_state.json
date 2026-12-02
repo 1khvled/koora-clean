@@ -1,10 +1,6 @@
 {
- "offside": 393482,
+ "offside": 393484,
  "seen": [
-  "75ab7f19a7ef",
-  "6101614a8d7b",
-  "867a675deef5",
-  "cccfaf4a98db",
   "ae9c75b99c6d",
   "ea5ad20b1e02",
   "609ec7a4e3f6",
@@ -300,14 +296,16 @@
   "f80dbc64616d",
   "dc3726169db9",
   "04a6102bd517",
-  "f0d0dd21429a"
+  "f0d0dd21429a",
+  "2fe10527abf3",
+  "608f7165317b",
+  "9fc3f579171b",
+  "fb64cb5d1170"
  ],
  "seo_msg": 16896,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393213": 16684,
-  "393214": 16685,
   "393215": 16686,
   "393216": 16687,
   "393217": 16690,
@@ -505,7 +503,9 @@
   "393479": 16900,
   "393480": 16901,
   "393481": 16902,
-  "393482": 16903
+  "393482": 16903,
+  "393483": 16904,
+  "393484": 16905
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 14
+   "ok": 40,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
+   "ok": 16,
    "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,24 +554,15 @@
   }
  },
  "unknown_ar_names": {
-  "خروج باريوس": 1796248356,
-  "دخول كاردوسو": 1796248356,
-  "باريوس": 1796248356,
-  "كاردوسو": 1796248356,
-  "ييسدد بالدفاعع": 1796249028,
-  "ييسدد": 1796249028,
-  "بالدفاعع": 1796249028,
-  "ضاع الثالث": 1796248944,
-  "الثالث": 1796248944,
   "ككييف ضضاععت": 1796248935,
   "ضضاععت": 1796248935,
   "الاثنين": 1796248935,
   "جميع الزوايا": 1796248863,
   "خروج لامين": 1796248863,
   "الزوايا": 1796248863,
-  "مبومو": 1796249452,
-  "بريان مبومو": 1796249884,
-  "بريان": 1796249452,
+  "مبومو": 1796252483,
+  "بريان مبومو": 1796252483,
+  "بريان": 1796252483,
   "قياده البوتش": 1796249447,
   "قياده": 1796249447,
   "البوتش": 1796249447,
@@ -753,10 +744,18 @@
   "الممتاز هذا": 1796252183,
   "الاكثر صناعه": 1796252183,
   "اللعب المفتوح": 1796252183,
-  "تمريرات حاسمه": 1796252183
+  "تمريرات حاسمه": 1796252183,
+  "اضاع هذه": 1796252483,
+  "الفرصه": 1796252483,
+  "مباراه": 1796252483,
+  "سبب عدم": 1796252476,
+  "ومبويمو اساسيين": 1796252476,
+  "بعد تقييم": 1796252476,
+  "اللاعبين عقب": 1796252476,
+  "قررنا انه": 1796252476,
+  "حاله هذين": 1796252476
  },
  "match_glossary": {
-  "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
   "Kylian Mbappé": 1796148692.3336942,
   "Lionel Messi's": 1796148692.3336942,
@@ -939,7 +938,7 @@
   "Disallowed Atlético": 1796249025.3415582,
   "Luke Shaw": 1796251381.1001267,
   "Late Manchester United": 1796249490.904319,
-  "Bryan Mbeumo": 1796249490.904319,
+  "Bryan Mbeumo": 1796252484.7068512,
   "First Manchester United": 1796249448.3173988,
   "Antony Elanga": 1796249886.1890457,
   "Dani Martínez": 1796249879.728375,
@@ -955,11 +954,10 @@
   "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
   "Hansi Flick": 1796251907.2189393,
-  "Mikel Arteta": 1796251893.2940958
+  "Mikel Arteta": 1796251893.2940958,
+  "Mauricio Pochettino": 1796252479.1841955
  },
  "parent_en": {
-  "393187": "Hull City penalty awarded",
-  "393188": "Penalty replay for Hull.",
   "393189": "Half-time: Liverpool 1-1 Sunderland  • Florian Wirtz scored, assisted by Victor Muñoz. • Wilson Isidor scored, assisted by Trey Hume.",
   "393190": "Bruno's long shot  • Bruno misses the target from distance.",
   "393191": "Penalty overturned following VAR review  • The penalty was overturned following a VAR review.",
@@ -1157,21 +1155,11 @@
   "393479": "Barcelona double up on Atlético Madrid in La Liga  • Barcelona secured a 2-1 victory over Atlético Madrid on 7 November 2026.",
   "393480": "Hansi Flick clarifies Lamine Yamal fitness  • Hansi Flick confirmed that Lamine Yamal was simply tired and is not dealing with any injury.",
   "393481": "Florian Wirtz shines in the Premier League  • Florian Wirtz leads the Premier League this season with 42 chances created. • He also tops the",
-  "393482": "Florian Wirtz hits double figures in recent run  • Florian Wirtz has contributed ten goals across his last seven appearances for club and co"
+  "393482": "Florian Wirtz hits double figures in recent run  • Florian Wirtz has contributed ten goals across his last seven appearances for club and co",
+  "393483": "Pochettino explains bench roles for Cunha and Mbeumo  • Mauricio Pochettino explained that after assessing the players over two weeks, it wa",
+  "393484": "Bryan Mbeumo misses chance against Newcastle"
  },
  "sent_recent": {
-  "393213": {
-   "msg_id": 16684,
-   "is_media": false,
-   "src_hash": "cfb63b346c36",
-   "body_hash": "4f77a95d8dbf"
-  },
-  "393214": {
-   "msg_id": 16685,
-   "is_media": true,
-   "src_hash": "5a2c3c4f5a7f",
-   "body_hash": "cd9c2cb07b73"
-  },
   "393215": {
    "msg_id": 16686,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "04a6102bd517",
    "body_hash": "f0d0dd21429a"
+  },
+  "393483": {
+   "msg_id": 16904,
+   "is_media": true,
+   "src_hash": "2fe10527abf3",
+   "body_hash": "608f7165317b"
+  },
+  "393484": {
+   "msg_id": 16905,
+   "is_media": true,
+   "src_hash": "9fc3f579171b",
+   "body_hash": "fb64cb5d1170"
   }
  },
  "daily_clubs": {
