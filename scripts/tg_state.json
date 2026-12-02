@@ -1,24 +1,6 @@
 {
- "offside": 393445,
+ "offside": 393456,
  "seen": [
-  "5a2c3c4f5a7f",
-  "cd9c2cb07b73",
-  "9f50d0c8e0b2",
-  "b5de97ba09ef",
-  "27f4eacfd002",
-  "60321effe073",
-  "e25b90db3e91",
-  "127f6b869fae",
-  "1c630140710b",
-  "a12c31c19d1b",
-  "s:8267dc04327f",
-  "eacb0d1b53a6",
-  "a0ec1cc4765c",
-  "f6c7f4a6320c",
-  "63152ce1dc8d",
-  "1aa50282b5ee",
-  "af1b9f434a90",
-  "0e706ed67fa9",
   "s:aaa3d5e34bd2",
   "s:341d953e69dd",
   "e2a84a9f5a40",
@@ -300,22 +282,30 @@
   "a87ad22a14ce",
   "ce249ffc0c1f",
   "dcce6eb19459",
-  "s:c1dfd96eea8c"
+  "s:c1dfd96eea8c",
+  "f3fcf3f16f43",
+  "e71fa6b708e9",
+  "ee9fdd87ab35",
+  "ee0f8e1d2dc6",
+  "78e280a375dc",
+  "13d8f510cfa6",
+  "494419ab1b8b",
+  "9f0920e9924a",
+  "34b93bca7b9d",
+  "0a3ced863689",
+  "5f4aa0821704",
+  "7717424d3455",
+  "15331ac5a525",
+  "b34aa770f181",
+  "40f14ed4578a",
+  "9c71b0fe5cb1",
+  "078f3f6b3610",
+  "d07548c1e87d"
  ],
- "seo_msg": 16853,
+ "seo_msg": 16875,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393166": 16647,
-  "393176": 16648,
-  "393177": 16649,
-  "393178": 16650,
-  "393179": 16651,
-  "393180": 16652,
-  "393181": 16653,
-  "393182": 16654,
-  "393183": 16655,
-  "393184": 16658,
   "393185": 16659,
   "393186": 16660,
   "393187": 16661,
@@ -505,7 +495,17 @@
   "393442": 16861,
   "393443": 16862,
   "393444": 16863,
-  "393445": 16864
+  "393445": 16864,
+  "393447": 16865,
+  "393448": 16866,
+  "393449": 16867,
+  "393450": 16868,
+  "393451": 16869,
+  "393452": 16870,
+  "393453": 16871,
+  "393454": 16872,
+  "393455": 16873,
+  "393456": 16874
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
@@ -522,58 +522,38 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 16,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 15,
-   "fail": 41
+   "ok": 18,
+   "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 41
+   "ok": 14,
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 54
+   "fail": 55
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 11,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
+   "ok": 19,
    "fail": 35
   }
  },
  "unknown_ar_names": {
-  "اينتراخت فرانكفوت": 1796247983,
-  "انسجار كناوف": 1796248044,
-  "اينتراخت": 1796247983,
-  "فرانكفوت": 1796247983,
-  "انسجار": 1796246185,
-  "كناوف": 1796246185,
-  "كادد التعاددل": 1796246180,
-  "التعاددل": 1796246180,
-  "يحقق جايزه": 1796246173,
-  "الكره الذهبيه": 1796246173,
-  "الافريقيه لافضل": 1796246173,
-  "افريقيا لعام": 1796246173,
-  "وللمره الثانيه": 1796246173,
-  "والعشرون": 1796246657,
-  "الثانيه تواليا": 1796246650,
-  "لابن الاطلس": 1796246650,
-  "الثانيه": 1796246650,
-  "تواليا": 1796246650,
-  "الاطلس": 1796246650,
-  "بدايه": 1796246533,
   "مماذذا اضضاعت": 1796246529,
   "مماذذا": 1796246529,
   "اضضاعت": 1796246529,
@@ -582,7 +562,7 @@
   "ككييف": 1796248935,
   "ضاعتت": 1796246477,
   "كولويل": 1796246887,
-  "التعادل": 1796249780,
+  "التعادل": 1796250874,
   "ليفي كولويل": 1796247163,
   "جوش اتشيمبونغ": 1796247163,
   "اتشيمبونغ": 1796246887,
@@ -722,7 +702,7 @@
   "بالقايم": 1796250116,
   "الفاريز بالقايم": 1796250116,
   "الفاريز": 1796250116,
-  "عررضييهه": 1796250112,
+  "عررضييهه": 1796250705,
   "يبعددها": 1796250112,
   "بالقايم الفاريزز": 1796250109,
   "الفاريزز": 1796250109,
@@ -751,13 +731,31 @@
   "تصصوويبه": 1796250413,
   "عالممييهه": 1796250413,
   "تسسكن": 1796250413,
-  "الممرمي": 1796250413,
+  "الممرمي": 1796250771,
   "اسيسست الفارييزز": 1796250406,
-  "الفارييزز": 1796250406
+  "الفارييزز": 1796250406,
+  "يهدر التعادل": 1796250874,
+  "انفررادد": 1796250870,
+  "الحارسس": 1796250870,
+  "ممححقق": 1796250866,
+  "الالممانيي": 1796250866,
+  "اديمي كييف": 1796250862,
+  "اديمي": 1796250862,
+  "حفيظ دراجي": 1796250783,
+  "دراجي": 1796250783,
+  "ادديممي تسدديدده": 1796250771,
+  "ادديممي": 1796250771,
+  "تسدديدده": 1796250771,
+  "بعييدده": 1796250771,
+  "يبعدد عررضييهه": 1796250705,
+  "يبعدد": 1796250705,
+  "خطيرره": 1796250705,
+  "انذار فلييك": 1796250695,
+  "انذار": 1796250695,
+  "فلييك": 1796250695,
+  "الاجواء": 1796250679
  },
  "match_glossary": {
-  "Real Madrid's": 1796217820.2230613,
-  "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796241545.212045,
   "Neymar Junior": 1796149422.2584305,
@@ -955,18 +953,11 @@
   "Bruno Fernandes": 1796250066.4098577,
   "Juan García": 1796250491.4981956,
   "Late Atlético Madrid": 1796250470.2751632,
-  "Jonathan David": 1796250470.2751632
+  "Jonathan David": 1796250470.2751632,
+  "Ademi Keiv": 1796250863.5463285,
+  "Hafiz Draji": 1796250856.9740095
  },
  "parent_en": {
-  "393157": "3 minutes added time",
-  "393158": "😍🪄.",
-  "393159": "Real Madrid 4-0 Real Sociedad  ⚽ Eduardo Camavinga scored, assisted by Yan Diomandi. ⚽ Antuniyu Rudighir scored, assisted by Arda Güler. ⚽ A",
-  "393160": "Arda Güler wins man of the match",
-  "393161": "Morocco named Africa's best national team  • Morocco won the award for the best national team in Africa for the year 2026.",
-  "393162": "Manchester City open the scoring  • First goal for Manchester City against Leeds United [1-0].",
-  "393163": "Enzo Fernández",
-  "393164": "Doku assist",
-  "393165": "Manchester City take the lead against Leeds United  • Enzo Fernández scored the opening goal in the 28th minute for Manchester City against ",
   "393167": "Goal replay Manchester City",
   "393168": "Sunderland level against Liverpool  • First goal Sunderland against Liverpool [1-1]",
   "393169": "Isidore – Gift of Isis",
@@ -1157,69 +1148,18 @@
   "393442": "Heated exchange between Cubarsí and Oortiz",
   "393443": "Reason: Oortiz pushed Juan García from behind.",
   "393444": "Yellow cards for Cubarsí and Ortiz  • Cubarsí and Ortiz were both booked.",
-  "393445": "6+."
+  "393445": "6+.",
+  "393447": "Tension in the atmosphere.",
+  "393448": "Flick booked  • Flick received a yellow card.",
+  "393449": "Cubarsí makes a dangerous clearance",
+  "393451": "addimmi scores penalty from the box  ⚽ addimmi scored a penalty from the box.",
+  "393452": "Hafiz Draji on Cubarsí",
+  "393453": "Ademi Keiv missed a chance",
+  "393454": "German goal confirmed",
+  "393455": "Inferno with the goalkeeper",
+  "393456": "David misses the equalizer"
  },
  "sent_recent": {
-  "393166": {
-   "msg_id": 16647,
-   "is_media": true,
-   "src_hash": "cf54ac8af0b6",
-   "body_hash": "e3a4e0c4fc6f"
-  },
-  "393176": {
-   "msg_id": 16648,
-   "is_media": false,
-   "src_hash": "ca0d0b285c3f",
-   "body_hash": "8bc15b3e3c0e"
-  },
-  "393177": {
-   "msg_id": 16649,
-   "is_media": false,
-   "src_hash": "ce453ad7e744",
-   "body_hash": "99ed1f821031"
-  },
-  "393178": {
-   "msg_id": 16650,
-   "is_media": true,
-   "src_hash": "1c1972d9732b",
-   "body_hash": "659fd4e3c7c9"
-  },
-  "393179": {
-   "msg_id": 16651,
-   "is_media": false,
-   "src_hash": "d472611a7cc4",
-   "body_hash": "5ca66d41abba"
-  },
-  "393180": {
-   "msg_id": 16652,
-   "is_media": false,
-   "src_hash": "1929ba64ce8e",
-   "body_hash": "d5fda2c31a8a"
-  },
-  "393181": {
-   "msg_id": 16653,
-   "is_media": true,
-   "src_hash": "c61008950dfd",
-   "body_hash": "138a9f60c5c7"
-  },
-  "393182": {
-   "msg_id": 16654,
-   "is_media": true,
-   "src_hash": "1dc3eba306e7",
-   "body_hash": "c44aeead7e31"
-  },
-  "393183": {
-   "msg_id": 16655,
-   "is_media": false,
-   "src_hash": "d62bf1ce065e",
-   "body_hash": "2be6c02b8085"
-  },
-  "393184": {
-   "msg_id": 16658,
-   "is_media": false,
-   "src_hash": "cf0daec2443d",
-   "body_hash": "e9e0fbab40f8"
-  },
   "393185": {
    "msg_id": 16659,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "s:c1dfd96eea8c",
    "body_hash": "s:c1dfd96eea8c"
+  },
+  "393447": {
+   "msg_id": 16865,
+   "is_media": false,
+   "src_hash": "f3fcf3f16f43",
+   "body_hash": "e71fa6b708e9"
+  },
+  "393448": {
+   "msg_id": 16866,
+   "is_media": false,
+   "src_hash": "ee9fdd87ab35",
+   "body_hash": "ee0f8e1d2dc6"
+  },
+  "393449": {
+   "msg_id": 16867,
+   "is_media": false,
+   "src_hash": "78e280a375dc",
+   "body_hash": "13d8f510cfa6"
+  },
+  "393450": {
+   "msg_id": 16868,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393451": {
+   "msg_id": 16869,
+   "is_media": false,
+   "src_hash": "494419ab1b8b",
+   "body_hash": "9f0920e9924a"
+  },
+  "393452": {
+   "msg_id": 16870,
+   "is_media": true,
+   "src_hash": "34b93bca7b9d",
+   "body_hash": "0a3ced863689"
+  },
+  "393453": {
+   "msg_id": 16871,
+   "is_media": false,
+   "src_hash": "5f4aa0821704",
+   "body_hash": "7717424d3455"
+  },
+  "393454": {
+   "msg_id": 16872,
+   "is_media": false,
+   "src_hash": "15331ac5a525",
+   "body_hash": "b34aa770f181"
+  },
+  "393455": {
+   "msg_id": 16873,
+   "is_media": false,
+   "src_hash": "40f14ed4578a",
+   "body_hash": "9c71b0fe5cb1"
+  },
+  "393456": {
+   "msg_id": 16874,
+   "is_media": false,
+   "src_hash": "078f3f6b3610",
+   "body_hash": "d07548c1e87d"
   }
  },
  "daily_clubs": {
