@@ -1,8 +1,6 @@
 {
- "offside": 393488,
+ "offside": 393489,
  "seen": [
-  "9359700743f8",
-  "dc4333186e3c",
   "ed93a059918e",
   "s:6d8cd824e9c8",
   "b8347441ab84",
@@ -300,13 +298,14 @@
   "34f652a2e9ca",
   "dba30b6222b4",
   "d5e351bd6a8c",
-  "c2431d1a0b0e"
+  "c2431d1a0b0e",
+  "bef484d2eb2c",
+  "73d79df20480"
  ],
  "seo_msg": 16896,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393218": 16691,
   "393219": 16692,
   "393221": 16693,
   "393222": 16694,
@@ -505,7 +504,8 @@
   "393484": 16905,
   "393485": 16906,
   "393486": 16907,
-  "393488": 16908
+  "393488": 16908,
+  "393489": 16909
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يونايتدد": 1796249426,
-  "ايلانغا": 1796249308,
-  "خروج غريمالدو": 1796249879,
-  "دخول داني": 1796249879,
-  "غريمالدو": 1796249879,
-  "مارتينيز": 1796249879,
   "دانغو واتارا": 1796249874,
   "فابيو كارفاليو": 1796249874,
   "لامين يعود": 1796249869,
@@ -753,7 +747,13 @@
   "حاسمه للغايه": 1796252785,
   "بالنسبه لنا": 1796252785,
   "ماوريسيو": 1796252785,
-  "الواضح": 1796252785
+  "الواضح": 1796252785,
+  "لامين يريد": 1796253092,
+  "يصبح ملك": 1796253092,
+  "كره القدم": 1796253092,
+  "لفت انتباهي": 1796253092,
+  "ادايه الليله": 1796253092,
+  "عمله الدفاعي": 1796253092
  },
  "match_glossary": {
   "Kylian Mbappé": 1796148692.3336942,
@@ -926,7 +926,7 @@
   "Serhou Guirassy": 1796247917.9723234,
   "Jan Ozon": 1796247870.7073953,
   "Philip Azango": 1796247669.3744447,
-  "Lamine Yamal's": 1796248074.5315723,
+  "Lamine Yamal's": 1796253096.3674076,
   "Younes Bentaleb": 1796248046.7005696,
   "Younis Ben Taleb": 1796248007.5199792,
   "Jonathan Borkart": 1796248007.5199792,
@@ -958,7 +958,6 @@
   "Diego Simeone": 1796252800.9542701
  },
  "parent_en": {
-  "393192": "Everton fall behind against Aston Villa  • Everton conceded the first goal against Aston Villa, making the score [0-1].",
   "393193": "Hull City penalty overturned and wrong red card shown  • The referee overturned a Hull City penalty after a VAR review and mistakenly brandi",
   "393194": "Jake O'Brien goal  • Jake O'Brien scored, assisted by Thierno Barry.",
   "393195": "Early Everton breakthrough against Aston Villa  • Jake O'Brien scored the 1st goal for Everton in the 7th minute, assisted by Thierno Barry ",
@@ -1157,15 +1156,10 @@
   "393484": "Bryan Mbeumo misses chance against Newcastle",
   "393485": "Pochettino highlights crucial January window  • Mauricio Pochettino admitted the upcoming January transfer window will be decisive for the t",
   "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
-  "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam"
+  "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
+  "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight"
  },
  "sent_recent": {
-  "393218": {
-   "msg_id": 16691,
-   "is_media": false,
-   "src_hash": "1c630140710b",
-   "body_hash": "a12c31c19d1b"
-  },
   "393219": {
    "msg_id": 16692,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d5e351bd6a8c",
    "body_hash": "c2431d1a0b0e"
+  },
+  "393489": {
+   "msg_id": 16909,
+   "is_media": true,
+   "src_hash": "bef484d2eb2c",
+   "body_hash": "73d79df20480"
   }
  },
  "daily_clubs": {
