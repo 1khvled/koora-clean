@@ -1,23 +1,6 @@
 {
- "offside": 393351,
+ "offside": 393363,
  "seen": [
-  "bfd369168275",
-  "1d367921f217",
-  "bfb8c81899ae",
-  "0ed35d05eb82",
-  "78a1639cb8db",
-  "3b3fa3773299",
-  "b2dcb0380ea1",
-  "b5acb4328b53",
-  "aa0118afb9cc",
-  "b1df8894739d",
-  "60855de52915",
-  "2a59727a5b91",
-  "13ae49ca7f4e",
-  "a19b62ff3482",
-  "8b7071615c97",
-  "5f6c5c1b1554",
-  "ea52755869c6",
   "49591af11569",
   "101ff10eddac",
   "e8341738f750",
@@ -300,22 +283,29 @@
   "61bc5f18de99",
   "760262643c0b",
   "26d8853f2918",
-  "6893f9edb302"
+  "6893f9edb302",
+  "02a96e14d351",
+  "95b8610db619",
+  "81c1f94b5b53",
+  "0c507c959879",
+  "c793afa6b2f2",
+  "da982d5779cf",
+  "47f2b4b008a1",
+  "dc5f70a41df5",
+  "7ac5fb50bb04",
+  "609c99d06aa3",
+  "068200dc8fad",
+  "b58930f1a8c4",
+  "9cd38e149e0e",
+  "s:5df454901f00",
+  "dbf22f942e5e",
+  "d4dcf114f0f9",
+  "987573fa2b27"
  ],
- "seo_msg": 16787,
+ "seo_msg": 16809,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393104": 16583,
-  "393105": 16584,
-  "393106": 16585,
-  "393107": 16586,
-  "393108": 16587,
-  "393109": 16588,
-  "393111": 16589,
-  "393113": 16590,
-  "393114": 16591,
-  "393115": 16592,
   "393116": 16593,
   "393117": 16594,
   "393120": 16595,
@@ -505,7 +495,17 @@
   "393348": 16795,
   "393349": 16796,
   "393350": 16797,
-  "393351": 16798
+  "393351": 16798,
+  "393352": 16799,
+  "393353": 16800,
+  "393354": 16801,
+  "393355": 16802,
+  "393357": 16803,
+  "393358": 16804,
+  "393359": 16805,
+  "393361": 16806,
+  "393362": 16807,
+  "393363": 16808
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 14
+   "ok": 44,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 50
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البريميرليغ بالتتابع": 1796246533,
-  "لمباريات": 1796246533,
-  "البريميرليغ": 1796246533,
-  "بالتتابع": 1796246533,
-  "محمد وهبي": 1796243808,
-  "مدرب منتخب": 1796243808,
-  "افضل مدرب": 1796243808,
-  "بدايه المباراه": 1796243800,
-  "حفيظ دراجي": 1796244790,
-  "سبوتيفاي كامب": 1796243800,
-  "تشكيله الافضل": 1796243792,
-  "تشكيله": 1796243792,
-  "الافضل": 1796243792,
-  "افريقيا": 1796243792,
-  "بالنتايج الحاليه": 1796244145,
   "المركز الاخير": 1796244145,
   "بالنتايج": 1796244145,
   "الحاليه": 1796244145,
@@ -590,7 +575,7 @@
   "لامين قبلها": 1796244390,
   "مجهود": 1796244390,
   "خرافي": 1796244390,
-  "لامين": 1796248070,
+  "لامين": 1796248501,
   "وتصصطدمم بالددفاعع": 1796244383,
   "تسدديدده": 1796244383,
   "وتصصطدمم": 1796244383,
@@ -598,7 +583,7 @@
   "عرضييهه بايينا": 1796244831,
   "عرضييهه": 1796244831,
   "التغطييهه": 1796244831,
-  "الدقيقه": 1796245594,
+  "الدقيقه": 1796248301,
   "دراجي": 1796244790,
   "هارفي بارنس": 1796244733,
   "اسيسست ثياو": 1796244733,
@@ -659,7 +644,7 @@
   "التشامبيونشيب بالفعل": 1796245931,
   "انذارر لامميين": 1796245922,
   "انذارر": 1796245922,
-  "لامميين": 1796248074,
+  "لامميين": 1796248490,
   "لوو نوورماندد": 1796246215,
   "نوورماندد": 1796246215,
   "بالعارضضهه": 1796246215,
@@ -728,7 +713,7 @@
   "اعاده": 1796247672,
   "فيليب جاك": 1796247626,
   "منتصف الملعب": 1796247626,
-  "كريمونيزي": 1796247626,
+  "كريمونيزي": 1796248525,
   "فيليب": 1796247626,
   "منتصف": 1796247626,
   "الملعب": 1796247626,
@@ -753,13 +738,24 @@
   "جوناثان": 1796247983,
   "بوركارت": 1796247983,
   "انذذارر مماررتن": 1796247963,
-  "انذذارر": 1796247963
+  "انذذارر": 1796247963,
+  "توماسو بيرتي": 1796248525,
+  "دافيد ستوكلر": 1796248525,
+  "توماسو": 1796248525,
+  "بيرتي": 1796248525,
+  "دافيد": 1796248525,
+  "اربعه اشهر": 1796248494,
+  "مساهمه": 1796248494,
+  "اربعه": 1796248494,
+  "لامميين كادت": 1796248490,
+  "وتصددي": 1796248490,
+  "كاملا": 1796248360,
+  "خروج باريوس": 1796248356,
+  "دخول كاردوسو": 1796248356,
+  "باريوس": 1796248356,
+  "كاردوسو": 1796248356
  },
  "match_glossary": {
-  "David Raum's": 1796125017.9653788,
-  "David Ornstein": 1796127356.4872353,
-  "Jason Wilcox": 1796139405.6182268,
-  "José Alberto López": 1796130163.635495,
   "Racing Santander": 1796130163.635495,
   "Sir Jim Ratcliffe": 1796131853.1173558,
   "Jude Bellingham": 1796145817.4973998,
@@ -827,7 +823,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796248074.5315723,
+  "Lamine Yamal": 1796248522.2889574,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -835,7 +831,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796246659.8839078,
+  "Atlético Madrid": 1796248301.8410125,
   "Florian Wirtz": 1796247197.3363066,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -955,17 +951,13 @@
   "Lamine Yamal's": 1796248074.5315723,
   "Younes Bentaleb": 1796248046.7005696,
   "Younis Ben Taleb": 1796248007.5199792,
-  "Jonathan Borkart": 1796248007.5199792
+  "Jonathan Borkart": 1796248007.5199792,
+  "Tommaso Berti": 1796248545.9731667,
+  "David Stückler": 1796248545.9731667,
+  "Lee Kang-in": 1796248357.1002274,
+  "Dani Olmo": 1796248298.1089575
  },
  "parent_en": {
-  "393080": "Yellow card for Héctor Fort",
-  "393082": "Real Sociedad 0-0 Real Madrid  • The match is scoreless in the 40th minute between Real Sociedad and Real Madrid.",
-  "393083": "Mourinho heads down the tunnel  • Mourinho left for the dressing room.",
-  "393084": "Real Sociedad and Real Madrid level at half-time  • Real Sociedad 0-0 Real Madrid at the break",
-  "393085": "José Mourinho heads down the tunnel early  • José Mourinho walked off to the dressing room before the half ended.",
-  "393086": "Brentford and Arsenal official lineups",
-  "393088": "Confirmed lineups for Bournemouth against Brighton  • Official starting XIs for Bournemouth against Brighton.",
-  "393090": "Official starting XIs for Newcastle United against Manchester United  • Newcastle United and Manchester United have announced their official",
   "393092": "Aston Villa and Everton confirm starting XIs  • Official starting lineups for Aston Villa against Everton.",
   "393094": "Second half underway",
   "393095": "Vinícius hits the post  • Vinícius fired a shot against the post.",
@@ -1157,69 +1149,17 @@
   "393348": "Talent doubles the score",
   "393349": "Lamine Yamal dances  • Lamine Yamal dances.",
   "393350": "Brilliant play from Lamine Yamal sets up goal  • A goal created by Lamine Yamal's trademark play.",
-  "393351": "Olmo assist  • Olmo provided an assist."
+  "393351": "Olmo assist  • Olmo provided an assist.",
+  "393352": "Barcelona double their lead against Atlético Madrid  • 50th minute: Lamine Yamal scored Barcelona's second goal, assisted by Dani Olmo, maki",
+  "393353": "Barcelona lead Atlético Madrid  • Barcelona lead Atlético Madrid 2-0 in the 51st minute.",
+  "393357": "Double substitution made in the 52nd minute  • Barrios and Lee Kang-in came off, replaced by Cardoso and David.",
+  "393358": "Barcelona goal replay",
+  "393359": "Oblak denies Lamine Yamal  • Lamine Yamal came close, but Oblak made the save.",
+  "393361": "Prolific start to the campaign  • 37 goal involvements in under four months of the season.",
+  "393362": "Lamine Yamal",
+  "393363": "Cremonese score a second against Como  • Tommaso Berti scored Cremonese's second goal in the 88th minute, assisted by David Stückler, making"
  },
  "sent_recent": {
-  "393104": {
-   "msg_id": 16583,
-   "is_media": false,
-   "src_hash": "914dae00cb40",
-   "body_hash": "22176a8aa129"
-  },
-  "393105": {
-   "msg_id": 16584,
-   "is_media": false,
-   "src_hash": "55ca99bfdd78",
-   "body_hash": "2c356a4df4d7"
-  },
-  "393106": {
-   "msg_id": 16585,
-   "is_media": true,
-   "src_hash": "54bc1ca08eea",
-   "body_hash": "aff34a3d4902"
-  },
-  "393107": {
-   "msg_id": 16586,
-   "is_media": true,
-   "src_hash": "b09193a44ea5",
-   "body_hash": "a464272ae621"
-  },
-  "393108": {
-   "msg_id": 16587,
-   "is_media": true,
-   "src_hash": "a6b1d1668d6b",
-   "body_hash": "1c35bcb11a86"
-  },
-  "393109": {
-   "msg_id": 16588,
-   "is_media": true,
-   "src_hash": "049d4b564b44",
-   "body_hash": "fe45246cfc0b"
-  },
-  "393111": {
-   "msg_id": 16589,
-   "is_media": false,
-   "src_hash": "599d233dbb51",
-   "body_hash": "bcc897ec155b"
-  },
-  "393113": {
-   "msg_id": 16590,
-   "is_media": false,
-   "src_hash": "s:f9279f3daf72",
-   "body_hash": "a65986d9540e"
-  },
-  "393114": {
-   "msg_id": 16591,
-   "is_media": false,
-   "src_hash": "e9e14ef14b11",
-   "body_hash": "8d331f5e1d5e"
-  },
-  "393115": {
-   "msg_id": 16592,
-   "is_media": false,
-   "src_hash": "c122ea63f2c3",
-   "body_hash": "7c5b180afa6e"
-  },
   "393116": {
    "msg_id": 16593,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "26d8853f2918",
    "body_hash": "6893f9edb302"
+  },
+  "393352": {
+   "msg_id": 16799,
+   "is_media": true,
+   "src_hash": "95b8610db619",
+   "body_hash": "81c1f94b5b53"
+  },
+  "393353": {
+   "msg_id": 16800,
+   "is_media": false,
+   "src_hash": "0c507c959879",
+   "body_hash": "c793afa6b2f2"
+  },
+  "393354": {
+   "msg_id": 16801,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393355": {
+   "msg_id": 16802,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393357": {
+   "msg_id": 16803,
+   "is_media": false,
+   "src_hash": "da982d5779cf",
+   "body_hash": "47f2b4b008a1"
+  },
+  "393358": {
+   "msg_id": 16804,
+   "is_media": true,
+   "src_hash": "dc5f70a41df5",
+   "body_hash": "7ac5fb50bb04"
+  },
+  "393359": {
+   "msg_id": 16805,
+   "is_media": false,
+   "src_hash": "609c99d06aa3",
+   "body_hash": "068200dc8fad"
+  },
+  "393361": {
+   "msg_id": 16806,
+   "is_media": true,
+   "src_hash": "b58930f1a8c4",
+   "body_hash": "9cd38e149e0e"
+  },
+  "393362": {
+   "msg_id": 16807,
+   "is_media": true,
+   "src_hash": "s:5df454901f00",
+   "body_hash": "dbf22f942e5e"
+  },
+  "393363": {
+   "msg_id": 16808,
+   "is_media": true,
+   "src_hash": "d4dcf114f0f9",
+   "body_hash": "987573fa2b27"
   }
  },
  "daily_clubs": {
