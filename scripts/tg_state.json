@@ -1,12 +1,6 @@
 {
- "offside": 393082,
+ "offside": 393085,
  "seen": [
-  "ab6fe94d53c1",
-  "4784ec91e6d2",
-  "ea8677030d6c",
-  "cbb4fb5d6a21",
-  "7566bd2bdce1",
-  "0a57e3d61322",
   "063375ac1f66",
   "fcaf1040dfe9",
   "8b5294f59072",
@@ -300,15 +294,18 @@
   "d8cb71ee1f4c",
   "d7a2028d00a6",
   "351cb3dac071",
-  "014917686959"
+  "014917686959",
+  "60e0b11b52bc",
+  "fbbbca0ec608",
+  "162180a34a55",
+  "d6458aaef291",
+  "709f54cb3251",
+  "861e9857baab"
  ],
  "seo_msg": 16554,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392848": 16342,
-  "392849": 16343,
-  "392850": 16344,
   "392851": 16345,
   "392852": 16346,
   "392854": 16347,
@@ -505,7 +502,10 @@
   "393079": 16562,
   "393080": 16563,
   "393081": 16564,
-  "393082": 16565
+  "393082": 16565,
+  "393083": 16566,
+  "393084": 16567,
+  "393085": 16568
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 8
+   "ok": 47,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ابسويتش تااون": 1796161871,
-  "تااون": 1796161871,
-  "الممتاز": 1796158352,
-  "وكوفنتري سيتي": 1796159221,
-  "لمباراتي": 1796159221,
-  "وكوفنتري": 1796159221,
-  "توم بيششووف": 1796159523,
-  "بيششووف": 1796159523,
-  "الرابع": 1796159501,
-  "بسبب لمسته": 1796159855,
   "تدخل الكره": 1796159855,
   "اسيست توم": 1796159855,
   "يحتسب": 1796159855,
@@ -579,7 +569,7 @@
   "الساددس": 1796161048,
   "يغادر مصابا": 1796161022,
   "دايوت": 1796161022,
-  "يغادر": 1796161022,
+  "يغادر": 1796237473,
   "مصابا": 1796161022,
   "ليواجه الفايز": 1796162490,
   "يتاهل": 1796162490,
@@ -710,7 +700,7 @@
   "بدايه المباراه": 1796234812,
   "خليل البلوشي": 1796234812,
   "بدايه": 1796234812,
-  "الجوله": 1796234812,
+  "الجوله": 1796237478,
   "بعيده": 1796235123,
   "غاريل كوانساه": 1796235421,
   "اليكس غارسيا": 1796235421,
@@ -753,10 +743,19 @@
   "روكو ريتز": 1796236874,
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
-  "غرودا": 1796236874
+  "غرودا": 1796236874,
+  "نهايه": 1796237484,
+  "الملابس": 1796237484,
+  "غادر الي": 1796237484,
+  "غرفه الملابس": 1796237484,
+  "قبل نهايه": 1796237484,
+  "الجوله الثالثه": 1796237478,
+  "الثالثه": 1796237478,
+  "والعشرون": 1796237478,
+  "يغادر لغرفه": 1796237473,
+  "لغرفه": 1796237473
  },
  "match_glossary": {
-  "Matías Soulé": 1795978958.0003533,
   "Donyell Malen": 1796209723.37898,
   "Manu Koné": 1796205700.369148,
   "Viktor Gyökeres": 1795975702.330788,
@@ -868,11 +867,11 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796237204.2304564,
+  "Real Madrid": 1796237480.6165125,
   "Real Madrid's": 1796217820.2230613,
   "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796237204.2304564,
+  "Real Sociedad": 1796237480.6165125,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
@@ -955,12 +954,10 @@
   "Nottingham Forest": 1796235714.7238739,
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
-  "Brajan Gruda": 1796236896.87829
+  "Brajan Gruda": 1796236896.87829,
+  "José Mourinho": 1796237496.043649
  },
  "parent_en": {
-  "392841": "Göztepe vs Trabzonspor kicks off  • Turkish Süper Lig, Matchday 13, at Gürsel Aksel Stadium. • Broadcast on beIN SPORTS 2 with commentary by",
-  "392842": "Amer Al-Khudairi speaks on Salah  • Amer Al-Khudairi shares his thoughts on Mohamed Salah.",
-  "392843": "Successful surgery for Paris Saint-Germain player  • Paris Saint-Germain announced that Désiré Doué underwent successful surgery for a torn ",
   "392844": "HT: Goztepe 0-0 Trabzonspor  • Goztepe and Trabzonspor go in level at the break in the Turkish Super Lig.",
   "392845": "Confirmed starting lineups for Beşiktaş against Galatasaray  • Official starting XIs announced for Beşiktaş versus Galatasaray.",
   "392848": "Trabzonspor lead Göztepe  • Trabzonspor scored the first goal against Göztepe to make it 1-0.",
@@ -1157,27 +1154,12 @@
   "393076": "Leverkusen score third against RB Leipzig  ⚽ Ibrahim Maza scored the third goal for Bayer Leverkusen, assisted by Ezequiel Fernández, in the",
   "393079": "Leipzig draw level against Leverkusen  • ⚽️ Rocco Reitz scored in the 74th minute to make it 3-3 for RB Leipzig against Bayer Leverkusen, as",
   "393080": "Yellow card for Héctor Fort",
-  "393082": "Real Sociedad 0-0 Real Madrid  • The match is scoreless in the 40th minute between Real Sociedad and Real Madrid."
+  "393082": "Real Sociedad 0-0 Real Madrid  • The match is scoreless in the 40th minute between Real Sociedad and Real Madrid.",
+  "393083": "Mourinho heads down the tunnel  • Mourinho left for the dressing room.",
+  "393084": "Real Sociedad and Real Madrid level at half-time  • Real Sociedad 0-0 Real Madrid at the break",
+  "393085": "José Mourinho heads down the tunnel early  • José Mourinho walked off to the dressing room before the half ended."
  },
  "sent_recent": {
-  "392848": {
-   "msg_id": 16342,
-   "is_media": false,
-   "src_hash": "f415a6610d43",
-   "body_hash": "469698dc7236"
-  },
-  "392849": {
-   "msg_id": 16343,
-   "is_media": false,
-   "src_hash": "4965ea3c0943",
-   "body_hash": "affc0f0f9a3a"
-  },
-  "392850": {
-   "msg_id": 16344,
-   "is_media": true,
-   "src_hash": "431c9ff3ce9b",
-   "body_hash": "661df9e6707a"
-  },
   "392851": {
    "msg_id": 16345,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "351cb3dac071",
    "body_hash": "014917686959"
+  },
+  "393083": {
+   "msg_id": 16566,
+   "is_media": false,
+   "src_hash": "60e0b11b52bc",
+   "body_hash": "fbbbca0ec608"
+  },
+  "393084": {
+   "msg_id": 16567,
+   "is_media": true,
+   "src_hash": "162180a34a55",
+   "body_hash": "d6458aaef291"
+  },
+  "393085": {
+   "msg_id": 16568,
+   "is_media": true,
+   "src_hash": "709f54cb3251",
+   "body_hash": "861e9857baab"
   }
  },
  "daily_clubs": {
