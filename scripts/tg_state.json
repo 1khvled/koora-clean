@@ -1,16 +1,6 @@
 {
- "offside": 393056,
+ "offside": 393067,
  "seen": [
-  "5af784c67a70",
-  "a69232a0f8db",
-  "dc5807ef3921",
-  "e6c0f223e41d",
-  "16014aa36014",
-  "e20493fde917",
-  "7f367641c302",
-  "1f122d173a11",
-  "59b849ded602",
-  "debd854093f6",
   "0a2a288dfa65",
   "85a8ab766ee0",
   "34074886895f",
@@ -300,17 +290,25 @@
   "2fdf734319d0",
   "77d8964eeed7",
   "b084460c304b",
-  "0d358caf6d6f"
+  "0d358caf6d6f",
+  "7d228923be9c",
+  "3453cef070bb",
+  "872035a0de41",
+  "ca6afc1d6e03",
+  "f0454755f5db",
+  "b40957328644",
+  "2bb4869ee8d6",
+  "5b65ac0be493",
+  "b819d5b6581a",
+  "a9b548a61e6a"
  ],
  "seo_msg": 16527,
  "last_promo": 1796211471.899008,
- "post_retry": {},
+ "post_retry": {
+  "393065": 1,
+  "393067": 1
+ },
  "msgmap": {
-  "392822": 16314,
-  "392824": 16315,
-  "392825": 16316,
-  "392826": 16317,
-  "392827": 16321,
   "392828": 16323,
   "392829": 16325,
   "392830": 16326,
@@ -505,7 +503,12 @@
   "393052": 16539,
   "393053": 16540,
   "393055": 16541,
-  "393056": 16542
+  "393056": 16542,
+  "393057": 16543,
+  "393059": 16544,
+  "393061": 16545,
+  "393063": 16546,
+  "393066": 16547
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,8 +516,8 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 12
+   "ok": 46,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,22 +557,6 @@
   }
  },
  "unknown_ar_names": {
-  "المباراه": 1796234812,
-  "القناه": 1796155692,
-  "لكوفنتري": 1796156048,
-  "توماس اسانتي": 1796156048,
-  "كانت اسيست": 1796156048,
-  "توماس": 1796156048,
-  "اسانتي": 1796161876,
-  "اسيست": 1796156048,
-  "كاد يسجل": 1796156020,
-  "ابسويتش": 1796161884,
-  "الكسندر بافلوفيتش": 1796161423,
-  "الكسندر": 1796161349,
-  "برليين ضدد": 1796157079,
-  "كيفين سيسا": 1796157513,
-  "هررتا": 1796157079,
-  "برليين": 1796157079,
   "كيفين": 1796157079,
   "اسيسست مختريان": 1796157584,
   "مختريان": 1796157584,
@@ -722,8 +709,8 @@
   "اصابه الرباط": 1796223807,
   "جيوفاني": 1796223807,
   "الرسميه لمواجهه": 1796230287,
-  "تشكيله": 1796230722,
-  "الرسميه": 1796230287,
+  "تشكيله": 1796235724,
+  "الرسميه": 1796235724,
   "المرشحون لجايزه": 1796231917,
   "لاعب شهر": 1796231917,
   "نادي ايه": 1796231917,
@@ -753,14 +740,25 @@
   "كوانساه": 1796235421,
   "اليكس": 1796235421,
   "كادت فيني": 1796235393,
-  "لكن تسلل": 1796235393
+  "لكن تسلل": 1796235393,
+  "تسديده": 1796235738,
+  "بجانب المرمي": 1796235738,
+  "بجانب": 1796235738,
+  "المرمي": 1796235738,
+  "ديوماندي يسدد": 1796235734,
+  "والدفاع يطلعها": 1796235734,
+  "ديوماندي": 1796235734,
+  "والدفاع": 1796235734,
+  "يطلعها": 1796235734,
+  "وتصدي الحارس": 1796235730,
+  "وتصدي": 1796235730,
+  "الحارس": 1796235730,
+  "تشكيله الفريقين": 1796235724,
+  "الفريقين": 1796235724,
+  "هال سيتي": 1796235711,
+  "فوريست": 1796235711
  },
  "match_glossary": {
-  "Zinedine Zidane": 1795973150.450267,
-  "Kingsley Coman": 1796205397.2881496,
-  "Ayoub Bouaddi": 1795974673.443938,
-  "Eberechi Eze": 1795977133.768733,
-  "Luis Scally": 1795974669.4627495,
   "The Swede": 1795975418.015009,
   "Crucial Gvardiol": 1795975309.9176702,
   "Donyell Malen Assist": 1795975301.7304997,
@@ -955,14 +953,14 @@
   "Antonio Nusa": 1796233354.4793794,
   "Ezekiel Banzouzi": 1796233354.4793794,
   "Khalil Al-Balooshi": 1796234817.6294746,
-  "Jarell Quansah": 1796235451.0008154
+  "Jarell Quansah": 1796235451.0008154,
+  "Crystal Palace": 1796235727.100767,
+  "Manchester City": 1796235720.6141732,
+  "Leeds United": 1796235720.6141732,
+  "Hull City": 1796235714.7238739,
+  "Nottingham Forest": 1796235714.7238739
  },
  "parent_en": {
-  "392820": "Piqué Fernández assist",
-  "392821": "Sevilla score fourth in 90+6' to lead Real Sociedad 4-2 • Isaac Romero scored, assisted by Piqué Fernández.",
-  "392822": "Sevilla 4-2 Real Sociedad  ⚽ Luka Sutchich scored, assisted by Mikel Oyarzabal. ⚽ Dani Díaz scored, assisted by Mikel Oyarzabal. ⚽ Felix Kur",
-  "392824": "Ange Postecoglou calls up Cristiano Junior to Al Nassr training  • Ange Postecoglou has decided to call up Cristiano Junior to take part in ",
-  "392825": "Turki Al Alshikh plans Luka Modrić talks if Ismaily reach top flight  • Turki Al Alshikh will greenlight negotiations to sign Luka Modrić fr",
   "392826": "Franshisku Farioli's brace lifts Porto past Sporting CP  • Porto have won all 12 league games this season after clinching the title last sea",
   "392827": "Turki Alalshikh targets Luka Modrić for Ismaily  • Ibrahim Fayek reports that incoming Ismaily investor Turki Alalshikh has greenlit the spo",
   "392828": "Referee appointments for Wednesday fixtures  • Chris Kavanagh will referee Manchester City against Leeds on Wednesday. • Darren England will",
@@ -1157,39 +1155,14 @@
   "393051": "Kick-off at Anoeta in La Liga  • Real Sociedad face Real Madrid in round 23 of La Liga live on beIN SPORTS 1 with commentary by Khalil Al-Ba",
   "393052": "Real Sociedad effort flies wide  • Real Sociedad missed a chance.",
   "393053": "Vinícius almost scored  • Vinícius came close to scoring, but the flag went up for offside.",
-  "393056": "Bayer Leverkusen equalize against RB Leipzig  ⚽ Jarell Quansah scored in the 53rd minute for Bayer Leverkusen to make it 2-2, assisted by Al"
+  "393056": "Bayer Leverkusen equalize against RB Leipzig  ⚽ Jarell Quansah scored in the 53rd minute for Bayer Leverkusen to make it 2-2, assisted by Al",
+  "393057": "Confirmed lineups announced for Liverpool against Sunderland  • Official starting XIs released for Liverpool against Sunderland.",
+  "393059": "Confirmed starting line-ups for Hull City against Nottingham Forest",
+  "393061": "Manchester City and Leeds United starting lineups",
+  "393063": "Chelsea and Crystal Palace starting XIs",
+  "393066": "Diomande shot blocked  • Diomande took a shot that was cleared by the defense."
  },
  "sent_recent": {
-  "392822": {
-   "msg_id": 16314,
-   "is_media": true,
-   "src_hash": "2cce4280faa7",
-   "body_hash": "10dd700e1956"
-  },
-  "392824": {
-   "msg_id": 16315,
-   "is_media": true,
-   "src_hash": "074fc9589d22",
-   "body_hash": "dc4f230b3621"
-  },
-  "392825": {
-   "msg_id": 16316,
-   "is_media": true,
-   "src_hash": "cd9135a8c055",
-   "body_hash": "c93195b324a8"
-  },
-  "392826": {
-   "msg_id": 16317,
-   "is_media": true,
-   "src_hash": "b203d06bc3e2",
-   "body_hash": "8e937ea7d1fd"
-  },
-  "392827": {
-   "msg_id": 16321,
-   "is_media": true,
-   "src_hash": "3d43f6d43fbf",
-   "body_hash": "6e83d73874ed"
-  },
   "392828": {
    "msg_id": 16323,
    "is_media": false,
@@ -2359,6 +2332,36 @@
    "is_media": true,
    "src_hash": "b084460c304b",
    "body_hash": "0d358caf6d6f"
+  },
+  "393057": {
+   "msg_id": 16543,
+   "is_media": true,
+   "src_hash": "7d228923be9c",
+   "body_hash": "3453cef070bb"
+  },
+  "393059": {
+   "msg_id": 16544,
+   "is_media": true,
+   "src_hash": "872035a0de41",
+   "body_hash": "ca6afc1d6e03"
+  },
+  "393061": {
+   "msg_id": 16545,
+   "is_media": true,
+   "src_hash": "f0454755f5db",
+   "body_hash": "b40957328644"
+  },
+  "393063": {
+   "msg_id": 16546,
+   "is_media": true,
+   "src_hash": "2bb4869ee8d6",
+   "body_hash": "5b65ac0be493"
+  },
+  "393066": {
+   "msg_id": 16547,
+   "is_media": false,
+   "src_hash": "b819d5b6581a",
+   "body_hash": "a9b548a61e6a"
   }
  },
  "daily_clubs": {
