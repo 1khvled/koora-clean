@@ -1,14 +1,6 @@
 {
- "offside": 393197,
+ "offside": 393203,
  "seen": [
-  "a981024848ef",
-  "01564f4ce300",
-  "a595643ee59e",
-  "2344b8fc82e9",
-  "02e94f3407d3",
-  "fa65a90c6854",
-  "72fd06039cee",
-  "cad749a43852",
   "6816b8754c11",
   "d57f34280ff0",
   "s:aaa3d5e34bd2",
@@ -300,16 +292,20 @@
   "fe433e9c5ae8",
   "b38190aa9a37",
   "42448d5fbbd5",
-  "6c7eda93d236"
+  "6c7eda93d236",
+  "ffefddb41cf0",
+  "1fd206f8d563",
+  "aac583ba8a0e",
+  "d923b0a2a038",
+  "5b0a315a144e",
+  "e20027003e90",
+  "7cf9b675c85a",
+  "fdfe6f75002a"
  ],
  "seo_msg": 16656,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392958": 16451,
-  "392959": 16452,
-  "392960": 16453,
-  "392961": 16454,
   "392964": 16455,
   "392965": 16456,
   "392966": 16457,
@@ -505,7 +501,11 @@
   "393194": 16668,
   "393195": 16669,
   "393196": 16670,
-  "393197": 16671
+  "393197": 16671,
+  "393199": 16672,
+  "393200": 16673,
+  "393201": 16674,
+  "393202": 16675
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 11
+   "ok": 43,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
    "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بانزوزي": 1796233333,
-  "التعادل": 1796242377,
-  "الاحماء": 1796233581,
-  "متواجد": 1796234500,
-  "دخول اللاعبين": 1796234493,
-  "اللاعبين": 1796234493,
-  "بدايه المباراه": 1796234812,
-  "خليل البلوشي": 1796234812,
   "بدايه": 1796238413,
   "الجوله": 1796242904,
   "بعيده": 1796243023,
@@ -586,7 +578,7 @@
   "الحارس": 1796240000,
   "تشكيله الفريقين": 1796238408,
   "الفريقين": 1796238408,
-  "هال سيتي": 1796243341,
+  "هال سيتي": 1796243511,
   "فوريست": 1796243341,
   "مطالبات بجزاء": 1796236042,
   "مطالبات": 1796236042,
@@ -607,12 +599,12 @@
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
   "غرودا": 1796240298,
-  "نهايه": 1796243018,
+  "نهايه": 1796243500,
   "الملابس": 1796237484,
   "غادر الي": 1796237484,
   "غرفه الملابس": 1796237484,
   "قبل نهايه": 1796237484,
-  "الجوله الثالثه": 1796243018,
+  "الجوله الثالثه": 1796243500,
   "الثالثه": 1796242887,
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
@@ -657,7 +649,7 @@
   "غيلا دوي": 1796239876,
   "كريستيان": 1796239876,
   "كوفاني": 1796239876,
-  "اعاده": 1796243271,
+  "اعاده": 1796243559,
   "الرابع مدريد": 1796240342,
   "الرابع": 1796240342,
   "غرودا وميدينا": 1796240298,
@@ -717,9 +709,9 @@
   "سانت جيمس": 1796242774,
   "عامر الخوذيري": 1796242774,
   "محمد بركات": 1796242774,
-  "ريان ييتس": 1796242749,
+  "ريان ييتس": 1796243500,
   "مورغان": 1796242749,
-  "مورغان غيبس": 1796242749,
+  "مورغان غيبس": 1796243500,
   "اسيست مورغان": 1796242690,
   "غيبس وايت": 1796242690,
   "اليمان ندياي": 1796242904,
@@ -740,9 +732,9 @@
   "الممتاز": 1796243018,
   "فيكتور مونيوز": 1796243018,
   "جول\r\n\r\nالتععاددل": 1796243341,
-  "اوليفر ماكبورني": 1796243341,
+  "اوليفر ماكبورني": 1796243500,
   "التععاددل": 1796243341,
-  "اوليفر": 1796243341,
+  "اوليفر": 1796243511,
   "اوبراين": 1796243239,
   "ثيرنو": 1796243239,
   "جيك اوبراين": 1796243239,
@@ -753,11 +745,17 @@
   "بعد مراجعه": 1796243193,
   "يعطي البطاقه": 1796243193,
   "الحمراء بالخطا": 1796243193,
-  "لميندي لاعب": 1796243193
+  "لميندي لاعب": 1796243193,
+  "يصبح ثاني": 1796243553,
+  "الهدافين التاريخيين": 1796243553,
+  "هدفا خلال": 1796243553,
+  "يتفوق عليه": 1796243553,
+  "سوي سيرخيو": 1796243553,
+  "اغويرو الذي": 1796243553,
+  "اوليفر ماكبيرني": 1796243511,
+  "ماكبيرني": 1796243511
  },
  "match_glossary": {
-  "Egyptian Premier League": 1795995343.226056,
-  "Ibrahim Fayek": 1795995343.226056,
   "Franshisku Farioli's": 1795993553.0773194,
   "Ghabri Figha": 1795993553.0773194,
   "Turki Alalshikh": 1795995343.226056,
@@ -898,10 +896,10 @@
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796242889.5298767,
-  "Manchester City": 1796242908.5751734,
+  "Manchester City": 1796243555.3616593,
   "Leeds United": 1796242908.5751734,
-  "Hull City": 1796243342.636558,
-  "Nottingham Forest": 1796243342.636558,
+  "Hull City": 1796243548.7369943,
+  "Nottingham Forest": 1796243548.7369943,
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
@@ -944,24 +942,22 @@
   "Hassan Alaidros": 1796242774.6882074,
   "James' Park": 1796242774.6882074,
   "Amer Alkhudairy": 1796242774.6882074,
-  "Ryan Yates": 1796242769.1757705,
-  "Morgan Gibbs-White": 1796242769.1757705,
-  "Erling Haaland": 1796242908.5751734,
+  "Ryan Yates": 1796243507.3577356,
+  "Morgan Gibbs-White": 1796243507.3577356,
+  "Erling Haaland": 1796243555.3616593,
   "Iliman Ndiaye": 1796242908.5751734,
   "Mamelodi Sundowns": 1796242613.9082665,
   "African Club": 1796242613.9082665,
   "Victor Muñoz": 1796243019.959525,
   "Trey Hume": 1796243019.959525,
-  "Oliver McBurnie": 1796243342.636558,
+  "Oliver McBurnie": 1796243548.7369943,
   "Jake O'Brien": 1796243267.572583,
   "Thierno Barry": 1796243267.572583,
-  "Early Everton": 1796243267.572583
+  "Early Everton": 1796243267.572583,
+  "Manchester City's": 1796243555.3616593,
+  "Sergio Agüero": 1796243555.3616593
  },
  "parent_en": {
-  "392945": "Inter starting lineup announced  • Inter released their official starting lineup to face Genoa.",
-  "392946": "Piers Morgan slams Alonso  • Piers Morgan claimed that Alonso is massively overrated and has been found out immediately.",
-  "392947": "Piers Morgan mocks Manchester City fans over VAR complaints  • Piers Morgan mocked Manchester City fans for claiming VAR wronged them over t",
-  "392948": "Harry Kane and Manuel Neuer at the Allianz Arena",
   "392950": "Match start: Germany Cup Round of 16  • Bayern Munich vs Hertha Berlin is underway at the Allianz Arena. • The match is being broadcast on A",
   "392951": "Goal  • Goal scored.",
   "392952": "Bayern takes the lead  • First Bayern goal",
@@ -1157,33 +1153,13 @@
   "393194": "Jake O'Brien goal  • Jake O'Brien scored, assisted by Thierno Barry.",
   "393195": "Early Everton breakthrough against Aston Villa  • Jake O'Brien scored the 1st goal for Everton in the 7th minute, assisted by Thierno Barry ",
   "393196": "Goal replay Everton  • Goal replay Everton.",
-  "393197": "Hull City and Nottingham Forest draw  ⚽ Oliver McBurnie scored for Hull City against Nottingham Forest, making it 1-1."
+  "393197": "Hull City and Nottingham Forest draw  ⚽ Oliver McBurnie scored for Hull City against Nottingham Forest, making it 1-1.",
+  "393199": "Half-time: Hull City 1-1 Nottingham Forest  ⚽ Oliver McBurnie scored a penalty for Hull City. ⚽ Ryan Yates scored, assisted by Morgan Gibbs-",
+  "393200": "Oliver McBurnie equalises for Hull City  ⚽ Oliver McBurnie scored a penalty for Hull City in the 45+10th minute against Nottingham Forest, m",
+  "393201": "Erling Haaland makes Manchester City history  • Erling Haaland became Manchester City's second-highest scorer of all time with 178 goals in ",
+  "393202": "Goal replay for Hull  • Goal replay."
  },
  "sent_recent": {
-  "392958": {
-   "msg_id": 16451,
-   "is_media": false,
-   "src_hash": "b25c0eb2f054",
-   "body_hash": "6e7477b4465c"
-  },
-  "392959": {
-   "msg_id": 16452,
-   "is_media": true,
-   "src_hash": "2130e3c8ef41",
-   "body_hash": "e1121a22bb25"
-  },
-  "392960": {
-   "msg_id": 16453,
-   "is_media": false,
-   "src_hash": "54b1173886ea",
-   "body_hash": "2357f09dabc3"
-  },
-  "392961": {
-   "msg_id": 16454,
-   "is_media": false,
-   "src_hash": "1567c0bf1de7",
-   "body_hash": "1e96a712524a"
-  },
   "392964": {
    "msg_id": 16455,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "42448d5fbbd5",
    "body_hash": "6c7eda93d236"
+  },
+  "393199": {
+   "msg_id": 16672,
+   "is_media": true,
+   "src_hash": "ffefddb41cf0",
+   "body_hash": "1fd206f8d563"
+  },
+  "393200": {
+   "msg_id": 16673,
+   "is_media": true,
+   "src_hash": "aac583ba8a0e",
+   "body_hash": "d923b0a2a038"
+  },
+  "393201": {
+   "msg_id": 16674,
+   "is_media": true,
+   "src_hash": "5b0a315a144e",
+   "body_hash": "e20027003e90"
+  },
+  "393202": {
+   "msg_id": 16675,
+   "is_media": true,
+   "src_hash": "7cf9b675c85a",
+   "body_hash": "fdfe6f75002a"
   }
  },
  "daily_clubs": {
