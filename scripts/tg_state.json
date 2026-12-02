@@ -1,22 +1,6 @@
 {
- "offside": 393291,
+ "offside": 393302,
  "seen": [
-  "e7d630551f6b",
-  "c0625834b30f",
-  "080e5d142f97",
-  "5a84c6a7c662",
-  "703f47ef5225",
-  "068e1ee26c1a",
-  "7d8407578e1b",
-  "c152b0029115",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "d8bf01445c43",
-  "3d54a48685c3",
-  "448becd03d15",
-  "085a2407b619",
-  "ea4c00b0f755",
-  "77b5fa5667b5",
   "dd250bbc8432",
   "3db57efc3334",
   "db3bd0d2f91a",
@@ -300,22 +284,28 @@
   "250c0cf7aa77",
   "41760cbde767",
   "63279078203a",
-  "e402cef00752"
+  "e402cef00752",
+  "d7a2028d00a6",
+  "949646e2f9b9",
+  "e387fa8ca7ab",
+  "472d13ebe769",
+  "2c3dc6bb1e36",
+  "8d562296937b",
+  "fea765e3d881",
+  "16cc04b76faa",
+  "ec55c41f17dc",
+  "s:15c69c8c030d",
+  "86ff9bed1ca8",
+  "s:77de68daecd8",
+  "f18e46db719f",
+  "46059f5e31df",
+  "66692997c98c",
+  "0eab8df20b4f"
  ],
  "seo_msg": 16738,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393042": 16529,
-  "393043": 16530,
-  "393044": 16531,
-  "393045": 16532,
-  "393046": 16533,
-  "393047": 16534,
-  "393048": 16535,
-  "393049": 16536,
-  "393050": 16537,
-  "393051": 16538,
   "393052": 16539,
   "393053": 16540,
   "393055": 16541,
@@ -505,7 +495,17 @@
   "393288": 16741,
   "393289": 16742,
   "393290": 16743,
-  "393291": 16744
+  "393291": 16744,
+  "393293": 16745,
+  "393294": 16746,
+  "393295": 16747,
+  "393296": 16748,
+  "393297": 16749,
+  "393298": 16750,
+  "393299": 16751,
+  "393300": 16752,
+  "393301": 16753,
+  "393302": 16754
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 8
+   "ok": 48,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مباريات": 1796241060,
-  "يحتسب": 1796241030,
-  "تبديلات": 1796240975,
-  "كاريراس": 1796240975,
-  "هاوسن": 1796240975,
-  "فيكتور مونيوث": 1796240913,
-  "فيكتور": 1796240913,
-  "مونيوث": 1796240913,
-  "افضل منتخب": 1796241556,
-  "منتخب": 1796241556,
-  "جايزه": 1796241556,
-  "رجل المباراه": 1796241549,
-  "وقت بدل": 1796241499,
-  "داونز الجنوب": 1796242609,
   "افريقي يحقق": 1796242609,
   "جايزه افضل": 1796242609,
   "داونز": 1796242609,
@@ -631,10 +617,10 @@
   "اغويرو الذي": 1796243553,
   "اوليفر ماكبيرني": 1796243511,
   "ماكبيرني": 1796243511,
-  "البريميرليغ بالتتابع": 1796243814,
-  "لمباريات": 1796243814,
-  "البريميرليغ": 1796243814,
-  "بالتتابع": 1796243814,
+  "البريميرليغ بالتتابع": 1796246533,
+  "لمباريات": 1796246533,
+  "البريميرليغ": 1796246533,
+  "بالتتابع": 1796246533,
   "محمد وهبي": 1796243808,
   "مدرب منتخب": 1796243808,
   "افضل مدرب": 1796243808,
@@ -710,14 +696,14 @@
   "يينقذذ": 1796245655,
   "الاتلتيي": 1796245655,
   "ضاع هددف": 1796245642,
-  "ممححقق": 1796245642,
+  "ممححقق": 1796246484,
   "دداني": 1796245642,
   "ممستححييل": 1796245638,
   "ضضييعها": 1796245614,
-  "الجوله الثالثه": 1796245926,
-  "نهايه": 1796245926,
-  "الجوله": 1796245926,
-  "الثالثه": 1796245599,
+  "الجوله الثالثه": 1796246657,
+  "نهايه": 1796246657,
+  "الجوله": 1796246657,
+  "الثالثه": 1796246657,
   "عررضييهه مماررتن": 1796245574,
   "مماررتن": 1796245574,
   "بعييدده": 1796245574,
@@ -753,7 +739,21 @@
   "الكره الذهبيه": 1796246173,
   "الافريقيه لافضل": 1796246173,
   "افريقيا لعام": 1796246173,
-  "وللمره الثانيه": 1796246173
+  "وللمره الثانيه": 1796246173,
+  "والعشرون": 1796246657,
+  "الثانيه تواليا": 1796246650,
+  "لابن الاطلس": 1796246650,
+  "الثانيه": 1796246650,
+  "تواليا": 1796246650,
+  "الاطلس": 1796246650,
+  "بدايه": 1796246533,
+  "مماذذا اضضاعت": 1796246529,
+  "مماذذا": 1796246529,
+  "اضضاعت": 1796246529,
+  "ررججل": 1796246484,
+  "ككييف ضاعتت": 1796246477,
+  "ككييف": 1796246477,
+  "ضاعتت": 1796246477
  },
  "match_glossary": {
   "Renato Veiga's": 1796061352.822522,
@@ -857,7 +857,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796246212.096658,
+  "Atlético Madrid": 1796246659.8839078,
   "Florian Wirtz": 1796243019.959525,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -958,14 +958,6 @@
   "African Player": 1796246176.7398114
  },
  "parent_en": {
-  "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl",
-  "393025": "Al Nassr injury update  • Iñigo Martínez has suffered a bruise to the outside of his left knee and is expected to be out for one to two week",
-  "393026": "Manu Koné could leave Roma in January  • Manu Koné has a release clause and is attracting interest from clubs, particularly in England. • A ",
-  "393027": "Álvaro Arbeloa confirms Oscar Bobb absence  • Álvaro Arbeloa confirms Oscar Bobb will be sidelined until January or February.",
-  "393028": "Bayern Munich confirm Jonas Urbig injury  • Bayern Munich announced that Jonas Urbig suffered a skull contusion.",
-  "393029": "Cristiano Ronaldo's historic first Ballon d'Or anniversary  • 18 years ago today, Cristiano Ronaldo won his first-ever Ballon d'Or. • He cla",
-  "393030": "Atlético Madrid squad announced for Barcelona match",
-  "393031": "Florian Wirtz leads the Premier League in big chances created  • Florian Wirtz has created 37 big chances in the Premier League this season,",
   "393032": "Donyell Malen surpasses Ronaldo record in Serie A  • Donyell Malen scored 5 more goals in his first 30 Serie A matches than Ronaldo Nazário ",
   "393033": "AC Milan hit 30 points under Rúben Amorim • AC Milan reached 30 points after 13 matches of the Serie A season, marking their best start sinc",
   "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco ",
@@ -1157,69 +1149,17 @@
   "393288": "Le Normand close to an equalizer  • Le Normand went close to equalizing, resulting in a corner.",
   "393289": "Eintracht Frankfurt 2-1 Borussia Dortmund  ⚽️ Eintracht Frankfurt's second goal comes in the 67th minute. ⚽️ Younes Ben Taleb scored, assist",
   "393290": "Dangerous moment as Atlético Madrid go close to opening the scoring",
-  "393291": "Robin Le Normand hits the crossbar"
+  "393291": "Robin Le Normand hits the crossbar",
+  "393293": "Raphinha chance missed",
+  "393294": "What a chance missed • What a golden opportunity wasted.",
+  "393296": "Unbelievable missed chance",
+  "393297": "Premier League second halves underway  • The second halves of the Premier League matches are now underway.",
+  "393298": "Raphinha!!",
+  "393300": "3+.",
+  "393301": "Ibn al-Atlas secures second straight win",
+  "393302": "Half-time lead for Barcelona against Atlético Madrid  • Barcelona 1-0 Atlético Madrid at the break in La Liga round 23 ⚽ Raphinha scored a p"
  },
  "sent_recent": {
-  "393042": {
-   "msg_id": 16529,
-   "is_media": true,
-   "src_hash": "869e0960bc89",
-   "body_hash": "3645f2afdd01"
-  },
-  "393043": {
-   "msg_id": 16530,
-   "is_media": true,
-   "src_hash": "1e68b2b1042e",
-   "body_hash": "30d5cf07d694"
-  },
-  "393044": {
-   "msg_id": 16531,
-   "is_media": true,
-   "src_hash": "c57b1debbefa",
-   "body_hash": "56b63e60d75b"
-  },
-  "393045": {
-   "msg_id": 16532,
-   "is_media": true,
-   "src_hash": "266b9e0bda87",
-   "body_hash": "13f9820c136a"
-  },
-  "393046": {
-   "msg_id": 16533,
-   "is_media": true,
-   "src_hash": "f81bfbff46d9",
-   "body_hash": "274fefb458e4"
-  },
-  "393047": {
-   "msg_id": 16534,
-   "is_media": true,
-   "src_hash": "fa85321d9427",
-   "body_hash": "e5616b1d177f"
-  },
-  "393048": {
-   "msg_id": 16535,
-   "is_media": true,
-   "src_hash": "6f95e762a1f1",
-   "body_hash": "bcece8f9707d"
-  },
-  "393049": {
-   "msg_id": 16536,
-   "is_media": false,
-   "src_hash": "bd3fd70aa382",
-   "body_hash": "2d91d47feb03"
-  },
-  "393050": {
-   "msg_id": 16537,
-   "is_media": false,
-   "src_hash": "8318377b59f5",
-   "body_hash": "a04592160204"
-  },
-  "393051": {
-   "msg_id": 16538,
-   "is_media": true,
-   "src_hash": "8e04f340334a",
-   "body_hash": "2aebd559c4ad"
-  },
   "393052": {
    "msg_id": 16539,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "63279078203a",
    "body_hash": "e402cef00752"
+  },
+  "393293": {
+   "msg_id": 16745,
+   "is_media": false,
+   "src_hash": "949646e2f9b9",
+   "body_hash": "e387fa8ca7ab"
+  },
+  "393294": {
+   "msg_id": 16746,
+   "is_media": false,
+   "src_hash": "472d13ebe769",
+   "body_hash": "2c3dc6bb1e36"
+  },
+  "393295": {
+   "msg_id": 16747,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393296": {
+   "msg_id": 16748,
+   "is_media": false,
+   "src_hash": "8d562296937b",
+   "body_hash": "fea765e3d881"
+  },
+  "393297": {
+   "msg_id": 16749,
+   "is_media": false,
+   "src_hash": "16cc04b76faa",
+   "body_hash": "ec55c41f17dc"
+  },
+  "393298": {
+   "msg_id": 16750,
+   "is_media": true,
+   "src_hash": "s:15c69c8c030d",
+   "body_hash": "86ff9bed1ca8"
+  },
+  "393299": {
+   "msg_id": 16751,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393300": {
+   "msg_id": 16752,
+   "is_media": false,
+   "src_hash": "s:77de68daecd8",
+   "body_hash": "s:77de68daecd8"
+  },
+  "393301": {
+   "msg_id": 16753,
+   "is_media": true,
+   "src_hash": "f18e46db719f",
+   "body_hash": "46059f5e31df"
+  },
+  "393302": {
+   "msg_id": 16754,
+   "is_media": true,
+   "src_hash": "66692997c98c",
+   "body_hash": "0eab8df20b4f"
   }
  },
  "daily_clubs": {
