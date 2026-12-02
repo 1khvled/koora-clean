@@ -1,14 +1,6 @@
 {
- "offside": 393203,
+ "offside": 393207,
  "seen": [
-  "6816b8754c11",
-  "d57f34280ff0",
-  "s:aaa3d5e34bd2",
-  "s:341d953e69dd",
-  "db215e2c743c",
-  "6e13da81ed96",
-  "c636c29ef93e",
-  "26f32dbb128d",
   "d636894b7b5d",
   "cf31eb4faaac",
   "c13bb8a29fc3",
@@ -300,16 +292,20 @@
   "5b0a315a144e",
   "e20027003e90",
   "7cf9b675c85a",
-  "fdfe6f75002a"
+  "fdfe6f75002a",
+  "2b5c5761e722",
+  "7cfde190c703",
+  "b23ce5d14307",
+  "eb6d11d799fe",
+  "1389854ebb35",
+  "aec3cdaf8d27",
+  "1740982695a4",
+  "92ab5ef8bebb"
  ],
  "seo_msg": 16656,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392964": 16455,
-  "392965": 16456,
-  "392966": 16457,
-  "392968": 16458,
   "392969": 16459,
   "392970": 16462,
   "392972": 16463,
@@ -505,7 +501,11 @@
   "393199": 16672,
   "393200": 16673,
   "393201": 16674,
-  "393202": 16675
+  "393202": 16675,
+  "393204": 16676,
+  "393205": 16677,
+  "393206": 16678,
+  "393207": 16679
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 47,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1796238413,
-  "الجوله": 1796242904,
-  "بعيده": 1796243023,
-  "غاريل كوانساه": 1796240549,
-  "اليكس غارسيا": 1796240549,
-  "غاريل": 1796235421,
-  "كوانساه": 1796235421,
-  "اليكس": 1796235421,
-  "كادت فيني": 1796235393,
-  "لكن تسلل": 1796239301,
-  "تسديده": 1796236015,
-  "بجانب المرمي": 1796235981,
-  "بجانب": 1796238801,
-  "المرمي": 1796235981,
   "ديوماندي يسدد": 1796235734,
   "والدفاع يطلعها": 1796235734,
   "ديوماندي": 1796240681,
@@ -604,7 +590,7 @@
   "غادر الي": 1796237484,
   "غرفه الملابس": 1796237484,
   "قبل نهايه": 1796237484,
-  "الجوله الثالثه": 1796243500,
+  "الجوله الثالثه": 1796243800,
   "الثالثه": 1796242887,
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
@@ -656,11 +642,11 @@
   "المباراه المجنونه": 1796240298,
   "بعد مشاده": 1796240298,
   "وميدينا": 1796240298,
-  "المباراه": 1796241549,
-  "يحقق جايزه": 1796241556,
+  "المباراه": 1796243800,
+  "يحقق جايزه": 1796243808,
   "افضل لاعب": 1796240293,
-  "افريقيا لعام": 1796242609,
-  "ورسميا": 1796242609,
+  "افريقيا لعام": 1796243808,
+  "ورسميا": 1796243808,
   "كريستوفر نكونكو": 1796240263,
   "كريستوفر": 1796240263,
   "نكونكو": 1796240263,
@@ -753,12 +739,23 @@
   "سوي سيرخيو": 1796243553,
   "اغويرو الذي": 1796243553,
   "اوليفر ماكبيرني": 1796243511,
-  "ماكبيرني": 1796243511
+  "ماكبيرني": 1796243511,
+  "البريميرليغ بالتتابع": 1796243814,
+  "لمباريات": 1796243814,
+  "البريميرليغ": 1796243814,
+  "بالتتابع": 1796243814,
+  "محمد وهبي": 1796243808,
+  "مدرب منتخب": 1796243808,
+  "افضل مدرب": 1796243808,
+  "بدايه المباراه": 1796243800,
+  "حفيظ دراجي": 1796243800,
+  "سبوتيفاي كامب": 1796243800,
+  "تشكيله الافضل": 1796243792,
+  "تشكيله": 1796243792,
+  "الافضل": 1796243792,
+  "افريقيا": 1796243792
  },
  "match_glossary": {
-  "Franshisku Farioli's": 1795993553.0773194,
-  "Ghabri Figha": 1795993553.0773194,
-  "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
   "Manchester United": 1796242774.6882074,
@@ -876,7 +873,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796239334.1146407,
+  "Atlético Madrid": 1796243804.176433,
   "Florian Wirtz": 1796243019.959525,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -955,13 +952,12 @@
   "Thierno Barry": 1796243267.572583,
   "Early Everton": 1796243267.572583,
   "Manchester City's": 1796243555.3616593,
-  "Sergio Agüero": 1796243555.3616593
+  "Sergio Agüero": 1796243555.3616593,
+  "Mohamed Ouahbi": 1796243811.1936622,
+  "African Coach": 1796243811.1936622,
+  "Spotify Camp Nou": 1796243804.176433
  },
  "parent_en": {
-  "392950": "Match start: Germany Cup Round of 16  • Bayern Munich vs Hertha Berlin is underway at the Allianz Arena. • The match is being broadcast on A",
-  "392951": "Goal  • Goal scored.",
-  "392952": "Bayern takes the lead  • First Bayern goal",
-  "392953": "Michael Oliseh",
   "392954": "Michael Oliseh stuns Bayern Munich with early goal  ⚽ Michael Oliseh scored the first goal for Bayern Munich in the 2nd minute, giving them ",
   "392957": "Second goal for Bayern  • Second goal for Bayern.",
   "392958": "World-class Kimmich  • Joshua Kimmich put in a world-class display.",
@@ -1157,33 +1153,13 @@
   "393199": "Half-time: Hull City 1-1 Nottingham Forest  ⚽ Oliver McBurnie scored a penalty for Hull City. ⚽ Ryan Yates scored, assisted by Morgan Gibbs-",
   "393200": "Oliver McBurnie equalises for Hull City  ⚽ Oliver McBurnie scored a penalty for Hull City in the 45+10th minute against Nottingham Forest, m",
   "393201": "Erling Haaland makes Manchester City history  • Erling Haaland became Manchester City's second-highest scorer of all time with 178 goals in ",
-  "393202": "Goal replay for Hull  • Goal replay."
+  "393202": "Goal replay for Hull  • Goal replay.",
+  "393204": "Africa best XI for 2026 revealed",
+  "393205": "Barcelona face Atlético Madrid in La Liga  • Barcelona kick off against Atlético Madrid in round 23 of La Liga at the Spotify Camp Nou, broa",
+  "393206": "Mohamed Ouahbi named best coach in Africa  • Mohamed Ouahbi, the Morocco manager, has won the 2026 African Coach of the Year award.",
+  "393207": "Premier League second halves underway"
  },
  "sent_recent": {
-  "392964": {
-   "msg_id": 16455,
-   "is_media": false,
-   "src_hash": "a0fde28276cd",
-   "body_hash": "d17bf9a0f4a6"
-  },
-  "392965": {
-   "msg_id": 16456,
-   "is_media": false,
-   "src_hash": "ab7b8cb068ed",
-   "body_hash": "2bc7ac5a4870"
-  },
-  "392966": {
-   "msg_id": 16457,
-   "is_media": true,
-   "src_hash": "917ea556cc38",
-   "body_hash": "ab336a9a4c36"
-  },
-  "392968": {
-   "msg_id": 16458,
-   "is_media": true,
-   "src_hash": "069a24e8c16c",
-   "body_hash": "39bba153e896"
-  },
   "392969": {
    "msg_id": 16459,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "7cf9b675c85a",
    "body_hash": "fdfe6f75002a"
+  },
+  "393204": {
+   "msg_id": 16676,
+   "is_media": true,
+   "src_hash": "2b5c5761e722",
+   "body_hash": "7cfde190c703"
+  },
+  "393205": {
+   "msg_id": 16677,
+   "is_media": true,
+   "src_hash": "b23ce5d14307",
+   "body_hash": "eb6d11d799fe"
+  },
+  "393206": {
+   "msg_id": 16678,
+   "is_media": true,
+   "src_hash": "1389854ebb35",
+   "body_hash": "aec3cdaf8d27"
+  },
+  "393207": {
+   "msg_id": 16679,
+   "is_media": false,
+   "src_hash": "1740982695a4",
+   "body_hash": "92ab5ef8bebb"
   }
  },
  "daily_clubs": {
