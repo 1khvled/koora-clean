@@ -1,18 +1,6 @@
 {
- "offside": 393467,
+ "offside": 393476,
  "seen": [
-  "0ef1e99229b0",
-  "ffd06574cbde",
-  "1ffa4e7e3a15",
-  "c4a081a9392c",
-  "1aec68d25c59",
-  "0cd92cd8e014",
-  "0afe4c414e74",
-  "ec6ac26dd779",
-  "1688edba459e",
-  "754c94fbec34",
-  "s:db2e8ddca840",
-  "s:b5f2b0169bf9",
   "22d61fe77fa7",
   "55bd4d23cccc",
   "57c8bdc28b3b",
@@ -300,21 +288,24 @@
   "s:4d4677688eee",
   "s:7a92f3d26362",
   "b4b489025f8d",
-  "c5d0a56f3cc6"
+  "c5d0a56f3cc6",
+  "ea209b777d58",
+  "0e77ee916056",
+  "92614ffc5ed4",
+  "723c5cd7e4bf",
+  "2179f0642b77",
+  "aacff1344982",
+  "b3e546282854",
+  "adedbbba9a9f",
+  "55f69cb2925d",
+  "e02e29b51d7b",
+  "13effb35ff13",
+  "ff527816adfb"
  ],
- "seo_msg": 16875,
+ "seo_msg": 16896,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393195": 16669,
-  "393196": 16670,
-  "393197": 16671,
-  "393199": 16672,
-  "393200": 16673,
-  "393201": 16674,
-  "393202": 16675,
-  "393204": 16676,
-  "393205": 16677,
   "393206": 16678,
   "393207": 16679,
   "393208": 16680,
@@ -505,7 +496,16 @@
   "393464": 16883,
   "393465": 16884,
   "393466": 16885,
-  "393467": 16886
+  "393467": 16886,
+  "393468": 16887,
+  "393469": 16888,
+  "393470": 16889,
+  "393471": 16890,
+  "393472": 16891,
+  "393473": 16892,
+  "393474": 16893,
+  "393475": 16894,
+  "393476": 16895
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 15
+   "ok": 41,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
-   "fail": 48
+   "ok": 11,
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,40 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نهايه المباراه": 1796250996,
-  "المباراه": 1796251045,
-  "برادلي باركولا": 1796247195,
-  "فيكتور مونيوث": 1796247195,
-  "ويلسون ايسيدور": 1796247195,
-  "تراي هيوم": 1796247195,
-  "فالنتين باركو": 1796247169,
-  "ويليان": 1796247169,
-  "فالنتين": 1796247169,
-  "باركو": 1796247169,
-  "باركولا": 1796247531,
-  "برادلي": 1796247138,
-  "بدون اسيسست": 1796247134,
-  "اسيسست": 1796250406,
-  "قاتله": 1796247130,
-  "ريمونتادا قاتله": 1796247095,
-  "ريمونتادا": 1796247095,
-  "جواو غوميز": 1796247929,
-  "غوميز": 1796247929,
-  "جان اوزون": 1796248044,
-  "اوزون": 1796247780,
-  "هال سيتي": 1796247749,
-  "ريان ييتس": 1796247749,
-  "مورغان غيبس": 1796247749,
-  "اعاده": 1796249814,
-  "فيليب جاك": 1796247626,
-  "منتصف الملعب": 1796247626,
-  "كريمونيزي": 1796248525,
-  "فيليب": 1796247626,
-  "منتصف": 1796247626,
-  "الملعب": 1796247626,
-  "القاتل": 1796247531,
-  "باركولا القاتل": 1796247531,
-  "هددف بممارركه": 1796248074,
   "لامميين الممعتادده": 1796248074,
   "بممارركه": 1796248074,
   "الممعتادده": 1796248074,
@@ -723,7 +689,7 @@
   "ممححقق": 1796250866,
   "الالممانيي": 1796250866,
   "اديمي كييف": 1796250862,
-  "اديمي": 1796250862,
+  "اديمي": 1796251341,
   "حفيظ دراجي": 1796250783,
   "دراجي": 1796250783,
   "ادديممي تسدديدده": 1796250771,
@@ -753,10 +719,43 @@
   "الثالثه": 1796250996,
   "قبلها تسلل": 1796250989,
   "قبلها": 1796250989,
-  "ججنون": 1796250982
+  "ججنون": 1796250982,
+  "لاعب ذكي": 1796251406,
+  "بالطبع هناك": 1796251406,
+  "يحتاج فيها": 1796251406,
+  "الي الضغط": 1796251406,
+  "بالقدر نفسه": 1796251406,
+  "كان متواجدا": 1796251406,
+  "بعد ثلاثه": 1796251401,
+  "تعادلات متتاليه": 1796251401,
+  "الفارق يتقلص": 1796251401,
+  "الي اربعه": 1796251401,
+  "نقاط ومع": 1796251401,
+  "الي خمسه": 1796251401,
+  "اخر اربع": 1796251396,
+  "مباريات متتاليه": 1796251396,
+  "جميع المسابقات": 1796251396,
+  "يتعادل": 1796251396,
+  "مباريات": 1796251396,
+  "متتاليه": 1796251396,
+  "لوك شاو": 1796251379,
+  "يستحق التواجد": 1796251379,
+  "المركز قبل": 1796251379,
+  "الاخير بجدول": 1796251379,
+  "يستحق": 1796251379,
+  "التواجد": 1796251379,
+  "افضل فريبق": 1796251374,
+  "الوقت الحالي": 1796251374,
+  "فريبق": 1796251374,
+  "الوقت": 1796251374,
+  "الحالي": 1796251374,
+  "ابو تريكه": 1796251341,
+  "انت عاوز": 1796251341,
+  "قلمين ياض": 1796251341,
+  "تريكه": 1796251341,
+  "قلمين": 1796251341
  },
  "match_glossary": {
-  "Alberto Pereiro": 1796145817.4973998,
   "Real Sociedad": 1796241545.212045,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
@@ -806,7 +805,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796251046.4043896,
+  "Lamine Yamal": 1796251407.7097719,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -834,7 +833,7 @@
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796247188.396826,
-  "Manchester City": 1796246876.2934637,
+  "Manchester City": 1796251402.8288207,
   "Leeds United": 1796246876.2934637,
   "Hull City": 1796247752.6855237,
   "Nottingham Forest": 1796247752.6855237,
@@ -843,7 +842,7 @@
   "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796245928.340724,
-  "Newcastle United": 1796249886.1890457,
+  "Newcastle United": 1796251398.0321758,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
@@ -875,7 +874,7 @@
   "Wilson Isidor": 1796243019.959525,
   "Trai Hume": 1796242403.2757158,
   "Eintracht Frankfurt": 1796248046.7005696,
-  "Borussia Dortmund": 1796248046.7005696,
+  "Borussia Dortmund": 1796251398.0321758,
   "Jonathan Burkardt": 1796248046.7005696,
   "Hassan Alaidros": 1796242774.6882074,
   "James' Park": 1796242774.6882074,
@@ -904,7 +903,7 @@
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796251168.7402637,
+  "Manchester United": 1796251381.1001267,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -940,7 +939,7 @@
   "Lee Kang-in": 1796248357.1002274,
   "Dani Olmo": 1796250999.643394,
   "Disallowed Atlético": 1796249025.3415582,
-  "Luke Shaw": 1796249886.1890457,
+  "Luke Shaw": 1796251381.1001267,
   "Late Manchester United": 1796249490.904319,
   "Bryan Mbeumo": 1796249490.904319,
   "First Manchester United": 1796249448.3173988,
@@ -955,15 +954,10 @@
   "Late Atlético Madrid": 1796250470.2751632,
   "Jonathan David": 1796250999.643394,
   "Ademi Keiv": 1796250863.5463285,
-  "Hafiz Draji": 1796250856.9740095
+  "Hafiz Draji": 1796250856.9740095,
+  "Abou Trika": 1796251370.7354238
  },
  "parent_en": {
-  "393166": "Sundowns named Africa's best club  • Mamelodi Sundowns won the 2026 African Club of the Year award.",
-  "393176": "Manchester City lead Leeds United  • Second goal for Manchester City against Leeds United [2-0].",
-  "393177": "Haaland  • Haaland assisted by Ndiaye",
-  "393178": "Manchester City double their lead against Leeds United  • 40th minute: Manchester City lead Leeds United 2-0. ⚽ Erling Haaland scored, assis",
-  "393179": "Nottingham Forest trail Hull City  • Hull City scored the first goal against Nottingham Forest to lead 1-0.",
-  "393180": "Ryan Yates scores, assisted by Morgan Gibbs-White",
   "393181": "Haaland goal replay",
   "393182": "Ryan Yates opens the scoring for Nottingham Forest against Hull City  • ⚽️ Ryan Yates scored in the 43rd minute, assisted by Morgan Gibbs-Wh",
   "393183": "Premier League Matchday 13 Kick-Offs  • Newcastle United vs Manchester United: beIN SPORTS 2, Hassan Alaidros, St James' Park. • Brentford v",
@@ -1157,63 +1151,15 @@
   "393461": "Late equalizer slips away  • Equalizer missed late on.",
   "393462": "Lamine Yamal named man of the match",
   "393463": "End",
-  "393467": "Manchester United sets unwanted club record  • Manchester United registered their lowest points tally after 13 Premier League games since th"
+  "393467": "Manchester United sets unwanted club record  • Manchester United registered their lowest points tally after 13 Premier League games since th",
+  "393471": "Abou Trika comments on Ademi  • Abou Trika told Ademi: \"You want a couple of slaps, kid.\"",
+  "393472": "Oblak hails Barcelona as the current best team  • Oblak stated that Barcelona are the best team right now.",
+  "393473": "Luke Shaw slams Manchester United league position  • Luke Shaw admitted that Manchester United do not deserve to be sitting second from bott",
+  "393474": "Arsenal draw four on the bounce  • Newcastle United 2-2 Arsenal. • Arsenal 1-1 Borussia Dortmund. • Arsenal 2-2 Manchester City. • Brentford",
+  "393475": "Arsenal lead shrinks after three draws  • Arsenal's lead at the top of the Premier League is down to four points over Manchester City and fi",
+  "393476": "Pedri praises Lamine Yamal defensive shift  • Pedri hailed Lamine Yamal as a very smart player, noting that while he does not always need to"
  },
  "sent_recent": {
-  "393195": {
-   "msg_id": 16669,
-   "is_media": true,
-   "src_hash": "934dd821cedf",
-   "body_hash": "2f92121732ca"
-  },
-  "393196": {
-   "msg_id": 16670,
-   "is_media": true,
-   "src_hash": "fe433e9c5ae8",
-   "body_hash": "b38190aa9a37"
-  },
-  "393197": {
-   "msg_id": 16671,
-   "is_media": false,
-   "src_hash": "42448d5fbbd5",
-   "body_hash": "6c7eda93d236"
-  },
-  "393199": {
-   "msg_id": 16672,
-   "is_media": true,
-   "src_hash": "ffefddb41cf0",
-   "body_hash": "1fd206f8d563"
-  },
-  "393200": {
-   "msg_id": 16673,
-   "is_media": true,
-   "src_hash": "aac583ba8a0e",
-   "body_hash": "d923b0a2a038"
-  },
-  "393201": {
-   "msg_id": 16674,
-   "is_media": true,
-   "src_hash": "5b0a315a144e",
-   "body_hash": "e20027003e90"
-  },
-  "393202": {
-   "msg_id": 16675,
-   "is_media": true,
-   "src_hash": "7cf9b675c85a",
-   "body_hash": "fdfe6f75002a"
-  },
-  "393204": {
-   "msg_id": 16676,
-   "is_media": true,
-   "src_hash": "2b5c5761e722",
-   "body_hash": "7cfde190c703"
-  },
-  "393205": {
-   "msg_id": 16677,
-   "is_media": true,
-   "src_hash": "b23ce5d14307",
-   "body_hash": "eb6d11d799fe"
-  },
   "393206": {
    "msg_id": 16678,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": true,
    "src_hash": "b4b489025f8d",
    "body_hash": "c5d0a56f3cc6"
+  },
+  "393468": {
+   "msg_id": 16887,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393469": {
+   "msg_id": 16888,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393470": {
+   "msg_id": 16889,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393471": {
+   "msg_id": 16890,
+   "is_media": true,
+   "src_hash": "ea209b777d58",
+   "body_hash": "0e77ee916056"
+  },
+  "393472": {
+   "msg_id": 16891,
+   "is_media": true,
+   "src_hash": "92614ffc5ed4",
+   "body_hash": "723c5cd7e4bf"
+  },
+  "393473": {
+   "msg_id": 16892,
+   "is_media": true,
+   "src_hash": "2179f0642b77",
+   "body_hash": "aacff1344982"
+  },
+  "393474": {
+   "msg_id": 16893,
+   "is_media": true,
+   "src_hash": "b3e546282854",
+   "body_hash": "adedbbba9a9f"
+  },
+  "393475": {
+   "msg_id": 16894,
+   "is_media": true,
+   "src_hash": "55f69cb2925d",
+   "body_hash": "e02e29b51d7b"
+  },
+  "393476": {
+   "msg_id": 16895,
+   "is_media": true,
+   "src_hash": "13effb35ff13",
+   "body_hash": "ff527816adfb"
   }
  },
  "daily_clubs": {
