@@ -1,14 +1,6 @@
 {
- "offside": 393086,
+ "offside": 393094,
  "seen": [
-  "8b5294f59072",
-  "d77ac009e3cd",
-  "fb7d93040c4d",
-  "8d99f224585b",
-  "8034549e5b70",
-  "28e15cc46b19",
-  "e5ceb5678b1a",
-  "f90aa434a874",
   "cf5fdb93b962",
   "184a3a1c1603",
   "b06c170e747c",
@@ -300,16 +292,20 @@
   "709f54cb3251",
   "861e9857baab",
   "e7d630551f6b",
-  "c0625834b30f"
+  "c0625834b30f",
+  "080e5d142f97",
+  "5a84c6a7c662",
+  "703f47ef5225",
+  "068e1ee26c1a",
+  "7d8407578e1b",
+  "c152b0029115",
+  "debd854093f6",
+  "0a2a288dfa65"
  ],
  "seo_msg": 16554,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392852": 16346,
-  "392854": 16347,
-  "392855": 16348,
-  "392857": 16349,
   "392858": 16350,
   "392859": 16351,
   "392856": 16352,
@@ -505,7 +501,11 @@
   "393083": 16566,
   "393084": 16567,
   "393085": 16568,
-  "393086": 16569
+  "393086": 16569,
+  "393088": 16570,
+  "393090": 16571,
+  "393092": 16572,
+  "393094": 16573
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 51,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -677,8 +677,8 @@
   "اصابه الرباط": 1796223807,
   "جيوفاني": 1796223807,
   "الرسميه لمواجهه": 1796230287,
-  "تشكيله": 1796238106,
-  "الرسميه": 1796238106,
+  "تشكيله": 1796238408,
+  "الرسميه": 1796238408,
   "المرشحون لجايزه": 1796231917,
   "لاعب شهر": 1796231917,
   "نادي ايه": 1796231917,
@@ -699,7 +699,7 @@
   "اللاعبين": 1796234493,
   "بدايه المباراه": 1796234812,
   "خليل البلوشي": 1796234812,
-  "بدايه": 1796234812,
+  "بدايه": 1796238413,
   "الجوله": 1796237478,
   "بعيده": 1796235123,
   "غاريل كوانساه": 1796235421,
@@ -721,8 +721,8 @@
   "وتصدي الحارس": 1796235975,
   "وتصدي": 1796235975,
   "الحارس": 1796235975,
-  "تشكيله الفريقين": 1796238106,
-  "الفريقين": 1796238106,
+  "تشكيله الفريقين": 1796238408,
+  "الفريقين": 1796238408,
   "هال سيتي": 1796235711,
   "فوريست": 1796235711,
   "مطالبات بجزاء": 1796236042,
@@ -756,8 +756,6 @@
   "لغرفه": 1796237473
  },
  "match_glossary": {
-  "Donyell Malen": 1796209723.37898,
-  "Manu Koné": 1796205700.369148,
   "Viktor Gyökeres": 1795975702.330788,
   "Mateo Kovačić": 1795975795.2153738,
   "Rolex GMT-Master": 1795975791.7313638,
@@ -813,7 +811,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796207492.881896,
+  "Manchester United": 1796238403.8963783,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796236661.624724,
@@ -955,13 +953,11 @@
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
-  "José Mourinho": 1796237496.043649
+  "José Mourinho": 1796237496.043649,
+  "Aston Villa": 1796238410.6760752,
+  "Newcastle United": 1796238403.8963783
  },
  "parent_en": {
-  "392845": "Confirmed starting lineups for Beşiktaş against Galatasaray  • Official starting XIs announced for Beşiktaş versus Galatasaray.",
-  "392848": "Trabzonspor lead Göztepe  • Trabzonspor scored the first goal against Göztepe to make it 1-0.",
-  "392849": "Ernest Muçi scores, assisted by Mohamed Salah  • Ernest Muçi scored, assisted by Mohamed Salah",
-  "392850": "Trabzonspor take the lead against Göztepe  • Ernest Muçi scored the opening goal in the 47th minute, assisted by Mohamed Salah, making it 1-",
   "392851": "Replay of Trabzonspor goal created by Mohamed Salah  • Goal replay featuring the assist by Mohamed Salah",
   "392852": "❤️❤️",
   "392854": "Three goals in under four minutes in Atalanta and Lecce game  • Three goals were scored in under four minutes during the match between Atala",
@@ -1157,33 +1153,13 @@
   "393083": "Mourinho heads down the tunnel  • Mourinho left for the dressing room.",
   "393084": "Real Sociedad and Real Madrid level at half-time  • Real Sociedad 0-0 Real Madrid at the break",
   "393085": "José Mourinho heads down the tunnel early  • José Mourinho walked off to the dressing room before the half ended.",
-  "393086": "Brentford and Arsenal official lineups"
+  "393086": "Brentford and Arsenal official lineups",
+  "393088": "Confirmed lineups for Bournemouth against Brighton  • Official starting XIs for Bournemouth against Brighton.",
+  "393090": "Official starting XIs for Newcastle United against Manchester United  • Newcastle United and Manchester United have announced their official",
+  "393092": "Aston Villa and Everton confirm starting XIs  • Official starting lineups for Aston Villa against Everton.",
+  "393094": "Second half underway"
  },
  "sent_recent": {
-  "392852": {
-   "msg_id": 16346,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "392854": {
-   "msg_id": 16347,
-   "is_media": true,
-   "src_hash": "55287146d2f0",
-   "body_hash": "bb568450cf12"
-  },
-  "392855": {
-   "msg_id": 16348,
-   "is_media": true,
-   "src_hash": "1a50919eccd6",
-   "body_hash": "c133e71872aa"
-  },
-  "392857": {
-   "msg_id": 16349,
-   "is_media": true,
-   "src_hash": "39625cd6ce3c",
-   "body_hash": "ef475542be92"
-  },
   "392858": {
    "msg_id": 16350,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "e7d630551f6b",
    "body_hash": "c0625834b30f"
+  },
+  "393088": {
+   "msg_id": 16570,
+   "is_media": true,
+   "src_hash": "080e5d142f97",
+   "body_hash": "5a84c6a7c662"
+  },
+  "393090": {
+   "msg_id": 16571,
+   "is_media": true,
+   "src_hash": "703f47ef5225",
+   "body_hash": "068e1ee26c1a"
+  },
+  "393092": {
+   "msg_id": 16572,
+   "is_media": true,
+   "src_hash": "7d8407578e1b",
+   "body_hash": "c152b0029115"
+  },
+  "393094": {
+   "msg_id": 16573,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
   }
  },
  "daily_clubs": {
