@@ -1,22 +1,6 @@
 {
- "offside": 393276,
+ "offside": 393286,
  "seen": [
-  "9675007e2e1a",
-  "8f6ea16d66bc",
-  "296f4eb99474",
-  "fc30d9609b7b",
-  "9ee0285bdf92",
-  "e888f791c24b",
-  "f315adc53d6f",
-  "52563b1c8da7",
-  "5b6664352a2e",
-  "e626c6548447",
-  "c102b53a52e7",
-  "572becb09765",
-  "fd7e5951165e",
-  "37d62373adeb",
-  "77d8d733fedc",
-  "483e88276f51",
   "d8cb71ee1f4c",
   "d7a2028d00a6",
   "351cb3dac071",
@@ -300,22 +284,28 @@
   "b8347441ab84",
   "0fb5eb1cab6a",
   "ef656bc1e592",
-  "ce889db1b3e6"
+  "ce889db1b3e6",
+  "a51c98a3cb98",
+  "b8908f58ec80",
+  "86741a8176a5",
+  "63e14a84ef10",
+  "80e2a0fcf26b",
+  "d3720638a54f",
+  "7fa7b0528f17",
+  "a836b7f88e27",
+  "fe9c14a6b64f",
+  "987828fe4180",
+  "88aa3e257f03",
+  "4fa1abc2359b",
+  "a1df9779d74a",
+  "92ba865ea00a",
+  "s:89b36c098648",
+  "0961b78c837e"
  ],
- "seo_msg": 16716,
+ "seo_msg": 16738,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393025": 16511,
-  "393026": 16512,
-  "393027": 16513,
-  "393028": 16514,
-  "393029": 16515,
-  "393030": 16516,
-  "393031": 16517,
-  "393032": 16518,
-  "393033": 16519,
-  "393035": 16520,
   "393036": 16522,
   "393037": 16523,
   "393038": 16524,
@@ -505,7 +495,17 @@
   "393273": 16724,
   "393274": 16725,
   "393275": 16726,
-  "393276": 16727
+  "393276": 16727,
+  "393277": 16728,
+  "393278": 16729,
+  "393279": 16730,
+  "393280": 16731,
+  "393281": 16732,
+  "393282": 16733,
+  "393283": 16734,
+  "393284": 16735,
+  "393285": 16736,
+  "393286": 16737
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,63 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 47,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 39
+   "ok": 12,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 19,
-   "fail": 37
+   "fail": 38
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 16,
-   "fail": 35
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "للريال": 1796239907,
-  "كريستيان كوفاني": 1796239876,
-  "غيلا دوي": 1796239876,
-  "كريستيان": 1796239876,
-  "كوفاني": 1796239876,
-  "اعاده": 1796245020,
-  "الرابع مدريد": 1796240342,
-  "الرابع": 1796240342,
-  "غرودا وميدينا": 1796240298,
-  "المباراه المجنونه": 1796240298,
-  "بعد مشاده": 1796240298,
-  "وميدينا": 1796240298,
-  "المباراه": 1796243800,
-  "يحقق جايزه": 1796243808,
-  "افضل لاعب": 1796240293,
-  "افريقيا لعام": 1796243808,
   "ورسميا": 1796243808,
   "كريستوفر نكونكو": 1796240263,
   "كريستوفر": 1796240263,
@@ -639,7 +623,7 @@
   "الفار": 1796243046,
   "بعيده برونو": 1796243023,
   "برونو": 1796243023,
-  "الممتاز": 1796245599,
+  "الممتاز": 1796245926,
   "فيكتور مونيوز": 1796243018,
   "جول\r\n\r\nالتععاددل": 1796244434,
   "اوليفر ماكبورني": 1796243500,
@@ -647,8 +631,8 @@
   "اوليفر": 1796243511,
   "اوبراين": 1796243239,
   "ثيرنو": 1796243239,
-  "جيك اوبراين": 1796243239,
-  "ثيرنو باري": 1796243239,
+  "جيك اوبراين": 1796245926,
+  "ثيرنو باري": 1796245926,
   "جاك اوبراين": 1796243234,
   "اسيست ثيرنو": 1796243234,
   "لقطه طريفه": 1796243193,
@@ -700,7 +684,7 @@
   "لامين قبلها": 1796244390,
   "مجهود": 1796244390,
   "خرافي": 1796244390,
-  "لامين": 1796244390,
+  "لامين": 1796245935,
   "وتصصطدمم بالددفاعع": 1796244383,
   "تسدديدده": 1796244383,
   "وتصصطدمم": 1796244383,
@@ -723,8 +707,8 @@
   "يينفذذ": 1796245497,
   "الاوول": 1796245497,
   "وتذذهب ركنييهه": 1796245492,
-  "وتذذهب": 1796245492,
-  "ركنييهه": 1796245492,
+  "وتذذهب": 1796245985,
+  "ركنييهه": 1796245985,
   "جوولييانوو ييصووب": 1796245487,
   "وسسهلهه لغارسييا": 1796245487,
   "جوولييانوو": 1796245487,
@@ -747,16 +731,31 @@
   "دداني": 1796245642,
   "ممستححييل": 1796245638,
   "ضضييعها": 1796245614,
-  "الجوله الثالثه": 1796245599,
-  "نهايه": 1796245599,
-  "الجوله": 1796245599,
+  "الجوله الثالثه": 1796245926,
+  "نهايه": 1796245926,
+  "الجوله": 1796245926,
   "الثالثه": 1796245599,
   "عررضييهه مماررتن": 1796245574,
   "مماررتن": 1796245574,
-  "بعييدده": 1796245574
+  "بعييدده": 1796245574,
+  "اصابه غارسيا": 1796245989,
+  "اصابه": 1796245989,
+  "غارسيا": 1796245989,
+  "ييعرضض وتذذهب": 1796245985,
+  "ييعرضض": 1796245985,
+  "انذار لامين": 1796245935,
+  "انذار": 1796245935,
+  "الفارق اصبح": 1796245931,
+  "ثلاث نقاط": 1796245931,
+  "بين اخر": 1796245931,
+  "مراكز النجاه": 1796245931,
+  "يسقط الي": 1796245931,
+  "التشامبيونشيب بالفعل": 1796245931,
+  "انذارر لامميين": 1796245922,
+  "انذارر": 1796245922,
+  "لامميين": 1796245922
  },
  "match_glossary": {
-  "Gürsel Aksel Stadium": 1796054787.8870792,
   "Amer Al-Khudairi": 1796055695.0665264,
   "Paris Saint-Germain": 1796149166.2235591,
   "Désiré Doué": 1796057138.6892807,
@@ -856,7 +855,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796162608.6489832,
+  "Lamine Yamal": 1796245958.716145,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -892,7 +891,7 @@
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
-  "Aston Villa": 1796244470.7098873,
+  "Aston Villa": 1796245928.340724,
   "Newcastle United": 1796245601.7133448,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
@@ -939,7 +938,7 @@
   "Victor Muñoz": 1796243019.959525,
   "Trey Hume": 1796243019.959525,
   "Oliver McBurnie": 1796243548.7369943,
-  "Jake O'Brien": 1796243267.572583,
+  "Jake O'Brien": 1796245928.340724,
   "Thierno Barry": 1796243267.572583,
   "Early Everton": 1796243267.572583,
   "Manchester City's": 1796243555.3616593,
@@ -954,18 +953,11 @@
   "Malick Thiaw": 1796245601.7133448,
   "Eberechi Eze": 1796245590.905727,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796245601.7133448,
-  "Hove Albion": 1796245584.1285272
+  "Manchester United": 1796245932.5917988,
+  "Hove Albion": 1796245584.1285272,
+  "Therno Barry": 1796245928.340724
  },
  "parent_en": {
-  "393008": "Coventry City double their lead against Ipswich Town  • Second goal: Coventry City against Ipswich Town [2-0]",
-  "393009": "Brandon Thomas-Asante hits a double  • Brandon Thomas-Asante scored a brace.",
-  "393010": "Rodoni assist  • Rudoni provided an assist.",
-  "393011": "Coventry City double lead against Ipswich Town  • Brandon Thomas-Asante scored the second goal for Coventry City against Ipswich Town in the",
-  "393013": "Penalty for Genoa against Inter Milan in the 90+3 minute  • Handball on Jan Bijol",
-  "393014": "Messias misses from the spot  • Messias misses as Provedel makes the save.",
-  "393015": "Coventry City claim 2-0 win over Ipswich Town  • Brandon Thomas-Asante scored for Coventry City. • Brandon Thomas-Asante scored, assisted by",
-  "393016": "🚨🇮🇹| End of the match [Italy Cup - Round of 16]:  • [⚽️] Inter Milan 1-0 Genoa [⚽️]  🇫🇷⚽️ Benjamin Pavard 🅰 Henrikh Mkhitaryan.  ⚽️📊 Junior ",
   "393017": "Inter Milan advance in Italy Cup  • Inter Milan reach the quarter-finals of the Italy Cup to face the winner of Bologna and Palermo.",
   "393018": "Penalty incident against Inter",
   "393020": "Messias misses penalty",
@@ -1157,69 +1149,17 @@
   "393273": "Olmo misses a huge chance  • Olmo missed the opportunity.",
   "393274": "No way!",
   "393275": "Dani missed a clear chance",
-  "393276": "Oblak saves Atlético"
+  "393276": "Oblak saves Atlético",
+  "393277": "Second chance missed  • The second goal was missed.",
+  "393278": "Lammens cautioned  • Lammens received a yellow card.",
+  "393279": "Half-time lead for Everton against Aston Villa  • Jake O'Brien scored, assisted by Therno Barry to put Everton 1-0 up against Aston Villa at",
+  "393280": "Manchester United face relegation danger  • Manchester United are now just three points above the relegation zone and face the threat of dro",
+  "393281": "Lamine Yamal cautioned  • Lamine Yamal received a yellow card.",
+  "393283": "Olmo cross deflected out for a corner  • Olmo delivers a cross that goes out for a corner.",
+  "393284": "Garcia injury update",
+  "393285": "He comes back."
  },
  "sent_recent": {
-  "393025": {
-   "msg_id": 16511,
-   "is_media": true,
-   "src_hash": "b679a051b10f",
-   "body_hash": "0e37d4e9895f"
-  },
-  "393026": {
-   "msg_id": 16512,
-   "is_media": true,
-   "src_hash": "4d352a904714",
-   "body_hash": "8fe61a0a8df5"
-  },
-  "393027": {
-   "msg_id": 16513,
-   "is_media": true,
-   "src_hash": "aa512d4b777a",
-   "body_hash": "cca98ef3d684"
-  },
-  "393028": {
-   "msg_id": 16514,
-   "is_media": true,
-   "src_hash": "4f232f3bbe9e",
-   "body_hash": "9e93273ab147"
-  },
-  "393029": {
-   "msg_id": 16515,
-   "is_media": true,
-   "src_hash": "3157f2593fb0",
-   "body_hash": "baff89b1f0c6"
-  },
-  "393030": {
-   "msg_id": 16516,
-   "is_media": true,
-   "src_hash": "99581ac22e7b",
-   "body_hash": "432789cb0435"
-  },
-  "393031": {
-   "msg_id": 16517,
-   "is_media": true,
-   "src_hash": "a83e449701d0",
-   "body_hash": "c69218a34854"
-  },
-  "393032": {
-   "msg_id": 16518,
-   "is_media": true,
-   "src_hash": "1e22c4aceea4",
-   "body_hash": "be1856b8e97e"
-  },
-  "393033": {
-   "msg_id": 16519,
-   "is_media": true,
-   "src_hash": "8ee803343cdc",
-   "body_hash": "d67c86de160a"
-  },
-  "393035": {
-   "msg_id": 16520,
-   "is_media": true,
-   "src_hash": "10b1abd8fa0d",
-   "body_hash": "edbdc7a70ffc"
-  },
   "393036": {
    "msg_id": 16522,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "ef656bc1e592",
    "body_hash": "ce889db1b3e6"
+  },
+  "393277": {
+   "msg_id": 16728,
+   "is_media": true,
+   "src_hash": "a51c98a3cb98",
+   "body_hash": "b8908f58ec80"
+  },
+  "393278": {
+   "msg_id": 16729,
+   "is_media": false,
+   "src_hash": "86741a8176a5",
+   "body_hash": "63e14a84ef10"
+  },
+  "393279": {
+   "msg_id": 16730,
+   "is_media": true,
+   "src_hash": "80e2a0fcf26b",
+   "body_hash": "d3720638a54f"
+  },
+  "393280": {
+   "msg_id": 16731,
+   "is_media": true,
+   "src_hash": "7fa7b0528f17",
+   "body_hash": "a836b7f88e27"
+  },
+  "393281": {
+   "msg_id": 16732,
+   "is_media": true,
+   "src_hash": "fe9c14a6b64f",
+   "body_hash": "987828fe4180"
+  },
+  "393282": {
+   "msg_id": 16733,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393283": {
+   "msg_id": 16734,
+   "is_media": false,
+   "src_hash": "88aa3e257f03",
+   "body_hash": "4fa1abc2359b"
+  },
+  "393284": {
+   "msg_id": 16735,
+   "is_media": false,
+   "src_hash": "a1df9779d74a",
+   "body_hash": "92ba865ea00a"
+  },
+  "393285": {
+   "msg_id": 16736,
+   "is_media": false,
+   "src_hash": "s:89b36c098648",
+   "body_hash": "0961b78c837e"
+  },
+  "393286": {
+   "msg_id": 16737,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
