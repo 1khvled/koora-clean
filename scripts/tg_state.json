@@ -1,22 +1,6 @@
 {
- "offside": 393323,
+ "offside": 393336,
  "seen": [
-  "19d9c897cd36",
-  "a09f5c165cdf",
-  "20fc242abaa6",
-  "06e71983f9b5",
-  "4c586f04aeed",
-  "4781752627ec",
-  "f2342ea25d29",
-  "9395b33aeb6b",
-  "ecbb8b33f7ab",
-  "edaa6a2ae8e6",
-  "62ae807a93b0",
-  "83b27dae6c7d",
-  "62984fc31c38",
-  "28f038e33eda",
-  "1517c585d819",
-  "98263674fe2c",
   "s:1f52894e828e",
   "f9e7b806b580",
   "8bc0130c6879",
@@ -300,22 +284,28 @@
   "0a468bb4f1e8",
   "2bef546ff35f",
   "e6d5e216fc11",
-  "3e7116a844d5"
+  "3e7116a844d5",
+  "d6e251336a77",
+  "0b6cd4ca118c",
+  "1c705df87bee",
+  "a9e6ad01f570",
+  "3ee4d8af3171",
+  "7d6c78867f2d",
+  "a680c65bcc9e",
+  "2f9e60e694b3",
+  "84112e42ff6c",
+  "8ff453ddd398",
+  "e4221cbcbdfb",
+  "ce780c6b2de3",
+  "75d0230cb3e4",
+  "42af78e04bbd",
+  "265fbd5fe692",
+  "f0d5e9b0ff8e"
  ],
- "seo_msg": 16765,
+ "seo_msg": 16787,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393076": 16561,
-  "393079": 16562,
-  "393080": 16563,
-  "393081": 16564,
-  "393082": 16565,
-  "393083": 16566,
-  "393084": 16567,
-  "393085": 16568,
-  "393086": 16569,
-  "393088": 16570,
   "393090": 16571,
   "393092": 16572,
   "393094": 16573,
@@ -505,7 +495,17 @@
   "393320": 16773,
   "393321": 16774,
   "393322": 16775,
-  "393323": 16776
+  "393323": 16776,
+  "393324": 16777,
+  "393326": 16778,
+  "393327": 16779,
+  "393328": 16780,
+  "393330": 16781,
+  "393331": 16782,
+  "393332": 16783,
+  "393334": 16784,
+  "393335": 16785,
+  "393336": 16786
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,63 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 37,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 45
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 39
+   "ok": 12,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 17,
-   "fail": 40
+   "fail": 42
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 43
+   "ok": 13,
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
+   "ok": 21,
    "fail": 38
   }
  },
  "unknown_ar_names": {
-  "ندديياي": 1796242639,
-  "جول\r\n\r\nالثثانيي": 1796242617,
-  "الثثانيي": 1796242617,
-  "تلغي ضربه": 1796243046,
-  "الجزاء بعد": 1796243046,
-  "العوده الي": 1796243046,
-  "الجزاء": 1796243046,
-  "العوده": 1796243046,
-  "الفار": 1796243046,
-  "بعيده برونو": 1796243023,
-  "برونو": 1796243023,
-  "الممتاز": 1796245926,
-  "فيكتور مونيوز": 1796243018,
-  "جول\r\n\r\nالتععاددل": 1796244434,
-  "اوليفر ماكبورني": 1796243500,
-  "التععاددل": 1796244434,
   "اوليفر": 1796243511,
   "اوبراين": 1796243239,
   "ثيرنو": 1796243239,
@@ -588,7 +572,7 @@
   "يتفوق عليه": 1796243553,
   "سوي سيرخيو": 1796243553,
   "اغويرو الذي": 1796243553,
-  "اوليفر ماكبيرني": 1796243511,
+  "اوليفر ماكبيرني": 1796247749,
   "ماكبيرني": 1796243511,
   "البريميرليغ بالتتابع": 1796246533,
   "لمباريات": 1796246533,
@@ -673,7 +657,7 @@
   "دداني": 1796245642,
   "ممستححييل": 1796245638,
   "ضضييعها": 1796245614,
-  "الجوله الثالثه": 1796247195,
+  "الجوله الثالثه": 1796247749,
   "نهايه": 1796247163,
   "الجوله": 1796246657,
   "الثالثه": 1796246657,
@@ -700,10 +684,10 @@
   "نوورماندد": 1796246215,
   "بالعارضضهه": 1796246215,
   "خطيرره": 1796246211,
-  "اينتراخت فرانكفوت": 1796246185,
+  "اينتراخت فرانكفوت": 1796247780,
   "انسجار كناوف": 1796246185,
-  "اينتراخت": 1796246185,
-  "فرانكفوت": 1796246185,
+  "اينتراخت": 1796247780,
+  "فرانكفوت": 1796247780,
   "انسجار": 1796246185,
   "كناوف": 1796246185,
   "كادد التعاددل": 1796246180,
@@ -737,7 +721,7 @@
   "الدقايق": 1796246879,
   "يعادل": 1796246879,
   "النتيجه": 1796246879,
-  "نهايه المباراه": 1796247195,
+  "نهايه المباراه": 1796247749,
   "المباراه": 1796246874,
   "برادلي باركولا": 1796247195,
   "فيكتور مونيوث": 1796247195,
@@ -747,22 +731,31 @@
   "ويليان": 1796247169,
   "فالنتين": 1796247169,
   "باركو": 1796247169,
-  "باركولا": 1796247138,
+  "باركولا": 1796247531,
   "برادلي": 1796247138,
   "بدون اسيسست": 1796247134,
   "اسيسست": 1796247134,
   "قاتله": 1796247130,
   "ريمونتادا قاتله": 1796247095,
-  "ريمونتادا": 1796247095
+  "ريمونتادا": 1796247095,
+  "جواو غوميز": 1796247929,
+  "غوميز": 1796247929,
+  "جان اوزون": 1796247780,
+  "اوزون": 1796247780,
+  "هال سيتي": 1796247749,
+  "ريان ييتس": 1796247749,
+  "مورغان غيبس": 1796247749,
+  "اعاده": 1796247672,
+  "فيليب جاك": 1796247626,
+  "منتصف الملعب": 1796247626,
+  "كريمونيزي": 1796247626,
+  "فيليب": 1796247626,
+  "منتصف": 1796247626,
+  "الملعب": 1796247626,
+  "القاتل": 1796247531,
+  "باركولا القاتل": 1796247531
  },
  "match_glossary": {
-  "Junior Olayitan": 1796065615.6440716,
-  "Unipol Domus": 1796068448.2212749,
-  "Italian League": 1796075134.6356936,
-  "Adrien Rabiot": 1796075139.6004965,
-  "Young Maldini": 1796069444.9287162,
-  "Gonçalo Ramos": 1796069749.9490056,
-  "Sol Campbell": 1796112646.0745075,
   "Premier League Hall": 1796112646.0745075,
   "Florian Plettenberg": 1796138324.8636081,
   "Jamal Musiala": 1796124405.0188286,
@@ -868,8 +861,8 @@
   "Crystal Palace": 1796247188.396826,
   "Manchester City": 1796246876.2934637,
   "Leeds United": 1796246876.2934637,
-  "Hull City": 1796243548.7369943,
-  "Nottingham Forest": 1796243548.7369943,
+  "Hull City": 1796247752.6855237,
+  "Nottingham Forest": 1796247752.6855237,
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
   "Brajan Gruda": 1796236896.87829,
@@ -906,21 +899,21 @@
   "Jérémy Doku": 1796246876.2934637,
   "Wilson Isidor": 1796243019.959525,
   "Trai Hume": 1796242403.2757158,
-  "Eintracht Frankfurt": 1796246208.4117086,
-  "Borussia Dortmund": 1796246208.4117086,
+  "Eintracht Frankfurt": 1796247917.9723234,
+  "Borussia Dortmund": 1796247917.9723234,
   "Jonathan Burkardt": 1796242366.6639209,
   "Hassan Alaidros": 1796242774.6882074,
   "James' Park": 1796242774.6882074,
   "Amer Alkhudairy": 1796242774.6882074,
-  "Ryan Yates": 1796243507.3577356,
-  "Morgan Gibbs-White": 1796243507.3577356,
+  "Ryan Yates": 1796247752.6855237,
+  "Morgan Gibbs-White": 1796247752.6855237,
   "Erling Haaland": 1796246876.2934637,
   "Iliman Ndiaye": 1796246876.2934637,
   "Mamelodi Sundowns": 1796242613.9082665,
   "African Club": 1796242613.9082665,
   "Victor Muñoz": 1796243019.959525,
   "Trey Hume": 1796247197.3363066,
-  "Oliver McBurnie": 1796243548.7369943,
+  "Oliver McBurnie": 1796247752.6855237,
   "Jake O'Brien": 1796245928.340724,
   "Thierno Barry": 1796243267.572583,
   "Early Everton": 1796243267.572583,
@@ -947,7 +940,7 @@
   "African Player": 1796246176.7398114,
   "Lifi Kuluuil": 1796247092.3312466,
   "Josh Atshimbungh": 1796246913.6442714,
-  "Bradley Barcola": 1796247197.3363066,
+  "Bradley Barcola": 1796247615.9654684,
   "Victor Munyouth": 1796247197.3363066,
   "Wilson Esidor": 1796247197.3363066,
   "Estêvão Willian": 1796247188.396826,
@@ -955,17 +948,16 @@
   "Late Chelsea": 1796247188.396826,
   "Levi Colwill": 1796247165.6214807,
   "Josh Acheampong": 1796247165.6214807,
-  "Late Liverpool": 1796247160.4723701
+  "Late Liverpool": 1796247160.4723701,
+  "Joaquim Gomez": 1796247930.3051684,
+  "Joao Gomez": 1796247930.3051684,
+  "Late Felix Nmecha": 1796247917.9723234,
+  "Felix Nmecha": 1796247917.9723234,
+  "Serhou Guirassy": 1796247917.9723234,
+  "Jan Ozon": 1796247870.7073953,
+  "Philip Azango": 1796247669.3744447
  },
  "parent_en": {
-  "393053": "Vinícius almost scored  • Vinícius came close to scoring, but the flag went up for offside.",
-  "393056": "Bayer Leverkusen equalize against RB Leipzig  ⚽ Jarell Quansah scored in the 53rd minute for Bayer Leverkusen to make it 2-2, assisted by Al",
-  "393057": "Confirmed lineups announced for Liverpool against Sunderland  • Official starting XIs released for Liverpool against Sunderland.",
-  "393059": "Confirmed starting line-ups for Hull City against Nottingham Forest",
-  "393061": "Manchester City and Leeds United starting lineups",
-  "393063": "Chelsea and Crystal Palace starting XIs",
-  "393066": "Diomande shot blocked  • Diomande took a shot that was cleared by the defense.",
-  "393065": "Vinícius shot saved",
   "393067": "Güler shot wide",
   "393068": "Vinícius shot",
   "393069": "Diomande shot",
@@ -1157,69 +1149,17 @@
   "393320": "Late Liverpool winner against Sunderland  • ⚽️ Bradley Barcola scored the second goal for Liverpool against Sunderland in the 90+5th minute,",
   "393321": "Chelsea defeat Crystal Palace 2-1  • Levi Colwill scored, assisted by Josh Acheampong. • Estêvão Willian scored, assisted by Valentin Barco.",
   "393322": "Late Chelsea winner against Crystal Palace  • Estêvão Willian scored in the 90+6th minute to make it 2-1 for Chelsea against Crystal Palace,",
-  "393323": "Liverpool edge Sunderland 2-1  ⚽ Florian Wirtz scored, assisted by Victor Munyouth. ⚽ Wilson Esidor scored, assisted by Trey Hume. ⚽ Bradley"
+  "393323": "Liverpool edge Sunderland 2-1  ⚽ Florian Wirtz scored, assisted by Victor Munyouth. ⚽ Wilson Esidor scored, assisted by Trey Hume. ⚽ Bradley",
+  "393326": "Goal replay for Chelsea  • Goal replay for Chelsea.",
+  "393327": "Bradley Barcola late goal replay",
+  "393330": "Cremonese break deadlock against Como • ⚽️ Philip Azango scored the opening goal for Cremonese in the 70th minute from the halfway line, mak",
+  "393331": "Goal replay",
+  "393332": "Hull City 1-1 Nottingham Forest  ⚽️ Oliver McBurnie scored a penalty for Hull City. ⚽️ Ryan Yates scored, assisted by Morgan Gibbs-White.",
+  "393334": "Eintracht Frankfurt 3-1 Borussia Dortmund  ⚽ Younis bin Talib scored, assisted by Jan Ozon, in the 81st minute.",
+  "393335": "Late Felix Nmecha strike extends Borussia Dortmund lead  • Felix Nmecha scored the 86th-minute second goal for Borussia Dortmund against Ein",
+  "393336": "Joaquim Gomez  ⚽ Joao Gomez"
  },
  "sent_recent": {
-  "393076": {
-   "msg_id": 16561,
-   "is_media": true,
-   "src_hash": "572becb09765",
-   "body_hash": "fd7e5951165e"
-  },
-  "393079": {
-   "msg_id": 16562,
-   "is_media": true,
-   "src_hash": "37d62373adeb",
-   "body_hash": "77d8d733fedc"
-  },
-  "393080": {
-   "msg_id": 16563,
-   "is_media": false,
-   "src_hash": "483e88276f51",
-   "body_hash": "d8cb71ee1f4c"
-  },
-  "393081": {
-   "msg_id": 16564,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393082": {
-   "msg_id": 16565,
-   "is_media": false,
-   "src_hash": "351cb3dac071",
-   "body_hash": "014917686959"
-  },
-  "393083": {
-   "msg_id": 16566,
-   "is_media": false,
-   "src_hash": "60e0b11b52bc",
-   "body_hash": "fbbbca0ec608"
-  },
-  "393084": {
-   "msg_id": 16567,
-   "is_media": true,
-   "src_hash": "162180a34a55",
-   "body_hash": "d6458aaef291"
-  },
-  "393085": {
-   "msg_id": 16568,
-   "is_media": true,
-   "src_hash": "709f54cb3251",
-   "body_hash": "861e9857baab"
-  },
-  "393086": {
-   "msg_id": 16569,
-   "is_media": true,
-   "src_hash": "e7d630551f6b",
-   "body_hash": "c0625834b30f"
-  },
-  "393088": {
-   "msg_id": 16570,
-   "is_media": true,
-   "src_hash": "080e5d142f97",
-   "body_hash": "5a84c6a7c662"
-  },
   "393090": {
    "msg_id": 16571,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "e6d5e216fc11",
    "body_hash": "3e7116a844d5"
+  },
+  "393324": {
+   "msg_id": 16777,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393326": {
+   "msg_id": 16778,
+   "is_media": true,
+   "src_hash": "d6e251336a77",
+   "body_hash": "0b6cd4ca118c"
+  },
+  "393327": {
+   "msg_id": 16779,
+   "is_media": true,
+   "src_hash": "1c705df87bee",
+   "body_hash": "a9e6ad01f570"
+  },
+  "393328": {
+   "msg_id": 16780,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393330": {
+   "msg_id": 16781,
+   "is_media": true,
+   "src_hash": "3ee4d8af3171",
+   "body_hash": "7d6c78867f2d"
+  },
+  "393331": {
+   "msg_id": 16782,
+   "is_media": true,
+   "src_hash": "a680c65bcc9e",
+   "body_hash": "2f9e60e694b3"
+  },
+  "393332": {
+   "msg_id": 16783,
+   "is_media": true,
+   "src_hash": "84112e42ff6c",
+   "body_hash": "8ff453ddd398"
+  },
+  "393334": {
+   "msg_id": 16784,
+   "is_media": true,
+   "src_hash": "e4221cbcbdfb",
+   "body_hash": "ce780c6b2de3"
+  },
+  "393335": {
+   "msg_id": 16785,
+   "is_media": true,
+   "src_hash": "75d0230cb3e4",
+   "body_hash": "42af78e04bbd"
+  },
+  "393336": {
+   "msg_id": 16786,
+   "is_media": false,
+   "src_hash": "265fbd5fe692",
+   "body_hash": "f0d5e9b0ff8e"
   }
  },
  "daily_clubs": {
