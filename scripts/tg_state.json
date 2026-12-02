@@ -1,14 +1,6 @@
 {
- "offside": 393155,
+ "offside": 393161,
  "seen": [
-  "917ea556cc38",
-  "ab336a9a4c36",
-  "069a24e8c16c",
-  "39bba153e896",
-  "15a218f9c9f9",
-  "bf2cbf86a9ee",
-  "949018689ac3",
-  "77fb2a03659d",
   "f10af7590c20",
   "3c3cf390b76d",
   "9ad9b0127bd5",
@@ -300,18 +292,20 @@
   "b2dcb0380ea1",
   "b5acb4328b53",
   "aa0118afb9cc",
-  "b1df8894739d"
+  "b1df8894739d",
+  "60855de52915",
+  "2a59727a5b91",
+  "13ae49ca7f4e",
+  "a19b62ff3482",
+  "8b7071615c97",
+  "5f6c5c1b1554",
+  "ea52755869c6",
+  "49591af11569"
  ],
  "seo_msg": 16627,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392913": 16406,
-  "392914": 16407,
-  "392915": 16408,
-  "392916": 16409,
-  "392917": 16410,
-  "392918": 16411,
   "392919": 16414,
   "392920": 16415,
   "392921": 16416,
@@ -505,7 +499,13 @@
   "393152": 16623,
   "393153": 16624,
   "393154": 16625,
-  "393155": 16626
+  "393155": 16626,
+  "393156": 16629,
+  "393157": 16630,
+  "393158": 16631,
+  "393159": 16632,
+  "393160": 16633,
+  "393161": 16634
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 8
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الممتاز هذا": 1796208992,
-  "فرصه محققه": 1796208992,
-  "صناعه": 1796208992,
-  "للفرص": 1796208992,
-  "اكثر مما": 1796209718,
   "لاعب خلال": 1796209718,
   "خلال اول": 1796209718,
   "اهدافا": 1796209718,
@@ -668,17 +663,17 @@
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
   "غرودا": 1796240298,
-  "نهايه": 1796237484,
+  "نهايه": 1796241542,
   "الملابس": 1796237484,
   "غادر الي": 1796237484,
   "غرفه الملابس": 1796237484,
   "قبل نهايه": 1796237484,
-  "الجوله الثالثه": 1796239966,
+  "الجوله الثالثه": 1796241542,
   "الثالثه": 1796237478,
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
   "لغرفه": 1796237473,
-  "يان ديوماندي": 1796240293,
+  "يان ديوماندي": 1796241542,
   "اسييست ديوماندي": 1796239280,
   "اسييست": 1796239280,
   "مدريد": 1796240342,
@@ -692,7 +687,7 @@
   "قبلها": 1796239290,
   "يسدد والحارس": 1796239286,
   "روديغير": 1796239652,
-  "انطونيو روديغير": 1796239652,
+  "انطونيو روديغير": 1796241542,
   "انطونيو": 1796239652,
   "اسيست": 1796239647,
   "بالراس يسجلها": 1796239620,
@@ -725,11 +720,11 @@
   "المباراه المجنونه": 1796240298,
   "بعد مشاده": 1796240298,
   "وميدينا": 1796240298,
-  "المباراه": 1796240298,
-  "يحقق جايزه": 1796241069,
+  "المباراه": 1796241549,
+  "يحقق جايزه": 1796241556,
   "افضل لاعب": 1796240293,
-  "افريقيا لعام": 1796241069,
-  "ورسميا": 1796241069,
+  "افريقيا لعام": 1796241556,
+  "ورسميا": 1796241556,
   "كريستوفر نكونكو": 1796240263,
   "كريستوفر": 1796240263,
   "نكونكو": 1796240263,
@@ -740,7 +735,7 @@
   "مونوز": 1796240690,
   "تبديلان": 1796240681,
   "دومفريس": 1796240681,
-  "نهايه المباراه": 1796240549,
+  "نهايه المباراه": 1796241542,
   "ياسين بونو": 1796241069,
   "افضل حارس": 1796241069,
   "ياسين": 1796241069,
@@ -753,11 +748,14 @@
   "هاوسن": 1796240975,
   "فيكتور مونيوث": 1796240913,
   "فيكتور": 1796240913,
-  "مونيوث": 1796240913
+  "مونيوث": 1796240913,
+  "افضل منتخب": 1796241556,
+  "منتخب": 1796241556,
+  "جايزه": 1796241556,
+  "رجل المباراه": 1796241549,
+  "وقت بدل": 1796241499
  },
  "match_glossary": {
-  "Ezequiel Fernández": 1796236661.624724,
-  "Bayern Munich": 1796207199.378126,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -841,11 +839,11 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796240975.8470893,
+  "Real Madrid": 1796241545.212045,
   "Real Madrid's": 1796217820.2230613,
   "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796240513.7180796,
+  "Real Sociedad": 1796241545.212045,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
@@ -932,11 +930,11 @@
   "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796238410.6760752,
   "Newcastle United": 1796238403.8963783,
-  "Eduardo Camavinga": 1796238971.3489585,
+  "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
   "Antonio Rüdiger": 1796239691.8563616,
-  "Arda Güler": 1796240682.435404,
+  "Arda Güler": 1796241551.800086,
   "The German": 1796239621.2570028,
   "Dangerous Mbappé": 1796239583.8513997,
   "Goalkeeper Remiro": 1796240001.1600602,
@@ -955,14 +953,11 @@
   "Vinícius Júnior": 1796240513.7180796,
   "Yassine Bounou": 1796241071.6773562,
   "Carlos Espí": 1796240975.8470893,
-  "Fiktor Muniyuth": 1796240953.1208525
+  "Fiktor Muniyuth": 1796240953.1208525,
+  "Yan Diomandi": 1796241545.212045,
+  "Antuniyu Rudighir": 1796241545.212045
  },
  "parent_en": {
-  "392904": "José Alberto López wins November award  • José Alberto López, manager of Racing Santander, has won the Manager of the Month award for Novemb",
-  "392905": "Sir Jim Ratcliffe decides Jason Wilcox dismissal  • Sir Jim Ratcliffe personally made the decision to dismiss Jason Wilcox from his role.",
-  "392906": "Mikel Arteta on Gyökeres handball: \"Referees still owe us a lot\"  • Arteta: \"I looked at what happened in the last 12 matches and the positi",
-  "392907": "José Mourinho includes Jude Bellingham in squad despite suspension  • José Mourinho: I have called up Jude Bellingham for tomorrow's match d",
-  "392908": "José Mourinho hits out at VAR interference  • José Mourinho joked he would tell VAR officials to stay quiet and drink coffee unless there wa",
   "392909": "José Mourinho on staying silent  • José Mourinho stated that he would face a suspension if he spoke his mind, so he prefers to say nothing.",
   "392910": "José Mourinho questions referee impact after Alavés match  • José Mourinho stated that the referee had a major impact on the game, contradic",
   "392911": "José Mourinho questions VAR over Jude Bellingham red card  • José Mourinho refused to comment on the Negreira case, stating that everyone al",
@@ -1157,45 +1152,14 @@
   "393152": "Wirtz goal replay  • Goal replay for Florian Wirtz.",
   "393153": "Goal given  • The goal stands.",
   "393154": "Florian Wirtz sparkles for Liverpool  • Florian Wirtz has registered 8 goal involvements in his last 7 appearances for Liverpool.",
-  "393155": "Yassine Bounou wins top African goalkeeper award  • Yassine Bounou has been named the best goalkeeper in Africa for 2026."
+  "393155": "Yassine Bounou wins top African goalkeeper award  • Yassine Bounou has been named the best goalkeeper in Africa for 2026.",
+  "393157": "3 minutes added time",
+  "393158": "😍🪄.",
+  "393159": "Real Madrid 4-0 Real Sociedad  ⚽ Eduardo Camavinga scored, assisted by Yan Diomandi. ⚽ Antuniyu Rudighir scored, assisted by Arda Güler. ⚽ A",
+  "393160": "Arda Güler wins man of the match",
+  "393161": "Morocco named Africa's best national team  • Morocco won the award for the best national team in Africa for the year 2026."
  },
  "sent_recent": {
-  "392913": {
-   "msg_id": 16406,
-   "is_media": true,
-   "src_hash": "fb7d93040c4d",
-   "body_hash": "8d99f224585b"
-  },
-  "392914": {
-   "msg_id": 16407,
-   "is_media": true,
-   "src_hash": "ab2743192f50",
-   "body_hash": "2fac703b363e"
-  },
-  "392915": {
-   "msg_id": 16408,
-   "is_media": true,
-   "src_hash": "e5ceb5678b1a",
-   "body_hash": "f90aa434a874"
-  },
-  "392916": {
-   "msg_id": 16409,
-   "is_media": true,
-   "src_hash": "cf5fdb93b962",
-   "body_hash": "184a3a1c1603"
-  },
-  "392917": {
-   "msg_id": 16410,
-   "is_media": true,
-   "src_hash": "b06c170e747c",
-   "body_hash": "5b1880d30ce9"
-  },
-  "392918": {
-   "msg_id": 16411,
-   "is_media": true,
-   "src_hash": "336148f32b96",
-   "body_hash": "fcc1e17176cc"
-  },
   "392919": {
    "msg_id": 16414,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "aa0118afb9cc",
    "body_hash": "b1df8894739d"
+  },
+  "393156": {
+   "msg_id": 16629,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393157": {
+   "msg_id": 16630,
+   "is_media": false,
+   "src_hash": "60855de52915",
+   "body_hash": "2a59727a5b91"
+  },
+  "393158": {
+   "msg_id": 16631,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393159": {
+   "msg_id": 16632,
+   "is_media": true,
+   "src_hash": "13ae49ca7f4e",
+   "body_hash": "a19b62ff3482"
+  },
+  "393160": {
+   "msg_id": 16633,
+   "is_media": true,
+   "src_hash": "8b7071615c97",
+   "body_hash": "5f6c5c1b1554"
+  },
+  "393161": {
+   "msg_id": 16634,
+   "is_media": true,
+   "src_hash": "ea52755869c6",
+   "body_hash": "49591af11569"
   }
  },
  "daily_clubs": {
