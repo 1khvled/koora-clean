@@ -1,26 +1,6 @@
 {
- "offside": 393404,
+ "offside": 393416,
  "seen": [
-  "138a9f60c5c7",
-  "1dc3eba306e7",
-  "c44aeead7e31",
-  "d62bf1ce065e",
-  "2be6c02b8085",
-  "cf0daec2443d",
-  "e9e0fbab40f8",
-  "f12a19d43cd6",
-  "061275b5fc45",
-  "efcd8c4b5490",
-  "7435a87a8de9",
-  "09f3c18aa2c9",
-  "628ee5089ded",
-  "5d588970fbd1",
-  "08f27eea6313",
-  "200bc04511be",
-  "e63dfe0ace5e",
-  "ac2abeb5cf70",
-  "fc9ee07f2dcb",
-  "11638b35304e",
   "4f2c949b15df",
   "2728ae302d08",
   "31d45a8d2f54",
@@ -300,22 +280,32 @@
   "fe1b3d64d194",
   "1f8aecf9a21f",
   "f378db11007b",
-  "db254b59cc61"
+  "db254b59cc61",
+  "5a0ea2eafcb2",
+  "7bd71dba8dee",
+  "5773e6748f28",
+  "05f84a4b8c48",
+  "a56125665e94",
+  "3db9ccc7cab7",
+  "54387c980a81",
+  "27d7de881ad1",
+  "44fce6f5356b",
+  "69705a21546e",
+  "27983564df3e",
+  "3ed1c7741680",
+  "e5f8e8b2ef4b",
+  "c3e9b7e3f86b",
+  "4b6be5f45c1c",
+  "7d245631636b",
+  "4b43cd6936af",
+  "18382e809591",
+  "f5422d0de2a3",
+  "6cc3a91c5c5d"
  ],
  "seo_msg": 16831,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393142": 16615,
-  "393144": 16616,
-  "393145": 16617,
-  "393146": 16618,
-  "393147": 16619,
-  "393148": 16620,
-  "393149": 16621,
-  "393151": 16622,
-  "393152": 16623,
-  "393153": 16624,
   "393154": 16625,
   "393155": 16626,
   "393156": 16629,
@@ -505,7 +495,17 @@
   "393401": 16827,
   "393402": 16828,
   "393403": 16829,
-  "393404": 16830
+  "393404": 16830,
+  "393407": 16833,
+  "393408": 16834,
+  "393409": 16835,
+  "393410": 16836,
+  "393411": 16837,
+  "393412": 16838,
+  "393413": 16839,
+  "393414": 16840,
+  "393415": 16841,
+  "393416": 16842
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 14
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
-   "fail": 46
+   "ok": 12,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,33 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تسدديدده": 1796244383,
-  "وتصصطدمم": 1796244383,
-  "بالددفاعع": 1796244383,
-  "عرضييهه بايينا": 1796244831,
-  "عرضييهه": 1796244831,
-  "التغطييهه": 1796244831,
-  "الدقيقه": 1796248301,
-  "دراجي": 1796244790,
-  "هارفي بارنس": 1796244733,
-  "اسيسست ثياو": 1796244733,
-  "هارفي": 1796244733,
-  "بارنس": 1796244733,
-  "مانشستر يوناايتد": 1796244729,
-  "مانشستر": 1796244729,
-  "يوناايتد": 1796244729,
-  "ايبيريشي": 1796245588,
-  "الاعاده": 1796244671,
-  "كاد الاوول": 1796245497,
-  "يينفذذ": 1796245497,
-  "الاوول": 1796245497,
-  "وتذذهب ركنييهه": 1796246180,
-  "وتذذهب": 1796246180,
-  "ركنييهه": 1796245985,
-  "جوولييانوو ييصووب": 1796245487,
-  "وسسهلهه لغارسييا": 1796245487,
-  "جوولييانوو": 1796245487,
-  "ييصووب": 1796245487,
   "وسسهلهه": 1796245487,
   "لغارسييا": 1796245487,
   "عررضييه الفارييز": 1796245445,
@@ -599,9 +572,9 @@
   "دداني": 1796245642,
   "ممستححييل": 1796245638,
   "ضضييعها": 1796245614,
-  "الجوله الثالثه": 1796247749,
-  "نهايه": 1796247163,
-  "الجوله": 1796246657,
+  "الجوله الثالثه": 1796249884,
+  "نهايه": 1796249884,
+  "الجوله": 1796249810,
   "الثالثه": 1796246657,
   "عررضييهه مماررتن": 1796245574,
   "مماررتن": 1796247963,
@@ -654,7 +627,7 @@
   "ككييف": 1796248935,
   "ضاعتت": 1796246477,
   "كولويل": 1796246887,
-  "التعادل": 1796246887,
+  "التعادل": 1796249780,
   "ليفي كولويل": 1796247163,
   "جوش اتشيمبونغ": 1796247163,
   "اتشيمبونغ": 1796246887,
@@ -663,8 +636,8 @@
   "الدقايق": 1796246879,
   "يعادل": 1796246879,
   "النتيجه": 1796246879,
-  "نهايه المباراه": 1796248044,
-  "المباراه": 1796246874,
+  "نهايه المباراه": 1796249884,
+  "المباراه": 1796249884,
   "برادلي باركولا": 1796247195,
   "فيكتور مونيوث": 1796247195,
   "ويلسون ايسيدور": 1796247195,
@@ -676,7 +649,7 @@
   "باركولا": 1796247531,
   "برادلي": 1796247138,
   "بدون اسيسست": 1796247134,
-  "اسيسست": 1796248078,
+  "اسيسست": 1796249776,
   "قاتله": 1796247130,
   "ريمونتادا قاتله": 1796247095,
   "ريمونتادا": 1796247095,
@@ -687,7 +660,7 @@
   "هال سيتي": 1796247749,
   "ريان ييتس": 1796247749,
   "مورغان غيبس": 1796247749,
-  "اعاده": 1796249342,
+  "اعاده": 1796249814,
   "فيليب جاك": 1796247626,
   "منتصف الملعب": 1796247626,
   "كريمونيزي": 1796248525,
@@ -743,7 +716,7 @@
   "خروج لامين": 1796248863,
   "الزوايا": 1796248863,
   "مبومو": 1796249452,
-  "بريان مبومو": 1796249452,
+  "بريان مبومو": 1796249884,
   "بريان": 1796249452,
   "قياده البوتش": 1796249447,
   "قياده": 1796249447,
@@ -753,12 +726,36 @@
   "لوك شوو": 1796249437,
   "مان يونايتدد": 1796249426,
   "يونايتدد": 1796249426,
-  "ايلانغا": 1796249308
+  "ايلانغا": 1796249308,
+  "خروج غريمالدو": 1796249879,
+  "دخول داني": 1796249879,
+  "غريمالدو": 1796249879,
+  "مارتينيز": 1796249879,
+  "دانغو واتارا": 1796249874,
+  "فابيو كارفاليو": 1796249874,
+  "لامين يعود": 1796249869,
+  "الي مقاعد": 1796249869,
+  "يبدو بخير": 1796249869,
+  "لامين": 1796249869,
+  "مقاعد": 1796249869,
+  "البدلاء": 1796249869,
+  "الممتاز": 1796249884,
+  "خروج باينا": 1796249806,
+  "دخول ميندوسا": 1796249806,
+  "باينا": 1796249806,
+  "ميندوسا": 1796249806,
+  "اورتيز": 1796249806,
+  "فابيو": 1796249780,
+  "دانغو": 1796249780,
+  "واتارا": 1796249780,
+  "اسيسست فابيو": 1796249776,
+  "كارفاليو": 1796249776,
+  "خطيرهه تععتليي": 1796249771,
+  "خطيرهه": 1796249771,
+  "تععتليي": 1796249771,
+  "الععارضضهه": 1796249771
  },
  "match_glossary": {
-  "Ibrahima Konaté": 1796139103.854854,
-  "Journalist Miguel": 1796139103.854854,
-  "MLS Team": 1796141930.496458,
   "Lionel Messi": 1796207492.881896,
   "Antoine Griezmann": 1796141930.496458,
   "Fermín López": 1796215595.6154184,
@@ -854,7 +851,7 @@
   "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796245928.340724,
-  "Newcastle United": 1796249490.904319,
+  "Newcastle United": 1796249886.1890457,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
@@ -911,12 +908,12 @@
   "Jean-Philippe Mateta": 1796247165.6214807,
   "Nicolas Jackson": 1796244439.524451,
   "Hafid Derradji": 1796244818.3754373,
-  "Harvey Barnes": 1796249338.786481,
-  "Malick Thiaw": 1796245601.7133448,
-  "Eberechi Eze": 1796245590.905727,
+  "Harvey Barnes": 1796249886.1890457,
+  "Malick Thiaw": 1796249886.1890457,
+  "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796249490.904319,
-  "Hove Albion": 1796245584.1285272,
+  "Manchester United": 1796249886.1890457,
+  "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
   "Younes Ben Taleb": 1796246862.623818,
@@ -951,23 +948,16 @@
   "Lee Kang-in": 1796248357.1002274,
   "Dani Olmo": 1796249029.1056879,
   "Disallowed Atlético": 1796249025.3415582,
-  "Luke Shaw": 1796249490.904319,
+  "Luke Shaw": 1796249886.1890457,
   "Late Manchester United": 1796249490.904319,
   "Bryan Mbeumo": 1796249490.904319,
   "First Manchester United": 1796249448.3173988,
-  "Antony Elanga": 1796249338.786481
+  "Antony Elanga": 1796249886.1890457,
+  "Dani Martínez": 1796249879.728375,
+  "Fabio Carvalho": 1796249875.7848852,
+  "Dango Ouattara": 1796249875.7848852
  },
  "parent_en": {
-  "393117": "Real Madrid double lead against Real Sociedad  • ⚽️ Antonio Rüdiger scored the second goal for Real Madrid against Real Sociedad in the 65th",
-  "393120": "Late equalizer for Bayer Leverkusen  • 113th-minute equalizer for Bayer Leverkusen against RB Leipzig, making it 4-4, with Christian Kofane ",
-  "393121": "Dangerous free-kick awarded to Real Madrid",
-  "393123": "Güler",
-  "393124": "From a free-kick",
-  "393125": "Brilliant Arda Güler  • Arda Güler put in a fantastic performance.",
-  "393126": "Madrid 3  ⚽ Madrid scored their third goal",
-  "393127": "Premier League Matchday 13 Kick-Offs  • Liverpool vs Sunderland: beIN SPORTS 4, Jaouad Badda, Anfield. • Chelsea vs Crystal Palace: beIN SPO",
-  "393128": "Real Madrid extend lead over Real Sociedad  ⚽ Arda Güler scored the 3rd goal for Real Madrid against Real Sociedad in the 71st minute [3-0].",
-  "393129": "Goalkeeper Remiro left watching  • Remiro could only watch as the ball went past him.",
   "393130": "Arda Güler goal  • Arda Güler scored a goal.",
   "393132": "RB Leipzig take dramatic 5-4 lead late on  • 119' 5th goal for RB Leipzig against Bayer Leverkusen [5-4], scored by Christopher Nkunku, assi",
   "393135": "Yann Diomandé wins Young Player of Africa award  • Yann Diomandé has been named the 2026 Young Player of the Year in Africa.",
@@ -1157,69 +1147,19 @@
   "393401": "Mbeumo assist  • Mbeumo provided an assist.",
   "393402": "First Manchester United goal under the new manager • Manchester United scored their first league goal under the new manager.",
   "393403": "Late Manchester United goal halves deficit  • 88th minute: Luke Shaw scored the first goal for Manchester United against Newcastle United, a",
-  "393404": "Brentford level against Arsenal  • Brentford scored their first goal against Arsenal [1-1]."
+  "393404": "Brentford level against Arsenal  • Brentford scored their first goal against Arsenal [1-1].",
+  "393407": "Pedri chance flies over the bar  • Pedri fired a dangerous shot that sailed just over the crossbar.",
+  "393408": "Fabio Carvalho assist  • Fabio Carvalho provided an assist.",
+  "393409": "Brentford grab late equalizer against Arsenal  • Dango Ouattara scored the 88th-minute equalizer to make it 1-1 for Brentford against Arsena",
+  "393410": "Substitutions made in the 73rd minute  • Álex Baena and Koke were substituted off, while Mendoza and Ortiz came on in the 73rd minute.",
+  "393411": "Bournemouth and Brighton share scoreless draw  • Bournemouth and Brighton & Hove Albion played out a 0-0 draw in the Premier League.",
+  "393412": "Brentford goal replay",
+  "393413": "Lamine returns to the bench  • Lamine is back among the substitutes and looks fine.",
+  "393414": "Brentford 1-1 Arsenal  ⚽ Dango Ouattara scored, assisted by Fabio Carvalho. ⚽ Eberechi Eze scored for Arsenal.",
+  "393415": "Grimaldo substituted off for Dani Martínez • Dani Martínez replaced Grimaldo in the 76th minute.",
+  "393416": "Newcastle United 2-1 Manchester United  ⚽ Harvey Barnes scored, assisted by Malick Thiaw. ⚽ Harvey Barnes scored, assisted by Antony Elanga."
  },
  "sent_recent": {
-  "393142": {
-   "msg_id": 16615,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393144": {
-   "msg_id": 16616,
-   "is_media": true,
-   "src_hash": "bc5e27e64a84",
-   "body_hash": "978def55fb71"
-  },
-  "393145": {
-   "msg_id": 16617,
-   "is_media": false,
-   "src_hash": "5e8c464b3df7",
-   "body_hash": "fdfb9a6b2fa1"
-  },
-  "393146": {
-   "msg_id": 16618,
-   "is_media": false,
-   "src_hash": "b1760e5e963d",
-   "body_hash": "832c01a3efd6"
-  },
-  "393147": {
-   "msg_id": 16619,
-   "is_media": false,
-   "src_hash": "10910ee505d1",
-   "body_hash": "112bba2eafdc"
-  },
-  "393148": {
-   "msg_id": 16620,
-   "is_media": false,
-   "src_hash": "3410814172ac",
-   "body_hash": "bf748b07f42c"
-  },
-  "393149": {
-   "msg_id": 16621,
-   "is_media": true,
-   "src_hash": "3e3600bd9c5b",
-   "body_hash": "19c27b8260cf"
-  },
-  "393151": {
-   "msg_id": 16622,
-   "is_media": false,
-   "src_hash": "bfd369168275",
-   "body_hash": "1d367921f217"
-  },
-  "393152": {
-   "msg_id": 16623,
-   "is_media": true,
-   "src_hash": "bfb8c81899ae",
-   "body_hash": "0ed35d05eb82"
-  },
-  "393153": {
-   "msg_id": 16624,
-   "is_media": true,
-   "src_hash": "78a1639cb8db",
-   "body_hash": "3b3fa3773299"
-  },
   "393154": {
    "msg_id": 16625,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "f378db11007b",
    "body_hash": "db254b59cc61"
+  },
+  "393407": {
+   "msg_id": 16833,
+   "is_media": false,
+   "src_hash": "5a0ea2eafcb2",
+   "body_hash": "7bd71dba8dee"
+  },
+  "393408": {
+   "msg_id": 16834,
+   "is_media": false,
+   "src_hash": "5773e6748f28",
+   "body_hash": "05f84a4b8c48"
+  },
+  "393409": {
+   "msg_id": 16835,
+   "is_media": true,
+   "src_hash": "a56125665e94",
+   "body_hash": "3db9ccc7cab7"
+  },
+  "393410": {
+   "msg_id": 16836,
+   "is_media": false,
+   "src_hash": "54387c980a81",
+   "body_hash": "27d7de881ad1"
+  },
+  "393411": {
+   "msg_id": 16837,
+   "is_media": true,
+   "src_hash": "44fce6f5356b",
+   "body_hash": "69705a21546e"
+  },
+  "393412": {
+   "msg_id": 16838,
+   "is_media": true,
+   "src_hash": "27983564df3e",
+   "body_hash": "3ed1c7741680"
+  },
+  "393413": {
+   "msg_id": 16839,
+   "is_media": false,
+   "src_hash": "e5f8e8b2ef4b",
+   "body_hash": "c3e9b7e3f86b"
+  },
+  "393414": {
+   "msg_id": 16840,
+   "is_media": true,
+   "src_hash": "4b6be5f45c1c",
+   "body_hash": "7d245631636b"
+  },
+  "393415": {
+   "msg_id": 16841,
+   "is_media": false,
+   "src_hash": "4b43cd6936af",
+   "body_hash": "18382e809591"
+  },
+  "393416": {
+   "msg_id": 16842,
+   "is_media": true,
+   "src_hash": "f5422d0de2a3",
+   "body_hash": "6cc3a91c5c5d"
   }
  },
  "daily_clubs": {
