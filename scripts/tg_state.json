@@ -1,19 +1,6 @@
 {
- "offside": 393129,
+ "offside": 393140,
  "seen": [
-  "d16f09f877dc",
-  "8d462ecba1d9",
-  "d07412cd81ba",
-  "78125c362e66",
-  "0d56f71f3449",
-  "02a96e14d351",
-  "4502bdb56fcc",
-  "978a40a55f22",
-  "843a5f78c94d",
-  "4b03a5fd4117",
-  "9a22d2f3346e",
-  "422aec9a40d7",
-  "80a8b343d67d",
   "86faeb218db7",
   "511234d66a3b",
   "00ad338c922a",
@@ -300,20 +287,25 @@
   "4c586f04aeed",
   "4781752627ec",
   "f2342ea25d29",
-  "9395b33aeb6b"
+  "9395b33aeb6b",
+  "ecbb8b33f7ab",
+  "edaa6a2ae8e6",
+  "62ae807a93b0",
+  "83b27dae6c7d",
+  "62984fc31c38",
+  "28f038e33eda",
+  "1517c585d819",
+  "98263674fe2c",
+  "s:1f52894e828e",
+  "f9e7b806b580",
+  "8bc0130c6879",
+  "de49f6daad9f",
+  "s:af3e133428b9"
  ],
  "seo_msg": 16604,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392890": 16380,
-  "392891": 16381,
-  "392892": 16384,
-  "392893": 16385,
-  "392894": 16386,
-  "392896": 16387,
-  "392897": 16388,
-  "392899": 16391,
   "392900": 16392,
   "392901": 16393,
   "392902": 16395,
@@ -505,7 +497,15 @@
   "393126": 16600,
   "393127": 16601,
   "393128": 16602,
-  "393129": 16603
+  "393129": 16603,
+  "393130": 16606,
+  "393132": 16607,
+  "393133": 16608,
+  "393135": 16609,
+  "393136": 16610,
+  "393138": 16611,
+  "393139": 16612,
+  "393140": 16613
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,62 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 6
+   "ok": 50,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
-   "fail": 43
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 17,
-   "fail": 43
+   "ok": 14,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 31
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 42
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 52
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 39
+   "fail": 40
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 16,
-   "fail": 37
+   "ok": 17,
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "فتره الانتقالات": 1796205696,
-  "الصيفيه المقبله": 1796205115,
-  "ومن بين": 1796205115,
-  "نادي النصر": 1796205393,
-  "يعلن اصابه": 1796207195,
-  "الجهه الخارجيه": 1796205393,
-  "للركبه اليسري": 1796205393,
-  "ومده الغياب": 1796205393,
-  "اسبوع الي": 1796205393,
-  "يرحل مانو": 1796205696,
-  "روما خلال": 1796205696,
-  "الشتويه المقبله": 1796205696,
-  "امتلاكه شرطا": 1796205696,
-  "جزاييا واهتمام": 1796205696,
-  "الفارو اربيلوا": 1796205989,
   "يوكد غياب": 1796205989,
   "حتي يناير": 1796205989,
   "الفارو": 1796205989,
@@ -674,7 +659,7 @@
   "المرمي": 1796235981,
   "ديوماندي يسدد": 1796235734,
   "والدفاع يطلعها": 1796235734,
-  "ديوماندي": 1796239280,
+  "ديوماندي": 1796240293,
   "والدفاع": 1796235734,
   "يطلعها": 1796235734,
   "وتصدي الحارس": 1796235975,
@@ -702,7 +687,7 @@
   "روكو ريتز": 1796236874,
   "بريان غرودا": 1796236874,
   "بريان": 1796236874,
-  "غرودا": 1796236874,
+  "غرودا": 1796240298,
   "نهايه": 1796237484,
   "الملابس": 1796237484,
   "غادر الي": 1796237484,
@@ -713,10 +698,10 @@
   "والعشرون": 1796237478,
   "يغادر لغرفه": 1796237473,
   "لغرفه": 1796237473,
-  "يان ديوماندي": 1796238928,
+  "يان ديوماندي": 1796240293,
   "اسييست ديوماندي": 1796239280,
   "اسييست": 1796239280,
-  "مدريد": 1796239940,
+  "مدريد": 1796240342,
   "فيني بجانب": 1796238801,
   "القايم": 1796238801,
   "بنيامين هنريكس": 1796239337,
@@ -753,13 +738,24 @@
   "غيلا دوي": 1796239876,
   "كريستيان": 1796239876,
   "كوفاني": 1796239876,
-  "اعاده": 1796239874
+  "اعاده": 1796239874,
+  "الرابع مدريد": 1796240342,
+  "الرابع": 1796240342,
+  "غرودا وميدينا": 1796240298,
+  "المباراه المجنونه": 1796240298,
+  "بعد مشاده": 1796240298,
+  "وميدينا": 1796240298,
+  "المباراه": 1796240298,
+  "يحقق جايزه": 1796240293,
+  "افضل لاعب": 1796240293,
+  "افريقيا لعام": 1796240293,
+  "ورسميا": 1796240293,
+  "كريستوفر نكونكو": 1796240263,
+  "كريستوفر": 1796240263,
+  "نكونكو": 1796240263,
+  "بالكامل": 1796240174
  },
  "match_glossary": {
-  "Konstantinos Karetsas": 1795980103.4257534,
-  "Nico Schlotterbeck's": 1795980039.0038226,
-  "Enzo Maresca": 1795980643.9233716,
-  "Stadio Giuseppe Sinigaglia": 1795981843.3955615,
   "The French": 1795982142.6006324,
   "Kolo Muani": 1795982138.908251,
   "Patrik Schick": 1796232255.6734,
@@ -832,7 +828,7 @@
   "Premier League Hall": 1796112646.0745075,
   "Florian Plettenberg": 1796138324.8636081,
   "Jamal Musiala": 1796124405.0188286,
-  "David Raum": 1796233320.113644,
+  "David Raum": 1796240284.4276986,
   "David Raum's": 1796125017.9653788,
   "David Ornstein": 1796127356.4872353,
   "Jason Wilcox": 1796139405.6182268,
@@ -946,7 +942,7 @@
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
   "Antonio Rüdiger": 1796239691.8563616,
-  "Arda Güler": 1796239997.2692058,
+  "Arda Güler": 1796240258.7021418,
   "The German": 1796239621.2570028,
   "Dangerous Mbappé": 1796239583.8513997,
   "Goalkeeper Remiro": 1796240001.1600602,
@@ -955,16 +951,13 @@
   "Stamford Bridge": 1796239966.7648711,
   "Brilliant Arda Güler": 1796239920.5797653,
   "Christian Kofane": 1796239904.527096,
-  "Guela Doué": 1796239904.527096
+  "Guela Doué": 1796239904.527096,
+  "Yann Diomandé": 1796240294.8138232,
+  "Young Player": 1796240294.8138232,
+  "Bayer Leverkusen": 1796240284.4276986,
+  "Christopher Nkunku": 1796240284.4276986
  },
  "parent_en": {
-  "392885": "Cagliari host Milan in Serie A  • Cagliari face Milan at the Unipol Domus in round 13 of the Italian League.",
-  "392882": "Besiktas miss a second goal  • Besiktas missed a chance to score their second goal.",
-  "392883": "Shaqiri denies Trossard shot  • Shaqiri pulls off a save to deny Trossard's shot.",
-  "392886": "Uğurcan Çakır claims man of the match",
-  "392887": "Milan take the lead against Cagliari  • Adrien Rabiot scored the opening goal following a costly error by the Cagliari goalkeeper.",
-  "392888": "Istanbul derby ends in a draw  • Beşiktaş 1-1 Galatasaray ⚽ Dušan Vlahović scored, assisted by Orkun Kökçü. ⚽ Barış Alper Yılmaz scored.",
-  "392889": "Turkish Super Lig standings update  • Latest league standings following the match.",
   "392890": "Young Maldini almost scores against Milan  • Young Maldini nearly found the net against Milan.",
   "392891": "Gonçalo Ramos misses chance",
   "392892": "Adrien Rabiot fires Milan ahead at half-time  • ⚽️ Cagliari 0-1 Milan: Adrien Rabiot scored the opening goal in the first half.",
@@ -1157,57 +1150,16 @@
   "393126": "Madrid 3  ⚽ Madrid scored their third goal",
   "393127": "Premier League Matchday 13 Kick-Offs  • Liverpool vs Sunderland: beIN SPORTS 4, Jaouad Badda, Anfield. • Chelsea vs Crystal Palace: beIN SPO",
   "393128": "Real Madrid extend lead over Real Sociedad  ⚽ Arda Güler scored the 3rd goal for Real Madrid against Real Sociedad in the 71st minute [3-0].",
-  "393129": "Goalkeeper Remiro left watching  • Remiro could only watch as the ball went past him."
+  "393129": "Goalkeeper Remiro left watching  • Remiro could only watch as the ball went past him.",
+  "393130": "Arda Güler goal  • Arda Güler scored a goal.",
+  "393132": "RB Leipzig take dramatic 5-4 lead late on  • 119' 5th goal for RB Leipzig against Bayer Leverkusen [5-4], scored by Christopher Nkunku, assi",
+  "393135": "Yann Diomandé wins Young Player of Africa award  • Yann Diomandé has been named the 2026 Young Player of the Year in Africa.",
+  "393136": "Gruda and Medina sent off after altercation",
+  "393138": "Fini  ⚽ Fini scored for Fini.",
+  "393139": "Fourth: Madrid",
+  "393140": "4-0"
  },
  "sent_recent": {
-  "392890": {
-   "msg_id": 16380,
-   "is_media": true,
-   "src_hash": "c483770d4b37",
-   "body_hash": "e20493fde917"
-  },
-  "392891": {
-   "msg_id": 16381,
-   "is_media": true,
-   "src_hash": "901c31296add",
-   "body_hash": "7f367641c302"
-  },
-  "392892": {
-   "msg_id": 16384,
-   "is_media": true,
-   "src_hash": "1f122d173a11",
-   "body_hash": "59b849ded602"
-  },
-  "392893": {
-   "msg_id": 16385,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
-  "392894": {
-   "msg_id": 16386,
-   "is_media": true,
-   "src_hash": "85a8ab766ee0",
-   "body_hash": "34074886895f"
-  },
-  "392896": {
-   "msg_id": 16387,
-   "is_media": true,
-   "src_hash": "0adf363af2ee",
-   "body_hash": "1fad488c97c8"
-  },
-  "392897": {
-   "msg_id": 16388,
-   "is_media": true,
-   "src_hash": "d19a26be635a",
-   "body_hash": "25e208ca9812"
-  },
-  "392899": {
-   "msg_id": 16391,
-   "is_media": true,
-   "src_hash": "f1a3853759fa",
-   "body_hash": "208ba16fba89"
-  },
   "392900": {
    "msg_id": 16392,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "f2342ea25d29",
    "body_hash": "9395b33aeb6b"
+  },
+  "393130": {
+   "msg_id": 16606,
+   "is_media": true,
+   "src_hash": "ecbb8b33f7ab",
+   "body_hash": "edaa6a2ae8e6"
+  },
+  "393132": {
+   "msg_id": 16607,
+   "is_media": true,
+   "src_hash": "62ae807a93b0",
+   "body_hash": "83b27dae6c7d"
+  },
+  "393133": {
+   "msg_id": 16608,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393135": {
+   "msg_id": 16609,
+   "is_media": true,
+   "src_hash": "62984fc31c38",
+   "body_hash": "28f038e33eda"
+  },
+  "393136": {
+   "msg_id": 16610,
+   "is_media": true,
+   "src_hash": "1517c585d819",
+   "body_hash": "98263674fe2c"
+  },
+  "393138": {
+   "msg_id": 16611,
+   "is_media": false,
+   "src_hash": "s:1f52894e828e",
+   "body_hash": "f9e7b806b580"
+  },
+  "393139": {
+   "msg_id": 16612,
+   "is_media": false,
+   "src_hash": "8bc0130c6879",
+   "body_hash": "de49f6daad9f"
+  },
+  "393140": {
+   "msg_id": 16613,
+   "is_media": false,
+   "src_hash": "s:af3e133428b9",
+   "body_hash": "s:af3e133428b9"
   }
  },
  "daily_clubs": {
