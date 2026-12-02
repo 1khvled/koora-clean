@@ -1,8 +1,6 @@
 {
- "offside": 393027,
+ "offside": 393028,
  "seen": [
-  "ef475542be92",
-  "8d11a267c3ab",
   "b97c2244b0dc",
   "bc72b0b5f00c",
   "85d191be136b",
@@ -300,13 +298,14 @@
   "4d352a904714",
   "8fe61a0a8df5",
   "aa512d4b777a",
-  "cca98ef3d684"
+  "cca98ef3d684",
+  "7c051b796cf0",
+  "0d0ea93de457"
  ],
  "seo_msg": 16506,
  "last_promo": 1796168175.885765,
  "post_retry": {},
  "msgmap": {
-  "392789": 16286,
   "392790": 16287,
   "392791": 16288,
   "392792": 16289,
@@ -505,7 +504,8 @@
   "393024": 16510,
   "393025": 16511,
   "393026": 16512,
-  "393027": 16513
+  "393027": 16513,
+  "393028": 16514
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796168175.885765,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كامل احترامي": 1796148201,
-  "انا اعرف": 1796148201,
-  "اكون وما": 1796148201,
-  "يمكنني تقديمه": 1796148201,
-  "واعلم انني": 1796148201,
   "كنت متاحا": 1796148201,
   "يكشف كيف": 1796148688,
   "تدهورت علاقته": 1796148688,
@@ -738,7 +733,7 @@
   "الصيفيه المقبله": 1796205115,
   "ومن بين": 1796205115,
   "نادي النصر": 1796205393,
-  "يعلن اصابه": 1796205393,
+  "يعلن اصابه": 1796207195,
   "الجهه الخارجيه": 1796205393,
   "للركبه اليسري": 1796205393,
   "ومده الغياب": 1796205393,
@@ -753,10 +748,14 @@
   "حتي يناير": 1796205989,
   "الفارو": 1796205989,
   "اربيلوا": 1796205989,
-  "يناير": 1796205989
+  "يناير": 1796205989,
+  "يوناس اوربيغ": 1796207195,
+  "اصابه": 1796207195,
+  "يوناس": 1796207195,
+  "اوربيغ": 1796207195,
+  "بكدمه": 1796207195
  },
  "match_glossary": {
-  "Marcos Tavernier": 1795968646.2275927,
   "Emirates Stadium": 1795970156.2160382,
   "Ali Saeed Al-Kaabi": 1795970156.2160382,
   "Brilliant Lamine Yamal": 1795970441.2053964,
@@ -814,7 +813,7 @@
   "Aleix Garcia": 1795984254.4810965,
   "Félix Correia": 1795983383.3397334,
   "Ezequiel Fernández": 1795983452.2986126,
-  "Bayern Munich": 1796205118.787037,
+  "Bayern Munich": 1796207199.378126,
   "Konstantinos Karatzas": 1795984254.4810965,
   "Nico Paz": 1795988461.389032,
   "Rubén Vargas": 1795985743.8951068,
@@ -955,10 +954,10 @@
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
-  "Oscar Bobb": 1796205993.7733681
+  "Oscar Bobb": 1796205993.7733681,
+  "Jonas Urbig": 1796207199.378126
  },
  "parent_en": {
-  "392788": "Sevilla double their lead  ⚽ Rubén Vargas scored, assisted by Juan Iglesias.",
   "392789": "Sevilla double their lead against Real Sociedad  • ⚽️ Rubén Vargas scored the second goal for Sevilla in the 37th minute to make it 2-0.",
   "392790": "Goal replay for Sevilla  • Goal replay for Sevilla following a precise cross from Juan Iglesias.",
   "392791": "Neymar hits milestone 501st career goal  • Neymar scored his 501st career goal from the penalty spot.",
@@ -1157,15 +1156,10 @@
   "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl",
   "393025": "Al Nassr injury update  • Iñigo Martínez has suffered a bruise to the outside of his left knee and is expected to be out for one to two week",
   "393026": "Manu Koné could leave Roma in January  • Manu Koné has a release clause and is attracting interest from clubs, particularly in England. • A ",
-  "393027": "Álvaro Arbeloa confirms Oscar Bobb absence  • Álvaro Arbeloa confirms Oscar Bobb will be sidelined until January or February."
+  "393027": "Álvaro Arbeloa confirms Oscar Bobb absence  • Álvaro Arbeloa confirms Oscar Bobb will be sidelined until January or February.",
+  "393028": "Bayern Munich confirm Jonas Urbig injury  • Bayern Munich announced that Jonas Urbig suffered a skull contusion."
  },
  "sent_recent": {
-  "392789": {
-   "msg_id": 16286,
-   "is_media": true,
-   "src_hash": "cc308e997ef0",
-   "body_hash": "b59cd88d3278"
-  },
   "392790": {
    "msg_id": 16287,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "aa512d4b777a",
    "body_hash": "cca98ef3d684"
+  },
+  "393028": {
+   "msg_id": 16514,
+   "is_media": true,
+   "src_hash": "7c051b796cf0",
+   "body_hash": "0d0ea93de457"
   }
  },
  "daily_clubs": {
