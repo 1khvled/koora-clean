@@ -1,20 +1,6 @@
 {
- "offside": 393456,
+ "offside": 393467,
  "seen": [
-  "s:aaa3d5e34bd2",
-  "s:341d953e69dd",
-  "e2a84a9f5a40",
-  "51519bb46c52",
-  "c901d545ac8a",
-  "c62e390e7cc0",
-  "9ce9177a58a7",
-  "0b12a4715703",
-  "5545f1d4d279",
-  "8091c0cd2e70",
-  "fe2b335d952c",
-  "57600f7db8f0",
-  "1f72bedb264e",
-  "baee36eebc49",
   "0ef1e99229b0",
   "ffd06574cbde",
   "1ffa4e7e3a15",
@@ -300,22 +286,26 @@
   "40f14ed4578a",
   "9c71b0fe5cb1",
   "078f3f6b3610",
-  "d07548c1e87d"
+  "d07548c1e87d",
+  "s:7b11b588d79c",
+  "94956578d201",
+  "9ca719d4394c",
+  "1f753ce3fd90",
+  "09cba0419576",
+  "0c50b6e68938",
+  "76369660d043",
+  "ebbbc8afff5c",
+  "820863949443",
+  "aaf8296c045b",
+  "s:4d4677688eee",
+  "s:7a92f3d26362",
+  "b4b489025f8d",
+  "c5d0a56f3cc6"
  ],
  "seo_msg": 16875,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393185": 16659,
-  "393186": 16660,
-  "393187": 16661,
-  "393188": 16662,
-  "393189": 16663,
-  "393190": 16664,
-  "393191": 16665,
-  "393192": 16666,
-  "393193": 16667,
-  "393194": 16668,
   "393195": 16669,
   "393196": 16670,
   "393197": 16671,
@@ -505,7 +495,17 @@
   "393453": 16871,
   "393454": 16872,
   "393455": 16873,
-  "393456": 16874
+  "393456": 16874,
+  "393457": 16877,
+  "393458": 16878,
+  "393460": 16879,
+  "393461": 16880,
+  "393462": 16881,
+  "393463": 16882,
+  "393464": 16883,
+  "393465": 16884,
+  "393466": 16885,
+  "393467": 16886
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,66 +513,49 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 36,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 46
+   "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
-   "fail": 43
+   "ok": 14,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 18,
-   "fail": 37
+   "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 42
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 5,
-   "fail": 55
+   "ok": 4,
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
-   "fail": 35
+   "ok": 20,
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "مماذذا اضضاعت": 1796246529,
-  "مماذذا": 1796246529,
-  "اضضاعت": 1796246529,
-  "ررججل": 1796246484,
-  "ككييف ضاعتت": 1796246477,
-  "ككييف": 1796248935,
-  "ضاعتت": 1796246477,
-  "كولويل": 1796246887,
-  "التعادل": 1796250874,
-  "ليفي كولويل": 1796247163,
-  "جوش اتشيمبونغ": 1796247163,
-  "اتشيمبونغ": 1796246887,
-  "اخر الدقايق": 1796246879,
-  "كولويل يعادل": 1796246879,
-  "الدقايق": 1796246879,
-  "يعادل": 1796246879,
-  "النتيجه": 1796246879,
-  "نهايه المباراه": 1796250064,
-  "المباراه": 1796249884,
+  "نهايه المباراه": 1796250996,
+  "المباراه": 1796251045,
   "برادلي باركولا": 1796247195,
   "فيكتور مونيوث": 1796247195,
   "ويلسون ايسيدور": 1796247195,
@@ -753,7 +736,24 @@
   "انذار فلييك": 1796250695,
   "انذار": 1796250695,
   "فلييك": 1796250695,
-  "الاجواء": 1796250679
+  "الاجواء": 1796250679,
+  "يحقق اسوا": 1796251166,
+  "حصيله نقاط": 1796251166,
+  "بعد اول": 1796251166,
+  "جوله منذ": 1796251166,
+  "نقاط فقط": 1796251166,
+  "كارثي": 1796251166,
+  "النهايه": 1796251055,
+  "رجل المباراه": 1796251045,
+  "ضاع التعادل": 1796251003,
+  "قبل النهايه": 1796251003,
+  "الجوله الثالثه": 1796250996,
+  "نهايه": 1796250996,
+  "الجوله": 1796250996,
+  "الثالثه": 1796250996,
+  "قبلها تسلل": 1796250989,
+  "قبلها": 1796250989,
+  "ججنون": 1796250982
  },
  "match_glossary": {
   "Alberto Pereiro": 1796145817.4973998,
@@ -806,7 +806,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796248932.5564086,
+  "Lamine Yamal": 1796251046.4043896,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -814,7 +814,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796250480.3222013,
+  "Atlético Madrid": 1796250999.643394,
   "Florian Wirtz": 1796247197.3363066,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -904,7 +904,7 @@
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796249886.1890457,
+  "Manchester United": 1796251168.7402637,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -938,7 +938,7 @@
   "Tommaso Berti": 1796248545.9731667,
   "David Stückler": 1796248545.9731667,
   "Lee Kang-in": 1796248357.1002274,
-  "Dani Olmo": 1796249029.1056879,
+  "Dani Olmo": 1796250999.643394,
   "Disallowed Atlético": 1796249025.3415582,
   "Luke Shaw": 1796249886.1890457,
   "Late Manchester United": 1796249490.904319,
@@ -953,18 +953,11 @@
   "Bruno Fernandes": 1796250066.4098577,
   "Juan García": 1796250491.4981956,
   "Late Atlético Madrid": 1796250470.2751632,
-  "Jonathan David": 1796250470.2751632,
+  "Jonathan David": 1796250999.643394,
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095
  },
  "parent_en": {
-  "393167": "Goal replay Manchester City",
-  "393168": "Sunderland level against Liverpool  • First goal Sunderland against Liverpool [1-1]",
-  "393169": "Isidore – Gift of Isis",
-  "393170": "Eintracht Frankfurt take early lead against Borussia Dortmund  • Jonathan Burkardt scored a 15th-minute penalty to put Eintracht Frankfurt 1",
-  "393171": "Hume provides the assist",
-  "393172": "Sunderland equalize against Liverpool  ⚽ Wilson Isidor scored, assisted by Trai Hume in the 33rd minute to make it 1-1.",
-  "393173": "Goal replay for Sunderland  • Goal replay for Sunderland.",
   "393166": "Sundowns named Africa's best club  • Mamelodi Sundowns won the 2026 African Club of the Year award.",
   "393176": "Manchester City lead Leeds United  • Second goal for Manchester City against Leeds United [2-0].",
   "393177": "Haaland  • Haaland assisted by Ndiaye",
@@ -1157,69 +1150,16 @@
   "393453": "Ademi Keiv missed a chance",
   "393454": "German goal confirmed",
   "393455": "Inferno with the goalkeeper",
-  "393456": "David misses the equalizer"
+  "393456": "David misses the equalizer",
+  "393457": "Jeddou  ⚽ Jeddou scored for Jeddou.",
+  "393458": "Rule out for offside",
+  "393460": "Barcelona 2-1 Atlético Madrid  ⚽ Raphinha scored a penalty for Barcelona. ⚽ Lamine Yamal scored, assisted by Dani Olmo. ⚽ Jonathan David sco",
+  "393461": "Late equalizer slips away  • Equalizer missed late on.",
+  "393462": "Lamine Yamal named man of the match",
+  "393463": "End",
+  "393467": "Manchester United sets unwanted club record  • Manchester United registered their lowest points tally after 13 Premier League games since th"
  },
  "sent_recent": {
-  "393185": {
-   "msg_id": 16659,
-   "is_media": true,
-   "src_hash": "f12a19d43cd6",
-   "body_hash": "061275b5fc45"
-  },
-  "393186": {
-   "msg_id": 16660,
-   "is_media": true,
-   "src_hash": "efcd8c4b5490",
-   "body_hash": "7435a87a8de9"
-  },
-  "393187": {
-   "msg_id": 16661,
-   "is_media": true,
-   "src_hash": "09f3c18aa2c9",
-   "body_hash": "628ee5089ded"
-  },
-  "393188": {
-   "msg_id": 16662,
-   "is_media": true,
-   "src_hash": "5d588970fbd1",
-   "body_hash": "08f27eea6313"
-  },
-  "393189": {
-   "msg_id": 16663,
-   "is_media": true,
-   "src_hash": "200bc04511be",
-   "body_hash": "e63dfe0ace5e"
-  },
-  "393190": {
-   "msg_id": 16664,
-   "is_media": true,
-   "src_hash": "ac2abeb5cf70",
-   "body_hash": "fc9ee07f2dcb"
-  },
-  "393191": {
-   "msg_id": 16665,
-   "is_media": false,
-   "src_hash": "11638b35304e",
-   "body_hash": "4f2c949b15df"
-  },
-  "393192": {
-   "msg_id": 16666,
-   "is_media": false,
-   "src_hash": "2728ae302d08",
-   "body_hash": "31d45a8d2f54"
-  },
-  "393193": {
-   "msg_id": 16667,
-   "is_media": true,
-   "src_hash": "6b17d9fab76a",
-   "body_hash": "b1011a5b2f77"
-  },
-  "393194": {
-   "msg_id": 16668,
-   "is_media": false,
-   "src_hash": "124f10b2ee95",
-   "body_hash": "3bf1442321b2"
-  },
   "393195": {
    "msg_id": 16669,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "078f3f6b3610",
    "body_hash": "d07548c1e87d"
+  },
+  "393457": {
+   "msg_id": 16877,
+   "is_media": false,
+   "src_hash": "s:7b11b588d79c",
+   "body_hash": "94956578d201"
+  },
+  "393458": {
+   "msg_id": 16878,
+   "is_media": false,
+   "src_hash": "9ca719d4394c",
+   "body_hash": "1f753ce3fd90"
+  },
+  "393460": {
+   "msg_id": 16879,
+   "is_media": true,
+   "src_hash": "09cba0419576",
+   "body_hash": "0c50b6e68938"
+  },
+  "393461": {
+   "msg_id": 16880,
+   "is_media": true,
+   "src_hash": "76369660d043",
+   "body_hash": "ebbbc8afff5c"
+  },
+  "393462": {
+   "msg_id": 16881,
+   "is_media": false,
+   "src_hash": "820863949443",
+   "body_hash": "aaf8296c045b"
+  },
+  "393463": {
+   "msg_id": 16882,
+   "is_media": true,
+   "src_hash": "s:4d4677688eee",
+   "body_hash": "s:7a92f3d26362"
+  },
+  "393464": {
+   "msg_id": 16883,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393465": {
+   "msg_id": 16884,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393466": {
+   "msg_id": 16885,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393467": {
+   "msg_id": 16886,
+   "is_media": true,
+   "src_hash": "b4b489025f8d",
+   "body_hash": "c5d0a56f3cc6"
   }
  },
  "daily_clubs": {
