@@ -1,8 +1,6 @@
 {
- "offside": 393035,
+ "offside": 393036,
  "seen": [
-  "f527f2a254de",
-  "eff36d2d0e6d",
   "7f1ac25ff12d",
   "9308d1ac5639",
   "c0d3896e8fc7",
@@ -300,13 +298,14 @@
   "10b1abd8fa0d",
   "edbdc7a70ffc",
   "845c33fef86f",
-  "0e37d4e9895f"
+  "0e37d4e9895f",
+  "f539297e1e95",
+  "313e826be4ca"
  ],
  "seo_msg": 16506,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392798": 16293,
   "392799": 16294,
   "392800": 16295,
   "392801": 16296,
@@ -505,7 +504,8 @@
   "393031": 16517,
   "393032": 16518,
   "393033": 16519,
-  "393035": 16520
+  "393035": 16520,
+  "393036": 16522
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
+   "ok": 11,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعلان قايمه": 1796149412,
-  "لكاس العالم": 1796149412,
-  "ضمك الي": 1796149412,
-  "كيف سيكون": 1796149412,
   "شعورك اذا": 1796149412,
   "الطريق الي": 1796150498,
   "العالم تحت": 1796150498,
@@ -729,8 +725,8 @@
   "حصل علي": 1796207488,
   "بفارق كبير": 1796207488,
   "وفرناندو توريس": 1796207488,
-  "قايمه": 1796207783,
-  "لمواجهه": 1796207783,
+  "قايمه": 1796215590,
+  "لمواجهه": 1796215590,
   "اكثر لاعب": 1796208992,
   "صناعه للفرص": 1796208992,
   "الممتاز هذا": 1796208992,
@@ -753,13 +749,13 @@
   "سيكون احد": 1796211466,
   "الاسماء التي": 1796211466,
   "تستحق المتابعه": 1796211466,
-  "خلال فتره": 1796211466
+  "خلال فتره": 1796211466,
+  "مقابل غياب": 1796215590,
+  "ومارك بيرنال": 1796215590,
+  "اسبارت وروني": 1796215590,
+  "بردغجي بسبب": 1796215590
  },
  "match_glossary": {
-  "Manchester City's": 1795974482.5447164,
-  "Erling Haaland": 1795979447.332938,
-  "Joško Gvardiol": 1795973141.8771749,
-  "Pedri Gonzalez": 1795972765.8295846,
   "The Garbage Man": 1795972714.1108558,
   "Bruno Guimarães": 1795974511.1733043,
   "Kai Havertz": 1795977133.768733,
@@ -885,7 +881,7 @@
   "MLS Team": 1796141930.496458,
   "Lionel Messi": 1796207492.881896,
   "Antoine Griezmann": 1796141930.496458,
-  "Fermín López": 1796142207.9249759,
+  "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
   "Real Madrid": 1796146298.600895,
@@ -949,16 +945,19 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796207786.650673,
+  "Atlético Madrid": 1796215595.6154184,
   "Florian Wirtz": 1796208996.3077433,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
   "Lamine Camara": 1796211469.614614,
   "Trey Nyoni": 1796211469.614614,
-  "Alexis Mac Allister": 1796211469.614614
+  "Alexis Mac Allister": 1796211469.614614,
+  "Alejandro Balde": 1796215595.6154184,
+  "Marc Bernal": 1796215595.6154184,
+  "Xavi Espart": 1796215595.6154184,
+  "Roony Bardghji": 1796215595.6154184
  },
  "parent_en": {
-  "392797": "Anastasiou Dovikas",
   "392798": "Real Sociedad vs Sevilla 1-2  ⚽️ Luka Sučić scored the first goal for Real Sociedad.",
   "392799": "Oyarzabal assist",
   "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
@@ -1157,15 +1156,10 @@
   "393031": "Florian Wirtz leads the Premier League in big chances created  • Florian Wirtz has created 37 big chances in the Premier League this season,",
   "393032": "Donyell Malen surpasses Ronaldo record in Serie A  • Donyell Malen scored 5 more goals in his first 30 Serie A matches than Ronaldo Nazário ",
   "393033": "AC Milan hit 30 points under Rúben Amorim • AC Milan reached 30 points after 13 matches of the Serie A season, marking their best start sinc",
-  "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco "
+  "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco ",
+  "393036": "Barcelona squad confirmed for Atlético Madrid clash  • Alejandro Balde returns to the squad. • Fermín López is out through suspension. • Fre"
  },
  "sent_recent": {
-  "392798": {
-   "msg_id": 16293,
-   "is_media": false,
-   "src_hash": "5c1d3517f90b",
-   "body_hash": "afc863ec6dab"
-  },
   "392799": {
    "msg_id": 16294,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "10b1abd8fa0d",
    "body_hash": "edbdc7a70ffc"
+  },
+  "393036": {
+   "msg_id": 16522,
+   "is_media": true,
+   "src_hash": "f539297e1e95",
+   "body_hash": "313e826be4ca"
   }
  },
  "daily_clubs": {
