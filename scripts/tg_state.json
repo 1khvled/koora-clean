@@ -1,12 +1,6 @@
 {
- "offside": 393477,
+ "offside": 393480,
  "seen": [
-  "57c8bdc28b3b",
-  "b0fabef1c873",
-  "275ceef2d7dc",
-  "4752e89871ee",
-  "4c13573e829e",
-  "a85302f7a921",
   "aef01c26ac1f",
   "1156a1e0b4ca",
   "ba64e3b997eb",
@@ -300,15 +294,18 @@
   "13effb35ff13",
   "ff527816adfb",
   "66760c883654",
-  "12183ee189b2"
+  "12183ee189b2",
+  "8fce2ad61218",
+  "b9cc226b8c07",
+  "72d2e2f571a6",
+  "c30114a878ad",
+  "1751ab000fe1",
+  "3dc99f0b826a"
  ],
  "seo_msg": 16896,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393207": 16679,
-  "393208": 16680,
-  "393209": 16681,
   "393210": 16682,
   "393211": 16683,
   "393213": 16684,
@@ -505,7 +502,10 @@
   "393474": 16893,
   "393475": 16894,
   "393476": 16895,
-  "393477": 16898
+  "393477": 16898,
+  "393478": 16899,
+  "393479": 16900,
+  "393480": 16901
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 17
+   "ok": 37,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تتضضاعف": 1796248066,
-  "النتييجحه": 1796248066,
-  "الثانيي": 1796248062,
-  "السساححرر ييسجل": 1796248058,
-  "السساححرر": 1796248058,
-  "ييسجل": 1796248058,
-  "لاممين": 1796248054,
-  "جوناثان بوركارت": 1796248044,
-  "فارس شايبي": 1796248044,
-  "جوناثان": 1796247983,
-  "بوركارت": 1796247983,
-  "انذذارر مماررتن": 1796247963,
-  "انذذارر": 1796247963,
-  "توماسو بيرتي": 1796248525,
-  "دافيد ستوكلر": 1796248525,
   "توماسو": 1796248525,
   "بيرتي": 1796248525,
   "دافيد": 1796248525,
@@ -753,11 +738,24 @@
   "خلال اول": 1796251581,
   "لاول مره": 1796251581,
   "الحفاظ": 1796251581,
-  "نظافه": 1796251581
+  "نظافه": 1796251581,
+  "كان متعب": 1796251904,
+  "توجد اصابه": 1796251904,
+  "هانسي": 1796251904,
+  "اصابه": 1796251904,
+  "ينتصر علي": 1796251897,
+  "يحقق انتصارين": 1796251897,
+  "شهر امام": 1796251897,
+  "نوفمبر": 1796251897,
+  "ينتصر": 1796251897,
+  "تدربنا صباحا": 1796251890,
+  "علي نفس": 1796251890,
+  "اللعبه التي": 1796251890,
+  "استقبلنا منها": 1796251890,
+  "ومع ذلك": 1796251890,
+  "تكرر الامر": 1796251890
  },
  "match_glossary": {
-  "Real Sociedad": 1796241545.212045,
-  "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
   "Kylian Mbappé": 1796148692.3336942,
@@ -805,7 +803,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796251407.7097719,
+  "Lamine Yamal": 1796251907.2189393,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -813,7 +811,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796250999.643394,
+  "Atlético Madrid": 1796251900.5324996,
   "Florian Wirtz": 1796247197.3363066,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -955,12 +953,11 @@
   "Jonathan David": 1796250999.643394,
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095,
-  "Abou Trika": 1796251370.7354238
+  "Abou Trika": 1796251370.7354238,
+  "Hansi Flick": 1796251907.2189393,
+  "Mikel Arteta": 1796251893.2940958
  },
  "parent_en": {
-  "393182": "Ryan Yates opens the scoring for Nottingham Forest against Hull City  • ⚽️ Ryan Yates scored in the 43rd minute, assisted by Morgan Gibbs-Wh",
-  "393183": "Premier League Matchday 13 Kick-Offs  • Newcastle United vs Manchester United: beIN SPORTS 2, Hassan Alaidros, St James' Park. • Brentford v",
-  "393184": "Goalless first half at Stamford Bridge  • Chelsea and Crystal Palace are level at 0-0 at the break.",
   "393185": "Manchester City 2-0 Leeds United  ⚽ Enzo Fernández scored, assisted by Jérémy Doku. ⚽ Erling Haaland scored, assisted by Iliman Ndiaye.",
   "393186": "Goal replay for Nottingham Forest  • Goal replay for Nottingham Forest.",
   "393187": "Hull City penalty awarded",
@@ -1157,27 +1154,12 @@
   "393474": "Arsenal draw four on the bounce  • Newcastle United 2-2 Arsenal. • Arsenal 1-1 Borussia Dortmund. • Arsenal 2-2 Manchester City. • Brentford",
   "393475": "Arsenal lead shrinks after three draws  • Arsenal's lead at the top of the Premier League is down to four points over Manchester City and fi",
   "393476": "Pedri praises Lamine Yamal defensive shift  • Pedri hailed Lamine Yamal as a very smart player, noting that while he does not always need to",
-  "393477": "Manchester United fail to keep clean sheet in first 13 Premier League games"
+  "393477": "Manchester United fail to keep clean sheet in first 13 Premier League games",
+  "393478": "Mikel Arteta fumes after defensive lapse  • Mikel Arteta admitted his side trained on the exact scenario they conceded from this morning, ye",
+  "393479": "Barcelona double up on Atlético Madrid in La Liga  • Barcelona secured a 2-1 victory over Atlético Madrid on 7 November 2026.",
+  "393480": "Hansi Flick clarifies Lamine Yamal fitness  • Hansi Flick confirmed that Lamine Yamal was simply tired and is not dealing with any injury."
  },
  "sent_recent": {
-  "393207": {
-   "msg_id": 16679,
-   "is_media": false,
-   "src_hash": "1740982695a4",
-   "body_hash": "92ab5ef8bebb"
-  },
-  "393208": {
-   "msg_id": 16680,
-   "is_media": false,
-   "src_hash": "857a7d19febd",
-   "body_hash": "51522828808a"
-  },
-  "393209": {
-   "msg_id": 16681,
-   "is_media": false,
-   "src_hash": "d892d75b5545",
-   "body_hash": "fc09bd818e4d"
-  },
   "393210": {
    "msg_id": 16682,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "66760c883654",
    "body_hash": "12183ee189b2"
+  },
+  "393478": {
+   "msg_id": 16899,
+   "is_media": true,
+   "src_hash": "8fce2ad61218",
+   "body_hash": "b9cc226b8c07"
+  },
+  "393479": {
+   "msg_id": 16900,
+   "is_media": true,
+   "src_hash": "72d2e2f571a6",
+   "body_hash": "c30114a878ad"
+  },
+  "393480": {
+   "msg_id": 16901,
+   "is_media": true,
+   "src_hash": "1751ab000fe1",
+   "body_hash": "3dc99f0b826a"
   }
  },
  "daily_clubs": {
