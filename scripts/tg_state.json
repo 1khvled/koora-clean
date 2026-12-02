@@ -1,19 +1,6 @@
 {
- "offside": 393140,
+ "offside": 393148,
  "seen": [
-  "86faeb218db7",
-  "511234d66a3b",
-  "00ad338c922a",
-  "s:ea6f9aa39701",
-  "46ea57d9b1e1",
-  "f338d8dac8b0",
-  "51071c2c5b5c",
-  "83988314e6e7",
-  "dcf7430d78b2",
-  "2513999fc167",
-  "76f19979c5da",
-  "b55830224f1e",
-  "31d257cd54ed",
   "b25c0eb2f054",
   "6e7477b4465c",
   "2130e3c8ef41",
@@ -300,19 +287,25 @@
   "f9e7b806b580",
   "8bc0130c6879",
   "de49f6daad9f",
-  "s:af3e133428b9"
+  "s:af3e133428b9",
+  "02a96e14d351",
+  "abb629ad3f80",
+  "4fc3d937e475",
+  "bc5e27e64a84",
+  "978def55fb71",
+  "5e8c464b3df7",
+  "fdfb9a6b2fa1",
+  "b1760e5e963d",
+  "832c01a3efd6",
+  "10910ee505d1",
+  "112bba2eafdc",
+  "3410814172ac",
+  "bf748b07f42c"
  ],
  "seo_msg": 16604,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392900": 16392,
-  "392901": 16393,
-  "392902": 16395,
-  "392903": 16396,
-  "392904": 16397,
-  "392905": 16398,
-  "392906": 16399,
   "392907": 16400,
   "392908": 16401,
   "392909": 16402,
@@ -505,7 +498,14 @@
   "393136": 16610,
   "393138": 16611,
   "393139": 16612,
-  "393140": 16613
+  "393140": 16613,
+  "393141": 16614,
+  "393142": 16615,
+  "393144": 16616,
+  "393145": 16617,
+  "393146": 16618,
+  "393147": 16619,
+  "393148": 16620
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 8
+   "ok": 48,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
-   "fail": 54
+   "ok": 5,
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 40
+   "fail": 41
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "يوكد غياب": 1796205989,
-  "حتي يناير": 1796205989,
-  "الفارو": 1796205989,
-  "اربيلوا": 1796205989,
-  "يناير": 1796205989,
-  "يوناس اوربيغ": 1796207195,
-  "اصابه": 1796207195,
   "يوناس": 1796207195,
   "اوربيغ": 1796207195,
   "بكدمه": 1796207195,
@@ -629,8 +622,8 @@
   "المرشحون": 1796231917,
   "لجايزه": 1796231917,
   "نوفمبر": 1796231917,
-  "باتريك تشيك": 1796232220,
-  "موسي ديابي": 1796232220,
+  "باتريك تشيك": 1796240549,
+  "موسي ديابي": 1796240549,
   "باتريك": 1796232220,
   "ديابي": 1796232220,
   "ايزيكييل بانزوزي": 1796233333,
@@ -646,8 +639,8 @@
   "بدايه": 1796238413,
   "الجوله": 1796237478,
   "بعيده": 1796235123,
-  "غاريل كوانساه": 1796235421,
-  "اليكس غارسيا": 1796235421,
+  "غاريل كوانساه": 1796240549,
+  "اليكس غارسيا": 1796240549,
   "غاريل": 1796235421,
   "كوانساه": 1796235421,
   "اليكس": 1796235421,
@@ -659,7 +652,7 @@
   "المرمي": 1796235981,
   "ديوماندي يسدد": 1796235734,
   "والدفاع يطلعها": 1796235734,
-  "ديوماندي": 1796240293,
+  "ديوماندي": 1796240681,
   "والدفاع": 1796235734,
   "يطلعها": 1796235734,
   "وتصدي الحارس": 1796235975,
@@ -673,7 +666,7 @@
   "مطالبات": 1796236042,
   "بجزاء": 1796236042,
   "تسديده ديوماندي": 1796236015,
-  "ابراهيم مازا": 1796236624,
+  "ابراهيم مازا": 1796240549,
   "ايزيكييل فيرنانديز": 1796236624,
   "ابراهيم": 1796236624,
   "فيرنانديز": 1796236624,
@@ -753,12 +746,16 @@
   "كريستوفر نكونكو": 1796240263,
   "كريستوفر": 1796240263,
   "نكونكو": 1796240263,
-  "بالكامل": 1796240174
+  "بالكامل": 1796240551,
+  "يراجع": 1796240694,
+  "اسيسست مونوز": 1796240690,
+  "اسيسست": 1796240690,
+  "مونوز": 1796240690,
+  "تبديلان": 1796240681,
+  "دومفريس": 1796240681,
+  "نهايه المباراه": 1796240549
  },
  "match_glossary": {
-  "The French": 1795982142.6006324,
-  "Kolo Muani": 1795982138.908251,
-  "Patrik Schick": 1796232255.6734,
   "Mohamed Barakat": 1795982791.3632998,
   "Aleix Garcia": 1796235451.0008154,
   "Félix Correia": 1795983383.3397334,
@@ -847,11 +844,11 @@
   "Fermín López": 1796215595.6154184,
   "Liga Under-": 1796142207.9249759,
   "Liga's Under-": 1796142207.9249759,
-  "Real Madrid": 1796239997.2692058,
+  "Real Madrid": 1796240682.435404,
   "Real Madrid's": 1796217820.2230613,
   "Jude Bellingham's": 1796217820.2230613,
   "Alberto Pereiro": 1796145817.4973998,
-  "Real Sociedad": 1796239997.2692058,
+  "Real Sociedad": 1796240513.7180796,
   "Neymar Junior": 1796149422.2584305,
   "Financial Fair Play": 1796147803.975788,
   "Luis Enrique": 1796149124.8883128,
@@ -942,7 +939,7 @@
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
   "Antonio Rüdiger": 1796239691.8563616,
-  "Arda Güler": 1796240258.7021418,
+  "Arda Güler": 1796240682.435404,
   "The German": 1796239621.2570028,
   "Dangerous Mbappé": 1796239583.8513997,
   "Goalkeeper Remiro": 1796240001.1600602,
@@ -955,15 +952,12 @@
   "Yann Diomandé": 1796240294.8138232,
   "Young Player": 1796240294.8138232,
   "Bayer Leverkusen": 1796240284.4276986,
-  "Christopher Nkunku": 1796240284.4276986
+  "Christopher Nkunku": 1796240284.4276986,
+  "Denzel Dumfries": 1796240682.435404,
+  "Bernardo Silva": 1796240682.435404,
+  "Vinícius Júnior": 1796240513.7180796
  },
  "parent_en": {
-  "392890": "Young Maldini almost scores against Milan  • Young Maldini nearly found the net against Milan.",
-  "392891": "Gonçalo Ramos misses chance",
-  "392892": "Adrien Rabiot fires Milan ahead at half-time  • ⚽️ Cagliari 0-1 Milan: Adrien Rabiot scored the opening goal in the first half.",
-  "392893": "Second half underway",
-  "392894": "Milan defeat Cagliari away in Serie A  • Adrien Rabiot scored for Milan to secure a 1-0 win against Cagliari.",
-  "392896": "Milan make it 4 wins in a row  • Milan secured their fourth consecutive win to move into the top four in the Italian League, sitting 5 point",
   "392897": "Adrien Rabiot reaches 6 goals and 6 assists in Serie A  • Adrien Rabiot scored against Cagliari to bring his tally to 6 goals and 6 assists ",
   "392899": "Sol Campbell enters Premier League Hall of Fame  • Sol Campbell has officially been inducted into the Premier League Hall of Fame for 2026. ",
   "392900": "José Mourinho slams players after Alavés defeat  • José Mourinho told his players they ignored his instructions following the Alavés defeat ",
@@ -1157,51 +1151,15 @@
   "393136": "Gruda and Medina sent off after altercation",
   "393138": "Fini  ⚽ Fini scored for Fini.",
   "393139": "Fourth: Madrid",
-  "393140": "4-0"
+  "393140": "4-0",
+  "393141": "Real Madrid extend lead over Real Sociedad  • Vinícius Júnior scored the fourth goal for Real Madrid against Real Sociedad in the 77th minut",
+  "393144": "Vinícius brilliance  • Vinícius created and scored the goal entirely by himself.",
+  "393145": "Real Madrid make double change  • Real Madrid brought on Denzel Dumfries and Bernardo Silva, replacing Diomandé and Arda Güler.",
+  "393146": "Liverpool strike first against Sunderland  • Liverpool scored their first goal against Sunderland, making it 1-0.",
+  "393147": "Wirtz scores with Munoz assist  • Wirtz scored, assisted by Munoz.",
+  "393148": "Referee reviews the incident"
  },
  "sent_recent": {
-  "392900": {
-   "msg_id": 16392,
-   "is_media": true,
-   "src_hash": "b92ec308fe21",
-   "body_hash": "7295967a8435"
-  },
-  "392901": {
-   "msg_id": 16393,
-   "is_media": true,
-   "src_hash": "4d91dd617eb5",
-   "body_hash": "c3ebc01328d9"
-  },
-  "392902": {
-   "msg_id": 16395,
-   "is_media": true,
-   "src_hash": "d32b5a700807",
-   "body_hash": "ccf78aae0cf9"
-  },
-  "392903": {
-   "msg_id": 16396,
-   "is_media": true,
-   "src_hash": "09d15a02f239",
-   "body_hash": "78e6204c23d9"
-  },
-  "392904": {
-   "msg_id": 16397,
-   "is_media": true,
-   "src_hash": "e04d11f2787a",
-   "body_hash": "43871d57c2d1"
-  },
-  "392905": {
-   "msg_id": 16398,
-   "is_media": false,
-   "src_hash": "7cc5e7fe47da",
-   "body_hash": "2119bb713143"
-  },
-  "392906": {
-   "msg_id": 16399,
-   "is_media": true,
-   "src_hash": "32f80d29b509",
-   "body_hash": "148cb7a06c7f"
-  },
   "392907": {
    "msg_id": 16400,
    "is_media": true,
@@ -2359,6 +2317,48 @@
    "is_media": false,
    "src_hash": "s:af3e133428b9",
    "body_hash": "s:af3e133428b9"
+  },
+  "393141": {
+   "msg_id": 16614,
+   "is_media": true,
+   "src_hash": "abb629ad3f80",
+   "body_hash": "4fc3d937e475"
+  },
+  "393142": {
+   "msg_id": 16615,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393144": {
+   "msg_id": 16616,
+   "is_media": true,
+   "src_hash": "bc5e27e64a84",
+   "body_hash": "978def55fb71"
+  },
+  "393145": {
+   "msg_id": 16617,
+   "is_media": false,
+   "src_hash": "5e8c464b3df7",
+   "body_hash": "fdfb9a6b2fa1"
+  },
+  "393146": {
+   "msg_id": 16618,
+   "is_media": false,
+   "src_hash": "b1760e5e963d",
+   "body_hash": "832c01a3efd6"
+  },
+  "393147": {
+   "msg_id": 16619,
+   "is_media": false,
+   "src_hash": "10910ee505d1",
+   "body_hash": "112bba2eafdc"
+  },
+  "393148": {
+   "msg_id": 16620,
+   "is_media": false,
+   "src_hash": "3410814172ac",
+   "body_hash": "bf748b07f42c"
   }
  },
  "daily_clubs": {
