@@ -1,22 +1,6 @@
 {
- "offside": 393392,
+ "offside": 393404,
  "seen": [
-  "990e6a80fe98",
-  "06cba21f5745",
-  "1e384eacacb0",
-  "cf54ac8af0b6",
-  "e3a4e0c4fc6f",
-  "ca0d0b285c3f",
-  "8bc15b3e3c0e",
-  "ce453ad7e744",
-  "99ed1f821031",
-  "1c1972d9732b",
-  "659fd4e3c7c9",
-  "d472611a7cc4",
-  "5ca66d41abba",
-  "1929ba64ce8e",
-  "d5fda2c31a8a",
-  "c61008950dfd",
   "138a9f60c5c7",
   "1dc3eba306e7",
   "c44aeead7e31",
@@ -300,22 +284,28 @@
   "810a0dc4cbcd",
   "23d22095f8a1",
   "272bcdefc25b",
-  "d40627f93126"
+  "d40627f93126",
+  "c29fb5752a34",
+  "6b4cdccbc25b",
+  "6e4ce85d947d",
+  "6f8d2ae875f4",
+  "b073df2ea96e",
+  "aaf361311be8",
+  "s:407ab9edbd9d",
+  "058f11c0c6d1",
+  "6ca2b97824b9",
+  "f28c6b6c1b89",
+  "b401dedac2ce",
+  "bb2ac087e0b0",
+  "fe1b3d64d194",
+  "1f8aecf9a21f",
+  "f378db11007b",
+  "db254b59cc61"
  ],
- "seo_msg": 16809,
+ "seo_msg": 16831,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393129": 16603,
-  "393130": 16606,
-  "393132": 16607,
-  "393133": 16608,
-  "393135": 16609,
-  "393136": 16610,
-  "393138": 16611,
-  "393139": 16612,
-  "393140": 16613,
-  "393141": 16614,
   "393142": 16615,
   "393144": 16616,
   "393145": 16617,
@@ -505,7 +495,17 @@
   "393389": 16817,
   "393390": 16818,
   "393391": 16819,
-  "393392": 16820
+  "393392": 16820,
+  "393395": 16821,
+  "393396": 16822,
+  "393397": 16823,
+  "393398": 16824,
+  "393399": 16825,
+  "393400": 16826,
+  "393401": 16827,
+  "393402": 16828,
+  "393403": 16829,
+  "393404": 16830
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,59 +513,47 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 41,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 50
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 44
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 14,
-   "fail": 38
+   "ok": 15,
+   "fail": 40
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
-   "fail": 46
+   "ok": 12,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 33
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "تغططييهه": 1796244092,
-  "ررايعه": 1796244092,
-  "بايينا": 1796244831,
-  "نيكولاس جاكسون": 1796244438,
-  "نيكولاس": 1796244438,
-  "جاكسون": 1796244438,
-  "مجهود خرافي": 1796244390,
-  "لامين قبلها": 1796244390,
-  "مجهود": 1796244390,
-  "خرافي": 1796244390,
-  "لامين": 1796248863,
-  "وتصصطدمم بالددفاعع": 1796244383,
   "تسدديدده": 1796244383,
   "وتصصطدمم": 1796244383,
   "بالددفاعع": 1796244383,
@@ -699,7 +687,7 @@
   "هال سيتي": 1796247749,
   "ريان ييتس": 1796247749,
   "مورغان غيبس": 1796247749,
-  "اعاده": 1796247672,
+  "اعاده": 1796249342,
   "فيليب جاك": 1796247626,
   "منتصف الملعب": 1796247626,
   "كريمونيزي": 1796248525,
@@ -753,14 +741,21 @@
   "الاثنين": 1796248935,
   "جميع الزوايا": 1796248863,
   "خروج لامين": 1796248863,
-  "الزوايا": 1796248863
+  "الزوايا": 1796248863,
+  "مبومو": 1796249452,
+  "بريان مبومو": 1796249452,
+  "بريان": 1796249452,
+  "قياده البوتش": 1796249447,
+  "قياده": 1796249447,
+  "البوتش": 1796249447,
+  "اسيست مبومو": 1796249441,
+  "اسيست": 1796249441,
+  "لوك شوو": 1796249437,
+  "مان يونايتدد": 1796249426,
+  "يونايتدد": 1796249426,
+  "ايلانغا": 1796249308
  },
  "match_glossary": {
-  "Sir Jim Ratcliffe": 1796131853.1173558,
-  "Jude Bellingham": 1796145817.4973998,
-  "Camp Nou": 1796136519.6866255,
-  "Hugo Ekitike": 1796138001.5856345,
-  "The Dutch": 1796138331.0310602,
   "Ibrahima Konaté": 1796139103.854854,
   "Journalist Miguel": 1796139103.854854,
   "MLS Team": 1796141930.496458,
@@ -859,7 +854,7 @@
   "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796245928.340724,
-  "Newcastle United": 1796245601.7133448,
+  "Newcastle United": 1796249490.904319,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
   "Benjamin Henrichs": 1796239366.1345062,
@@ -916,11 +911,11 @@
   "Jean-Philippe Mateta": 1796247165.6214807,
   "Nicolas Jackson": 1796244439.524451,
   "Hafid Derradji": 1796244818.3754373,
-  "Harvey Barnes": 1796245601.7133448,
+  "Harvey Barnes": 1796249338.786481,
   "Malick Thiaw": 1796245601.7133448,
   "Eberechi Eze": 1796245590.905727,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796249033.0137913,
+  "Manchester United": 1796249490.904319,
   "Hove Albion": 1796245584.1285272,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -955,17 +950,14 @@
   "David Stückler": 1796248545.9731667,
   "Lee Kang-in": 1796248357.1002274,
   "Dani Olmo": 1796249029.1056879,
-  "Disallowed Atlético": 1796249025.3415582
+  "Disallowed Atlético": 1796249025.3415582,
+  "Luke Shaw": 1796249490.904319,
+  "Late Manchester United": 1796249490.904319,
+  "Bryan Mbeumo": 1796249490.904319,
+  "First Manchester United": 1796249448.3173988,
+  "Antony Elanga": 1796249338.786481
  },
  "parent_en": {
-  "393107": "Mbappé chance ruled out  • Mbappé came close, but the flag went up for offside.",
-  "393108": "Atlético Madrid starting lineup announced  • Atlético Madrid announced their official starting lineup to face Barcelona.",
-  "393109": "RB Leipzig grab fourth against Bayer Leverkusen  • 105' | Benjamin Henrichs scored the fourth goal for RB Leipzig against Bayer Leverkusen [",
-  "393111": "Dangerous Mbappé chance saved by Remiro",
-  "393113": "Rudiiger",
-  "393114": "Header headline  • The German scores with a header.",
-  "393115": "Second: Madrid",
-  "393116": "Güler assist",
   "393117": "Real Madrid double lead against Real Sociedad  • ⚽️ Antonio Rüdiger scored the second goal for Real Madrid against Real Sociedad in the 65th",
   "393120": "Late equalizer for Bayer Leverkusen  • 113th-minute equalizer for Bayer Leverkusen against RB Leipzig, making it 4-4, with Christian Kofane ",
   "393121": "Dangerous free-kick awarded to Real Madrid",
@@ -1157,69 +1149,17 @@
   "393389": "Goal officially ruled out  • The goal has been officially disallowed.",
   "393390": "Disallowed Atlético goal  • Atlético goal disallowed.",
   "393391": "Dani Olmo shot blocked",
-  "393392": "Newcastle second goal against Manchester United"
+  "393392": "Newcastle second goal against Manchester United",
+  "393397": "Newcastle United double their lead over Manchester United  • 85th minute: Harvey Barnes scored the second goal for Newcastle United against ",
+  "393398": "Goal replay for Newcastle",
+  "393399": "First Manchester United goal vs Newcastle  ⚽ Manchester United scored a goal against Newcastle",
+  "393400": "Luke Shaw",
+  "393401": "Mbeumo assist  • Mbeumo provided an assist.",
+  "393402": "First Manchester United goal under the new manager • Manchester United scored their first league goal under the new manager.",
+  "393403": "Late Manchester United goal halves deficit  • 88th minute: Luke Shaw scored the first goal for Manchester United against Newcastle United, a",
+  "393404": "Brentford level against Arsenal  • Brentford scored their first goal against Arsenal [1-1]."
  },
  "sent_recent": {
-  "393129": {
-   "msg_id": 16603,
-   "is_media": false,
-   "src_hash": "f2342ea25d29",
-   "body_hash": "9395b33aeb6b"
-  },
-  "393130": {
-   "msg_id": 16606,
-   "is_media": true,
-   "src_hash": "ecbb8b33f7ab",
-   "body_hash": "edaa6a2ae8e6"
-  },
-  "393132": {
-   "msg_id": 16607,
-   "is_media": true,
-   "src_hash": "62ae807a93b0",
-   "body_hash": "83b27dae6c7d"
-  },
-  "393133": {
-   "msg_id": 16608,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393135": {
-   "msg_id": 16609,
-   "is_media": true,
-   "src_hash": "62984fc31c38",
-   "body_hash": "28f038e33eda"
-  },
-  "393136": {
-   "msg_id": 16610,
-   "is_media": true,
-   "src_hash": "1517c585d819",
-   "body_hash": "98263674fe2c"
-  },
-  "393138": {
-   "msg_id": 16611,
-   "is_media": false,
-   "src_hash": "s:1f52894e828e",
-   "body_hash": "f9e7b806b580"
-  },
-  "393139": {
-   "msg_id": 16612,
-   "is_media": false,
-   "src_hash": "8bc0130c6879",
-   "body_hash": "de49f6daad9f"
-  },
-  "393140": {
-   "msg_id": 16613,
-   "is_media": false,
-   "src_hash": "s:af3e133428b9",
-   "body_hash": "s:af3e133428b9"
-  },
-  "393141": {
-   "msg_id": 16614,
-   "is_media": true,
-   "src_hash": "abb629ad3f80",
-   "body_hash": "4fc3d937e475"
-  },
   "393142": {
    "msg_id": 16615,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "272bcdefc25b",
    "body_hash": "d40627f93126"
+  },
+  "393395": {
+   "msg_id": 16821,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393396": {
+   "msg_id": 16822,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393397": {
+   "msg_id": 16823,
+   "is_media": true,
+   "src_hash": "c29fb5752a34",
+   "body_hash": "6b4cdccbc25b"
+  },
+  "393398": {
+   "msg_id": 16824,
+   "is_media": true,
+   "src_hash": "6e4ce85d947d",
+   "body_hash": "6f8d2ae875f4"
+  },
+  "393399": {
+   "msg_id": 16825,
+   "is_media": false,
+   "src_hash": "b073df2ea96e",
+   "body_hash": "aaf361311be8"
+  },
+  "393400": {
+   "msg_id": 16826,
+   "is_media": false,
+   "src_hash": "s:407ab9edbd9d",
+   "body_hash": "058f11c0c6d1"
+  },
+  "393401": {
+   "msg_id": 16827,
+   "is_media": false,
+   "src_hash": "6ca2b97824b9",
+   "body_hash": "f28c6b6c1b89"
+  },
+  "393402": {
+   "msg_id": 16828,
+   "is_media": true,
+   "src_hash": "b401dedac2ce",
+   "body_hash": "bb2ac087e0b0"
+  },
+  "393403": {
+   "msg_id": 16829,
+   "is_media": true,
+   "src_hash": "fe1b3d64d194",
+   "body_hash": "1f8aecf9a21f"
+  },
+  "393404": {
+   "msg_id": 16830,
+   "is_media": false,
+   "src_hash": "f378db11007b",
+   "body_hash": "db254b59cc61"
   }
  },
  "daily_clubs": {
