@@ -1,8 +1,6 @@
 {
- "offside": 393028,
+ "offside": 393029,
  "seen": [
-  "b97c2244b0dc",
-  "bc72b0b5f00c",
   "85d191be136b",
   "9d1ee5f9455e",
   "87f8159c39a6",
@@ -300,13 +298,14 @@
   "aa512d4b777a",
   "cca98ef3d684",
   "7c051b796cf0",
-  "0d0ea93de457"
+  "0d0ea93de457",
+  "3157f2593fb0",
+  "baff89b1f0c6"
  ],
  "seo_msg": 16506,
  "last_promo": 1796168175.885765,
  "post_retry": {},
  "msgmap": {
-  "392790": 16287,
   "392791": 16288,
   "392792": 16289,
   "392794": 16290,
@@ -505,7 +504,8 @@
   "393025": 16511,
   "393026": 16512,
   "393027": 16513,
-  "393028": 16514
+  "393028": 16514,
+  "393029": 16515
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796168175.885765,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 16
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كنت متاحا": 1796148201,
-  "يكشف كيف": 1796148688,
-  "تدهورت علاقته": 1796148688,
-  "علي مستوي": 1796148688,
-  "هذا احد": 1796148688,
-  "الامور التي": 1796148688,
   "تجعلني حزينا": 1796148688,
   "يتذكر الناس": 1796149164,
   "بسبب الثلاثي": 1796149164,
@@ -753,11 +747,15 @@
   "اصابه": 1796207195,
   "يوناس": 1796207195,
   "اوربيغ": 1796207195,
-  "بكدمه": 1796207195
+  "بكدمه": 1796207195,
+  "مثل هذا": 1796207488,
+  "فايزا بالكره": 1796207488,
+  "الذهبيه لاول": 1796207488,
+  "حصل علي": 1796207488,
+  "بفارق كبير": 1796207488,
+  "وفرناندو توريس": 1796207488
  },
  "match_glossary": {
-  "Emirates Stadium": 1795970156.2160382,
-  "Ali Saeed Al-Kaabi": 1795970156.2160382,
   "Brilliant Lamine Yamal": 1795970441.2053964,
   "João Cancelo": 1795970429.78992,
   "Mikel Arteta": 1796134606.3908103,
@@ -834,7 +832,7 @@
   "Isaac Romero": 1795990008.2358003,
   "Ange Postecoglou": 1795992031.7318835,
   "Cristiano Junior": 1796044361.0910673,
-  "Cristiano Ronaldo": 1796044946.7315166,
+  "Cristiano Ronaldo": 1796207492.881896,
   "Luka Modrić": 1795995343.226056,
   "Egyptian Premier League": 1795995343.226056,
   "Ibrahim Fayek": 1795995343.226056,
@@ -843,7 +841,7 @@
   "Turki Alalshikh": 1795995343.226056,
   "Chris Kavanagh": 1796037337.6767795,
   "Darren England": 1796037337.6767795,
-  "Manchester United": 1796205118.787037,
+  "Manchester United": 1796207492.881896,
   "Lewis Smith": 1796037337.6767795,
   "Samuel Barrott": 1796037337.6767795,
   "Ibrahim Maza": 1796039446.466218,
@@ -892,7 +890,7 @@
   "Ibrahima Konaté": 1796139103.854854,
   "Journalist Miguel": 1796139103.854854,
   "MLS Team": 1796141930.496458,
-  "Lionel Messi": 1796141930.496458,
+  "Lionel Messi": 1796207492.881896,
   "Antoine Griezmann": 1796141930.496458,
   "Fermín López": 1796142207.9249759,
   "Liga Under-": 1796142207.9249759,
@@ -955,10 +953,11 @@
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
   "Oscar Bobb": 1796205993.7733681,
-  "Jonas Urbig": 1796207199.378126
+  "Jonas Urbig": 1796207199.378126,
+  "Cristiano Ronaldo's": 1796207492.881896,
+  "Fernando Torres": 1796207492.881896
  },
  "parent_en": {
-  "392789": "Sevilla double their lead against Real Sociedad  • ⚽️ Rubén Vargas scored the second goal for Sevilla in the 37th minute to make it 2-0.",
   "392790": "Goal replay for Sevilla  • Goal replay for Sevilla following a precise cross from Juan Iglesias.",
   "392791": "Neymar hits milestone 501st career goal  • Neymar scored his 501st career goal from the penalty spot.",
   "392792": "Neymar scores from the spot  • Neymar converted a penalty kick.",
@@ -1157,15 +1156,10 @@
   "393025": "Al Nassr injury update  • Iñigo Martínez has suffered a bruise to the outside of his left knee and is expected to be out for one to two week",
   "393026": "Manu Koné could leave Roma in January  • Manu Koné has a release clause and is attracting interest from clubs, particularly in England. • A ",
   "393027": "Álvaro Arbeloa confirms Oscar Bobb absence  • Álvaro Arbeloa confirms Oscar Bobb will be sidelined until January or February.",
-  "393028": "Bayern Munich confirm Jonas Urbig injury  • Bayern Munich announced that Jonas Urbig suffered a skull contusion."
+  "393028": "Bayern Munich confirm Jonas Urbig injury  • Bayern Munich announced that Jonas Urbig suffered a skull contusion.",
+  "393029": "Cristiano Ronaldo's historic first Ballon d'Or anniversary  • 18 years ago today, Cristiano Ronaldo won his first-ever Ballon d'Or. • He cla"
  },
  "sent_recent": {
-  "392790": {
-   "msg_id": 16287,
-   "is_media": true,
-   "src_hash": "f145b5e6fcd2",
-   "body_hash": "c22b3fc44a03"
-  },
   "392791": {
    "msg_id": 16288,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7c051b796cf0",
    "body_hash": "0d0ea93de457"
+  },
+  "393029": {
+   "msg_id": 16515,
+   "is_media": true,
+   "src_hash": "3157f2593fb0",
+   "body_hash": "baff89b1f0c6"
   }
  },
  "daily_clubs": {
