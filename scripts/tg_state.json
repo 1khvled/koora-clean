@@ -1,12 +1,6 @@
 {
- "offside": 393484,
+ "offside": 393488,
  "seen": [
-  "ae9c75b99c6d",
-  "ea5ad20b1e02",
-  "609ec7a4e3f6",
-  "54b89643ee8a",
-  "b9658bfd4ab9",
-  "8f3a3b4ede6e",
   "9359700743f8",
   "dc4333186e3c",
   "ed93a059918e",
@@ -300,15 +294,18 @@
   "2fe10527abf3",
   "608f7165317b",
   "9fc3f579171b",
-  "fb64cb5d1170"
+  "fb64cb5d1170",
+  "5d8ce94c15f9",
+  "487c4232d68a",
+  "34f652a2e9ca",
+  "dba30b6222b4",
+  "d5e351bd6a8c",
+  "c2431d1a0b0e"
  ],
  "seo_msg": 16896,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393215": 16686,
-  "393216": 16687,
-  "393217": 16690,
   "393218": 16691,
   "393219": 16692,
   "393221": 16693,
@@ -505,7 +502,10 @@
   "393481": 16902,
   "393482": 16903,
   "393483": 16904,
-  "393484": 16905
+  "393484": 16905,
+  "393485": 16906,
+  "393486": 16907,
+  "393488": 16908
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 43,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,22 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ككييف ضضاععت": 1796248935,
-  "ضضاععت": 1796248935,
-  "الاثنين": 1796248935,
-  "جميع الزوايا": 1796248863,
-  "خروج لامين": 1796248863,
-  "الزوايا": 1796248863,
-  "مبومو": 1796252483,
-  "بريان مبومو": 1796252483,
-  "بريان": 1796252483,
-  "قياده البوتش": 1796249447,
-  "قياده": 1796249447,
-  "البوتش": 1796249447,
-  "اسيست مبومو": 1796249441,
-  "اسيست": 1796249441,
-  "لوك شوو": 1796249437,
-  "مان يونايتدد": 1796249426,
   "يونايتدد": 1796249426,
   "ايلانغا": 1796249308,
   "خروج غريمالدو": 1796249879,
@@ -581,7 +565,7 @@
   "لامين يعود": 1796249869,
   "الي مقاعد": 1796249869,
   "يبدو بخير": 1796249869,
-  "لامين": 1796249869,
+  "لامين": 1796252798,
   "مقاعد": 1796249869,
   "البدلاء": 1796249869,
   "الممتاز": 1796249884,
@@ -695,7 +679,7 @@
   "الي خمسه": 1796251401,
   "اخر اربع": 1796251396,
   "مباريات متتاليه": 1796251396,
-  "جميع المسابقات": 1796251396,
+  "جميع المسابقات": 1796252792,
   "يتعادل": 1796251396,
   "مباريات": 1796252191,
   "متتاليه": 1796251396,
@@ -753,10 +737,25 @@
   "بعد تقييم": 1796252476,
   "اللاعبين عقب": 1796252476,
   "قررنا انه": 1796252476,
-  "حاله هذين": 1796252476
+  "حاله هذين": 1796252476,
+  "هولاء اللاعبين": 1796252798,
+  "معنا لفتره": 1796252798,
+  "الذي يمكن": 1796252798,
+  "يذكرني": 1796252798,
+  "كريستيانو": 1796252798,
+  "اكثر انديه": 1796252792,
+  "الدوريات الخمسه": 1796252792,
+  "الكبري استقبالا": 1796252792,
+  "للاهداف هذا": 1796252792,
+  "بعدما استقبل": 1796252792,
+  "فتره الانتقالات": 1796252785,
+  "يناير ستكون": 1796252785,
+  "حاسمه للغايه": 1796252785,
+  "بالنسبه لنا": 1796252785,
+  "ماوريسيو": 1796252785,
+  "الواضح": 1796252785
  },
  "match_glossary": {
-  "Luis Enrique": 1796149124.8883128,
   "Kylian Mbappé": 1796148692.3336942,
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
@@ -802,7 +801,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796251907.2189393,
+  "Lamine Yamal": 1796252800.9542701,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -810,7 +809,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796251900.5324996,
+  "Atlético Madrid": 1796252800.9542701,
   "Florian Wirtz": 1796252194.6804225,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -900,7 +899,7 @@
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796251584.2654774,
+  "Manchester United": 1796252794.935662,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -955,12 +954,10 @@
   "Abou Trika": 1796251370.7354238,
   "Hansi Flick": 1796251907.2189393,
   "Mikel Arteta": 1796251893.2940958,
-  "Mauricio Pochettino": 1796252479.1841955
+  "Mauricio Pochettino": 1796252789.0943286,
+  "Diego Simeone": 1796252800.9542701
  },
  "parent_en": {
-  "393189": "Half-time: Liverpool 1-1 Sunderland  • Florian Wirtz scored, assisted by Victor Muñoz. • Wilson Isidor scored, assisted by Trey Hume.",
-  "393190": "Bruno's long shot  • Bruno misses the target from distance.",
-  "393191": "Penalty overturned following VAR review  • The penalty was overturned following a VAR review.",
   "393192": "Everton fall behind against Aston Villa  • Everton conceded the first goal against Aston Villa, making the score [0-1].",
   "393193": "Hull City penalty overturned and wrong red card shown  • The referee overturned a Hull City penalty after a VAR review and mistakenly brandi",
   "393194": "Jake O'Brien goal  • Jake O'Brien scored, assisted by Thierno Barry.",
@@ -1157,27 +1154,12 @@
   "393481": "Florian Wirtz shines in the Premier League  • Florian Wirtz leads the Premier League this season with 42 chances created. • He also tops the",
   "393482": "Florian Wirtz hits double figures in recent run  • Florian Wirtz has contributed ten goals across his last seven appearances for club and co",
   "393483": "Pochettino explains bench roles for Cunha and Mbeumo  • Mauricio Pochettino explained that after assessing the players over two weeks, it wa",
-  "393484": "Bryan Mbeumo misses chance against Newcastle"
+  "393484": "Bryan Mbeumo misses chance against Newcastle",
+  "393485": "Pochettino highlights crucial January window  • Mauricio Pochettino admitted the upcoming January transfer window will be decisive for the t",
+  "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
+  "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam"
  },
  "sent_recent": {
-  "393215": {
-   "msg_id": 16686,
-   "is_media": true,
-   "src_hash": "9f50d0c8e0b2",
-   "body_hash": "b5de97ba09ef"
-  },
-  "393216": {
-   "msg_id": 16687,
-   "is_media": true,
-   "src_hash": "27f4eacfd002",
-   "body_hash": "60321effe073"
-  },
-  "393217": {
-   "msg_id": 16690,
-   "is_media": false,
-   "src_hash": "e25b90db3e91",
-   "body_hash": "127f6b869fae"
-  },
   "393218": {
    "msg_id": 16691,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "9fc3f579171b",
    "body_hash": "fb64cb5d1170"
+  },
+  "393485": {
+   "msg_id": 16906,
+   "is_media": true,
+   "src_hash": "5d8ce94c15f9",
+   "body_hash": "487c4232d68a"
+  },
+  "393486": {
+   "msg_id": 16907,
+   "is_media": true,
+   "src_hash": "34f652a2e9ca",
+   "body_hash": "dba30b6222b4"
+  },
+  "393488": {
+   "msg_id": 16908,
+   "is_media": true,
+   "src_hash": "d5e351bd6a8c",
+   "body_hash": "c2431d1a0b0e"
   }
  },
  "daily_clubs": {
