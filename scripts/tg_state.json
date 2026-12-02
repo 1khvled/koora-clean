@@ -1,16 +1,6 @@
 {
- "offside": 393286,
+ "offside": 393291,
  "seen": [
-  "d8cb71ee1f4c",
-  "d7a2028d00a6",
-  "351cb3dac071",
-  "014917686959",
-  "60e0b11b52bc",
-  "fbbbca0ec608",
-  "162180a34a55",
-  "d6458aaef291",
-  "709f54cb3251",
-  "861e9857baab",
   "e7d630551f6b",
   "c0625834b30f",
   "080e5d142f97",
@@ -300,17 +290,22 @@
   "a1df9779d74a",
   "92ba865ea00a",
   "s:89b36c098648",
-  "0961b78c837e"
+  "0961b78c837e",
+  "d87151c52bed",
+  "eced9492be56",
+  "08ce65aa0c06",
+  "f2b169fe25f7",
+  "cfb271f7cfc8",
+  "e643b326187f",
+  "250c0cf7aa77",
+  "41760cbde767",
+  "63279078203a",
+  "e402cef00752"
  ],
  "seo_msg": 16738,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "393036": 16522,
-  "393037": 16523,
-  "393038": 16524,
-  "393039": 16525,
-  "393040": 16526,
   "393042": 16529,
   "393043": 16530,
   "393044": 16531,
@@ -505,7 +500,12 @@
   "393283": 16734,
   "393284": 16735,
   "393285": 16736,
-  "393286": 16737
+  "393286": 16737,
+  "393287": 16740,
+  "393288": 16741,
+  "393289": 16742,
+  "393290": 16743,
+  "393291": 16744
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 9
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ورسميا": 1796243808,
-  "كريستوفر نكونكو": 1796240263,
-  "كريستوفر": 1796240263,
-  "نكونكو": 1796240263,
-  "بالكامل": 1796245089,
-  "يراجع": 1796240694,
-  "اسيسست مونوز": 1796240690,
-  "اسيسست": 1796244733,
-  "مونوز": 1796240690,
-  "تبديلان": 1796240681,
-  "دومفريس": 1796240681,
-  "نهايه المباراه": 1796241542,
-  "ياسين بونو": 1796241069,
-  "افضل حارس": 1796241069,
-  "ياسين": 1796241069,
-  "مساهمات اخر": 1796241060,
-  "مساهمات": 1796241060,
   "مباريات": 1796241060,
   "يحتسب": 1796241030,
   "تبديلات": 1796240975,
@@ -706,8 +689,8 @@
   "كاد الاوول": 1796245497,
   "يينفذذ": 1796245497,
   "الاوول": 1796245497,
-  "وتذذهب ركنييهه": 1796245492,
-  "وتذذهب": 1796245985,
+  "وتذذهب ركنييهه": 1796246180,
+  "وتذذهب": 1796246180,
   "ركنييهه": 1796245985,
   "جوولييانوو ييصووب": 1796245487,
   "وسسهلهه لغارسييا": 1796245487,
@@ -753,15 +736,26 @@
   "التشامبيونشيب بالفعل": 1796245931,
   "انذارر لامميين": 1796245922,
   "انذارر": 1796245922,
-  "لامميين": 1796245922
+  "لامميين": 1796245922,
+  "لوو نوورماندد": 1796246215,
+  "نوورماندد": 1796246215,
+  "بالعارضضهه": 1796246215,
+  "خطيرره": 1796246211,
+  "اينتراخت فرانكفوت": 1796246185,
+  "انسجار كناوف": 1796246185,
+  "اينتراخت": 1796246185,
+  "فرانكفوت": 1796246185,
+  "انسجار": 1796246185,
+  "كناوف": 1796246185,
+  "كادد التعاددل": 1796246180,
+  "التعاددل": 1796246180,
+  "يحقق جايزه": 1796246173,
+  "الكره الذهبيه": 1796246173,
+  "الافريقيه لافضل": 1796246173,
+  "افريقيا لعام": 1796246173,
+  "وللمره الثانيه": 1796246173
  },
  "match_glossary": {
-  "Amer Al-Khudairi": 1796055695.0665264,
-  "Paris Saint-Germain": 1796149166.2235591,
-  "Désiré Doué": 1796057138.6892807,
-  "Turkish Super Lig": 1796069148.5117137,
-  "Ernest Muçi": 1796061876.8565543,
-  "Renato Veiga": 1796061352.822522,
   "Renato Veiga's": 1796061352.822522,
   "Istanbul Derby Kicks": 1796061909.3718083,
   "Jaouad Badda": 1796239966.7648711,
@@ -863,7 +857,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796245595.1950595,
+  "Atlético Madrid": 1796246212.096658,
   "Florian Wirtz": 1796243019.959525,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -923,8 +917,8 @@
   "Jérémy Doku": 1796242908.5751734,
   "Wilson Isidor": 1796243019.959525,
   "Trai Hume": 1796242403.2757158,
-  "Eintracht Frankfurt": 1796242366.6639209,
-  "Borussia Dortmund": 1796242366.6639209,
+  "Eintracht Frankfurt": 1796246208.4117086,
+  "Borussia Dortmund": 1796246208.4117086,
   "Jonathan Burkardt": 1796242366.6639209,
   "Hassan Alaidros": 1796242774.6882074,
   "James' Park": 1796242774.6882074,
@@ -955,14 +949,15 @@
   "Atletico Madrid": 1796245442.0529332,
   "Manchester United": 1796245932.5917988,
   "Hove Albion": 1796245584.1285272,
-  "Therno Barry": 1796245928.340724
+  "Therno Barry": 1796245928.340724,
+  "Eintracht Frankfurt's": 1796246208.4117086,
+  "Younes Ben Taleb": 1796246208.4117086,
+  "Ansgar Knauff": 1796246208.4117086,
+  "Achraf Hakimi": 1796246176.7398114,
+  "African Ballon": 1796246176.7398114,
+  "African Player": 1796246176.7398114
  },
  "parent_en": {
-  "393017": "Inter Milan advance in Italy Cup  • Inter Milan reach the quarter-finals of the Italy Cup to face the winner of Bologna and Palermo.",
-  "393018": "Penalty incident against Inter",
-  "393020": "Messias misses penalty",
-  "393021": "Replay",
-  "393022": "Michael Olise reaches 27 goal contributions this season  • Only Harry Kane (30) and Lamine Yamal (35) have more goal contributions across al",
   "393024": "Barcelona target Eli Junior Kroupi move  • Arsenal, Manchester United, and Bayern Munich are also tracking the player. • Bournemouth will bl",
   "393025": "Al Nassr injury update  • Iñigo Martínez has suffered a bruise to the outside of his left knee and is expected to be out for one to two week",
   "393026": "Manu Koné could leave Roma in January  • Manu Koné has a release clause and is attracting interest from clubs, particularly in England. • A ",
@@ -1157,39 +1152,14 @@
   "393281": "Lamine Yamal cautioned  • Lamine Yamal received a yellow card.",
   "393283": "Olmo cross deflected out for a corner  • Olmo delivers a cross that goes out for a corner.",
   "393284": "Garcia injury update",
-  "393285": "He comes back."
+  "393285": "He comes back.",
+  "393287": "Achraf Hakimi wins African Ballon d'Or • Achraf Hakimi won the 2026 African Player of the Year award, claiming the African Ballon d'Or for t",
+  "393288": "Le Normand close to an equalizer  • Le Normand went close to equalizing, resulting in a corner.",
+  "393289": "Eintracht Frankfurt 2-1 Borussia Dortmund  ⚽️ Eintracht Frankfurt's second goal comes in the 67th minute. ⚽️ Younes Ben Taleb scored, assist",
+  "393290": "Dangerous moment as Atlético Madrid go close to opening the scoring",
+  "393291": "Robin Le Normand hits the crossbar"
  },
  "sent_recent": {
-  "393036": {
-   "msg_id": 16522,
-   "is_media": true,
-   "src_hash": "f539297e1e95",
-   "body_hash": "313e826be4ca"
-  },
-  "393037": {
-   "msg_id": 16523,
-   "is_media": true,
-   "src_hash": "dd3a071bf1a9",
-   "body_hash": "f7ef0969e6ec"
-  },
-  "393038": {
-   "msg_id": 16524,
-   "is_media": true,
-   "src_hash": "17df95765b08",
-   "body_hash": "ebdee3b59f9a"
-  },
-  "393039": {
-   "msg_id": 16525,
-   "is_media": true,
-   "src_hash": "6ed253cbc772",
-   "body_hash": "454170ce7280"
-  },
-  "393040": {
-   "msg_id": 16526,
-   "is_media": true,
-   "src_hash": "c355060390b7",
-   "body_hash": "7809a5ef6e38"
-  },
   "393042": {
    "msg_id": 16529,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "393287": {
+   "msg_id": 16740,
+   "is_media": true,
+   "src_hash": "d87151c52bed",
+   "body_hash": "eced9492be56"
+  },
+  "393288": {
+   "msg_id": 16741,
+   "is_media": false,
+   "src_hash": "08ce65aa0c06",
+   "body_hash": "f2b169fe25f7"
+  },
+  "393289": {
+   "msg_id": 16742,
+   "is_media": true,
+   "src_hash": "cfb271f7cfc8",
+   "body_hash": "e643b326187f"
+  },
+  "393290": {
+   "msg_id": 16743,
+   "is_media": false,
+   "src_hash": "250c0cf7aa77",
+   "body_hash": "41760cbde767"
+  },
+  "393291": {
+   "msg_id": 16744,
+   "is_media": false,
+   "src_hash": "63279078203a",
+   "body_hash": "e402cef00752"
   }
  },
  "daily_clubs": {
