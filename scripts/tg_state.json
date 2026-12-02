@@ -1,8 +1,6 @@
 {
- "offside": 393036,
+ "offside": 393037,
  "seen": [
-  "7f1ac25ff12d",
-  "9308d1ac5639",
   "c0d3896e8fc7",
   "4b8560251283",
   "05659600fdf7",
@@ -300,13 +298,14 @@
   "845c33fef86f",
   "0e37d4e9895f",
   "f539297e1e95",
-  "313e826be4ca"
+  "313e826be4ca",
+  "dd3a071bf1a9",
+  "f7ef0969e6ec"
  ],
  "seo_msg": 16506,
  "last_promo": 1796211471.899008,
  "post_retry": {},
  "msgmap": {
-  "392799": 16294,
   "392800": 16295,
   "392801": 16296,
   "392802": 16299,
@@ -505,7 +504,8 @@
   "393032": 16518,
   "393033": 16519,
   "393035": 16520,
-  "393036": 16522
+  "393036": 16522,
+  "393037": 16523
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796211471.899008,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261202",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "شعورك اذا": 1796149412,
-  "الطريق الي": 1796150498,
-  "العالم تحت": 1796150498,
   "سنه بعد": 1796150498,
   "نهايه دور": 1796150498,
   "الطريق": 1796150498,
@@ -753,7 +750,10 @@
   "مقابل غياب": 1796215590,
   "ومارك بيرنال": 1796215590,
   "اسبارت وروني": 1796215590,
-  "بردغجي بسبب": 1796215590
+  "بردغجي بسبب": 1796215590,
+  "مواجهات امام": 1796215880,
+  "الفوز": 1796215880,
+  "مواجهات": 1796215880
  },
  "match_glossary": {
   "The Garbage Man": 1795972714.1108558,
@@ -945,7 +945,7 @@
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
-  "Atlético Madrid": 1796215595.6154184,
+  "Atlético Madrid": 1796215883.790318,
   "Florian Wirtz": 1796208996.3077433,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -958,7 +958,6 @@
   "Roony Bardghji": 1796215595.6154184
  },
  "parent_en": {
-  "392798": "Real Sociedad vs Sevilla 1-2  ⚽️ Luka Sučić scored the first goal for Real Sociedad.",
   "392799": "Oyarzabal assist",
   "392800": "Real Sociedad pull one back against Sevilla  • 49th minute: Luka Sučić scored the first goal for Real Sociedad against Sevilla, assisted by ",
   "392801": "Goal replay",
@@ -1157,15 +1156,10 @@
   "393032": "Donyell Malen surpasses Ronaldo record in Serie A  • Donyell Malen scored 5 more goals in his first 30 Serie A matches than Ronaldo Nazário ",
   "393033": "AC Milan hit 30 points under Rúben Amorim • AC Milan reached 30 points after 13 matches of the Serie A season, marking their best start sinc",
   "393035": "January transfer spotlight on Lamine Camara  • Lamine Camara is a player to watch closely in the upcoming January transfer window. • Monaco ",
-  "393036": "Barcelona squad confirmed for Atlético Madrid clash  • Alejandro Balde returns to the squad. • Fermín López is out through suspension. • Fre"
+  "393036": "Barcelona squad confirmed for Atlético Madrid clash  • Alejandro Balde returns to the squad. • Fermín López is out through suspension. • Fre",
+  "393037": "Barcelona dominate recent meetings with Atlético Madrid  • Barcelona have won 9 of their last 10 La Liga matches against Atlético Madrid."
  },
  "sent_recent": {
-  "392799": {
-   "msg_id": 16294,
-   "is_media": false,
-   "src_hash": "1694ffdfeeba",
-   "body_hash": "e02925e64f93"
-  },
   "392800": {
    "msg_id": 16295,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f539297e1e95",
    "body_hash": "313e826be4ca"
+  },
+  "393037": {
+   "msg_id": 16523,
+   "is_media": true,
+   "src_hash": "dd3a071bf1a9",
+   "body_hash": "f7ef0969e6ec"
   }
  },
  "daily_clubs": {
