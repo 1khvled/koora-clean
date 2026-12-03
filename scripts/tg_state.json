@@ -1,12 +1,6 @@
 {
- "offside": 393517,
+ "offside": 393522,
  "seen": [
-  "f86247fc402c",
-  "0db76ee70f64",
-  "78ebe9d205ca",
-  "8f19ab02a0aa",
-  "89f0d653527f",
-  "7c1f68c1c79f",
   "s:ea6f9aa39701",
   "1404f82f62a8",
   "74a5b3e24c09",
@@ -300,15 +294,18 @@
   "fe4ac358dbd0",
   "401fb59c9871",
   "3ed71cbd2ef8",
-  "54cfc7fbdd4e"
+  "54cfc7fbdd4e",
+  "b9e97797d074",
+  "d67ffad02752",
+  "ab9966d69b81",
+  "999282894886",
+  "78414f7a40af",
+  "7c27e5dc95b3"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393266": 16719,
-  "393267": 16720,
-  "393270": 16721,
   "393271": 16722,
   "393272": 16723,
   "393273": 16724,
@@ -505,7 +502,10 @@
   "393514": 16936,
   "393515": 16937,
   "393516": 16938,
-  "393517": 16939
+  "393517": 16939,
+  "393519": 16942,
+  "393520": 16943,
+  "393522": 16944
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 12
+   "ok": 40,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -522,43 +522,38 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
-   "fail": 46
+   "ok": 11,
+   "fail": 39
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 42
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 21,
-   "fail": 37
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "بعييدده": 1796250771,
-  "يبعدد عررضييهه": 1796250705,
-  "يبعدد": 1796250705,
-  "خطيرره": 1796250705,
-  "انذار فلييك": 1796250695,
   "انذار": 1796313857,
   "فلييك": 1796250695,
   "الاجواء": 1796250679,
@@ -716,7 +711,7 @@
   "تشكيله الهلال": 1796314618,
   "الرسميه لمواجهه": 1796314618,
   "تشكيله": 1796314618,
-  "الهلال": 1796321949,
+  "الهلال": 1796323605,
   "الرسميه": 1796314618,
   "لمواجهه": 1796314618,
   "عبد الرزاق": 1796314610,
@@ -747,17 +742,20 @@
   "مارتنيلي": 1796321535,
   "الهلاال": 1796323293,
   "الدرعييه": 1796323293,
-  "الدرعيه": 1796321949,
+  "الدرعيه": 1796323605,
   "الرابعه": 1796321949,
   "بدايه": 1796323017,
   "لكن يلغي": 1796323310,
   "بداعي التسلل": 1796323310,
   "بداعي": 1796323310,
-  "التسلل": 1796323310
+  "التسلل": 1796323310,
+  "روبن نيفيز": 1796323605,
+  "نيفيز": 1796323605,
+  "اسيسست روبن": 1796323582,
+  "اسيسست": 1796323582,
+  "نيفييز": 1796323582
  },
  "match_glossary": {
-  "Aleksandr Pavlovich": 1796157519.9313383,
-  "Kevin Sessa": 1796157834.0117042,
   "Henrikh Mkhitaryan": 1796162228.7618709,
   "Benjamin Pavard": 1796162228.7618709,
   "Michael Olise": 1796162608.6489832,
@@ -944,7 +942,7 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796323295.3080616,
+  "Al-Hilal": 1796323634.8174124,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
@@ -955,12 +953,11 @@
   "Boca Junior": 1796321541.949093,
   "Cristiano Ronaldo": 1796321541.949093,
   "Gabriel Martinelli": 1796321951.6657896,
-  "Ollie Watkins": 1796321951.6657896
+  "Ollie Watkins": 1796323634.8174124,
+  "Rúben Neves": 1796323634.8174124,
+  "Al-Diriyah": 1796323634.8174124
  },
  "parent_en": {
-  "393223": "Disallowed goal for Aston Villa",
-  "393224": "Replay",
-  "393225": "Arsenal lead Brentford  ⚽ Eberechi Eze scored the opening goal for Arsenal in the 29th minute to make it 1-0.",
   "393226": "Newcastle take the lead against Manchester United  • Newcastle scored their first goal against Manchester United to make it 1-0.",
   "393227": "Harvey Barnes assist  • Harvey Barnes provided an assist, with Thiago scoring.",
   "393230": "Newcastle United lead Manchester United  • Harvey Barnes scored the opening goal in the 30th minute for Newcastle United against Manchester ",
@@ -1157,27 +1154,12 @@
   "393514": "Al-Hilal 1-0 Al-Daraya at half-time  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins.",
   "393515": "Second half underway",
   "393516": "Al-Hilal double their lead against Al-Daraya  • Al-Hilal scored their second goal against Al-Daraya [2-0]",
-  "393517": "Goal disallowed for offside  • The goal was ruled out for offside."
+  "393517": "Goal disallowed for offside  • The goal was ruled out for offside.",
+  "393519": "Ollie Watkins",
+  "393520": "Rúben Neves assist  • Rúben Neves provided an assist.",
+  "393522": "52nd min | Second goal for Al-Hilal against Al-Diriyah. [2-0]  ⚽️ Ollie Watkins. 🎯 Rúben Neves."
  },
  "sent_recent": {
-  "393266": {
-   "msg_id": 16719,
-   "is_media": true,
-   "src_hash": "75ab7f19a7ef",
-   "body_hash": "6101614a8d7b"
-  },
-  "393267": {
-   "msg_id": 16720,
-   "is_media": true,
-   "src_hash": "867a675deef5",
-   "body_hash": "cccfaf4a98db"
-  },
-  "393270": {
-   "msg_id": 16721,
-   "is_media": false,
-   "src_hash": "ae9c75b99c6d",
-   "body_hash": "ea5ad20b1e02"
-  },
   "393271": {
    "msg_id": 16722,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "3ed71cbd2ef8",
    "body_hash": "54cfc7fbdd4e"
+  },
+  "393519": {
+   "msg_id": 16942,
+   "is_media": false,
+   "src_hash": "b9e97797d074",
+   "body_hash": "d67ffad02752"
+  },
+  "393520": {
+   "msg_id": 16943,
+   "is_media": false,
+   "src_hash": "ab9966d69b81",
+   "body_hash": "999282894886"
+  },
+  "393522": {
+   "msg_id": 16944,
+   "is_media": true,
+   "src_hash": "78414f7a40af",
+   "body_hash": "7c27e5dc95b3"
   }
  },
  "daily_clubs": {
