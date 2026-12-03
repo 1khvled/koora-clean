@@ -1,8 +1,6 @@
 {
- "offside": 393581,
+ "offside": 393582,
  "seen": [
-  "23d22095f8a1",
-  "272bcdefc25b",
   "d40627f93126",
   "c29fb5752a34",
   "6b4cdccbc25b",
@@ -300,13 +298,14 @@
   "96d0a941664f",
   "25834be8c9e7",
   "931e9b44a80a",
-  "634a98b30109"
+  "634a98b30109",
+  "44da2103ea9c",
+  "22dedb7f79d7"
  ],
  "seo_msg": 16994,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393324": 16777,
   "393326": 16778,
   "393327": 16779,
   "393328": 16780,
@@ -505,7 +504,8 @@
   "393578": 16998,
   "393579": 16999,
   "393580": 17000,
-  "393581": 17001
+  "393581": 17001,
+  "393582": 17002
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "توجد اصابه": 1796251904,
-  "هانسي": 1796251904,
-  "اصابه": 1796305295,
   "ينتصر علي": 1796251897,
   "يحقق انتصارين": 1796251897,
   "شهر امام": 1796251897,
@@ -753,7 +750,10 @@
   "لوكاس بيرغفال": 1796332919,
   "لوكاس": 1796332919,
   "بيرغفال": 1796332919,
-  "التعادل": 1796332919
+  "التعادل": 1796332919,
+  "اجواء خياليه": 1796333191,
+  "اجواء": 1796333191,
+  "خياليه": 1796333191
  },
  "match_glossary": {
   "Fernando Torres": 1796207492.881896,
@@ -958,7 +958,6 @@
   "Omar Marmoush": 1796332945.8412583
  },
  "parent_en": {
-  "393306": "Chelsea equalise  • Chelsea scored to level the score",
   "393307": "Coventry City  • Younes Ben Taleb signed for Coventry City.",
   "393308": "Manchester City 2-0 Leeds United  ⚽ Manchester City 2-0 Leeds United. ⚽ Jérémy Doku scored, assisted by Enzo Fernández. ⚽ Erling Haaland sco",
   "393309": "Colwill equalises late on  • Colwill made it 1-1 in the final minutes.",
@@ -1157,15 +1156,10 @@
   "393578": "Lucas Bergvall",
   "393579": "Marmoush assist  • Marmoush provided an assist",
   "393580": "Tottenham Hotspur equalize against Fulham  • Lucas Bergvall scored the 60th-minute equalizing goal for Tottenham Hotspur against Fulham, ass",
-  "393581": "Goal replay for Tottenham"
+  "393581": "Goal replay for Tottenham",
+  "393582": "Incredible atmosphere at Tottenham  • Magical atmosphere fills Tottenham."
  },
  "sent_recent": {
-  "393324": {
-   "msg_id": 16777,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "393326": {
    "msg_id": 16778,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "931e9b44a80a",
    "body_hash": "634a98b30109"
+  },
+  "393582": {
+   "msg_id": 17002,
+   "is_media": true,
+   "src_hash": "44da2103ea9c",
+   "body_hash": "22dedb7f79d7"
   }
  },
  "daily_clubs": {
