@@ -1,10 +1,6 @@
 {
- "offside": 393586,
+ "offside": 393588,
  "seen": [
-  "058f11c0c6d1",
-  "6ca2b97824b9",
-  "f28c6b6c1b89",
-  "b401dedac2ce",
   "bb2ac087e0b0",
   "fe1b3d64d194",
   "1f8aecf9a21f",
@@ -300,14 +296,16 @@
   "1048e1fbbb96",
   "9d350462ea51",
   "79243a68f0df",
-  "bdbb626b5579"
+  "bdbb626b5579",
+  "6f7022c77899",
+  "8b02484a026f",
+  "bbfdb6f7a624",
+  "321cc0eb78b9"
  ],
  "seo_msg": 16994,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393331": 16782,
-  "393332": 16783,
   "393334": 16784,
   "393335": 16785,
   "393336": 16786,
@@ -505,7 +503,9 @@
   "393583": 17003,
   "393584": 17004,
   "393585": 17005,
-  "393586": 17006
+  "393586": 17006,
+  "393587": 17007,
+  "393588": 17008
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 11
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
-   "fail": 39
+   "ok": 17,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يحقق انتصارين": 1796251897,
-  "شهر امام": 1796251897,
-  "نوفمبر": 1796297787,
-  "ينتصر": 1796251897,
-  "تدربنا صباحا": 1796251890,
-  "علي نفس": 1796251890,
   "اللعبه التي": 1796251890,
   "استقبلنا منها": 1796251890,
   "ومع ذلك": 1796251890,
@@ -695,7 +689,7 @@
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
   "الملغي": 1796330235,
-  "ساسولو": 1796331428,
+  "ساسولو": 1796335012,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
@@ -709,9 +703,9 @@
   "وضع سيناريوهات": 1796325775,
   "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
-  "نهايه المباراه": 1796334788,
-  "نهايه": 1796334788,
-  "المباراه": 1796334788,
+  "نهايه المباراه": 1796335012,
+  "نهايه": 1796335012,
+  "المباراه": 1796335012,
   "الجوله الثالثه": 1796334788,
   "احمد البلوشي": 1796328477,
   "الممتاز": 1796334788,
@@ -720,7 +714,7 @@
   "كينغ يضيع": 1796328723,
   "بغرابه": 1796328723,
   "الاعاده": 1796329280,
-  "دوغلاس لويز": 1796331428,
+  "دوغلاس لويز": 1796335012,
   "دوغلاس": 1796331428,
   "دوغلااس لوييز": 1796329046,
   "دوغلااس": 1796329046,
@@ -738,7 +732,7 @@
   "كابال": 1796331428,
   "روبنسون": 1796330034,
   "اعاده": 1796332949,
-  "خوان كابال": 1796331428,
+  "خوان كابال": 1796335012,
   "خطيره": 1796334093,
   "فان هيكي": 1796330492,
   "كولو مواني": 1796330940,
@@ -753,10 +747,15 @@
   "اجواء خياليه": 1796333191,
   "اجواء": 1796333191,
   "خياليه": 1796333191,
-  "خطيره قدوس": 1796333493
+  "خطيره قدوس": 1796333493,
+  "يتاهل الي": 1796335036,
+  "دور ربع": 1796335036,
+  "ليواجه الفايز": 1796335036,
+  "روما وهيلاس": 1796335036,
+  "يتاهل": 1796335036,
+  "النهايي": 1796335036
  },
  "match_glossary": {
-  "Atlético Madrid": 1796301086.2926838,
   "Florian Wirtz": 1796252194.6804225,
   "Ronaldo Nazário": 1796209723.37898,
   "Rúben Amorim": 1796210601.8196692,
@@ -940,26 +939,25 @@
   "Allianz Stadium": 1796328470.5406582,
   "MBC Action": 1796328470.5406582,
   "Ghazi Al-Omari": 1796328470.5406582,
-  "Jérémie Boga": 1796331432.3719883,
-  "Douglas Luiz": 1796329079.482756,
+  "Jérémie Boga": 1796335017.2698698,
+  "Douglas Luiz": 1796335017.2698698,
   "Van Hecke": 1796330521.1550634,
   "Assist Robinson": 1796329622.8292706,
-  "Juan Cabal": 1796331432.3719883,
+  "Juan Cabal": 1796335017.2698698,
   "Rodrigo Muniz": 1796334791.628365,
   "Pedro Porro": 1796330208.5200217,
   "Antony Robinson": 1796334791.628365,
   "Disallowed Pedro Porro": 1796330262.1609523,
   "Kolo Muani": 1796330941.1973171,
-  "Randal Kolo Muani": 1796331432.3719883,
-  "Italy Cup": 1796331432.3719883,
+  "Randal Kolo Muani": 1796335017.2698698,
+  "Italy Cup": 1796335039.0216854,
   "Douglas Luis": 1796331432.3719883,
   "Lucas Bergvall": 1796334791.628365,
   "Omar Marmoush": 1796334791.628365,
-  "Dangerous Tottenham": 1796334117.6113894
+  "Dangerous Tottenham": 1796334117.6113894,
+  "Hellas Verona": 1796335039.0216854
  },
  "parent_en": {
-  "393311": "Jol  ⚽ Jol scored a goal",
-  "393312": "Chelsea's second goal",
   "393313": "Estêvão",
   "393314": "Lifi Kuluuil  • Lifi Kuluuil scored for Coventry City.",
   "393315": "Late comeback stunner",
@@ -1157,21 +1155,11 @@
   "393583": "Dangerous chance for Kudus",
   "393584": "Dangerous Tottenham",
   "393585": "Omar Marmoush substituted  • Omar Marmoush was taken off.",
-  "393586": "Tottenham Hotspur 1-1 Fulham  ⚽ Lucas Bergvall scored, assisted by Omar Marmoush. ⚽ Rodrigo Muniz scored, assisted by Antony Robinson."
+  "393586": "Tottenham Hotspur 1-1 Fulham  ⚽ Lucas Bergvall scored, assisted by Omar Marmoush. ⚽ Rodrigo Muniz scored, assisted by Antony Robinson.",
+  "393587": "Juventus edge Sassuolo 2-1 in Italy Cup last‑16  ⚽ Douglas Luiz scored, assisted by Jérémie Boga. ⚽ Randal Kolo Muani scored a penalty. ⚽ Ju",
+  "393588": "Juventus reach Italy Cup quarter-finals  • Juventus have qualified for the Italy Cup quarter-finals to face the winner of Roma vs Hellas Ver"
  },
  "sent_recent": {
-  "393331": {
-   "msg_id": 16782,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
-  "393332": {
-   "msg_id": 16783,
-   "is_media": true,
-   "src_hash": "84112e42ff6c",
-   "body_hash": "8ff453ddd398"
-  },
   "393334": {
    "msg_id": 16784,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "79243a68f0df",
    "body_hash": "bdbb626b5579"
+  },
+  "393587": {
+   "msg_id": 17007,
+   "is_media": true,
+   "src_hash": "6f7022c77899",
+   "body_hash": "8b02484a026f"
+  },
+  "393588": {
+   "msg_id": 17008,
+   "is_media": true,
+   "src_hash": "bbfdb6f7a624",
+   "body_hash": "321cc0eb78b9"
   }
  },
  "daily_clubs": {
