@@ -1,16 +1,6 @@
 {
- "offside": 393547,
+ "offside": 393553,
  "seen": [
-  "0a3270f85f38",
-  "dc907a65d230",
-  "bc6ff4a56f47",
-  "80f7b872ef73",
-  "837eb1c8e3e4",
-  "4a1bc8b17ce5",
-  "s:ff964ca81d6c",
-  "ca9339d81e0b",
-  "7a8d64e12a46",
-  "ef721d420527",
   "d92fb8f13616",
   "9194076924c5",
   "ba290c389bc9",
@@ -300,18 +290,22 @@
   "8e5bb2fa58ba",
   "b23aca8854c1",
   "51ee0750d55e",
-  "a3656ba283b6"
+  "a3656ba283b6",
+  "c755b7b4626d",
+  "c9d2f04d44c7",
+  "65a7f826792f",
+  "640275f9b720",
+  "1d3bd702d0a1",
+  "b47166f1a351",
+  "aa659636e7b8",
+  "5bfa3422f074",
+  "3198cba75c54",
+  "601278aba27d"
  ],
  "seo_msg": 16964,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393294": 16746,
-  "393295": 16747,
-  "393296": 16748,
-  "393297": 16749,
-  "393298": 16750,
-  "393299": 16751,
   "393300": 16752,
   "393301": 16753,
   "393302": 16754,
@@ -505,7 +499,13 @@
   "393544": 16963,
   "393545": 16966,
   "393546": 16967,
-  "393547": 16968
+  "393547": 16968,
+  "393548": 16969,
+  "393549": 16970,
+  "393550": 16971,
+  "393551": 16972,
+  "393552": 16973,
+  "393553": 16974
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 16
+   "ok": 40,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
+   "ok": 22,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يستحق": 1796251379,
-  "التواجد": 1796251379,
-  "افضل فريبق": 1796251374,
-  "الوقت الحالي": 1796251374,
-  "فريبق": 1796251374,
   "الوقت": 1796251374,
   "الحالي": 1796251374,
   "ابو تريكه": 1796251341,
@@ -711,7 +706,7 @@
   "روبن نيفيز": 1796326370,
   "نيفيز": 1796323605,
   "اسيسست روبن": 1796323582,
-  "اسيسست": 1796329051,
+  "اسيسست": 1796329622,
   "نيفييز": 1796323582,
   "كاملا": 1796325161,
   "تشكيله الفريقين": 1796324044,
@@ -748,17 +743,19 @@
   "دوغلااس لوييز": 1796329046,
   "دوغلااس": 1796329046,
   "لوييز": 1796329046,
-  "ساسولوو": 1796329022,
+  "ساسولوو": 1796329588,
   "انذاار فان": 1796329006,
   "لعشاق الفانتازي": 1796329006,
   "انذاار": 1796329006,
   "لعشاق": 1796329006,
-  "الفانتازي": 1796329006
+  "الفانتازي": 1796329006,
+  "اسيسست روبينسوون": 1796329622,
+  "روبينسوون": 1796329622,
+  "خواان كابال": 1796329605,
+  "خواان": 1796329605,
+  "كابال": 1796329605
  },
  "match_glossary": {
-  "Aleksandar Pavlovic": 1796161427.4288285,
-  "Nathaniel Brown": 1796161381.2625296,
-  "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
   "Lamine Yamal": 1796313836.658964,
@@ -955,14 +952,12 @@
   "Ghazi Al-Omari": 1796328470.5406582,
   "Jérémie Boga": 1796329079.482756,
   "Douglas Luiz": 1796329079.482756,
-  "Van Hecke": 1796329009.019665
+  "Van Hecke": 1796329009.019665,
+  "Assist Robinson": 1796329622.8292706,
+  "Juan Cabal": 1796329605.6931977,
+  "Rodrigo Muniz": 1796329599.4895291
  },
  "parent_en": {
-  "393273": "Olmo misses a huge chance  • Olmo missed the opportunity.",
-  "393274": "No way!",
-  "393275": "Dani missed a clear chance",
-  "393276": "Oblak saves Atlético",
-  "393277": "Second chance missed  • The second goal was missed.",
   "393278": "Lammens cautioned  • Lammens received a yellow card.",
   "393279": "Half-time lead for Everton against Aston Villa  • Jake O'Brien scored, assisted by Therno Barry to put Everton 1-0 up against Aston Villa at",
   "393280": "Manchester United face relegation danger  • Manchester United are now just three points above the relegation zone and face the threat of dro",
@@ -1157,45 +1152,14 @@
   "393544": "Douglas Luiz opens the scoring for Juventus  ⚽ Douglas Luiz scored, assisted by Jérémie Boga, as Juventus led Sassuolo 1-0 in the 11th minut",
   "393545": "Replay",
   "393546": "Tottenham nearly scored",
-  "393547": "Fulham close to scoring"
+  "393547": "Fulham close to scoring",
+  "393549": "Sassuolo level against Juventus  • First goal Sassuolo vs Juventus [1-1]",
+  "393550": "Tottenham goal against Fulham  • Tottenham scored their first goal against Fulham, making the score 0-1.",
+  "393551": "Rodrigo Muniz",
+  "393552": "Juan Cabal own goal  • Juan Cabal scored an own goal.",
+  "393553": "Assist Robinson"
  },
  "sent_recent": {
-  "393294": {
-   "msg_id": 16746,
-   "is_media": false,
-   "src_hash": "472d13ebe769",
-   "body_hash": "2c3dc6bb1e36"
-  },
-  "393295": {
-   "msg_id": 16747,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393296": {
-   "msg_id": 16748,
-   "is_media": false,
-   "src_hash": "8d562296937b",
-   "body_hash": "fea765e3d881"
-  },
-  "393297": {
-   "msg_id": 16749,
-   "is_media": false,
-   "src_hash": "16cc04b76faa",
-   "body_hash": "ec55c41f17dc"
-  },
-  "393298": {
-   "msg_id": 16750,
-   "is_media": true,
-   "src_hash": "s:15c69c8c030d",
-   "body_hash": "86ff9bed1ca8"
-  },
-  "393299": {
-   "msg_id": 16751,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "393300": {
    "msg_id": 16752,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "51ee0750d55e",
    "body_hash": "a3656ba283b6"
+  },
+  "393548": {
+   "msg_id": 16969,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393549": {
+   "msg_id": 16970,
+   "is_media": false,
+   "src_hash": "c755b7b4626d",
+   "body_hash": "c9d2f04d44c7"
+  },
+  "393550": {
+   "msg_id": 16971,
+   "is_media": false,
+   "src_hash": "65a7f826792f",
+   "body_hash": "640275f9b720"
+  },
+  "393551": {
+   "msg_id": 16972,
+   "is_media": false,
+   "src_hash": "1d3bd702d0a1",
+   "body_hash": "b47166f1a351"
+  },
+  "393552": {
+   "msg_id": 16973,
+   "is_media": false,
+   "src_hash": "aa659636e7b8",
+   "body_hash": "5bfa3422f074"
+  },
+  "393553": {
+   "msg_id": 16974,
+   "is_media": false,
+   "src_hash": "3198cba75c54",
+   "body_hash": "601278aba27d"
   }
  },
  "daily_clubs": {
