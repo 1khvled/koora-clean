@@ -1,10 +1,6 @@
 {
- "offside": 393501,
+ "offside": 393503,
  "seen": [
-  "d87151c52bed",
-  "eced9492be56",
-  "08ce65aa0c06",
-  "f2b169fe25f7",
   "cfb271f7cfc8",
   "e643b326187f",
   "250c0cf7aa77",
@@ -300,14 +296,16 @@
   "7a8ccb355449",
   "0515f24df32d",
   "dda393d8a9ef",
-  "282b0bac6b7f"
+  "282b0bac6b7f",
+  "6a34b5fe56e8",
+  "8e65b94b342b",
+  "52d22d52cbb6",
+  "10dcedaa3a9b"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393231": 16702,
-  "393232": 16703,
   "393233": 16704,
   "393234": 16705,
   "393235": 16706,
@@ -505,7 +503,9 @@
   "393498": 16921,
   "393499": 16922,
   "393500": 16923,
-  "393501": 16924
+  "393501": 16924,
+  "393502": 16925,
+  "393503": 16926
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 19,
+   "ok": 20,
    "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الفاررق": 1796250180,
-  "الرووخخي": 1796250180,
-  "بلانكووسس": 1796250180,
-  "خيسوس": 1796250170,
-  "كانسيلو": 1796250170,
-  "دخول كانسيلو": 1796250170,
-  "مصابا": 1796250170,
-  "كانسيلو قادم": 1796250118,
   "بالقايم": 1796250116,
   "الفاريز بالقايم": 1796250116,
   "الفاريز": 1796250116,
@@ -614,7 +606,7 @@
   "يبعدد": 1796250705,
   "خطيرره": 1796250705,
   "انذار فلييك": 1796250695,
-  "انذار": 1796250695,
+  "انذار": 1796313857,
   "فلييك": 1796250695,
   "الاجواء": 1796250679,
   "يحقق اسوا": 1796251166,
@@ -753,7 +745,15 @@
   "شخصيا": 1796310100,
   "منفتح": 1796310100,
   "رودرا": 1796311391,
-  "الرحيل": 1796311391
+  "الرحيل": 1796311391,
+  "اتركه": 1796313857,
+  "تنذره": 1796313857,
+  "ومساعده بعد": 1796313827,
+  "صافره النهايه": 1796313827,
+  "ليكون معي": 1796313827,
+  "ليوم واحد": 1796313827,
+  "ومساعده": 1796313827,
+  "صافره": 1796313827
  },
  "match_glossary": {
   "Manuel Neuer": 1796154121.4538243,
@@ -792,7 +792,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796305593.0717235,
+  "Lamine Yamal": 1796313836.658964,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -958,8 +958,6 @@
   "Real Madrid": 1796311399.934793
  },
  "parent_en": {
-  "393205": "Barcelona face Atlético Madrid in La Liga  • Barcelona kick off against Atlético Madrid in round 23 of La Liga at the Spotify Camp Nou, broa",
-  "393206": "Mohamed Ouahbi named best coach in Africa  • Mohamed Ouahbi, the Morocco manager, has won the 2026 African Coach of the Year award.",
   "393207": "Premier League second halves underway",
   "393208": "Crystal Palace goal against Chelsea  • Jean-Philippe Mateta scored the first goal for Crystal Palace against Chelsea",
   "393209": "Cubarsí shines against Baena  • Cubarsí delivered a fantastic defensive display against Baena.",
@@ -1157,21 +1155,11 @@
   "393498": "Lamine Yamal set to miss fixtures  • Lamine Yamal is set to miss the matches against Celta Vigo, Manchester City, Málaga, and Real Sociedad.",
   "393499": "Endrick targets Milan as potential destination  • Fabrizio Romano reports Endrick has chosen Milan as a destination should he depart. • Mila",
   "393500": "Lewandowski open to Bayern Munich return  • Lewandowski is personally open to returning to Bayern Munich to help with their injury crisis, l",
-  "393501": "Endrick requests Real Madrid exit  ⚽ Endrick has formally requested to leave Real Madrid in January."
+  "393501": "Endrick requests Real Madrid exit  ⚽ Endrick has formally requested to leave Real Madrid in January.",
+  "393502": "Simeone's post-match remark to Flick  • Simeone told Flick and his assistant after the full-time whistle, \"Give me Lamine Yamal to be with m",
+  "393503": "Simeone asked referee not to book Flick  • \"Leave him, don't book him, don't book him.\""
  },
  "sent_recent": {
-  "393231": {
-   "msg_id": 16702,
-   "is_media": true,
-   "src_hash": "fe2b335d952c",
-   "body_hash": "57600f7db8f0"
-  },
-  "393232": {
-   "msg_id": 16703,
-   "is_media": false,
-   "src_hash": "1f72bedb264e",
-   "body_hash": "baee36eebc49"
-  },
   "393233": {
    "msg_id": 16704,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "dda393d8a9ef",
    "body_hash": "282b0bac6b7f"
+  },
+  "393502": {
+   "msg_id": 16925,
+   "is_media": true,
+   "src_hash": "6a34b5fe56e8",
+   "body_hash": "8e65b94b342b"
+  },
+  "393503": {
+   "msg_id": 16926,
+   "is_media": true,
+   "src_hash": "52d22d52cbb6",
+   "body_hash": "10dcedaa3a9b"
   }
  },
  "daily_clubs": {
