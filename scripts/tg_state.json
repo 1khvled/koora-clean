@@ -1,8 +1,6 @@
 {
- "offside": 393495,
+ "offside": 393496,
  "seen": [
-  "7fa7b0528f17",
-  "a836b7f88e27",
   "fe9c14a6b64f",
   "987828fe4180",
   "88aa3e257f03",
@@ -300,13 +298,14 @@
   "8d483029f9cb",
   "4cff68019c2b",
   "c2d2fd233dc2",
-  "705c4b0b2d7d"
+  "705c4b0b2d7d",
+  "313ac9239339",
+  "9043ae66e221"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393225": 16697,
   "393226": 16698,
   "393227": 16699,
   "393229": 16700,
@@ -505,7 +504,8 @@
   "393492": 16913,
   "393493": 16914,
   "393494": 16916,
-  "393495": 16919
+  "393495": 16919,
+  "393496": 16920
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البدلاء": 1796249869,
-  "الممتاز": 1796249884,
-  "خروج باينا": 1796249806,
-  "دخول ميندوسا": 1796249806,
   "باينا": 1796249806,
   "ميندوسا": 1796249806,
   "اورتيز": 1796250490,
@@ -694,7 +690,7 @@
   "كان متعب": 1796251904,
   "توجد اصابه": 1796251904,
   "هانسي": 1796251904,
-  "اصابه": 1796251904,
+  "اصابه": 1796305295,
   "ينتصر علي": 1796251897,
   "يحقق انتصارين": 1796251897,
   "شهر امام": 1796251897,
@@ -753,7 +749,11 @@
   "اللاعبين الذين": 1796301082,
   "بداوا مباراه": 1796301082,
   "بينما اكتفي": 1796301082,
-  "بالتدرب داخل": 1796301082
+  "بالتدرب داخل": 1796301082,
+  "حتي يناير": 1796305295,
+  "بسبب اصابه": 1796305295,
+  "يناير": 1796305295,
+  "عضليه": 1796305295
  },
  "match_glossary": {
   "Ipswich Town": 1796162201.5652025,
@@ -796,7 +796,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796301086.2926838,
+  "Lamine Yamal": 1796305298.2227712,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -958,7 +958,6 @@
   "Jules Koundé": 1796301086.2926838
  },
  "parent_en": {
-  "393199": "Half-time: Hull City 1-1 Nottingham Forest  ⚽ Oliver McBurnie scored a penalty for Hull City. ⚽ Ryan Yates scored, assisted by Morgan Gibbs-",
   "393200": "Oliver McBurnie equalises for Hull City  ⚽ Oliver McBurnie scored a penalty for Hull City in the 45+10th minute against Nottingham Forest, m",
   "393201": "Erling Haaland makes Manchester City history  • Erling Haaland became Manchester City's second-highest scorer of all time with 178 goals in ",
   "393202": "Goal replay for Hull  • Goal replay.",
@@ -1157,15 +1156,10 @@
   "393492": "November Premier League Player of the Month nominees",
   "393493": "Real Madrid November player of the month nominees",
   "393494": "Premier League November manager of the month nominees",
-  "393495": "Barcelona recovery training after Atlético Madrid win  • Jules Koundé joined the running with yesterday's starters, while Lamine Yamal worke"
+  "393495": "Barcelona recovery training after Atlético Madrid win  • Jules Koundé joined the running with yesterday's starters, while Lamine Yamal worke",
+  "393496": "Lamine Yamal sidelined until January  • Lamine Yamal faces a spell on the sidelines until January due to a muscle injury."
  },
  "sent_recent": {
-  "393225": {
-   "msg_id": 16697,
-   "is_media": true,
-   "src_hash": "e2a84a9f5a40",
-   "body_hash": "51519bb46c52"
-  },
   "393226": {
    "msg_id": 16698,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c2d2fd233dc2",
    "body_hash": "705c4b0b2d7d"
+  },
+  "393496": {
+   "msg_id": 16920,
+   "is_media": true,
+   "src_hash": "313ac9239339",
+   "body_hash": "9043ae66e221"
   }
  },
  "daily_clubs": {
