@@ -1,8 +1,6 @@
 {
- "offside": 393532,
+ "offside": 393534,
  "seen": [
-  "dd76cba33136",
-  "fdd9fdfc3bd4",
   "50ace3b003c5",
   "8f3515341c88",
   "88df98d1cfe1",
@@ -300,13 +298,14 @@
   "6e060cef1373",
   "a8390f36283e",
   "a8690127a723",
-  "d93127029b8b"
+  "d93127029b8b",
+  "63461c911dca",
+  "932d7da3062c"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393279": 16730,
   "393280": 16731,
   "393281": 16732,
   "393282": 16733,
@@ -505,7 +504,8 @@
   "393529": 16949,
   "393530": 16950,
   "393531": 16951,
-  "393532": 16952
+  "393532": 16952,
+  "393534": 16953
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله الثالثه": 1796250996,
-  "نهايه": 1796321949,
-  "الجوله": 1796321949,
-  "الثالثه": 1796250996,
-  "قبلها تسلل": 1796250989,
-  "قبلها": 1796250989,
   "ججنون": 1796250982,
   "لاعب ذكي": 1796251406,
   "بالطبع هناك": 1796251406,
@@ -753,10 +747,15 @@
   "الثالث": 1796325161,
   "الثالث كاملا": 1796325161,
   "ثيو هيرنانديز": 1796325146,
-  "هيرنانديز": 1796325146
+  "هيرنانديز": 1796325146,
+  "يتوقع المسوولون": 1796325775,
+  "الحكوميون البريطانيون": 1796325775,
+  "الاحكام الصادره": 1796325775,
+  "وضع سيناريوهات": 1796325775,
+  "لفرض عقوبات": 1796325775,
+  "محتمله علي": 1796325775
  },
  "match_glossary": {
-  "Michael Olise": 1796162608.6489832,
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796162494.715231,
   "Brandon Thomas-Asante": 1796162201.5652025,
@@ -800,7 +799,7 @@
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796247188.396826,
-  "Manchester City": 1796305593.0717235,
+  "Manchester City": 1796325788.8646162,
   "Leeds United": 1796246876.2934637,
   "Hull City": 1796247752.6855237,
   "Nottingham Forest": 1796247752.6855237,
@@ -955,10 +954,10 @@
   "Rúben Neves": 1796323634.8174124,
   "Al-Diriyah": 1796325148.9800394,
   "Tottenham Hotspur": 1796324053.1671662,
-  "Theo Hernández": 1796325148.9800394
+  "Theo Hernández": 1796325148.9800394,
+  "The Times": 1796325788.8646162
  },
  "parent_en": {
-  "393237": "Newcastle United opener breakdown  • A full look at the first goal for Newcastle United.",
   "393238": "Pedri 🪄",
   "393239": "Atletico Madrid",
   "393240": "Alvarez cross cleared  • Alvarez sends in a cross, cleared by Martín.",
@@ -1157,15 +1156,10 @@
   "393529": "Theo Hernández assist",
   "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo.",
   "393531": "Al-Hilal extend lead against Al-Diriyah  ⚽ Gabriel Martinelli scored Al-Hilal's third goal in the 69th minute, assisted by Theo Hernández [3",
-  "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal."
+  "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal.",
+  "393534": "UK officials expect Manchester City appeal failure  • British government officials expect Manchester City to lose their appeal against convi"
  },
  "sent_recent": {
-  "393279": {
-   "msg_id": 16730,
-   "is_media": true,
-   "src_hash": "80e2a0fcf26b",
-   "body_hash": "d3720638a54f"
-  },
   "393280": {
    "msg_id": 16731,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a8690127a723",
    "body_hash": "d93127029b8b"
+  },
+  "393534": {
+   "msg_id": 16953,
+   "is_media": true,
+   "src_hash": "63461c911dca",
+   "body_hash": "932d7da3062c"
   }
  },
  "daily_clubs": {
