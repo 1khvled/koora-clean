@@ -1,12 +1,6 @@
 {
- "offside": 393508,
+ "offside": 393511,
  "seen": [
-  "8d562296937b",
-  "fea765e3d881",
-  "16cc04b76faa",
-  "ec55c41f17dc",
-  "s:15c69c8c030d",
-  "86ff9bed1ca8",
   "s:77de68daecd8",
   "f18e46db719f",
   "46059f5e31df",
@@ -300,15 +294,18 @@
   "f4e33f295411",
   "d7a2028d00a6",
   "557ed0e60d02",
-  "a6fe568717f5"
+  "a6fe568717f5",
+  "7a1927bd9912",
+  "8a15d7ccdd01",
+  "fc86898ec14f",
+  "9f15891f0ba1",
+  "49a042467f0d",
+  "379ad7170574"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393238": 16709,
-  "393239": 16710,
-  "393240": 16711,
   "393242": 16712,
   "393243": 16713,
   "393244": 16714,
@@ -505,7 +502,10 @@
   "393505": 16928,
   "393506": 16929,
   "393507": 16930,
-  "393508": 16931
+  "393508": 16931,
+  "393509": 16932,
+  "393510": 16933,
+  "393511": 16934
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,58 +513,47 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 44,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 39
+   "ok": 18,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 42
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 20,
-   "fail": 36
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "تصصوويبه": 1796250413,
-  "عالممييهه": 1796250413,
-  "تسسكن": 1796250413,
-  "الممرمي": 1796250771,
-  "اسيسست الفارييزز": 1796250406,
-  "الفارييزز": 1796250406,
-  "يهدر التعادل": 1796250874,
-  "انفررادد": 1796250870,
-  "الحارسس": 1796250870,
-  "ممححقق": 1796250866,
-  "الالممانيي": 1796250866,
   "اديمي كييف": 1796250862,
   "اديمي": 1796251341,
   "حفيظ دراجي": 1796250783,
@@ -753,13 +742,20 @@
   "عبد الكريم": 1796320004,
   "حتي نهايه": 1796320004,
   "تعرض لها": 1796320004,
-  "سبورت": 1796320004
+  "سبورت": 1796320004,
+  "تشكيله اصدقاء": 1796321539,
+  "كارلوس تيفيز": 1796321539,
+  "مباراه اعتزاله": 1796321539,
+  "فريق بوكا": 1796321539,
+  "عدم تواجد": 1796321539,
+  "الكشف": 1796321539,
+  "جابرييل مارتنيلي": 1796321535,
+  "جابرييل": 1796321535,
+  "مارتنيلي": 1796321535,
+  "الهلاال": 1796321488,
+  "الدرعييه": 1796321488
  },
  "match_glossary": {
-  "Inter Milan": 1796162494.715231,
-  "Italy Cup Round": 1796155694.724935,
-  "Stadio Giuseppe Meazza": 1796155694.724935,
-  "Jack Rudoni": 1796162201.5652025,
   "Thomas Asante": 1796156069.718172,
   "Aleksandr Pavlovich": 1796157519.9313383,
   "Kevin Sessa": 1796157834.0117042,
@@ -949,18 +945,19 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796319481.4257996,
-  "Al-Daraya": 1796319481.4257996,
+  "Al-Hilal": 1796321491.0824459,
+  "Al-Daraya": 1796321491.0824459,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
   "Kingdom Arena": 1796319481.4257996,
   "Saad Yahya": 1796319481.4257996,
-  "Hamza Abdel Karim": 1796320009.9172893
+  "Hamza Abdel Karim": 1796320009.9172893,
+  "Carlos Tevez's": 1796321541.949093,
+  "Boca Junior": 1796321541.949093,
+  "Cristiano Ronaldo": 1796321541.949093,
+  "Gabriel Martinelli": 1796321536.4149458
  },
  "parent_en": {
-  "393214": "Manchester United bottom of the table  • Manchester United are currently bottom of the Premier League table based on live scores.",
-  "393215": "Goal replay for Crystal Palace",
-  "393216": "Dangerous chance for Newcastle",
   "393217": "Pedri shot blocked",
   "393218": "Incredible build-up from Lamine before that  • Brilliant pre-assist effort by Lamine in the build-up.",
   "393219": "Barcelona",
@@ -1157,27 +1154,12 @@
   "393505": "Abderrazak Hamdallah makes history with record-breaking goal  • Abderrazak Hamdallah scored against Abha to reach 161 goals, drawing level w",
   "393506": "Al Hilal lineup announced  • Al Hilal revealed their starting lineup to face Al Diriyah.",
   "393507": "Al-Hilal vs Al-Daraya: Match Kick-Off  • Al-Hilal take on Al-Daraya in the Saudi Pro League's 14th round at the Kingdom Arena. • The match i",
-  "393508": "Hamza Abdel Karim ruled out until late 2026  • Hamza Abdel Karim is sidelined until the end of 2026 due to an injury."
+  "393508": "Hamza Abdel Karim ruled out until late 2026  • Hamza Abdel Karim is sidelined until the end of 2026 due to an injury.",
+  "393509": "Al-Hilal take the lead against Al-Daraya  • Al-Hilal scored the first goal against Al-Daraya to make it 1-0.",
+  "393510": "Gabriel Martinelli",
+  "393511": "Carlos Tevez's friends XI revealed for farewell match against Boca Junior • Cristiano Ronaldo absent from the lineup."
  },
  "sent_recent": {
-  "393238": {
-   "msg_id": 16709,
-   "is_media": true,
-   "src_hash": "s:db2e8ddca840",
-   "body_hash": "s:b5f2b0169bf9"
-  },
-  "393239": {
-   "msg_id": 16710,
-   "is_media": true,
-   "src_hash": "22d61fe77fa7",
-   "body_hash": "55bd4d23cccc"
-  },
-  "393240": {
-   "msg_id": 16711,
-   "is_media": false,
-   "src_hash": "57c8bdc28b3b",
-   "body_hash": "b0fabef1c873"
-  },
   "393242": {
    "msg_id": 16712,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "557ed0e60d02",
    "body_hash": "a6fe568717f5"
+  },
+  "393509": {
+   "msg_id": 16932,
+   "is_media": false,
+   "src_hash": "7a1927bd9912",
+   "body_hash": "8a15d7ccdd01"
+  },
+  "393510": {
+   "msg_id": 16933,
+   "is_media": false,
+   "src_hash": "fc86898ec14f",
+   "body_hash": "9f15891f0ba1"
+  },
+  "393511": {
+   "msg_id": 16934,
+   "is_media": true,
+   "src_hash": "49a042467f0d",
+   "body_hash": "379ad7170574"
   }
  },
  "daily_clubs": {
