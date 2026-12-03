@@ -1,8 +1,6 @@
 {
- "offside": 393496,
+ "offside": 393498,
  "seen": [
-  "fe9c14a6b64f",
-  "987828fe4180",
   "88aa3e257f03",
   "4fa1abc2359b",
   "a1df9779d74a",
@@ -300,13 +298,14 @@
   "c2d2fd233dc2",
   "705c4b0b2d7d",
   "313ac9239339",
-  "9043ae66e221"
+  "9043ae66e221",
+  "744e970878ac",
+  "a2181d01d172"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393226": 16698,
   "393227": 16699,
   "393229": 16700,
   "393230": 16701,
@@ -505,7 +504,8 @@
   "393493": 16914,
   "393494": 16916,
   "393495": 16919,
-  "393496": 16920
+  "393496": 16920,
+  "393498": 16921
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -663,7 +663,7 @@
   "اخر اربع": 1796251396,
   "مباريات متتاليه": 1796251396,
   "يتعادل": 1796251396,
-  "مباريات": 1796252191,
+  "مباريات": 1796305591,
   "متتاليه": 1796251396,
   "لوك شاو": 1796251379,
   "يستحق التواجد": 1796251379,
@@ -730,10 +730,10 @@
   "ماوريسيو": 1796252785,
   "الواضح": 1796252785,
   "حاضرا وجاهز": 1796288470,
-  "سيلتا فيغو": 1796288470,
+  "سيلتا فيغو": 1796305591,
   "حاضرا": 1796288470,
   "وجاهز": 1796288470,
-  "سيلتا": 1796288470,
+  "سيلتا": 1796305591,
   "اراحته": 1796288470,
   "المرشحون لجايزه": 1796299598,
   "افضل لاعب": 1796297787,
@@ -756,7 +756,6 @@
   "عضليه": 1796305295
  },
  "match_glossary": {
-  "Ipswich Town": 1796162201.5652025,
   "Hertha Berlin": 1796161427.4288285,
   "Piers Morgan": 1796153810.0207164,
   "Harry Kane": 1796154121.4538243,
@@ -796,7 +795,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796305298.2227712,
+  "Lamine Yamal": 1796305593.0717235,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -824,7 +823,7 @@
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796247188.396826,
-  "Manchester City": 1796288474.357968,
+  "Manchester City": 1796305593.0717235,
   "Leeds United": 1796246876.2934637,
   "Hull City": 1796247752.6855237,
   "Nottingham Forest": 1796247752.6855237,
@@ -951,14 +950,14 @@
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
-  "Celta Vigo": 1796301086.2926838,
+  "Celta Vigo": 1796305593.0717235,
   "November Premier League": 1796296002.470273,
   "Real Madrid November": 1796297790.418005,
   "Premier League November": 1796299604.5700352,
-  "Jules Koundé": 1796301086.2926838
+  "Jules Koundé": 1796301086.2926838,
+  "Real Sociedad": 1796305593.0717235
  },
  "parent_en": {
-  "393200": "Oliver McBurnie equalises for Hull City  ⚽ Oliver McBurnie scored a penalty for Hull City in the 45+10th minute against Nottingham Forest, m",
   "393201": "Erling Haaland makes Manchester City history  • Erling Haaland became Manchester City's second-highest scorer of all time with 178 goals in ",
   "393202": "Goal replay for Hull  • Goal replay.",
   "393204": "Africa best XI for 2026 revealed",
@@ -1157,15 +1156,10 @@
   "393493": "Real Madrid November player of the month nominees",
   "393494": "Premier League November manager of the month nominees",
   "393495": "Barcelona recovery training after Atlético Madrid win  • Jules Koundé joined the running with yesterday's starters, while Lamine Yamal worke",
-  "393496": "Lamine Yamal sidelined until January  • Lamine Yamal faces a spell on the sidelines until January due to a muscle injury."
+  "393496": "Lamine Yamal sidelined until January  • Lamine Yamal faces a spell on the sidelines until January due to a muscle injury.",
+  "393498": "Lamine Yamal set to miss fixtures  • Lamine Yamal is set to miss the matches against Celta Vigo, Manchester City, Málaga, and Real Sociedad."
  },
  "sent_recent": {
-  "393226": {
-   "msg_id": 16698,
-   "is_media": false,
-   "src_hash": "c901d545ac8a",
-   "body_hash": "c62e390e7cc0"
-  },
   "393227": {
    "msg_id": 16699,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "313ac9239339",
    "body_hash": "9043ae66e221"
+  },
+  "393498": {
+   "msg_id": 16921,
+   "is_media": false,
+   "src_hash": "744e970878ac",
+   "body_hash": "a2181d01d172"
   }
  },
  "daily_clubs": {
