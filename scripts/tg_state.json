@@ -1,8 +1,6 @@
 {
- "offside": 393491,
+ "offside": 393492,
  "seen": [
-  "ef656bc1e592",
-  "ce889db1b3e6",
   "a51c98a3cb98",
   "b8908f58ec80",
   "86741a8176a5",
@@ -300,13 +298,14 @@
   "26f32dbb128d",
   "286eb848a845",
   "12016493a562",
-  "b0418d27c0cb"
+  "b0418d27c0cb",
+  "15496e23519f",
+  "6a66dae0f0fe"
  ],
  "seo_msg": 16896,
  "last_promo": 1796254888.16777,
  "post_retry": {},
  "msgmap": {
-  "393221": 16693,
   "393222": 16694,
   "393223": 16695,
   "393224": 16696,
@@ -505,7 +504,8 @@
   "393486": 16907,
   "393488": 16908,
   "393489": 16909,
-  "393491": 16912
+  "393491": 16912,
+  "393492": 16913
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796254888.16777,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 15
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -744,10 +744,15 @@
   "حاضرا": 1796288470,
   "وجاهز": 1796288470,
   "سيلتا": 1796288470,
-  "اراحته": 1796288470
+  "اراحته": 1796288470,
+  "المرشحون لجايزه": 1796295998,
+  "افضل لاعب": 1796295998,
+  "البريميرليغ لشهر": 1796295998,
+  "المرشحون": 1796295998,
+  "لجايزه": 1796295998,
+  "البريميرليغ": 1796295998
  },
  "match_glossary": {
-  "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
   "Coventry City": 1796247130.6827266,
@@ -946,10 +951,10 @@
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
-  "Celta Vigo": 1796288474.357968
+  "Celta Vigo": 1796288474.357968,
+  "November Premier League": 1796296002.470273
  },
  "parent_en": {
-  "393194": "Jake O'Brien goal  • Jake O'Brien scored, assisted by Thierno Barry.",
   "393195": "Early Everton breakthrough against Aston Villa  • Jake O'Brien scored the 1st goal for Everton in the 7th minute, assisted by Thierno Barry ",
   "393196": "Goal replay Everton  • Goal replay Everton.",
   "393197": "Hull City and Nottingham Forest draw  ⚽ Oliver McBurnie scored for Hull City against Nottingham Forest, making it 1-1.",
@@ -1148,15 +1153,10 @@
   "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
   "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
   "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight",
-  "393491": "Hansi Flick plans Lamine Yamal rotation  • Hansi Flick plans to feature Lamine Yamal against Celta Vigo and Manchester City before resting h"
+  "393491": "Hansi Flick plans Lamine Yamal rotation  • Hansi Flick plans to feature Lamine Yamal against Celta Vigo and Manchester City before resting h",
+  "393492": "November Premier League Player of the Month nominees"
  },
  "sent_recent": {
-  "393221": {
-   "msg_id": 16693,
-   "is_media": false,
-   "src_hash": "8f8471503ccd",
-   "body_hash": "1ffa4e7e3a15"
-  },
   "393222": {
    "msg_id": 16694,
    "is_media": false,
@@ -2350,6 +2350,12 @@
    "is_media": true,
    "src_hash": "12016493a562",
    "body_hash": "b0418d27c0cb"
+  },
+  "393492": {
+   "msg_id": 16913,
+   "is_media": true,
+   "src_hash": "15496e23519f",
+   "body_hash": "6a66dae0f0fe"
   }
  },
  "daily_clubs": {
