@@ -1,9 +1,6 @@
 {
- "offside": 393561,
+ "offside": 393562,
  "seen": [
-  "47f2b4b008a1",
-  "dc5f70a41df5",
-  "7ac5fb50bb04",
   "609c99d06aa3",
   "068200dc8fad",
   "b58930f1a8c4",
@@ -300,13 +297,15 @@
   "b649a17c58b4",
   "4dbe4022e422",
   "17e7b13e7238",
-  "c99e6f373f21"
+  "c99e6f373f21",
+  "02a96e14d351",
+  "317d857c277f",
+  "bd47a5570047"
  ],
  "seo_msg": 16964,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393309": 16760,
   "393310": 16761,
   "393311": 16762,
   "393312": 16763,
@@ -505,7 +504,8 @@
   "393558": 16979,
   "393559": 16980,
   "393560": 16981,
-  "393561": 16982
+  "393561": 16982,
+  "393562": 16983
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قلمين ياض": 1796251341,
   "تريكه": 1796251341,
   "قلمين": 1796251341,
   "الحفاظ علي": 1796251581,
@@ -753,7 +752,8 @@
   "روبنسون": 1796330034,
   "اعاده": 1796330235,
   "خوان كابال": 1796329935,
-  "خطيره": 1796330212
+  "خطيره": 1796330212,
+  "فان هيكي": 1796330492
  },
  "match_glossary": {
   "Eli Junior Kroupi": 1796205118.787037,
@@ -949,7 +949,7 @@
   "Ghazi Al-Omari": 1796328470.5406582,
   "Jérémie Boga": 1796329079.482756,
   "Douglas Luiz": 1796329079.482756,
-  "Van Hecke": 1796329009.019665,
+  "Van Hecke": 1796330521.1550634,
   "Assist Robinson": 1796329622.8292706,
   "Juan Cabal": 1796329971.457907,
   "Rodrigo Muniz": 1796330067.7540984,
@@ -958,7 +958,6 @@
   "Disallowed Pedro Porro": 1796330262.1609523
  },
  "parent_en": {
-  "393288": "Le Normand close to an equalizer  • Le Normand went close to equalizing, resulting in a corner.",
   "393289": "Eintracht Frankfurt 2-1 Borussia Dortmund  ⚽️ Eintracht Frankfurt's second goal comes in the 67th minute. ⚽️ Younes Ben Taleb scored, assist",
   "393290": "Dangerous moment as Atlético Madrid go close to opening the scoring",
   "393291": "Robin Le Normand hits the crossbar",
@@ -1157,15 +1156,10 @@
   "393558": "Disallowed goal for Tottenham  • Tottenham had a goal by Pedro Porro disallowed.",
   "393559": "Pedro Porro goal disallowed",
   "393560": "Fulham chance before disallowed goal",
-  "393561": "Disallowed Pedro Porro goal replay"
+  "393561": "Disallowed Pedro Porro goal replay",
+  "393562": "Van Hecke misses chance"
  },
  "sent_recent": {
-  "393309": {
-   "msg_id": 16760,
-   "is_media": false,
-   "src_hash": "78ebe9d205ca",
-   "body_hash": "8f19ab02a0aa"
-  },
   "393310": {
    "msg_id": 16761,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "17e7b13e7238",
    "body_hash": "c99e6f373f21"
+  },
+  "393562": {
+   "msg_id": 16983,
+   "is_media": true,
+   "src_hash": "317d857c277f",
+   "body_hash": "bd47a5570047"
   }
  },
  "daily_clubs": {
