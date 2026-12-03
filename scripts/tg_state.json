@@ -1,8 +1,6 @@
 {
- "offside": 393490,
+ "offside": 393491,
  "seen": [
-  "b8347441ab84",
-  "0fb5eb1cab6a",
   "ef656bc1e592",
   "ce889db1b3e6",
   "a51c98a3cb98",
@@ -300,13 +298,14 @@
   "bef484d2eb2c",
   "73d79df20480",
   "26f32dbb128d",
-  "286eb848a845"
+  "286eb848a845",
+  "12016493a562",
+  "b0418d27c0cb"
  ],
  "seo_msg": 16896,
  "last_promo": 1796254888.16777,
  "post_retry": {},
  "msgmap": {
-  "393219": 16692,
   "393221": 16693,
   "393222": 16694,
   "393223": 16695,
@@ -505,7 +504,8 @@
   "393485": 16906,
   "393486": 16907,
   "393488": 16908,
-  "393489": 16909
+  "393489": 16909,
+  "393491": 16912
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796254888.16777,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -738,10 +738,15 @@
   "حاسمه للغايه": 1796252785,
   "بالنسبه لنا": 1796252785,
   "ماوريسيو": 1796252785,
-  "الواضح": 1796252785
+  "الواضح": 1796252785,
+  "حاضرا وجاهز": 1796288470,
+  "سيلتا فيغو": 1796288470,
+  "حاضرا": 1796288470,
+  "وجاهز": 1796288470,
+  "سيلتا": 1796288470,
+  "اراحته": 1796288470
  },
  "match_glossary": {
-  "Kylian Mbappé": 1796148692.3336942,
   "Lionel Messi's": 1796148692.3336942,
   "Carlo Ancelotti World": 1796149422.2584305,
   "Brazil World Cup": 1796149422.2584305,
@@ -786,7 +791,7 @@
   "Junior Messias": 1796162228.7618709,
   "Jan Bijol": 1796162192.2758427,
   "Only Harry Kane": 1796162608.6489832,
-  "Lamine Yamal": 1796252800.9542701,
+  "Lamine Yamal": 1796288474.357968,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -814,7 +819,7 @@
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796247188.396826,
-  "Manchester City": 1796251402.8288207,
+  "Manchester City": 1796288474.357968,
   "Leeds United": 1796246876.2934637,
   "Hull City": 1796247752.6855237,
   "Nottingham Forest": 1796247752.6855237,
@@ -937,13 +942,13 @@
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
-  "Hansi Flick": 1796251907.2189393,
+  "Hansi Flick": 1796288474.357968,
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
-  "Diego Simeone": 1796252800.9542701
+  "Diego Simeone": 1796252800.9542701,
+  "Celta Vigo": 1796288474.357968
  },
  "parent_en": {
-  "393193": "Hull City penalty overturned and wrong red card shown  • The referee overturned a Hull City penalty after a VAR review and mistakenly brandi",
   "393194": "Jake O'Brien goal  • Jake O'Brien scored, assisted by Thierno Barry.",
   "393195": "Early Everton breakthrough against Aston Villa  • Jake O'Brien scored the 1st goal for Everton in the 7th minute, assisted by Thierno Barry ",
   "393196": "Goal replay Everton  • Goal replay Everton.",
@@ -1142,15 +1147,10 @@
   "393485": "Pochettino highlights crucial January window  • Mauricio Pochettino admitted the upcoming January transfer window will be decisive for the t",
   "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
   "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
-  "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight"
+  "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight",
+  "393491": "Hansi Flick plans Lamine Yamal rotation  • Hansi Flick plans to feature Lamine Yamal against Celta Vigo and Manchester City before resting h"
  },
  "sent_recent": {
-  "393219": {
-   "msg_id": 16692,
-   "is_media": true,
-   "src_hash": "s:8267dc04327f",
-   "body_hash": "eacb0d1b53a6"
-  },
   "393221": {
    "msg_id": 16693,
    "is_media": false,
@@ -2344,6 +2344,12 @@
    "is_media": true,
    "src_hash": "bef484d2eb2c",
    "body_hash": "73d79df20480"
+  },
+  "393491": {
+   "msg_id": 16912,
+   "is_media": true,
+   "src_hash": "12016493a562",
+   "body_hash": "b0418d27c0cb"
   }
  },
  "daily_clubs": {
