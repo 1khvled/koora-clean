@@ -1,8 +1,6 @@
 {
- "offside": 393534,
+ "offside": 393535,
  "seen": [
-  "50ace3b003c5",
-  "8f3515341c88",
   "88df98d1cfe1",
   "e18cc8f53b3b",
   "0a468bb4f1e8",
@@ -300,13 +298,14 @@
   "a8690127a723",
   "d93127029b8b",
   "63461c911dca",
-  "932d7da3062c"
+  "932d7da3062c",
+  "5654cf368304",
+  "4091a0885fda"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393280": 16731,
   "393281": 16732,
   "393282": 16733,
   "393283": 16734,
@@ -505,7 +504,8 @@
   "393530": 16950,
   "393531": 16951,
   "393532": 16952,
-  "393534": 16953
+  "393534": 16953,
+  "393535": 16954
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 21,
    "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ججنون": 1796250982,
-  "لاعب ذكي": 1796251406,
-  "بالطبع هناك": 1796251406,
   "يحتاج فيها": 1796251406,
   "الي الضغط": 1796251406,
   "بالقدر نفسه": 1796251406,
@@ -702,7 +699,7 @@
   "الهداف التاريخي": 1796314610,
   "لدوري المحترفين": 1796314610,
   "بدايه المباراه": 1796319477,
-  "الجوله الرابعه": 1796321949,
+  "الجوله الرابعه": 1796326370,
   "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
   "فارس عوض": 1796319477,
@@ -730,7 +727,7 @@
   "بداعي التسلل": 1796323310,
   "بداعي": 1796323310,
   "التسلل": 1796323310,
-  "روبن نيفيز": 1796323605,
+  "روبن نيفيز": 1796326370,
   "نيفيز": 1796323605,
   "اسيسست روبن": 1796323582,
   "اسيسست": 1796324578,
@@ -746,14 +743,17 @@
   "جول \r\n\r\nالثالث": 1796324566,
   "الثالث": 1796325161,
   "الثالث كاملا": 1796325161,
-  "ثيو هيرنانديز": 1796325146,
+  "ثيو هيرنانديز": 1796326370,
   "هيرنانديز": 1796325146,
   "يتوقع المسوولون": 1796325775,
   "الحكوميون البريطانيون": 1796325775,
   "الاحكام الصادره": 1796325775,
   "وضع سيناريوهات": 1796325775,
   "لفرض عقوبات": 1796325775,
-  "محتمله علي": 1796325775
+  "محتمله علي": 1796325775,
+  "نهايه المباراه": 1796326370,
+  "نهايه": 1796326370,
+  "المباراه": 1796326370
  },
  "match_glossary": {
   "Sebastian Grønning": 1796157834.0117042,
@@ -939,7 +939,7 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796325162.441352,
+  "Al-Hilal": 1796326375.2104967,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
@@ -949,16 +949,15 @@
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
   "Cristiano Ronaldo": 1796321541.949093,
-  "Gabriel Martinelli": 1796325148.9800394,
-  "Ollie Watkins": 1796324314.4234698,
-  "Rúben Neves": 1796323634.8174124,
-  "Al-Diriyah": 1796325148.9800394,
+  "Gabriel Martinelli": 1796326375.2104967,
+  "Ollie Watkins": 1796326375.2104967,
+  "Rúben Neves": 1796326375.2104967,
+  "Al-Diriyah": 1796326375.2104967,
   "Tottenham Hotspur": 1796324053.1671662,
-  "Theo Hernández": 1796325148.9800394,
+  "Theo Hernández": 1796326375.2104967,
   "The Times": 1796325788.8646162
  },
  "parent_en": {
-  "393238": "Pedri 🪄",
   "393239": "Atletico Madrid",
   "393240": "Alvarez cross cleared  • Alvarez sends in a cross, cleared by Martín.",
   "393243": "Giuliano takes a shot straight into García's hands • Giuliano fires a tame shot straight at García.",
@@ -1157,15 +1156,10 @@
   "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo.",
   "393531": "Al-Hilal extend lead against Al-Diriyah  ⚽ Gabriel Martinelli scored Al-Hilal's third goal in the 69th minute, assisted by Theo Hernández [3",
   "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal.",
-  "393534": "UK officials expect Manchester City appeal failure  • British government officials expect Manchester City to lose their appeal against convi"
+  "393534": "UK officials expect Manchester City appeal failure  • British government officials expect Manchester City to lose their appeal against convi",
+  "393535": "Al-Hilal 3-0 Al-Diriyah  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins. ⚽ Ollie Watkins scored, assisted by Rúben Neves. ⚽ Gabriel "
  },
  "sent_recent": {
-  "393280": {
-   "msg_id": 16731,
-   "is_media": true,
-   "src_hash": "7fa7b0528f17",
-   "body_hash": "a836b7f88e27"
-  },
   "393281": {
    "msg_id": 16732,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "63461c911dca",
    "body_hash": "932d7da3062c"
+  },
+  "393535": {
+   "msg_id": 16954,
+   "is_media": true,
+   "src_hash": "5654cf368304",
+   "body_hash": "4091a0885fda"
   }
  },
  "daily_clubs": {
