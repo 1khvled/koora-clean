@@ -1,10 +1,6 @@
 {
- "offside": 393515,
+ "offside": 393517,
  "seen": [
-  "8d0e03f29a4f",
-  "90ecf465af04",
-  "s:c6e5ae46d58e",
-  "48b93ff2f5b7",
   "f86247fc402c",
   "0db76ee70f64",
   "78ebe9d205ca",
@@ -300,14 +296,16 @@
   "758212505181",
   "19faf6832be5",
   "debd854093f6",
-  "0a2a288dfa65"
+  "0a2a288dfa65",
+  "fe4ac358dbd0",
+  "401fb59c9871",
+  "3ed71cbd2ef8",
+  "54cfc7fbdd4e"
  ],
- "seo_msg": 16917,
+ "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393246": 16715,
-  "393265": 16718,
   "393266": 16719,
   "393267": 16720,
   "393270": 16721,
@@ -505,7 +503,9 @@
   "393511": 16934,
   "393513": 16935,
   "393514": 16936,
-  "393515": 16937
+  "393515": 16937,
+  "393516": 16938,
+  "393517": 16939
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 15
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دراجي": 1796250783,
-  "ادديممي تسدديدده": 1796250771,
-  "ادديممي": 1796250771,
-  "تسدديدده": 1796250771,
   "بعييدده": 1796250771,
   "يبعدد عررضييهه": 1796250705,
   "يبعدد": 1796250705,
@@ -749,11 +745,15 @@
   "جابرييل مارتنيلي": 1796321535,
   "جابرييل": 1796321535,
   "مارتنيلي": 1796321535,
-  "الهلاال": 1796321488,
-  "الدرعييه": 1796321488,
+  "الهلاال": 1796323293,
+  "الدرعييه": 1796323293,
   "الدرعيه": 1796321949,
   "الرابعه": 1796321949,
-  "بدايه": 1796323017
+  "بدايه": 1796323017,
+  "لكن يلغي": 1796323310,
+  "بداعي التسلل": 1796323310,
+  "بداعي": 1796323310,
+  "التسلل": 1796323310
  },
  "match_glossary": {
   "Aleksandr Pavlovich": 1796157519.9313383,
@@ -944,8 +944,8 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796321951.6657896,
-  "Al-Daraya": 1796321951.6657896,
+  "Al-Hilal": 1796323295.3080616,
+  "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
   "Kingdom Arena": 1796319481.4257996,
@@ -958,8 +958,6 @@
   "Ollie Watkins": 1796321951.6657896
  },
  "parent_en": {
-  "393221": "Aston Villa and Everton draw  • Goal replay: Aston Villa level against Everton at 1-1.",
-  "393222": "Nicolas Jackson goal disallowed",
   "393223": "Disallowed goal for Aston Villa",
   "393224": "Replay",
   "393225": "Arsenal lead Brentford  ⚽ Eberechi Eze scored the opening goal for Arsenal in the 29th minute to make it 1-0.",
@@ -1157,21 +1155,11 @@
   "393511": "Carlos Tevez's friends XI revealed for farewell match against Boca Junior • Cristiano Ronaldo absent from the lineup.",
   "393513": "Al-Hilal 1-0 Al-Daraya  ⚽ Gabriel Martinelli scored the first goal for Al-Hilal in the 39th minute. 🎯 Ollie Watkins assisted the goal.",
   "393514": "Al-Hilal 1-0 Al-Daraya at half-time  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins.",
-  "393515": "Second half underway"
+  "393515": "Second half underway",
+  "393516": "Al-Hilal double their lead against Al-Daraya  • Al-Hilal scored their second goal against Al-Daraya [2-0]",
+  "393517": "Goal disallowed for offside  • The goal was ruled out for offside."
  },
  "sent_recent": {
-  "393246": {
-   "msg_id": 16715,
-   "is_media": false,
-   "src_hash": "aef01c26ac1f",
-   "body_hash": "1156a1e0b4ca"
-  },
-  "393265": {
-   "msg_id": 16718,
-   "is_media": false,
-   "src_hash": "ba64e3b997eb",
-   "body_hash": "be66d083d54a"
-  },
   "393266": {
    "msg_id": 16719,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "debd854093f6",
    "body_hash": "0a2a288dfa65"
+  },
+  "393516": {
+   "msg_id": 16938,
+   "is_media": false,
+   "src_hash": "fe4ac358dbd0",
+   "body_hash": "401fb59c9871"
+  },
+  "393517": {
+   "msg_id": 16939,
+   "is_media": false,
+   "src_hash": "3ed71cbd2ef8",
+   "body_hash": "54cfc7fbdd4e"
   }
  },
  "daily_clubs": {
