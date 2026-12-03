@@ -1,10 +1,6 @@
 {
- "offside": 393511,
+ "offside": 393514,
  "seen": [
-  "s:77de68daecd8",
-  "f18e46db719f",
-  "46059f5e31df",
-  "66692997c98c",
   "0eab8df20b4f",
   "2b0afb6cd259",
   "069c2d9ecfe0",
@@ -300,14 +296,16 @@
   "fc86898ec14f",
   "9f15891f0ba1",
   "49a042467f0d",
-  "379ad7170574"
+  "379ad7170574",
+  "95044a391ddd",
+  "063f32373960",
+  "040e054410da",
+  "758212505181"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393242": 16712,
-  "393243": 16713,
   "393244": 16714,
   "393246": 16715,
   "393265": 16718,
@@ -505,7 +503,9 @@
   "393508": 16931,
   "393509": 16932,
   "393510": 16933,
-  "393511": 16934
+  "393511": 16934,
+  "393513": 16935,
+  "393514": 16936
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -514,48 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 17,
-   "fail": 43
+   "ok": 14,
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
-   "fail": 34
+   "ok": 20,
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 42
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
+   "ok": 21,
    "fail": 37
   }
  },
  "unknown_ar_names": {
-  "اديمي كييف": 1796250862,
-  "اديمي": 1796251341,
   "حفيظ دراجي": 1796250783,
   "دراجي": 1796250783,
   "ادديممي تسدديدده": 1796250771,
@@ -580,8 +578,8 @@
   "ضاع التعادل": 1796251003,
   "قبل النهايه": 1796251003,
   "الجوله الثالثه": 1796250996,
-  "نهايه": 1796250996,
-  "الجوله": 1796250996,
+  "نهايه": 1796321949,
+  "الجوله": 1796321949,
   "الثالثه": 1796250996,
   "قبلها تسلل": 1796250989,
   "قبلها": 1796250989,
@@ -723,7 +721,7 @@
   "تشكيله الهلال": 1796314618,
   "الرسميه لمواجهه": 1796314618,
   "تشكيله": 1796314618,
-  "الهلال": 1796314618,
+  "الهلال": 1796321949,
   "الرسميه": 1796314618,
   "لمواجهه": 1796314618,
   "عبد الرزاق": 1796314610,
@@ -733,7 +731,7 @@
   "الهداف التاريخي": 1796314610,
   "لدوري المحترفين": 1796314610,
   "بدايه المباراه": 1796319477,
-  "الجوله الرابعه": 1796319477,
+  "الجوله الرابعه": 1796321949,
   "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
   "فارس عوض": 1796319477,
@@ -753,10 +751,11 @@
   "جابرييل": 1796321535,
   "مارتنيلي": 1796321535,
   "الهلاال": 1796321488,
-  "الدرعييه": 1796321488
+  "الدرعييه": 1796321488,
+  "الدرعيه": 1796321949,
+  "الرابعه": 1796321949
  },
  "match_glossary": {
-  "Thomas Asante": 1796156069.718172,
   "Aleksandr Pavlovich": 1796157519.9313383,
   "Kevin Sessa": 1796157834.0117042,
   "Henrikh Mkhitaryan": 1796162228.7618709,
@@ -945,8 +944,8 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796321491.0824459,
-  "Al-Daraya": 1796321491.0824459,
+  "Al-Hilal": 1796321951.6657896,
+  "Al-Daraya": 1796321951.6657896,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
   "Kingdom Arena": 1796319481.4257996,
@@ -955,11 +954,10 @@
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
   "Cristiano Ronaldo": 1796321541.949093,
-  "Gabriel Martinelli": 1796321536.4149458
+  "Gabriel Martinelli": 1796321951.6657896,
+  "Ollie Watkins": 1796321951.6657896
  },
  "parent_en": {
-  "393217": "Pedri shot blocked",
-  "393218": "Incredible build-up from Lamine before that  • Brilliant pre-assist effort by Lamine in the build-up.",
   "393219": "Barcelona",
   "393221": "Aston Villa and Everton draw  • Goal replay: Aston Villa level against Everton at 1-1.",
   "393222": "Nicolas Jackson goal disallowed",
@@ -1157,21 +1155,11 @@
   "393508": "Hamza Abdel Karim ruled out until late 2026  • Hamza Abdel Karim is sidelined until the end of 2026 due to an injury.",
   "393509": "Al-Hilal take the lead against Al-Daraya  • Al-Hilal scored the first goal against Al-Daraya to make it 1-0.",
   "393510": "Gabriel Martinelli",
-  "393511": "Carlos Tevez's friends XI revealed for farewell match against Boca Junior • Cristiano Ronaldo absent from the lineup."
+  "393511": "Carlos Tevez's friends XI revealed for farewell match against Boca Junior • Cristiano Ronaldo absent from the lineup.",
+  "393513": "Al-Hilal 1-0 Al-Daraya  ⚽ Gabriel Martinelli scored the first goal for Al-Hilal in the 39th minute. 🎯 Ollie Watkins assisted the goal.",
+  "393514": "Al-Hilal 1-0 Al-Daraya at half-time  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins."
  },
  "sent_recent": {
-  "393242": {
-   "msg_id": 16712,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393243": {
-   "msg_id": 16713,
-   "is_media": false,
-   "src_hash": "275ceef2d7dc",
-   "body_hash": "4752e89871ee"
-  },
   "393244": {
    "msg_id": 16714,
    "is_media": false,
@@ -2351,14 +2339,26 @@
   "393510": {
    "msg_id": 16933,
    "is_media": false,
-   "src_hash": "fc86898ec14f",
-   "body_hash": "9f15891f0ba1"
+   "src_hash": "9db8473a2d6d",
+   "body_hash": "19faf6832be5"
   },
   "393511": {
    "msg_id": 16934,
    "is_media": true,
    "src_hash": "49a042467f0d",
    "body_hash": "379ad7170574"
+  },
+  "393513": {
+   "msg_id": 16935,
+   "is_media": true,
+   "src_hash": "95044a391ddd",
+   "body_hash": "063f32373960"
+  },
+  "393514": {
+   "msg_id": 16936,
+   "is_media": true,
+   "src_hash": "040e054410da",
+   "body_hash": "758212505181"
   }
  },
  "daily_clubs": {
