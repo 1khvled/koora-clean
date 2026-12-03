@@ -1,14 +1,6 @@
 {
- "offside": 393526,
+ "offside": 393530,
  "seen": [
-  "s:911567e50858",
-  "s:d139ddba6375",
-  "s:c63342b55ac6",
-  "302945ff9fe4",
-  "5b1ba81efc69",
-  "c8ec3b02f7ac",
-  "b49af2d7da97",
-  "1d54fe6f7b00",
   "s:820f65789437",
   "s:9939b6507aaa",
   "s:e12a94b77461",
@@ -300,18 +292,20 @@
   "473e8a764e52",
   "96a066412728",
   "e21105000b0d",
-  "252ef283ca2d"
+  "252ef283ca2d",
+  "92648a092feb",
+  "deafd13326f7",
+  "3dc42a258799",
+  "72ee8ba412b4",
+  "31c4880d79ba",
+  "f71afb54b904",
+  "3157abb51fe7",
+  "822b4f446283"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
- "post_retry": {
-  "393523": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "393273": 16724,
-  "393274": 16725,
-  "393275": 16726,
-  "393276": 16727,
   "393277": 16728,
   "393278": 16729,
   "393279": 16730,
@@ -507,7 +501,11 @@
   "393520": 16943,
   "393522": 16944,
   "393524": 16945,
-  "393526": 16946
+  "393526": 16946,
+  "393523": 16947,
+  "393527": 16948,
+  "393529": 16949,
+  "393530": 16950
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -515,15 +513,15 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 46,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
+   "ok": 15,
    "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -556,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد اول": 1796251166,
-  "جوله منذ": 1796251166,
-  "نقاط فقط": 1796251166,
-  "كارثي": 1796251166,
-  "النهايه": 1796251055,
   "رجل المباراه": 1796251045,
   "ضاع التعادل": 1796251003,
   "قبل النهايه": 1796251003,
@@ -707,9 +700,9 @@
   "نغوموها": 1796313982,
   "تشكيله الهلال": 1796314618,
   "الرسميه لمواجهه": 1796314618,
-  "تشكيله": 1796324044,
+  "تشكيله": 1796324597,
   "الهلال": 1796323605,
-  "الرسميه": 1796324044,
+  "الرسميه": 1796324597,
   "لمواجهه": 1796314618,
   "عبد الرزاق": 1796314610,
   "حمد الله": 1796314610,
@@ -737,8 +730,8 @@
   "جابرييل مارتنيلي": 1796321535,
   "جابرييل": 1796321535,
   "مارتنيلي": 1796321535,
-  "الهلاال": 1796323293,
-  "الدرعييه": 1796323293,
+  "الهلاال": 1796324566,
+  "الدرعييه": 1796324566,
   "الدرعيه": 1796323605,
   "الرابعه": 1796321949,
   "بدايه": 1796323017,
@@ -749,16 +742,20 @@
   "روبن نيفيز": 1796323605,
   "نيفيز": 1796323605,
   "اسيسست روبن": 1796323582,
-  "اسيسست": 1796323582,
+  "اسيسست": 1796324578,
   "نيفييز": 1796323582,
   "كاملا": 1796324060,
   "تشكيله الفريقين": 1796324044,
   "الفريقين": 1796324044,
-  "مارتينيلي": 1796323917,
-  "الملغي": 1796323917
+  "مارتينيلي": 1796324518,
+  "الملغي": 1796324518,
+  "ساسولو": 1796324597,
+  "اسيسست ثيوو": 1796324578,
+  "هيرناندييز": 1796324578,
+  "جول \r\n\r\nالثالث": 1796324566,
+  "الثالث": 1796324566
  },
  "match_glossary": {
-  "Benjamin Pavard": 1796162228.7618709,
   "Michael Olise": 1796162608.6489832,
   "Sebastian Grønning": 1796157834.0117042,
   "Italy Cup": 1796162494.715231,
@@ -943,7 +940,7 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796323634.8174124,
+  "Al-Hilal": 1796324567.5398316,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
@@ -953,17 +950,14 @@
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
   "Cristiano Ronaldo": 1796321541.949093,
-  "Gabriel Martinelli": 1796321951.6657896,
+  "Gabriel Martinelli": 1796324558.3753865,
   "Ollie Watkins": 1796324314.4234698,
   "Rúben Neves": 1796323634.8174124,
-  "Al-Diriyah": 1796323634.8174124,
-  "Tottenham Hotspur": 1796324053.1671662
+  "Al-Diriyah": 1796324567.5398316,
+  "Tottenham Hotspur": 1796324053.1671662,
+  "Theo Hernández": 1796324579.1152918
  },
  "parent_en": {
-  "393230": "Newcastle United lead Manchester United  • Harvey Barnes scored the opening goal in the 30th minute for Newcastle United against Manchester ",
-  "393231": "Hafid Derradji  • No further details provided.",
-  "393232": "Scoreless deadlock in Barcelona clash  • The score remains 0-0 between Barcelona and Atlético Madrid at the 15th minute.",
-  "393234": "Koundé defensive intervention  • Koundé made a crucial defensive clearance to cut out a cross.",
   "393235": "Eberechi Eze celebration  • Eberechi Eze celebration.",
   "393236": "Goal replay for Eberechi Eze",
   "393237": "Newcastle United opener breakdown  • A full look at the first goal for Newcastle United.",
@@ -1159,33 +1153,13 @@
   "393520": "Rúben Neves assist  • Rúben Neves provided an assist.",
   "393522": "52nd min | Second goal for Al-Hilal against Al-Diriyah. [2-0]  ⚽️ Ollie Watkins. 🎯 Rúben Neves.",
   "393524": "Official lineups announced for Tottenham Hotspur against Fulham",
-  "393526": "Full goal replay of Watkins  • Goal replay of Ollie Watkins."
+  "393526": "Full goal replay of Watkins  • Goal replay of Ollie Watkins.",
+  "393523": "Gabriel Martinelli goal disallowed",
+  "393527": "Al-Hilal take 3-0 lead • Al-Hilal scored their third goal against Al-Diriyah to make it 3-0.",
+  "393529": "Theo Hernández assist",
+  "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo."
  },
  "sent_recent": {
-  "393273": {
-   "msg_id": 16724,
-   "is_media": false,
-   "src_hash": "9359700743f8",
-   "body_hash": "dc4333186e3c"
-  },
-  "393274": {
-   "msg_id": 16725,
-   "is_media": false,
-   "src_hash": "ed93a059918e",
-   "body_hash": "s:6d8cd824e9c8"
-  },
-  "393275": {
-   "msg_id": 16726,
-   "is_media": false,
-   "src_hash": "b8347441ab84",
-   "body_hash": "0fb5eb1cab6a"
-  },
-  "393276": {
-   "msg_id": 16727,
-   "is_media": false,
-   "src_hash": "ef656bc1e592",
-   "body_hash": "ce889db1b3e6"
-  },
   "393277": {
    "msg_id": 16728,
    "is_media": true,
@@ -2361,6 +2335,30 @@
    "is_media": true,
    "src_hash": "e21105000b0d",
    "body_hash": "252ef283ca2d"
+  },
+  "393523": {
+   "msg_id": 16947,
+   "is_media": true,
+   "src_hash": "92648a092feb",
+   "body_hash": "deafd13326f7"
+  },
+  "393527": {
+   "msg_id": 16948,
+   "is_media": false,
+   "src_hash": "3dc42a258799",
+   "body_hash": "72ee8ba412b4"
+  },
+  "393529": {
+   "msg_id": 16949,
+   "is_media": false,
+   "src_hash": "31c4880d79ba",
+   "body_hash": "f71afb54b904"
+  },
+  "393530": {
+   "msg_id": 16950,
+   "is_media": true,
+   "src_hash": "3157abb51fe7",
+   "body_hash": "822b4f446283"
   }
  },
  "daily_clubs": {
