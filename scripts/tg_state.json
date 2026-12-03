@@ -1,10 +1,6 @@
 {
- "offside": 393530,
+ "offside": 393532,
  "seen": [
-  "s:820f65789437",
-  "s:9939b6507aaa",
-  "s:e12a94b77461",
-  "74c0ed16c90a",
   "dd76cba33136",
   "fdd9fdfc3bd4",
   "50ace3b003c5",
@@ -300,14 +296,16 @@
   "31c4880d79ba",
   "f71afb54b904",
   "3157abb51fe7",
-  "822b4f446283"
+  "822b4f446283",
+  "6e060cef1373",
+  "a8390f36283e",
+  "a8690127a723",
+  "d93127029b8b"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393277": 16728,
-  "393278": 16729,
   "393279": 16730,
   "393280": 16731,
   "393281": 16732,
@@ -505,7 +503,9 @@
   "393523": 16947,
   "393527": 16948,
   "393529": 16949,
-  "393530": 16950
+  "393530": 16950,
+  "393531": 16951,
+  "393532": 16952
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "رجل المباراه": 1796251045,
-  "ضاع التعادل": 1796251003,
-  "قبل النهايه": 1796251003,
   "الجوله الثالثه": 1796250996,
   "نهايه": 1796321949,
   "الجوله": 1796321949,
@@ -701,7 +698,7 @@
   "تشكيله الهلال": 1796314618,
   "الرسميه لمواجهه": 1796314618,
   "تشكيله": 1796324597,
-  "الهلال": 1796323605,
+  "الهلال": 1796325161,
   "الرسميه": 1796324597,
   "لمواجهه": 1796314618,
   "عبد الرزاق": 1796314610,
@@ -732,7 +729,7 @@
   "مارتنيلي": 1796321535,
   "الهلاال": 1796324566,
   "الدرعييه": 1796324566,
-  "الدرعيه": 1796323605,
+  "الدرعيه": 1796325146,
   "الرابعه": 1796321949,
   "بدايه": 1796323017,
   "لكن يلغي": 1796323310,
@@ -744,7 +741,7 @@
   "اسيسست روبن": 1796323582,
   "اسيسست": 1796324578,
   "نيفييز": 1796323582,
-  "كاملا": 1796324060,
+  "كاملا": 1796325161,
   "تشكيله الفريقين": 1796324044,
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
@@ -753,7 +750,10 @@
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
-  "الثالث": 1796324566
+  "الثالث": 1796325161,
+  "الثالث كاملا": 1796325161,
+  "ثيو هيرنانديز": 1796325146,
+  "هيرنانديز": 1796325146
  },
  "match_glossary": {
   "Michael Olise": 1796162608.6489832,
@@ -940,7 +940,7 @@
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796314614.6527357,
-  "Al-Hilal": 1796324567.5398316,
+  "Al-Hilal": 1796325162.441352,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
   "Saudi Pro League's": 1796319481.4257996,
@@ -950,16 +950,14 @@
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
   "Cristiano Ronaldo": 1796321541.949093,
-  "Gabriel Martinelli": 1796324558.3753865,
+  "Gabriel Martinelli": 1796325148.9800394,
   "Ollie Watkins": 1796324314.4234698,
   "Rúben Neves": 1796323634.8174124,
-  "Al-Diriyah": 1796324567.5398316,
+  "Al-Diriyah": 1796325148.9800394,
   "Tottenham Hotspur": 1796324053.1671662,
-  "Theo Hernández": 1796324579.1152918
+  "Theo Hernández": 1796325148.9800394
  },
  "parent_en": {
-  "393235": "Eberechi Eze celebration  • Eberechi Eze celebration.",
-  "393236": "Goal replay for Eberechi Eze",
   "393237": "Newcastle United opener breakdown  • A full look at the first goal for Newcastle United.",
   "393238": "Pedri 🪄",
   "393239": "Atletico Madrid",
@@ -1157,21 +1155,11 @@
   "393523": "Gabriel Martinelli goal disallowed",
   "393527": "Al-Hilal take 3-0 lead • Al-Hilal scored their third goal against Al-Diriyah to make it 3-0.",
   "393529": "Theo Hernández assist",
-  "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo."
+  "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo.",
+  "393531": "Al-Hilal extend lead against Al-Diriyah  ⚽ Gabriel Martinelli scored Al-Hilal's third goal in the 69th minute, assisted by Theo Hernández [3",
+  "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal."
  },
  "sent_recent": {
-  "393277": {
-   "msg_id": 16728,
-   "is_media": true,
-   "src_hash": "a51c98a3cb98",
-   "body_hash": "b8908f58ec80"
-  },
-  "393278": {
-   "msg_id": 16729,
-   "is_media": false,
-   "src_hash": "86741a8176a5",
-   "body_hash": "63e14a84ef10"
-  },
   "393279": {
    "msg_id": 16730,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "3157abb51fe7",
    "body_hash": "822b4f446283"
+  },
+  "393531": {
+   "msg_id": 16951,
+   "is_media": true,
+   "src_hash": "6e060cef1373",
+   "body_hash": "a8390f36283e"
+  },
+  "393532": {
+   "msg_id": 16952,
+   "is_media": true,
+   "src_hash": "a8690127a723",
+   "body_hash": "d93127029b8b"
   }
  },
  "daily_clubs": {
