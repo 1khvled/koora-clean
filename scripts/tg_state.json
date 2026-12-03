@@ -1,12 +1,6 @@
 {
- "offside": 393558,
+ "offside": 393561,
  "seen": [
-  "02a96e14d351",
-  "95b8610db619",
-  "81c1f94b5b53",
-  "0c507c959879",
-  "c793afa6b2f2",
-  "da982d5779cf",
   "47f2b4b008a1",
   "dc5f70a41df5",
   "7ac5fb50bb04",
@@ -300,15 +294,18 @@
   "eb5a8bff1880",
   "9e4c6d3c99d2",
   "a6c0fccb6685",
-  "a842496eac6d"
+  "a842496eac6d",
+  "817d2de55765",
+  "c05c33a044b5",
+  "b649a17c58b4",
+  "4dbe4022e422",
+  "17e7b13e7238",
+  "c99e6f373f21"
  ],
  "seo_msg": 16964,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393306": 16757,
-  "393307": 16758,
-  "393308": 16759,
   "393309": 16760,
   "393310": 16761,
   "393311": 16762,
@@ -505,7 +502,10 @@
   "393555": 16976,
   "393556": 16977,
   "393557": 16978,
-  "393558": 16979
+  "393558": 16979,
+  "393559": 16980,
+  "393560": 16981,
+  "393561": 16982
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 15
+   "ok": 40,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انت عاوز": 1796251341,
   "قلمين ياض": 1796251341,
   "تريكه": 1796251341,
   "قلمين": 1796251341,
@@ -709,7 +708,7 @@
   "تشكيله الفريقين": 1796324044,
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
-  "الملغي": 1796324518,
+  "الملغي": 1796330235,
   "ساسولو": 1796329975,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
@@ -752,11 +751,11 @@
   "خواان": 1796329605,
   "كابال": 1796329935,
   "روبنسون": 1796330034,
-  "اعاده": 1796330071,
-  "خوان كابال": 1796329935
+  "اعاده": 1796330235,
+  "خوان كابال": 1796329935,
+  "خطيره": 1796330212
  },
  "match_glossary": {
-  "Lamine Yamal": 1796313836.658964,
   "Eli Junior Kroupi": 1796205118.787037,
   "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
@@ -954,13 +953,11 @@
   "Assist Robinson": 1796329622.8292706,
   "Juan Cabal": 1796329971.457907,
   "Rodrigo Muniz": 1796330067.7540984,
-  "Pedro Porro": 1796330130.7154765,
-  "Antony Robinson": 1796330067.7540984
+  "Pedro Porro": 1796330208.5200217,
+  "Antony Robinson": 1796330067.7540984,
+  "Disallowed Pedro Porro": 1796330262.1609523
  },
  "parent_en": {
-  "393284": "Garcia injury update",
-  "393285": "He comes back.",
-  "393287": "Achraf Hakimi wins African Ballon d'Or • Achraf Hakimi won the 2026 African Player of the Year award, claiming the African Ballon d'Or for t",
   "393288": "Le Normand close to an equalizer  • Le Normand went close to equalizing, resulting in a corner.",
   "393289": "Eintracht Frankfurt 2-1 Borussia Dortmund  ⚽️ Eintracht Frankfurt's second goal comes in the 67th minute. ⚽️ Younes Ben Taleb scored, assist",
   "393290": "Dangerous moment as Atlético Madrid go close to opening the scoring",
@@ -1157,27 +1154,12 @@
   "393555": "Sassuolo goal replay",
   "393556": "Fulham 1-0 Tottenham Hotspur  ⚽️ Rodrigo Muniz scored the first goal for Fulham in the 21st minute, assisted by Antony Robinson.",
   "393557": "Fulham goal replay",
-  "393558": "Disallowed goal for Tottenham  • Tottenham had a goal by Pedro Porro disallowed."
+  "393558": "Disallowed goal for Tottenham  • Tottenham had a goal by Pedro Porro disallowed.",
+  "393559": "Pedro Porro goal disallowed",
+  "393560": "Fulham chance before disallowed goal",
+  "393561": "Disallowed Pedro Porro goal replay"
  },
  "sent_recent": {
-  "393306": {
-   "msg_id": 16757,
-   "is_media": false,
-   "src_hash": "8d0e03f29a4f",
-   "body_hash": "90ecf465af04"
-  },
-  "393307": {
-   "msg_id": 16758,
-   "is_media": false,
-   "src_hash": "s:c6e5ae46d58e",
-   "body_hash": "48b93ff2f5b7"
-  },
-  "393308": {
-   "msg_id": 16759,
-   "is_media": true,
-   "src_hash": "f86247fc402c",
-   "body_hash": "0db76ee70f64"
-  },
   "393309": {
    "msg_id": 16760,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "a6c0fccb6685",
    "body_hash": "a842496eac6d"
+  },
+  "393559": {
+   "msg_id": 16980,
+   "is_media": true,
+   "src_hash": "817d2de55765",
+   "body_hash": "c05c33a044b5"
+  },
+  "393560": {
+   "msg_id": 16981,
+   "is_media": true,
+   "src_hash": "b649a17c58b4",
+   "body_hash": "4dbe4022e422"
+  },
+  "393561": {
+   "msg_id": 16982,
+   "is_media": true,
+   "src_hash": "17e7b13e7238",
+   "body_hash": "c99e6f373f21"
   }
  },
  "daily_clubs": {
