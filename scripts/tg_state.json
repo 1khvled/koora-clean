@@ -1,8 +1,6 @@
 {
- "offside": 393572,
+ "offside": 393574,
  "seen": [
-  "3e5ba4528eac",
-  "58e9cb1fac49",
   "b501f62eced0",
   "22a3fb8b2668",
   "bad3924f54a2",
@@ -300,13 +298,14 @@
   "1ac3987a4e3f",
   "05ee2a87f4c9",
   "5cb5b1c41c34",
-  "f19701f32efb"
+  "f19701f32efb",
+  "6f48fd5adffd",
+  "4a870c0fca33"
  ],
  "seo_msg": 16994,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393318": 16771,
   "393319": 16772,
   "393320": 16773,
   "393321": 16774,
@@ -505,7 +504,8 @@
   "393568": 16988,
   "393569": 16989,
   "393570": 16990,
-  "393572": 16993
+  "393572": 16993,
+  "393574": 16996
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 13
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 47
+   "fail": 49
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 36
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 31
+   "ok": 24,
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 4,
+   "ok": 5,
    "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -703,7 +703,7 @@
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
   "الملغي": 1796330235,
-  "ساسولو": 1796330950,
+  "ساسولو": 1796331428,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
@@ -718,7 +718,7 @@
   "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796326370,
-  "نهايه": 1796326370,
+  "نهايه": 1796331428,
   "المباراه": 1796328477,
   "الجوله الثالثه": 1796328477,
   "احمد البلوشي": 1796328477,
@@ -728,8 +728,8 @@
   "كينغ يضيع": 1796328723,
   "بغرابه": 1796328723,
   "الاعاده": 1796329280,
-  "دوغلاس لويز": 1796329056,
-  "دوغلاس": 1796329056,
+  "دوغلاس لويز": 1796331428,
+  "دوغلاس": 1796331428,
   "دوغلااس لوييز": 1796329046,
   "دوغلااس": 1796329046,
   "لوييز": 1796329046,
@@ -743,10 +743,10 @@
   "روبينسوون": 1796329622,
   "خواان كابال": 1796329605,
   "خواان": 1796329605,
-  "كابال": 1796329935,
+  "كابال": 1796331428,
   "روبنسون": 1796330034,
   "اعاده": 1796330235,
-  "خوان كابال": 1796329935,
+  "خوان كابال": 1796331428,
   "خطيره": 1796330212,
   "فان هيكي": 1796330492,
   "كولو مواني": 1796330940,
@@ -756,8 +756,6 @@
   "الجزاء": 1796330940
  },
  "match_glossary": {
-  "Fabrice Hawkins": 1796205700.369148,
-  "Oscar Bobb": 1796205993.7733681,
   "Jonas Urbig": 1796207199.378126,
   "Cristiano Ronaldo's": 1796207492.881896,
   "Fernando Torres": 1796207492.881896,
@@ -945,20 +943,21 @@
   "Allianz Stadium": 1796328470.5406582,
   "MBC Action": 1796328470.5406582,
   "Ghazi Al-Omari": 1796328470.5406582,
-  "Jérémie Boga": 1796329079.482756,
+  "Jérémie Boga": 1796331432.3719883,
   "Douglas Luiz": 1796329079.482756,
   "Van Hecke": 1796330521.1550634,
   "Assist Robinson": 1796329622.8292706,
-  "Juan Cabal": 1796329971.457907,
+  "Juan Cabal": 1796331432.3719883,
   "Rodrigo Muniz": 1796330067.7540984,
   "Pedro Porro": 1796330208.5200217,
   "Antony Robinson": 1796330067.7540984,
   "Disallowed Pedro Porro": 1796330262.1609523,
   "Kolo Muani": 1796330941.1973171,
-  "Randal Kolo Muani": 1796330974.3558443
+  "Randal Kolo Muani": 1796331432.3719883,
+  "Italy Cup": 1796331432.3719883,
+  "Douglas Luis": 1796331432.3719883
  },
  "parent_en": {
-  "393297": "Premier League second halves underway  • The second halves of the Premier League matches are now underway.",
   "393298": "Raphinha!!",
   "393300": "3+.",
   "393301": "Ibn al-Atlas secures second straight win",
@@ -1157,15 +1156,10 @@
   "393565": "Kolo Muani penalty  • Randal Kolo Muani scored from the penalty spot.",
   "393566": "Fulham trail Tottenham  • Second goal for Tottenham against Fulham [0-2]",
   "393568": "Juventus score their second against Sassuolo  • Randal Kolo Muani scored a penalty for Juventus in the 43rd minute to make it 2-1.",
-  "393569": "Fulham goal ruled out  • Fulham had a goal disallowed."
+  "393569": "Fulham goal ruled out  • Fulham had a goal disallowed.",
+  "393574": "Juventus 2-1 Sassolo at half in Italy Cup round of 16  • ⚽ Douglas Luis scored, assisted by Jérémie Boga. • ⚽ Randal Kolo Muani scored a pen"
  },
  "sent_recent": {
-  "393318": {
-   "msg_id": 16771,
-   "is_media": false,
-   "src_hash": "s:e12a94b77461",
-   "body_hash": "74c0ed16c90a"
-  },
   "393319": {
    "msg_id": 16772,
    "is_media": false,
@@ -2357,8 +2351,14 @@
   "393572": {
    "msg_id": 16993,
    "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
+   "src_hash": "622ef6a8d7fe",
+   "body_hash": "9a2af84ff3fa"
+  },
+  "393574": {
+   "msg_id": 16996,
+   "is_media": true,
+   "src_hash": "6f48fd5adffd",
+   "body_hash": "4a870c0fca33"
   }
  },
  "daily_clubs": {
