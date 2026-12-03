@@ -1,8 +1,6 @@
 {
- "offside": 393500,
+ "offside": 393501,
  "seen": [
-  "s:89b36c098648",
-  "0961b78c837e",
   "d87151c52bed",
   "eced9492be56",
   "08ce65aa0c06",
@@ -300,13 +298,14 @@
   "17d173512cc4",
   "01e1a41ac6aa",
   "7a8ccb355449",
-  "0515f24df32d"
+  "0515f24df32d",
+  "dda393d8a9ef",
+  "282b0bac6b7f"
  ],
  "seo_msg": 16917,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393230": 16701,
   "393231": 16702,
   "393232": 16703,
   "393233": 16704,
@@ -505,7 +504,8 @@
   "393496": 16920,
   "393498": 16921,
   "393499": 16922,
-  "393500": 16923
+  "393500": 16923,
+  "393501": 16924
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 13
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
+   "ok": 19,
    "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الفاررق الرووخخي": 1796250180,
-  "تقلييصص": 1796250180,
   "الفاررق": 1796250180,
   "الرووخخي": 1796250180,
   "بلانكووسس": 1796250180,
@@ -740,7 +738,7 @@
   "بالتدرب داخل": 1796301082,
   "حتي يناير": 1796305295,
   "بسبب اصابه": 1796305295,
-  "يناير": 1796305295,
+  "يناير": 1796311391,
   "عضليه": 1796305295,
   "حال مغادرته": 1796309491,
   "مستعد للتعاقد": 1796309491,
@@ -753,10 +751,11 @@
   "ويبقي القرار": 1796310100,
   "اذا كان": 1796310100,
   "شخصيا": 1796310100,
-  "منفتح": 1796310100
+  "منفتح": 1796310100,
+  "رودرا": 1796311391,
+  "الرحيل": 1796311391
  },
  "match_glossary": {
-  "Harry Kane": 1796154121.4538243,
   "Manuel Neuer": 1796154121.4538243,
   "Allianz Arena": 1796154397.9437468,
   "Germany Cup Round": 1796157519.9313383,
@@ -955,10 +954,10 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796310103.9984202
+  "Bayern Munich": 1796310103.9984202,
+  "Real Madrid": 1796311399.934793
  },
  "parent_en": {
-  "393204": "Africa best XI for 2026 revealed",
   "393205": "Barcelona face Atlético Madrid in La Liga  • Barcelona kick off against Atlético Madrid in round 23 of La Liga at the Spotify Camp Nou, broa",
   "393206": "Mohamed Ouahbi named best coach in Africa  • Mohamed Ouahbi, the Morocco manager, has won the 2026 African Coach of the Year award.",
   "393207": "Premier League second halves underway",
@@ -1157,15 +1156,10 @@
   "393496": "Lamine Yamal sidelined until January  • Lamine Yamal faces a spell on the sidelines until January due to a muscle injury.",
   "393498": "Lamine Yamal set to miss fixtures  • Lamine Yamal is set to miss the matches against Celta Vigo, Manchester City, Málaga, and Real Sociedad.",
   "393499": "Endrick targets Milan as potential destination  • Fabrizio Romano reports Endrick has chosen Milan as a destination should he depart. • Mila",
-  "393500": "Lewandowski open to Bayern Munich return  • Lewandowski is personally open to returning to Bayern Munich to help with their injury crisis, l"
+  "393500": "Lewandowski open to Bayern Munich return  • Lewandowski is personally open to returning to Bayern Munich to help with their injury crisis, l",
+  "393501": "Endrick requests Real Madrid exit  ⚽ Endrick has formally requested to leave Real Madrid in January."
  },
  "sent_recent": {
-  "393230": {
-   "msg_id": 16701,
-   "is_media": true,
-   "src_hash": "5545f1d4d279",
-   "body_hash": "8091c0cd2e70"
-  },
   "393231": {
    "msg_id": 16702,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7a8ccb355449",
    "body_hash": "0515f24df32d"
+  },
+  "393501": {
+   "msg_id": 16924,
+   "is_media": true,
+   "src_hash": "dda393d8a9ef",
+   "body_hash": "282b0bac6b7f"
   }
  },
  "daily_clubs": {
