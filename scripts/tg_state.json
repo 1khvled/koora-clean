@@ -1,8 +1,6 @@
 {
- "offside": 393582,
+ "offside": 393583,
  "seen": [
-  "d40627f93126",
-  "c29fb5752a34",
   "6b4cdccbc25b",
   "6e4ce85d947d",
   "6f8d2ae875f4",
@@ -300,13 +298,14 @@
   "931e9b44a80a",
   "634a98b30109",
   "44da2103ea9c",
-  "22dedb7f79d7"
+  "22dedb7f79d7",
+  "971bb04ae899",
+  "187539bd2df7"
  ],
  "seo_msg": 16994,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393326": 16778,
   "393327": 16779,
   "393328": 16780,
   "393330": 16781,
@@ -505,7 +504,8 @@
   "393579": 16999,
   "393580": 17000,
   "393581": 17001,
-  "393582": 17002
+  "393582": 17002,
+  "393583": 17003
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينتصر علي": 1796251897,
   "يحقق انتصارين": 1796251897,
   "شهر امام": 1796251897,
   "نوفمبر": 1796297787,
@@ -740,7 +739,7 @@
   "روبنسون": 1796330034,
   "اعاده": 1796332949,
   "خوان كابال": 1796331428,
-  "خطيره": 1796330212,
+  "خطيره": 1796333493,
   "فان هيكي": 1796330492,
   "كولو مواني": 1796330940,
   "علامه الجزاء": 1796330940,
@@ -753,7 +752,8 @@
   "التعادل": 1796332919,
   "اجواء خياليه": 1796333191,
   "اجواء": 1796333191,
-  "خياليه": 1796333191
+  "خياليه": 1796333191,
+  "خطيره قدوس": 1796333493
  },
  "match_glossary": {
   "Fernando Torres": 1796207492.881896,
@@ -958,7 +958,6 @@
   "Omar Marmoush": 1796332945.8412583
  },
  "parent_en": {
-  "393307": "Coventry City  • Younes Ben Taleb signed for Coventry City.",
   "393308": "Manchester City 2-0 Leeds United  ⚽ Manchester City 2-0 Leeds United. ⚽ Jérémy Doku scored, assisted by Enzo Fernández. ⚽ Erling Haaland sco",
   "393309": "Colwill equalises late on  • Colwill made it 1-1 in the final minutes.",
   "393310": "Chelsea equalise 1-1 in stoppage time  ⚽ Lifi Kuluuil scored a 90+4' equaliser, assisted by Josh Atshimbungh.",
@@ -1157,15 +1156,10 @@
   "393579": "Marmoush assist  • Marmoush provided an assist",
   "393580": "Tottenham Hotspur equalize against Fulham  • Lucas Bergvall scored the 60th-minute equalizing goal for Tottenham Hotspur against Fulham, ass",
   "393581": "Goal replay for Tottenham",
-  "393582": "Incredible atmosphere at Tottenham  • Magical atmosphere fills Tottenham."
+  "393582": "Incredible atmosphere at Tottenham  • Magical atmosphere fills Tottenham.",
+  "393583": "Dangerous chance for Kudus"
  },
  "sent_recent": {
-  "393326": {
-   "msg_id": 16778,
-   "is_media": true,
-   "src_hash": "d6e251336a77",
-   "body_hash": "0b6cd4ca118c"
-  },
   "393327": {
    "msg_id": 16779,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "44da2103ea9c",
    "body_hash": "22dedb7f79d7"
+  },
+  "393583": {
+   "msg_id": 17003,
+   "is_media": true,
+   "src_hash": "971bb04ae899",
+   "body_hash": "187539bd2df7"
   }
  },
  "daily_clubs": {
