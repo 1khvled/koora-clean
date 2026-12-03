@@ -1,16 +1,6 @@
 {
- "offside": 393539,
+ "offside": 393545,
  "seen": [
-  "d6e251336a77",
-  "0b6cd4ca118c",
-  "1c705df87bee",
-  "a9e6ad01f570",
-  "3ee4d8af3171",
-  "7d6c78867f2d",
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "84112e42ff6c",
-  "8ff453ddd398",
   "e4221cbcbdfb",
   "ce780c6b2de3",
   "75d0230cb3e4",
@@ -300,17 +290,24 @@
   "e45d1b62dc80",
   "cda5e9df67e9",
   "cbfe512ce195",
-  "c04be4d7d710"
+  "c04be4d7d710",
+  "41fcf8e8bd3a",
+  "88d89e4eb557",
+  "dbdaa900aede",
+  "174a412fc444",
+  "46260b0cefb5",
+  "1e1c5db21c3b",
+  "dcd0e1ae5df5",
+  "8dd867d40583",
+  "65bd13e26493",
+  "1717dc5fa6bd"
  ],
- "seo_msg": 16940,
+ "seo_msg": 16964,
  "last_promo": 1796298378.667636,
- "post_retry": {},
+ "post_retry": {
+  "393545": 1
+ },
  "msgmap": {
-  "393285": 16736,
-  "393286": 16737,
-  "393287": 16740,
-  "393288": 16741,
-  "393289": 16742,
   "393290": 16743,
   "393291": 16744,
   "393293": 16745,
@@ -505,7 +502,12 @@
   "393536": 16955,
   "393537": 16956,
   "393538": 16957,
-  "393539": 16958
+  "393539": 16958,
+  "393540": 16959,
+  "393541": 16960,
+  "393542": 16961,
+  "393543": 16962,
+  "393544": 16963
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,59 +515,47 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 13
+   "ok": 43,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 40
+   "ok": 16,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 36
+   "ok": 21,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 9,
+   "ok": 10,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 21,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "الي اربعه": 1796251401,
-  "نقاط ومع": 1796251401,
-  "الي خمسه": 1796251401,
-  "اخر اربع": 1796251396,
-  "مباريات متتاليه": 1796251396,
-  "يتعادل": 1796251396,
-  "مباريات": 1796305591,
-  "متتاليه": 1796251396,
-  "لوك شاو": 1796251379,
-  "يستحق التواجد": 1796251379,
-  "المركز قبل": 1796251379,
-  "الاخير بجدول": 1796251379,
   "يستحق": 1796251379,
   "التواجد": 1796251379,
   "افضل فريبق": 1796251374,
@@ -723,14 +713,14 @@
   "روبن نيفيز": 1796326370,
   "نيفيز": 1796323605,
   "اسيسست روبن": 1796323582,
-  "اسيسست": 1796324578,
+  "اسيسست": 1796329051,
   "نيفييز": 1796323582,
   "كاملا": 1796325161,
   "تشكيله الفريقين": 1796324044,
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
   "الملغي": 1796324518,
-  "ساسولو": 1796328466,
+  "ساسولو": 1796329056,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
@@ -753,12 +743,21 @@
   "غازي العمري": 1796328466,
   "القناه": 1796328466,
   "كينغ يضيع": 1796328723,
-  "بغرابه": 1796328723
+  "بغرابه": 1796328723,
+  "الاعاده": 1796329082,
+  "دوغلاس لويز": 1796329056,
+  "دوغلاس": 1796329056,
+  "دوغلااس لوييز": 1796329046,
+  "دوغلااس": 1796329046,
+  "لوييز": 1796329046,
+  "ساسولوو": 1796329022,
+  "انذاار فان": 1796329006,
+  "لعشاق الفانتازي": 1796329006,
+  "انذاار": 1796329006,
+  "لعشاق": 1796329006,
+  "الفانتازي": 1796329006
  },
  "match_glossary": {
-  "Alexander Pavlovic": 1796161381.2625296,
-  "Michael Oulisi": 1796160750.6793542,
-  "Germany Cup": 1796248046.7005696,
   "Aleksandar Pavlovic": 1796161427.4288285,
   "Nathaniel Brown": 1796161381.2625296,
   "Junior Messias": 1796162228.7618709,
@@ -955,14 +954,12 @@
   "Italy Cup Round": 1796328470.5406582,
   "Allianz Stadium": 1796328470.5406582,
   "MBC Action": 1796328470.5406582,
-  "Ghazi Al-Omari": 1796328470.5406582
+  "Ghazi Al-Omari": 1796328470.5406582,
+  "Jérémie Boga": 1796329079.482756,
+  "Douglas Luiz": 1796329079.482756,
+  "Van Hecke": 1796329009.019665
  },
  "parent_en": {
-  "393244": "Pedri chance turns into a corner  • Pedri came close before it went out for a corner.",
-  "393246": "Raphinha free-kick nearly sets up opener  • Raphinha delivers the set-piece, and Olmo comes close to scoring the first goal.",
-  "393265": "Martín cross overruns Gordon",
-  "393266": "Bournemouth and Brighton go in goalless at the break  • Bournemouth 0-0 Brighton & Hove Albion at half-time.",
-  "393267": "Arsenal lead Brentford at the break  • Eberechi Eze scored for Arsenal to put them 1-0 up against Brentford at half-time.",
   "393270": "Barcelona lead Atlético Madrid  • Barcelona 1-0 Atlético Madrid at the 30th minute.",
   "393271": "Newcastle United lead Manchester United at the break  • Newcastle United 1-0 Manchester United at half-time in the Premier League. ⚽ Harvey ",
   "393272": "Gordon's gone  • Gordon is leaving.",
@@ -1157,39 +1154,14 @@
   "393535": "Al-Hilal 3-0 Al-Diriyah  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins. ⚽ Ollie Watkins scored, assisted by Rúben Neves. ⚽ Gabriel ",
   "393536": "Italy Cup Round of 16: Juventus vs Sassuolo  • Kick-off at Allianz Stadium on MBC Action, with commentary by Ghazi Al-Omari.",
   "393537": "Tottenham Hotspur vs Fulham: Premier League Matchday 13 Kicks Off  • The match is broadcast on beIN SPORTS 1 & beIN 4K with commentary by Ah",
-  "393539": "King misses bizarrely  • King misses a glaring chance."
+  "393539": "King misses bizarrely  • King misses a glaring chance.",
+  "393540": "Van Hecke yellow card update",
+  "393541": "First goal for Juventus  • Juventus lead Sassuolo 1-0 with the first goal.",
+  "393542": "Douglas Luiz  • Douglas Luiz.",
+  "393543": "Jérémie Boga assist  • Jérémie Boga provided an assist.",
+  "393544": "Douglas Luiz opens the scoring for Juventus  ⚽ Douglas Luiz scored, assisted by Jérémie Boga, as Juventus led Sassuolo 1-0 in the 11th minut"
  },
  "sent_recent": {
-  "393285": {
-   "msg_id": 16736,
-   "is_media": false,
-   "src_hash": "s:89b36c098648",
-   "body_hash": "0961b78c837e"
-  },
-  "393286": {
-   "msg_id": 16737,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393287": {
-   "msg_id": 16740,
-   "is_media": true,
-   "src_hash": "d87151c52bed",
-   "body_hash": "eced9492be56"
-  },
-  "393288": {
-   "msg_id": 16741,
-   "is_media": false,
-   "src_hash": "08ce65aa0c06",
-   "body_hash": "f2b169fe25f7"
-  },
-  "393289": {
-   "msg_id": 16742,
-   "is_media": true,
-   "src_hash": "cfb271f7cfc8",
-   "body_hash": "e643b326187f"
-  },
   "393290": {
    "msg_id": 16743,
    "is_media": false,
@@ -2359,6 +2331,36 @@
    "is_media": true,
    "src_hash": "cbfe512ce195",
    "body_hash": "c04be4d7d710"
+  },
+  "393540": {
+   "msg_id": 16959,
+   "is_media": false,
+   "src_hash": "41fcf8e8bd3a",
+   "body_hash": "88d89e4eb557"
+  },
+  "393541": {
+   "msg_id": 16960,
+   "is_media": false,
+   "src_hash": "dbdaa900aede",
+   "body_hash": "174a412fc444"
+  },
+  "393542": {
+   "msg_id": 16961,
+   "is_media": false,
+   "src_hash": "46260b0cefb5",
+   "body_hash": "1e1c5db21c3b"
+  },
+  "393543": {
+   "msg_id": 16962,
+   "is_media": false,
+   "src_hash": "dcd0e1ae5df5",
+   "body_hash": "8dd867d40583"
+  },
+  "393544": {
+   "msg_id": 16963,
+   "is_media": true,
+   "src_hash": "65bd13e26493",
+   "body_hash": "1717dc5fa6bd"
   }
  },
  "daily_clubs": {
