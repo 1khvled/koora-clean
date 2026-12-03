@@ -1,18 +1,6 @@
 {
- "offside": 393562,
+ "offside": 393570,
  "seen": [
-  "609c99d06aa3",
-  "068200dc8fad",
-  "b58930f1a8c4",
-  "9cd38e149e0e",
-  "s:5df454901f00",
-  "dbf22f942e5e",
-  "d4dcf114f0f9",
-  "987573fa2b27",
-  "20d469e7b148",
-  "d061595219c4",
-  "1a411ec278e6",
-  "57c68052f0ab",
   "3e5ba4528eac",
   "58e9cb1fac49",
   "b501f62eced0",
@@ -300,19 +288,24 @@
   "c99e6f373f21",
   "02a96e14d351",
   "317d857c277f",
-  "bd47a5570047"
+  "bd47a5570047",
+  "c2c16225ffd9",
+  "5229443f4baa",
+  "263bb200a8b9",
+  "cdc66a0eb58c",
+  "eac4b8ea097c",
+  "9a26322cf166",
+  "25d39a74a685",
+  "2eb0ddc6dcf5",
+  "1ac3987a4e3f",
+  "05ee2a87f4c9",
+  "5cb5b1c41c34",
+  "f19701f32efb"
  ],
- "seo_msg": 16964,
+ "seo_msg": 16991,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393310": 16761,
-  "393311": 16762,
-  "393312": 16763,
-  "393313": 16764,
-  "393314": 16767,
-  "393315": 16768,
-  "393316": 16769,
   "393317": 16770,
   "393318": 16771,
   "393319": 16772,
@@ -505,7 +498,14 @@
   "393559": 16980,
   "393560": 16981,
   "393561": 16982,
-  "393562": 16983
+  "393562": 16983,
+  "393563": 16984,
+  "393564": 16985,
+  "393565": 16986,
+  "393566": 16987,
+  "393568": 16988,
+  "393569": 16989,
+  "393570": 16990
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261203",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 12
+   "ok": 46,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 18,
-   "fail": 42
+   "ok": 15,
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تريكه": 1796251341,
-  "قلمين": 1796251341,
-  "الحفاظ علي": 1796251581,
-  "نظافه شباكه": 1796251581,
-  "خلال اول": 1796251581,
   "لاول مره": 1796251581,
   "الحفاظ": 1796251581,
   "نظافه": 1796251581,
@@ -708,7 +703,7 @@
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
   "الملغي": 1796330235,
-  "ساسولو": 1796329975,
+  "ساسولو": 1796330950,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
@@ -738,7 +733,7 @@
   "دوغلااس لوييز": 1796329046,
   "دوغلااس": 1796329046,
   "لوييز": 1796329046,
-  "ساسولوو": 1796329588,
+  "ساسولوو": 1796330936,
   "انذاار فان": 1796329006,
   "لعشاق الفانتازي": 1796329006,
   "انذاار": 1796329006,
@@ -753,11 +748,14 @@
   "اعاده": 1796330235,
   "خوان كابال": 1796329935,
   "خطيره": 1796330212,
-  "فان هيكي": 1796330492
+  "فان هيكي": 1796330492,
+  "كولو مواني": 1796330940,
+  "علامه الجزاء": 1796330940,
+  "مواني": 1796330940,
+  "علامه": 1796330940,
+  "الجزاء": 1796330940
  },
  "match_glossary": {
-  "Eli Junior Kroupi": 1796205118.787037,
-  "Iñigo Martínez": 1796205397.2881496,
   "Fabrice Hawkins": 1796205700.369148,
   "Oscar Bobb": 1796205993.7733681,
   "Jonas Urbig": 1796207199.378126,
@@ -955,15 +953,11 @@
   "Rodrigo Muniz": 1796330067.7540984,
   "Pedro Porro": 1796330208.5200217,
   "Antony Robinson": 1796330067.7540984,
-  "Disallowed Pedro Porro": 1796330262.1609523
+  "Disallowed Pedro Porro": 1796330262.1609523,
+  "Kolo Muani": 1796330941.1973171,
+  "Randal Kolo Muani": 1796330974.3558443
  },
  "parent_en": {
-  "393289": "Eintracht Frankfurt 2-1 Borussia Dortmund  ⚽️ Eintracht Frankfurt's second goal comes in the 67th minute. ⚽️ Younes Ben Taleb scored, assist",
-  "393290": "Dangerous moment as Atlético Madrid go close to opening the scoring",
-  "393291": "Robin Le Normand hits the crossbar",
-  "393293": "Raphinha chance missed",
-  "393294": "What a chance missed • What a golden opportunity wasted.",
-  "393296": "Unbelievable missed chance",
   "393297": "Premier League second halves underway  • The second halves of the Premier League matches are now underway.",
   "393298": "Raphinha!!",
   "393300": "3+.",
@@ -1157,51 +1151,15 @@
   "393559": "Pedro Porro goal disallowed",
   "393560": "Fulham chance before disallowed goal",
   "393561": "Disallowed Pedro Porro goal replay",
-  "393562": "Van Hecke misses chance"
+  "393562": "Van Hecke misses chance",
+  "393563": "Juventus penalty",
+  "393564": "Juventus 2-1 Sassuolo  ⚽ Juventus scored their second goal to take a 2-1 lead over Sassuolo.",
+  "393565": "Kolo Muani penalty  • Randal Kolo Muani scored from the penalty spot.",
+  "393566": "Fulham trail Tottenham  • Second goal for Tottenham against Fulham [0-2]",
+  "393568": "Juventus score their second against Sassuolo  • Randal Kolo Muani scored a penalty for Juventus in the 43rd minute to make it 2-1.",
+  "393569": "Fulham goal ruled out  • Fulham had a goal disallowed."
  },
  "sent_recent": {
-  "393310": {
-   "msg_id": 16761,
-   "is_media": true,
-   "src_hash": "89f0d653527f",
-   "body_hash": "7c1f68c1c79f"
-  },
-  "393311": {
-   "msg_id": 16762,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "1404f82f62a8"
-  },
-  "393312": {
-   "msg_id": 16763,
-   "is_media": false,
-   "src_hash": "74a5b3e24c09",
-   "body_hash": "c8c9c5bad1fe"
-  },
-  "393313": {
-   "msg_id": 16764,
-   "is_media": false,
-   "src_hash": "s:911567e50858",
-   "body_hash": "s:d139ddba6375"
-  },
-  "393314": {
-   "msg_id": 16767,
-   "is_media": false,
-   "src_hash": "s:c63342b55ac6",
-   "body_hash": "302945ff9fe4"
-  },
-  "393315": {
-   "msg_id": 16768,
-   "is_media": false,
-   "src_hash": "5b1ba81efc69",
-   "body_hash": "c8ec3b02f7ac"
-  },
-  "393316": {
-   "msg_id": 16769,
-   "is_media": false,
-   "src_hash": "b49af2d7da97",
-   "body_hash": "1d54fe6f7b00"
-  },
   "393317": {
    "msg_id": 16770,
    "is_media": false,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "317d857c277f",
    "body_hash": "bd47a5570047"
+  },
+  "393563": {
+   "msg_id": 16984,
+   "is_media": true,
+   "src_hash": "c2c16225ffd9",
+   "body_hash": "5229443f4baa"
+  },
+  "393564": {
+   "msg_id": 16985,
+   "is_media": false,
+   "src_hash": "263bb200a8b9",
+   "body_hash": "cdc66a0eb58c"
+  },
+  "393565": {
+   "msg_id": 16986,
+   "is_media": false,
+   "src_hash": "eac4b8ea097c",
+   "body_hash": "9a26322cf166"
+  },
+  "393566": {
+   "msg_id": 16987,
+   "is_media": false,
+   "src_hash": "25d39a74a685",
+   "body_hash": "2eb0ddc6dcf5"
+  },
+  "393568": {
+   "msg_id": 16988,
+   "is_media": true,
+   "src_hash": "1ac3987a4e3f",
+   "body_hash": "05ee2a87f4c9"
+  },
+  "393569": {
+   "msg_id": 16989,
+   "is_media": true,
+   "src_hash": "5cb5b1c41c34",
+   "body_hash": "f19701f32efb"
+  },
+  "393570": {
+   "msg_id": 16990,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
