@@ -1,10 +1,6 @@
 {
- "offside": 393535,
+ "offside": 393538,
  "seen": [
-  "88df98d1cfe1",
-  "e18cc8f53b3b",
-  "0a468bb4f1e8",
-  "2bef546ff35f",
   "e6d5e216fc11",
   "3e7116a844d5",
   "d6e251336a77",
@@ -300,15 +296,16 @@
   "63461c911dca",
   "932d7da3062c",
   "5654cf368304",
-  "4091a0885fda"
+  "4091a0885fda",
+  "6812c6312d16",
+  "f894ebb7a554",
+  "e45d1b62dc80",
+  "cda5e9df67e9"
  ],
  "seo_msg": 16940,
  "last_promo": 1796298378.667636,
  "post_retry": {},
  "msgmap": {
-  "393281": 16732,
-  "393282": 16733,
-  "393283": 16734,
   "393284": 16735,
   "393285": 16736,
   "393286": 16737,
@@ -505,7 +502,10 @@
   "393531": 16951,
   "393532": 16952,
   "393534": 16953,
-  "393535": 16954
+  "393535": 16954,
+  "393536": 16955,
+  "393537": 16956,
+  "393538": 16957
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796298378.667636,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
+   "ok": 23,
    "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يحتاج فيها": 1796251406,
-  "الي الضغط": 1796251406,
-  "بالقدر نفسه": 1796251406,
-  "كان متواجدا": 1796251406,
-  "بعد ثلاثه": 1796251401,
   "تعادلات متتاليه": 1796251401,
   "الفارق يتقلص": 1796251401,
   "الي اربعه": 1796251401,
@@ -698,7 +693,7 @@
   "ابها ويصبح": 1796314610,
   "الهداف التاريخي": 1796314610,
   "لدوري المحترفين": 1796314610,
-  "بدايه المباراه": 1796319477,
+  "بدايه المباراه": 1796328477,
   "الجوله الرابعه": 1796326370,
   "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
@@ -722,7 +717,7 @@
   "الدرعييه": 1796324566,
   "الدرعيه": 1796325146,
   "الرابعه": 1796321949,
-  "بدايه": 1796323017,
+  "بدايه": 1796328477,
   "لكن يلغي": 1796323310,
   "بداعي التسلل": 1796323310,
   "بداعي": 1796323310,
@@ -737,7 +732,7 @@
   "الفريقين": 1796324044,
   "مارتينيلي": 1796324518,
   "الملغي": 1796324518,
-  "ساسولو": 1796324597,
+  "ساسولو": 1796328466,
   "اسيسست ثيوو": 1796324578,
   "هيرناندييز": 1796324578,
   "جول \r\n\r\nالثالث": 1796324566,
@@ -753,16 +748,14 @@
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796326370,
   "نهايه": 1796326370,
-  "المباراه": 1796326370
+  "المباراه": 1796328477,
+  "الجوله الثالثه": 1796328477,
+  "احمد البلوشي": 1796328477,
+  "الممتاز": 1796328477,
+  "غازي العمري": 1796328466,
+  "القناه": 1796328466
  },
  "match_glossary": {
-  "Sebastian Grønning": 1796157834.0117042,
-  "Italy Cup": 1796162494.715231,
-  "Brandon Thomas-Asante": 1796162201.5652025,
-  "Tom Bissoufs": 1796159856.2055626,
-  "Dayot Upamecano's": 1796159851.586264,
-  "Dayot Upamecano": 1796161027.889023,
-  "Bayern Munich's": 1796160750.6793542,
   "Alexander Pavlovic": 1796161381.2625296,
   "Michael Oulisi": 1796160750.6793542,
   "Germany Cup": 1796248046.7005696,
@@ -817,7 +810,7 @@
   "The German": 1796239621.2570028,
   "Dangerous Mbappé": 1796239583.8513997,
   "Goalkeeper Remiro": 1796240001.1600602,
-  "Premier League Matchday": 1796242774.6882074,
+  "Premier League Matchday": 1796328478.9615374,
   "Ali Mohamed Ali": 1796239966.7648711,
   "Stamford Bridge": 1796242889.5298767,
   "Brilliant Arda Güler": 1796239920.5797653,
@@ -953,13 +946,18 @@
   "Ollie Watkins": 1796326375.2104967,
   "Rúben Neves": 1796326375.2104967,
   "Al-Diriyah": 1796326375.2104967,
-  "Tottenham Hotspur": 1796324053.1671662,
+  "Tottenham Hotspur": 1796328478.9615374,
   "Theo Hernández": 1796326375.2104967,
-  "The Times": 1796325788.8646162
+  "The Times": 1796325788.8646162,
+  "Kicks Off": 1796328478.9615374,
+  "Ahmad Al-Balushi": 1796328478.9615374,
+  "Tottenham Hotspur Stadium": 1796328478.9615374,
+  "Italy Cup Round": 1796328470.5406582,
+  "Allianz Stadium": 1796328470.5406582,
+  "MBC Action": 1796328470.5406582,
+  "Ghazi Al-Omari": 1796328470.5406582
  },
  "parent_en": {
-  "393239": "Atletico Madrid",
-  "393240": "Alvarez cross cleared  • Alvarez sends in a cross, cleared by Martín.",
   "393243": "Giuliano takes a shot straight into García's hands • Giuliano fires a tame shot straight at García.",
   "393244": "Pedri chance turns into a corner  • Pedri came close before it went out for a corner.",
   "393246": "Raphinha free-kick nearly sets up opener  • Raphinha delivers the set-piece, and Olmo comes close to scoring the first goal.",
@@ -1157,27 +1155,11 @@
   "393531": "Al-Hilal extend lead against Al-Diriyah  ⚽ Gabriel Martinelli scored Al-Hilal's third goal in the 69th minute, assisted by Theo Hernández [3",
   "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal.",
   "393534": "UK officials expect Manchester City appeal failure  • British government officials expect Manchester City to lose their appeal against convi",
-  "393535": "Al-Hilal 3-0 Al-Diriyah  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins. ⚽ Ollie Watkins scored, assisted by Rúben Neves. ⚽ Gabriel "
+  "393535": "Al-Hilal 3-0 Al-Diriyah  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins. ⚽ Ollie Watkins scored, assisted by Rúben Neves. ⚽ Gabriel ",
+  "393536": "Italy Cup Round of 16: Juventus vs Sassuolo  • Kick-off at Allianz Stadium on MBC Action, with commentary by Ghazi Al-Omari.",
+  "393537": "Tottenham Hotspur vs Fulham: Premier League Matchday 13 Kicks Off  • The match is broadcast on beIN SPORTS 1 & beIN 4K with commentary by Ah"
  },
  "sent_recent": {
-  "393281": {
-   "msg_id": 16732,
-   "is_media": true,
-   "src_hash": "fe9c14a6b64f",
-   "body_hash": "987828fe4180"
-  },
-  "393282": {
-   "msg_id": 16733,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393283": {
-   "msg_id": 16734,
-   "is_media": false,
-   "src_hash": "88aa3e257f03",
-   "body_hash": "4fa1abc2359b"
-  },
   "393284": {
    "msg_id": 16735,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "5654cf368304",
    "body_hash": "4091a0885fda"
+  },
+  "393536": {
+   "msg_id": 16955,
+   "is_media": false,
+   "src_hash": "6812c6312d16",
+   "body_hash": "f894ebb7a554"
+  },
+  "393537": {
+   "msg_id": 16956,
+   "is_media": false,
+   "src_hash": "e45d1b62dc80",
+   "body_hash": "cda5e9df67e9"
+  },
+  "393538": {
+   "msg_id": 16957,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
