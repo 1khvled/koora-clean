@@ -1,10 +1,6 @@
 {
- "offside": 393703,
+ "offside": 393705,
  "seen": [
-  "a6fe568717f5",
-  "7a1927bd9912",
-  "8a15d7ccdd01",
-  "fc86898ec14f",
   "9f15891f0ba1",
   "49a042467f0d",
   "379ad7170574",
@@ -300,14 +296,16 @@
   "129ccdc82127",
   "eb350a873e88",
   "b4e42f168315",
-  "d7a2028d00a6"
+  "d7a2028d00a6",
+  "3afea9693c7e",
+  "6cf8f93619fb",
+  "a942ae0f7659",
+  "f913b23141a5"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393462": 16881,
-  "393463": 16882,
   "393464": 16883,
   "393465": 16884,
   "393466": 16885,
@@ -505,7 +503,9 @@
   "393700": 17104,
   "393701": 17107,
   "393702": 17108,
-  "393703": 17109
+  "393703": 17109,
+  "393704": 17110,
+  "393705": 17111
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 14
+   "ok": 45,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
-   "fail": 44
+   "ok": 14,
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مليون يورو": 1796399349,
-  "غياب لامين": 1796386019,
-  "اسبوعين الي": 1796386019,
-  "ثلاث اسابيع": 1796386019,
-  "اصابته ليست": 1796386019,
-  "اول مباراه": 1796386019,
   "العام المقبل": 1796386019,
   "مثل بعض": 1796387215,
   "هذه الاسيله": 1796387215,
@@ -753,7 +747,13 @@
   "ابلغه": 1796413907,
   "النادي": 1796413907,
   "عيسي الحربين": 1796413896,
-  "ريناتو دالارا": 1796413896
+  "ريناتو دالارا": 1796413896,
+  "القرش توريسس": 1796414491,
+  "القرش": 1796414491,
+  "توريسس": 1796414491,
+  "بارييس ضدد": 1796414482,
+  "بارييس": 1796414482,
+  "تولوز": 1796414482
  },
  "match_glossary": {
   "James' Park": 1796242774.6882074,
@@ -904,7 +904,7 @@
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796413716.5571136,
+  "Paris Saint-Germain": 1796414484.2213504,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
   "Al-Ittihad": 1796396248.6699889,
@@ -958,8 +958,6 @@
   "Stadio Renato Dall'Ara": 1796413899.841812
  },
  "parent_en": {
-  "393445": "6+.",
-  "393447": "Tension in the atmosphere.",
   "393448": "Flick booked  • Flick received a yellow card.",
   "393449": "Cubarsí makes a dangerous clearance",
   "393451": "addimmi scores penalty from the box  ⚽ addimmi scored a penalty from the box.",
@@ -1157,21 +1155,11 @@
   "393700": "Kick-off in Toulouse vs Paris Saint-Germain  • Toulouse face Paris Saint-Germain in Ligue 1.",
   "393701": "Bologna face Roma in Serie A  • Bologna host Roma at Stadio Renato Dall'Ara in round 14 of Serie A.",
   "393702": "Endrick to stay at Real Madrid  • Endrick will stay at Real Madrid and will not leave. • The club informed him of the decision, ending the s",
-  "393703": "Prolific French star's impressive stats  • 17 matches, 14 goals, and 7 assists."
+  "393703": "Prolific French star's impressive stats  • 17 matches, 14 goals, and 7 assists.",
+  "393704": "Paris Saint-Germain score first against Toulouse",
+  "393705": "Torres is a shark"
  },
  "sent_recent": {
-  "393462": {
-   "msg_id": 16881,
-   "is_media": false,
-   "src_hash": "820863949443",
-   "body_hash": "aaf8296c045b"
-  },
-  "393463": {
-   "msg_id": 16882,
-   "is_media": true,
-   "src_hash": "s:4d4677688eee",
-   "body_hash": "s:7a92f3d26362"
-  },
   "393464": {
    "msg_id": 16883,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "eb350a873e88",
    "body_hash": "b4e42f168315"
+  },
+  "393704": {
+   "msg_id": 17110,
+   "is_media": false,
+   "src_hash": "3afea9693c7e",
+   "body_hash": "6cf8f93619fb"
+  },
+  "393705": {
+   "msg_id": 17111,
+   "is_media": false,
+   "src_hash": "a942ae0f7659",
+   "body_hash": "f913b23141a5"
   }
  },
  "daily_clubs": {
