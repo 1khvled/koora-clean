@@ -1,10 +1,6 @@
 {
- "offside": 393707,
+ "offside": 393709,
  "seen": [
-  "379ad7170574",
-  "95044a391ddd",
-  "063f32373960",
-  "040e054410da",
   "758212505181",
   "19faf6832be5",
   "debd854093f6",
@@ -300,14 +296,16 @@
   "a942ae0f7659",
   "f913b23141a5",
   "c80fe926dc43",
-  "6f7091029e69"
+  "6f7091029e69",
+  "0ec17d8e1bf1",
+  "94f1569ff45b",
+  "bcd0aac6104f",
+  "ae98b76d7977"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393466": 16885,
-  "393467": 16886,
   "393468": 16887,
   "393469": 16888,
   "393470": 16889,
@@ -505,7 +503,9 @@
   "393704": 17110,
   "393705": 17111,
   "393706": 17112,
-  "393707": 17113
+  "393707": 17113,
+  "393708": 17114,
+  "393709": 17115
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 12
+   "ok": 40,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "العام المقبل": 1796386019,
   "مثل بعض": 1796387215,
   "هذه الاسيله": 1796387215,
   "التي تطرحونها": 1796387215,
@@ -591,7 +590,7 @@
   "ميغيل كريسبو": 1796396242,
   "ميغيل": 1796394195,
   "ثناييه يوسف": 1796394690,
-  "ثناييه": 1796399291,
+  "ثناييه": 1796415403,
   "جورج الينيخينا": 1796395003,
   "تشكيله الاهلي": 1796394983,
   "الاهلي": 1796404053,
@@ -750,10 +749,11 @@
   "ريناتو دالارا": 1796413896,
   "القرش توريسس": 1796414491,
   "القرش": 1796414491,
-  "توريسس": 1796414491,
-  "بارييس ضدد": 1796414482,
-  "بارييس": 1796414482,
-  "تولوز": 1796414794
+  "توريسس": 1796415403,
+  "بارييس ضدد": 1796415381,
+  "بارييس": 1796415381,
+  "تولوز": 1796415381,
+  "ثناييه توريسس": 1796415403
  },
  "match_glossary": {
   "Amer Alkhudairy": 1796242774.6882074,
@@ -903,7 +903,7 @@
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796414822.187677,
+  "Paris Saint-Germain": 1796415383.3494534,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
   "Al-Ittihad": 1796396248.6699889,
@@ -955,11 +955,9 @@
   "Lennart Karl": 1796413696.3714538,
   "Prolific French": 1796413920.8012896,
   "Stadio Renato Dall'Ara": 1796413899.841812,
-  "Ferran Torres": 1796414822.187677
+  "Ferran Torres": 1796415403.8364587
  },
  "parent_en": {
-  "393449": "Cubarsí makes a dangerous clearance",
-  "393451": "addimmi scores penalty from the box  ⚽ addimmi scored a penalty from the box.",
   "393452": "Hafiz Draji on Cubarsí",
   "393453": "Ademi Keiv missed a chance",
   "393454": "German goal confirmed",
@@ -1157,21 +1155,11 @@
   "393703": "Prolific French star's impressive stats  • 17 matches, 14 goals, and 7 assists.",
   "393704": "Paris Saint-Germain score first against Toulouse",
   "393705": "Torres is a shark",
-  "393707": "Ferran Torres opens the scoring for Paris Saint-Germain  • ⚽️ Ferran Torres scored the opening goal for Paris Saint-Germain in the 16th minu"
+  "393707": "Ferran Torres opens the scoring for Paris Saint-Germain  • ⚽️ Ferran Torres scored the opening goal for Paris Saint-Germain in the 16th minu",
+  "393708": "Paris Saint-Germain score second goal",
+  "393709": "Torres double  • Ferran Torres scored twice."
  },
  "sent_recent": {
-  "393466": {
-   "msg_id": 16885,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393467": {
-   "msg_id": 16886,
-   "is_media": true,
-   "src_hash": "b4b489025f8d",
-   "body_hash": "c5d0a56f3cc6"
-  },
   "393468": {
    "msg_id": 16887,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "c80fe926dc43",
    "body_hash": "6f7091029e69"
+  },
+  "393708": {
+   "msg_id": 17114,
+   "is_media": false,
+   "src_hash": "0ec17d8e1bf1",
+   "body_hash": "94f1569ff45b"
+  },
+  "393709": {
+   "msg_id": 17115,
+   "is_media": false,
+   "src_hash": "bcd0aac6104f",
+   "body_hash": "ae98b76d7977"
   }
  },
  "daily_clubs": {
