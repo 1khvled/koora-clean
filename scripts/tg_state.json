@@ -1,8 +1,6 @@
 {
- "offside": 393712,
+ "offside": 393713,
  "seen": [
-  "3ed71cbd2ef8",
-  "54cfc7fbdd4e",
   "b9e97797d074",
   "d67ffad02752",
   "ab9966d69b81",
@@ -300,13 +298,14 @@
   "e80054bf0768",
   "31bfcd66683d",
   "5f7b19cae1ff",
-  "24af5c795ce6"
+  "24af5c795ce6",
+  "5207bb25f8a6",
+  "06334cc4d1c3"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393471": 16890,
   "393472": 16891,
   "393473": 16892,
   "393474": 16893,
@@ -505,7 +504,8 @@
   "393709": 17115,
   "393710": 17116,
   "393711": 17117,
-  "393712": 17118
+  "393712": 17118,
+  "393713": 17119
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "افضل مني": 1796387215,
-  "لاعبي": 1796410032,
-  "مواعيد المباريات": 1796387799,
-  "تقام المباراه": 1796387799,
-  "الفرق الاقل": 1796387799,
-  "درجه بشرط": 1796387799,
   "استيفاء الملعب": 1796387799,
   "للشروط المطلوبه": 1796387799,
   "راشد الدوسري": 1796389304,
@@ -753,10 +747,15 @@
   "باريس": 1796415734,
   "نونو مينديش": 1796415709,
   "مينديش": 1796415709,
-  "الثانيه": 1796415694
+  "الثانيه": 1796415694,
+  "جول \r\n\r\nتوماسسوو": 1796416395,
+  "بولونييا ضدد": 1796416395,
+  "توماسسوو": 1796416395,
+  "بوبيغا": 1796416395,
+  "بولونييا": 1796416395,
+  "روومما": 1796416395
  },
  "match_glossary": {
-  "Morgan Gibbs-White": 1796247752.6855237,
   "Erling Haaland": 1796246876.2934637,
   "Iliman Ndiaye": 1796246876.2934637,
   "Mamelodi Sundowns": 1796242613.9082665,
@@ -955,10 +954,10 @@
   "Stadio Renato Dall'Ara": 1796413899.841812,
   "Ferran Torres": 1796415728.3668377,
   "Paris Saint-Germain's": 1796415728.3668377,
-  "Nuno Mendes": 1796415728.3668377
+  "Nuno Mendes": 1796415728.3668377,
+  "Tommaso Pobega": 1796416397.649821
  },
  "parent_en": {
-  "393455": "Inferno with the goalkeeper",
   "393456": "David misses the equalizer",
   "393457": "Jeddou  ⚽ Jeddou scored for Jeddou.",
   "393458": "Rule out for offside",
@@ -1157,15 +1156,10 @@
   "393709": "Torres double  • Ferran Torres scored twice.",
   "393710": "Half-time: Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl.",
   "393711": "Paris Saint-Germain double their lead  • 30th minute: Ferran Torres scored Paris Saint-Germain's second goal, assisted by Nuno Mendes, makin",
-  "393712": "Goal replay Paris"
+  "393712": "Goal replay Paris",
+  "393713": "Tommaso Pobega scores for Bologna against Roma  • Tommaso Pobega scored the first goal for Bologna against Roma."
  },
  "sent_recent": {
-  "393471": {
-   "msg_id": 16890,
-   "is_media": true,
-   "src_hash": "ea209b777d58",
-   "body_hash": "0e77ee916056"
-  },
   "393472": {
    "msg_id": 16891,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "5f7b19cae1ff",
    "body_hash": "24af5c795ce6"
+  },
+  "393713": {
+   "msg_id": 17119,
+   "is_media": false,
+   "src_hash": "5207bb25f8a6",
+   "body_hash": "06334cc4d1c3"
   }
  },
  "daily_clubs": {
