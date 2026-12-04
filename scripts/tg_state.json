@@ -1,8 +1,6 @@
 {
- "offside": 393683,
+ "offside": 393684,
  "seen": [
-  "705c4b0b2d7d",
-  "313ac9239339",
   "9043ae66e221",
   "744e970878ac",
   "a2181d01d172",
@@ -300,13 +298,14 @@
   "bbca2790f129",
   "1557cf10e447",
   "fd8fd451859f",
-  "40a167ddf14f"
+  "40a167ddf14f",
+  "24553315aae4",
+  "081715aa75c8"
  ],
  "seo_msg": 17083,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393445": 16864,
   "393447": 16865,
   "393448": 16866,
   "393449": 16867,
@@ -505,7 +504,8 @@
   "393678": 17089,
   "393681": 17090,
   "393682": 17091,
-  "393683": 17092
+  "393683": 17092,
+  "393684": 17093
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الاتحاد الجزايري": 1796376389,
-  "يتقدم بعرض": 1796376389,
-  "الي خورخي": 1796376389,
   "سامباولي لتولي": 1796376389,
   "تدريب المنتخب": 1796376389,
   "الاتحاد": 1796395003,
@@ -606,7 +603,7 @@
   "استيفاء الملعب": 1796387799,
   "للشروط المطلوبه": 1796387799,
   "راشد الدوسري": 1796389304,
-  "الجوله": 1796408491,
+  "الجوله": 1796412406,
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796394690,
@@ -656,7 +653,7 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796408491,
+  "الجوله الرابعه": 1796412406,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796404900,
@@ -719,7 +716,7 @@
   "ناتشو رايع": 1796410394,
   "امام كريستيانو": 1796410394,
   "كريستيانو": 1796411198,
-  "جواو فيليكس": 1796410358,
+  "جواو فيليكس": 1796412406,
   "فيليكس": 1796410358,
   "ماركه": 1796410349,
   "برتغاليه": 1796410349,
@@ -753,7 +750,10 @@
   "اعاده الفرصه": 1796411835,
   "الفرصه": 1796411835,
   "الحمدان يضيع": 1796411810,
-  "توجد ركله": 1796411800
+  "توجد ركله": 1796411800,
+  "نهايه المباراه": 1796412406,
+  "نهايه": 1796412406,
+  "المباراه": 1796412406
  },
  "match_glossary": {
   "Trai Hume": 1796242403.2757158,
@@ -866,7 +866,7 @@
   "Hamza Abdel Karim": 1796320009.9172893,
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
-  "Cristiano Ronaldo": 1796411556.8988204,
+  "Cristiano Ronaldo": 1796412409.8983364,
   "Gabriel Martinelli": 1796326375.2104967,
   "Ollie Watkins": 1796326375.2104967,
   "Rúben Neves": 1796326375.2104967,
@@ -949,16 +949,15 @@
   "Liga Player": 1796404907.723447,
   "Oula Park": 1796405506.1089344,
   "Medhat Shalaby": 1796405506.1089344,
-  "Al-Nassr": 1796410385.0334036,
-  "Al-Qadsiah": 1796411562.9018548,
+  "Al-Nassr": 1796412409.8983364,
+  "Al-Qadsiah": 1796412409.8983364,
   "Allianz Arena": 1796408785.1692219,
-  "João Félix": 1796410385.0334036,
+  "João Félix": 1796412409.8983364,
   "Classic Portuguese": 1796410351.5156903,
   "Fahad Al-Otaibi": 1796410801.5380914,
   "Abdullah Al-Hamdan": 1796411832.5228546
  },
  "parent_en": {
-  "393428": "João Cancelo and Jesus on their way  • João Cancelo is arriving.",
   "393429": "Substitutions made in the 86th minute  • Koundé went off injured alongside Gordon, with Cancelo and Jesus coming on.",
   "393432": "Atlético Madrid opener  • Atlético Madrid scored the first goal.",
   "393433": "Blanco goal reduces the deficit  • Blanco scored to make up the deficit.",
@@ -1157,15 +1156,10 @@
   "393678": "Referee reviewing the incident",
   "393681": "No penalty given  • No penalty awarded.",
   "393682": "Abdullah Al-Hamdan misses chance",
-  "393683": "Replay of the chance"
+  "393683": "Replay of the chance",
+  "393684": "Al-Nassr edge Al-Qadsiah 1-0  • ⚽ Cristiano Ronaldo scored, assisted by João Félix."
  },
  "sent_recent": {
-  "393445": {
-   "msg_id": 16864,
-   "is_media": false,
-   "src_hash": "s:c1dfd96eea8c",
-   "body_hash": "s:c1dfd96eea8c"
-  },
   "393447": {
    "msg_id": 16865,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "fd8fd451859f",
    "body_hash": "40a167ddf14f"
+  },
+  "393684": {
+   "msg_id": 17093,
+   "is_media": true,
+   "src_hash": "24553315aae4",
+   "body_hash": "081715aa75c8"
   }
  },
  "daily_clubs": {
