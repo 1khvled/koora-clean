@@ -1,12 +1,6 @@
 {
- "offside": 393713,
+ "offside": 393717,
  "seen": [
-  "b9e97797d074",
-  "d67ffad02752",
-  "ab9966d69b81",
-  "999282894886",
-  "78414f7a40af",
-  "7c27e5dc95b3",
   "473e8a764e52",
   "96a066412728",
   "e21105000b0d",
@@ -300,15 +294,18 @@
   "5f7b19cae1ff",
   "24af5c795ce6",
   "5207bb25f8a6",
-  "06334cc4d1c3"
+  "06334cc4d1c3",
+  "da80ad19f3fe",
+  "d02168560d56",
+  "960758f3c3b0",
+  "ba0212a22c6e",
+  "debd854093f6",
+  "0a2a288dfa65"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393472": 16891,
-  "393473": 16892,
-  "393474": 16893,
   "393475": 16894,
   "393476": 16895,
   "393477": 16898,
@@ -505,7 +502,10 @@
   "393710": 17116,
   "393711": 17117,
   "393712": 17118,
-  "393713": 17119
+  "393713": 17119,
+  "393715": 17120,
+  "393716": 17121,
+  "393717": 17122
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,51 +513,49 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 14
+   "ok": 44,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 39
+   "fail": 40
   }
  },
  "unknown_ar_names": {
-  "استيفاء الملعب": 1796387799,
-  "للشروط المطلوبه": 1796387799,
   "راشد الدوسري": 1796389304,
-  "الجوله": 1796415694,
+  "الجوله": 1796416657,
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796394690,
@@ -607,7 +605,7 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796413896,
+  "الجوله الرابعه": 1796416657,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796404900,
@@ -627,7 +625,7 @@
   "يناير": 1796399349,
   "الثثانيي الاهلي": 1796399291,
   "ثناييه ايفان": 1796399291,
-  "الرابعه": 1796408491,
+  "الرابعه": 1796416657,
   "تشكيله": 1796412702,
   "الرسميه": 1796412702,
   "النصر": 1796410358,
@@ -649,7 +647,7 @@
   "تطبيق ثمانيه": 1796405503,
   "مدحت شلبي": 1796405503,
   "فهد العتيبي": 1796405503,
-  "بدايه": 1796413896,
+  "بدايه": 1796416661,
   "وصول لاعبي": 1796408782,
   "اليانز ارينا": 1796412712,
   "قبل مواجهه": 1796408782,
@@ -706,15 +704,15 @@
   "الحمدان يضيع": 1796411810,
   "توجد ركله": 1796411800,
   "نهايه المباراه": 1796412406,
-  "نهايه": 1796415694,
+  "نهايه": 1796416657,
   "المباراه": 1796413714,
   "الجوله الثانيه": 1796415694,
   "منقوله عبر": 1796413896,
   "محمد حسين": 1796412712,
   "تشكيله الفريقين": 1796412702,
   "الفريقين": 1796412702,
-  "بولونيا": 1796412702,
-  "الجوله الثالثه": 1796413714,
+  "بولونيا": 1796416657,
+  "الجوله الثالثه": 1796416643,
   "ضاع التعادل": 1796413701,
   "بادربورن بالعارضه": 1796413701,
   "التعادل": 1796413701,
@@ -742,10 +740,10 @@
   "توريسس": 1796415403,
   "بارييس ضدد": 1796415381,
   "بارييس": 1796415381,
-  "تولوز": 1796415709,
+  "تولوز": 1796416643,
   "ثناييه توريسس": 1796415403,
   "باريس": 1796415734,
-  "نونو مينديش": 1796415709,
+  "نونو مينديش": 1796416643,
   "مينديش": 1796415709,
   "الثانيه": 1796415694,
   "جول \r\n\r\nتوماسسوو": 1796416395,
@@ -753,10 +751,11 @@
   "توماسسوو": 1796416395,
   "بوبيغا": 1796416395,
   "بولونييا": 1796416395,
-  "روومما": 1796416395
+  "روومما": 1796416395,
+  "توماسو بوبيغا": 1796416657,
+  "الثالثه": 1796416643
  },
  "match_glossary": {
-  "Erling Haaland": 1796246876.2934637,
   "Iliman Ndiaye": 1796246876.2934637,
   "Mamelodi Sundowns": 1796242613.9082665,
   "African Club": 1796242613.9082665,
@@ -900,7 +899,7 @@
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796415728.3668377,
+  "Paris Saint-Germain": 1796416647.5119367,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
   "Al-Ittihad": 1796396248.6699889,
@@ -952,15 +951,13 @@
   "Lennart Karl": 1796415700.4944007,
   "Prolific French": 1796413920.8012896,
   "Stadio Renato Dall'Ara": 1796413899.841812,
-  "Ferran Torres": 1796415728.3668377,
+  "Ferran Torres": 1796416647.5119367,
   "Paris Saint-Germain's": 1796415728.3668377,
-  "Nuno Mendes": 1796415728.3668377,
-  "Tommaso Pobega": 1796416397.649821
+  "Nuno Mendes": 1796416647.5119367,
+  "Tommaso Pobega": 1796416659.2072964,
+  "French Ligue": 1796416647.5119367
  },
  "parent_en": {
-  "393456": "David misses the equalizer",
-  "393457": "Jeddou  ⚽ Jeddou scored for Jeddou.",
-  "393458": "Rule out for offside",
   "393460": "Barcelona 2-1 Atlético Madrid  ⚽ Raphinha scored a penalty for Barcelona. ⚽ Lamine Yamal scored, assisted by Dani Olmo. ⚽ Jonathan David sco",
   "393461": "Late equalizer slips away  • Equalizer missed late on.",
   "393462": "Lamine Yamal named man of the match",
@@ -1157,27 +1154,12 @@
   "393710": "Half-time: Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl.",
   "393711": "Paris Saint-Germain double their lead  • 30th minute: Ferran Torres scored Paris Saint-Germain's second goal, assisted by Nuno Mendes, makin",
   "393712": "Goal replay Paris",
-  "393713": "Tommaso Pobega scores for Bologna against Roma  • Tommaso Pobega scored the first goal for Bologna against Roma."
+  "393713": "Tommaso Pobega scores for Bologna against Roma  • Tommaso Pobega scored the first goal for Bologna against Roma.",
+  "393715": "🚨⚽️| End of the first half [French Ligue 1 - Matchday 13]:  • [⚽️] Toulouse 0-2 Paris Saint-Germain [⚽️]  🇪🇸⚽️ Ferran Torres. 🇪🇸⚽️ Ferran To",
+  "393716": "Bologna lead Roma at the break  • Tommaso Pobega scored to put Bologna 1-0 up against Roma.",
+  "393717": "Second half underway"
  },
  "sent_recent": {
-  "393472": {
-   "msg_id": 16891,
-   "is_media": true,
-   "src_hash": "92614ffc5ed4",
-   "body_hash": "723c5cd7e4bf"
-  },
-  "393473": {
-   "msg_id": 16892,
-   "is_media": true,
-   "src_hash": "2179f0642b77",
-   "body_hash": "aacff1344982"
-  },
-  "393474": {
-   "msg_id": 16893,
-   "is_media": true,
-   "src_hash": "b3e546282854",
-   "body_hash": "adedbbba9a9f"
-  },
   "393475": {
    "msg_id": 16894,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "5207bb25f8a6",
    "body_hash": "06334cc4d1c3"
+  },
+  "393715": {
+   "msg_id": 17120,
+   "is_media": true,
+   "src_hash": "da80ad19f3fe",
+   "body_hash": "d02168560d56"
+  },
+  "393716": {
+   "msg_id": 17121,
+   "is_media": true,
+   "src_hash": "960758f3c3b0",
+   "body_hash": "ba0212a22c6e"
+  },
+  "393717": {
+   "msg_id": 17122,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
   }
  },
  "daily_clubs": {
