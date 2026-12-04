@@ -1,10 +1,6 @@
 {
- "offside": 393608,
+ "offside": 393610,
  "seen": [
-  "s:2e83e46cc568",
-  "3e5b151277de",
-  "46b347b4f57d",
-  "d26f0be03347",
   "4510f6b27d4e",
   "55573681a11b",
   "faef237b59e9",
@@ -300,14 +296,16 @@
   "98b48df4b6bd",
   "d8b2d16cfa23",
   "5f7cc5054ba5",
-  "4338b6931378"
+  "4338b6931378",
+  "feee4d96f13a",
+  "419e4ca47f75",
+  "f88743ad88aa",
+  "67a46a9b6963"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393357": 16803,
-  "393358": 16804,
   "393359": 16805,
   "393361": 16806,
   "393362": 16807,
@@ -505,7 +503,9 @@
   "393605": 17027,
   "393606": 17028,
   "393607": 17029,
-  "393608": 17030
+  "393608": 17030,
+  "393609": 17031,
+  "393610": 17032
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "رودرا": 1796311391,
-  "الرحيل": 1796311391,
   "اتركه": 1796313857,
   "تنذره": 1796313857,
   "ومساعده بعد": 1796313827,
@@ -675,7 +673,7 @@
   "لوكاس بيرغفال": 1796334788,
   "لوكاس": 1796332919,
   "بيرغفال": 1796332919,
-  "التعادل": 1796332919,
+  "التعادل": 1796390210,
   "اجواء خياليه": 1796333191,
   "اجواء": 1796333191,
   "خياليه": 1796333191,
@@ -694,7 +692,7 @@
   "الي خورخي": 1796376389,
   "سامباولي لتولي": 1796376389,
   "تدريب المنتخب": 1796376389,
-  "الاتحاد": 1796389889,
+  "الاتحاد": 1796390210,
   "صحه للانباء": 1796376687,
   "المتداوله بشان": 1796376687,
   "ضمن اهتمامات": 1796376687,
@@ -715,7 +713,7 @@
   "نوفمبر": 1796382707,
   "الكالتشيو": 1796382707,
   "تشكيله الاتحاد": 1796384808,
-  "الخليج": 1796389889,
+  "الخليج": 1796390210,
   "فلوريان بليتنيبيرغ": 1796385108,
   "بين الانديه": 1796385108,
   "المهتمه للتعاقد": 1796385108,
@@ -745,18 +743,19 @@
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796389889,
-  "يوسف النصيري": 1796389889,
+  "يوسف النصيري": 1796390210,
   "التععاددل": 1796389889,
-  "النصيري": 1796389889,
+  "النصيري": 1796390210,
   "يحتسب عكسيا": 1796389882,
   "علي دانيلو": 1796389882,
   "يحتسب": 1796389882,
   "عكسيا": 1796389882,
-  "دانيلو": 1796389882,
-  "بيريرا": 1796389882
+  "دانيلو": 1796390182,
+  "بيريرا": 1796390182,
+  "جيورجينهو فاينالدوم": 1796390210,
+  "دانيلو بيريرا": 1796390182
  },
  "match_glossary": {
-  "Brajan Gruda": 1796236896.87829,
   "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796245928.340724,
   "Newcastle United": 1796251398.0321758,
@@ -945,8 +944,8 @@
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
-  "Al-Ittihad": 1796389889.9829092,
-  "Al-Khaleej": 1796389889.9829092,
+  "Al-Ittihad": 1796390234.4116838,
+  "Al-Khaleej": 1796390234.4116838,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
   "Lamine Yamal": 1796386022.4480577,
@@ -954,12 +953,11 @@
   "Raad Al-Dosari": 1796389306.56672,
   "Prince Mohammed": 1796389306.56672,
   "Ahmed Asiri": 1796389601.9687026,
-  "Youssef En-Nesyri": 1796389889.9829092,
-  "Danilo Pereira": 1796389885.0091345
+  "Youssef En-Nesyri": 1796390234.4116838,
+  "Danilo Pereira": 1796390200.2606134,
+  "Georginio Wijnaldum": 1796390234.4116838
  },
  "parent_en": {
-  "393335": "Late Felix Nmecha strike extends Borussia Dortmund lead  • Felix Nmecha scored the 86th-minute second goal for Borussia Dortmund against Ein",
-  "393336": "Joaquim Gomez  ⚽ Joao Gomez",
   "393341": "Yellow card shown to Martin  • Martin was booked.",
   "393342": "Eintracht Frankfurt 5-2 Borussia Dortmund  ⚽ Younis Ben Taleb scored, assisted by Jonathan Borkart, 90+4",
   "393343": "🚨🇩🇪| End of the match [Germany Cup - Round of 16]:  • [⚽️] Eintracht Frankfurt 5-2 Borussia Dortmund [⚽️]  ⚽️⚽️ Jonathan Burkardt [P]. ⚽️⚽️ ",
@@ -1157,21 +1155,11 @@
   "393605": "Al-Khaleej vs Al-Ittihad: Match Kick-off  • Al-Khaleej face Al-Ittihad in the 14th round of the Saudi Pro League. • Broadcast on Thmanyah 1 ",
   "393606": "Al-Khaleej 1-0 Al-Ittihad  ⚽ Ahmed Asiri scored the first goal for Al-Khaleej.",
   "393607": "Danilo Pereira scores an own goal",
-  "393608": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored for Al-Ittihad against Al-Khaleej [1-1]."
+  "393608": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored for Al-Ittihad against Al-Khaleej [1-1].",
+  "393609": "Al-Khaleej take early lead against Al-Ittihad  • Danilo Pereira scored an own goal in the 10th minute to give Al-Khaleej a 1-0 lead against ",
+  "393610": "En-Nesyri equalizes for Al-Ittihad against Al-Khaleej  • 15th-minute equalizer for Al-Ittihad against Al-Khaleej [1-1] ⚽ Youssef En-Nesyri s"
  },
  "sent_recent": {
-  "393357": {
-   "msg_id": 16803,
-   "is_media": false,
-   "src_hash": "da982d5779cf",
-   "body_hash": "47f2b4b008a1"
-  },
-  "393358": {
-   "msg_id": 16804,
-   "is_media": true,
-   "src_hash": "dc5f70a41df5",
-   "body_hash": "7ac5fb50bb04"
-  },
   "393359": {
    "msg_id": 16805,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "5f7cc5054ba5",
    "body_hash": "4338b6931378"
+  },
+  "393609": {
+   "msg_id": 17031,
+   "is_media": true,
+   "src_hash": "feee4d96f13a",
+   "body_hash": "419e4ca47f75"
+  },
+  "393610": {
+   "msg_id": 17032,
+   "is_media": true,
+   "src_hash": "f88743ad88aa",
+   "body_hash": "67a46a9b6963"
   }
  },
  "daily_clubs": {
