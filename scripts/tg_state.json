@@ -1,8 +1,6 @@
 {
- "offside": 393642,
+ "offside": 393643,
  "seen": [
-  "ebbbc8afff5c",
-  "820863949443",
   "aaf8296c045b",
   "s:4d4677688eee",
   "s:7a92f3d26362",
@@ -300,13 +298,14 @@
   "3247b14c2ebe",
   "74821b3853ca",
   "14c34ed9c405",
-  "3d092c8b96ae"
+  "3d092c8b96ae",
+  "4a188e1ac697",
+  "e6f0d5da55ff"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393404": 16830,
   "393407": 16833,
   "393408": 16834,
   "393409": 16835,
@@ -505,7 +504,8 @@
   "393638": 17055,
   "393639": 17056,
   "393641": 17057,
-  "393642": 17058
+  "393642": 17058,
+  "393643": 17059
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
+   "ok": 13,
    "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحكوميون البريطانيون": 1796325775,
-  "الاحكام الصادره": 1796325775,
-  "وضع سيناريوهات": 1796325775,
-  "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796404581,
   "نهايه": 1796401379,
@@ -715,14 +711,14 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796404581,
+  "الجوله الرابعه": 1796405503,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796404900,
   "لشهر نوفمبر": 1796396801,
   "بوعدي": 1796396801,
   "الشهر": 1796404900,
-  "بدايه المباراه": 1796397705,
+  "بدايه المباراه": 1796405503,
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
@@ -753,11 +749,13 @@
   "الكسندر": 1796404053,
   "ياسر الزابيري": 1796404900,
   "الزابيري": 1796404900,
-  "الليغا": 1796404900
+  "الليغا": 1796404900,
+  "تطبيق ثمانيه": 1796405503,
+  "مدحت شلبي": 1796405503,
+  "فهد العتيبي": 1796405503,
+  "بدايه": 1796405503
  },
  "match_glossary": {
-  "Vinícius Júnior": 1796240513.7180796,
-  "Yassine Bounou": 1796241071.6773562,
   "Carlos Espí": 1796240975.8470893,
   "Fiktor Muniyuth": 1796240953.1208525,
   "Yan Diomandi": 1796241545.212045,
@@ -865,7 +863,7 @@
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
-  "Saudi Pro League": 1796389306.56672,
+  "Saudi Pro League": 1796405506.1089344,
   "Al-Hilal": 1796326375.2104967,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796397707.011388,
@@ -955,10 +953,11 @@
   "Alexandre Mendy": 1796404584.6827595,
   "Théo Bongonda": 1796404584.6827595,
   "Yasser Al-Zahrani": 1796404907.723447,
-  "Liga Player": 1796404907.723447
+  "Liga Player": 1796404907.723447,
+  "Oula Park": 1796405506.1089344,
+  "Medhat Shalaby": 1796405506.1089344
  },
  "parent_en": {
-  "393388": "Goal ruled out",
   "393389": "Goal officially ruled out  • The goal has been officially disallowed.",
   "393390": "Disallowed Atlético goal  • Atlético goal disallowed.",
   "393391": "Dani Olmo shot blocked",
@@ -1157,15 +1156,10 @@
   "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal.",
   "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon",
   "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
-  "393642": "Yasser Al-Zahrani named La Liga Player of the Month"
+  "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
+  "393643": "Al‑Nassr vs Al‑Qadsiah kick off in Saudi Pro League  • Al‑Nassr take on Al‑Qadsiah at Al‑Oula Park, broadcast on 8 1 and 8 app, commentary b"
  },
  "sent_recent": {
-  "393404": {
-   "msg_id": 16830,
-   "is_media": false,
-   "src_hash": "f378db11007b",
-   "body_hash": "db254b59cc61"
-  },
   "393407": {
    "msg_id": 16833,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "14c34ed9c405",
    "body_hash": "3d092c8b96ae"
+  },
+  "393643": {
+   "msg_id": 17059,
+   "is_media": false,
+   "src_hash": "4a188e1ac697",
+   "body_hash": "e6f0d5da55ff"
   }
  },
  "daily_clubs": {
