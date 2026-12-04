@@ -1,8 +1,6 @@
 {
- "offside": 393638,
+ "offside": 393640,
  "seen": [
-  "94956578d201",
-  "9ca719d4394c",
   "1f753ce3fd90",
   "09cba0419576",
   "0c50b6e68938",
@@ -300,13 +298,14 @@
   "bf7ae848231d",
   "c86ba4e35527",
   "46cd85a8af9a",
-  "537d476505f3"
+  "537d476505f3",
+  "2f8cb9a2e03a",
+  "2f8491ae5d42"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393401": 16827,
   "393402": 16828,
   "393403": 16829,
   "393404": 16830,
@@ -505,7 +504,8 @@
   "393630": 17051,
   "393631": 17052,
   "393633": 17053,
-  "393638": 17055
+  "393638": 17055,
+  "393639": 17056
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,56 +513,47 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 16
+   "ok": 41,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 45
+   "ok": 12,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 37
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "الفريقين": 1796402583,
-  "مارتينيلي": 1796324518,
-  "الملغي": 1796330235,
-  "ساسولو": 1796335012,
-  "اسيسست ثيوو": 1796324578,
-  "هيرناندييز": 1796324578,
-  "جول \r\n\r\nالثالث": 1796324566,
-  "الثالث": 1796325161,
-  "الثالث كاملا": 1796325161,
   "ثيو هيرنانديز": 1796326370,
   "هيرنانديز": 1796325146,
   "يتوقع المسوولون": 1796325775,
@@ -703,8 +694,8 @@
   "ثناييه": 1796399291,
   "جورج الينيخينا": 1796395003,
   "تشكيله الاهلي": 1796394983,
-  "الاهلي": 1796403715,
-  "الفيصلي": 1796403715,
+  "الاهلي": 1796404053,
+  "الفيصلي": 1796404053,
   "استمرار غياب": 1796395287,
   "الملاعب بسبب": 1796395287,
   "استمرار": 1796395287,
@@ -753,10 +744,18 @@
   "النصر": 1796402583,
   "اليكساندر ميندي": 1796403715,
   "اليكساندر": 1796403715,
-  "ميندي": 1796403715
+  "ميندي": 1796404053,
+  "لازم يوصل": 1796404145,
+  "لكل شاب": 1796404145,
+  "وبنت بيدوروا": 1796404145,
+  "علي فرصه": 1796404145,
+  "تغير مستقبلهم": 1796404145,
+  "مصر والخارج": 1796404145,
+  "الكسندر ميندي": 1796404053,
+  "ثيو بونغوندا": 1796404053,
+  "الكسندر": 1796404053
  },
  "match_glossary": {
-  "Christopher Nkunku": 1796240284.4276986,
   "Denzel Dumfries": 1796240682.435404,
   "Bernardo Silva": 1796240682.435404,
   "Vinícius Júnior": 1796240513.7180796,
@@ -950,15 +949,15 @@
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418,
   "Ayoub Bouaddi": 1796396806.3085961,
-  "Al-Ahli": 1796403717.9136662,
-  "Al-Faisaly": 1796403717.9136662,
+  "Al-Ahli": 1796404096.968059,
+  "Al-Faisaly": 1796404096.968059,
   "Prince Abdullah Al-Faisal": 1796397707.011388,
   "Ivan Toney": 1796399326.1551092,
   "Matteo Moretto": 1796399352.9241853,
-  "Alexandre Mendy": 1796403717.9136662
+  "Alexandre Mendy": 1796404096.968059,
+  "Théo Bongonda": 1796404096.968059
  },
  "parent_en": {
-  "393384": "Oblak saves Atlético Madrid",
   "393385": "A golden chance for the third goes begging",
   "393387": "David",
   "393388": "Goal ruled out",
@@ -1157,15 +1156,10 @@
   "393630": "Ivan Toney brace extends Al-Ahli lead  • Ivan Toney scored his second goal to put Al-Ahli 2-0 up against Al-Faisaly.",
   "393631": "Al-Ahli double their lead against Al-Faisaly  • ⚽ Ivan Toney scored the second goal for Al-Ahli against Al-Faisaly from a penalty in the 24t",
   "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January",
-  "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal."
+  "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal.",
+  "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon"
  },
  "sent_recent": {
-  "393401": {
-   "msg_id": 16827,
-   "is_media": false,
-   "src_hash": "6ca2b97824b9",
-   "body_hash": "f28c6b6c1b89"
-  },
   "393402": {
    "msg_id": 16828,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "46cd85a8af9a",
    "body_hash": "537d476505f3"
+  },
+  "393639": {
+   "msg_id": 17056,
+   "is_media": true,
+   "src_hash": "2f8cb9a2e03a",
+   "body_hash": "2f8491ae5d42"
   }
  },
  "daily_clubs": {
