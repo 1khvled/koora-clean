@@ -1,8 +1,6 @@
 {
- "offside": 393729,
+ "offside": 393732,
  "seen": [
-  "a8690127a723",
-  "d93127029b8b",
   "63461c911dca",
   "932d7da3062c",
   "5654cf368304",
@@ -300,13 +298,14 @@
   "3dc6d2581d1f",
   "3cd995b1a4eb",
   "090be530e4e4",
-  "1f2ef79e4596"
+  "1f2ef79e4596",
+  "6d6a067dc82a",
+  "ff18a8946d08"
  ],
  "seo_msg": 17128,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393485": 16906,
   "393486": 16907,
   "393488": 16908,
   "393489": 16909,
@@ -505,7 +504,8 @@
   "393725": 17131,
   "393727": 17132,
   "393728": 17133,
-  "393729": 17134
+  "393729": 17134,
+  "393732": 17135
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -690,10 +690,10 @@
   "الفرصه": 1796411835,
   "الحمدان يضيع": 1796411810,
   "توجد ركله": 1796411800,
-  "نهايه المباراه": 1796412406,
-  "نهايه": 1796416657,
-  "المباراه": 1796413714,
-  "الجوله الثانيه": 1796415694,
+  "نهايه المباراه": 1796419602,
+  "نهايه": 1796419602,
+  "المباراه": 1796419602,
+  "الجوله الثانيه": 1796419602,
   "منقوله عبر": 1796413896,
   "محمد حسين": 1796412712,
   "تشكيله الفريقين": 1796412702,
@@ -704,8 +704,8 @@
   "بادربورن بالعارضه": 1796413701,
   "التعادل": 1796413701,
   "بالعارضه": 1796413701,
-  "مايكل اوليسي": 1796415694,
-  "لينارت كارل": 1796415694,
+  "مايكل اوليسي": 1796419602,
+  "لينارت كارل": 1796419602,
   "مايكل": 1796413663,
   "اوليسي": 1796413663,
   "لينارت": 1796413663,
@@ -841,7 +841,7 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796415700.4944007,
+  "Bayern Munich": 1796419607.3110642,
   "Real Madrid": 1796413912.3747818,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
@@ -947,8 +947,8 @@
   "Fahad Al-Otaibi": 1796410801.5380914,
   "Abdullah Al-Hamdan": 1796411832.5228546,
   "Mohamed Hussein": 1796412714.1936584,
-  "Michael Olise": 1796418406.8491378,
-  "Lennart Karl": 1796415700.4944007,
+  "Michael Olise": 1796419607.3110642,
+  "Lennart Karl": 1796419607.3110642,
   "Prolific French": 1796413920.8012896,
   "Stadio Renato Dall'Ara": 1796413899.841812,
   "Ferran Torres": 1796416647.5119367,
@@ -958,7 +958,6 @@
   "French Ligue": 1796416647.5119367
  },
  "parent_en": {
-  "393473": "Luke Shaw slams Manchester United league position  • Luke Shaw admitted that Manchester United do not deserve to be sitting second from bott",
   "393474": "Arsenal draw four on the bounce  • Newcastle United 2-2 Arsenal. • Arsenal 1-1 Borussia Dortmund. • Arsenal 2-2 Manchester City. • Brentford",
   "393475": "Arsenal lead shrinks after three draws  • Arsenal's lead at the top of the Premier League is down to four points over Manchester City and fi",
   "393476": "Pedri praises Lamine Yamal defensive shift  • Pedri hailed Lamine Yamal as a very smart player, noting that while he does not always need to",
@@ -1157,15 +1156,10 @@
   "393721": "Missed chance",
   "393722": "Malen misses chance",
   "393725": "Michael Olise. 😶🌫️😶🌫️",
-  "393727": "Olise sent off after second yellow  • Olise was sent off following a second yellow card."
+  "393727": "Olise sent off after second yellow  • Olise was sent off following a second yellow card.",
+  "393732": "Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl."
  },
  "sent_recent": {
-  "393485": {
-   "msg_id": 16906,
-   "is_media": true,
-   "src_hash": "5d8ce94c15f9",
-   "body_hash": "487c4232d68a"
-  },
   "393486": {
    "msg_id": 16907,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "393732": {
+   "msg_id": 17135,
+   "is_media": true,
+   "src_hash": "6d6a067dc82a",
+   "body_hash": "ff18a8946d08"
   }
  },
  "daily_clubs": {
