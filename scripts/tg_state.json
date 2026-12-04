@@ -1,10 +1,6 @@
 {
- "offside": 393618,
+ "offside": 393620,
  "seen": [
-  "77ca059c8d18",
-  "d993eaa289e3",
-  "1a76589ff682",
-  "a004e57b6e48",
   "dab7ac749d15",
   "a87ad22a14ce",
   "ce249ffc0c1f",
@@ -300,14 +296,16 @@
   "6f8d309324b3",
   "9d7065869722",
   "83c1dee880b9",
-  "2328135814c2"
+  "2328135814c2",
+  "88fa58fb5923",
+  "2ad29499a03d",
+  "9fac6e746e06",
+  "3739c6a3828c"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393385": 16814,
-  "393387": 16815,
   "393388": 16816,
   "393389": 16817,
   "393390": 16818,
@@ -505,7 +503,9 @@
   "393615": 17036,
   "393616": 17037,
   "393617": 17038,
-  "393618": 17039
+  "393618": 17039,
+  "393619": 17042,
+  "393620": 17043
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 47,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 9,
+   "ok": 10,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 36
+   "fail": 37
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لمواجهه": 1796380294,
-  "عبد الرزاق": 1796314610,
-  "حمد الله": 1796314610,
-  "يسجل امام": 1796314610,
-  "ابها ويصبح": 1796314610,
-  "الهداف التاريخي": 1796314610,
-  "لدوري المحترفين": 1796314610,
-  "بدايه المباراه": 1796389304,
-  "الجوله الرابعه": 1796392021,
-  "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
   "فارس عوض": 1796319477,
   "المملكه ارينا": 1796319477,
@@ -618,7 +608,7 @@
   "نهايه": 1796392021,
   "المباراه": 1796389304,
   "الجوله الثالثه": 1796334788,
-  "احمد البلوشي": 1796328477,
+  "احمد البلوشي": 1796395888,
   "الممتاز": 1796334788,
   "غازي العمري": 1796328466,
   "القناه": 1796328466,
@@ -753,17 +743,19 @@
   "استمرار": 1796395287,
   "الملاعب": 1796395287,
   "الاصابه": 1796395287,
-  "يشارك": 1796395287
+  "يشارك": 1796395287,
+  "معلقو ابرز": 1796395894,
+  "مباريات الجوله": 1796395894,
+  "دوري ابطال": 1796395894,
+  "عامر الخوذيري": 1796395894,
+  "حسن العيدروس": 1796395894,
+  "خليل البلوشي": 1796395894,
+  "معلقو الجوله": 1796395888,
+  "الخامسه عشره": 1796395888,
+  "سيلتا فيغو": 1796395888,
+  "حفيظ دراجي": 1796395888
  },
  "match_glossary": {
-  "Benjamin Henrichs": 1796239366.1345062,
-  "Antonio Rüdiger": 1796239691.8563616,
-  "Arda Güler": 1796241551.800086,
-  "The German": 1796239621.2570028,
-  "Dangerous Mbappé": 1796239583.8513997,
-  "Goalkeeper Remiro": 1796240001.1600602,
-  "Premier League Matchday": 1796328478.9615374,
-  "Ali Mohamed Ali": 1796239966.7648711,
   "Stamford Bridge": 1796242889.5298767,
   "Brilliant Arda Güler": 1796239920.5797653,
   "Christian Kofane": 1796239904.527096,
@@ -809,7 +801,7 @@
   "Spotify Camp Nou": 1796243804.176433,
   "Jean-Philippe Mateta": 1796247165.6214807,
   "Nicolas Jackson": 1796244439.524451,
-  "Hafid Derradji": 1796244818.3754373,
+  "Hafid Derradji": 1796395890.1277418,
   "Harvey Barnes": 1796249886.1890457,
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
@@ -871,7 +863,7 @@
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
-  "Celta Vigo": 1796305593.0717235,
+  "Celta Vigo": 1796395890.1277418,
   "November Premier League": 1796296002.470273,
   "Real Madrid November": 1796297790.418005,
   "Premier League November": 1796299604.5700352,
@@ -879,7 +871,7 @@
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
   "Bayern Munich": 1796385112.5746417,
-  "Real Madrid": 1796382399.0098617,
+  "Real Madrid": 1796395894.7685008,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
@@ -955,11 +947,17 @@
   "Mansour Hamzi": 1796394226.1247633,
   "Miguel Crespo": 1796394226.1247633,
   "George Ilenikhena": 1796395023.2500536,
-  "João Pedro": 1796395291.2986045
+  "João Pedro": 1796395291.2986045,
+  "Amer Al-Khodhiri": 1796395894.7685008,
+  "Manchester City": 1796395894.7685008,
+  "Issam Chaouali": 1796395894.7685008,
+  "Hassan Al-Eidaroos": 1796395894.7685008,
+  "Khalil Al-Balushi": 1796395894.7685008,
+  "Ahmed Al-Balushi": 1796395890.1277418,
+  "Athletic Bilbao": 1796395890.1277418,
+  "Atlético Madrid": 1796395890.1277418
  },
  "parent_en": {
-  "393349": "Lamine Yamal dances  • Lamine Yamal dances.",
-  "393350": "Brilliant play from Lamine Yamal sets up goal  • A goal created by Lamine Yamal's trademark play.",
   "393351": "Olmo assist  • Olmo provided an assist.",
   "393352": "Barcelona double their lead against Atlético Madrid  • 50th minute: Lamine Yamal scored Barcelona's second goal, assisted by Dani Olmo, maki",
   "393353": "Barcelona lead Atlético Madrid  • Barcelona lead Atlético Madrid 2-0 in the 51st minute.",
@@ -1157,21 +1155,11 @@
   "393615": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored a brace as Al-Ittihad drew 2-2 with Al-Khaleej.",
   "393616": "Confirmed Al Ahli starting lineup",
   "393617": "Al-Ittihad draw level against Al-Khaleej  • ⚽ In the 72nd minute, Youssef En-Nesyri scored the second goal for Al-Ittihad against Al-Khaleej",
-  "393618": "João Pedro ruled out of Liverpool clash  • João Pedro remains sidelined with an injury and will miss tomorrow's match against Liverpool."
+  "393618": "João Pedro ruled out of Liverpool clash  • João Pedro remains sidelined with an injury and will miss tomorrow's match against Liverpool.",
+  "393619": "La Liga matchday 15 commentary assignments  • Barcelona vs Celta Vigo: Ahmed Al-Balushi. • Athletic Bilbao vs Real Madrid: Hafid Derradji. •",
+  "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c"
  },
  "sent_recent": {
-  "393385": {
-   "msg_id": 16814,
-   "is_media": true,
-   "src_hash": "b501f62eced0",
-   "body_hash": "22a3fb8b2668"
-  },
-  "393387": {
-   "msg_id": 16815,
-   "is_media": false,
-   "src_hash": "bad3924f54a2",
-   "body_hash": "s:aa743a0aaec8"
-  },
   "393388": {
    "msg_id": 16816,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "b3bf18daf20c",
    "body_hash": "2328135814c2"
+  },
+  "393619": {
+   "msg_id": 17042,
+   "is_media": false,
+   "src_hash": "88fa58fb5923",
+   "body_hash": "2ad29499a03d"
+  },
+  "393620": {
+   "msg_id": 17043,
+   "is_media": false,
+   "src_hash": "9fac6e746e06",
+   "body_hash": "3739c6a3828c"
   }
  },
  "daily_clubs": {
