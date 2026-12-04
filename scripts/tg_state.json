@@ -1,8 +1,6 @@
 {
- "offside": 393600,
+ "offside": 393601,
  "seen": [
-  "f5422d0de2a3",
-  "6cc3a91c5c5d",
   "f1d47c322a49",
   "b7e0ada8fe5e",
   "97f60d14006d",
@@ -300,13 +298,14 @@
   "d804a303a780",
   "fc5ef9866803",
   "e8caedbde181",
-  "bd451c058595"
+  "bd451c058595",
+  "92f06eb07222",
+  "611a01b4d532"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393350": 16797,
   "393351": 16798,
   "393352": 16799,
   "393353": 16800,
@@ -505,7 +504,8 @@
   "393597": 17020,
   "393598": 17021,
   "393599": 17022,
-  "393600": 17024
+  "393600": 17024,
+  "393601": 17025
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البريميرليغ": 1796295998,
-  "لشهر نوفمبر": 1796297787,
-  "مدرب الشهر": 1796299598,
-  "الشهر": 1796299598,
-  "تدريبات استشفاييه": 1796301082,
-  "عقب الفوز": 1796301082,
   "اللاعبين الذين": 1796301082,
   "بداوا مباراه": 1796301082,
   "بينما اكتفي": 1796301082,
@@ -753,7 +747,13 @@
   "ثلاث اسابيع": 1796386019,
   "اصابته ليست": 1796386019,
   "اول مباراه": 1796386019,
-  "العام المقبل": 1796386019
+  "العام المقبل": 1796386019,
+  "مثل بعض": 1796387215,
+  "هذه الاسيله": 1796387215,
+  "التي تطرحونها": 1796387215,
+  "حفيدي بالتاكيد": 1796387215,
+  "افضل مني": 1796387215,
+  "لاعبي": 1796387215
  },
  "match_glossary": {
   "Manchester City": 1796325788.8646162,
@@ -879,7 +879,7 @@
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
-  "Hansi Flick": 1796386022.4480577,
+  "Hansi Flick": 1796387218.1000302,
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
@@ -958,7 +958,6 @@
   "Lamine Yamal": 1796386022.4480577
  },
  "parent_en": {
-  "393326": "Goal replay for Chelsea  • Goal replay for Chelsea.",
   "393327": "Bradley Barcola late goal replay",
   "393330": "Cremonese break deadlock against Como • ⚽️ Philip Azango scored the opening goal for Cremonese in the 70th minute from the halfway line, mak",
   "393331": "Goal replay",
@@ -1157,15 +1156,10 @@
   "393597": "Gennaro Gattuso wins Serie A manager of the month",
   "393598": "Al-Ittihad lineup for Al-Khaleej match  • Al-Ittihad announced their starting lineup to face Al-Khaleej.",
   "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
-  "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res"
+  "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res",
+  "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl"
  },
  "sent_recent": {
-  "393350": {
-   "msg_id": 16797,
-   "is_media": false,
-   "src_hash": "61bc5f18de99",
-   "body_hash": "760262643c0b"
-  },
   "393351": {
    "msg_id": 16798,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "e8caedbde181",
    "body_hash": "bd451c058595"
+  },
+  "393601": {
+   "msg_id": 17025,
+   "is_media": true,
+   "src_hash": "92f06eb07222",
+   "body_hash": "611a01b4d532"
   }
  },
  "daily_clubs": {
