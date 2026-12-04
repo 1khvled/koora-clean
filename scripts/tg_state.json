@@ -1,8 +1,6 @@
 {
- "offside": 393604,
+ "offside": 393605,
  "seen": [
-  "97f60d14006d",
-  "a05899af77f5",
   "b4949843409f",
   "14fc5148eb63",
   "def12f41ab0f",
@@ -300,13 +298,14 @@
   "92f06eb07222",
   "611a01b4d532",
   "89a31ea626f5",
-  "09196bb6d58b"
+  "09196bb6d58b",
+  "8fcc7b2b5c39",
+  "938a54ba62f7"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393352": 16799,
   "393353": 16800,
   "393354": 16801,
   "393355": 16802,
@@ -505,7 +504,8 @@
   "393599": 17022,
   "393600": 17024,
   "393601": 17025,
-  "393603": 17026
+  "393603": 17026,
+  "393605": 17027
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
+   "ok": 27,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يناير": 1796311391,
-  "عضليه": 1796305295,
   "حال مغادرته": 1796309491,
   "مستعد للتعاقد": 1796309491,
   "معه بشكل": 1796309491,
@@ -596,8 +594,8 @@
   "ابها ويصبح": 1796314610,
   "الهداف التاريخي": 1796314610,
   "لدوري المحترفين": 1796314610,
-  "بدايه المباراه": 1796328477,
-  "الجوله الرابعه": 1796326370,
+  "بدايه المباراه": 1796389304,
+  "الجوله الرابعه": 1796389304,
   "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
   "فارس عوض": 1796319477,
@@ -620,7 +618,7 @@
   "الدرعييه": 1796324566,
   "الدرعيه": 1796325146,
   "الرابعه": 1796321949,
-  "بدايه": 1796328477,
+  "بدايه": 1796389304,
   "لكن يلغي": 1796323310,
   "بداعي التسلل": 1796323310,
   "بداعي": 1796323310,
@@ -651,7 +649,7 @@
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796335012,
   "نهايه": 1796335012,
-  "المباراه": 1796335012,
+  "المباراه": 1796389304,
   "الجوله الثالثه": 1796334788,
   "احمد البلوشي": 1796328477,
   "الممتاز": 1796334788,
@@ -753,12 +751,11 @@
   "الفرق الاقل": 1796387799,
   "درجه بشرط": 1796387799,
   "استيفاء الملعب": 1796387799,
-  "للشروط المطلوبه": 1796387799
+  "للشروط المطلوبه": 1796387799,
+  "راشد الدوسري": 1796389304,
+  "الجوله": 1796389304
  },
  "match_glossary": {
-  "Manchester City": 1796325788.8646162,
-  "Leeds United": 1796246876.2934637,
-  "Hull City": 1796247752.6855237,
   "Nottingham Forest": 1796247752.6855237,
   "Héctor Fort": 1796236900.5819168,
   "Rocco Reitz": 1796236896.87829,
@@ -895,7 +892,7 @@
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
-  "Saudi Pro League": 1796314614.6527357,
+  "Saudi Pro League": 1796389306.56672,
   "Al-Hilal": 1796326375.2104967,
   "Al-Daraya": 1796323295.3080616,
   "Match Kick-Off": 1796319481.4257996,
@@ -951,14 +948,16 @@
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
-  "Al-Ittihad": 1796384813.2061994,
-  "Al-Khaleej": 1796384813.2061994,
+  "Al-Ittihad": 1796389306.56672,
+  "Al-Khaleej": 1796389306.56672,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
-  "Lamine Yamal": 1796386022.4480577
+  "Lamine Yamal": 1796386022.4480577,
+  "Match Kick-off": 1796389306.56672,
+  "Raad Al-Dosari": 1796389306.56672,
+  "Prince Mohammed": 1796389306.56672
  },
  "parent_en": {
-  "393330": "Cremonese break deadlock against Como • ⚽️ Philip Azango scored the opening goal for Cremonese in the 70th minute from the halfway line, mak",
   "393331": "Goal replay",
   "393332": "Hull City 1-1 Nottingham Forest  ⚽️ Oliver McBurnie scored a penalty for Hull City. ⚽️ Ryan Yates scored, assisted by Morgan Gibbs-White.",
   "393334": "Eintracht Frankfurt 3-1 Borussia Dortmund  ⚽ Younis bin Talib scored, assisted by Jan Ozon, in the 81st minute.",
@@ -1157,15 +1156,10 @@
   "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
   "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res",
   "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl",
-  "393603": "Match dates announced  • Matches will be played from 15 to 17 December. • Fixtures take place at the lower-ranked team's stadium provided it"
+  "393603": "Match dates announced  • Matches will be played from 15 to 17 December. • Fixtures take place at the lower-ranked team's stadium provided it",
+  "393605": "Al-Khaleej vs Al-Ittihad: Match Kick-off  • Al-Khaleej face Al-Ittihad in the 14th round of the Saudi Pro League. • Broadcast on Thmanyah 1 "
  },
  "sent_recent": {
-  "393352": {
-   "msg_id": 16799,
-   "is_media": true,
-   "src_hash": "95b8610db619",
-   "body_hash": "81c1f94b5b53"
-  },
   "393353": {
    "msg_id": 16800,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "89a31ea626f5",
    "body_hash": "09196bb6d58b"
+  },
+  "393605": {
+   "msg_id": 17027,
+   "is_media": false,
+   "src_hash": "8fcc7b2b5c39",
+   "body_hash": "938a54ba62f7"
   }
  },
  "daily_clubs": {
