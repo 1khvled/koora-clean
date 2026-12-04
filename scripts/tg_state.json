@@ -1,8 +1,6 @@
 {
- "offside": 393597,
+ "offside": 393598,
  "seen": [
-  "e5f8e8b2ef4b",
-  "c3e9b7e3f86b",
   "4b6be5f45c1c",
   "7d245631636b",
   "4b43cd6936af",
@@ -300,13 +298,14 @@
   "b7c1db7a8856",
   "e2fba752a706",
   "2e7fe3984d0f",
-  "263c9cc90105"
+  "263c9cc90105",
+  "f8f66cae0096",
+  "c371de50c6e0"
  ],
  "seo_msg": 17016,
  "last_promo": 1796341649.780475,
  "post_retry": {},
  "msgmap": {
-  "393347": 16794,
   "393348": 16795,
   "393349": 16796,
   "393350": 16797,
@@ -505,7 +504,8 @@
   "393594": 17015,
   "393595": 17018,
   "393596": 17019,
-  "393597": 17020
+  "393597": 17020,
+  "393598": 17021
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796341649.780475,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بالنسبه لنا": 1796252785,
-  "ماوريسيو": 1796252785,
   "الواضح": 1796252785,
   "حاضرا وجاهز": 1796288470,
   "سيلتا فيغو": 1796305591,
@@ -612,9 +610,9 @@
   "نغوموها": 1796313982,
   "تشكيله الهلال": 1796314618,
   "الرسميه لمواجهه": 1796380294,
-  "تشكيله": 1796324597,
+  "تشكيله": 1796384808,
   "الهلال": 1796325161,
-  "الرسميه": 1796380294,
+  "الرسميه": 1796384808,
   "لمواجهه": 1796380294,
   "عبد الرزاق": 1796314610,
   "حمد الله": 1796314610,
@@ -734,7 +732,7 @@
   "الي خورخي": 1796376389,
   "سامباولي لتولي": 1796376389,
   "تدريب المنتخب": 1796376389,
-  "الاتحاد": 1796376389,
+  "الاتحاد": 1796384808,
   "صحه للانباء": 1796376687,
   "المتداوله بشان": 1796376687,
   "ضمن اهتمامات": 1796376687,
@@ -753,11 +751,11 @@
   "شهر نوفمبر": 1796382707,
   "غاتوزو": 1796382707,
   "نوفمبر": 1796382707,
-  "الكالتشيو": 1796382707
+  "الكالتشيو": 1796382707,
+  "تشكيله الاتحاد": 1796384808,
+  "الخليج": 1796384808
  },
  "match_glossary": {
-  "Antonio Nusa": 1796233354.4793794,
-  "Ezekiel Banzouzi": 1796233354.4793794,
   "Khalil Al-Balooshi": 1796234817.6294746,
   "Jarell Quansah": 1796235451.0008154,
   "Crystal Palace": 1796247188.396826,
@@ -955,10 +953,11 @@
   "Robert Lewandowski": 1796376690.984101,
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
-  "Gennaro Gattuso": 1796382711.5400054
+  "Gennaro Gattuso": 1796382711.5400054,
+  "Al-Ittihad": 1796384813.2061994,
+  "Al-Khaleej": 1796384813.2061994
  },
  "parent_en": {
-  "393321": "Chelsea defeat Crystal Palace 2-1  • Levi Colwill scored, assisted by Josh Acheampong. • Estêvão Willian scored, assisted by Valentin Barco.",
   "393322": "Late Chelsea winner against Crystal Palace  • Estêvão Willian scored in the 90+6th minute to make it 2-1 for Chelsea against Crystal Palace,",
   "393323": "Liverpool edge Sunderland 2-1  ⚽ Florian Wirtz scored, assisted by Victor Munyouth. ⚽ Wilson Esidor scored, assisted by Trey Hume. ⚽ Bradley",
   "393326": "Goal replay for Chelsea  • Goal replay for Chelsea.",
@@ -1157,15 +1156,10 @@
   "393594": "Florian Plettenberg dismisses Bayern Munich Lewandowski links  • Florian Plettenberg reports that rumors linking Robert Lewandowski with a r",
   "393595": "Paris Saint-Germain squad announced to face Toulouse  • Paris Saint-Germain released their official squad list for the upcoming fixture agai",
   "393596": "Real Madrid secure Valverde extension  • Real Madrid have officially announced the contract renewal of Federico Valverde until 2031.",
-  "393597": "Gennaro Gattuso wins Serie A manager of the month"
+  "393597": "Gennaro Gattuso wins Serie A manager of the month",
+  "393598": "Al-Ittihad lineup for Al-Khaleej match  • Al-Ittihad announced their starting lineup to face Al-Khaleej."
  },
  "sent_recent": {
-  "393347": {
-   "msg_id": 16794,
-   "is_media": false,
-   "src_hash": "d92fb8f13616",
-   "body_hash": "9194076924c5"
-  },
   "393348": {
    "msg_id": 16795,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "2e7fe3984d0f",
    "body_hash": "263c9cc90105"
+  },
+  "393598": {
+   "msg_id": 17021,
+   "is_media": true,
+   "src_hash": "f8f66cae0096",
+   "body_hash": "c371de50c6e0"
   }
  },
  "daily_clubs": {
