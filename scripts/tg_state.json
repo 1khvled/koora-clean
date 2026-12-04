@@ -1,9 +1,6 @@
 {
- "offside": 393622,
+ "offside": 393624,
  "seen": [
-  "s:c1dfd96eea8c",
-  "f3fcf3f16f43",
-  "e71fa6b708e9",
   "ee9fdd87ab35",
   "ee0f8e1d2dc6",
   "78e280a375dc",
@@ -300,13 +297,15 @@
   "0e6060d3a849",
   "bafabae674e2",
   "297f988d8243",
-  "eaa309ee1672"
+  "eaa309ee1672",
+  "265d886493cd",
+  "6fc250bbe9de",
+  "75b91d5ab070"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393390": 16818,
   "393391": 16819,
   "393392": 16820,
   "393395": 16821,
@@ -505,7 +504,8 @@
   "393619": 17042,
   "393620": 17043,
   "393621": 17044,
-  "393622": 17045
+  "393622": 17045,
+  "393624": 17046
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سبورت": 1796320004,
   "تشكيله اصدقاء": 1796321539,
   "كارلوس تيفيز": 1796321539,
   "مباراه اعتزاله": 1796321539,
@@ -599,7 +598,7 @@
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796396242,
   "نهايه": 1796392021,
-  "المباراه": 1796389304,
+  "المباراه": 1796396486,
   "الجوله الثالثه": 1796334788,
   "احمد البلوشي": 1796395888,
   "الممتاز": 1796334788,
@@ -707,9 +706,9 @@
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796394690,
-  "يوسف النصيري": 1796396242,
+  "يوسف النصيري": 1796396486,
   "التععاددل": 1796394690,
-  "النصيري": 1796395003,
+  "النصيري": 1796396486,
   "يحتسب عكسيا": 1796389882,
   "علي دانيلو": 1796389882,
   "يحتسب": 1796389882,
@@ -753,7 +752,8 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796396242
+  "الجوله الرابعه": 1796396242,
+  "رجل المباراه": 1796396486
  },
  "match_glossary": {
   "Stamford Bridge": 1796242889.5298767,
@@ -940,7 +940,7 @@
   "Raad Al-Dosari": 1796389306.56672,
   "Prince Mohammed": 1796389306.56672,
   "Ahmed Asiri": 1796389601.9687026,
-  "Youssef En-Nesyri": 1796396248.6699889,
+  "Youssef En-Nesyri": 1796396488.7210724,
   "Danilo Pereira": 1796396248.6699889,
   "Georginio Wijnaldum": 1796392026.0946138,
   "Saudi Roshan League": 1796392026.0946138,
@@ -958,7 +958,6 @@
   "Atlético Madrid": 1796395890.1277418
  },
  "parent_en": {
-  "393353": "Barcelona lead Atlético Madrid  • Barcelona lead Atlético Madrid 2-0 in the 51st minute.",
   "393357": "Double substitution made in the 52nd minute  • Barrios and Lee Kang-in came off, replaced by Cardoso and David.",
   "393358": "Barcelona goal replay",
   "393359": "Oblak denies Lamine Yamal  • Lamine Yamal came close, but Oblak made the save.",
@@ -1157,15 +1156,10 @@
   "393619": "La Liga matchday 15 commentary assignments  • Barcelona vs Celta Vigo: Ahmed Al-Balushi. • Athletic Bilbao vs Real Madrid: Hafid Derradji. •",
   "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c",
   "393621": "Al-Khaleej and Al-Ittihad share the points in a 2-2 draw  • Danilo Pereira scored an own goal for Al-Khaleej. • Mansour Hamzi scored for Al-",
-  "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo"
+  "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo",
+  "393624": "Youssef En-Nesyri named man of the match"
  },
  "sent_recent": {
-  "393390": {
-   "msg_id": 16818,
-   "is_media": true,
-   "src_hash": "e0a5caccbb67",
-   "body_hash": "e402ea0c6395"
-  },
   "393391": {
    "msg_id": 16819,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "297f988d8243",
    "body_hash": "eaa309ee1672"
+  },
+  "393624": {
+   "msg_id": 17046,
+   "is_media": true,
+   "src_hash": "6fc250bbe9de",
+   "body_hash": "75b91d5ab070"
   }
  },
  "daily_clubs": {
