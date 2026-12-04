@@ -1,8 +1,6 @@
 {
- "offside": 393636,
+ "offside": 393638,
  "seen": [
-  "d07548c1e87d",
-  "s:7b11b588d79c",
   "94956578d201",
   "9ca719d4394c",
   "1f753ce3fd90",
@@ -300,13 +298,14 @@
   "8a73dcfe853e",
   "bcb924760b81",
   "bf7ae848231d",
-  "c86ba4e35527"
+  "c86ba4e35527",
+  "46cd85a8af9a",
+  "537d476505f3"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393400": 16826,
   "393401": 16827,
   "393402": 16828,
   "393403": 16829,
@@ -505,7 +504,8 @@
   "393628": 17050,
   "393630": 17051,
   "393631": 17052,
-  "393633": 17053
+  "393633": 17053,
+  "393638": 17055
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نيفييز": 1796323582,
-  "كاملا": 1796325161,
-  "تشكيله الفريقين": 1796402583,
   "الفريقين": 1796402583,
   "مارتينيلي": 1796324518,
   "الملغي": 1796330235,
@@ -706,8 +703,8 @@
   "ثناييه": 1796399291,
   "جورج الينيخينا": 1796395003,
   "تشكيله الاهلي": 1796394983,
-  "الاهلي": 1796399303,
-  "الفيصلي": 1796399303,
+  "الاهلي": 1796403715,
+  "الفيصلي": 1796403715,
   "استمرار غياب": 1796395287,
   "الملاعب بسبب": 1796395287,
   "استمرار": 1796395287,
@@ -753,10 +750,12 @@
   "الرابعه": 1796401379,
   "تشكيله": 1796402583,
   "الرسميه": 1796402583,
-  "النصر": 1796402583
+  "النصر": 1796402583,
+  "اليكساندر ميندي": 1796403715,
+  "اليكساندر": 1796403715,
+  "ميندي": 1796403715
  },
  "match_glossary": {
-  "Bayer Leverkusen": 1796240284.4276986,
   "Christopher Nkunku": 1796240284.4276986,
   "Denzel Dumfries": 1796240682.435404,
   "Bernardo Silva": 1796240682.435404,
@@ -951,14 +950,14 @@
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418,
   "Ayoub Bouaddi": 1796396806.3085961,
-  "Al-Ahli": 1796399326.1551092,
-  "Al-Faisaly": 1796399326.1551092,
+  "Al-Ahli": 1796403717.9136662,
+  "Al-Faisaly": 1796403717.9136662,
   "Prince Abdullah Al-Faisal": 1796397707.011388,
   "Ivan Toney": 1796399326.1551092,
-  "Matteo Moretto": 1796399352.9241853
+  "Matteo Moretto": 1796399352.9241853,
+  "Alexandre Mendy": 1796403717.9136662
  },
  "parent_en": {
-  "393383": "How did they miss that chance",
   "393384": "Oblak saves Atlético Madrid",
   "393385": "A golden chance for the third goes begging",
   "393387": "David",
@@ -1157,15 +1156,10 @@
   "393628": "Al-Ahli take the lead against Al-Faisaly  • Ivan Toney scored a penalty for Al-Ahli in the 21st minute to make it 1-0.",
   "393630": "Ivan Toney brace extends Al-Ahli lead  • Ivan Toney scored his second goal to put Al-Ahli 2-0 up against Al-Faisaly.",
   "393631": "Al-Ahli double their lead against Al-Faisaly  • ⚽ Ivan Toney scored the second goal for Al-Ahli against Al-Faisaly from a penalty in the 24t",
-  "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January"
+  "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January",
+  "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal."
  },
  "sent_recent": {
-  "393400": {
-   "msg_id": 16826,
-   "is_media": false,
-   "src_hash": "s:407ab9edbd9d",
-   "body_hash": "058f11c0c6d1"
-  },
   "393401": {
    "msg_id": 16827,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "bcb924760b81",
    "body_hash": "bf7ae848231d"
+  },
+  "393638": {
+   "msg_id": 17055,
+   "is_media": false,
+   "src_hash": "46cd85a8af9a",
+   "body_hash": "537d476505f3"
   }
  },
  "daily_clubs": {
