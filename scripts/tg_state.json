@@ -1,8 +1,6 @@
 {
- "offside": 393640,
+ "offside": 393641,
  "seen": [
-  "1f753ce3fd90",
-  "09cba0419576",
   "0c50b6e68938",
   "76369660d043",
   "ebbbc8afff5c",
@@ -300,13 +298,14 @@
   "46cd85a8af9a",
   "537d476505f3",
   "2f8cb9a2e03a",
-  "2f8491ae5d42"
+  "2f8491ae5d42",
+  "3247b14c2ebe",
+  "74821b3853ca"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393402": 16828,
   "393403": 16829,
   "393404": 16830,
   "393407": 16833,
@@ -505,7 +504,8 @@
   "393631": 17052,
   "393633": 17053,
   "393638": 17055,
-  "393639": 17056
+  "393639": 17056,
+  "393641": 17057
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -562,7 +562,7 @@
   "وضع سيناريوهات": 1796325775,
   "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
-  "نهايه المباراه": 1796396242,
+  "نهايه المباراه": 1796404581,
   "نهايه": 1796401379,
   "المباراه": 1796396486,
   "الجوله الثالثه": 1796334788,
@@ -718,7 +718,7 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796401379,
+  "الجوله الرابعه": 1796404581,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796396801,
@@ -729,7 +729,7 @@
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
-  "ايفان توني": 1796401379,
+  "ايفان توني": 1796404581,
   "ايفان": 1796399303,
   "مستعد لدفع": 1796399349,
   "مستعد": 1796399349,
@@ -751,8 +751,8 @@
   "علي فرصه": 1796404145,
   "تغير مستقبلهم": 1796404145,
   "مصر والخارج": 1796404145,
-  "الكسندر ميندي": 1796404053,
-  "ثيو بونغوندا": 1796404053,
+  "الكسندر ميندي": 1796404581,
+  "ثيو بونغوندا": 1796404581,
   "الكسندر": 1796404053
  },
  "match_glossary": {
@@ -949,16 +949,15 @@
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418,
   "Ayoub Bouaddi": 1796396806.3085961,
-  "Al-Ahli": 1796404096.968059,
-  "Al-Faisaly": 1796404096.968059,
+  "Al-Ahli": 1796404584.6827595,
+  "Al-Faisaly": 1796404584.6827595,
   "Prince Abdullah Al-Faisal": 1796397707.011388,
-  "Ivan Toney": 1796399326.1551092,
+  "Ivan Toney": 1796404584.6827595,
   "Matteo Moretto": 1796399352.9241853,
-  "Alexandre Mendy": 1796404096.968059,
-  "Théo Bongonda": 1796404096.968059
+  "Alexandre Mendy": 1796404584.6827595,
+  "Théo Bongonda": 1796404584.6827595
  },
  "parent_en": {
-  "393385": "A golden chance for the third goes begging",
   "393387": "David",
   "393388": "Goal ruled out",
   "393389": "Goal officially ruled out  • The goal has been officially disallowed.",
@@ -1157,15 +1156,10 @@
   "393631": "Al-Ahli double their lead against Al-Faisaly  • ⚽ Ivan Toney scored the second goal for Al-Ahli against Al-Faisaly from a penalty in the 24t",
   "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January",
   "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal.",
-  "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon"
+  "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon",
+  "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda."
  },
  "sent_recent": {
-  "393402": {
-   "msg_id": 16828,
-   "is_media": true,
-   "src_hash": "b401dedac2ce",
-   "body_hash": "bb2ac087e0b0"
-  },
   "393403": {
    "msg_id": 16829,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "2f8cb9a2e03a",
    "body_hash": "2f8491ae5d42"
+  },
+  "393641": {
+   "msg_id": 17057,
+   "is_media": true,
+   "src_hash": "3247b14c2ebe",
+   "body_hash": "74821b3853ca"
   }
  },
  "daily_clubs": {
