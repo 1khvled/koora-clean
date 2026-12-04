@@ -1,8 +1,6 @@
 {
- "offside": 393645,
+ "offside": 393650,
  "seen": [
-  "c5d0a56f3cc6",
-  "ea209b777d58",
   "0e77ee916056",
   "92614ffc5ed4",
   "723c5cd7e4bf",
@@ -300,13 +298,14 @@
   "151053d02bb6",
   "680a015e1c51",
   "a784d04c7743",
-  "b4f2c8b4b283"
+  "b4f2c8b4b283",
+  "baccffdf78bf",
+  "504181afce3d"
  ],
  "seo_msg": 17062,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393409": 16835,
   "393410": 16836,
   "393411": 16837,
   "393412": 16838,
@@ -505,7 +504,8 @@
   "393642": 17058,
   "393643": 17059,
   "393644": 17060,
-  "393645": 17061
+  "393645": 17061,
+  "393650": 17064
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
+   "ok": 38,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "احمد البلوشي": 1796395888,
-  "الممتاز": 1796334788,
-  "غازي العمري": 1796328466,
   "القناه": 1796328466,
   "كينغ يضيع": 1796328723,
   "بغرابه": 1796328723,
@@ -727,8 +724,8 @@
   "الثثانيي الاهلي": 1796399291,
   "ثناييه ايفان": 1796399291,
   "الرابعه": 1796408491,
-  "تشكيله": 1796402583,
-  "الرسميه": 1796402583,
+  "تشكيله": 1796409142,
+  "الرسميه": 1796409142,
   "النصر": 1796408491,
   "اليكساندر ميندي": 1796403715,
   "اليكساندر": 1796403715,
@@ -753,7 +750,10 @@
   "اليانز ارينا": 1796408782,
   "قبل مواجهه": 1796408782,
   "اليانز": 1796408782,
-  "ارينا": 1796408782
+  "ارينا": 1796408782,
+  "الرسميه لمواجهه": 1796409142,
+  "لمواجهه": 1796409142,
+  "بادربورن": 1796409142
  },
  "match_glossary": {
   "Antuniyu Rudighir": 1796241545.212045,
@@ -855,7 +855,7 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796408785.1692219,
+  "Bayern Munich": 1796409149.58585,
   "Real Madrid": 1796395894.7685008,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
@@ -958,7 +958,6 @@
   "Allianz Arena": 1796408785.1692219
  },
  "parent_en": {
-  "393391": "Dani Olmo shot blocked",
   "393392": "Newcastle second goal against Manchester United",
   "393397": "Newcastle United double their lead over Manchester United  • 85th minute: Harvey Barnes scored the second goal for Newcastle United against ",
   "393398": "Goal replay for Newcastle",
@@ -1157,15 +1156,10 @@
   "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
   "393643": "Al‑Nassr vs Al‑Qadsiah kick off in Saudi Pro League  • Al‑Nassr take on Al‑Qadsiah at Al‑Oula Park, broadcast on 8 1 and 8 app, commentary b",
   "393644": "Half-time stalemate in Saudi Pro League • Al-Nassr and Al-Qadsiah go in level at 0-0 in the first half.",
-  "393645": "Bayern Munich arrival at the Allianz Arena  • Bayern Munich players arrived at the Allianz Arena ahead of their match against Paderborn."
+  "393645": "Bayern Munich arrival at the Allianz Arena  • Bayern Munich players arrived at the Allianz Arena ahead of their match against Paderborn.",
+  "393650": "Bayern Munich starting lineup against Paderborn"
  },
  "sent_recent": {
-  "393409": {
-   "msg_id": 16835,
-   "is_media": true,
-   "src_hash": "a56125665e94",
-   "body_hash": "3db9ccc7cab7"
-  },
   "393410": {
    "msg_id": 16836,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a784d04c7743",
    "body_hash": "b4f2c8b4b283"
+  },
+  "393650": {
+   "msg_id": 17064,
+   "is_media": true,
+   "src_hash": "baccffdf78bf",
+   "body_hash": "504181afce3d"
   }
  },
  "daily_clubs": {
