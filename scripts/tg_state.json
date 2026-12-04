@@ -1,8 +1,6 @@
 {
- "offside": 393599,
+ "offside": 393600,
  "seen": [
-  "4b43cd6936af",
-  "18382e809591",
   "f5422d0de2a3",
   "6cc3a91c5c5d",
   "f1d47c322a49",
@@ -300,13 +298,14 @@
   "f8f66cae0096",
   "c371de50c6e0",
   "d804a303a780",
-  "fc5ef9866803"
+  "fc5ef9866803",
+  "e8caedbde181",
+  "bd451c058595"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393349": 16796,
   "393350": 16797,
   "393351": 16798,
   "393352": 16799,
@@ -505,7 +504,8 @@
   "393596": 17019,
   "393597": 17020,
   "393598": 17021,
-  "393599": 17022
+  "393599": 17022,
+  "393600": 17024
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اراحته": 1796288470,
-  "المرشحون لجايزه": 1796299598,
-  "افضل لاعب": 1796297787,
-  "البريميرليغ لشهر": 1796299598,
-  "المرشحون": 1796299598,
-  "لجايزه": 1796299598,
   "البريميرليغ": 1796295998,
   "لشهر نوفمبر": 1796297787,
   "مدرب الشهر": 1796299598,
@@ -753,10 +747,15 @@
   "المهتمه للتعاقد": 1796385108,
   "يضم عقد": 1796385108,
   "جزاييا مقابل": 1796385108,
-  "مليون يورو": 1796385108
+  "مليون يورو": 1796385108,
+  "غياب لامين": 1796386019,
+  "اسبوعين الي": 1796386019,
+  "ثلاث اسابيع": 1796386019,
+  "اصابته ليست": 1796386019,
+  "اول مباراه": 1796386019,
+  "العام المقبل": 1796386019
  },
  "match_glossary": {
-  "Crystal Palace": 1796247188.396826,
   "Manchester City": 1796325788.8646162,
   "Leeds United": 1796246876.2934637,
   "Hull City": 1796247752.6855237,
@@ -854,7 +853,7 @@
   "Serhou Guirassy": 1796247917.9723234,
   "Jan Ozon": 1796247870.7073953,
   "Philip Azango": 1796247669.3744447,
-  "Lamine Yamal's": 1796253096.3674076,
+  "Lamine Yamal's": 1796386022.4480577,
   "Younes Bentaleb": 1796248046.7005696,
   "Younis Ben Taleb": 1796248007.5199792,
   "Jonathan Borkart": 1796248007.5199792,
@@ -880,7 +879,7 @@
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
-  "Hansi Flick": 1796288474.357968,
+  "Hansi Flick": 1796386022.4480577,
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
@@ -955,10 +954,10 @@
   "Al-Ittihad": 1796384813.2061994,
   "Al-Khaleej": 1796384813.2061994,
   "Dayot Upamecano": 1796385112.5746417,
-  "The French": 1796385112.5746417
+  "The French": 1796385112.5746417,
+  "Lamine Yamal": 1796386022.4480577
  },
  "parent_en": {
-  "393323": "Liverpool edge Sunderland 2-1  ⚽ Florian Wirtz scored, assisted by Victor Munyouth. ⚽ Wilson Esidor scored, assisted by Trey Hume. ⚽ Bradley",
   "393326": "Goal replay for Chelsea  • Goal replay for Chelsea.",
   "393327": "Bradley Barcola late goal replay",
   "393330": "Cremonese break deadlock against Como • ⚽️ Philip Azango scored the opening goal for Cremonese in the 70th minute from the halfway line, mak",
@@ -1157,15 +1156,10 @@
   "393596": "Real Madrid secure Valverde extension  • Real Madrid have officially announced the contract renewal of Federico Valverde until 2031.",
   "393597": "Gennaro Gattuso wins Serie A manager of the month",
   "393598": "Al-Ittihad lineup for Al-Khaleej match  • Al-Ittihad announced their starting lineup to face Al-Khaleej.",
-  "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. "
+  "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
+  "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res"
  },
  "sent_recent": {
-  "393349": {
-   "msg_id": 16796,
-   "is_media": false,
-   "src_hash": "d72e28a1dc83",
-   "body_hash": "1f31257a7398"
-  },
   "393350": {
    "msg_id": 16797,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d804a303a780",
    "body_hash": "fc5ef9866803"
+  },
+  "393600": {
+   "msg_id": 17024,
+   "is_media": true,
+   "src_hash": "e8caedbde181",
+   "body_hash": "bd451c058595"
   }
  },
  "daily_clubs": {
