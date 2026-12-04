@@ -1,10 +1,6 @@
 {
- "offside": 393732,
+ "offside": 393734,
  "seen": [
-  "63461c911dca",
-  "932d7da3062c",
-  "5654cf368304",
-  "4091a0885fda",
   "6812c6312d16",
   "f894ebb7a554",
   "e45d1b62dc80",
@@ -300,14 +296,16 @@
   "090be530e4e4",
   "1f2ef79e4596",
   "6d6a067dc82a",
-  "ff18a8946d08"
+  "ff18a8946d08",
+  "256ab0ba95c3",
+  "a353307bec46",
+  "3aba4bcb864a",
+  "41847bb81659"
  ],
  "seo_msg": 17128,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393486": 16907,
-  "393488": 16908,
   "393489": 16909,
   "393491": 16912,
   "393492": 16913,
@@ -505,7 +503,9 @@
   "393727": 17132,
   "393728": 17133,
   "393729": 17134,
-  "393732": 17135
+  "393732": 17135,
+  "393733": 17136,
+  "393734": 17137
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 15
+   "ok": 43,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 49
+   "ok": 10,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بيريرا": 1796390182,
-  "جيورجينهو فاينالدوم": 1796390210,
   "دانيلو بيريرا": 1796396242,
   "جيورجينهو فينالدوم": 1796392021,
   "الثثانيي الخليج": 1796393794,
@@ -592,7 +590,7 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796416657,
+  "الجوله الرابعه": 1796420484,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796404900,
@@ -690,16 +688,16 @@
   "الفرصه": 1796411835,
   "الحمدان يضيع": 1796411810,
   "توجد ركله": 1796411800,
-  "نهايه المباراه": 1796419602,
-  "نهايه": 1796419602,
-  "المباراه": 1796419602,
+  "نهايه المباراه": 1796420504,
+  "نهايه": 1796420504,
+  "المباراه": 1796420504,
   "الجوله الثانيه": 1796419602,
   "منقوله عبر": 1796413896,
   "محمد حسين": 1796412712,
   "تشكيله الفريقين": 1796412702,
   "الفريقين": 1796412702,
   "بولونيا": 1796417503,
-  "الجوله الثالثه": 1796416643,
+  "الجوله الثالثه": 1796420504,
   "ضاع التعادل": 1796413701,
   "بادربورن بالعارضه": 1796413701,
   "التعادل": 1796413701,
@@ -730,7 +728,7 @@
   "تولوز": 1796417503,
   "ثناييه توريسس": 1796415403,
   "باريس": 1796415734,
-  "نونو مينديش": 1796416643,
+  "نونو مينديش": 1796420504,
   "مينديش": 1796415709,
   "الثانيه": 1796415694,
   "جول \r\n\r\nتوماسسوو": 1796416395,
@@ -739,7 +737,7 @@
   "بوبيغا": 1796416395,
   "بولونييا": 1796416395,
   "روومما": 1796417792,
-  "توماسو بوبيغا": 1796416657,
+  "توماسو بوبيغا": 1796420484,
   "الثالثه": 1796416643,
   "احتسب عكسيا": 1796417186,
   "علي مارك": 1796417186,
@@ -753,12 +751,11 @@
   "ججزاء": 1796417792,
   "مايولوو بالانذار": 1796418693,
   "مايولوو": 1796418693,
-  "بالانذار": 1796418693
+  "بالانذار": 1796418693,
+  "مارك ماكنزي": 1796420504,
+  "لمشاهده الاهداف": 1796420484
  },
  "match_glossary": {
-  "Iliman Ndiaye": 1796246876.2934637,
-  "Mamelodi Sundowns": 1796242613.9082665,
-  "African Club": 1796242613.9082665,
   "Victor Muñoz": 1796243019.959525,
   "Trey Hume": 1796247197.3363066,
   "Oliver McBurnie": 1796247752.6855237,
@@ -899,7 +896,7 @@
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796417505.7307448,
+  "Paris Saint-Germain": 1796420506.9633198,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
   "Al-Ittihad": 1796396248.6699889,
@@ -951,15 +948,16 @@
   "Lennart Karl": 1796419607.3110642,
   "Prolific French": 1796413920.8012896,
   "Stadio Renato Dall'Ara": 1796413899.841812,
-  "Ferran Torres": 1796416647.5119367,
+  "Ferran Torres": 1796420506.9633198,
   "Paris Saint-Germain's": 1796415728.3668377,
-  "Nuno Mendes": 1796416647.5119367,
-  "Tommaso Pobega": 1796416659.2072964,
-  "French Ligue": 1796416647.5119367
+  "Nuno Mendes": 1796420506.9633198,
+  "Tommaso Pobega": 1796420488.6276796,
+  "French Ligue": 1796416647.5119367,
+  "Mark McKenzie": 1796420506.9633198,
+  "Senny Mayulu": 1796420506.9633198,
+  "Donyell Malen": 1796420488.6276796
  },
  "parent_en": {
-  "393474": "Arsenal draw four on the bounce  • Newcastle United 2-2 Arsenal. • Arsenal 1-1 Borussia Dortmund. • Arsenal 2-2 Manchester City. • Brentford",
-  "393475": "Arsenal lead shrinks after three draws  • Arsenal's lead at the top of the Premier League is down to four points over Manchester City and fi",
   "393476": "Pedri praises Lamine Yamal defensive shift  • Pedri hailed Lamine Yamal as a very smart player, noting that while he does not always need to",
   "393477": "Manchester United fail to keep clean sheet in first 13 Premier League games",
   "393478": "Mikel Arteta fumes after defensive lapse  • Mikel Arteta admitted his side trained on the exact scenario they conceded from this morning, ye",
@@ -1157,21 +1155,11 @@
   "393722": "Malen misses chance",
   "393725": "Michael Olise. 😶🌫️😶🌫️",
   "393727": "Olise sent off after second yellow  • Olise was sent off following a second yellow card.",
-  "393732": "Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl."
+  "393732": "Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl.",
+  "393733": "Bologna edge Roma in Serie A clash  • Tommaso Pobega scored twice to give Bologna a 1-0 win against Roma. • Donyell Malen featured in the ma",
+  "393734": "Paris Saint-Germain secure victory over Toulouse  • Paris Saint-Germain beat Toulouse 2-0 in Ligue 1. • Mark McKenzie scored an own goal. • "
  },
  "sent_recent": {
-  "393486": {
-   "msg_id": 16907,
-   "is_media": true,
-   "src_hash": "34f652a2e9ca",
-   "body_hash": "dba30b6222b4"
-  },
-  "393488": {
-   "msg_id": 16908,
-   "is_media": true,
-   "src_hash": "d5e351bd6a8c",
-   "body_hash": "c2431d1a0b0e"
-  },
   "393489": {
    "msg_id": 16909,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "6d6a067dc82a",
    "body_hash": "ff18a8946d08"
+  },
+  "393733": {
+   "msg_id": 17136,
+   "is_media": true,
+   "src_hash": "256ab0ba95c3",
+   "body_hash": "a353307bec46"
+  },
+  "393734": {
+   "msg_id": 17137,
+   "is_media": true,
+   "src_hash": "3aba4bcb864a",
+   "body_hash": "41847bb81659"
   }
  },
  "daily_clubs": {
