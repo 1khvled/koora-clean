@@ -1,8 +1,6 @@
 {
- "offside": 393593,
+ "offside": 393594,
  "seen": [
-  "a56125665e94",
-  "3db9ccc7cab7",
   "54387c980a81",
   "27d7de881ad1",
   "44fce6f5356b",
@@ -300,13 +298,14 @@
   "64c5e8b89c33",
   "d2b5b6dfdea2",
   "8ffd3b268adc",
-  "4adfd796198f"
+  "4adfd796198f",
+  "95e58b454550",
+  "e52ce82de10c"
  ],
- "seo_msg": 16994,
+ "seo_msg": 17016,
  "last_promo": 1796341649.780475,
  "post_retry": {},
  "msgmap": {
-  "393342": 16790,
   "393343": 16791,
   "393345": 16792,
   "393346": 16793,
@@ -505,7 +504,8 @@
   "393589": 17009,
   "393591": 17010,
   "393592": 17013,
-  "393593": 17014
+  "393593": 17014,
+  "393594": 17015
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796341649.780475,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تمريرات حاسمه": 1796252183,
-  "اضاع هذه": 1796252483,
-  "الفرصه": 1796252483,
   "مباراه": 1796252483,
   "سبب عدم": 1796252476,
   "ومبويمو اساسيين": 1796252476,
@@ -750,12 +747,15 @@
   "الي خورخي": 1796376389,
   "سامباولي لتولي": 1796376389,
   "تدريب المنتخب": 1796376389,
-  "الاتحاد": 1796376389
+  "الاتحاد": 1796376389,
+  "صحه للانباء": 1796376687,
+  "المتداوله بشان": 1796376687,
+  "ضمن اهتمامات": 1796376687,
+  "يبدي اهتماما": 1796376687,
+  "ولم يعرض": 1796376687,
+  "فلوريان": 1796376687
  },
  "match_glossary": {
-  "Xavi Espart": 1796215595.6154184,
-  "Roony Bardghji": 1796215595.6154184,
-  "The Appeals Committee": 1796217820.2230613,
   "Giovanni Leoni": 1796223814.4053457,
   "Milan November Player": 1796231922.5616424,
   "Moussa Diaby": 1796232255.6734,
@@ -898,7 +898,7 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796310103.9984202,
+  "Bayern Munich": 1796376690.984101,
   "Real Madrid": 1796311399.934793,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
@@ -952,10 +952,12 @@
   "Sol Campbell": 1796373098.4791656,
   "Algerian Football Federation": 1796376393.4499483,
   "Jorge Sampaoli": 1796376393.4499483,
-  "The Algerian Football": 1796376393.4499483
+  "The Algerian Football": 1796376393.4499483,
+  "Florian Plettenberg": 1796376690.984101,
+  "Bayern Munich Lewandowski": 1796376690.984101,
+  "Robert Lewandowski": 1796376690.984101
  },
  "parent_en": {
-  "393317": "Barcola",
   "393318": "Barcola  ⚽ Barcola scored for Coventry City.",
   "393319": "No assist recorded",
   "393320": "Late Liverpool winner against Sunderland  • ⚽️ Bradley Barcola scored the second goal for Liverpool against Sunderland in the 90+5th minute,",
@@ -1154,15 +1156,10 @@
   "393589": "Liverpool leaning towards permanent Ronald Araújo deal  • Liverpool are strongly leaning towards triggering the purchase option in Ronald Ar",
   "393591": "De Zerbi backs Omar Marmoush  • Roberto De Zerbi stated that Omar Marmoush is capable of playing much better than he has shown so far.",
   "393592": "Cesc Fàbregas enters Premier League Hall of Fame  • Cesc Fàbregas has been inducted into the Premier League Hall of Fame for 2026 alongside ",
-  "393593": "Algerian Football Federation makes offer to Jorge Sampaoli  • The Algerian Football Federation has submitted an official offer to Jorge Samp"
+  "393593": "Algerian Football Federation makes offer to Jorge Sampaoli  • The Algerian Football Federation has submitted an official offer to Jorge Samp",
+  "393594": "Florian Plettenberg dismisses Bayern Munich Lewandowski links  • Florian Plettenberg reports that rumors linking Robert Lewandowski with a r"
  },
  "sent_recent": {
-  "393342": {
-   "msg_id": 16790,
-   "is_media": true,
-   "src_hash": "bc6ff4a56f47",
-   "body_hash": "80f7b872ef73"
-  },
   "393343": {
    "msg_id": 16791,
    "is_media": true,
@@ -2356,6 +2353,12 @@
    "is_media": true,
    "src_hash": "8ffd3b268adc",
    "body_hash": "4adfd796198f"
+  },
+  "393594": {
+   "msg_id": 17015,
+   "is_media": true,
+   "src_hash": "95e58b454550",
+   "body_hash": "e52ce82de10c"
   }
  },
  "daily_clubs": {
