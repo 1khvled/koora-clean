@@ -1,12 +1,6 @@
 {
- "offside": 393629,
+ "offside": 393633,
  "seen": [
-  "5f4aa0821704",
-  "7717424d3455",
-  "15331ac5a525",
-  "b34aa770f181",
-  "40f14ed4578a",
-  "9c71b0fe5cb1",
   "078f3f6b3610",
   "d07548c1e87d",
   "s:7b11b588d79c",
@@ -300,15 +294,18 @@
   "27c9d62a420f",
   "248331a5c63d",
   "4df4d22c63bc",
-  "958740a8bd78"
+  "958740a8bd78",
+  "35d9a87ee36d",
+  "ed2f290f298c",
+  "38cff8a51e19",
+  "8a73dcfe853e",
+  "bcb924760b81",
+  "bf7ae848231d"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393397": 16823,
-  "393398": 16824,
-  "393399": 16825,
   "393400": 16826,
   "393401": 16827,
   "393402": 16828,
@@ -505,7 +502,10 @@
   "393625": 17047,
   "393626": 17048,
   "393627": 17049,
-  "393628": 17050
+  "393628": 17050,
+  "393630": 17051,
+  "393631": 17052,
+  "393633": 17053
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 13
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الدرعيه": 1796325146,
-  "الرابعه": 1796321949,
-  "بدايه": 1796397705,
-  "لكن يلغي": 1796323310,
-  "بداعي التسلل": 1796323310,
-  "بداعي": 1796323310,
-  "التسلل": 1796323310,
   "روبن نيفيز": 1796326370,
   "نيفيز": 1796323605,
   "اسيسست روبن": 1796323582,
@@ -671,7 +664,7 @@
   "المهتمه للتعاقد": 1796385108,
   "يضم عقد": 1796385108,
   "جزاييا مقابل": 1796385108,
-  "مليون يورو": 1796385108,
+  "مليون يورو": 1796399349,
   "غياب لامين": 1796386019,
   "اسبوعين الي": 1796386019,
   "ثلاث اسابيع": 1796386019,
@@ -709,16 +702,16 @@
   "جيورجينهو فينالدوم": 1796392021,
   "الثثانيي الخليج": 1796393794,
   "منصور حمزي": 1796396242,
-  "الثثانيي": 1796393794,
+  "الثثانيي": 1796399291,
   "منصور": 1796394195,
   "ميغيل كريسبو": 1796396242,
   "ميغيل": 1796394195,
   "ثناييه يوسف": 1796394690,
-  "ثناييه": 1796394690,
+  "ثناييه": 1796399291,
   "جورج الينيخينا": 1796395003,
   "تشكيله الاهلي": 1796394983,
-  "الاهلي": 1796398818,
-  "الفيصلي": 1796398818,
+  "الاهلي": 1796399303,
+  "الفيصلي": 1796399303,
   "استمرار غياب": 1796395287,
   "الملاعب بسبب": 1796395287,
   "استمرار": 1796395287,
@@ -752,11 +745,17 @@
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
-  "ايفان توني": 1796398818,
-  "ايفان": 1796398818
+  "ايفان توني": 1796399303,
+  "ايفان": 1796399303,
+  "مستعد لدفع": 1796399349,
+  "مستعد": 1796399349,
+  "مليون": 1796399349,
+  "للتعاقد": 1796399349,
+  "يناير": 1796399349,
+  "الثثانيي الاهلي": 1796399291,
+  "ثناييه ايفان": 1796399291
  },
  "match_glossary": {
-  "Young Player": 1796240294.8138232,
   "Bayer Leverkusen": 1796240284.4276986,
   "Christopher Nkunku": 1796240284.4276986,
   "Denzel Dumfries": 1796240682.435404,
@@ -952,15 +951,13 @@
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418,
   "Ayoub Bouaddi": 1796396806.3085961,
-  "Al-Ahli": 1796398847.208806,
-  "Al-Faisaly": 1796398847.208806,
+  "Al-Ahli": 1796399326.1551092,
+  "Al-Faisaly": 1796399326.1551092,
   "Prince Abdullah Al-Faisal": 1796397707.011388,
-  "Ivan Toney": 1796398847.208806
+  "Ivan Toney": 1796399326.1551092,
+  "Matteo Moretto": 1796399352.9241853
  },
  "parent_en": {
-  "393362": "Lamine Yamal",
-  "393363": "Cremonese score a second against Como  • Tommaso Berti scored Cremonese's second goal in the 88th minute, assisted by David Stückler, making",
-  "393382": "Lamine Yamal goal from every angle  • Lamine Yamal was substituted off.",
   "393383": "How did they miss that chance",
   "393384": "Oblak saves Atlético Madrid",
   "393385": "A golden chance for the third goes begging",
@@ -1157,27 +1154,12 @@
   "393625": "Ayoub Bouaddi wins Manchester City award  • Ayoub Bouaddi was voted Manchester City player of the month for November.",
   "393626": "Al-Ahli vs Al-Faisaly: Match Kick-Off  • Al-Ahli take on Al-Faisaly in the Saudi Pro League's 14th round. • The match is broadcast on Thmany",
   "393627": "Al-Ahli lead Al-Faisaly  • Ivan Toney scored the first goal for Al-Ahli against Al-Faisaly, making it 1-0.",
-  "393628": "Al-Ahli take the lead against Al-Faisaly  • Ivan Toney scored a penalty for Al-Ahli in the 21st minute to make it 1-0."
+  "393628": "Al-Ahli take the lead against Al-Faisaly  • Ivan Toney scored a penalty for Al-Ahli in the 21st minute to make it 1-0.",
+  "393630": "Ivan Toney brace extends Al-Ahli lead  • Ivan Toney scored his second goal to put Al-Ahli 2-0 up against Al-Faisaly.",
+  "393631": "Al-Ahli double their lead against Al-Faisaly  • ⚽ Ivan Toney scored the second goal for Al-Ahli against Al-Faisaly from a penalty in the 24t",
+  "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January"
  },
  "sent_recent": {
-  "393397": {
-   "msg_id": 16823,
-   "is_media": true,
-   "src_hash": "c29fb5752a34",
-   "body_hash": "6b4cdccbc25b"
-  },
-  "393398": {
-   "msg_id": 16824,
-   "is_media": true,
-   "src_hash": "6e4ce85d947d",
-   "body_hash": "6f8d2ae875f4"
-  },
-  "393399": {
-   "msg_id": 16825,
-   "is_media": false,
-   "src_hash": "b073df2ea96e",
-   "body_hash": "aaf361311be8"
-  },
   "393400": {
    "msg_id": 16826,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "4df4d22c63bc",
    "body_hash": "958740a8bd78"
+  },
+  "393630": {
+   "msg_id": 17051,
+   "is_media": false,
+   "src_hash": "35d9a87ee36d",
+   "body_hash": "ed2f290f298c"
+  },
+  "393631": {
+   "msg_id": 17052,
+   "is_media": true,
+   "src_hash": "38cff8a51e19",
+   "body_hash": "8a73dcfe853e"
+  },
+  "393633": {
+   "msg_id": 17053,
+   "is_media": true,
+   "src_hash": "bcb924760b81",
+   "body_hash": "bf7ae848231d"
   }
  },
  "daily_clubs": {
