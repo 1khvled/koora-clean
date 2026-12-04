@@ -1,12 +1,6 @@
 {
- "offside": 393719,
+ "offside": 393722,
  "seen": [
-  "deafd13326f7",
-  "3dc42a258799",
-  "72ee8ba412b4",
-  "31c4880d79ba",
-  "f71afb54b904",
-  "3157abb51fe7",
   "822b4f446283",
   "6e060cef1373",
   "a8390f36283e",
@@ -300,15 +294,18 @@
   "bb13bef2ba7d",
   "22f20ce17151",
   "39a3e75df227",
-  "d79dc4591dd2"
+  "d79dc4591dd2",
+  "199976fa7d2a",
+  "cf3b4fe6a8e5",
+  "s:a750bcf772d2",
+  "1e9e676ac86d",
+  "50ed7762b727",
+  "3dc6d2581d1f"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393477": 16898,
-  "393478": 16899,
-  "393479": 16900,
   "393480": 16901,
   "393481": 16902,
   "393482": 16903,
@@ -505,7 +502,10 @@
   "393716": 17121,
   "393717": 17122,
   "393718": 17123,
-  "393719": 17124
+  "393719": 17124,
+  "393720": 17125,
+  "393721": 17126,
+  "393722": 17127
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 13
+   "ok": 41,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
+   "ok": 17,
    "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يوسف النصيري": 1796396486,
-  "التععاددل": 1796394690,
-  "النصيري": 1796396486,
-  "يحتسب عكسيا": 1796389882,
-  "علي دانيلو": 1796389882,
   "يحتسب": 1796389882,
   "عكسيا": 1796417186,
   "دانيلو": 1796390182,
@@ -746,14 +741,19 @@
   "توماسسوو": 1796416395,
   "بوبيغا": 1796416395,
   "بولونييا": 1796416395,
-  "روومما": 1796416395,
+  "روومما": 1796417792,
   "توماسو بوبيغا": 1796416657,
   "الثالثه": 1796416643,
   "احتسب عكسيا": 1796417186,
   "علي مارك": 1796417186,
   "احتسب": 1796417186,
   "ماكنزي": 1796417186,
-  "لمباراتي": 1796417503
+  "لمباراتي": 1796417503,
+  "ضيعها الهولندي": 1796417803,
+  "ضيعها": 1796417803,
+  "الهولندي": 1796417803,
+  "ججزاء روومما": 1796417792,
+  "ججزاء": 1796417792
  },
  "match_glossary": {
   "Iliman Ndiaye": 1796246876.2934637,
@@ -958,9 +958,6 @@
   "French Ligue": 1796416647.5119367
  },
  "parent_en": {
-  "393462": "Lamine Yamal named man of the match",
-  "393463": "End",
-  "393467": "Manchester United sets unwanted club record  • Manchester United registered their lowest points tally after 13 Premier League games since th",
   "393471": "Abou Trika comments on Ademi  • Abou Trika told Ademi: \"You want a couple of slaps, kid.\"",
   "393472": "Oblak hails Barcelona as the current best team  • Oblak stated that Barcelona are the best team right now.",
   "393473": "Luke Shaw slams Manchester United league position  • Luke Shaw admitted that Manchester United do not deserve to be sitting second from bott",
@@ -1157,27 +1154,12 @@
   "393716": "Bologna lead Roma at the break  • Tommaso Pobega scored to put Bologna 1-0 up against Roma.",
   "393717": "Second half underway",
   "393718": "Paris Saint-Germain opener credited as own goal",
-  "393719": "Second half kicks off in Paris Saint-Germain and Toulouse, and Roma and Bologna matches"
+  "393719": "Second half kicks off in Paris Saint-Germain and Toulouse, and Roma and Bologna matches",
+  "393720": "Penalty awarded to Roma",
+  "393721": "Missed chance",
+  "393722": "Malen misses chance"
  },
  "sent_recent": {
-  "393477": {
-   "msg_id": 16898,
-   "is_media": true,
-   "src_hash": "66760c883654",
-   "body_hash": "12183ee189b2"
-  },
-  "393478": {
-   "msg_id": 16899,
-   "is_media": true,
-   "src_hash": "8fce2ad61218",
-   "body_hash": "b9cc226b8c07"
-  },
-  "393479": {
-   "msg_id": 16900,
-   "is_media": true,
-   "src_hash": "72d2e2f571a6",
-   "body_hash": "c30114a878ad"
-  },
   "393480": {
    "msg_id": 16901,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "39a3e75df227",
    "body_hash": "d79dc4591dd2"
+  },
+  "393720": {
+   "msg_id": 17125,
+   "is_media": false,
+   "src_hash": "199976fa7d2a",
+   "body_hash": "cf3b4fe6a8e5"
+  },
+  "393721": {
+   "msg_id": 17126,
+   "is_media": false,
+   "src_hash": "s:a750bcf772d2",
+   "body_hash": "1e9e676ac86d"
+  },
+  "393722": {
+   "msg_id": 17127,
+   "is_media": false,
+   "src_hash": "50ed7762b727",
+   "body_hash": "3dc6d2581d1f"
   }
  },
  "daily_clubs": {
