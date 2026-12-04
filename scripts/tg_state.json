@@ -1,10 +1,6 @@
 {
- "offside": 393620,
+ "offside": 393622,
  "seen": [
-  "dab7ac749d15",
-  "a87ad22a14ce",
-  "ce249ffc0c1f",
-  "dcce6eb19459",
   "s:c1dfd96eea8c",
   "f3fcf3f16f43",
   "e71fa6b708e9",
@@ -300,14 +296,16 @@
   "88fa58fb5923",
   "2ad29499a03d",
   "9fac6e746e06",
-  "3739c6a3828c"
+  "3739c6a3828c",
+  "0e6060d3a849",
+  "bafabae674e2",
+  "297f988d8243",
+  "eaa309ee1672"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393388": 16816,
-  "393389": 16817,
   "393390": 16818,
   "393391": 16819,
   "393392": 16820,
@@ -505,7 +503,9 @@
   "393617": 17038,
   "393618": 17039,
   "393619": 17042,
-  "393620": 17043
+  "393620": 17043,
+  "393621": 17044,
+  "393622": 17045
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 41,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
+   "ok": 11,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سعد يحيي": 1796319477,
-  "فارس عوض": 1796319477,
-  "المملكه ارينا": 1796319477,
-  "غياب حمزه": 1796320004,
-  "عبد الكريم": 1796320004,
-  "حتي نهايه": 1796320004,
-  "تعرض لها": 1796320004,
   "سبورت": 1796320004,
   "تشكيله اصدقاء": 1796321539,
   "كارلوس تيفيز": 1796321539,
@@ -604,7 +597,7 @@
   "وضع سيناريوهات": 1796325775,
   "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
-  "نهايه المباراه": 1796335012,
+  "نهايه المباراه": 1796396242,
   "نهايه": 1796392021,
   "المباراه": 1796389304,
   "الجوله الثالثه": 1796334788,
@@ -714,7 +707,7 @@
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796394690,
-  "يوسف النصيري": 1796395003,
+  "يوسف النصيري": 1796396242,
   "التععاددل": 1796394690,
   "النصيري": 1796395003,
   "يحتسب عكسيا": 1796389882,
@@ -724,13 +717,13 @@
   "دانيلو": 1796390182,
   "بيريرا": 1796390182,
   "جيورجينهو فاينالدوم": 1796390210,
-  "دانيلو بيريرا": 1796392021,
+  "دانيلو بيريرا": 1796396242,
   "جيورجينهو فينالدوم": 1796392021,
   "الثثانيي الخليج": 1796393794,
-  "منصور حمزي": 1796394195,
+  "منصور حمزي": 1796396242,
   "الثثانيي": 1796393794,
   "منصور": 1796394195,
-  "ميغيل كريسبو": 1796394195,
+  "ميغيل كريسبو": 1796396242,
   "ميغيل": 1796394195,
   "ثناييه يوسف": 1796394690,
   "ثناييه": 1796394690,
@@ -753,7 +746,14 @@
   "معلقو الجوله": 1796395888,
   "الخامسه عشره": 1796395888,
   "سيلتا فيغو": 1796395888,
-  "حفيظ دراجي": 1796395888
+  "حفيظ دراجي": 1796395888,
+  "تعيين حفيظ": 1796396260,
+  "دراجي معلقا": 1796396260,
+  "تعيين حسن": 1796396260,
+  "العيدروس معلقا": 1796396260,
+  "تعيين": 1796396260,
+  "دراجي": 1796396260,
+  "الجوله الرابعه": 1796396242
  },
  "match_glossary": {
   "Stamford Bridge": 1796242889.5298767,
@@ -890,7 +890,7 @@
   "Ollie Watkins": 1796326375.2104967,
   "Rúben Neves": 1796326375.2104967,
   "Al-Diriyah": 1796326375.2104967,
-  "Tottenham Hotspur": 1796334791.628365,
+  "Tottenham Hotspur": 1796396262.032894,
   "Theo Hernández": 1796326375.2104967,
   "The Times": 1796325788.8646162,
   "Kicks Off": 1796328478.9615374,
@@ -931,8 +931,8 @@
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
-  "Al-Ittihad": 1796395023.2500536,
-  "Al-Khaleej": 1796395023.2500536,
+  "Al-Ittihad": 1796396248.6699889,
+  "Al-Khaleej": 1796396248.6699889,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
   "Lamine Yamal": 1796386022.4480577,
@@ -940,26 +940,24 @@
   "Raad Al-Dosari": 1796389306.56672,
   "Prince Mohammed": 1796389306.56672,
   "Ahmed Asiri": 1796389601.9687026,
-  "Youssef En-Nesyri": 1796395023.2500536,
-  "Danilo Pereira": 1796392026.0946138,
+  "Youssef En-Nesyri": 1796396248.6699889,
+  "Danilo Pereira": 1796396248.6699889,
   "Georginio Wijnaldum": 1796392026.0946138,
   "Saudi Roshan League": 1796392026.0946138,
-  "Mansour Hamzi": 1796394226.1247633,
-  "Miguel Crespo": 1796394226.1247633,
+  "Mansour Hamzi": 1796396248.6699889,
+  "Miguel Crespo": 1796396248.6699889,
   "George Ilenikhena": 1796395023.2500536,
   "João Pedro": 1796395291.2986045,
   "Amer Al-Khodhiri": 1796395894.7685008,
   "Manchester City": 1796395894.7685008,
   "Issam Chaouali": 1796395894.7685008,
-  "Hassan Al-Eidaroos": 1796395894.7685008,
+  "Hassan Al-Eidaroos": 1796396262.032894,
   "Khalil Al-Balushi": 1796395894.7685008,
   "Ahmed Al-Balushi": 1796395890.1277418,
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418
  },
  "parent_en": {
-  "393351": "Olmo assist  • Olmo provided an assist.",
-  "393352": "Barcelona double their lead against Atlético Madrid  • 50th minute: Lamine Yamal scored Barcelona's second goal, assisted by Dani Olmo, maki",
   "393353": "Barcelona lead Atlético Madrid  • Barcelona lead Atlético Madrid 2-0 in the 51st minute.",
   "393357": "Double substitution made in the 52nd minute  • Barrios and Lee Kang-in came off, replaced by Cardoso and David.",
   "393358": "Barcelona goal replay",
@@ -1157,21 +1155,11 @@
   "393617": "Al-Ittihad draw level against Al-Khaleej  • ⚽ In the 72nd minute, Youssef En-Nesyri scored the second goal for Al-Ittihad against Al-Khaleej",
   "393618": "João Pedro ruled out of Liverpool clash  • João Pedro remains sidelined with an injury and will miss tomorrow's match against Liverpool.",
   "393619": "La Liga matchday 15 commentary assignments  • Barcelona vs Celta Vigo: Ahmed Al-Balushi. • Athletic Bilbao vs Real Madrid: Hafid Derradji. •",
-  "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c"
+  "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c",
+  "393621": "Al-Khaleej and Al-Ittihad share the points in a 2-2 draw  • Danilo Pereira scored an own goal for Al-Khaleej. • Mansour Hamzi scored for Al-",
+  "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo"
  },
  "sent_recent": {
-  "393388": {
-   "msg_id": 16816,
-   "is_media": false,
-   "src_hash": "s:643c2fb94f55",
-   "body_hash": "8717d8897f0a"
-  },
-  "393389": {
-   "msg_id": 16817,
-   "is_media": false,
-   "src_hash": "b0677543c7ce",
-   "body_hash": "c3cb17a70c2b"
-  },
   "393390": {
    "msg_id": 16818,
    "is_media": true,
@@ -2345,8 +2333,8 @@
   "393618": {
    "msg_id": 17039,
    "is_media": true,
-   "src_hash": "b3bf18daf20c",
-   "body_hash": "2328135814c2"
+   "src_hash": "67bea1dbf4b6",
+   "body_hash": "265d886493cd"
   },
   "393619": {
    "msg_id": 17042,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "9fac6e746e06",
    "body_hash": "3739c6a3828c"
+  },
+  "393621": {
+   "msg_id": 17044,
+   "is_media": true,
+   "src_hash": "0e6060d3a849",
+   "body_hash": "bafabae674e2"
+  },
+  "393622": {
+   "msg_id": 17045,
+   "is_media": true,
+   "src_hash": "297f988d8243",
+   "body_hash": "eaa309ee1672"
   }
  },
  "daily_clubs": {
