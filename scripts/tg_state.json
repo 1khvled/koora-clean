@@ -1,12 +1,6 @@
 {
- "offside": 393680,
+ "offside": 393683,
  "seen": [
-  "6a66dae0f0fe",
-  "04a19258623c",
-  "428617d7b3d6",
-  "8d483029f9cb",
-  "4cff68019c2b",
-  "c2d2fd233dc2",
   "705c4b0b2d7d",
   "313ac9239339",
   "9043ae66e221",
@@ -300,15 +294,18 @@
   "0cb8732829dc",
   "5366854df76e",
   "d826ffd4af36",
-  "d169c6b53c48"
+  "d169c6b53c48",
+  "a6f02443aee4",
+  "38f82730e750",
+  "bbca2790f129",
+  "1557cf10e447",
+  "fd8fd451859f",
+  "40a167ddf14f"
  ],
  "seo_msg": 17083,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393442": 16861,
-  "393443": 16862,
-  "393444": 16863,
   "393445": 16864,
   "393447": 16865,
   "393448": 16866,
@@ -505,7 +502,10 @@
   "393675": 17086,
   "393676": 17087,
   "393677": 17088,
-  "393678": 17089
+  "393678": 17089,
+  "393681": 17090,
+  "393682": 17091,
+  "393683": 17092
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قاعه اساطير": 1796373093,
-  "البريميرليغ تاريخيا": 1796373093,
-  "الي جانب": 1796373093,
-  "سول كامبل": 1796373093,
   "الاتحاد الجزايري": 1796376389,
   "يتقدم بعرض": 1796376389,
   "الي خورخي": 1796376389,
@@ -745,15 +741,19 @@
   "بتعليق": 1796410622,
   "العتيبي": 1796410622,
   "بالكامل": 1796410622,
-  "اعاده": 1796410584,
+  "اعاده": 1796411835,
   "كريستيانو\r\n\r\nنزول": 1796411198,
   "عبدالله الحمدان": 1796411198,
   "عبدالله": 1796411198,
-  "الحمدان": 1796411198,
+  "الحمدان": 1796411810,
   "للقادسيه": 1796411572,
   "يرااجع": 1796411566,
   "خروج الاسطوره": 1796411490,
-  "الاسطوره": 1796411490
+  "الاسطوره": 1796411490,
+  "اعاده الفرصه": 1796411835,
+  "الفرصه": 1796411835,
+  "الحمدان يضيع": 1796411810,
+  "توجد ركله": 1796411800
  },
  "match_glossary": {
   "Trai Hume": 1796242403.2757158,
@@ -955,12 +955,9 @@
   "João Félix": 1796410385.0334036,
   "Classic Portuguese": 1796410351.5156903,
   "Fahad Al-Otaibi": 1796410801.5380914,
-  "Abdullah Al-Hamdan": 1796411199.1476748
+  "Abdullah Al-Hamdan": 1796411832.5228546
  },
  "parent_en": {
-  "393424": "Alvarez hits the post",
-  "393425": "David Pedri cross cleared",
-  "393427": "Cancelo is on his way  • João Cancelo is arriving.",
   "393428": "João Cancelo and Jesus on their way  • João Cancelo is arriving.",
   "393429": "Substitutions made in the 86th minute  • Koundé went off injured alongside Gordon, with Cancelo and Jesus coming on.",
   "393432": "Atlético Madrid opener  • Atlético Madrid scored the first goal.",
@@ -1157,27 +1154,12 @@
   "393675": "Cristiano off, Abdullah Al-Hamdan on  • Cristiano substituted off",
   "393676": "Cristiano Ronaldo substituted",
   "393677": "Penalty awarded to Al-Qadsiah",
-  "393678": "Referee reviewing the incident"
+  "393678": "Referee reviewing the incident",
+  "393681": "No penalty given  • No penalty awarded.",
+  "393682": "Abdullah Al-Hamdan misses chance",
+  "393683": "Replay of the chance"
  },
  "sent_recent": {
-  "393442": {
-   "msg_id": 16861,
-   "is_media": false,
-   "src_hash": "1a76589ff682",
-   "body_hash": "a004e57b6e48"
-  },
-  "393443": {
-   "msg_id": 16862,
-   "is_media": false,
-   "src_hash": "dab7ac749d15",
-   "body_hash": "a87ad22a14ce"
-  },
-  "393444": {
-   "msg_id": 16863,
-   "is_media": false,
-   "src_hash": "ce249ffc0c1f",
-   "body_hash": "dcce6eb19459"
-  },
   "393445": {
    "msg_id": 16864,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "d826ffd4af36",
    "body_hash": "d169c6b53c48"
+  },
+  "393681": {
+   "msg_id": 17090,
+   "is_media": false,
+   "src_hash": "a6f02443aee4",
+   "body_hash": "38f82730e750"
+  },
+  "393682": {
+   "msg_id": 17091,
+   "is_media": true,
+   "src_hash": "bbca2790f129",
+   "body_hash": "1557cf10e447"
+  },
+  "393683": {
+   "msg_id": 17092,
+   "is_media": true,
+   "src_hash": "fd8fd451859f",
+   "body_hash": "40a167ddf14f"
   }
  },
  "daily_clubs": {
