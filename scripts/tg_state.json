@@ -1,12 +1,6 @@
 {
- "offside": 393700,
+ "offside": 393703,
  "seen": [
-  "db1eab4bf7ba",
-  "409f7c13bf9a",
-  "9902f3e85533",
-  "bea6d74e2992",
-  "f4e33f295411",
-  "d7a2028d00a6",
   "557ed0e60d02",
   "a6fe568717f5",
   "7a1927bd9912",
@@ -300,15 +294,18 @@
   "46b34ef5829e",
   "2fd15d7a803f",
   "9fc2aa5345e5",
-  "3a331d29a3b3"
+  "3a331d29a3b3",
+  "752687928d8a",
+  "4cd462c13cf6",
+  "33cda722693b",
+  "129ccdc82127",
+  "eb350a873e88",
+  "b4e42f168315"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393458": 16878,
-  "393460": 16879,
-  "393461": 16880,
   "393462": 16881,
   "393463": 16882,
   "393464": 16883,
@@ -505,7 +502,10 @@
   "393695": 17101,
   "393698": 17102,
   "393699": 17103,
-  "393700": 17104
+  "393700": 17104,
+  "393701": 17107,
+  "393702": 17108,
+  "393703": 17109
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 44,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غاتوزو مدرب": 1796382707,
-  "شهر نوفمبر": 1796382707,
-  "غاتوزو": 1796382707,
-  "نوفمبر": 1796396801,
-  "الكالتشيو": 1796382707,
-  "تشكيله الاتحاد": 1796384808,
-  "الخليج": 1796395003,
-  "فلوريان بليتنيبيرغ": 1796385108,
-  "بين الانديه": 1796385108,
-  "المهتمه للتعاقد": 1796385108,
-  "يضم عقد": 1796385108,
-  "جزاييا مقابل": 1796385108,
   "مليون يورو": 1796399349,
   "غياب لامين": 1796386019,
   "اسبوعين الي": 1796386019,
@@ -636,14 +624,14 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796412406,
+  "الجوله الرابعه": 1796413896,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796404900,
   "لشهر نوفمبر": 1796396801,
   "بوعدي": 1796396801,
   "الشهر": 1796404900,
-  "بدايه المباراه": 1796413714,
+  "بدايه المباراه": 1796413896,
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
@@ -678,7 +666,7 @@
   "تطبيق ثمانيه": 1796405503,
   "مدحت شلبي": 1796405503,
   "فهد العتيبي": 1796405503,
-  "بدايه": 1796413714,
+  "بدايه": 1796413896,
   "وصول لاعبي": 1796408782,
   "اليانز ارينا": 1796412712,
   "قبل مواجهه": 1796408782,
@@ -738,7 +726,7 @@
   "نهايه": 1796412406,
   "المباراه": 1796413714,
   "الجوله الثانيه": 1796412712,
-  "منقوله عبر": 1796412712,
+  "منقوله عبر": 1796413896,
   "محمد حسين": 1796412712,
   "تشكيله الفريقين": 1796412702,
   "الفريقين": 1796412702,
@@ -753,11 +741,21 @@
   "مايكل": 1796413663,
   "اوليسي": 1796413663,
   "لينارت": 1796413663,
-  "اوليسسيي": 1796413644
+  "اوليسسيي": 1796413644,
+  "تمريرات حاسمه": 1796413917,
+  "مباراه": 1796413917,
+  "تمريرات": 1796413917,
+  "حاسمه": 1796413917,
+  "ولن يغادر": 1796413907,
+  "ابلغه النادي": 1796413907,
+  "سيبقي": 1796413907,
+  "يغادر": 1796413907,
+  "ابلغه": 1796413907,
+  "النادي": 1796413907,
+  "عيسي الحربين": 1796413896,
+  "ريناتو دالارا": 1796413896
  },
  "match_glossary": {
-  "Jonathan Burkardt": 1796248046.7005696,
-  "Hassan Alaidros": 1796242774.6882074,
   "James' Park": 1796242774.6882074,
   "Amer Alkhudairy": 1796242774.6882074,
   "Ryan Yates": 1796247752.6855237,
@@ -849,7 +847,7 @@
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
   "Bayern Munich": 1796413696.3714538,
-  "Real Madrid": 1796395894.7685008,
+  "Real Madrid": 1796413912.3747818,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
@@ -955,12 +953,11 @@
   "Abdullah Al-Hamdan": 1796411832.5228546,
   "Mohamed Hussein": 1796412714.1936584,
   "Michael Olise": 1796413696.3714538,
-  "Lennart Karl": 1796413696.3714538
+  "Lennart Karl": 1796413696.3714538,
+  "Prolific French": 1796413920.8012896,
+  "Stadio Renato Dall'Ara": 1796413899.841812
  },
  "parent_en": {
-  "393442": "Heated exchange between Cubarsí and Oortiz",
-  "393443": "Reason: Oortiz pushed Juan García from behind.",
-  "393444": "Yellow cards for Cubarsí and Ortiz  • Cubarsí and Ortiz were both booked.",
   "393445": "6+.",
   "393447": "Tension in the atmosphere.",
   "393448": "Flick booked  • Flick received a yellow card.",
@@ -1157,27 +1154,12 @@
   "393694": "🥶🥶🥶",
   "393698": "Bayern Munich take early lead against Paderborn  • 11th minute: Michael Olise scored the first goal for Bayern Munich, assisted by Lennart K",
   "393699": "Paderborn hit the crossbar to miss an equalizer • Paderborn missed an equalizer when their effort struck the crossbar.",
-  "393700": "Kick-off in Toulouse vs Paris Saint-Germain  • Toulouse face Paris Saint-Germain in Ligue 1."
+  "393700": "Kick-off in Toulouse vs Paris Saint-Germain  • Toulouse face Paris Saint-Germain in Ligue 1.",
+  "393701": "Bologna face Roma in Serie A  • Bologna host Roma at Stadio Renato Dall'Ara in round 14 of Serie A.",
+  "393702": "Endrick to stay at Real Madrid  • Endrick will stay at Real Madrid and will not leave. • The club informed him of the decision, ending the s",
+  "393703": "Prolific French star's impressive stats  • 17 matches, 14 goals, and 7 assists."
  },
  "sent_recent": {
-  "393458": {
-   "msg_id": 16878,
-   "is_media": false,
-   "src_hash": "9ca719d4394c",
-   "body_hash": "1f753ce3fd90"
-  },
-  "393460": {
-   "msg_id": 16879,
-   "is_media": true,
-   "src_hash": "09cba0419576",
-   "body_hash": "0c50b6e68938"
-  },
-  "393461": {
-   "msg_id": 16880,
-   "is_media": true,
-   "src_hash": "76369660d043",
-   "body_hash": "ebbbc8afff5c"
-  },
   "393462": {
    "msg_id": 16881,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "9fc2aa5345e5",
    "body_hash": "3a331d29a3b3"
+  },
+  "393701": {
+   "msg_id": 17107,
+   "is_media": true,
+   "src_hash": "752687928d8a",
+   "body_hash": "4cd462c13cf6"
+  },
+  "393702": {
+   "msg_id": 17108,
+   "is_media": true,
+   "src_hash": "33cda722693b",
+   "body_hash": "129ccdc82127"
+  },
+  "393703": {
+   "msg_id": 17109,
+   "is_media": true,
+   "src_hash": "eb350a873e88",
+   "body_hash": "b4e42f168315"
   }
  },
  "daily_clubs": {
