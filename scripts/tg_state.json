@@ -1,9 +1,6 @@
 {
- "offside": 393591,
+ "offside": 393592,
  "seen": [
-  "db254b59cc61",
-  "5a0ea2eafcb2",
-  "7bd71dba8dee",
   "5773e6748f28",
   "05f84a4b8c48",
   "a56125665e94",
@@ -300,13 +297,15 @@
   "d073de347cd5",
   "05106e3ab944",
   "c108a7f2fd90",
-  "faa80cb6ef7e"
+  "faa80cb6ef7e",
+  "e8a2b116ee84",
+  "64c5e8b89c33",
+  "d2b5b6dfdea2"
  ],
  "seo_msg": 16994,
  "last_promo": 1796341649.780475,
  "post_retry": {},
  "msgmap": {
-  "393336": 16786,
   "393341": 16789,
   "393342": 16790,
   "393343": 16791,
@@ -505,7 +504,8 @@
   "393587": 17007,
   "393588": 17008,
   "393589": 17009,
-  "393591": 17010
+  "393591": 17010,
+  "393592": 17013
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796341649.780475,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -738,12 +738,15 @@
   "خطيره قدوس": 1796333493,
   "روما وهيلاس": 1796335036,
   "يتاهل": 1796335036,
-  "النهايي": 1796335036
+  "النهايي": 1796335036,
+  "سيسك فابريغاس": 1796373093,
+  "ينضم الي": 1796373093,
+  "قاعه اساطير": 1796373093,
+  "البريميرليغ تاريخيا": 1796373093,
+  "الي جانب": 1796373093,
+  "سول كامبل": 1796373093
  },
  "match_glossary": {
-  "Rúben Amorim": 1796210601.8196692,
-  "Lamine Camara": 1796211469.614614,
-  "Trey Nyoni": 1796211469.614614,
   "Alexis Mac Allister": 1796211469.614614,
   "Alejandro Balde": 1796215595.6154184,
   "Marc Bernal": 1796215595.6154184,
@@ -940,10 +943,12 @@
   "Dangerous Tottenham": 1796334117.6113894,
   "Hellas Verona": 1796335039.0216854,
   "Ronald Araújo": 1796336851.927352,
-  "Ronald Araújo's": 1796336851.927352
+  "Ronald Araújo's": 1796336851.927352,
+  "Cesc Fàbregas": 1796373098.4791656,
+  "Premier League Hall": 1796373098.4791656,
+  "Sol Campbell": 1796373098.4791656
  },
  "parent_en": {
-  "393315": "Late comeback stunner",
   "393316": "Liverpool retake the lead against Sunderland  • Liverpool scored their second goal to make it 2-1 against Sunderland.",
   "393317": "Barcola",
   "393318": "Barcola  ⚽ Barcola scored for Coventry City.",
@@ -1142,15 +1147,10 @@
   "393587": "Juventus edge Sassuolo 2-1 in Italy Cup last‑16  ⚽ Douglas Luiz scored, assisted by Jérémie Boga. ⚽ Randal Kolo Muani scored a penalty. ⚽ Ju",
   "393588": "Juventus reach Italy Cup quarter-finals  • Juventus have qualified for the Italy Cup quarter-finals to face the winner of Roma vs Hellas Ver",
   "393589": "Liverpool leaning towards permanent Ronald Araújo deal  • Liverpool are strongly leaning towards triggering the purchase option in Ronald Ar",
-  "393591": "De Zerbi backs Omar Marmoush  • Roberto De Zerbi stated that Omar Marmoush is capable of playing much better than he has shown so far."
+  "393591": "De Zerbi backs Omar Marmoush  • Roberto De Zerbi stated that Omar Marmoush is capable of playing much better than he has shown so far.",
+  "393592": "Cesc Fàbregas enters Premier League Hall of Fame  • Cesc Fàbregas has been inducted into the Premier League Hall of Fame for 2026 alongside "
  },
  "sent_recent": {
-  "393336": {
-   "msg_id": 16786,
-   "is_media": false,
-   "src_hash": "265fbd5fe692",
-   "body_hash": "f0d5e9b0ff8e"
-  },
   "393341": {
    "msg_id": 16789,
    "is_media": false,
@@ -2344,6 +2344,12 @@
    "is_media": true,
    "src_hash": "c108a7f2fd90",
    "body_hash": "faa80cb6ef7e"
+  },
+  "393592": {
+   "msg_id": 17013,
+   "is_media": true,
+   "src_hash": "64c5e8b89c33",
+   "body_hash": "d2b5b6dfdea2"
   }
  },
  "daily_clubs": {
