@@ -1,8 +1,6 @@
 {
- "offside": 393610,
+ "offside": 393611,
  "seen": [
-  "4510f6b27d4e",
-  "55573681a11b",
   "faef237b59e9",
   "f5cfed4d698a",
   "992b770f78a0",
@@ -300,13 +298,14 @@
   "feee4d96f13a",
   "419e4ca47f75",
   "f88743ad88aa",
-  "67a46a9b6963"
+  "67a46a9b6963",
+  "29072cff1a1f",
+  "f7bbb130a360"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393359": 16805,
   "393361": 16806,
   "393362": 16807,
   "393363": 16808,
@@ -505,7 +504,8 @@
   "393607": 17029,
   "393608": 17030,
   "393609": 17031,
-  "393610": 17032
+  "393610": 17032,
+  "393611": 17033
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -514,47 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 9,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 18,
-   "fail": 42
+   "ok": 15,
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
-   "fail": 33
+   "ok": 22,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 21,
-   "fail": 39
+   "ok": 17,
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "اتركه": 1796313857,
   "تنذره": 1796313857,
   "ومساعده بعد": 1796313827,
   "صافره النهايه": 1796313827,
@@ -581,7 +580,7 @@
   "الهداف التاريخي": 1796314610,
   "لدوري المحترفين": 1796314610,
   "بدايه المباراه": 1796389304,
-  "الجوله الرابعه": 1796389304,
+  "الجوله الرابعه": 1796392021,
   "تطبيق ثمانيه": 1796319477,
   "سعد يحيي": 1796319477,
   "فارس عوض": 1796319477,
@@ -634,7 +633,7 @@
   "لفرض عقوبات": 1796325775,
   "محتمله علي": 1796325775,
   "نهايه المباراه": 1796335012,
-  "نهايه": 1796335012,
+  "نهايه": 1796392021,
   "المباراه": 1796389304,
   "الجوله الثالثه": 1796334788,
   "احمد البلوشي": 1796328477,
@@ -739,11 +738,11 @@
   "استيفاء الملعب": 1796387799,
   "للشروط المطلوبه": 1796387799,
   "راشد الدوسري": 1796389304,
-  "الجوله": 1796389304,
+  "الجوله": 1796392021,
   "احمد عسيري": 1796389599,
   "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796389889,
-  "يوسف النصيري": 1796390210,
+  "يوسف النصيري": 1796392021,
   "التععاددل": 1796389889,
   "النصيري": 1796390210,
   "يحتسب عكسيا": 1796389882,
@@ -753,10 +752,10 @@
   "دانيلو": 1796390182,
   "بيريرا": 1796390182,
   "جيورجينهو فاينالدوم": 1796390210,
-  "دانيلو بيريرا": 1796390182
+  "دانيلو بيريرا": 1796392021,
+  "جيورجينهو فينالدوم": 1796392021
  },
  "match_glossary": {
-  "José Mourinho": 1796237496.043649,
   "Aston Villa": 1796245928.340724,
   "Newcastle United": 1796251398.0321758,
   "Eduardo Camavinga": 1796241545.212045,
@@ -944,8 +943,8 @@
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
-  "Al-Ittihad": 1796390234.4116838,
-  "Al-Khaleej": 1796390234.4116838,
+  "Al-Ittihad": 1796392026.0946138,
+  "Al-Khaleej": 1796392026.0946138,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
   "Lamine Yamal": 1796386022.4480577,
@@ -953,12 +952,12 @@
   "Raad Al-Dosari": 1796389306.56672,
   "Prince Mohammed": 1796389306.56672,
   "Ahmed Asiri": 1796389601.9687026,
-  "Youssef En-Nesyri": 1796390234.4116838,
-  "Danilo Pereira": 1796390200.2606134,
-  "Georginio Wijnaldum": 1796390234.4116838
+  "Youssef En-Nesyri": 1796392026.0946138,
+  "Danilo Pereira": 1796392026.0946138,
+  "Georginio Wijnaldum": 1796392026.0946138,
+  "Saudi Roshan League": 1796392026.0946138
  },
  "parent_en": {
-  "393341": "Yellow card shown to Martin  • Martin was booked.",
   "393342": "Eintracht Frankfurt 5-2 Borussia Dortmund  ⚽ Younis Ben Taleb scored, assisted by Jonathan Borkart, 90+4",
   "393343": "🚨🇩🇪| End of the match [Germany Cup - Round of 16]:  • [⚽️] Eintracht Frankfurt 5-2 Borussia Dortmund [⚽️]  ⚽️⚽️ Jonathan Burkardt [P]. ⚽️⚽️ ",
   "393345": "Lammin  ⚽ Lammin scored",
@@ -1157,15 +1156,10 @@
   "393607": "Danilo Pereira scores an own goal",
   "393608": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored for Al-Ittihad against Al-Khaleej [1-1].",
   "393609": "Al-Khaleej take early lead against Al-Ittihad  • Danilo Pereira scored an own goal in the 10th minute to give Al-Khaleej a 1-0 lead against ",
-  "393610": "En-Nesyri equalizes for Al-Ittihad against Al-Khaleej  • 15th-minute equalizer for Al-Ittihad against Al-Khaleej [1-1] ⚽ Youssef En-Nesyri s"
+  "393610": "En-Nesyri equalizes for Al-Ittihad against Al-Khaleej  • 15th-minute equalizer for Al-Ittihad against Al-Khaleej [1-1] ⚽ Youssef En-Nesyri s",
+  "393611": "🚨⚽| End of the first half [Saudi Roshan League - Round 14]:  • [🟢] Al-Khaleej 1-1 Al-Ittihad [🟡]  🟢⚽️ Danilo Pereira. [OG]  🇲🇦⚽️ Youssef En-"
  },
  "sent_recent": {
-  "393359": {
-   "msg_id": 16805,
-   "is_media": false,
-   "src_hash": "609c99d06aa3",
-   "body_hash": "068200dc8fad"
-  },
   "393361": {
    "msg_id": 16806,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f88743ad88aa",
    "body_hash": "67a46a9b6963"
+  },
+  "393611": {
+   "msg_id": 17033,
+   "is_media": true,
+   "src_hash": "29072cff1a1f",
+   "body_hash": "f7bbb130a360"
   }
  },
  "daily_clubs": {
