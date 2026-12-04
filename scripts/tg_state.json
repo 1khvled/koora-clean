@@ -1,8 +1,6 @@
 {
- "offside": 393738,
+ "offside": 393739,
  "seen": [
-  "41fcf8e8bd3a",
-  "88d89e4eb557",
   "dbdaa900aede",
   "174a412fc444",
   "46260b0cefb5",
@@ -300,13 +298,14 @@
   "770d2d311a08",
   "c6932e0f5d79",
   "bfa10724b546",
-  "4071b56be1f0"
+  "4071b56be1f0",
+  "936a2da428ba",
+  "dbcc8fdf55c6"
  ],
  "seo_msg": 17128,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393493": 16914,
   "393494": 16916,
   "393495": 16919,
   "393496": 16920,
@@ -505,7 +504,8 @@
   "393734": 17137,
   "393735": 17138,
   "393736": 17139,
-  "393738": 17140
+  "393738": 17140,
+  "393739": 17141
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 40,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "استمرار": 1796395287,
-  "الملاعب": 1796395287,
-  "الاصابه": 1796395287,
-  "يشارك": 1796395287,
-  "معلقو ابرز": 1796395894,
-  "مباريات الجوله": 1796395894,
   "دوري ابطال": 1796395894,
   "عامر الخوذيري": 1796395894,
   "حسن العيدروس": 1796413714,
@@ -753,11 +747,15 @@
   "محترف جدا": 1796423781,
   "وجدي جدا": 1796423781,
   "كان يحلم": 1796423781,
-  "ولم يصل": 1796423781
+  "ولم يصل": 1796423781,
+  "تجديد عقد": 1796424080,
+  "يعمل علي": 1796424080,
+  "ذلك بجديه": 1796424080,
+  "وبشكل فعال": 1796424080,
+  "وهذا تغيير": 1796424080,
+  "كبير مقارنه": 1796424080
  },
  "match_glossary": {
-  "Early Everton": 1796243267.572583,
-  "Manchester City's": 1796243555.3616593,
   "Sergio Agüero": 1796243555.3616593,
   "Mohamed Ouahbi": 1796243811.1936622,
   "African Coach": 1796243811.1936622,
@@ -832,7 +830,7 @@
   "Premier League November": 1796299604.5700352,
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
-  "Fabrizio Romano": 1796423783.986279,
+  "Fabrizio Romano": 1796424082.6407332,
   "Bayern Munich": 1796419607.3110642,
   "Real Madrid": 1796423783.986279,
   "Rio Ngumoha": 1796313985.1893418,
@@ -955,10 +953,11 @@
   "Manchester United's": 1796423504.6669946,
   "José Mourinho": 1796423495.846039,
   "Denzel Dumfries January": 1796423783.986279,
-  "Denzel Dumfries's": 1796423783.986279
+  "Denzel Dumfries's": 1796423783.986279,
+  "Mac Allister": 1796424082.6407332,
+  "Mac Allister's": 1796424082.6407332
  },
  "parent_en": {
-  "393479": "Barcelona double up on Atlético Madrid in La Liga  • Barcelona secured a 2-1 victory over Atlético Madrid on 7 November 2026.",
   "393480": "Hansi Flick clarifies Lamine Yamal fitness  • Hansi Flick confirmed that Lamine Yamal was simply tired and is not dealing with any injury.",
   "393481": "Florian Wirtz shines in the Premier League  • Florian Wirtz leads the Premier League this season with 42 chances created. • He also tops the",
   "393482": "Florian Wirtz hits double figures in recent run  • Florian Wirtz has contributed ten goals across his last seven appearances for club and co",
@@ -1157,15 +1156,10 @@
   "393734": "Paris Saint-Germain secure victory over Toulouse  • Paris Saint-Germain beat Toulouse 2-0 in Ligue 1. • Mark McKenzie scored an own goal. • ",
   "393735": "Fabrizio Romano: Real Madrid and José Mourinho stance on Endrick  • Real Madrid and José Mourinho both want Endrick to stay. • José Mourinho",
   "393736": "Manchester United frustrated over Gigi Gabriel deal  • Fabrizio Romano reports that Manchester United's board are very angry with how the Gi",
-  "393738": "Fabrizio Romano addresses Denzel Dumfries January exit rumours  • Fabrizio Romano highlighted Denzel Dumfries's professionalism and noted th"
+  "393738": "Fabrizio Romano addresses Denzel Dumfries January exit rumours  • Fabrizio Romano highlighted Denzel Dumfries's professionalism and noted th",
+  "393739": "Fabrizio Romano provides Mac Allister contract update  • Fabrizio Romano revealed that Liverpool are working seriously and actively on renew"
  },
  "sent_recent": {
-  "393493": {
-   "msg_id": 16914,
-   "is_media": true,
-   "src_hash": "04a19258623c",
-   "body_hash": "428617d7b3d6"
-  },
   "393494": {
    "msg_id": 16916,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "bfa10724b546",
    "body_hash": "4071b56be1f0"
+  },
+  "393739": {
+   "msg_id": 17141,
+   "is_media": true,
+   "src_hash": "936a2da428ba",
+   "body_hash": "dbcc8fdf55c6"
   }
  },
  "daily_clubs": {
