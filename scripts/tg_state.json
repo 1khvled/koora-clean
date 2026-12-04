@@ -1,8 +1,6 @@
 {
- "offside": 393641,
+ "offside": 393642,
  "seen": [
-  "0c50b6e68938",
-  "76369660d043",
   "ebbbc8afff5c",
   "820863949443",
   "aaf8296c045b",
@@ -300,13 +298,14 @@
   "2f8cb9a2e03a",
   "2f8491ae5d42",
   "3247b14c2ebe",
-  "74821b3853ca"
+  "74821b3853ca",
+  "14c34ed9c405",
+  "3d092c8b96ae"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393403": 16829,
   "393404": 16830,
   "393407": 16833,
   "393408": 16834,
@@ -505,7 +504,8 @@
   "393633": 17053,
   "393638": 17055,
   "393639": 17056,
-  "393641": 17057
+  "393641": 17057,
+  "393642": 17058
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 17
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ثيو هيرنانديز": 1796326370,
-  "هيرنانديز": 1796325146,
-  "يتوقع المسوولون": 1796325775,
   "الحكوميون البريطانيون": 1796325775,
   "الاحكام الصادره": 1796325775,
   "وضع سيناريوهات": 1796325775,
@@ -633,7 +630,7 @@
   "يعلن تجديد": 1796382393,
   "عقد لاعبه": 1796382393,
   "حتي عام": 1796382393,
-  "ورسميا": 1796382393,
+  "ورسميا": 1796404900,
   "تجديد": 1796382393,
   "لاعبه": 1796382393,
   "غاتوزو مدرب": 1796382707,
@@ -721,10 +718,10 @@
   "الجوله الرابعه": 1796404581,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
-  "لاعب الشهر": 1796396801,
+  "لاعب الشهر": 1796404900,
   "لشهر نوفمبر": 1796396801,
   "بوعدي": 1796396801,
-  "الشهر": 1796396801,
+  "الشهر": 1796404900,
   "بدايه المباراه": 1796397705,
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
@@ -753,11 +750,12 @@
   "مصر والخارج": 1796404145,
   "الكسندر ميندي": 1796404581,
   "ثيو بونغوندا": 1796404581,
-  "الكسندر": 1796404053
+  "الكسندر": 1796404053,
+  "ياسر الزابيري": 1796404900,
+  "الزابيري": 1796404900,
+  "الليغا": 1796404900
  },
  "match_glossary": {
-  "Denzel Dumfries": 1796240682.435404,
-  "Bernardo Silva": 1796240682.435404,
   "Vinícius Júnior": 1796240513.7180796,
   "Yassine Bounou": 1796241071.6773562,
   "Carlos Espí": 1796240975.8470893,
@@ -955,10 +953,11 @@
   "Ivan Toney": 1796404584.6827595,
   "Matteo Moretto": 1796399352.9241853,
   "Alexandre Mendy": 1796404584.6827595,
-  "Théo Bongonda": 1796404584.6827595
+  "Théo Bongonda": 1796404584.6827595,
+  "Yasser Al-Zahrani": 1796404907.723447,
+  "Liga Player": 1796404907.723447
  },
  "parent_en": {
-  "393387": "David",
   "393388": "Goal ruled out",
   "393389": "Goal officially ruled out  • The goal has been officially disallowed.",
   "393390": "Disallowed Atlético goal  • Atlético goal disallowed.",
@@ -1157,15 +1156,10 @@
   "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January",
   "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal.",
   "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon",
-  "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda."
+  "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
+  "393642": "Yasser Al-Zahrani named La Liga Player of the Month"
  },
  "sent_recent": {
-  "393403": {
-   "msg_id": 16829,
-   "is_media": true,
-   "src_hash": "fe1b3d64d194",
-   "body_hash": "1f8aecf9a21f"
-  },
   "393404": {
    "msg_id": 16830,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "3247b14c2ebe",
    "body_hash": "74821b3853ca"
+  },
+  "393642": {
+   "msg_id": 17058,
+   "is_media": true,
+   "src_hash": "14c34ed9c405",
+   "body_hash": "3d092c8b96ae"
   }
  },
  "daily_clubs": {
