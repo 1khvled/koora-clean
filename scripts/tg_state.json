@@ -1,8 +1,6 @@
 {
- "offside": 393595,
+ "offside": 393596,
  "seen": [
-  "44fce6f5356b",
-  "69705a21546e",
   "27983564df3e",
   "3ed1c7741680",
   "e5f8e8b2ef4b",
@@ -300,13 +298,14 @@
   "95e58b454550",
   "e52ce82de10c",
   "dac9e700fb9a",
-  "0edd7e3cd5e4"
+  "0edd7e3cd5e4",
+  "b7c1db7a8856",
+  "e2fba752a706"
  ],
  "seo_msg": 17016,
  "last_promo": 1796341649.780475,
  "post_retry": {},
  "msgmap": {
-  "393345": 16792,
   "393346": 16793,
   "393347": 16794,
   "393348": 16795,
@@ -505,7 +504,8 @@
   "393592": 17013,
   "393593": 17014,
   "393594": 17015,
-  "393595": 17018
+  "393595": 17018,
+  "393596": 17019
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796341649.780475,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ومبويمو اساسيين": 1796252476,
-  "بعد تقييم": 1796252476,
-  "اللاعبين عقب": 1796252476,
-  "قررنا انه": 1796252476,
-  "حاله هذين": 1796252476,
-  "الكبري استقبالا": 1796252792,
   "للاهداف هذا": 1796252792,
   "بعدما استقبل": 1796252792,
   "فتره الانتقالات": 1796252785,
@@ -753,10 +747,15 @@
   "ولم يعرض": 1796376687,
   "فلوريان": 1796376687,
   "قايمه": 1796380294,
-  "تولوز": 1796380294
+  "تولوز": 1796380294,
+  "يعلن تجديد": 1796382393,
+  "عقد لاعبه": 1796382393,
+  "حتي عام": 1796382393,
+  "ورسميا": 1796382393,
+  "تجديد": 1796382393,
+  "لاعبه": 1796382393
  },
  "match_glossary": {
-  "Milan November Player": 1796231922.5616424,
   "Moussa Diaby": 1796232255.6734,
   "Antonio Nusa": 1796233354.4793794,
   "Ezekiel Banzouzi": 1796233354.4793794,
@@ -898,7 +897,7 @@
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
   "Bayern Munich": 1796376690.984101,
-  "Real Madrid": 1796311399.934793,
+  "Real Madrid": 1796382399.0098617,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
@@ -955,10 +954,10 @@
   "Florian Plettenberg": 1796376690.984101,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796380300.6120818
+  "Paris Saint-Germain": 1796380300.6120818,
+  "Federico Valverde": 1796382399.0098617
  },
  "parent_en": {
-  "393319": "No assist recorded",
   "393320": "Late Liverpool winner against Sunderland  • ⚽️ Bradley Barcola scored the second goal for Liverpool against Sunderland in the 90+5th minute,",
   "393321": "Chelsea defeat Crystal Palace 2-1  • Levi Colwill scored, assisted by Josh Acheampong. • Estêvão Willian scored, assisted by Valentin Barco.",
   "393322": "Late Chelsea winner against Crystal Palace  • Estêvão Willian scored in the 90+6th minute to make it 2-1 for Chelsea against Crystal Palace,",
@@ -1157,15 +1156,10 @@
   "393592": "Cesc Fàbregas enters Premier League Hall of Fame  • Cesc Fàbregas has been inducted into the Premier League Hall of Fame for 2026 alongside ",
   "393593": "Algerian Football Federation makes offer to Jorge Sampaoli  • The Algerian Football Federation has submitted an official offer to Jorge Samp",
   "393594": "Florian Plettenberg dismisses Bayern Munich Lewandowski links  • Florian Plettenberg reports that rumors linking Robert Lewandowski with a r",
-  "393595": "Paris Saint-Germain squad announced to face Toulouse  • Paris Saint-Germain released their official squad list for the upcoming fixture agai"
+  "393595": "Paris Saint-Germain squad announced to face Toulouse  • Paris Saint-Germain released their official squad list for the upcoming fixture agai",
+  "393596": "Real Madrid secure Valverde extension  • Real Madrid have officially announced the contract renewal of Federico Valverde until 2031."
  },
  "sent_recent": {
-  "393345": {
-   "msg_id": 16792,
-   "is_media": false,
-   "src_hash": "s:ff964ca81d6c",
-   "body_hash": "ca9339d81e0b"
-  },
   "393346": {
    "msg_id": 16793,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "dac9e700fb9a",
    "body_hash": "0edd7e3cd5e4"
+  },
+  "393596": {
+   "msg_id": 17019,
+   "is_media": true,
+   "src_hash": "b7c1db7a8856",
+   "body_hash": "e2fba752a706"
   }
  },
  "daily_clubs": {
