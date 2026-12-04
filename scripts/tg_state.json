@@ -1,8 +1,6 @@
 {
- "offside": 393602,
+ "offside": 393603,
  "seen": [
-  "f1d47c322a49",
-  "b7e0ada8fe5e",
   "97f60d14006d",
   "a05899af77f5",
   "b4949843409f",
@@ -300,13 +298,14 @@
   "e8caedbde181",
   "bd451c058595",
   "92f06eb07222",
-  "611a01b4d532"
+  "611a01b4d532",
+  "89a31ea626f5",
+  "09196bb6d58b"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393351": 16798,
   "393352": 16799,
   "393353": 16800,
   "393354": 16801,
@@ -505,7 +504,8 @@
   "393598": 17021,
   "393599": 17022,
   "393600": 17024,
-  "393601": 17025
+  "393601": 17025,
+  "393603": 17026
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اللاعبين الذين": 1796301082,
-  "بداوا مباراه": 1796301082,
-  "بينما اكتفي": 1796301082,
-  "بالتدرب داخل": 1796301082,
-  "حتي يناير": 1796305295,
-  "بسبب اصابه": 1796320004,
   "يناير": 1796311391,
   "عضليه": 1796305295,
   "حال مغادرته": 1796309491,
@@ -753,7 +747,13 @@
   "التي تطرحونها": 1796387215,
   "حفيدي بالتاكيد": 1796387215,
   "افضل مني": 1796387215,
-  "لاعبي": 1796387215
+  "لاعبي": 1796387215,
+  "مواعيد المباريات": 1796387799,
+  "تقام المباراه": 1796387799,
+  "الفرق الاقل": 1796387799,
+  "درجه بشرط": 1796387799,
+  "استيفاء الملعب": 1796387799,
+  "للشروط المطلوبه": 1796387799
  },
  "match_glossary": {
   "Manchester City": 1796325788.8646162,
@@ -958,7 +958,6 @@
   "Lamine Yamal": 1796386022.4480577
  },
  "parent_en": {
-  "393327": "Bradley Barcola late goal replay",
   "393330": "Cremonese break deadlock against Como • ⚽️ Philip Azango scored the opening goal for Cremonese in the 70th minute from the halfway line, mak",
   "393331": "Goal replay",
   "393332": "Hull City 1-1 Nottingham Forest  ⚽️ Oliver McBurnie scored a penalty for Hull City. ⚽️ Ryan Yates scored, assisted by Morgan Gibbs-White.",
@@ -1157,15 +1156,10 @@
   "393598": "Al-Ittihad lineup for Al-Khaleej match  • Al-Ittihad announced their starting lineup to face Al-Khaleej.",
   "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
   "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res",
-  "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl"
+  "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl",
+  "393603": "Match dates announced  • Matches will be played from 15 to 17 December. • Fixtures take place at the lower-ranked team's stadium provided it"
  },
  "sent_recent": {
-  "393351": {
-   "msg_id": 16798,
-   "is_media": false,
-   "src_hash": "26d8853f2918",
-   "body_hash": "6893f9edb302"
-  },
   "393352": {
    "msg_id": 16799,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "92f06eb07222",
    "body_hash": "611a01b4d532"
+  },
+  "393603": {
+   "msg_id": 17026,
+   "is_media": false,
+   "src_hash": "89a31ea626f5",
+   "body_hash": "09196bb6d58b"
   }
  },
  "daily_clubs": {
