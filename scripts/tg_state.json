@@ -1,14 +1,6 @@
 {
- "offside": 393653,
+ "offside": 393658,
  "seen": [
-  "723c5cd7e4bf",
-  "2179f0642b77",
-  "aacff1344982",
-  "b3e546282854",
-  "adedbbba9a9f",
-  "55f69cb2925d",
-  "e02e29b51d7b",
-  "13effb35ff13",
   "ff527816adfb",
   "66760c883654",
   "12183ee189b2",
@@ -300,16 +292,20 @@
   "baccffdf78bf",
   "504181afce3d",
   "a5010ccfab4d",
-  "e0048f8393fb"
+  "e0048f8393fb",
+  "0585961e8c00",
+  "42d0c5803b78",
+  "5e3566c8138d",
+  "6da4ff6d6911",
+  "df564bc704ae",
+  "80995cf591cc",
+  "3c0070a09ce9",
+  "be6611d10178"
  ],
  "seo_msg": 17062,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393412": 16838,
-  "393413": 16839,
-  "393414": 16840,
-  "393415": 16841,
   "393416": 16842,
   "393421": 16843,
   "393422": 16844,
@@ -505,7 +501,11 @@
   "393645": 17061,
   "393650": 17064,
   "393652": 17065,
-  "393653": 17066
+  "393653": 17066,
+  "393654": 17067,
+  "393655": 17068,
+  "393657": 17069,
+  "393658": 17070
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 16
+   "ok": 42,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كينغ يضيع": 1796328723,
-  "بغرابه": 1796328723,
-  "الاعاده": 1796329280,
-  "دوغلاس لويز": 1796335012,
-  "دوغلاس": 1796331428,
-  "دوغلااس لوييز": 1796329046,
-  "دوغلااس": 1796329046,
   "لوييز": 1796329046,
   "ساسولوو": 1796330936,
   "انذاار فان": 1796329006,
@@ -644,7 +637,7 @@
   "التي تطرحونها": 1796387215,
   "حفيدي بالتاكيد": 1796387215,
   "افضل مني": 1796387215,
-  "لاعبي": 1796408782,
+  "لاعبي": 1796410032,
   "مواعيد المباريات": 1796387799,
   "تقام المباراه": 1796387799,
   "الفرق الاقل": 1796387799,
@@ -725,7 +718,7 @@
   "الرابعه": 1796408491,
   "تشكيله": 1796409142,
   "الرسميه": 1796409142,
-  "النصر": 1796408491,
+  "النصر": 1796410032,
   "اليكساندر ميندي": 1796403715,
   "اليكساندر": 1796403715,
   "ميندي": 1796404053,
@@ -753,7 +746,14 @@
   "الرسميه لمواجهه": 1796409142,
   "لمواجهه": 1796409142,
   "بادربورن": 1796409142,
-  "يضيع فرصه": 1796409711
+  "يضيع فرصه": 1796409711,
+  "يكمل اللعب": 1796410043,
+  "اللعب": 1796410043,
+  "لاعبي النصر": 1796410032,
+  "يطالبون بركله": 1796410032,
+  "يطالبون": 1796410032,
+  "بركله": 1796410032,
+  "والحارس": 1796409997
  },
  "match_glossary": {
   "Antuniyu Rudighir": 1796241545.212045,
@@ -953,15 +953,11 @@
   "Liga Player": 1796404907.723447,
   "Oula Park": 1796405506.1089344,
   "Medhat Shalaby": 1796405506.1089344,
-  "Al-Nassr": 1796408494.72483,
+  "Al-Nassr": 1796410033.2603135,
   "Al-Qadsiah": 1796408494.72483,
   "Allianz Arena": 1796408785.1692219
  },
  "parent_en": {
-  "393398": "Goal replay for Newcastle",
-  "393399": "First Manchester United goal vs Newcastle  ⚽ Manchester United scored a goal against Newcastle",
-  "393400": "Luke Shaw",
-  "393401": "Mbeumo assist  • Mbeumo provided an assist.",
   "393402": "First Manchester United goal under the new manager • Manchester United scored their first league goal under the new manager.",
   "393403": "Late Manchester United goal halves deficit  • 88th minute: Luke Shaw scored the first goal for Manchester United against Newcastle United, a",
   "393404": "Brentford level against Arsenal  • Brentford scored their first goal against Arsenal [1-1].",
@@ -1157,33 +1153,13 @@
   "393645": "Bayern Munich arrival at the Allianz Arena  • Bayern Munich players arrived at the Allianz Arena ahead of their match against Paderborn.",
   "393650": "Bayern Munich starting lineup against Paderborn",
   "393652": "🇨🇴🔥",
-  "393653": "Ronaldo misses clear chance  • Ronaldo missed a dangerous chance."
+  "393653": "Ronaldo misses clear chance  • Ronaldo missed a dangerous chance.",
+  "393654": "It was just him and the goalkeeper",
+  "393655": "Ronaldo misses chance",
+  "393657": "Al-Nassr penalty appeals",
+  "393658": "Referee lets play continue"
  },
  "sent_recent": {
-  "393412": {
-   "msg_id": 16838,
-   "is_media": true,
-   "src_hash": "27983564df3e",
-   "body_hash": "3ed1c7741680"
-  },
-  "393413": {
-   "msg_id": 16839,
-   "is_media": false,
-   "src_hash": "e5f8e8b2ef4b",
-   "body_hash": "c3e9b7e3f86b"
-  },
-  "393414": {
-   "msg_id": 16840,
-   "is_media": true,
-   "src_hash": "4b6be5f45c1c",
-   "body_hash": "7d245631636b"
-  },
-  "393415": {
-   "msg_id": 16841,
-   "is_media": false,
-   "src_hash": "4b43cd6936af",
-   "body_hash": "18382e809591"
-  },
   "393416": {
    "msg_id": 16842,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "a5010ccfab4d",
    "body_hash": "e0048f8393fb"
+  },
+  "393654": {
+   "msg_id": 17067,
+   "is_media": false,
+   "src_hash": "0585961e8c00",
+   "body_hash": "42d0c5803b78"
+  },
+  "393655": {
+   "msg_id": 17068,
+   "is_media": true,
+   "src_hash": "5e3566c8138d",
+   "body_hash": "6da4ff6d6911"
+  },
+  "393657": {
+   "msg_id": 17069,
+   "is_media": false,
+   "src_hash": "df564bc704ae",
+   "body_hash": "80995cf591cc"
+  },
+  "393658": {
+   "msg_id": 17070,
+   "is_media": false,
+   "src_hash": "3c0070a09ce9",
+   "body_hash": "be6611d10178"
   }
  },
  "daily_clubs": {
