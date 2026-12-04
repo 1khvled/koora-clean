@@ -1,9 +1,6 @@
 {
- "offside": 393717,
+ "offside": 393718,
  "seen": [
-  "473e8a764e52",
-  "96a066412728",
-  "e21105000b0d",
   "252ef283ca2d",
   "92648a092feb",
   "deafd13326f7",
@@ -300,13 +297,15 @@
   "960758f3c3b0",
   "ba0212a22c6e",
   "debd854093f6",
-  "0a2a288dfa65"
+  "0a2a288dfa65",
+  "5ecd8c272828",
+  "bb13bef2ba7d",
+  "22f20ce17151"
  ],
  "seo_msg": 17105,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393475": 16894,
   "393476": 16895,
   "393477": 16898,
   "393478": 16899,
@@ -505,7 +504,8 @@
   "393713": 17119,
   "393715": 17120,
   "393716": 17121,
-  "393717": 17122
+  "393717": 17122,
+  "393718": 17123
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 16
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "راشد الدوسري": 1796389304,
-  "الجوله": 1796416657,
-  "احمد عسيري": 1796389599,
-  "عسيري": 1796389599,
   "التععاددل الاتحاد": 1796394690,
   "يوسف النصيري": 1796396486,
   "التععاددل": 1796394690,
@@ -565,7 +561,7 @@
   "يحتسب عكسيا": 1796389882,
   "علي دانيلو": 1796389882,
   "يحتسب": 1796389882,
-  "عكسيا": 1796389882,
+  "عكسيا": 1796417186,
   "دانيلو": 1796390182,
   "بيريرا": 1796390182,
   "جيورجينهو فاينالدوم": 1796390210,
@@ -753,7 +749,11 @@
   "بولونييا": 1796416395,
   "روومما": 1796416395,
   "توماسو بوبيغا": 1796416657,
-  "الثالثه": 1796416643
+  "الثالثه": 1796416643,
+  "احتسب عكسيا": 1796417186,
+  "علي مارك": 1796417186,
+  "احتسب": 1796417186,
+  "ماكنزي": 1796417186
  },
  "match_glossary": {
   "Iliman Ndiaye": 1796246876.2934637,
@@ -899,7 +899,7 @@
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
-  "Paris Saint-Germain": 1796416647.5119367,
+  "Paris Saint-Germain": 1796417189.6522477,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
   "Al-Ittihad": 1796396248.6699889,
@@ -958,7 +958,6 @@
   "French Ligue": 1796416647.5119367
  },
  "parent_en": {
-  "393460": "Barcelona 2-1 Atlético Madrid  ⚽ Raphinha scored a penalty for Barcelona. ⚽ Lamine Yamal scored, assisted by Dani Olmo. ⚽ Jonathan David sco",
   "393461": "Late equalizer slips away  • Equalizer missed late on.",
   "393462": "Lamine Yamal named man of the match",
   "393463": "End",
@@ -1157,15 +1156,10 @@
   "393713": "Tommaso Pobega scores for Bologna against Roma  • Tommaso Pobega scored the first goal for Bologna against Roma.",
   "393715": "🚨⚽️| End of the first half [French Ligue 1 - Matchday 13]:  • [⚽️] Toulouse 0-2 Paris Saint-Germain [⚽️]  🇪🇸⚽️ Ferran Torres. 🇪🇸⚽️ Ferran To",
   "393716": "Bologna lead Roma at the break  • Tommaso Pobega scored to put Bologna 1-0 up against Roma.",
-  "393717": "Second half underway"
+  "393717": "Second half underway",
+  "393718": "Paris Saint-Germain opener credited as own goal"
  },
  "sent_recent": {
-  "393475": {
-   "msg_id": 16894,
-   "is_media": true,
-   "src_hash": "55f69cb2925d",
-   "body_hash": "e02e29b51d7b"
-  },
   "393476": {
    "msg_id": 16895,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "debd854093f6",
    "body_hash": "0a2a288dfa65"
+  },
+  "393718": {
+   "msg_id": 17123,
+   "is_media": true,
+   "src_hash": "bb13bef2ba7d",
+   "body_hash": "22f20ce17151"
   }
  },
  "daily_clubs": {
