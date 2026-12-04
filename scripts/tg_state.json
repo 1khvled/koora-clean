@@ -1,10 +1,6 @@
 {
- "offside": 393684,
+ "offside": 393690,
  "seen": [
-  "9043ae66e221",
-  "744e970878ac",
-  "a2181d01d172",
-  "17d173512cc4",
   "01e1a41ac6aa",
   "7a8ccb355449",
   "0515f24df32d",
@@ -300,15 +296,16 @@
   "fd8fd451859f",
   "40a167ddf14f",
   "24553315aae4",
-  "081715aa75c8"
+  "081715aa75c8",
+  "59d52d133b7d",
+  "d20488bd48bc",
+  "3db9fa7c5ea7",
+  "b669adb92ab3"
  ],
  "seo_msg": 17083,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393447": 16865,
-  "393448": 16866,
-  "393449": 16867,
   "393450": 16868,
   "393451": 16869,
   "393452": 16870,
@@ -505,7 +502,10 @@
   "393681": 17090,
   "393682": 17091,
   "393683": 17092,
-  "393684": 17093
+  "393684": 17093,
+  "393685": 17094,
+  "393688": 17095,
+  "393690": 17096
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 13
+   "ok": 45,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
+   "ok": 16,
    "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سامباولي لتولي": 1796376389,
-  "تدريب المنتخب": 1796376389,
-  "الاتحاد": 1796395003,
-  "صحه للانباء": 1796376687,
-  "المتداوله بشان": 1796376687,
-  "ضمن اهتمامات": 1796376687,
   "يبدي اهتماما": 1796376687,
   "ولم يعرض": 1796376687,
   "فلوريان": 1796376687,
@@ -660,7 +654,7 @@
   "لشهر نوفمبر": 1796396801,
   "بوعدي": 1796396801,
   "الشهر": 1796404900,
-  "بدايه المباراه": 1796405503,
+  "بدايه المباراه": 1796412712,
   "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
@@ -674,8 +668,8 @@
   "الثثانيي الاهلي": 1796399291,
   "ثناييه ايفان": 1796399291,
   "الرابعه": 1796408491,
-  "تشكيله": 1796409142,
-  "الرسميه": 1796409142,
+  "تشكيله": 1796412702,
+  "الرسميه": 1796412702,
   "النصر": 1796410358,
   "اليكساندر ميندي": 1796403715,
   "اليكساندر": 1796403715,
@@ -695,9 +689,9 @@
   "تطبيق ثمانيه": 1796405503,
   "مدحت شلبي": 1796405503,
   "فهد العتيبي": 1796405503,
-  "بدايه": 1796405503,
+  "بدايه": 1796412712,
   "وصول لاعبي": 1796408782,
-  "اليانز ارينا": 1796408782,
+  "اليانز ارينا": 1796412712,
   "قبل مواجهه": 1796408782,
   "اليانز": 1796408782,
   "ارينا": 1796408782,
@@ -753,10 +747,15 @@
   "توجد ركله": 1796411800,
   "نهايه المباراه": 1796412406,
   "نهايه": 1796412406,
-  "المباراه": 1796412406
+  "المباراه": 1796412406,
+  "الجوله الثانيه": 1796412712,
+  "منقوله عبر": 1796412712,
+  "محمد حسين": 1796412712,
+  "تشكيله الفريقين": 1796412702,
+  "الفريقين": 1796412702,
+  "بولونيا": 1796412702
  },
  "match_glossary": {
-  "Trai Hume": 1796242403.2757158,
   "Eintracht Frankfurt": 1796248046.7005696,
   "Borussia Dortmund": 1796251398.0321758,
   "Jonathan Burkardt": 1796248046.7005696,
@@ -851,7 +850,7 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796409149.58585,
+  "Bayern Munich": 1796412714.1936584,
   "Real Madrid": 1796395894.7685008,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
@@ -951,15 +950,14 @@
   "Medhat Shalaby": 1796405506.1089344,
   "Al-Nassr": 1796412409.8983364,
   "Al-Qadsiah": 1796412409.8983364,
-  "Allianz Arena": 1796408785.1692219,
+  "Allianz Arena": 1796412714.1936584,
   "João Félix": 1796412409.8983364,
   "Classic Portuguese": 1796410351.5156903,
   "Fahad Al-Otaibi": 1796410801.5380914,
-  "Abdullah Al-Hamdan": 1796411832.5228546
+  "Abdullah Al-Hamdan": 1796411832.5228546,
+  "Mohamed Hussein": 1796412714.1936584
  },
  "parent_en": {
-  "393429": "Substitutions made in the 86th minute  • Koundé went off injured alongside Gordon, with Cancelo and Jesus coming on.",
-  "393432": "Atlético Madrid opener  • Atlético Madrid scored the first goal.",
   "393433": "Blanco goal reduces the deficit  • Blanco scored to make up the deficit.",
   "393434": "Alvarez assisted • Alvarez provided the assist.",
   "393435": "Brilliant strike from David finds the top corner  • David scored with a stunning long-range shot into the top corner.",
@@ -1157,27 +1155,11 @@
   "393681": "No penalty given  • No penalty awarded.",
   "393682": "Abdullah Al-Hamdan misses chance",
   "393683": "Replay of the chance",
-  "393684": "Al-Nassr edge Al-Qadsiah 1-0  • ⚽ Cristiano Ronaldo scored, assisted by João Félix."
+  "393684": "Al-Nassr edge Al-Qadsiah 1-0  • ⚽ Cristiano Ronaldo scored, assisted by João Félix.",
+  "393688": "Confirmed starting lineups for Bologna and Roma",
+  "393690": "Match start: Bayern Munich vs Paderborn  • Bayern Munich face Paderborn in the Bundesliga twelfth round. • The match is being broadcast on t"
  },
  "sent_recent": {
-  "393447": {
-   "msg_id": 16865,
-   "is_media": false,
-   "src_hash": "f3fcf3f16f43",
-   "body_hash": "e71fa6b708e9"
-  },
-  "393448": {
-   "msg_id": 16866,
-   "is_media": false,
-   "src_hash": "ee9fdd87ab35",
-   "body_hash": "ee0f8e1d2dc6"
-  },
-  "393449": {
-   "msg_id": 16867,
-   "is_media": false,
-   "src_hash": "78e280a375dc",
-   "body_hash": "13d8f510cfa6"
-  },
   "393450": {
    "msg_id": 16868,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "24553315aae4",
    "body_hash": "081715aa75c8"
+  },
+  "393685": {
+   "msg_id": 17094,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393688": {
+   "msg_id": 17095,
+   "is_media": true,
+   "src_hash": "59d52d133b7d",
+   "body_hash": "d20488bd48bc"
+  },
+  "393690": {
+   "msg_id": 17096,
+   "is_media": true,
+   "src_hash": "3db9fa7c5ea7",
+   "body_hash": "b669adb92ab3"
   }
  },
  "daily_clubs": {
