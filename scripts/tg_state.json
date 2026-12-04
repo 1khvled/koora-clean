@@ -1,8 +1,6 @@
 {
- "offside": 393624,
+ "offside": 393625,
  "seen": [
-  "ee9fdd87ab35",
-  "ee0f8e1d2dc6",
   "78e280a375dc",
   "13d8f510cfa6",
   "494419ab1b8b",
@@ -300,13 +298,14 @@
   "eaa309ee1672",
   "265d886493cd",
   "6fc250bbe9de",
-  "75b91d5ab070"
+  "75b91d5ab070",
+  "dc2ebe628a95",
+  "ab036621f5e5"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393391": 16819,
   "393392": 16820,
   "393395": 16821,
   "393396": 16822,
@@ -505,7 +504,8 @@
   "393620": 17043,
   "393621": 17044,
   "393622": 17045,
-  "393624": 17046
+  "393624": 17046,
+  "393625": 17047
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تشكيله اصدقاء": 1796321539,
-  "كارلوس تيفيز": 1796321539,
-  "مباراه اعتزاله": 1796321539,
-  "فريق بوكا": 1796321539,
-  "عدم تواجد": 1796321539,
   "الكشف": 1796321539,
   "جابرييل مارتنيلي": 1796321535,
   "جابرييل": 1796321535,
@@ -673,7 +668,7 @@
   "غاتوزو مدرب": 1796382707,
   "شهر نوفمبر": 1796382707,
   "غاتوزو": 1796382707,
-  "نوفمبر": 1796382707,
+  "نوفمبر": 1796396801,
   "الكالتشيو": 1796382707,
   "تشكيله الاتحاد": 1796384808,
   "الخليج": 1796395003,
@@ -753,10 +748,14 @@
   "تعيين": 1796396260,
   "دراجي": 1796396260,
   "الجوله الرابعه": 1796396242,
-  "رجل المباراه": 1796396486
+  "رجل المباراه": 1796396486,
+  "ايوب بوعدي": 1796396801,
+  "لاعب الشهر": 1796396801,
+  "لشهر نوفمبر": 1796396801,
+  "بوعدي": 1796396801,
+  "الشهر": 1796396801
  },
  "match_glossary": {
-  "Stamford Bridge": 1796242889.5298767,
   "Brilliant Arda Güler": 1796239920.5797653,
   "Christian Kofane": 1796239904.527096,
   "Guela Doué": 1796239904.527096,
@@ -949,16 +948,16 @@
   "George Ilenikhena": 1796395023.2500536,
   "João Pedro": 1796395291.2986045,
   "Amer Al-Khodhiri": 1796395894.7685008,
-  "Manchester City": 1796395894.7685008,
+  "Manchester City": 1796396806.3085961,
   "Issam Chaouali": 1796395894.7685008,
   "Hassan Al-Eidaroos": 1796396262.032894,
   "Khalil Al-Balushi": 1796395894.7685008,
   "Ahmed Al-Balushi": 1796395890.1277418,
   "Athletic Bilbao": 1796395890.1277418,
-  "Atlético Madrid": 1796395890.1277418
+  "Atlético Madrid": 1796395890.1277418,
+  "Ayoub Bouaddi": 1796396806.3085961
  },
  "parent_en": {
-  "393357": "Double substitution made in the 52nd minute  • Barrios and Lee Kang-in came off, replaced by Cardoso and David.",
   "393358": "Barcelona goal replay",
   "393359": "Oblak denies Lamine Yamal  • Lamine Yamal came close, but Oblak made the save.",
   "393361": "Prolific start to the campaign  • 37 goal involvements in under four months of the season.",
@@ -1157,15 +1156,10 @@
   "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c",
   "393621": "Al-Khaleej and Al-Ittihad share the points in a 2-2 draw  • Danilo Pereira scored an own goal for Al-Khaleej. • Mansour Hamzi scored for Al-",
   "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo",
-  "393624": "Youssef En-Nesyri named man of the match"
+  "393624": "Youssef En-Nesyri named man of the match",
+  "393625": "Ayoub Bouaddi wins Manchester City award  • Ayoub Bouaddi was voted Manchester City player of the month for November."
  },
  "sent_recent": {
-  "393391": {
-   "msg_id": 16819,
-   "is_media": false,
-   "src_hash": "810a0dc4cbcd",
-   "body_hash": "23d22095f8a1"
-  },
   "393392": {
    "msg_id": 16820,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "6fc250bbe9de",
    "body_hash": "75b91d5ab070"
+  },
+  "393625": {
+   "msg_id": 17047,
+   "is_media": true,
+   "src_hash": "dc2ebe628a95",
+   "body_hash": "ab036621f5e5"
   }
  },
  "daily_clubs": {
