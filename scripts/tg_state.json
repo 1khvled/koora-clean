@@ -1,12 +1,6 @@
 {
- "offside": 393668,
+ "offside": 393672,
  "seen": [
-  "fb64cb5d1170",
-  "5d8ce94c15f9",
-  "487c4232d68a",
-  "34f652a2e9ca",
-  "dba30b6222b4",
-  "d5e351bd6a8c",
   "c2431d1a0b0e",
   "bef484d2eb2c",
   "73d79df20480",
@@ -300,16 +294,18 @@
   "ff7727819424",
   "5da88eb2f649",
   "2293996b0b6f",
-  "d7da6e3c15bc"
+  "d7da6e3c15bc",
+  "0ef408aa211a",
+  "4fd67a9b10be",
+  "6b063f052f7a",
+  "ff85aec8f22a",
+  "9746941bab46",
+  "96de709a0b2d"
  ],
- "seo_msg": 17062,
+ "seo_msg": 17083,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393429": 16850,
-  "393432": 16851,
-  "393433": 16852,
-  "393434": 16855,
   "393435": 16856,
   "393436": 16857,
   "393437": 16858,
@@ -505,7 +501,11 @@
   "393664": 17075,
   "393665": 17076,
   "393666": 17077,
-  "393667": 17078
+  "393667": 17078,
+  "393669": 17079,
+  "393670": 17080,
+  "393671": 17081,
+  "393672": 17082
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 43,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مواني": 1796330940,
-  "علامه": 1796330940,
-  "الجزاء": 1796330940,
-  "لوكاس بيرغفال": 1796334788,
-  "لوكاس": 1796332919,
-  "بيرغفال": 1796332919,
-  "التعادل": 1796395003,
-  "اجواء خياليه": 1796333191,
   "اجواء": 1796333191,
   "خياليه": 1796333191,
   "خطيره قدوس": 1796333493,
@@ -753,10 +745,17 @@
   "يبعدها": 1796410320,
   "مطالبات بجزاء": 1796410284,
   "مطالبات": 1796410284,
-  "بجزاء": 1796410284
+  "بجزاء": 1796410284,
+  "هدفا للاسطوره": 1796410805,
+  "للاسطوره": 1796410805,
+  "بتعليق فهد": 1796410622,
+  "العتيبي بالكامل": 1796410622,
+  "بتعليق": 1796410622,
+  "العتيبي": 1796410622,
+  "بالكامل": 1796410622,
+  "اعاده": 1796410584
  },
  "match_glossary": {
-  "Jérémy Doku": 1796246876.2934637,
   "Wilson Isidor": 1796243019.959525,
   "Trai Hume": 1796242403.2757158,
   "Eintracht Frankfurt": 1796248046.7005696,
@@ -868,7 +867,7 @@
   "Hamza Abdel Karim": 1796320009.9172893,
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
-  "Cristiano Ronaldo": 1796410420.8250325,
+  "Cristiano Ronaldo": 1796410806.862319,
   "Gabriel Martinelli": 1796326375.2104967,
   "Ollie Watkins": 1796326375.2104967,
   "Rúben Neves": 1796326375.2104967,
@@ -955,12 +954,10 @@
   "Al-Qadsiah": 1796410385.0334036,
   "Allianz Arena": 1796408785.1692219,
   "João Félix": 1796410385.0334036,
-  "Classic Portuguese": 1796410351.5156903
+  "Classic Portuguese": 1796410351.5156903,
+  "Fahad Al-Otaibi": 1796410801.5380914
  },
  "parent_en": {
-  "393412": "Brentford goal replay",
-  "393413": "Lamine returns to the bench  • Lamine is back among the substitutes and looks fine.",
-  "393414": "Brentford 1-1 Arsenal  ⚽ Dango Ouattara scored, assisted by Fabio Carvalho. ⚽ Eberechi Eze scored for Arsenal.",
   "393415": "Grimaldo substituted off for Dani Martínez • Dani Martínez replaced Grimaldo in the 76th minute.",
   "393416": "Newcastle United 2-1 Manchester United  ⚽ Harvey Barnes scored, assisted by Malick Thiaw. ⚽ Harvey Barnes scored, assisted by Antony Elanga.",
   "393421": "Bruno Fernandes in heated exchange with fourth official  • Bruno Fernandes was involved in a verbal altercation with the fourth official aft",
@@ -1157,33 +1154,12 @@
   "393664": "João Félix assisted.",
   "393665": "Classic Portuguese goal  • A brilliant Portuguese-style goal.",
   "393666": "Al-Nassr take the lead against Al-Qadsiah  • Cristiano Ronaldo scored the first goal for Al-Nassr in the 61st minute, assisted by João Félix",
-  "393667": "Nacho impresses against Cristiano Ronaldo  • Nacho produced a stellar performance up against Cristiano Ronaldo."
+  "393667": "Nacho impresses against Cristiano Ronaldo  • Nacho produced a stellar performance up against Cristiano Ronaldo.",
+  "393669": "Goal replay for Ronaldo",
+  "393670": "Cristiano Ronaldo goal commentary by Fahad Al-Otaibi  • Cristiano Ronaldo scored with full commentary from Fahad Al-Otaibi.",
+  "393671": "Cristiano Ronaldo reaches scoring landmark  • Cristiano Ronaldo scored his 988th career goal."
  },
  "sent_recent": {
-  "393429": {
-   "msg_id": 16850,
-   "is_media": false,
-   "src_hash": "46b347b4f57d",
-   "body_hash": "d26f0be03347"
-  },
-  "393432": {
-   "msg_id": 16851,
-   "is_media": false,
-   "src_hash": "4510f6b27d4e",
-   "body_hash": "55573681a11b"
-  },
-  "393433": {
-   "msg_id": 16852,
-   "is_media": false,
-   "src_hash": "faef237b59e9",
-   "body_hash": "f5cfed4d698a"
-  },
-  "393434": {
-   "msg_id": 16855,
-   "is_media": false,
-   "src_hash": "992b770f78a0",
-   "body_hash": "0cff6a829914"
-  },
   "393435": {
    "msg_id": 16856,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "2293996b0b6f",
    "body_hash": "d7da6e3c15bc"
+  },
+  "393669": {
+   "msg_id": 17079,
+   "is_media": true,
+   "src_hash": "0ef408aa211a",
+   "body_hash": "4fd67a9b10be"
+  },
+  "393670": {
+   "msg_id": 17080,
+   "is_media": true,
+   "src_hash": "6b063f052f7a",
+   "body_hash": "ff85aec8f22a"
+  },
+  "393671": {
+   "msg_id": 17081,
+   "is_media": true,
+   "src_hash": "9746941bab46",
+   "body_hash": "96de709a0b2d"
+  },
+  "393672": {
+   "msg_id": 17082,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
