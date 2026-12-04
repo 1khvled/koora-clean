@@ -1,8 +1,6 @@
 {
- "offside": 393612,
+ "offside": 393613,
  "seen": [
-  "faef237b59e9",
-  "f5cfed4d698a",
   "992b770f78a0",
   "0cff6a829914",
   "3c80cb8ec6e2",
@@ -300,13 +298,14 @@
   "f88743ad88aa",
   "67a46a9b6963",
   "29072cff1a1f",
-  "f7bbb130a360"
+  "f7bbb130a360",
+  "39b48f657806",
+  "abc04fcb96c7"
  ],
  "seo_msg": 17016,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393361": 16806,
   "393362": 16807,
   "393363": 16808,
   "393382": 16811,
@@ -505,7 +504,8 @@
   "393608": 17030,
   "393609": 17031,
   "393610": 17032,
-  "393611": 17033
+  "393611": 17033,
+  "393613": 17034
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 40,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تنذره": 1796313857,
-  "ومساعده بعد": 1796313827,
-  "صافره النهايه": 1796313827,
-  "ليكون معي": 1796313827,
   "ليوم واحد": 1796313827,
   "ومساعده": 1796313827,
   "صافره": 1796313827,
@@ -691,7 +687,7 @@
   "الي خورخي": 1796376389,
   "سامباولي لتولي": 1796376389,
   "تدريب المنتخب": 1796376389,
-  "الاتحاد": 1796390210,
+  "الاتحاد": 1796393794,
   "صحه للانباء": 1796376687,
   "المتداوله بشان": 1796376687,
   "ضمن اهتمامات": 1796376687,
@@ -712,7 +708,7 @@
   "نوفمبر": 1796382707,
   "الكالتشيو": 1796382707,
   "تشكيله الاتحاد": 1796384808,
-  "الخليج": 1796390210,
+  "الخليج": 1796393794,
   "فلوريان بليتنيبيرغ": 1796385108,
   "بين الانديه": 1796385108,
   "المهتمه للتعاقد": 1796385108,
@@ -753,10 +749,13 @@
   "بيريرا": 1796390182,
   "جيورجينهو فاينالدوم": 1796390210,
   "دانيلو بيريرا": 1796392021,
-  "جيورجينهو فينالدوم": 1796392021
+  "جيورجينهو فينالدوم": 1796392021,
+  "الثثانيي الخليج": 1796393794,
+  "منصور حمزي": 1796393794,
+  "الثثانيي": 1796393794,
+  "منصور": 1796393794
  },
  "match_glossary": {
-  "Aston Villa": 1796245928.340724,
   "Newcastle United": 1796251398.0321758,
   "Eduardo Camavinga": 1796241545.212045,
   "YAN DIOMANDI": 1796238971.3489585,
@@ -943,8 +942,8 @@
   "Paris Saint-Germain": 1796380300.6120818,
   "Federico Valverde": 1796382399.0098617,
   "Gennaro Gattuso": 1796382711.5400054,
-  "Al-Ittihad": 1796392026.0946138,
-  "Al-Khaleej": 1796392026.0946138,
+  "Al-Ittihad": 1796393796.336856,
+  "Al-Khaleej": 1796393796.336856,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
   "Lamine Yamal": 1796386022.4480577,
@@ -955,10 +954,10 @@
   "Youssef En-Nesyri": 1796392026.0946138,
   "Danilo Pereira": 1796392026.0946138,
   "Georginio Wijnaldum": 1796392026.0946138,
-  "Saudi Roshan League": 1796392026.0946138
+  "Saudi Roshan League": 1796392026.0946138,
+  "Mansour Hamzi": 1796393796.336856
  },
  "parent_en": {
-  "393342": "Eintracht Frankfurt 5-2 Borussia Dortmund  ⚽ Younis Ben Taleb scored, assisted by Jonathan Borkart, 90+4",
   "393343": "🚨🇩🇪| End of the match [Germany Cup - Round of 16]:  • [⚽️] Eintracht Frankfurt 5-2 Borussia Dortmund [⚽️]  ⚽️⚽️ Jonathan Burkardt [P]. ⚽️⚽️ ",
   "393345": "Lammin  ⚽ Lammin scored",
   "393346": "Magical goal scored  • The wizard scores.",
@@ -1157,15 +1156,10 @@
   "393608": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored for Al-Ittihad against Al-Khaleej [1-1].",
   "393609": "Al-Khaleej take early lead against Al-Ittihad  • Danilo Pereira scored an own goal in the 10th minute to give Al-Khaleej a 1-0 lead against ",
   "393610": "En-Nesyri equalizes for Al-Ittihad against Al-Khaleej  • 15th-minute equalizer for Al-Ittihad against Al-Khaleej [1-1] ⚽ Youssef En-Nesyri s",
-  "393611": "🚨⚽| End of the first half [Saudi Roshan League - Round 14]:  • [🟢] Al-Khaleej 1-1 Al-Ittihad [🟡]  🟢⚽️ Danilo Pereira. [OG]  🇲🇦⚽️ Youssef En-"
+  "393611": "🚨⚽| End of the first half [Saudi Roshan League - Round 14]:  • [🟢] Al-Khaleej 1-1 Al-Ittihad [🟡]  🟢⚽️ Danilo Pereira. [OG]  🇲🇦⚽️ Youssef En-",
+  "393613": "Al-Khaleej trail Al-Ittihad 2-1  • Mansour Hamzi scored the second goal for Al-Khaleej against Al-Ittihad [2-1]."
  },
  "sent_recent": {
-  "393361": {
-   "msg_id": 16806,
-   "is_media": true,
-   "src_hash": "b58930f1a8c4",
-   "body_hash": "9cd38e149e0e"
-  },
   "393362": {
    "msg_id": 16807,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "29072cff1a1f",
    "body_hash": "f7bbb130a360"
+  },
+  "393613": {
+   "msg_id": 17034,
+   "is_media": false,
+   "src_hash": "39b48f657806",
+   "body_hash": "abc04fcb96c7"
   }
  },
  "daily_clubs": {
