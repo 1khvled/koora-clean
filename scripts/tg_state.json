@@ -1,8 +1,6 @@
 {
- "offside": 393625,
+ "offside": 393626,
  "seen": [
-  "78e280a375dc",
-  "13d8f510cfa6",
   "494419ab1b8b",
   "9f0920e9924a",
   "34b93bca7b9d",
@@ -300,13 +298,14 @@
   "6fc250bbe9de",
   "75b91d5ab070",
   "dc2ebe628a95",
-  "ab036621f5e5"
+  "ab036621f5e5",
+  "9ccbb81073ac",
+  "1b5332d1cea4"
  ],
  "seo_msg": 17040,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393392": 16820,
   "393395": 16821,
   "393396": 16822,
   "393397": 16823,
@@ -505,7 +504,8 @@
   "393621": 17044,
   "393622": 17045,
   "393624": 17046,
-  "393625": 17047
+  "393625": 17047,
+  "393626": 17048
  },
  "last_err_alert": 1796064331.1594186,
  "last_site_promo": 1796385114.81509,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,11 @@
   }
  },
  "unknown_ar_names": {
-  "الكشف": 1796321539,
-  "جابرييل مارتنيلي": 1796321535,
-  "جابرييل": 1796321535,
-  "مارتنيلي": 1796321535,
   "الهلاال": 1796324566,
   "الدرعييه": 1796324566,
   "الدرعيه": 1796325146,
   "الرابعه": 1796321949,
-  "بدايه": 1796389304,
+  "بدايه": 1796397705,
   "لكن يلغي": 1796323310,
   "بداعي التسلل": 1796323310,
   "بداعي": 1796323310,
@@ -747,18 +743,19 @@
   "العيدروس معلقا": 1796396260,
   "تعيين": 1796396260,
   "دراجي": 1796396260,
-  "الجوله الرابعه": 1796396242,
+  "الجوله الرابعه": 1796397705,
   "رجل المباراه": 1796396486,
   "ايوب بوعدي": 1796396801,
   "لاعب الشهر": 1796396801,
   "لشهر نوفمبر": 1796396801,
   "بوعدي": 1796396801,
-  "الشهر": 1796396801
+  "الشهر": 1796396801,
+  "بدايه المباراه": 1796397705,
+  "سعد يحيي": 1796397705,
+  "الامير عبد": 1796397705,
+  "الله الفيصل": 1796397705
  },
  "match_glossary": {
-  "Brilliant Arda Güler": 1796239920.5797653,
-  "Christian Kofane": 1796239904.527096,
-  "Guela Doué": 1796239904.527096,
   "Yann Diomandé": 1796240294.8138232,
   "Young Player": 1796240294.8138232,
   "Bayer Leverkusen": 1796240284.4276986,
@@ -877,10 +874,10 @@
   "Saudi Pro League": 1796389306.56672,
   "Al-Hilal": 1796326375.2104967,
   "Al-Daraya": 1796323295.3080616,
-  "Match Kick-Off": 1796319481.4257996,
-  "Saudi Pro League's": 1796319481.4257996,
+  "Match Kick-Off": 1796397707.011388,
+  "Saudi Pro League's": 1796397707.011388,
   "Kingdom Arena": 1796319481.4257996,
-  "Saad Yahya": 1796319481.4257996,
+  "Saad Yahya": 1796397707.011388,
   "Hamza Abdel Karim": 1796320009.9172893,
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
@@ -955,10 +952,12 @@
   "Ahmed Al-Balushi": 1796395890.1277418,
   "Athletic Bilbao": 1796395890.1277418,
   "Atlético Madrid": 1796395890.1277418,
-  "Ayoub Bouaddi": 1796396806.3085961
+  "Ayoub Bouaddi": 1796396806.3085961,
+  "Al-Ahli": 1796397707.011388,
+  "Al-Faisaly": 1796397707.011388,
+  "Prince Abdullah Al-Faisal": 1796397707.011388
  },
  "parent_en": {
-  "393358": "Barcelona goal replay",
   "393359": "Oblak denies Lamine Yamal  • Lamine Yamal came close, but Oblak made the save.",
   "393361": "Prolific start to the campaign  • 37 goal involvements in under four months of the season.",
   "393362": "Lamine Yamal",
@@ -1157,15 +1156,10 @@
   "393621": "Al-Khaleej and Al-Ittihad share the points in a 2-2 draw  • Danilo Pereira scored an own goal for Al-Khaleej. • Mansour Hamzi scored for Al-",
   "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo",
   "393624": "Youssef En-Nesyri named man of the match",
-  "393625": "Ayoub Bouaddi wins Manchester City award  • Ayoub Bouaddi was voted Manchester City player of the month for November."
+  "393625": "Ayoub Bouaddi wins Manchester City award  • Ayoub Bouaddi was voted Manchester City player of the month for November.",
+  "393626": "Al-Ahli vs Al-Faisaly: Match Kick-Off  • Al-Ahli take on Al-Faisaly in the Saudi Pro League's 14th round. • The match is broadcast on Thmany"
  },
  "sent_recent": {
-  "393392": {
-   "msg_id": 16820,
-   "is_media": false,
-   "src_hash": "272bcdefc25b",
-   "body_hash": "d40627f93126"
-  },
   "393395": {
    "msg_id": 16821,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "dc2ebe628a95",
    "body_hash": "ab036621f5e5"
+  },
+  "393626": {
+   "msg_id": 17048,
+   "is_media": false,
+   "src_hash": "9ccbb81073ac",
+   "body_hash": "1b5332d1cea4"
   }
  },
  "daily_clubs": {
