@@ -1,8 +1,6 @@
 {
- "offside": 393644,
+ "offside": 393645,
  "seen": [
-  "s:7a92f3d26362",
-  "b4b489025f8d",
   "c5d0a56f3cc6",
   "ea209b777d58",
   "0e77ee916056",
@@ -300,13 +298,14 @@
   "4a188e1ac697",
   "e6f0d5da55ff",
   "151053d02bb6",
-  "680a015e1c51"
+  "680a015e1c51",
+  "a784d04c7743",
+  "b4f2c8b4b283"
  ],
- "seo_msg": 17040,
+ "seo_msg": 17062,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393408": 16834,
   "393409": 16835,
   "393410": 16836,
   "393411": 16837,
@@ -505,7 +504,8 @@
   "393641": 17057,
   "393642": 17058,
   "393643": 17059,
-  "393644": 17060
+  "393644": 17060,
+  "393645": 17061
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
+   "ok": 37,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "محتمله علي": 1796325775,
-  "نهايه المباراه": 1796404581,
-  "نهايه": 1796408491,
-  "المباراه": 1796396486,
-  "الجوله الثالثه": 1796334788,
   "احمد البلوشي": 1796395888,
   "الممتاز": 1796334788,
   "غازي العمري": 1796328466,
@@ -653,7 +648,7 @@
   "التي تطرحونها": 1796387215,
   "حفيدي بالتاكيد": 1796387215,
   "افضل مني": 1796387215,
-  "لاعبي": 1796387215,
+  "لاعبي": 1796408782,
   "مواعيد المباريات": 1796387799,
   "تقام المباراه": 1796387799,
   "الفرق الاقل": 1796387799,
@@ -753,10 +748,14 @@
   "تطبيق ثمانيه": 1796405503,
   "مدحت شلبي": 1796405503,
   "فهد العتيبي": 1796405503,
-  "بدايه": 1796405503
+  "بدايه": 1796405503,
+  "وصول لاعبي": 1796408782,
+  "اليانز ارينا": 1796408782,
+  "قبل مواجهه": 1796408782,
+  "اليانز": 1796408782,
+  "ارينا": 1796408782
  },
  "match_glossary": {
-  "Yan Diomandi": 1796241545.212045,
   "Antuniyu Rudighir": 1796241545.212045,
   "Enzo Fernández": 1796246876.2934637,
   "Jérémy Doku": 1796246876.2934637,
@@ -856,7 +855,7 @@
   "Jules Koundé": 1796301086.2926838,
   "Real Sociedad": 1796305593.0717235,
   "Fabrizio Romano": 1796309496.8993425,
-  "Bayern Munich": 1796385112.5746417,
+  "Bayern Munich": 1796408785.1692219,
   "Real Madrid": 1796395894.7685008,
   "Rio Ngumoha": 1796313985.1893418,
   "Rio Ngumoha's": 1796313985.1893418,
@@ -955,10 +954,10 @@
   "Oula Park": 1796405506.1089344,
   "Medhat Shalaby": 1796405506.1089344,
   "Al-Nassr": 1796408494.72483,
-  "Al-Qadsiah": 1796408494.72483
+  "Al-Qadsiah": 1796408494.72483,
+  "Allianz Arena": 1796408785.1692219
  },
  "parent_en": {
-  "393390": "Disallowed Atlético goal  • Atlético goal disallowed.",
   "393391": "Dani Olmo shot blocked",
   "393392": "Newcastle second goal against Manchester United",
   "393397": "Newcastle United double their lead over Manchester United  • 85th minute: Harvey Barnes scored the second goal for Newcastle United against ",
@@ -1157,15 +1156,10 @@
   "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
   "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
   "393643": "Al‑Nassr vs Al‑Qadsiah kick off in Saudi Pro League  • Al‑Nassr take on Al‑Qadsiah at Al‑Oula Park, broadcast on 8 1 and 8 app, commentary b",
-  "393644": "Half-time stalemate in Saudi Pro League • Al-Nassr and Al-Qadsiah go in level at 0-0 in the first half."
+  "393644": "Half-time stalemate in Saudi Pro League • Al-Nassr and Al-Qadsiah go in level at 0-0 in the first half.",
+  "393645": "Bayern Munich arrival at the Allianz Arena  • Bayern Munich players arrived at the Allianz Arena ahead of their match against Paderborn."
  },
  "sent_recent": {
-  "393408": {
-   "msg_id": 16834,
-   "is_media": false,
-   "src_hash": "5773e6748f28",
-   "body_hash": "05f84a4b8c48"
-  },
   "393409": {
    "msg_id": 16835,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "151053d02bb6",
    "body_hash": "680a015e1c51"
+  },
+  "393645": {
+   "msg_id": 17061,
+   "is_media": true,
+   "src_hash": "a784d04c7743",
+   "body_hash": "b4f2c8b4b283"
   }
  },
  "daily_clubs": {
