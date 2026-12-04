@@ -1,12 +1,6 @@
 {
- "offside": 393675,
+ "offside": 393680,
  "seen": [
-  "73d79df20480",
-  "26f32dbb128d",
-  "286eb848a845",
-  "12016493a562",
-  "b0418d27c0cb",
-  "15496e23519f",
   "6a66dae0f0fe",
   "04a19258623c",
   "428617d7b3d6",
@@ -300,15 +294,18 @@
   "9746941bab46",
   "96de709a0b2d",
   "fcc89b7dc98b",
-  "09966be011c4"
+  "09966be011c4",
+  "9cd279696f12",
+  "704eec1c7d6f",
+  "0cb8732829dc",
+  "5366854df76e",
+  "d826ffd4af36",
+  "d169c6b53c48"
  ],
  "seo_msg": 17083,
  "last_promo": 1796385114.81509,
  "post_retry": {},
  "msgmap": {
-  "393437": 16858,
-  "393438": 16859,
-  "393440": 16860,
   "393442": 16861,
   "393443": 16862,
   "393444": 16863,
@@ -505,7 +502,10 @@
   "393671": 17081,
   "393672": 17082,
   "393674": 17085,
-  "393675": 17086
+  "393675": 17086,
+  "393676": 17087,
+  "393677": 17088,
+  "393678": 17089
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796385114.81509,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261204",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 16
+   "ok": 41,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتاهل": 1796335036,
-  "النهايي": 1796335036,
-  "سيسك فابريغاس": 1796373093,
-  "ينضم الي": 1796373093,
   "قاعه اساطير": 1796373093,
   "البريميرليغ تاريخيا": 1796373093,
   "الي جانب": 1796373093,
@@ -753,7 +749,11 @@
   "كريستيانو\r\n\r\nنزول": 1796411198,
   "عبدالله الحمدان": 1796411198,
   "عبدالله": 1796411198,
-  "الحمدان": 1796411198
+  "الحمدان": 1796411198,
+  "للقادسيه": 1796411572,
+  "يرااجع": 1796411566,
+  "خروج الاسطوره": 1796411490,
+  "الاسطوره": 1796411490
  },
  "match_glossary": {
   "Trai Hume": 1796242403.2757158,
@@ -866,7 +866,7 @@
   "Hamza Abdel Karim": 1796320009.9172893,
   "Carlos Tevez's": 1796321541.949093,
   "Boca Junior": 1796321541.949093,
-  "Cristiano Ronaldo": 1796410806.862319,
+  "Cristiano Ronaldo": 1796411556.8988204,
   "Gabriel Martinelli": 1796326375.2104967,
   "Ollie Watkins": 1796326375.2104967,
   "Rúben Neves": 1796326375.2104967,
@@ -950,7 +950,7 @@
   "Oula Park": 1796405506.1089344,
   "Medhat Shalaby": 1796405506.1089344,
   "Al-Nassr": 1796410385.0334036,
-  "Al-Qadsiah": 1796410385.0334036,
+  "Al-Qadsiah": 1796411562.9018548,
   "Allianz Arena": 1796408785.1692219,
   "João Félix": 1796410385.0334036,
   "Classic Portuguese": 1796410351.5156903,
@@ -958,9 +958,6 @@
   "Abdullah Al-Hamdan": 1796411199.1476748
  },
  "parent_en": {
-  "393416": "Newcastle United 2-1 Manchester United  ⚽ Harvey Barnes scored, assisted by Malick Thiaw. ⚽ Harvey Barnes scored, assisted by Antony Elanga.",
-  "393421": "Bruno Fernandes in heated exchange with fourth official  • Bruno Fernandes was involved in a verbal altercation with the fourth official aft",
-  "393423": "Rafa misses chance for a third",
   "393424": "Alvarez hits the post",
   "393425": "David Pedri cross cleared",
   "393427": "Cancelo is on his way  • João Cancelo is arriving.",
@@ -1157,27 +1154,12 @@
   "393669": "Goal replay for Ronaldo",
   "393670": "Cristiano Ronaldo goal commentary by Fahad Al-Otaibi  • Cristiano Ronaldo scored with full commentary from Fahad Al-Otaibi.",
   "393671": "Cristiano Ronaldo reaches scoring landmark  • Cristiano Ronaldo scored his 988th career goal.",
-  "393675": "Cristiano off, Abdullah Al-Hamdan on  • Cristiano substituted off"
+  "393675": "Cristiano off, Abdullah Al-Hamdan on  • Cristiano substituted off",
+  "393676": "Cristiano Ronaldo substituted",
+  "393677": "Penalty awarded to Al-Qadsiah",
+  "393678": "Referee reviewing the incident"
  },
  "sent_recent": {
-  "393437": {
-   "msg_id": 16858,
-   "is_media": true,
-   "src_hash": "11840c3e26ee",
-   "body_hash": "99626d023e22"
-  },
-  "393438": {
-   "msg_id": 16859,
-   "is_media": false,
-   "src_hash": "85a32730bb08",
-   "body_hash": "a26ff79345fd"
-  },
-  "393440": {
-   "msg_id": 16860,
-   "is_media": false,
-   "src_hash": "77ca059c8d18",
-   "body_hash": "d993eaa289e3"
-  },
   "393442": {
    "msg_id": 16861,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "fcc89b7dc98b",
    "body_hash": "09966be011c4"
+  },
+  "393676": {
+   "msg_id": 17087,
+   "is_media": true,
+   "src_hash": "9cd279696f12",
+   "body_hash": "704eec1c7d6f"
+  },
+  "393677": {
+   "msg_id": 17088,
+   "is_media": false,
+   "src_hash": "0cb8732829dc",
+   "body_hash": "5366854df76e"
+  },
+  "393678": {
+   "msg_id": 17089,
+   "is_media": false,
+   "src_hash": "d826ffd4af36",
+   "body_hash": "d169c6b53c48"
   }
  },
  "daily_clubs": {
