@@ -1,12 +1,6 @@
 {
- "offside": 393856,
+ "offside": 393860,
  "seen": [
-  "0ef408aa211a",
-  "4fd67a9b10be",
-  "6b063f052f7a",
-  "ff85aec8f22a",
-  "9746941bab46",
-  "96de709a0b2d",
   "fcc89b7dc98b",
   "09966be011c4",
   "9cd279696f12",
@@ -300,15 +294,18 @@
   "426b6d9c9a05",
   "07e7769502c7",
   "62e81e8e93ca",
-  "0020fd8bf079"
+  "0020fd8bf079",
+  "28554cb09a93",
+  "b96d469c98a9",
+  "4c063a549221",
+  "d338173a24f8",
+  "1326aec1de7e",
+  "aa2769206b6e"
  ],
  "seo_msg": 17258,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393617": 17038,
-  "393618": 17039,
-  "393619": 17042,
   "393620": 17043,
   "393621": 17044,
   "393622": 17045,
@@ -505,7 +502,10 @@
   "393852": 17260,
   "393854": 17261,
   "393855": 17262,
-  "393856": 17263
+  "393856": 17263,
+  "393857": 17264,
+  "393858": 17265,
+  "393859": 17266
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 5
+   "ok": 51,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 21,
+   "ok": 22,
    "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يمين مارتينيز": 1796474496,
-  "التنفيذ": 1796475704,
-  "بعييددهه": 1796479054,
-  "بدايه قويه": 1796474486,
-  "اصحاب الارض": 1796474486,
-  "اول خمسه": 1796474486,
-  "زال متواصل": 1796474486,
-  "منتصف ميدان": 1796474486,
-  "بدايه": 1796478403,
-  "جاكيه ساقط": 1796474807,
   "نزول الطاقم": 1796474807,
   "الطبي ارضيه": 1796474807,
   "الملعب لتلقي": 1796474807,
@@ -633,7 +623,7 @@
   "يعتبر": 1796476879,
   "خطيره مونيوث": 1796476615,
   "مونيوث": 1796476615,
-  "تصويببهه": 1796479054,
+  "تصويببهه": 1796479585,
   "تصويببهه باركولا": 1796476610,
   "كانت اسيسست": 1796476593,
   "تصويببهه مونييوث": 1796476582,
@@ -650,7 +640,7 @@
   "ككاد الثثاني": 1796476937,
   "الثثاني": 1796476937,
   "يتصصدي": 1796476937,
-  "تسديده": 1796476908,
+  "تسديده": 1796479607,
   "مرمي ديببو": 1796476903,
   "ديببو": 1796476903,
   "علي التنفييذ": 1796476898,
@@ -753,7 +743,17 @@
   "لكن تسلل": 1796479290,
   "ككادت باليسسترا": 1796479283,
   "ككادت": 1796479283,
-  "وتصصدي": 1796479283
+  "وتصصدي": 1796479585,
+  "وتصدي": 1796479607,
+  "خروج باليسترا": 1796479599,
+  "دخول غوستو": 1796479599,
+  "باليسترا": 1796479599,
+  "غوستو": 1796479599,
+  "البرازيلي ينقذ": 1796479592,
+  "ثاني الاهداف": 1796479592,
+  "البرازيلي": 1796479592,
+  "الريدز": 1796479592,
+  "الاهداف": 1796479592
  },
  "match_glossary": {
   "Serhou Guirassy": 1796247917.9723234,
@@ -958,9 +958,6 @@
   "Disallowed Chelsea": 1796479291.1125062
  },
  "parent_en": {
-  "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
-  "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res",
-  "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl",
   "393603": "Match dates announced  • Matches will be played from 15 to 17 December. • Fixtures take place at the lower-ranked team's stadium provided it",
   "393605": "Al-Khaleej vs Al-Ittihad: Match Kick-off  • Al-Khaleej face Al-Ittihad in the 14th round of the Saudi Pro League. • Broadcast on Thmanyah 1 ",
   "393606": "Al-Khaleej 1-0 Al-Ittihad  ⚽ Ahmed Asiri scored the first goal for Al-Khaleej.",
@@ -1157,27 +1154,12 @@
   "393852": "Alisson denies Palestra  • Alisson made a crucial save to deny Palestra.",
   "393854": "Disallowed Chelsea goal disallowed for offside  • Chelsea thought they had scored a second, but it was ruled out for offside.",
   "393855": "Disallowed goal for Chelsea  • Chelsea had a goal ruled out.",
-  "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside."
+  "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside.",
+  "393857": "Rogers shot saved by Alisson",
+  "393858": "Brazilian saves the Reds from a second goal",
+  "393859": "Substitution and 73rd-minute goal update  • A substitution was made in the 73rd minute, with Gusto replacing Balestra."
  },
  "sent_recent": {
-  "393617": {
-   "msg_id": 17038,
-   "is_media": true,
-   "src_hash": "6f8d309324b3",
-   "body_hash": "9d7065869722"
-  },
-  "393618": {
-   "msg_id": 17039,
-   "is_media": true,
-   "src_hash": "67bea1dbf4b6",
-   "body_hash": "265d886493cd"
-  },
-  "393619": {
-   "msg_id": 17042,
-   "is_media": false,
-   "src_hash": "88fa58fb5923",
-   "body_hash": "2ad29499a03d"
-  },
   "393620": {
    "msg_id": 17043,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "62e81e8e93ca",
    "body_hash": "0020fd8bf079"
+  },
+  "393857": {
+   "msg_id": 17264,
+   "is_media": false,
+   "src_hash": "28554cb09a93",
+   "body_hash": "b96d469c98a9"
+  },
+  "393858": {
+   "msg_id": 17265,
+   "is_media": false,
+   "src_hash": "4c063a549221",
+   "body_hash": "d338173a24f8"
+  },
+  "393859": {
+   "msg_id": 17266,
+   "is_media": false,
+   "src_hash": "1326aec1de7e",
+   "body_hash": "aa2769206b6e"
   }
  },
  "daily_clubs": {
