@@ -1,18 +1,6 @@
 {
- "offside": 394073,
+ "offside": 394079,
  "seen": [
-  "3c9b3c7756d4",
-  "42672015e240",
-  "db7f92ca99de",
-  "a665b467faaf",
-  "6538fad11b84",
-  "110ed2f95fca",
-  "709f99b04ca2",
-  "53b9c9a82139",
-  "93e905bb44d7",
-  "f338cf330c1a",
-  "5bf6b9a7465d",
-  "1a3ef4c1f68b",
   "99d0d88dcbd5",
   "acbdacddc517",
   "dcced4919f23",
@@ -300,18 +288,24 @@
   "0bbe6871f73d",
   "29463dc43ef1",
   "2eef0b0b647b",
-  "af520b0c3933"
+  "af520b0c3933",
+  "25033bdbb364",
+  "08d8d668b261",
+  "s:ea6f9aa39701",
+  "bb8d8d21abdb",
+  "96bb2d4915e2",
+  "c56d1e2bf5fc",
+  "8b20419f6875",
+  "284f3a15f6db",
+  "96abc8c09e8a",
+  "4a96ec573479",
+  "2ef1df4f727f",
+  "0dbbdba8a760"
  ],
- "seo_msg": 17444,
+ "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393838": 17247,
-  "393840": 17248,
-  "393842": 17249,
-  "393843": 17250,
-  "393844": 17251,
-  "393845": 17252,
   "393847": 17253,
   "393848": 17254,
   "393849": 17255,
@@ -505,7 +499,13 @@
   "394069": 17461,
   "394070": 17462,
   "394071": 17463,
-  "394073": 17464
+  "394073": 17464,
+  "394074": 17465,
+  "394075": 17466,
+  "394076": 17467,
+  "394077": 17468,
+  "394078": 17469,
+  "394079": 17470
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,62 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 11
+   "ok": 43,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 39
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 39
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 30
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 46
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 17,
-   "fail": 34
+   "ok": 18,
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "لمباريات": 1796486815,
-  "بالتتابع": 1796486815,
-  "لمواجهه فروزينوني": 1796486803,
-  "لمواجهه": 1796495483,
-  "فروزينوني": 1796496707,
-  "مرمي فريقه": 1796487102,
-  "فريقه": 1796487102,
-  "خروج نيكولاس": 1796487695,
-  "جاكسون وجواو": 1796487695,
-  "دخول برايان": 1796487695,
-  "مادجو وليون": 1796487695,
-  "نيكولاس": 1796487695,
-  "تشكيله الفريقين": 1796496411,
-  "الفريقين": 1796496411,
-  "الرسميه": 1796496411,
   "اسيسست جاكك": 1796488343,
   "كلارك": 1796494621,
   "فلورنتيينو لويس": 1796488339,
@@ -578,7 +563,7 @@
   "ابسويتش": 1796491044,
   "فلورنتينو لويس": 1796490691,
   "جاك كلارك": 1796488591,
-  "التعادل": 1796491850,
+  "التعادل": 1796497014,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796492845,
   "كوفنتري سيتي": 1796495787,
@@ -737,7 +722,7 @@
   "بعد تمريره": 1796495197,
   "تمريره": 1796495197,
   "قايمه": 1796495483,
-  "اسبوزيتو": 1796495832,
+  "اسبوزيتو": 1796497017,
   "يحقق الفوز": 1796495795,
   "الممتاز هذا": 1796495795,
   "الشياطين الحمر": 1796495795,
@@ -753,12 +738,24 @@
   "انفراد غيبس": 1796496383,
   "انفراد": 1796496383,
   "جول \r\n\r\nالثالث": 1796496707,
-  "الثالث": 1796496707
+  "الثالث": 1796496707,
+  "يطيير مووهبه": 1796497025,
+  "ويضعها بالراس": 1796497025,
+  "شباك بالميساني": 1796497025,
+  "يطيير": 1796497025,
+  "مووهبه": 1796497025,
+  "ويضعها": 1796497025,
+  "تامن للافعي": 1796497021,
+  "حتي صافره": 1796497021,
+  "للافعي": 1796497021,
+  "صافره": 1796497021,
+  "النهايه": 1796497021,
+  "فرانشيسكو بيو": 1796497017,
+  "فرانشيسكو": 1796497017,
+  "لويس هنرييكي": 1796497001,
+  "هنرييكي": 1796497001
  },
  "match_glossary": {
-  "Italy Cup": 1796335039.0216854,
-  "Douglas Luis": 1796331432.3719883,
-  "Lucas Bergvall": 1796334791.628365,
   "Omar Marmoush": 1796339183.772375,
   "Dangerous Tottenham": 1796334117.6113894,
   "Hellas Verona": 1796335039.0216854,
@@ -955,15 +952,12 @@
   "Real Madrid": 1796495487.1176667,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
-  "Morgan Gibbs-White": 1796496407.318753
+  "Morgan Gibbs-White": 1796496407.318753,
+  "The Italian": 1796497026.0775862,
+  "Francesco Pio Esposito": 1796497018.4175107,
+  "Luis Henrique": 1796497003.8411489
  },
  "parent_en": {
-  "393833": "Quiet start to the second half from both sides",
-  "393834": "Booking for Barcola  • Bradley Barcola received a yellow card.",
-  "393835": "Bradley Barcola and Alexis Mac Allister suspended  • Bradley Barcola and Alexis Mac Allister will miss the upcoming match against Leeds Unit",
-  "393836": "Official lineups announced: Bournemouth vs Hull City",
-  "393838": "Leeds United and Ipswich Town starting XIs announced  • The official lineups for Leeds United against Ipswich Town have been released.",
-  "393840": "Confirmed starting lineups for Aston Villa and Crystal Palace  • Official starting line-ups announced for Aston Villa against Crystal Palace",
   "393842": "Manchester United and Coventry City lineups unannounced  • Manchester United and Coventry City have not released their starting lineups.",
   "393843": "Manchester United buses return to Carrington  • Manchester United players and staff returned to the Carrington training ground in their mini",
   "393844": "Bradley Barcola sent off",
@@ -1157,45 +1151,15 @@
   "394069": "Bart Verbruggen denies Gibbs-White  • Bart Verbruggen pulled off a one-on-one save to deny Gibbs-White.",
   "394070": "Morgan Gibbs-White goes through on goal",
   "394071": "Confirmed lineups for Brentford and Manchester City  • Official starting XIs for Brentford against Manchester City.",
-  "394073": "Inter Milan's third goal against Frosinone"
+  "394073": "Inter Milan's third goal against Frosinone",
+  "394074": "Luis Henrique",
+  "394075": "Joul  ⚽ Joul scored a goal",
+  "394076": "Inter draw",
+  "394077": "Francesco Pio Esposito",
+  "394078": "Never let your guard down until the final whistle",
+  "394079": "Italy talent scores a header against Palmisciano  • The Italian talent scored with a header against Palmisciano."
  },
  "sent_recent": {
-  "393838": {
-   "msg_id": 17247,
-   "is_media": true,
-   "src_hash": "7621f244cc11",
-   "body_hash": "dc927b6c7ed9"
-  },
-  "393840": {
-   "msg_id": 17248,
-   "is_media": true,
-   "src_hash": "f62c7ed0f4b9",
-   "body_hash": "6c9ff28fbf34"
-  },
-  "393842": {
-   "msg_id": 17249,
-   "is_media": false,
-   "src_hash": "0654ecf93184",
-   "body_hash": "6e9fb26221ff"
-  },
-  "393843": {
-   "msg_id": 17250,
-   "is_media": false,
-   "src_hash": "5b23db813ccf",
-   "body_hash": "ae4eb58124e3"
-  },
-  "393844": {
-   "msg_id": 17251,
-   "is_media": false,
-   "src_hash": "6d2ac9d72db5",
-   "body_hash": "68a0068d6b1e"
-  },
-  "393845": {
-   "msg_id": 17252,
-   "is_media": false,
-   "src_hash": "6b5cc8122a2c",
-   "body_hash": "e0492574816c"
-  },
   "393847": {
    "msg_id": 17253,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "2eef0b0b647b",
    "body_hash": "af520b0c3933"
+  },
+  "394074": {
+   "msg_id": 17465,
+   "is_media": false,
+   "src_hash": "25033bdbb364",
+   "body_hash": "08d8d668b261"
+  },
+  "394075": {
+   "msg_id": 17466,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "bb8d8d21abdb"
+  },
+  "394076": {
+   "msg_id": 17467,
+   "is_media": false,
+   "src_hash": "96bb2d4915e2",
+   "body_hash": "c56d1e2bf5fc"
+  },
+  "394077": {
+   "msg_id": 17468,
+   "is_media": false,
+   "src_hash": "8b20419f6875",
+   "body_hash": "284f3a15f6db"
+  },
+  "394078": {
+   "msg_id": 17469,
+   "is_media": false,
+   "src_hash": "96abc8c09e8a",
+   "body_hash": "4a96ec573479"
+  },
+  "394079": {
+   "msg_id": 17470,
+   "is_media": false,
+   "src_hash": "2ef1df4f727f",
+   "body_hash": "0dbbdba8a760"
   }
  },
  "daily_clubs": {
