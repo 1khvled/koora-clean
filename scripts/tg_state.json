@@ -1,12 +1,6 @@
 {
- "offside": 393923,
+ "offside": 393928,
  "seen": [
-  "4381be34f082",
-  "964449bda7ea",
-  "8f549d5e65c4",
-  "934d4bb2f989",
-  "c8057fcf1aae",
-  "bffefd88b78a",
   "733818b7aa40",
   "fd3284373ee3",
   "45d7f1356838",
@@ -300,15 +294,18 @@
   "edb0ed157125",
   "349f939ce93a",
   "0f1c0f1eca28",
-  "4c3b954be233"
+  "4c3b954be233",
+  "42c61204159c",
+  "947cadfdd0d1",
+  "9d2a41a25b9f",
+  "c71b2aa0099b",
+  "41bfd570b160",
+  "37273659496b"
  ],
  "seo_msg": 17326,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393703": 17109,
-  "393704": 17110,
-  "393705": 17111,
   "393706": 17112,
   "393707": 17113,
   "393708": 17114,
@@ -505,7 +502,10 @@
   "393920": 17328,
   "393921": 17329,
   "393922": 17330,
-  "393923": 17331
+  "393923": 17331,
+  "393925": 17332,
+  "393927": 17333,
+  "393928": 17334
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 48,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لاعبين": 1796479015,
-  "يتحصل الانذار": 1796479006,
-  "علي تشافاريا": 1796479006,
-  "يتحصل": 1796479006,
   "الانذار": 1796479006,
   "تشافاريا": 1796479006,
   "البديل اميغا": 1796479324,
@@ -607,7 +603,7 @@
   "تاجيل مباراه": 1796480169,
   "تاجيل": 1796480169,
   "مباراه": 1796483810,
-  "اعاده": 1796480534,
+  "اعاده": 1796485023,
   "ويليان": 1796480516,
   "اسيسست": 1796483198,
   "البديل ينهي": 1796480508,
@@ -750,14 +746,16 @@
   "مكه المكرمه": 1796484387,
   "كريس ويلر": 1796484387,
   "تنطلق": 1796484387,
-  "هال سيتي": 1796484702,
+  "هال سيتي": 1796484999,
   "لوكاس جورنا": 1796484702,
-  "لوكاس": 1796484702,
-  "جورنا": 1796484702
+  "لوكاس": 1796484999,
+  "جورنا": 1796484702,
+  "لوكاس غورنا": 1796484999,
+  "سوربا توماس": 1796484999,
+  "غورنا": 1796484999,
+  "سوربا": 1796484999
  },
  "match_glossary": {
-  "Late Atlético Madrid": 1796250470.2751632,
-  "Jonathan David": 1796250999.643394,
   "Ademi Keiv": 1796250863.5463285,
   "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
@@ -898,7 +896,7 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796483842.290051,
+  "Aston Villa": 1796485025.463281,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
@@ -920,11 +918,11 @@
   "Dangerous Muñoz": 1796476640.207198,
   "Manchester United": 1796484400.0001574,
   "Coventry City": 1796484389.4904485,
-  "Hull City": 1796484705.2283442,
+  "Hull City": 1796485021.1560345,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796483240.9903657,
-  "Crystal Palace": 1796483842.290051,
+  "Crystal Palace": 1796485025.463281,
   "Ipswich Town": 1796483240.9903657,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -955,12 +953,11 @@
   "Jean-Philippe Mateta": 1796483842.290051,
   "Ben Jacobs": 1796484395.3537192,
   "Chris Wheeler": 1796484389.4904485,
-  "Lucas Jurna Duth": 1796484705.2283442
+  "Lucas Jurna Duth": 1796485021.1560345,
+  "Jérémie Pino": 1796485028.478412,
+  "Sorba Thomas": 1796485021.1560345
  },
  "parent_en": {
-  "393684": "Al-Nassr edge Al-Qadsiah 1-0  • ⚽ Cristiano Ronaldo scored, assisted by João Félix.",
-  "393688": "Confirmed starting lineups for Bologna and Roma",
-  "393690": "Match start: Bayern Munich vs Paderborn  • Bayern Munich face Paderborn in the Bundesliga twelfth round. • The match is being broadcast on t",
   "393691": "Joul  • Joul scored a goal",
   "393692": "First goal for Bayern",
   "393693": "Ulysses",
@@ -1157,27 +1154,12 @@
   "393920": "Kick-off time update for Manchester United vs Coventry City  • Manchester United against Coventry City could kick off at 7:30 or 8:00 Mecca ",
   "393921": "Ben Jacobs provides Manchester United update  • Manchester United are heading to Old Trafford, with a new kickoff time to be announced short",
   "393922": "Manchester United bottom of the Premier League table",
-  "393923": "Hull City open the scoring against Bournemouth  ⚽ Lucas Jurna Duth scored the opening goal for Hull City against Bournemouth."
+  "393923": "Hull City open the scoring against Bournemouth  ⚽ Lucas Jurna Duth scored the opening goal for Hull City against Bournemouth.",
+  "393925": "Hull City take the lead against Bournemouth  • Lucas Jurna Duth scored the opening goal for Hull City in the 29th minute, assisted by Sorba ",
+  "393927": "Crystal Palace second goal against Aston Villa",
+  "393928": "Jérémie Pino"
  },
  "sent_recent": {
-  "393703": {
-   "msg_id": 17109,
-   "is_media": true,
-   "src_hash": "eb350a873e88",
-   "body_hash": "b4e42f168315"
-  },
-  "393704": {
-   "msg_id": 17110,
-   "is_media": false,
-   "src_hash": "3afea9693c7e",
-   "body_hash": "6cf8f93619fb"
-  },
-  "393705": {
-   "msg_id": 17111,
-   "is_media": false,
-   "src_hash": "a942ae0f7659",
-   "body_hash": "f913b23141a5"
-  },
   "393706": {
    "msg_id": 17112,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "0f1c0f1eca28",
    "body_hash": "4c3b954be233"
+  },
+  "393925": {
+   "msg_id": 17332,
+   "is_media": true,
+   "src_hash": "42c61204159c",
+   "body_hash": "947cadfdd0d1"
+  },
+  "393927": {
+   "msg_id": 17333,
+   "is_media": false,
+   "src_hash": "9d2a41a25b9f",
+   "body_hash": "c71b2aa0099b"
+  },
+  "393928": {
+   "msg_id": 17334,
+   "is_media": false,
+   "src_hash": "41bfd570b160",
+   "body_hash": "37273659496b"
   }
  },
  "daily_clubs": {
