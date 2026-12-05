@@ -1,14 +1,6 @@
 {
- "offside": 393956,
+ "offside": 393960,
  "seen": [
-  "dfcfdd4d4ead",
-  "99c623fc6a16",
-  "760f3987bad6",
-  "5435e23aed04",
-  "12d66934afb2",
-  "845526c36324",
-  "093be4f03de7",
-  "500f01111f00",
   "0907a099cfa1",
   "debf65e5f278",
   "1c33ed54ad68",
@@ -300,16 +292,20 @@
   "bff7e7729aa5",
   "a4ff5ac5a7f8",
   "178e343f810d",
-  "c56f8266461e"
+  "c56f8266461e",
+  "b2b580f0f352",
+  "a0f9eaf19bb0",
+  "4757d816f09d",
+  "eee61e91f4a9",
+  "70491d933b6a",
+  "b36993f9d72b",
+  "238794afe840",
+  "78ac41b86a57"
  ],
  "seo_msg": 17348,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393732": 17135,
-  "393733": 17136,
-  "393734": 17137,
-  "393735": 17138,
   "393736": 17139,
   "393738": 17140,
   "393739": 17141,
@@ -505,7 +501,11 @@
   "393951": 17354,
   "393952": 17355,
   "393953": 17356,
-  "393955": 17357
+  "393955": 17357,
+  "393957": 17358,
+  "393958": 17359,
+  "393959": 17360,
+  "393960": 17361
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 8
+   "ok": 49,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
-   "fail": 41
+   "ok": 16,
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "تاجيل مباراه": 1796480169,
-  "تاجيل": 1796480169,
-  "مباراه": 1796486488,
-  "اعاده": 1796485023,
-  "ويليان": 1796480516,
-  "اسيسست": 1796483198,
-  "البديل ينهي": 1796480508,
   "اللقاء ويسججل": 1796480508,
   "الثثالث ببراعهه": 1796480508,
   "ويسججل": 1796480508,
@@ -669,11 +662,11 @@
   "كالفيرتت لويين": 1796483194,
   "كالفيرتت": 1796483194,
   "لويين": 1796483194,
-  "ليدزز يوناايتد": 1796483187,
-  "ابسويتش تااون": 1796483187,
-  "ليدزز": 1796483187,
-  "يوناايتد": 1796483187,
-  "تااون": 1796483187,
+  "ليدزز يوناايتد": 1796488284,
+  "ابسويتش تااون": 1796488284,
+  "ليدزز": 1796488284,
+  "يوناايتد": 1796488284,
+  "تااون": 1796488284,
   "اكسيل": 1796487102,
   "ديساسي": 1796487102,
   "اكسيل ديساسي": 1796487102,
@@ -700,7 +693,7 @@
   "مكه المكرمه": 1796484387,
   "كريس ويلر": 1796484387,
   "تنطلق": 1796484387,
-  "هال سيتي": 1796486170,
+  "هال سيتي": 1796488290,
   "لوكاس جورنا": 1796484702,
   "لوكاس": 1796484999,
   "جورنا": 1796484702,
@@ -753,12 +746,16 @@
   "نيكولاس": 1796487695,
   "تشكيله الفريقين": 1796487686,
   "الفريقين": 1796487686,
-  "الرسميه": 1796487686
+  "الرسميه": 1796487686,
+  "اسيسست جاكك": 1796488343,
+  "كلارك": 1796488343,
+  "فلورنتيينو لويس": 1796488339,
+  "فلورنتيينو": 1796488339,
+  "محمد بلومي": 1796488290,
+  "بلومي": 1796488290,
+  "ابسويتش": 1796488284
  },
  "match_glossary": {
-  "Fabrizio Romano": 1796424082.6407332,
-  "Bayern Munich": 1796461582.1721587,
-  "Real Madrid": 1796423783.986279,
   "Rio Ngumoha": 1796461582.1721587,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
@@ -905,12 +902,12 @@
   "Dangerous Muñoz": 1796476640.207198,
   "Manchester United": 1796486503.5272884,
   "Coventry City": 1796486503.5272884,
-  "Hull City": 1796486171.6960828,
+  "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
-  "Leeds United": 1796486163.5443218,
+  "Leeds United": 1796488286.8746898,
   "Crystal Palace": 1796486180.3488486,
-  "Ipswich Town": 1796486163.5443218,
+  "Ipswich Town": 1796488286.8746898,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
   "Lewis Koumas": 1796479059.5744302,
@@ -955,13 +952,12 @@
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796487696.7191565,
   "Leon Goretzka": 1796487696.7191565,
-  "Nottingham Forest": 1796487689.2400181
+  "Nottingham Forest": 1796487689.2400181,
+  "Jack Clarke": 1796488343.9875476,
+  "Florentino Luís": 1796488340.223185,
+  "Mohamed Amine Belloumi": 1796488315.013665
  },
  "parent_en": {
-  "393716": "Bologna lead Roma at the break  • Tommaso Pobega scored to put Bologna 1-0 up against Roma.",
-  "393717": "Second half underway",
-  "393718": "Paris Saint-Germain opener credited as own goal",
-  "393719": "Second half kicks off in Paris Saint-Germain and Toulouse, and Roma and Bologna matches",
   "393720": "Penalty awarded to Roma",
   "393721": "Missed chance",
   "393722": "Malen misses chance",
@@ -1157,33 +1153,13 @@
   "393951": "Second half kicks off across the Premier League  • The second halves of the Premier League matches are underway.",
   "393952": "Axel Disasi almost scores own goal  • Axel Disasi nearly put the ball into his own net.",
   "393953": "Nottingham Forest and Brighton starting lineups announced",
-  "393955": "Double substitution made at the hour mark  • Nicolás Jackson and João Gomes came off in the 59th minute, replaced by Bryan Mbeumo and Leon G"
+  "393955": "Double substitution made at the hour mark  • Nicolás Jackson and João Gomes came off in the 59th minute, replaced by Bryan Mbeumo and Leon G",
+  "393957": "Ipswich Town level against Leeds United  • The first goal for Ipswich Town against Leeds United makes it 1-1.",
+  "393958": "Hull City double lead against Bournemouth  • Mohamed Amine Belloumi scored the second goal for Hull City in the 67th minute, making it 2-0.",
+  "393959": "Florentino Luís  • Florentino Luís.",
+  "393960": "Jack Clarke assist  • Jack Clarke provided an assist."
  },
  "sent_recent": {
-  "393732": {
-   "msg_id": 17135,
-   "is_media": true,
-   "src_hash": "6d6a067dc82a",
-   "body_hash": "ff18a8946d08"
-  },
-  "393733": {
-   "msg_id": 17136,
-   "is_media": true,
-   "src_hash": "256ab0ba95c3",
-   "body_hash": "a353307bec46"
-  },
-  "393734": {
-   "msg_id": 17137,
-   "is_media": true,
-   "src_hash": "3aba4bcb864a",
-   "body_hash": "41847bb81659"
-  },
-  "393735": {
-   "msg_id": 17138,
-   "is_media": true,
-   "src_hash": "3055575ff3f0",
-   "body_hash": "411390fcfdca"
-  },
   "393736": {
    "msg_id": 17139,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "a4ff5ac5a7f8",
    "body_hash": "178e343f810d"
+  },
+  "393957": {
+   "msg_id": 17358,
+   "is_media": false,
+   "src_hash": "b2b580f0f352",
+   "body_hash": "a0f9eaf19bb0"
+  },
+  "393958": {
+   "msg_id": 17359,
+   "is_media": true,
+   "src_hash": "4757d816f09d",
+   "body_hash": "eee61e91f4a9"
+  },
+  "393959": {
+   "msg_id": 17360,
+   "is_media": false,
+   "src_hash": "70491d933b6a",
+   "body_hash": "b36993f9d72b"
+  },
+  "393960": {
+   "msg_id": 17361,
+   "is_media": false,
+   "src_hash": "238794afe840",
+   "body_hash": "78ac41b86a57"
   }
  },
  "daily_clubs": {
