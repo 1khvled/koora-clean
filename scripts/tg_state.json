@@ -1,24 +1,6 @@
 {
- "offside": 393875,
+ "offside": 393885,
  "seen": [
-  "de31d465c130",
-  "s:e9c0459cce1e",
-  "2cccefd12ba9",
-  "29ece163e476",
-  "46b34ef5829e",
-  "2fd15d7a803f",
-  "9fc2aa5345e5",
-  "3a331d29a3b3",
-  "752687928d8a",
-  "4cd462c13cf6",
-  "33cda722693b",
-  "129ccdc82127",
-  "eb350a873e88",
-  "b4e42f168315",
-  "d7a2028d00a6",
-  "3afea9693c7e",
-  "6cf8f93619fb",
-  "a942ae0f7659",
   "f913b23141a5",
   "c80fe926dc43",
   "6f7091029e69",
@@ -300,21 +282,30 @@
   "a7ec4ee61388",
   "b4a83418f63d",
   "3076ab013ec1",
-  "8ed0489ba038"
+  "8ed0489ba038",
+  "4d250d69d8d0",
+  "dc013c294329",
+  "f50e06139e07",
+  "3851d832599e",
+  "s:ea6f9aa39701",
+  "s:c7bc9bc7d04d",
+  "38fc54e5bcd5",
+  "s:d139ddba6375",
+  "29ed82f27611",
+  "850b0bafc400",
+  "8683c0b89ba4",
+  "d402b780aa0e",
+  "e7ab3900c017",
+  "3c1426d405f9",
+  "98b41db081f2",
+  "2ab6479b84a5",
+  "6e98acf17abf",
+  "88314056b164"
  ],
  "seo_msg": 17279,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393639": 17056,
-  "393641": 17057,
-  "393642": 17058,
-  "393643": 17059,
-  "393644": 17060,
-  "393645": 17061,
-  "393650": 17064,
-  "393652": 17065,
-  "393653": 17066,
   "393654": 17067,
   "393655": 17068,
   "393657": 17069,
@@ -505,7 +496,16 @@
   "393872": 17275,
   "393873": 17276,
   "393874": 17277,
-  "393875": 17278
+  "393875": 17278,
+  "393877": 17281,
+  "393878": 17282,
+  "393879": 17283,
+  "393880": 17284,
+  "393881": 17285,
+  "393882": 17286,
+  "393883": 17287,
+  "393884": 17288,
+  "393885": 17289
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,61 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 50,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
-   "fail": 31
-  },
-  "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
-   "ok": 0,
-   "fail": 54
-  },
-  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 0,
-   "fail": 60
-  },
-  "groq:qwen/qwen3.8-27b": {
    "ok": 24,
    "fail": 32
   },
+  "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
+   "ok": 0,
+   "fail": 55
+  },
+  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+   "ok": 0,
+   "fail": 51
+  },
+  "groq:qwen/qwen3.8-27b": {
+   "ok": 24,
+   "fail": 33
+  },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 42
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 10,
-   "fail": 50
+   "ok": 8,
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 19,
-   "fail": 40
+   "fail": 41
   }
  },
  "unknown_ar_names": {
-  "يتحدث": 1796475400,
-  "الفار": 1796475400,
-  "نيتو ينفذ": 1796475395,
-  "علي يمين": 1796475395,
-  "تتحول الي": 1796475395,
-  "ضربه مرمي": 1796475395,
-  "تتحول": 1796475395,
-  "ركنييهه للبلوز": 1796475389,
-  "بعيدده": 1796475381,
-  "كانت ستمر": 1796475747,
-  "طريق الشباك": 1796475747,
-  "ارتطمت": 1796475747,
-  "الشباك": 1796475747,
-  "بالجدار": 1796475738,
   "بجانبه": 1796475709,
   "الصاروخ المجري": 1796475704,
   "علي التنفيذ": 1796475704,
@@ -600,7 +586,7 @@
   "كانت اسيسست": 1796476593,
   "تصويببهه مونييوث": 1796476582,
   "تخرج ركنييهه": 1796476582,
-  "مونييوث": 1796476582,
+  "مونييوث": 1796480480,
   "ركنييهه": 1796476582,
   "تصصدي ممتاز": 1796476945,
   "ممتاز": 1796476945,
@@ -622,7 +608,7 @@
   "قرييب": 1796476892,
   "نسبيا": 1796476892,
   "احصاييات": 1796477215,
-  "اللقاء": 1796478413,
+  "اللقاء": 1796480508,
   "اكد حكم": 1796477209,
   "الفيديو المساعد": 1796477209,
   "بعدم وجود": 1796477209,
@@ -699,7 +685,7 @@
   "اميغا": 1796479887,
   "الان بعشره": 1796479015,
   "لاعبين فقط": 1796479015,
-  "الدقيقه": 1796479878,
+  "الدقيقه": 1796480530,
   "بعشره": 1796479015,
   "لاعبين": 1796479015,
   "يتحصل الانذار": 1796479006,
@@ -711,7 +697,7 @@
   "بعد اسيست": 1796479324,
   "يرفع الرايه": 1796479324,
   "ويحتسب تسلل": 1796479324,
-  "البديل": 1796479324,
+  "البديل": 1796480508,
   "لكن تسلل": 1796479290,
   "ككادت باليسسترا": 1796479283,
   "ككادت": 1796479283,
@@ -753,12 +739,23 @@
   "القايمم": 1796480175,
   "تاجيل مباراه": 1796480169,
   "تاجيل": 1796480169,
-  "مباراه": 1796480169
+  "مباراه": 1796480169,
+  "اعاده": 1796480534,
+  "ويليان": 1796480516,
+  "اسيسست": 1796480512,
+  "البديل ينهي": 1796480508,
+  "اللقاء ويسججل": 1796480508,
+  "الثثالث ببراعهه": 1796480508,
+  "ويسججل": 1796480508,
+  "انذاار فيكتور": 1796480480,
+  "انذاار": 1796480480,
+  "فيكتور": 1796480480,
+  "خروج نيتو": 1796480474,
+  "فالنتين باركو": 1796480474,
+  "فالنتين": 1796480474,
+  "باركو": 1796480474
  },
  "match_glossary": {
-  "Serhou Guirassy": 1796247917.9723234,
-  "Jan Ozon": 1796247870.7073953,
-  "Philip Azango": 1796247669.3744447,
   "Lamine Yamal's": 1796386022.4480577,
   "Younes Bentaleb": 1796248046.7005696,
   "Younis Ben Taleb": 1796248007.5199792,
@@ -955,18 +952,12 @@
   "Lewis Koumas": 1796479059.5744302,
   "Emmanuel Emegha's": 1796479055.1610837,
   "Emmanuel Emegha": 1796480232.9967482,
-  "Disallowed Chelsea": 1796479291.1125062
+  "Disallowed Chelsea": 1796479291.1125062,
+  "Late Chelsea": 1796480531.339731,
+  "Víctor Muñoz": 1796480480.962734,
+  "Valentín Barco": 1796480476.2090797
  },
  "parent_en": {
-  "393617": "Al-Ittihad draw level against Al-Khaleej  • ⚽ In the 72nd minute, Youssef En-Nesyri scored the second goal for Al-Ittihad against Al-Khaleej",
-  "393618": "João Pedro ruled out of Liverpool clash  • João Pedro remains sidelined with an injury and will miss tomorrow's match against Liverpool.",
-  "393619": "La Liga matchday 15 commentary assignments  • Barcelona vs Celta Vigo: Ahmed Al-Balushi. • Athletic Bilbao vs Real Madrid: Hafid Derradji. •",
-  "393620": "Matchday 6 Champions League commentators announced  • Amer Al-Khodhiri will commentate Barcelona vs Manchester City. • Issam Chaouali will c",
-  "393621": "Al-Khaleej and Al-Ittihad share the points in a 2-2 draw  • Danilo Pereira scored an own goal for Al-Khaleej. • Mansour Hamzi scored for Al-",
-  "393622": "Commentators set for Premier League blockbusters  • Haﬁz Draghi will commentate the match between Chelsea and Liverpool. • Hassan Al-Eidaroo",
-  "393624": "Youssef En-Nesyri named man of the match",
-  "393625": "Ayoub Bouaddi wins Manchester City award  • Ayoub Bouaddi was voted Manchester City player of the month for November.",
-  "393626": "Al-Ahli vs Al-Faisaly: Match Kick-Off  • Al-Ahli take on Al-Faisaly in the Saudi Pro League's 14th round. • The match is broadcast on Thmany",
   "393627": "Al-Ahli lead Al-Faisaly  • Ivan Toney scored the first goal for Al-Ahli against Al-Faisaly, making it 1-0.",
   "393628": "Al-Ahli take the lead against Al-Faisaly  • Ivan Toney scored a penalty for Al-Ahli in the 21st minute to make it 1-0.",
   "393630": "Ivan Toney brace extends Al-Ahli lead  • Ivan Toney scored his second goal to put Al-Ahli 2-0 up against Al-Faisaly.",
@@ -1157,63 +1148,18 @@
   "393872": "Palmer assist  🅰️ Palmer provided an assist",
   "393873": "London side wrap it up at Stamford Bridge",
   "393874": "Chelsea double lead against Liverpool  • Emmanuel Emegha scored the second goal for Chelsea against Liverpool in the 82nd minute to make it ",
-  "393875": "Substitutions made in the 83rd minute  • Araújo and Wirtz came off for Gómez and Ngumoha in the 83rd minute."
+  "393875": "Substitutions made in the 83rd minute  • Araújo and Wirtz came off for Gómez and Ngumoha in the 83rd minute.",
+  "393877": "Substitutions in the 83rd minute  • Estêvão and Valentín Barco came on for Neto and Palmer.",
+  "393878": "Yellow card for Víctor Muñoz",
+  "393879": "joule",
+  "393880": "Estêvão",
+  "393881": "Substitutes seal the win with a third  • The substitute brilliantly scored the third goal to wrap up the match.",
+  "393882": "Caicedo assist  • Assisted by Caicedo",
+  "393883": "Third goal for Chelsea against Liverpool  ⚽ Estêvão scored the third goal for Chelsea against Liverpool in the 87th minute [3-0].",
+  "393884": "Late Chelsea goal seals comfortable win  • Chelsea lead Liverpool 3-0 in the 88th minute.",
+  "393885": "Goal replay of Estêvão"
  },
  "sent_recent": {
-  "393639": {
-   "msg_id": 17056,
-   "is_media": true,
-   "src_hash": "2f8cb9a2e03a",
-   "body_hash": "2f8491ae5d42"
-  },
-  "393641": {
-   "msg_id": 17057,
-   "is_media": true,
-   "src_hash": "3247b14c2ebe",
-   "body_hash": "74821b3853ca"
-  },
-  "393642": {
-   "msg_id": 17058,
-   "is_media": true,
-   "src_hash": "14c34ed9c405",
-   "body_hash": "3d092c8b96ae"
-  },
-  "393643": {
-   "msg_id": 17059,
-   "is_media": false,
-   "src_hash": "4a188e1ac697",
-   "body_hash": "e6f0d5da55ff"
-  },
-  "393644": {
-   "msg_id": 17060,
-   "is_media": true,
-   "src_hash": "151053d02bb6",
-   "body_hash": "680a015e1c51"
-  },
-  "393645": {
-   "msg_id": 17061,
-   "is_media": true,
-   "src_hash": "a784d04c7743",
-   "body_hash": "b4f2c8b4b283"
-  },
-  "393650": {
-   "msg_id": 17064,
-   "is_media": true,
-   "src_hash": "baccffdf78bf",
-   "body_hash": "504181afce3d"
-  },
-  "393652": {
-   "msg_id": 17065,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393653": {
-   "msg_id": 17066,
-   "is_media": false,
-   "src_hash": "a5010ccfab4d",
-   "body_hash": "e0048f8393fb"
-  },
   "393654": {
    "msg_id": 17067,
    "is_media": false,
@@ -2359,6 +2305,60 @@
    "is_media": false,
    "src_hash": "3076ab013ec1",
    "body_hash": "8ed0489ba038"
+  },
+  "393877": {
+   "msg_id": 17281,
+   "is_media": false,
+   "src_hash": "4d250d69d8d0",
+   "body_hash": "dc013c294329"
+  },
+  "393878": {
+   "msg_id": 17282,
+   "is_media": false,
+   "src_hash": "f50e06139e07",
+   "body_hash": "3851d832599e"
+  },
+  "393879": {
+   "msg_id": 17283,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "s:c7bc9bc7d04d"
+  },
+  "393880": {
+   "msg_id": 17284,
+   "is_media": false,
+   "src_hash": "38fc54e5bcd5",
+   "body_hash": "s:d139ddba6375"
+  },
+  "393881": {
+   "msg_id": 17285,
+   "is_media": false,
+   "src_hash": "29ed82f27611",
+   "body_hash": "850b0bafc400"
+  },
+  "393882": {
+   "msg_id": 17286,
+   "is_media": false,
+   "src_hash": "8683c0b89ba4",
+   "body_hash": "d402b780aa0e"
+  },
+  "393883": {
+   "msg_id": 17287,
+   "is_media": true,
+   "src_hash": "e7ab3900c017",
+   "body_hash": "3c1426d405f9"
+  },
+  "393884": {
+   "msg_id": 17288,
+   "is_media": false,
+   "src_hash": "98b41db081f2",
+   "body_hash": "2ab6479b84a5"
+  },
+  "393885": {
+   "msg_id": 17289,
+   "is_media": true,
+   "src_hash": "6e98acf17abf",
+   "body_hash": "88314056b164"
   }
  },
  "daily_clubs": {
