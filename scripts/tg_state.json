@@ -1,16 +1,6 @@
 {
- "offside": 393831,
+ "offside": 393836,
  "seen": [
-  "3247b14c2ebe",
-  "74821b3853ca",
-  "14c34ed9c405",
-  "3d092c8b96ae",
-  "4a188e1ac697",
-  "e6f0d5da55ff",
-  "151053d02bb6",
-  "680a015e1c51",
-  "a784d04c7743",
-  "b4f2c8b4b283",
   "baccffdf78bf",
   "504181afce3d",
   "a5010ccfab4d",
@@ -300,17 +290,22 @@
   "748ac6fa301d",
   "2fb9b2f9be75",
   "78df2b534d32",
-  "1bf51c38a2be"
+  "1bf51c38a2be",
+  "ae37a50f4b84",
+  "12f958cc4331",
+  "2bedcb7c3e63",
+  "dc7d118882c2",
+  "cdbc802d6eb7",
+  "a1b9666ba753",
+  "ee785db3ca06",
+  "f3cda8344370",
+  "951a21b14581",
+  "08ff284058a3"
  ],
  "seo_msg": 17222,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393594": 17015,
-  "393595": 17018,
-  "393596": 17019,
-  "393597": 17020,
-  "393598": 17021,
   "393599": 17022,
   "393600": 17024,
   "393601": 17025,
@@ -505,7 +500,12 @@
   "393828": 17238,
   "393829": 17239,
   "393830": 17240,
-  "393831": 17241
+  "393831": 17241,
+  "393832": 17242,
+  "393833": 17243,
+  "393834": 17244,
+  "393835": 17245,
+  "393836": 17246
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 7
+   "ok": 51,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
+   "ok": 24,
    "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هتافات جماهير": 1796472988,
-  "سنبقي طوال": 1796472988,
-  "يستطيع الخروج": 1796472988,
-  "هتافات": 1796472988,
-  "جماهير": 1796472988,
-  "سنبقي": 1796472988,
-  "محمد ابو": 1796477804,
-  "مسيطر علي": 1796473290,
-  "غرفه الملابس": 1796473290,
-  "لكي يطرده": 1796473290,
-  "تريكه": 1796473290,
-  "مسيطر": 1796473290,
-  "بدايه المباراه": 1796473925,
-  "الجوله الرابعه": 1796477199,
-  "حفيظ دراجي": 1796473925,
-  "ستامفورد بريدج": 1796476879,
-  "الرسميه المستدعاه": 1796473910,
   "لمواجهه سيلتا": 1796473910,
   "قايمه": 1796473910,
   "المستدعاه": 1796473910,
@@ -622,7 +605,7 @@
   "اول خمسه": 1796474486,
   "زال متواصل": 1796474486,
   "منتصف ميدان": 1796474486,
-  "بدايه": 1796478085,
+  "بدايه": 1796478403,
   "جاكيه ساقط": 1796474807,
   "نزول الطاقم": 1796474807,
   "الطبي ارضيه": 1796474807,
@@ -630,7 +613,7 @@
   "العلاج\r\n\r\nيخرج": 1796474807,
   "دقيقه الان": 1796474807,
   "اتشيمبونغ": 1796474801,
-  "انذاار": 1796476003,
+  "انذاار": 1796478408,
   "تصويببهه نييتتو": 1796474788,
   "تصطدم بالدفااع": 1796474788,
   "نييتتو": 1796474788,
@@ -650,7 +633,7 @@
   "تشيلسيسي": 1796475091,
   "عرضيهه باليسسترا": 1796475082,
   "باليسسترا": 1796475082,
-  "باركولا": 1796476610,
+  "باركولا": 1796478413,
   "حكام الفار": 1796475400,
   "يتحدث": 1796475400,
   "الفار": 1796475400,
@@ -720,7 +703,7 @@
   "قرييب": 1796476892,
   "نسبيا": 1796476892,
   "احصاييات": 1796477215,
-  "اللقاء": 1796478085,
+  "اللقاء": 1796478413,
   "اكد حكم": 1796477209,
   "الفيديو المساعد": 1796477209,
   "بعدم وجود": 1796477209,
@@ -753,13 +736,26 @@
   "الحافلات والسيارات": 1796478092,
   "وصل نادي": 1796478092,
   "كوفنتري الي": 1796478092,
-  "بدايه شوط": 1796478085
+  "بدايه شوط": 1796478085,
+  "تشكيله الفريقين": 1796478419,
+  "هال سيتي": 1796478419,
+  "تشكيله": 1796478419,
+  "الفريقين": 1796478419,
+  "الرسميه": 1796478419,
+  "غياب برادلي": 1796478413,
+  "اللقاء القادم": 1796478413,
+  "بسبب تراكم": 1796478413,
+  "برادلي": 1796478413,
+  "انذاار باركولا": 1796478408,
+  "بدايه هاديه": 1796478403,
+  "الطرفين الي": 1796478403,
+  "شوط اللقاء": 1796478403,
+  "هاديه": 1796478403,
+  "الطرفين": 1796478403,
+  "احد المتظاهرين": 1796478395,
+  "المتظاهرين": 1796478395
  },
  "match_glossary": {
-  "Victor Munyouth": 1796247197.3363066,
-  "Wilson Esidor": 1796247197.3363066,
-  "Estêvão Willian": 1796247188.396826,
-  "Valentin Barco": 1796247188.396826,
   "Late Chelsea": 1796247188.396826,
   "Levi Colwill": 1796247165.6214807,
   "Josh Acheampong": 1796247165.6214807,
@@ -938,7 +934,7 @@
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796478093.0965579,
+  "Old Trafford": 1796478399.489958,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796473926.6853225,
@@ -955,14 +951,13 @@
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
   "Manchester United": 1796478093.0965579,
-  "Coventry City": 1796478093.0965579
+  "Coventry City": 1796478093.0965579,
+  "Hull City": 1796478421.423149,
+  "Bradley Barcola": 1796478413.821309,
+  "Alexis Mac Allister": 1796478413.821309,
+  "Leeds United": 1796478413.821309
  },
  "parent_en": {
-  "393579": "Marmoush assist  • Marmoush provided an assist",
-  "393580": "Tottenham Hotspur equalize against Fulham  • Lucas Bergvall scored the 60th-minute equalizing goal for Tottenham Hotspur against Fulham, ass",
-  "393581": "Goal replay for Tottenham",
-  "393582": "Incredible atmosphere at Tottenham  • Magical atmosphere fills Tottenham.",
-  "393583": "Dangerous chance for Kudus",
   "393584": "Dangerous Tottenham",
   "393585": "Omar Marmoush substituted  • Omar Marmoush was taken off.",
   "393586": "Tottenham Hotspur 1-1 Fulham  ⚽ Lucas Bergvall scored, assisted by Omar Marmoush. ⚽ Rodrigo Muniz scored, assisted by Antony Robinson.",
@@ -1157,39 +1152,14 @@
   "393828": "Manchester United team transport leaves Carrington  • Manchester United minor transport vehicles left Carrington after fans protested for an",
   "393829": "Mohamed Aboutrika criticizes refereeing decisions in Chelsea match  • Mohamed Aboutrika questioned if it was the Premier League or volleybal",
   "393830": "Second half underway  • The second half has kicked off.",
-  "393831": "Coventry arrive at Old Trafford as protests trap Manchester United  • Coventry City have arrived at Old Trafford while Manchester United's t"
+  "393831": "Coventry arrive at Old Trafford as protests trap Manchester United  • Coventry City have arrived at Old Trafford while Manchester United's t",
+  "393832": "Protester at Old Trafford  • One of the demonstrators.",
+  "393833": "Quiet start to the second half from both sides",
+  "393834": "Booking for Barcola  • Bradley Barcola received a yellow card.",
+  "393835": "Bradley Barcola and Alexis Mac Allister suspended  • Bradley Barcola and Alexis Mac Allister will miss the upcoming match against Leeds Unit",
+  "393836": "Official lineups announced: Bournemouth vs Hull City"
  },
  "sent_recent": {
-  "393594": {
-   "msg_id": 17015,
-   "is_media": true,
-   "src_hash": "95e58b454550",
-   "body_hash": "e52ce82de10c"
-  },
-  "393595": {
-   "msg_id": 17018,
-   "is_media": true,
-   "src_hash": "dac9e700fb9a",
-   "body_hash": "0edd7e3cd5e4"
-  },
-  "393596": {
-   "msg_id": 17019,
-   "is_media": true,
-   "src_hash": "b7c1db7a8856",
-   "body_hash": "e2fba752a706"
-  },
-  "393597": {
-   "msg_id": 17020,
-   "is_media": true,
-   "src_hash": "2e7fe3984d0f",
-   "body_hash": "263c9cc90105"
-  },
-  "393598": {
-   "msg_id": 17021,
-   "is_media": true,
-   "src_hash": "f8f66cae0096",
-   "body_hash": "c371de50c6e0"
-  },
   "393599": {
    "msg_id": 17022,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "78df2b534d32",
    "body_hash": "1bf51c38a2be"
+  },
+  "393832": {
+   "msg_id": 17242,
+   "is_media": true,
+   "src_hash": "ae37a50f4b84",
+   "body_hash": "12f958cc4331"
+  },
+  "393833": {
+   "msg_id": 17243,
+   "is_media": false,
+   "src_hash": "2bedcb7c3e63",
+   "body_hash": "dc7d118882c2"
+  },
+  "393834": {
+   "msg_id": 17244,
+   "is_media": false,
+   "src_hash": "cdbc802d6eb7",
+   "body_hash": "a1b9666ba753"
+  },
+  "393835": {
+   "msg_id": 17245,
+   "is_media": false,
+   "src_hash": "ee785db3ca06",
+   "body_hash": "f3cda8344370"
+  },
+  "393836": {
+   "msg_id": 17246,
+   "is_media": true,
+   "src_hash": "951a21b14581",
+   "body_hash": "08ff284058a3"
   }
  },
  "daily_clubs": {
