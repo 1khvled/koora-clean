@@ -1,12 +1,6 @@
 {
- "offside": 394089,
+ "offside": 394092,
  "seen": [
-  "af1b9f434a90",
-  "4c8c6938359c",
-  "9a412d179c68",
-  "0eb6f9ed0c9f",
-  "09fd18e0564e",
-  "7e6275487620",
   "b435a5f02bf1",
   "473192515bcf",
   "9e4ab09a8bce",
@@ -300,15 +294,18 @@
   "be21af034cbb",
   "2d40073a710e",
   "cce38b52e6b6",
-  "9899e2500f25"
+  "9899e2500f25",
+  "c37b699e5c1c",
+  "91d60c81e0d3",
+  "s:a750bcf772d2",
+  "5a4e04b46f09",
+  "27f7c9018823",
+  "926561174012"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393858": 17265,
-  "393859": 17266,
-  "393861": 17267,
   "393862": 17268,
   "393864": 17269,
   "393865": 17270,
@@ -505,7 +502,10 @@
   "394086": 17479,
   "394087": 17480,
   "394088": 17481,
-  "394089": 17482
+  "394089": 17482,
+  "394090": 17483,
+  "394091": 17484,
+  "394092": 17485
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 12
+   "ok": 45,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 35
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "مادجو": 1796489516,
-  "ابراهيم مباي": 1796491156,
-  "ابراهيم": 1796491156,
-  "استوون": 1796489470,
-  "توماس فرانك": 1796490698,
   "الرابع يطالب": 1796490698,
   "بانهاء المباراه": 1796490698,
   "توماس": 1796492861,
@@ -645,7 +640,7 @@
   "اوغوستو": 1796492812,
   "علامه الجزاء": 1796493171,
   "علامه": 1796493171,
-  "الجزاء": 1796493171,
+  "الجزاء": 1796500618,
   "فارس قدجيميس": 1796497314,
   "اليسو زيربين": 1796497314,
   "توماس بوبوتشيك": 1796497314,
@@ -753,10 +748,14 @@
   "بدايه المباراه": 1796500291,
   "فيصل الهندي": 1796500291,
   "ارماندو مارادونا": 1796500291,
-  "بدايه": 1796500291
+  "بدايه": 1796500291,
+  "سكوت مكتوميناي": 1796500618,
+  "مكتوميناي": 1796500618,
+  "يهدر ركله": 1796500618,
+  "تحصل عليها": 1796500589,
+  "عليها": 1796500589
  },
  "match_glossary": {
-  "Sol Campbell": 1796373098.4791656,
   "Algerian Football Federation": 1796376393.4499483,
   "Jorge Sampaoli": 1796376393.4499483,
   "The Algerian Football": 1796376393.4499483,
@@ -955,12 +954,10 @@
   "Thomas Bobusic": 1796497318.1324134,
   "Celta Vigo": 1796498495.5033224,
   "Stadio Diego Armando": 1796500300.6659677,
-  "Marek Hamšík": 1796500300.6659677
+  "Marek Hamšík": 1796500300.6659677,
+  "Scott McTominay": 1796500619.3127005
  },
  "parent_en": {
-  "393855": "Disallowed goal for Chelsea  • Chelsea had a goal ruled out.",
-  "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside.",
-  "393857": "Rogers shot saved by Alisson",
   "393858": "Brazilian saves the Reds from a second goal",
   "393859": "Substitution and 73rd-minute goal update  • A substitution was made in the 73rd minute, with Gusto replacing Balestra.",
   "393861": "Easy save by Debbu from Szoboszlai shot • Szoboszlai's weak shot was comfortably saved by Debbu.",
@@ -1157,27 +1154,12 @@
   "394086": "Celta Vigo starting lineup",
   "394087": "Nottingham Forest and Brighton share spoils in stalemate  • Nottingham Forest 0-0 Brighton & Hove Albion",
   "394088": "Napoli host Lecce in Serie A  • Napoli face Lecce at Stadio Diego Armando Maradona in round 14 of the Italian league.",
-  "394089": "Marek Hamšík returns to the Stadio Diego Armando  • Marek Hamšík returns to the Stadio Diego Armando."
+  "394089": "Marek Hamšík returns to the Stadio Diego Armando  • Marek Hamšík returns to the Stadio Diego Armando.",
+  "394090": "Napoli penalty awarded  • Scott McTominay won a penalty for Napoli.",
+  "394091": "It got lost.",
+  "394092": "Scott McTominay penalty miss"
  },
  "sent_recent": {
-  "393858": {
-   "msg_id": 17265,
-   "is_media": false,
-   "src_hash": "4c063a549221",
-   "body_hash": "d338173a24f8"
-  },
-  "393859": {
-   "msg_id": 17266,
-   "is_media": false,
-   "src_hash": "1326aec1de7e",
-   "body_hash": "aa2769206b6e"
-  },
-  "393861": {
-   "msg_id": 17267,
-   "is_media": false,
-   "src_hash": "804aacb48d0b",
-   "body_hash": "8fe7322ab502"
-  },
   "393862": {
    "msg_id": 17268,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "cce38b52e6b6",
    "body_hash": "9899e2500f25"
+  },
+  "394090": {
+   "msg_id": 17483,
+   "is_media": false,
+   "src_hash": "c37b699e5c1c",
+   "body_hash": "91d60c81e0d3"
+  },
+  "394091": {
+   "msg_id": 17484,
+   "is_media": false,
+   "src_hash": "s:a750bcf772d2",
+   "body_hash": "5a4e04b46f09"
+  },
+  "394092": {
+   "msg_id": 17485,
+   "is_media": false,
+   "src_hash": "27f7c9018823",
+   "body_hash": "926561174012"
   }
  },
  "daily_clubs": {
