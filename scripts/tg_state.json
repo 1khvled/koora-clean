@@ -1,10 +1,6 @@
 {
- "offside": 393826,
+ "offside": 393828,
  "seen": [
-  "ed2f290f298c",
-  "38cff8a51e19",
-  "8a73dcfe853e",
-  "bcb924760b81",
   "bf7ae848231d",
   "c86ba4e35527",
   "46cd85a8af9a",
@@ -300,14 +296,16 @@
   "5c6f0402fedb",
   "31af51eceb03",
   "2f5f5cd3ddfa",
-  "90a8457a613a"
+  "90a8457a613a",
+  "4c124f6a51a3",
+  "71d8bc5dcb85",
+  "d217deae3ed5",
+  "7d4757faf6af"
  ],
  "seo_msg": 17222,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393588": 17008,
-  "393589": 17009,
   "393591": 17010,
   "393592": 17013,
   "393593": 17014,
@@ -505,7 +503,9 @@
   "393822": 17233,
   "393823": 17234,
   "393824": 17235,
-  "393826": 17236
+  "393826": 17236,
+  "393827": 17237,
+  "393828": 17238
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كبير مقارنه": 1796424080,
-  "يغيب طويلا": 1796424685,
-  "اتوقع عودته": 1796424685,
-  "طويلا": 1796424685,
-  "اتوقع": 1796424685,
-  "عودته": 1796424685,
-  "اصعب لاعب": 1796455903,
-  "انه قوي": 1796455903,
-  "الناحيه الفنيه": 1796455903,
-  "واجهته": 1796455903,
-  "للغايه": 1796455903,
-  "الناحيه": 1796455903,
   "فلوريان بليتنيبيرغ": 1796461579,
   "علي درايه": 1796461579,
   "كامله بتحركات": 1796461579,
@@ -753,10 +741,21 @@
   "الكره بذراع": 1796477209,
   "الممتاز": 1796477199,
   "الجوله": 1796477199,
-  "الرابعه": 1796477199
+  "الرابعه": 1796477199,
+  "خرجت سيارات": 1796477499,
+  "نقل صغيره": 1796477499,
+  "كارينغتون بعدما": 1796477499,
+  "احتج المشجعون": 1796477499,
+  "لمده ساعه": 1796477499,
+  "ومنعوا حافله": 1796477499,
+  "اغلاق المدخلين": 1796477492,
+  "الموديين الي": 1796477492,
+  "مقر تدريبات": 1796477492,
+  "ومنع الدخول": 1796477492,
+  "والخروج عبرهما": 1796477492,
+  "بسبب احتجاجات": 1796477492
  },
  "match_glossary": {
-  "Josh Atshimbungh": 1796246913.6442714,
   "Bradley Barcola": 1796247615.9654684,
   "Victor Munyouth": 1796247197.3363066,
   "Wilson Esidor": 1796247197.3363066,
@@ -940,7 +939,7 @@
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796472403.7363286,
+  "Old Trafford": 1796477500.9456313,
   "Mohamed Aboutrika": 1796473292.4381413,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796473926.6853225,
@@ -955,11 +954,10 @@
   "Potential Chelsea": 1796475400.9414732,
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
-  "Dangerous Muñoz": 1796476640.207198
+  "Dangerous Muñoz": 1796476640.207198,
+  "Manchester United": 1796477500.9456313
  },
  "parent_en": {
-  "393568": "Juventus score their second against Sassuolo  • Randal Kolo Muani scored a penalty for Juventus in the 43rd minute to make it 2-1.",
-  "393569": "Fulham goal ruled out  • Fulham had a goal disallowed.",
   "393574": "Juventus 2-1 Sassolo at half in Italy Cup round of 16  • ⚽ Douglas Luis scored, assisted by Jérémie Boga. • ⚽ Randal Kolo Muani scored a pen",
   "393577": "Tottenham level against Fulham  • Tottenham scored their first goal against Fulham, making it 1-1.",
   "393578": "Lucas Bergvall",
@@ -1157,21 +1155,11 @@
   "393822": "Alisson makes a save",
   "393823": "Chelsea lead Liverpool at half-time  • Chelsea 1-0 Liverpool at the break ⚽ Moisés Caicedo scored, assisted by Pedro Neto.",
   "393824": "VAR review clears Kerkez  • VAR confirmed there was no conclusive evidence the ball hit Kerkez on the arm.",
-  "393826": "First-half statistics  • Half-time statistics from the match"
+  "393826": "First-half statistics  • Half-time statistics from the match",
+  "393827": "Manchester United training ground entrances blocked by fan protests  • Both entrances to the Manchester United training ground at Carrington",
+  "393828": "Manchester United team transport leaves Carrington  • Manchester United minor transport vehicles left Carrington after fans protested for an"
  },
  "sent_recent": {
-  "393588": {
-   "msg_id": 17008,
-   "is_media": true,
-   "src_hash": "bbfdb6f7a624",
-   "body_hash": "321cc0eb78b9"
-  },
-  "393589": {
-   "msg_id": 17009,
-   "is_media": true,
-   "src_hash": "d073de347cd5",
-   "body_hash": "05106e3ab944"
-  },
   "393591": {
    "msg_id": 17010,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "2f5f5cd3ddfa",
    "body_hash": "90a8457a613a"
+  },
+  "393827": {
+   "msg_id": 17237,
+   "is_media": true,
+   "src_hash": "4c124f6a51a3",
+   "body_hash": "71d8bc5dcb85"
+  },
+  "393828": {
+   "msg_id": 17238,
+   "is_media": true,
+   "src_hash": "d217deae3ed5",
+   "body_hash": "7d4757faf6af"
   }
  },
  "daily_clubs": {
