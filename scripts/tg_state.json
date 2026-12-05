@@ -1,20 +1,6 @@
 {
- "offside": 394201,
+ "offside": 394208,
  "seen": [
-  "6b1986394c76",
-  "e5c7656ad1e5",
-  "dee2fbf12361",
-  "1e07076acb2a",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "e313ed2d6fb6",
-  "122fe28d077a",
-  "936a280c9c0d",
-  "f2fb4072c0e9",
-  "4e90217513f2",
-  "a01f0199e8bc",
-  "e69f21fc8743",
-  "ce0812daf024",
   "0aaf5e1b68dc",
   "6cf3490fcf50",
   "de2e85b72382",
@@ -300,19 +286,26 @@
   "fa477c9ec23e",
   "a40141af10be",
   "1eadea0fad72",
-  "6845d1256d77"
+  "6845d1256d77",
+  "df8234e54072",
+  "becb83b59369",
+  "4c54f2a324c5",
+  "abd6deaa2428",
+  "9637aba532e3",
+  "1768cb2cfbb2",
+  "239991dffa86",
+  "5db001653786",
+  "4ae397cf92ab",
+  "ebe023ac84b5",
+  "26b6f3080618",
+  "1d1e90ba36db",
+  "6e43d95fdd22",
+  "8c037b3a98dd"
  ],
  "seo_msg": 17595,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393980": 17375,
-  "393981": 17376,
-  "393982": 17377,
-  "393986": 17380,
-  "393987": 17381,
-  "393988": 17382,
-  "393989": 17383,
   "393990": 17384,
   "393991": 17385,
   "393992": 17386,
@@ -505,7 +498,14 @@
   "394198": 17591,
   "394199": 17592,
   "394200": 17593,
-  "394201": 17594
+  "394201": 17594,
+  "394202": 17597,
+  "394203": 17598,
+  "394204": 17599,
+  "394205": 17600,
+  "394206": 17601,
+  "394207": 17602,
+  "394208": 17603
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 10
+   "ok": 46,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 38
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
-   "fail": 43
+   "ok": 13,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 31
+   "ok": 21,
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 10,
+   "ok": 11,
    "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,23 +554,12 @@
   }
  },
  "unknown_ar_names": {
-  "تصديات": 1796497292,
-  "لبالميساني": 1796497292,
-  "الليله": 1796497292,
-  "صاروخيه يتصددي": 1796497288,
-  "لها بالميساني": 1796497288,
-  "بالميساني": 1796497288,
-  "الخامس يضيع": 1796497283,
-  "سبينس": 1796497283,
-  "الرسميه لمواجهه": 1796497883,
-  "الرسميه": 1796498485,
-  "لمواجهه": 1796497883,
   "ليتشي": 1796500878,
-  "سيلتا": 1796506902,
+  "سيلتا": 1796507805,
   "تشكيله سيلتا": 1796498493,
   "سيلتا فيغو": 1796506635,
-  "نهايه": 1796507141,
-  "الممتاز": 1796503966,
+  "نهايه": 1796508107,
+  "الممتاز": 1796508107,
   "الجوله": 1796504237,
   "عوده ماريك": 1796500298,
   "هامشيك الي": 1796500298,
@@ -591,7 +580,7 @@
   "ويليم": 1796500902,
   "كويبيلس": 1796500902,
   "الجوله الخامسه": 1796504237,
-  "احمد البلوشي": 1796501185,
+  "احمد البلوشي": 1796508114,
   "سبوتيفاي كامب": 1796501185,
   "يلغي الركله": 1796501580,
   "الركله": 1796501580,
@@ -601,7 +590,7 @@
   "يتاكد": 1796501537,
   "اكتسبها اديمي": 1796501497,
   "اكتسبها": 1796501497,
-  "اديمي": 1796503619,
+  "اديمي": 1796507805,
   "تسبب بها": 1796501492,
   "ماركوس": 1796502398,
   "البرسسا": 1796501486,
@@ -642,7 +631,7 @@
   "الشبككه": 1796503046,
   "ماذا اضاع": 1796503043,
   "مستحيل": 1796503039,
-  "الجوله الرابعه": 1796507141,
+  "الجوله الرابعه": 1796508107,
   "جميل سيبرت": 1796507141,
   "بعيده اديمي": 1796502980,
   "تسديدده جميله": 1796502975,
@@ -684,7 +673,7 @@
   "وتسديده": 1796504185,
   "اعادات": 1796506933,
   "الافضليه": 1796503961,
-  "سيلتا فيجو": 1796506902,
+  "سيلتا فيجو": 1796507805,
   "خارج المنطقه": 1796503889,
   "المنطقه": 1796503889,
   "يسججلها": 1796503889,
@@ -725,7 +714,7 @@
   "جواو كانسيلو": 1796506340,
   "يقبل الشعار": 1796506320,
   "الشعار": 1796506320,
-  "نهايه المباراه": 1796507141,
+  "نهايه المباراه": 1796508107,
   "سكوت ماكتومناي": 1796507141,
   "اسيسست": 1796507558,
   "سسقف المرممي": 1796506893,
@@ -745,7 +734,7 @@
   "دخول براين": 1796507525,
   "براين": 1796507525,
   "فارينياس": 1796507525,
-  "ايغور تياغو": 1796507563,
+  "ايغور تياغو": 1796508107,
   "ايغور": 1796507563,
   "تياغو": 1796507563,
   "جول\r\n\r\nالتعادل": 1796507497,
@@ -753,13 +742,20 @@
   "جيرارد مارتن": 1796507492,
   "جيرارد": 1796507492,
   "مارتن": 1796507492,
-  "يشارك": 1796507479
+  "يشارك": 1796507479,
+  "واتارا": 1796508168,
+  "فرصه دانغو": 1796508168,
+  "واتارا الضايعه": 1796508168,
+  "دانغو": 1796508168,
+  "الضايعه": 1796508168,
+  "تعبت وانا": 1796508114,
+  "البلوشي": 1796508114,
+  "اتغني": 1796508114,
+  "المباراه": 1796508107,
+  "اللاليغا": 1796508098,
+  "كريم اديمي": 1796507805
  },
  "match_glossary": {
-  "Hassan Al-Eidaroos": 1796396262.032894,
-  "Khalil Al-Balushi": 1796500909.483055,
-  "Ahmed Al-Balushi": 1796501189.8907275,
-  "Athletic Bilbao": 1796495487.1176667,
   "Atlético Madrid": 1796481710.230481,
   "Ayoub Bouaddi": 1796396806.3085961,
   "Al-Ahli": 1796404584.6827595,
@@ -923,7 +919,7 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796506929.4656591,
+  "Celta Vigo": 1796507840.3970914,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796507142.7188532,
@@ -937,7 +933,7 @@
   "Incredible Gordon": 1796503040.1634147,
   "Yameogo Dorgeles": 1796503036.4511695,
   "Karim Adeyemi's": 1796503003.8059783,
-  "Erling Haaland": 1796503969.049867,
+  "Erling Haaland": 1796508110.3224518,
   "Nico O'Reilly": 1796503609.145579,
   "Ilaix Moriba": 1796503578.5633678,
   "Pablo Gavi": 1796504239.277832,
@@ -953,18 +949,15 @@
   "Fermín López": 1796506929.4656591,
   "Eric García": 1796507525.9041896,
   "Brian Fariñas": 1796507525.9041896,
-  "Igor Tiago": 1796507580.9179173,
+  "Igor Tiago": 1796508110.3224518,
   "Gerard Martin": 1796507492.800408,
-  "Iago Aspas": 1796507481.9571338
+  "Iago Aspas": 1796507481.9571338,
+  "Dango Ouattara": 1796508242.8829308,
+  "Manchester City": 1796508110.3224518,
+  "Full Raphinha": 1796508094.4154177,
+  "Karim Ademi": 1796507840.3970914
  },
  "parent_en": {
-  "393977": "Aston Villa second goal replay",
-  "393978": "Manchester United take the lead against Coventry City  • First goal for Manchester United against Coventry City [1-0]",
-  "393979": "Matheus Cunha",
-  "393980": "Is that the comeback?",
-  "393981": "Assisted by Bruno",
-  "393982": "Manchester United lead Coventry City  • Matheus Cunha scored in the 8th minute for Manchester United, assisted by Bruno Fernandes, to make i",
-  "393986": "Bruno double assists  • 🅰️ Bruno delivered two assists.",
   "393987": "Manchester United double lead against Coventry City  • Matheus Cunha scored the second goal for Manchester United against Coventry City, ass",
   "393988": "Bournemouth goal ruled out  • Amine Adli had a goal disallowed for Bournemouth.",
   "393989": "Manchester United second goal  • The second goal for Manchester United",
@@ -1157,51 +1150,16 @@
   "394198": "Barcelona score a fourth  • Barcelona's 4th goal",
   "394199": "La Liga and leagues top scorer",
   "394200": "Adedemi assisted  • Adedemi provided an assist.",
-  "394201": "Late equalizer for Brentford against Manchester City  • Igor Tiago scored in the 88th minute to make it 1-1 for Brentford against Manchester"
+  "394201": "Late equalizer for Brentford against Manchester City  • Igor Tiago scored in the 88th minute to make it 1-1 for Brentford against Manchester",
+  "394202": "Raphinha's 80th‑minute strike seals 4-0 win for Barcelona over Celta Vigo  ⚽ Raphinha scored a 80th‑minute goal, assisted by Karim Ademi.",
+  "394203": "Watara misses a chance for the second goal",
+  "394204": "Full Raphinha goal",
+  "394205": "Raphinha reaches 21 La Liga goals",
+  "394206": "Brentford 1-1 Manchester City  ⚽ Igor Tiago scored for Brentford. ⚽ Erling Haaland scored a penalty for Manchester City.",
+  "394207": "Exhausted by praising Barcelona  • Ahmed Al-Balushi admitted he is tired of constantly praising Barcelona.",
+  "394208": "Dango Ouattara missed chance"
  },
  "sent_recent": {
-  "393980": {
-   "msg_id": 17375,
-   "is_media": false,
-   "src_hash": "c010eb9924ff",
-   "body_hash": "c17073fc90aa"
-  },
-  "393981": {
-   "msg_id": 17376,
-   "is_media": false,
-   "src_hash": "9476c0bdb55c",
-   "body_hash": "04f653ab2e2a"
-  },
-  "393982": {
-   "msg_id": 17377,
-   "is_media": true,
-   "src_hash": "3c6a80aa5718",
-   "body_hash": "6657cbd226a1"
-  },
-  "393986": {
-   "msg_id": 17380,
-   "is_media": false,
-   "src_hash": "a1a88c6ed357",
-   "body_hash": "ac86e993e74c"
-  },
-  "393987": {
-   "msg_id": 17381,
-   "is_media": true,
-   "src_hash": "69976c091d65",
-   "body_hash": "7e7779e2d7b6"
-  },
-  "393988": {
-   "msg_id": 17382,
-   "is_media": true,
-   "src_hash": "72db10f04c94",
-   "body_hash": "9dd83f321ad0"
-  },
-  "393989": {
-   "msg_id": 17383,
-   "is_media": true,
-   "src_hash": "d5181e21c23f",
-   "body_hash": "16f795100ba9"
-  },
   "393990": {
    "msg_id": 17384,
    "is_media": false,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "1eadea0fad72",
    "body_hash": "6845d1256d77"
+  },
+  "394202": {
+   "msg_id": 17597,
+   "is_media": true,
+   "src_hash": "df8234e54072",
+   "body_hash": "becb83b59369"
+  },
+  "394203": {
+   "msg_id": 17598,
+   "is_media": false,
+   "src_hash": "4c54f2a324c5",
+   "body_hash": "abd6deaa2428"
+  },
+  "394204": {
+   "msg_id": 17599,
+   "is_media": true,
+   "src_hash": "9637aba532e3",
+   "body_hash": "1768cb2cfbb2"
+  },
+  "394205": {
+   "msg_id": 17600,
+   "is_media": true,
+   "src_hash": "239991dffa86",
+   "body_hash": "5db001653786"
+  },
+  "394206": {
+   "msg_id": 17601,
+   "is_media": true,
+   "src_hash": "4ae397cf92ab",
+   "body_hash": "ebe023ac84b5"
+  },
+  "394207": {
+   "msg_id": 17602,
+   "is_media": true,
+   "src_hash": "26b6f3080618",
+   "body_hash": "1d1e90ba36db"
+  },
+  "394208": {
+   "msg_id": 17603,
+   "is_media": true,
+   "src_hash": "6e43d95fdd22",
+   "body_hash": "8c037b3a98dd"
   }
  },
  "daily_clubs": {
