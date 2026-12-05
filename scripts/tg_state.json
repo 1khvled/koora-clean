@@ -1,10 +1,6 @@
 {
- "offside": 394154,
+ "offside": 394156,
  "seen": [
-  "90d80b522e2f",
-  "3fd4869a2b68",
-  "15f8bf31b6cd",
-  "0263f0d93dc9",
   "8d5011dd8d3f",
   "bc15dac89b46",
   "b2623da90696",
@@ -300,14 +296,16 @@
   "30970bcd9a51",
   "474fc9a13645",
   "57ed5102a824",
-  "35bce6787b9a"
+  "35bce6787b9a",
+  "1d795166b21d",
+  "b04cce83bab9",
+  "0d226e97e922",
+  "bcb49c6de1e3"
  ],
- "seo_msg": 17548,
+ "seo_msg": 17552,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393925": 17332,
-  "393927": 17333,
   "393928": 17334,
   "393929": 17335,
   "393930": 17336,
@@ -505,7 +503,9 @@
   "394150": 17544,
   "394151": 17545,
   "394152": 17546,
-  "394154": 17547
+  "394154": 17547,
+  "394155": 17550,
+  "394156": 17551
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 46,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فرصه مبومو": 1796493426,
-  "الضايعه قبل": 1796493426,
-  "الضايعه": 1796493426,
-  "جاك رودني": 1796493387,
-  "رودني": 1796493387,
   "فرصه برونو": 1796494297,
   "الخامس فروزينوني": 1796494290,
   "لكن تسلل": 1796494290,
@@ -630,12 +625,12 @@
   "الرسميه": 1796498485,
   "لمواجهه": 1796497883,
   "ليتشي": 1796500878,
-  "سيلتا": 1796503961,
+  "سيلتا": 1796504237,
   "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796503961,
-  "نهايه": 1796503966,
+  "سيلتا فيغو": 1796504237,
+  "نهايه": 1796504237,
   "الممتاز": 1796503966,
-  "الجوله": 1796503966,
+  "الجوله": 1796504237,
   "عوده ماريك": 1796500298,
   "هامشيك الي": 1796500298,
   "ماريك": 1796500298,
@@ -654,7 +649,7 @@
   "ويليم كويبيلس": 1796503034,
   "ويليم": 1796500902,
   "كويبيلس": 1796500902,
-  "الجوله الخامسه": 1796501185,
+  "الجوله الخامسه": 1796504237,
   "احمد البلوشي": 1796501185,
   "سبوتيفاي كامب": 1796501185,
   "يلغي الركله": 1796501580,
@@ -753,7 +748,12 @@
   "المنطقه": 1796503889,
   "يسججلها": 1796503889,
   "صاروخ": 1796503885,
-  "الشبكه": 1796503885
+  "الشبكه": 1796503885,
+  "الخامسه": 1796504237,
+  "دقايق وقت": 1796504230,
+  "اضافي علي": 1796504230,
+  "دقايق": 1796504230,
+  "اضافي": 1796504230
  },
  "match_glossary": {
   "Match Kick-off": 1796389306.56672,
@@ -938,7 +938,7 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796503962.2254655,
+  "Celta Vigo": 1796504239.277832,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796503036.4511695,
@@ -955,11 +955,9 @@
   "Erling Haaland": 1796503969.049867,
   "Nico O'Reilly": 1796503609.145579,
   "Ilaix Moriba": 1796503578.5633678,
-  "Pablo Gavi": 1796503956.8582344
+  "Pablo Gavi": 1796504239.277832
  },
  "parent_en": {
-  "393921": "Ben Jacobs provides Manchester United update  • Manchester United are heading to Old Trafford, with a new kickoff time to be announced short",
-  "393922": "Manchester United bottom of the Premier League table",
   "393923": "Hull City open the scoring against Bournemouth  ⚽ Lucas Jurna Duth scored the opening goal for Hull City against Bournemouth.",
   "393925": "Hull City take the lead against Bournemouth  • Lucas Jurna Duth scored the opening goal for Hull City in the 29th minute, assisted by Sorba ",
   "393927": "Crystal Palace second goal against Aston Villa",
@@ -1157,21 +1155,11 @@
   "394150": "Gavi fires Barcelona ahead  • Gavi scored in the 43rd minute to give Barcelona a 1-0 lead over Celta Vigo.",
   "394151": "Manchester City lead Brentford at half-time  • Erling Haaland scored a penalty for Manchester City to make it 1-0.",
   "394152": "Goal replay for Gavi",
-  "394154": "Cancelo pushes for a second goal  • Cancelo tries for a second with a shot that drifts just wide of the target."
+  "394154": "Cancelo pushes for a second goal  • Cancelo tries for a second with a shot that drifts just wide of the target.",
+  "394155": "First-half stoppage time announced  • 3 minutes of added time at the end of the first half.",
+  "394156": "Half-time lead for Barcelona against Celta Vigo  • Barcelona lead Celta Vigo 1-0 at the break in La Liga round 15. ⚽ Pablo Gavi scored the o"
  },
  "sent_recent": {
-  "393925": {
-   "msg_id": 17332,
-   "is_media": true,
-   "src_hash": "42c61204159c",
-   "body_hash": "947cadfdd0d1"
-  },
-  "393927": {
-   "msg_id": 17333,
-   "is_media": false,
-   "src_hash": "9d2a41a25b9f",
-   "body_hash": "c71b2aa0099b"
-  },
   "393928": {
    "msg_id": 17334,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "57ed5102a824",
    "body_hash": "35bce6787b9a"
+  },
+  "394155": {
+   "msg_id": 17550,
+   "is_media": false,
+   "src_hash": "1d795166b21d",
+   "body_hash": "b04cce83bab9"
+  },
+  "394156": {
+   "msg_id": 17551,
+   "is_media": true,
+   "src_hash": "0d226e97e922",
+   "body_hash": "bcb49c6de1e3"
   }
  },
  "daily_clubs": {
