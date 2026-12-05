@@ -1,26 +1,6 @@
 {
- "offside": 393966,
+ "offside": 393982,
  "seen": [
-  "404fb93a077f",
-  "d60784491325",
-  "s:6d6e45f45a43",
-  "00e22b9fb096",
-  "77426f7d51c1",
-  "d80faef3ecaf",
-  "5a8d30aeb3a9",
-  "c6775f715245",
-  "03cef0591573",
-  "adfb0fcdb585",
-  "b74ba0cb6b78",
-  "59c54a7a8e0d",
-  "81473e0bdab4",
-  "fe9a1f494810",
-  "2860bbabe128",
-  "4520b08731c8",
-  "cf5a97dc08a4",
-  "6e372c5b6012",
-  "152f1a367fa1",
-  "1db7ef5a2635",
   "8185b9cb41e7",
   "e3357d742ac4",
   "10c21a3262ff",
@@ -300,22 +280,32 @@
   "6aaed629e971",
   "681d0a0fbf9b",
   "aeaf67cb5524",
-  "63952659b224"
+  "63952659b224",
+  "bf4a73d3bff2",
+  "fdd20211c3fb",
+  "c8eb5ebd1dee",
+  "5226cae1cd87",
+  "c99d45bd25a1",
+  "5698efde8aaf",
+  "c728bd35e5a7",
+  "8ea5fd8d3926",
+  "88338dd2f06d",
+  "eb743f4a74b8",
+  "8247b79be105",
+  "4cf8a259f921",
+  "f0bb5248930f",
+  "d61fabefa042",
+  "c010eb9924ff",
+  "c17073fc90aa",
+  "9476c0bdb55c",
+  "04f653ab2e2a",
+  "3c6a80aa5718",
+  "6657cbd226a1"
  ],
- "seo_msg": 17348,
+ "seo_msg": 17378,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393743": 17147,
-  "393745": 17149,
-  "393746": 17152,
-  "393747": 17153,
-  "393748": 17154,
-  "393749": 17155,
-  "393750": 17156,
-  "393752": 17157,
-  "393753": 17158,
-  "393754": 17159,
   "393755": 17160,
   "393756": 17161,
   "393757": 17162,
@@ -505,7 +495,17 @@
   "393963": 17364,
   "393964": 17365,
   "393965": 17366,
-  "393966": 17367
+  "393966": 17367,
+  "393972": 17368,
+  "393973": 17369,
+  "393974": 17370,
+  "393976": 17371,
+  "393977": 17372,
+  "393978": 17373,
+  "393979": 17374,
+  "393980": 17375,
+  "393981": 17376,
+  "393982": 17377
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,65 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 8
+   "ok": 43,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 43
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 23,
-   "fail": 36
+   "ok": 19,
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 30
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 13,
-   "fail": 45
+   "ok": 11,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 5,
-   "fail": 54
+   "ok": 4,
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 16,
-   "fail": 35
+   "ok": 18,
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "فالنتين باركو": 1796480474,
-  "فالنتين": 1796480474,
-  "باركو": 1796480474,
-  "المباراه": 1796480835,
-  "كادت اولي": 1796480835,
-  "واولي": 1796480835,
-  "مسيرته": 1796480835,
-  "تصويببهه غومييز": 1796480831,
-  "بججوار قايم": 1796480831,
-  "غومييز": 1796480831,
-  "مارتينييز": 1796480831,
-  "دخول جيمس": 1796480825,
-  "ماكونيل": 1796480825,
-  "وقت بدل": 1796480816,
-  "نهايه المباراه": 1796486495,
-  "الجوله الرابعه": 1796488905,
-  "بيدرو نيتو": 1796481093,
-  "برادلي باركولا": 1796481093,
   "يتفوق هذه": 1796481082,
   "المره علي": 1796481082,
   "تبقت مباراه": 1796481082,
@@ -632,7 +614,7 @@
   "حافله فريق": 1796482589,
   "بدايه المباريات": 1796482935,
   "منتصر الازهري": 1796482935,
-  "فيلا بارك": 1796485292,
+  "فيلا بارك": 1796489505,
   "محمد بركات": 1796482935,
   "قطعت حافله": 1796482900,
   "ربع الطريق": 1796482900,
@@ -658,7 +640,7 @@
   "ليدزز يوناايتد": 1796488284,
   "ابسويتش تااون": 1796488284,
   "ليدزز": 1796488284,
-  "يوناايتد": 1796488284,
+  "يوناايتد": 1796489736,
   "تااون": 1796488284,
   "اكسيل": 1796487102,
   "ديساسي": 1796487102,
@@ -752,16 +734,28 @@
   "التعادل": 1796488591,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796488905,
-  "كوفنتري سيتي": 1796488905,
-  "علي سعيد": 1796488905
+  "كوفنتري سيتي": 1796489764,
+  "علي سعيد": 1796488905,
+  "برونو": 1796489764,
+  "برونو فيرنانديز": 1796489764,
+  "كوفنتري": 1796489764,
+  "فيرنانديز": 1796489764,
+  "اسيسست برونو": 1796489758,
+  "اسيسست": 1796489758,
+  "العوده": 1796489743,
+  "مانشستر يوناايتد": 1796489736,
+  "كوفنتريي سيتيي": 1796489736,
+  "مانشستر": 1796489736,
+  "كوفنتريي": 1796489736,
+  "سيتيي": 1796489736,
+  "برايان مادجو": 1796489516,
+  "برايان": 1796489516,
+  "مادجو": 1796489516,
+  "ابراهيم مباي": 1796489516,
+  "ابراهيم": 1796489516,
+  "استوون": 1796489470
  },
  "match_glossary": {
-  "Rio Ngumoha's": 1796313985.1893418,
-  "Abderrazak Hamdallah": 1796314614.6527357,
-  "Saudi Pro League": 1796408494.72483,
-  "Al-Hilal": 1796326375.2104967,
-  "Al-Daraya": 1796323295.3080616,
-  "Match Kick-Off": 1796488907.6736605,
   "Saudi Pro League's": 1796397707.011388,
   "Kingdom Arena": 1796319481.4257996,
   "Saad Yahya": 1796397707.011388,
@@ -879,7 +873,7 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796489156.7457352,
+  "Aston Villa": 1796489731.8924487,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
@@ -899,13 +893,13 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796488907.6736605,
-  "Coventry City": 1796488907.6736605,
+  "Manchester United": 1796489789.612428,
+  "Coventry City": 1796489789.612428,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796488621.3239157,
-  "Crystal Palace": 1796488944.960316,
+  "Crystal Palace": 1796489539.2570312,
   "Ipswich Town": 1796488621.3239157,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -922,7 +916,7 @@
   "Steven Railston": 1796482902.2004185,
   "Tyrone Marshall": 1796482591.2960148,
   "Muntaser Al-Azhari": 1796482936.1974504,
-  "Villa Park": 1796485294.4594336,
+  "Villa Park": 1796489505.9546058,
   "Red Army": 1796482902.2004185,
   "Omar Berrada": 1796482896.0943422,
   "Sky Sports": 1796482896.0943422,
@@ -955,19 +949,15 @@
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796488621.3239157,
   "Mohamed Amine Belloumi": 1796488315.013665,
-  "Ali Saeed Al-Kaabi": 1796488907.6736605
+  "Ali Saeed Al-Kaabi": 1796488907.6736605,
+  "Matheus Cunha": 1796489789.612428,
+  "Bruno Fernandes": 1796489789.612428,
+  "Brian Madiou": 1796489539.2570312,
+  "Aston Villa's": 1796489539.2570312,
+  "Ibrahim Mbaye": 1796489539.2570312,
+  "Bryan Madiou": 1796489497.1430633
  },
  "parent_en": {
-  "393733": "Bologna edge Roma in Serie A clash  • Tommaso Pobega scored twice to give Bologna a 1-0 win against Roma. • Donyell Malen featured in the ma",
-  "393734": "Paris Saint-Germain secure victory over Toulouse  • Paris Saint-Germain beat Toulouse 2-0 in Ligue 1. • Mark McKenzie scored an own goal. • ",
-  "393735": "Fabrizio Romano: Real Madrid and José Mourinho stance on Endrick  • Real Madrid and José Mourinho both want Endrick to stay. • José Mourinho",
-  "393736": "Manchester United frustrated over Gigi Gabriel deal  • Fabrizio Romano reports that Manchester United's board are very angry with how the Gi",
-  "393738": "Fabrizio Romano addresses Denzel Dumfries January exit rumours  • Fabrizio Romano highlighted Denzel Dumfries's professionalism and noted th",
-  "393739": "Fabrizio Romano provides Mac Allister contract update  • Fabrizio Romano revealed that Liverpool are working seriously and actively on renew",
-  "393740": "Xabi Alonso gives positive João Pedro injury update  • Xabi Alonso revealed that João Pedro will not be out for long and expects him to retu",
-  "393741": "Pedri names toughest opponent  • Pedri revealed that Jude Bellingham is the toughest player he has faced, praising his exceptional physical ",
-  "393742": "Bayern Munich monitoring Rio Ngumoha contract situation  • Bayern Munich are fully aware of Liverpool's efforts to tie Rio Ngumoha down to a",
-  "393743": "Confirmed starting lineups for Liverpool and Chelsea  • Official starting line-ups announced for the Liverpool against Chelsea match.",
   "393745": "Manchester United fans protest training ground exit  • Manchester United fans protested outside the training ground to block the team squad ",
   "393746": "Manchester United fans chant during protest  • Manchester United fans chanted, \"We'll stay all day, whoever can leave, let them go.\"",
   "393747": "Mohamed Aboutrika praises Xabi Alonso's control at Chelsea  • Mohamed Aboutrika stated that Xabi Alonso has complete control over the Chelse",
@@ -1157,69 +1147,19 @@
   "393963": "Aston Villa trail Crystal Palace  • Aston Villa concede the first goal against Crystal Palace",
   "393964": "Alisson",
   "393965": "Aston Villa pull one back against Crystal Palace  • 79th minute: First goal for Aston Villa against Crystal Palace. [1-3] ⚽ Alisson scored.",
-  "393966": "Aston Villa opening goal  • Full build-up to the first Aston Villa goal"
+  "393966": "Aston Villa opening goal  • Full build-up to the first Aston Villa goal",
+  "393972": "Aston Villa concede second against Crystal Palace",
+  "393973": "Bryan Madiou  • Bryan Madiou linked up with Coventry City.",
+  "393974": "Aston Villa trail 3-2 at Villa Park  • Aston Villa concede a third goal at Villa Park.",
+  "393976": "Aston Villa 2-3 Crystal Palace  ⚽️ Brian Madiou scored Aston Villa's second goal in the 84th minute. 🎯 Ibrahim Mbaye assisted.",
+  "393977": "Aston Villa second goal replay",
+  "393978": "Manchester United take the lead against Coventry City  • First goal for Manchester United against Coventry City [1-0]",
+  "393979": "Matheus Cunha",
+  "393980": "Is that the comeback?",
+  "393981": "Assisted by Bruno",
+  "393982": "Manchester United lead Coventry City  • Matheus Cunha scored in the 8th minute for Manchester United, assisted by Bruno Fernandes, to make i"
  },
  "sent_recent": {
-  "393743": {
-   "msg_id": 17147,
-   "is_media": true,
-   "src_hash": "3c04704f4f0e",
-   "body_hash": "e4e9dc2a41e4"
-  },
-  "393745": {
-   "msg_id": 17149,
-   "is_media": true,
-   "src_hash": "e89efdc2741a",
-   "body_hash": "75e2d8dba579"
-  },
-  "393746": {
-   "msg_id": 17152,
-   "is_media": false,
-   "src_hash": "4629b1207009",
-   "body_hash": "24edbc3890da"
-  },
-  "393747": {
-   "msg_id": 17153,
-   "is_media": false,
-   "src_hash": "2cdd3a8849d9",
-   "body_hash": "620044aef3a4"
-  },
-  "393748": {
-   "msg_id": 17154,
-   "is_media": true,
-   "src_hash": "279514d1910e",
-   "body_hash": "d52e903eb114"
-  },
-  "393749": {
-   "msg_id": 17155,
-   "is_media": true,
-   "src_hash": "f8d2f6005f1e",
-   "body_hash": "7628e4be15ce"
-  },
-  "393750": {
-   "msg_id": 17156,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393752": {
-   "msg_id": 17157,
-   "is_media": false,
-   "src_hash": "7c872e199055",
-   "body_hash": "3d4f605cdb3b"
-  },
-  "393753": {
-   "msg_id": 17158,
-   "is_media": false,
-   "src_hash": "54e237362847",
-   "body_hash": "5dd22ba4e264"
-  },
-  "393754": {
-   "msg_id": 17159,
-   "is_media": false,
-   "src_hash": "ae5beb79ed99",
-   "body_hash": "f111149e9617"
-  },
   "393755": {
    "msg_id": 17160,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "aeaf67cb5524",
    "body_hash": "63952659b224"
+  },
+  "393972": {
+   "msg_id": 17368,
+   "is_media": false,
+   "src_hash": "bf4a73d3bff2",
+   "body_hash": "fdd20211c3fb"
+  },
+  "393973": {
+   "msg_id": 17369,
+   "is_media": false,
+   "src_hash": "c8eb5ebd1dee",
+   "body_hash": "5226cae1cd87"
+  },
+  "393974": {
+   "msg_id": 17370,
+   "is_media": false,
+   "src_hash": "c99d45bd25a1",
+   "body_hash": "5698efde8aaf"
+  },
+  "393976": {
+   "msg_id": 17371,
+   "is_media": true,
+   "src_hash": "c728bd35e5a7",
+   "body_hash": "8ea5fd8d3926"
+  },
+  "393977": {
+   "msg_id": 17372,
+   "is_media": true,
+   "src_hash": "88338dd2f06d",
+   "body_hash": "eb743f4a74b8"
+  },
+  "393978": {
+   "msg_id": 17373,
+   "is_media": false,
+   "src_hash": "8247b79be105",
+   "body_hash": "4cf8a259f921"
+  },
+  "393979": {
+   "msg_id": 17374,
+   "is_media": false,
+   "src_hash": "f0bb5248930f",
+   "body_hash": "d61fabefa042"
+  },
+  "393980": {
+   "msg_id": 17375,
+   "is_media": false,
+   "src_hash": "c010eb9924ff",
+   "body_hash": "c17073fc90aa"
+  },
+  "393981": {
+   "msg_id": 17376,
+   "is_media": false,
+   "src_hash": "9476c0bdb55c",
+   "body_hash": "04f653ab2e2a"
+  },
+  "393982": {
+   "msg_id": 17377,
+   "is_media": true,
+   "src_hash": "3c6a80aa5718",
+   "body_hash": "6657cbd226a1"
   }
  },
  "daily_clubs": {
