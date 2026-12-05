@@ -1,19 +1,6 @@
 {
- "offside": 393913,
+ "offside": 393919,
  "seen": [
-  "382c1c28b8ae",
-  "08c8269ce4a2",
-  "3c04704f4f0e",
-  "e4e9dc2a41e4",
-  "e89efdc2741a",
-  "75e2d8dba579",
-  "4629b1207009",
-  "24edbc3890da",
-  "2cdd3a8849d9",
-  "620044aef3a4",
-  "279514d1910e",
-  "d52e903eb114",
-  "f8d2f6005f1e",
   "7628e4be15ce",
   "7c872e199055",
   "3d4f605cdb3b",
@@ -300,18 +287,25 @@
   "f393fb3c5f3e",
   "259c5e4af79c",
   "af1b9f434a90",
-  "4c8c6938359c"
+  "4c8c6938359c",
+  "9a412d179c68",
+  "0eb6f9ed0c9f",
+  "09fd18e0564e",
+  "7e6275487620",
+  "b435a5f02bf1",
+  "473192515bcf",
+  "9e4ab09a8bce",
+  "314629ab3a6b",
+  "570126fd7b21",
+  "6458df499f02",
+  "551aac3fe8df",
+  "923d9cc3405e",
+  "58f42aa88af5"
  ],
- "seo_msg": 17303,
+ "seo_msg": 17326,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393691": 17097,
-  "393692": 17098,
-  "393693": 17099,
-  "393694": 17100,
-  "393695": 17101,
-  "393698": 17102,
   "393699": 17103,
   "393700": 17104,
   "393701": 17107,
@@ -505,7 +499,13 @@
   "393910": 17316,
   "393911": 17317,
   "393912": 17318,
-  "393913": 17319
+  "393913": 17319,
+  "393914": 17320,
+  "393915": 17321,
+  "393916": 17322,
+  "393917": 17323,
+  "393918": 17324,
+  "393919": 17325
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 5
+   "ok": 52,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 26,
-   "fail": 34
+   "ok": 22,
+   "fail": 30
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
-   "fail": 33
+   "ok": 22,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
+   "ok": 13,
    "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "احد المتظاهرين": 1796478395,
-  "المتظاهرين": 1796478395,
-  "عادت الحافلات": 1796478718,
-  "الصغيره التي": 1796478718,
-  "كانت تحمل": 1796478718,
-  "وطاقمه التدريبي": 1796478718,
-  "الي داخل": 1796478718,
-  "مقر كارينغتون": 1796478718,
-  "وكوفنتري سيتي": 1796480169,
   "ينشروا التشكيلات": 1796478714,
   "وكوفنتري": 1796480169,
   "ينشروا": 1796478714,
@@ -636,7 +627,7 @@
   "القايمم": 1796480175,
   "تاجيل مباراه": 1796480169,
   "تاجيل": 1796480169,
-  "مباراه": 1796480169,
+  "مباراه": 1796483810,
   "اعاده": 1796480534,
   "ويليان": 1796480516,
   "اسيسست": 1796483198,
@@ -743,7 +734,7 @@
   "جاكسون\r\n\r\nاسيست": 1796483209,
   "ماتي كاش": 1796483209,
   "جاكسون": 1796483209,
-  "اسيست": 1796483209,
+  "اسيست": 1796483806,
   "اسيسست الفيديي": 1796483198,
   "الفيديي": 1796483198,
   "كالفيرتت لويين": 1796483194,
@@ -753,12 +744,18 @@
   "ابسويتش تااون": 1796483187,
   "ليدزز": 1796483187,
   "يوناايتد": 1796483187,
-  "تااون": 1796483187
+  "تااون": 1796483187,
+  "اكسيل": 1796483814,
+  "ديساسي": 1796483814,
+  "اكسيل ديساسي": 1796483814,
+  "يسجل لثاني": 1796483810,
+  "مباراه علي": 1796483810,
+  "التوالي بعد": 1796483810,
+  "لثاني": 1796483810,
+  "التوالي": 1796483810,
+  "اسيست اكسيل": 1796483806
  },
  "match_glossary": {
-  "Fabio Carvalho": 1796249875.7848852,
-  "Dango Ouattara": 1796249875.7848852,
-  "João Cancelo": 1796250167.4521365,
   "David Pedri": 1796250113.2650099,
   "Bruno Fernandes": 1796250066.4098577,
   "Juan García": 1796250491.4981956,
@@ -904,7 +901,7 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796483204.3841667,
+  "Aston Villa": 1796483842.290051,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
@@ -930,7 +927,7 @@
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796483240.9903657,
-  "Crystal Palace": 1796483204.3841667,
+  "Crystal Palace": 1796483842.290051,
   "Ipswich Town": 1796483240.9903657,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -955,15 +952,12 @@
   "Dominic Calvert-Lewin": 1796483240.9903657,
   "Early Leeds United": 1796483240.9903657,
   "Nicolas Jackson": 1796483210.0078678,
-  "Matty Cash": 1796483210.0078678
+  "Matty Cash": 1796483210.0078678,
+  "Crystal Palace's": 1796484082.2177165,
+  "Axel Disasi": 1796483842.290051,
+  "Jean-Philippe Mateta": 1796483842.290051
  },
  "parent_en": {
-  "393669": "Goal replay for Ronaldo",
-  "393670": "Cristiano Ronaldo goal commentary by Fahad Al-Otaibi  • Cristiano Ronaldo scored with full commentary from Fahad Al-Otaibi.",
-  "393671": "Cristiano Ronaldo reaches scoring landmark  • Cristiano Ronaldo scored his 988th career goal.",
-  "393675": "Cristiano off, Abdullah Al-Hamdan on  • Cristiano substituted off",
-  "393676": "Cristiano Ronaldo substituted",
-  "393677": "Penalty awarded to Al-Qadsiah",
   "393678": "Referee reviewing the incident",
   "393681": "No penalty given  • No penalty awarded.",
   "393682": "Abdullah Al-Hamdan misses chance",
@@ -1157,45 +1151,15 @@
   "393910": "Nicolas Jackson goal  ⚽ Nicolas Jackson scored, assisted by Matty Cash.",
   "393911": "Goal disallowed  • The goal has been disallowed.",
   "393912": "Early Leeds United opener against Ipswich Town  • Dominic Calvert-Lewin scored the 4th-minute first goal for Leeds United against Ipswich To",
-  "393913": "Disallowed Aston Villa goal"
+  "393913": "Disallowed Aston Villa goal",
+  "393914": "Crystal Palace first goal vs Aston Villa  ⚽ Crystal Palace scored the first goal against Aston Villa.",
+  "393915": "Jean-Philippe Mateta",
+  "393916": "Axel Disasi assist  • Axel Disasi provided an assist.",
+  "393917": "Scoring in consecutive games following suspension  • He has scored in his second consecutive match since returning from suspension.",
+  "393918": "Crystal Palace lead Aston Villa early  • Jean-Philippe Mateta scored the 14th-minute opening goal for Crystal Palace against Aston Villa, as",
+  "393919": "Crystal Palace's first goal confirmed"
  },
  "sent_recent": {
-  "393691": {
-   "msg_id": 17097,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "bb8d8d21abdb"
-  },
-  "393692": {
-   "msg_id": 17098,
-   "is_media": false,
-   "src_hash": "4d5d6d919726",
-   "body_hash": "4ea0ace87c84"
-  },
-  "393693": {
-   "msg_id": 17099,
-   "is_media": false,
-   "src_hash": "de31d465c130",
-   "body_hash": "s:e9c0459cce1e"
-  },
-  "393694": {
-   "msg_id": 17100,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393695": {
-   "msg_id": 17101,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393698": {
-   "msg_id": 17102,
-   "is_media": true,
-   "src_hash": "2cccefd12ba9",
-   "body_hash": "29ece163e476"
-  },
   "393699": {
    "msg_id": 17103,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "af1b9f434a90",
    "body_hash": "4c8c6938359c"
+  },
+  "393914": {
+   "msg_id": 17320,
+   "is_media": false,
+   "src_hash": "0eb6f9ed0c9f",
+   "body_hash": "09fd18e0564e"
+  },
+  "393915": {
+   "msg_id": 17321,
+   "is_media": false,
+   "src_hash": "7e6275487620",
+   "body_hash": "b435a5f02bf1"
+  },
+  "393916": {
+   "msg_id": 17322,
+   "is_media": false,
+   "src_hash": "473192515bcf",
+   "body_hash": "9e4ab09a8bce"
+  },
+  "393917": {
+   "msg_id": 17323,
+   "is_media": false,
+   "src_hash": "314629ab3a6b",
+   "body_hash": "570126fd7b21"
+  },
+  "393918": {
+   "msg_id": 17324,
+   "is_media": true,
+   "src_hash": "6458df499f02",
+   "body_hash": "551aac3fe8df"
+  },
+  "393919": {
+   "msg_id": 17325,
+   "is_media": true,
+   "src_hash": "923d9cc3405e",
+   "body_hash": "58f42aa88af5"
   }
  },
  "daily_clubs": {
