@@ -1,12 +1,6 @@
 {
- "offside": 393822,
+ "offside": 393826,
  "seen": [
-  "1b5332d1cea4",
-  "27c9d62a420f",
-  "248331a5c63d",
-  "4df4d22c63bc",
-  "958740a8bd78",
-  "35d9a87ee36d",
   "ed2f290f298c",
   "38cff8a51e19",
   "8a73dcfe853e",
@@ -300,15 +294,18 @@
   "151aff89e0cd",
   "b5e97394c9fe",
   "5a3379a3830d",
-  "531bcecea72d"
+  "531bcecea72d",
+  "5fa50d0ae3be",
+  "1e41870c22b7",
+  "5c6f0402fedb",
+  "31af51eceb03",
+  "2f5f5cd3ddfa",
+  "90a8457a613a"
  ],
  "seo_msg": 17222,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393585": 17005,
-  "393586": 17006,
-  "393587": 17007,
   "393588": 17008,
   "393589": 17009,
   "393591": 17010,
@@ -505,7 +502,10 @@
   "393819": 17230,
   "393820": 17231,
   "393821": 17232,
-  "393822": 17233
+  "393822": 17233,
+  "393823": 17234,
+  "393824": 17235,
+  "393826": 17236
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 50,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "احد يرحل": 1796423493,
-  "دينزل دومفريس": 1796423781,
-  "محترف جدا": 1796423781,
-  "وجدي جدا": 1796423781,
-  "كان يحلم": 1796423781,
-  "ولم يصل": 1796423781,
-  "تجديد عقد": 1796424080,
-  "يعمل علي": 1796424080,
-  "ذلك بجديه": 1796424080,
-  "وبشكل فعال": 1796424080,
-  "وهذا تغيير": 1796424080,
   "كبير مقارنه": 1796424080,
   "يغيب طويلا": 1796424685,
   "اتوقع عودته": 1796424685,
@@ -602,7 +591,7 @@
   "تريكه": 1796473290,
   "مسيطر": 1796473290,
   "بدايه المباراه": 1796473925,
-  "الجوله الرابعه": 1796473925,
+  "الجوله الرابعه": 1796477199,
   "حفيظ دراجي": 1796473925,
   "ستامفورد بريدج": 1796476879,
   "الرسميه المستدعاه": 1796473910,
@@ -673,7 +662,7 @@
   "تصويببهه ويلبييك": 1796475197,
   "ويلبييك": 1796475197,
   "بيدرو": 1796475112,
-  "بيدرو نيتو": 1796475112,
+  "بيدرو نيتو": 1796477199,
   "اسيسست بيدرو": 1796475102,
   "اسيسست": 1796476593,
   "راسسيهه الاكوادوريي": 1796475096,
@@ -721,7 +710,7 @@
   "وقت محتسب": 1796476886,
   "محتسب": 1796476886,
   "الضايع": 1796476886,
-  "نهايه": 1796476886,
+  "نهايه": 1796477199,
   "شوط يعتبر": 1796476879,
   "طرف واحد": 1796476879,
   "تاتي الي": 1796476879,
@@ -753,7 +742,18 @@
   "خطا قرييب": 1796476892,
   "نسبيا للريدز": 1796476892,
   "قرييب": 1796476892,
-  "نسبيا": 1796476892
+  "نسبيا": 1796476892,
+  "احصاييات": 1796477215,
+  "اللقاء": 1796477215,
+  "اكد حكم": 1796477209,
+  "الفيديو المساعد": 1796477209,
+  "بعدم وجود": 1796477209,
+  "دليل قاطع": 1796477209,
+  "علي اصطدام": 1796477209,
+  "الكره بذراع": 1796477209,
+  "الممتاز": 1796477199,
+  "الجوله": 1796477199,
+  "الرابعه": 1796477199
  },
  "match_glossary": {
   "Josh Atshimbungh": 1796246913.6442714,
@@ -950,17 +950,14 @@
   "Dangerous Wirtz": 1796474524.1267602,
   "Dangerous Liverpool": 1796474563.211812,
   "Danny Welbeck": 1796475198.3430016,
-  "Pedro Neto": 1796475136.1608977,
-  "Moisés Caicedo": 1796475136.1608977,
+  "Pedro Neto": 1796477204.2316916,
+  "Moisés Caicedo": 1796477204.2316916,
   "Potential Chelsea": 1796475400.9414732,
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198
  },
  "parent_en": {
-  "393564": "Juventus 2-1 Sassuolo  ⚽ Juventus scored their second goal to take a 2-1 lead over Sassuolo.",
-  "393565": "Kolo Muani penalty  • Randal Kolo Muani scored from the penalty spot.",
-  "393566": "Fulham trail Tottenham  • Second goal for Tottenham against Fulham [0-2]",
   "393568": "Juventus score their second against Sassuolo  • Randal Kolo Muani scored a penalty for Juventus in the 43rd minute to make it 2-1.",
   "393569": "Fulham goal ruled out  • Fulham had a goal disallowed.",
   "393574": "Juventus 2-1 Sassolo at half in Italy Cup round of 16  • ⚽ Douglas Luis scored, assisted by Jérémie Boga. • ⚽ Randal Kolo Muani scored a pen",
@@ -1157,27 +1154,12 @@
   "393819": "Chelsea close to a second  • Alisson made a crucial save to deny Chelsea their second goal.",
   "393820": "Chavarría shot wins corner for Blues  • Chavarría's shot goes out for a corner.",
   "393821": "Brilliant save by Alisson Becker  • Alisson Becker pulled off an excellent save.",
-  "393822": "Alisson makes a save"
+  "393822": "Alisson makes a save",
+  "393823": "Chelsea lead Liverpool at half-time  • Chelsea 1-0 Liverpool at the break ⚽ Moisés Caicedo scored, assisted by Pedro Neto.",
+  "393824": "VAR review clears Kerkez  • VAR confirmed there was no conclusive evidence the ball hit Kerkez on the arm.",
+  "393826": "First-half statistics  • Half-time statistics from the match"
  },
  "sent_recent": {
-  "393585": {
-   "msg_id": 17005,
-   "is_media": true,
-   "src_hash": "1048e1fbbb96",
-   "body_hash": "9d350462ea51"
-  },
-  "393586": {
-   "msg_id": 17006,
-   "is_media": true,
-   "src_hash": "79243a68f0df",
-   "body_hash": "bdbb626b5579"
-  },
-  "393587": {
-   "msg_id": 17007,
-   "is_media": true,
-   "src_hash": "6f7022c77899",
-   "body_hash": "8b02484a026f"
-  },
   "393588": {
    "msg_id": 17008,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "5a3379a3830d",
    "body_hash": "531bcecea72d"
+  },
+  "393823": {
+   "msg_id": 17234,
+   "is_media": true,
+   "src_hash": "5fa50d0ae3be",
+   "body_hash": "1e41870c22b7"
+  },
+  "393824": {
+   "msg_id": 17235,
+   "is_media": true,
+   "src_hash": "5c6f0402fedb",
+   "body_hash": "31af51eceb03"
+  },
+  "393826": {
+   "msg_id": 17236,
+   "is_media": true,
+   "src_hash": "2f5f5cd3ddfa",
+   "body_hash": "90a8457a613a"
   }
  },
  "daily_clubs": {
