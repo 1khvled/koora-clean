@@ -1,8 +1,6 @@
 {
- "offside": 393951,
+ "offside": 393952,
  "seen": [
-  "e8b50a61b085",
-  "80767b5f4b7d",
   "d9717d44990a",
   "2722fb2e5872",
   "2f9e60e694b3",
@@ -300,13 +298,14 @@
   "41b4aaff65cf",
   "95f7256fbfaf",
   "1740982695a4",
-  "c2e25a61fb4c"
+  "c2e25a61fb4c",
+  "c78fc5ef976d",
+  "2d075728789f"
  ],
  "seo_msg": 17348,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393727": 17132,
   "393728": 17133,
   "393729": 17134,
   "393732": 17135,
@@ -505,7 +504,8 @@
   "393945": 17351,
   "393946": 17352,
   "393950": 17353,
-  "393951": 17354
+  "393951": 17354,
+  "393952": 17355
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انهوها": 1796480210,
-  "ابناء": 1796480210,
   "ستامففورد": 1796480210,
   "برييدج": 1796480210,
   "الثانيي": 1796480202,
@@ -684,9 +682,9 @@
   "ليدزز": 1796483187,
   "يوناايتد": 1796483187,
   "تااون": 1796483187,
-  "اكسيل": 1796483814,
-  "ديساسي": 1796483814,
-  "اكسيل ديساسي": 1796486178,
+  "اكسيل": 1796487102,
+  "ديساسي": 1796487102,
+  "اكسيل ديساسي": 1796487102,
   "يسجل لثاني": 1796483810,
   "مباراه علي": 1796483810,
   "التوالي بعد": 1796483810,
@@ -753,7 +751,9 @@
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796486803,
-  "فروزينوني": 1796486803
+  "فروزينوني": 1796486803,
+  "مرمي فريقه": 1796487102,
+  "فريقه": 1796487102
  },
  "match_glossary": {
   "November Premier League": 1796296002.470273,
@@ -941,7 +941,7 @@
   "Nicolas Jackson": 1796483210.0078678,
   "Matty Cash": 1796483210.0078678,
   "Crystal Palace's": 1796484082.2177165,
-  "Axel Disasi": 1796486180.3488486,
+  "Axel Disasi": 1796487104.0290368,
   "Jean-Philippe Mateta": 1796486180.3488486,
   "Ben Jacobs": 1796484395.3537192,
   "Chris Wheeler": 1796484389.4904485,
@@ -958,7 +958,6 @@
   "Inter Milan": 1796486807.527849
  },
  "parent_en": {
-  "393712": "Goal replay Paris",
   "393713": "Tommaso Pobega scores for Bologna against Roma  • Tommaso Pobega scored the first goal for Bologna against Roma.",
   "393715": "🚨⚽️| End of the first half [French Ligue 1 - Matchday 13]:  • [⚽️] Toulouse 0-2 Paris Saint-Germain [⚽️]  🇪🇸⚽️ Ferran Torres. 🇪🇸⚽️ Ferran To",
   "393716": "Bologna lead Roma at the break  • Tommaso Pobega scored to put Bologna 1-0 up against Roma.",
@@ -1157,15 +1156,10 @@
   "393945": "Monza 2-0 Como  ⚽️ Gustavo Fariella scored, assisted by Ricardo Mangas. ⚽️ Ricardo Mangas scored, assisted by Dani Mota.",
   "393946": "Manchester United and Coventry City lineups",
   "393950": "Inter Milan lineup announced",
-  "393951": "Second half kicks off across the Premier League  • The second halves of the Premier League matches are underway."
+  "393951": "Second half kicks off across the Premier League  • The second halves of the Premier League matches are underway.",
+  "393952": "Axel Disasi almost scores own goal  • Axel Disasi nearly put the ball into his own net."
  },
  "sent_recent": {
-  "393727": {
-   "msg_id": 17132,
-   "is_media": false,
-   "src_hash": "090be530e4e4",
-   "body_hash": "1f2ef79e4596"
-  },
   "393728": {
    "msg_id": 17133,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "1740982695a4",
    "body_hash": "c2e25a61fb4c"
+  },
+  "393952": {
+   "msg_id": 17355,
+   "is_media": false,
+   "src_hash": "c78fc5ef976d",
+   "body_hash": "2d075728789f"
   }
  },
  "daily_clubs": {
