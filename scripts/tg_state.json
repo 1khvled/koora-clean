@@ -1,8 +1,6 @@
 {
- "offside": 394228,
+ "offside": 394229,
  "seen": [
-  "d73f597b1289",
-  "198267f2ba0e",
   "52c276b01475",
   "58e4d0d2456e",
   "a6067df9872f",
@@ -300,13 +298,14 @@
   "07987afc6ed4",
   "cb34d5453570",
   "c80463450767",
-  "2f5955dd3498"
+  "2f5955dd3498",
+  "48168d49a9b8",
+  "509f330baa80"
  ],
  "seo_msg": 17624,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "394010": 17406,
   "394011": 17407,
   "394012": 17408,
   "394013": 17409,
@@ -505,7 +504,8 @@
   "394225": 17620,
   "394226": 17621,
   "394227": 17622,
-  "394228": 17623
+  "394228": 17623,
+  "394229": 17626
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كويبيلس": 1796500902,
-  "الجوله الخامسه": 1796508492,
-  "احمد البلوشي": 1796508114,
   "سبوتيفاي كامب": 1796501185,
   "يلغي الركله": 1796501580,
   "الركله": 1796501580,
@@ -727,7 +724,7 @@
   "تعبت وانا": 1796508114,
   "البلوشي": 1796508114,
   "اتغني": 1796508114,
-  "المباراه": 1796508498,
+  "المباراه": 1796510480,
   "اللاليغا": 1796508098,
   "كريم اديمي": 1796508492,
   "رجل المباراه": 1796508498,
@@ -753,7 +750,10 @@
   "اخر سبع": 1796508862,
   "بمباراه": 1796508862,
   "واحده": 1796508862,
-  "مباريات": 1796508862
+  "مباريات": 1796508862,
+  "المباراه وهو": 1796510480,
+  "يعاني": 1796510480,
+  "اصابه": 1796510480
  },
  "match_glossary": {
   "Al-Faisaly": 1796404584.6827595,
@@ -958,7 +958,6 @@
   "Manchester City's": 1796508863.1706996
  },
  "parent_en": {
-  "394000": "Thomas Frank acts like he knew all along",
   "394001": "Brutal collapse breaks Crystal Palace hearts  • Crystal Palace blew a 3-0 lead in a devastating scenario for their fans.",
   "394002": "Aston Villa 3-3 Crystal Palace  ⚽ Alisson scored for Aston Villa. ⚽ Brian Mbeumo scored, assisted by Ibrahim Mbaye. ⚽ Ibrahim Mbaye scored f",
   "394003": "Late Aston Villa equalizer against Crystal Palace  ⚽ Ibrahim Mbaye scored in the 90+6th minute as Aston Villa drew 3-3 with Crystal Palace.",
@@ -1157,15 +1156,10 @@
   "394218": "Anthony Gordon wins man of the match",
   "394219": "What a miss by Karim Ademi!",
   "394227": "Manchester City's poor Premier League run  • Manchester City has won just one of their last seven Premier League matches.",
-  "394228": "Raphinha reaches century for Barcelona  • Raphinha has officially scored 100 goals for Barcelona."
+  "394228": "Raphinha reaches century for Barcelona  • Raphinha has officially scored 100 goals for Barcelona.",
+  "394229": "Pedri forced off with injury  • Pedri limped off injured during the match."
  },
  "sent_recent": {
-  "394010": {
-   "msg_id": 17406,
-   "is_media": false,
-   "src_hash": "b01310fff69e",
-   "body_hash": "3056179e5ae6"
-  },
   "394011": {
    "msg_id": 17407,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c80463450767",
    "body_hash": "2f5955dd3498"
+  },
+  "394229": {
+   "msg_id": 17626,
+   "is_media": false,
+   "src_hash": "48168d49a9b8",
+   "body_hash": "509f330baa80"
   }
  },
  "daily_clubs": {
