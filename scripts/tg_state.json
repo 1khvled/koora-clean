@@ -1,16 +1,6 @@
 {
- "offside": 393961,
+ "offside": 393966,
  "seen": [
-  "1c33ed54ad68",
-  "4de529e29f61",
-  "2841b993b898",
-  "7b252cd2b59a",
-  "ae1a3475ae07",
-  "53694421cb5b",
-  "76aa437b0e05",
-  "da8530dc84da",
-  "8b40e95c5a2b",
-  "78444bd4297b",
   "404fb93a077f",
   "d60784491325",
   "s:6d6e45f45a43",
@@ -300,17 +290,22 @@
   "238794afe840",
   "78ac41b86a57",
   "e18cb6b1b9ce",
-  "d1dcee666df4"
+  "d1dcee666df4",
+  "e9cc7511f9bf",
+  "4e0bd0232398",
+  "fdd506739102",
+  "d0a9f62b569d",
+  "s:3f2c1e3d601a",
+  "s:7bd1b835973c",
+  "6aaed629e971",
+  "681d0a0fbf9b",
+  "aeaf67cb5524",
+  "63952659b224"
  ],
  "seo_msg": 17348,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393738": 17140,
-  "393739": 17141,
-  "393740": 17142,
-  "393741": 17144,
-  "393742": 17146,
   "393743": 17147,
   "393745": 17149,
   "393746": 17152,
@@ -505,7 +500,12 @@
   "393958": 17359,
   "393959": 17360,
   "393960": 17361,
-  "393961": 17362
+  "393961": 17362,
+  "393962": 17363,
+  "393963": 17364,
+  "393964": 17365,
+  "393965": 17366,
+  "393966": 17367
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 45,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 23,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انذاار": 1796480480,
-  "فيكتور": 1796480480,
-  "خروج نيتو": 1796480474,
   "فالنتين باركو": 1796480474,
   "فالنتين": 1796480474,
   "باركو": 1796480474,
@@ -572,7 +569,7 @@
   "ماكونيل": 1796480825,
   "وقت بدل": 1796480816,
   "نهايه المباراه": 1796486495,
-  "الجوله الرابعه": 1796486495,
+  "الجوله الرابعه": 1796488905,
   "بيدرو نيتو": 1796481093,
   "برادلي باركولا": 1796481093,
   "يتفوق هذه": 1796481082,
@@ -646,7 +643,7 @@
   "سكاي سبورت": 1796485873,
   "وصل عمر": 1796482893,
   "برادا الي": 1796482893,
-  "اولد ترافورد": 1796482893,
+  "اولد ترافورد": 1796488905,
   "سبورت": 1796485873,
   "برادا": 1796482893,
   "جاكسون\r\n\r\nاسيست": 1796483209,
@@ -727,7 +724,7 @@
   "ستنطلق مباراه": 1796486488,
   "ستنطلق": 1796486488,
   "البريميرليغ بالتتابع": 1796486815,
-  "بدايه": 1796486815,
+  "بدايه": 1796488905,
   "لمباريات": 1796486815,
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
@@ -753,16 +750,18 @@
   "فلورنتينو لويس": 1796488591,
   "جاك كلارك": 1796488591,
   "التعادل": 1796488591,
-  "فلورنتينو": 1796488591
+  "فلورنتينو": 1796488591,
+  "بدايه المباراه": 1796488905,
+  "كوفنتري سيتي": 1796488905,
+  "علي سعيد": 1796488905
  },
  "match_glossary": {
-  "Rio Ngumoha": 1796461582.1721587,
   "Rio Ngumoha's": 1796313985.1893418,
   "Abderrazak Hamdallah": 1796314614.6527357,
   "Saudi Pro League": 1796408494.72483,
   "Al-Hilal": 1796326375.2104967,
   "Al-Daraya": 1796323295.3080616,
-  "Match Kick-Off": 1796397707.011388,
+  "Match Kick-Off": 1796488907.6736605,
   "Saudi Pro League's": 1796397707.011388,
   "Kingdom Arena": 1796319481.4257996,
   "Saad Yahya": 1796397707.011388,
@@ -880,11 +879,11 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796486180.3488486,
+  "Aston Villa": 1796489156.7457352,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796485875.3440688,
+  "Old Trafford": 1796488907.6736605,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796482936.1974504,
@@ -900,13 +899,13 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796486503.5272884,
-  "Coventry City": 1796486503.5272884,
+  "Manchester United": 1796488907.6736605,
+  "Coventry City": 1796488907.6736605,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796488621.3239157,
-  "Crystal Palace": 1796486180.3488486,
+  "Crystal Palace": 1796488944.960316,
   "Ipswich Town": 1796488621.3239157,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -955,14 +954,10 @@
   "Nottingham Forest": 1796487689.2400181,
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796488621.3239157,
-  "Mohamed Amine Belloumi": 1796488315.013665
+  "Mohamed Amine Belloumi": 1796488315.013665,
+  "Ali Saeed Al-Kaabi": 1796488907.6736605
  },
  "parent_en": {
-  "393721": "Missed chance",
-  "393722": "Malen misses chance",
-  "393725": "Michael Olise. 😶🌫️😶🌫️",
-  "393727": "Olise sent off after second yellow  • Olise was sent off following a second yellow card.",
-  "393732": "Bayern Munich 1-0 Paderborn  ⚽ Michael Olise scored, assisted by Lennart Karl.",
   "393733": "Bologna edge Roma in Serie A clash  • Tommaso Pobega scored twice to give Bologna a 1-0 win against Roma. • Donyell Malen featured in the ma",
   "393734": "Paris Saint-Germain secure victory over Toulouse  • Paris Saint-Germain beat Toulouse 2-0 in Ligue 1. • Mark McKenzie scored an own goal. • ",
   "393735": "Fabrizio Romano: Real Madrid and José Mourinho stance on Endrick  • Real Madrid and José Mourinho both want Endrick to stay. • José Mourinho",
@@ -1157,39 +1152,14 @@
   "393958": "Hull City double lead against Bournemouth  • Mohamed Amine Belloumi scored the second goal for Hull City in the 67th minute, making it 2-0.",
   "393959": "Florentino Luís  • Florentino Luís.",
   "393960": "Jack Clarke assist  • Jack Clarke provided an assist.",
-  "393961": "Ipswich Town draw level against Leeds United  ⚽ Florentino Luís scored in the 68th minute to make it 1-1 for Ipswich Town against Leeds Unit"
+  "393961": "Ipswich Town draw level against Leeds United  ⚽ Florentino Luís scored in the 68th minute to make it 1-1 for Ipswich Town against Leeds Unit",
+  "393962": "Manchester United vs Coventry City: Match Kick-Off  • Premier League, Matchday 14, at Old Trafford. • Broadcast on beIN SPORTS 1 with commen",
+  "393963": "Aston Villa trail Crystal Palace  • Aston Villa concede the first goal against Crystal Palace",
+  "393964": "Alisson",
+  "393965": "Aston Villa pull one back against Crystal Palace  • 79th minute: First goal for Aston Villa against Crystal Palace. [1-3] ⚽ Alisson scored.",
+  "393966": "Aston Villa opening goal  • Full build-up to the first Aston Villa goal"
  },
  "sent_recent": {
-  "393738": {
-   "msg_id": 17140,
-   "is_media": true,
-   "src_hash": "bfa10724b546",
-   "body_hash": "4071b56be1f0"
-  },
-  "393739": {
-   "msg_id": 17141,
-   "is_media": true,
-   "src_hash": "936a2da428ba",
-   "body_hash": "dbcc8fdf55c6"
-  },
-  "393740": {
-   "msg_id": 17142,
-   "is_media": true,
-   "src_hash": "1fd6aa540daa",
-   "body_hash": "f462ab825d9b"
-  },
-  "393741": {
-   "msg_id": 17144,
-   "is_media": true,
-   "src_hash": "2b86a5682c4b",
-   "body_hash": "d42296500ead"
-  },
-  "393742": {
-   "msg_id": 17146,
-   "is_media": true,
-   "src_hash": "382c1c28b8ae",
-   "body_hash": "08c8269ce4a2"
-  },
   "393743": {
    "msg_id": 17147,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "e18cb6b1b9ce",
    "body_hash": "d1dcee666df4"
+  },
+  "393962": {
+   "msg_id": 17363,
+   "is_media": false,
+   "src_hash": "e9cc7511f9bf",
+   "body_hash": "4e0bd0232398"
+  },
+  "393963": {
+   "msg_id": 17364,
+   "is_media": false,
+   "src_hash": "fdd506739102",
+   "body_hash": "d0a9f62b569d"
+  },
+  "393964": {
+   "msg_id": 17365,
+   "is_media": false,
+   "src_hash": "s:3f2c1e3d601a",
+   "body_hash": "s:7bd1b835973c"
+  },
+  "393965": {
+   "msg_id": 17366,
+   "is_media": true,
+   "src_hash": "6aaed629e971",
+   "body_hash": "681d0a0fbf9b"
+  },
+  "393966": {
+   "msg_id": 17367,
+   "is_media": true,
+   "src_hash": "aeaf67cb5524",
+   "body_hash": "63952659b224"
   }
  },
  "daily_clubs": {
