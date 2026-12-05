@@ -1,10 +1,6 @@
 {
- "offside": 394060,
+ "offside": 394062,
  "seen": [
-  "6e98acf17abf",
-  "88314056b164",
-  "d7a2028d00a6",
-  "31b9d06ff320",
   "d6727a264120",
   "49c4e073ad56",
   "2ad7af547ab5",
@@ -300,14 +296,16 @@
   "198267f2ba0e",
   "52c276b01475",
   "58e4d0d2456e",
-  "a6067df9872f"
+  "a6067df9872f",
+  "ce2eedeb8a1f",
+  "2239b76a7719",
+  "cba497374b95",
+  "6ba0de519428"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393826": 17236,
-  "393827": 17237,
   "393828": 17238,
   "393829": 17239,
   "393830": 17240,
@@ -505,7 +503,9 @@
   "394057": 17450,
   "394058": 17451,
   "394059": 17452,
-  "394060": 17453
+  "394060": 17453,
+  "394061": 17454,
+  "394062": 17455
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نهايه": 1796494883,
-  "الممتاز": 1796494883,
-  "الجوله": 1796494883,
-  "ابسويتش تاون": 1796491044,
-  "نيكو الفيدي": 1796490691,
   "الثالث": 1796492851,
   "الثالث كامل": 1796491633,
   "دوبليتا": 1796485883,
@@ -606,8 +601,8 @@
   "بدايه المباراه": 1796492845,
   "كوفنتري سيتي": 1796493387,
   "علي سعيد": 1796488905,
-  "برونو": 1796494297,
-  "برونو فيرنانديز": 1796493102,
+  "برونو": 1796495197,
+  "برونو فيرنانديز": 1796495197,
   "كوفنتري": 1796494626,
   "فيرنانديز": 1796492198,
   "اسيسست برونو": 1796489758,
@@ -629,7 +624,7 @@
   "بانهاء المباراه": 1796490698,
   "توماس": 1796492861,
   "فرانك": 1796490698,
-  "الرابع": 1796493127,
+  "الرابع": 1796495197,
   "نهايه المباراه": 1796491147,
   "الجوله الرابعه": 1796494883,
   "لوكاس نميتشا": 1796490691,
@@ -753,11 +748,14 @@
   "السماح لدي": 1796494891,
   "ليخت بالعوده": 1796494891,
   "الي ارض": 1796494891,
-  "الرابعه": 1796494883
+  "الرابعه": 1796494883,
+  "خطير زيركزي": 1796495203,
+  "زيركزي": 1796495203,
+  "يضيع الرابع": 1796495197,
+  "بعد تمريره": 1796495197,
+  "تمريره": 1796495197
  },
  "match_glossary": {
-  "Rodrigo Muniz": 1796334791.628365,
-  "Pedro Porro": 1796330208.5200217,
   "Antony Robinson": 1796334791.628365,
   "Disallowed Pedro Porro": 1796330262.1609523,
   "Kolo Muani": 1796330941.1973171,
@@ -925,7 +923,7 @@
   "Mohamed Amine Belloumi": 1796488315.013665,
   "Ali Saeed Al-Kaabi": 1796488907.6736605,
   "Matheus Cunha": 1796493097.3749003,
-  "Bruno Fernandes": 1796493102.62242,
+  "Bruno Fernandes": 1796495200.1025286,
   "Brian Madiou": 1796489539.2570312,
   "Aston Villa's": 1796489539.2570312,
   "Ibrahim Mbaye": 1796491200.5950139,
@@ -955,11 +953,11 @@
   "Antony Oyono": 1796493167.8329327,
   "Coventry City's": 1796494622.4146855,
   "Senne Lammens": 1796494586.8375716,
-  "Brandon Thomas-Asante": 1796494586.8375716
+  "Brandon Thomas-Asante": 1796494586.8375716,
+  "Joshua Zirkzee": 1796495226.2413132,
+  "Dangerous Zirkzee": 1796495226.2413132
  },
  "parent_en": {
-  "393821": "Brilliant save by Alisson Becker  • Alisson Becker pulled off an excellent save.",
-  "393822": "Alisson makes a save",
   "393823": "Chelsea lead Liverpool at half-time  • Chelsea 1-0 Liverpool at the break ⚽ Moisés Caicedo scored, assisted by Pedro Neto.",
   "393824": "VAR review clears Kerkez  • VAR confirmed there was no conclusive evidence the ball hit Kerkez on the arm.",
   "393826": "First-half statistics  • Half-time statistics from the match",
@@ -1157,21 +1155,11 @@
   "394057": "Coventry City miss glorious chance for second  • Clark bizarrely misses a golden opportunity for Coventry City's second.",
   "394058": "Coventry City miss a chance for the second goal • Coventry City missed a chance to score their second goal.",
   "394059": "Half-time score in the Premier League  • Nottingham Forest 0-0 Brighton & Hove Albion",
-  "394060": "Pochettino booked for technical area protest  • Pochettino sprinted down the touchline to protest Matthijs de Ligt being denied a swift retu"
+  "394060": "Pochettino booked for technical area protest  • Pochettino sprinted down the touchline to protest Matthijs de Ligt being denied a swift retu",
+  "394061": "Joshua Zirkzee misses chance for fourth  • Joshua Zirkzee missed the fourth goal after a pass from Bruno Fernandes.",
+  "394062": "Dangerous Zirkzee  • Joshua Zirkzee creates a dangerous moment."
  },
  "sent_recent": {
-  "393826": {
-   "msg_id": 17236,
-   "is_media": true,
-   "src_hash": "2f5f5cd3ddfa",
-   "body_hash": "90a8457a613a"
-  },
-  "393827": {
-   "msg_id": 17237,
-   "is_media": true,
-   "src_hash": "4c124f6a51a3",
-   "body_hash": "71d8bc5dcb85"
-  },
   "393828": {
    "msg_id": 17238,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "58e4d0d2456e",
    "body_hash": "a6067df9872f"
+  },
+  "394061": {
+   "msg_id": 17454,
+   "is_media": false,
+   "src_hash": "ce2eedeb8a1f",
+   "body_hash": "2239b76a7719"
+  },
+  "394062": {
+   "msg_id": 17455,
+   "is_media": true,
+   "src_hash": "cba497374b95",
+   "body_hash": "6ba0de519428"
   }
  },
  "daily_clubs": {
