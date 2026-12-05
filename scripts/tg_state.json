@@ -1,10 +1,6 @@
 {
- "offside": 393747,
+ "offside": 393750,
  "seen": [
-  "65a7f826792f",
-  "640275f9b720",
-  "1d3bd702d0a1",
-  "b47166f1a351",
   "aa659636e7b8",
   "5bfa3422f074",
   "3198cba75c54",
@@ -300,15 +296,16 @@
   "4629b1207009",
   "24edbc3890da",
   "2cdd3a8849d9",
-  "620044aef3a4"
+  "620044aef3a4",
+  "279514d1910e",
+  "d52e903eb114",
+  "f8d2f6005f1e",
+  "7628e4be15ce"
  ],
  "seo_msg": 17150,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393502": 16925,
-  "393503": 16926,
-  "393504": 16927,
   "393505": 16928,
   "393506": 16929,
   "393507": 16930,
@@ -505,7 +502,10 @@
   "393743": 17147,
   "393745": 17149,
   "393746": 17152,
-  "393747": 17153
+  "393747": 17153,
+  "393748": 17154,
+  "393749": 17155,
+  "393750": 17156
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 17,
+   "ok": 19,
    "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تشكيله": 1796469694,
-  "الرسميه": 1796469694,
-  "النصر": 1796410358,
-  "اليكساندر ميندي": 1796403715,
-  "اليكساندر": 1796403715,
-  "ميندي": 1796404053,
-  "لازم يوصل": 1796404145,
-  "لكل شاب": 1796404145,
   "وبنت بيدوروا": 1796404145,
   "علي فرصه": 1796404145,
   "تغير مستقبلهم": 1796404145,
@@ -575,14 +567,14 @@
   "تطبيق ثمانيه": 1796405503,
   "مدحت شلبي": 1796405503,
   "فهد العتيبي": 1796405503,
-  "بدايه": 1796417503,
+  "بدايه": 1796473925,
   "وصول لاعبي": 1796408782,
   "اليانز ارينا": 1796412712,
   "قبل مواجهه": 1796408782,
   "اليانز": 1796408782,
   "ارينا": 1796408782,
   "الرسميه لمواجهه": 1796409142,
-  "لمواجهه": 1796409142,
+  "لمواجهه": 1796473910,
   "بادربورن": 1796413701,
   "يضيع فرصه": 1796409711,
   "يكمل اللعب": 1796410043,
@@ -633,7 +625,7 @@
   "توجد ركله": 1796411800,
   "نهايه المباراه": 1796420504,
   "نهايه": 1796420504,
-  "المباراه": 1796420504,
+  "المباراه": 1796473925,
   "الجوله الثانيه": 1796419602,
   "منقوله عبر": 1796413896,
   "محمد حسين": 1796412712,
@@ -753,12 +745,17 @@
   "غرفه الملابس": 1796473290,
   "لكي يطرده": 1796473290,
   "تريكه": 1796473290,
-  "مسيطر": 1796473290
+  "مسيطر": 1796473290,
+  "بدايه المباراه": 1796473925,
+  "الجوله الرابعه": 1796473925,
+  "حفيظ دراجي": 1796473925,
+  "ستامفورد بريدج": 1796473925,
+  "الرسميه المستدعاه": 1796473910,
+  "لمواجهه سيلتا": 1796473910,
+  "قايمه": 1796473910,
+  "المستدعاه": 1796473910
  },
  "match_glossary": {
-  "Malick Thiaw": 1796249886.1890457,
-  "Eberechi Eze": 1796249875.7848852,
-  "Atletico Madrid": 1796245442.0529332,
   "Manchester United": 1796472991.9302285,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
@@ -816,7 +813,7 @@
   "Mikel Arteta": 1796251893.2940958,
   "Mauricio Pochettino": 1796252789.0943286,
   "Diego Simeone": 1796252800.9542701,
-  "Celta Vigo": 1796395890.1277418,
+  "Celta Vigo": 1796473917.5333881,
   "November Premier League": 1796296002.470273,
   "Real Madrid November": 1796297790.418005,
   "Premier League November": 1796299604.5700352,
@@ -955,11 +952,12 @@
   "Luis Díaz": 1796461582.1721587,
   "Old Trafford": 1796472403.7363286,
   "Mohamed Aboutrika": 1796473292.4381413,
-  "Xabi Alonso's": 1796473292.4381413
+  "Xabi Alonso's": 1796473292.4381413,
+  "Premier League Matchday": 1796473926.6853225,
+  "Hafid Derradji": 1796473926.6853225,
+  "Stamford Bridge": 1796473926.6853225
  },
  "parent_en": {
-  "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
-  "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight",
   "393491": "Hansi Flick plans Lamine Yamal rotation  • Hansi Flick plans to feature Lamine Yamal against Celta Vigo and Manchester City before resting h",
   "393492": "November Premier League Player of the Month nominees",
   "393493": "Real Madrid November player of the month nominees",
@@ -1157,27 +1155,11 @@
   "393743": "Confirmed starting lineups for Liverpool and Chelsea  • Official starting line-ups announced for the Liverpool against Chelsea match.",
   "393745": "Manchester United fans protest training ground exit  • Manchester United fans protested outside the training ground to block the team squad ",
   "393746": "Manchester United fans chant during protest  • Manchester United fans chanted, \"We'll stay all day, whoever can leave, let them go.\"",
-  "393747": "Mohamed Aboutrika praises Xabi Alonso's control at Chelsea  • Mohamed Aboutrika stated that Xabi Alonso has complete control over the Chelse"
+  "393747": "Mohamed Aboutrika praises Xabi Alonso's control at Chelsea  • Mohamed Aboutrika stated that Xabi Alonso has complete control over the Chelse",
+  "393748": "Barcelona squad announced for Celta Vigo clash  • Barcelona have revealed their official squad for the match against Celta Vigo.",
+  "393749": "Match start: Chelsea vs Liverpool  • Chelsea vs Liverpool in the Premier League Matchday 14. • The match is being broadcast on beIN SPORTS 1"
  },
  "sent_recent": {
-  "393502": {
-   "msg_id": 16925,
-   "is_media": true,
-   "src_hash": "6a34b5fe56e8",
-   "body_hash": "8e65b94b342b"
-  },
-  "393503": {
-   "msg_id": 16926,
-   "is_media": true,
-   "src_hash": "52d22d52cbb6",
-   "body_hash": "10dcedaa3a9b"
-  },
-  "393504": {
-   "msg_id": 16927,
-   "is_media": true,
-   "src_hash": "0e8e8c36038f",
-   "body_hash": "9c0c7c8c74cf"
-  },
   "393505": {
    "msg_id": 16928,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "2cdd3a8849d9",
    "body_hash": "620044aef3a4"
+  },
+  "393748": {
+   "msg_id": 17154,
+   "is_media": true,
+   "src_hash": "279514d1910e",
+   "body_hash": "d52e903eb114"
+  },
+  "393749": {
+   "msg_id": 17155,
+   "is_media": true,
+   "src_hash": "f8d2f6005f1e",
+   "body_hash": "7628e4be15ce"
+  },
+  "393750": {
+   "msg_id": 17156,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
