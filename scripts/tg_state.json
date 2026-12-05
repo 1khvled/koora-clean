@@ -1,10 +1,6 @@
 {
- "offside": 393900,
+ "offside": 393902,
  "seen": [
-  "1e9e676ac86d",
-  "50ed7762b727",
-  "3dc6d2581d1f",
-  "3cd995b1a4eb",
   "090be530e4e4",
   "1f2ef79e4596",
   "6d6a067dc82a",
@@ -300,14 +296,16 @@
   "6538fad11b84",
   "110ed2f95fca",
   "709f99b04ca2",
-  "53b9c9a82139"
+  "53b9c9a82139",
+  "93e905bb44d7",
+  "f338cf330c1a",
+  "5bf6b9a7465d",
+  "1a3ef4c1f68b"
  ],
  "seo_msg": 17303,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393672": 17082,
-  "393674": 17085,
   "393675": 17086,
   "393676": 17087,
   "393677": 17088,
@@ -505,7 +503,9 @@
   "393897": 17301,
   "393898": 17302,
   "393899": 17305,
-  "393900": 17306
+  "393900": 17306,
+  "393901": 17307,
+  "393902": 17308
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الممتاز": 1796477199,
-  "الجوله": 1796477199,
-  "الرابعه": 1796477199,
-  "خرجت سيارات": 1796477499,
-  "نقل صغيره": 1796477499,
-  "كارينغتون بعدما": 1796477499,
-  "احتج المشجعون": 1796477499,
-  "لمده ساعه": 1796477499,
-  "ومنعوا حافله": 1796477499,
-  "اغلاق المدخلين": 1796477492,
-  "الموديين الي": 1796477492,
-  "مقر تدريبات": 1796477492,
   "ومنع الدخول": 1796477492,
   "والخروج عبرهما": 1796477492,
   "بسبب احتجاجات": 1796477492,
@@ -753,10 +741,21 @@
   "لكن المنظاهرين": 1796482297,
   "يزالون مصرين": 1796482297,
   "علي عدم": 1796482297,
-  "ستيفن رايلستون": 1796482297
+  "ستيفن رايلستون": 1796482297,
+  "هناك اطفال": 1796482595,
+  "يبكون هنا": 1796482595,
+  "احد المحتجين": 1796482595,
+  "ردا عليه": 1796482595,
+  "نحن نبكي": 1796482595,
+  "يوم بسبب": 1796482595,
+  "الشرطه تجبر": 1796482589,
+  "المحتجين حاليا": 1796482589,
+  "علي التحرك": 1796482589,
+  "بعيدا عبر": 1796482589,
+  "بينما تتقدم": 1796482589,
+  "حافله فريق": 1796482589
  },
  "match_glossary": {
-  "Tommaso Berti": 1796248545.9731667,
   "David Stückler": 1796248545.9731667,
   "Lee Kang-in": 1796248357.1002274,
   "Dani Olmo": 1796250999.643394,
@@ -935,7 +934,7 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796482300.1747656,
+  "Manchester United": 1796482597.6760678,
   "Coventry City": 1796480198.3003907,
   "Hull City": 1796478421.423149,
   "Bradley Barcola": 1796481095.419931,
@@ -955,11 +954,10 @@
   "The Reds": 1796480836.371702,
   "James McConnell": 1796480826.6203501,
   "Carlos Espí": 1796482002.0248768,
-  "Steven Railston": 1796482300.1747656
+  "Steven Railston": 1796482300.1747656,
+  "Tyrone Marshall": 1796482591.2960148
  },
  "parent_en": {
-  "393653": "Ronaldo misses clear chance  • Ronaldo missed a dangerous chance.",
-  "393654": "It was just him and the goalkeeper",
   "393655": "Ronaldo misses chance",
   "393657": "Al-Nassr penalty appeals",
   "393658": "Referee lets play continue",
@@ -1157,21 +1155,11 @@
   "393897": "José Mourinho refuses to hear about Deco comments  • José Mourinho shut down a question about Deco, saying he doesn't want to know what was ",
   "393898": "José Mourinho confirms Carlos Espí start  • José Mourinho announced that Carlos Espí will start against Real Ávila in the Copa del Rey.",
   "393899": "Manchester United team bus blocked by protesters  • Protesters continue to block the Manchester United bus from leaving, according to Steven",
-  "393900": "Leeds United arrival confirmed  • Leeds United announced that their team bus has arrived."
+  "393900": "Leeds United arrival confirmed  • Leeds United announced that their team bus has arrived.",
+  "393901": "Police clear protesters as Manchester United bus moves out  • Police are currently forcing protesters to move away from the corridor as the ",
+  "393902": "Pochettino faces brutal fan retort about Manchester United  • Pochettino remarked that there were children crying. • A protestor fired back "
  },
  "sent_recent": {
-  "393672": {
-   "msg_id": 17082,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393674": {
-   "msg_id": 17085,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "393675": {
    "msg_id": 17086,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "709f99b04ca2",
    "body_hash": "53b9c9a82139"
+  },
+  "393901": {
+   "msg_id": 17307,
+   "is_media": false,
+   "src_hash": "93e905bb44d7",
+   "body_hash": "f338cf330c1a"
+  },
+  "393902": {
+   "msg_id": 17308,
+   "is_media": true,
+   "src_hash": "5bf6b9a7465d",
+   "body_hash": "1a3ef4c1f68b"
   }
  },
  "daily_clubs": {
