@@ -1,8 +1,6 @@
 {
- "offside": 393743,
+ "offside": 393745,
  "seen": [
-  "8e5bb2fa58ba",
-  "b23aca8854c1",
   "51ee0750d55e",
   "a3656ba283b6",
   "c755b7b4626d",
@@ -300,13 +298,14 @@
   "382c1c28b8ae",
   "08c8269ce4a2",
   "3c04704f4f0e",
-  "e4e9dc2a41e4"
+  "e4e9dc2a41e4",
+  "e89efdc2741a",
+  "75e2d8dba579"
  ],
- "seo_msg": 17128,
+ "seo_msg": 17150,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393499": 16922,
   "393500": 16923,
   "393501": 16924,
   "393502": 16925,
@@ -505,7 +504,8 @@
   "393740": 17142,
   "393741": 17144,
   "393742": 17146,
-  "393743": 17147
+  "393743": 17147,
+  "393745": 17149
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لاعب الشهر": 1796404900,
-  "لشهر نوفمبر": 1796396801,
-  "بوعدي": 1796396801,
-  "الشهر": 1796404900,
-  "بدايه المباراه": 1796413896,
-  "سعد يحيي": 1796397705,
   "الامير عبد": 1796397705,
   "الله الفيصل": 1796397705,
   "ايفان توني": 1796404581,
@@ -753,16 +747,21 @@
   "كامله بتحركات": 1796461579,
   "لتجديد عقد": 1796461579,
   "ريو نغوموها": 1796461579,
-  "دام نغوموها": 1796461579
+  "دام نغوموها": 1796461579,
+  "يحتجون امام": 1796472397,
+  "لمنع بعثه": 1796472397,
+  "الخروج والسفر": 1796472397,
+  "الي اولد": 1796472397,
+  "مشجعو": 1796472397,
+  "يحتجون": 1796472397
  },
  "match_glossary": {
-  "Nicolas Jackson": 1796244439.524451,
   "Hafid Derradji": 1796395890.1277418,
   "Harvey Barnes": 1796249886.1890457,
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796423504.6669946,
+  "Manchester United": 1796472403.7363286,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -955,10 +954,10 @@
   "Aston Villa": 1796424688.214871,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
-  "Luis Díaz": 1796461582.1721587
+  "Luis Díaz": 1796461582.1721587,
+  "Old Trafford": 1796472403.7363286
  },
  "parent_en": {
-  "393484": "Bryan Mbeumo misses chance against Newcastle",
   "393485": "Pochettino highlights crucial January window  • Mauricio Pochettino admitted the upcoming January transfer window will be decisive for the t",
   "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
   "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
@@ -1157,15 +1156,10 @@
   "393740": "Xabi Alonso gives positive João Pedro injury update  • Xabi Alonso revealed that João Pedro will not be out for long and expects him to retu",
   "393741": "Pedri names toughest opponent  • Pedri revealed that Jude Bellingham is the toughest player he has faced, praising his exceptional physical ",
   "393742": "Bayern Munich monitoring Rio Ngumoha contract situation  • Bayern Munich are fully aware of Liverpool's efforts to tie Rio Ngumoha down to a",
-  "393743": "Confirmed starting lineups for Liverpool and Chelsea  • Official starting line-ups announced for the Liverpool against Chelsea match."
+  "393743": "Confirmed starting lineups for Liverpool and Chelsea  • Official starting line-ups announced for the Liverpool against Chelsea match.",
+  "393745": "Manchester United fans protest training ground exit  • Manchester United fans protested outside the training ground to block the team squad "
  },
  "sent_recent": {
-  "393499": {
-   "msg_id": 16922,
-   "is_media": true,
-   "src_hash": "17d173512cc4",
-   "body_hash": "01e1a41ac6aa"
-  },
   "393500": {
    "msg_id": 16923,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "3c04704f4f0e",
    "body_hash": "e4e9dc2a41e4"
+  },
+  "393745": {
+   "msg_id": 17149,
+   "is_media": true,
+   "src_hash": "e89efdc2741a",
+   "body_hash": "75e2d8dba579"
   }
  },
  "daily_clubs": {
