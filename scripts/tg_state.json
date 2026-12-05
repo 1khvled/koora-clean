@@ -1,12 +1,6 @@
 {
- "offside": 393805,
+ "offside": 393808,
  "seen": [
-  "5f7cc5054ba5",
-  "4338b6931378",
-  "feee4d96f13a",
-  "419e4ca47f75",
-  "f88743ad88aa",
-  "67a46a9b6963",
   "29072cff1a1f",
   "f7bbb130a360",
   "39b48f657806",
@@ -300,15 +294,18 @@
   "cf5a97dc08a4",
   "6e372c5b6012",
   "152f1a367fa1",
-  "1db7ef5a2635"
+  "1db7ef5a2635",
+  "8185b9cb41e7",
+  "e3357d742ac4",
+  "10c21a3262ff",
+  "3926e7af78ce",
+  "8b324cfeb94b",
+  "37e530b1b51d"
  ],
  "seo_msg": 17197,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393563": 16984,
-  "393564": 16985,
-  "393565": 16986,
   "393566": 16987,
   "393568": 16988,
   "393569": 16989,
@@ -505,7 +502,10 @@
   "393801": 17211,
   "393802": 17212,
   "393803": 17213,
-  "393805": 17214
+  "393805": 17214,
+  "393806": 17215,
+  "393807": 17216,
+  "393808": 17217
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 50,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "توماسو بوبيغا": 1796420484,
-  "الثالثه": 1796416643,
-  "احتسب عكسيا": 1796417186,
-  "علي مارك": 1796417186,
-  "احتسب": 1796417186,
-  "ماكنزي": 1796417186,
   "لمباراتي": 1796417503,
   "ضيعها الهولندي": 1796417803,
   "ضيعها": 1796417803,
@@ -661,7 +655,7 @@
   "الالمماني": 1796474196,
   "المتالق": 1796474196,
   "تصصدي مارتينييز": 1796474188,
-  "تصويببهه": 1796475197,
+  "تصويببهه": 1796476293,
   "تصصدي": 1796474188,
   "مارتينييز": 1796474528,
   "تدخل قوي": 1796474566,
@@ -700,7 +694,7 @@
   "تصويببهه نييتتو": 1796474788,
   "تصطدم بالدفااع": 1796474788,
   "نييتتو": 1796474788,
-  "تصطدم": 1796474788,
+  "تصطدم": 1796476293,
   "بالدفااع": 1796474788,
   "تصويببهه ويلبييك": 1796475197,
   "ويلبييك": 1796475197,
@@ -728,8 +722,8 @@
   "ضربه مرمي": 1796475395,
   "تتحول": 1796475395,
   "ركنييهه للبلوز": 1796475389,
-  "ركنييهه": 1796475389,
-  "للبلوز": 1796475389,
+  "ركنييهه": 1796476281,
+  "للبلوز": 1796476281,
   "بعيدده": 1796475381,
   "كانت ستمر": 1796475747,
   "طريق الشباك": 1796475747,
@@ -753,7 +747,13 @@
   "اليستتر": 1796476003,
   "مستحيل ماذا": 1796475985,
   "مستحيل": 1796475985,
-  "اضضااع": 1796475980
+  "اضضااع": 1796475980,
+  "تصطدم بالدفاع": 1796476293,
+  "وتصل سهله": 1796476293,
+  "بالدفاع": 1796476293,
+  "تبععدد": 1796476288,
+  "تخررج ركنييهه": 1796476281,
+  "تخررج": 1796476281
  },
  "match_glossary": {
   "Lifi Kuluuil": 1796247092.3312466,
@@ -958,9 +958,6 @@
   "The Hungarian": 1796475704.6689768
  },
  "parent_en": {
-  "393546": "Tottenham nearly scored",
-  "393547": "Fulham close to scoring",
-  "393549": "Sassuolo level against Juventus  • First goal Sassuolo vs Juventus [1-1]",
   "393550": "Tottenham goal against Fulham  • Tottenham scored their first goal against Fulham, making the score 0-1.",
   "393551": "Rodrigo Muniz",
   "393552": "Juan Cabal own goal  • Juan Cabal scored an own goal.",
@@ -1157,27 +1154,12 @@
   "393800": "Mac Allister booked  • Mac Allister received a yellow card.",
   "393801": "Foul on Lavia  • Following a strong challenge on Lavia",
   "393802": "Chelsea chance replay",
-  "393805": "Chelsea lead Liverpool at Stamford Bridge  • Chelsea lead 1-0 against Liverpool in the 35th minute."
+  "393805": "Chelsea lead Liverpool at Stamford Bridge  • Chelsea lead 1-0 against Liverpool in the 35th minute.",
+  "393806": "Palmer shot wins corner for Blues  • Palmer's shot goes out for a corner to the Blues.",
+  "393807": "Szoboszlai chance  • Szoboszlai effort",
+  "393808": "Rogers shot blocked  • Rogers had a shot deflected by the defense straight to Alisson."
  },
  "sent_recent": {
-  "393563": {
-   "msg_id": 16984,
-   "is_media": true,
-   "src_hash": "c2c16225ffd9",
-   "body_hash": "5229443f4baa"
-  },
-  "393564": {
-   "msg_id": 16985,
-   "is_media": false,
-   "src_hash": "263bb200a8b9",
-   "body_hash": "cdc66a0eb58c"
-  },
-  "393565": {
-   "msg_id": 16986,
-   "is_media": false,
-   "src_hash": "eac4b8ea097c",
-   "body_hash": "9a26322cf166"
-  },
   "393566": {
    "msg_id": 16987,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "152f1a367fa1",
    "body_hash": "1db7ef5a2635"
+  },
+  "393806": {
+   "msg_id": 17215,
+   "is_media": false,
+   "src_hash": "8185b9cb41e7",
+   "body_hash": "e3357d742ac4"
+  },
+  "393807": {
+   "msg_id": 17216,
+   "is_media": false,
+   "src_hash": "10c21a3262ff",
+   "body_hash": "3926e7af78ce"
+  },
+  "393808": {
+   "msg_id": 17217,
+   "is_media": false,
+   "src_hash": "8b324cfeb94b",
+   "body_hash": "37e530b1b51d"
   }
  },
  "daily_clubs": {
