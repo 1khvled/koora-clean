@@ -1,8 +1,6 @@
 {
- "offside": 393892,
+ "offside": 393893,
  "seen": [
-  "5207bb25f8a6",
-  "06334cc4d1c3",
   "da80ad19f3fe",
   "d02168560d56",
   "960758f3c3b0",
@@ -300,13 +298,14 @@
   "23e861526287",
   "05593f3c6c08",
   "0159097c6464",
-  "947e0d72cc44"
+  "947e0d72cc44",
+  "c1cd0a688792",
+  "2279f208f153"
  ],
  "seo_msg": 17279,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393663": 17074,
   "393664": 17075,
   "393665": 17076,
   "393666": 17077,
@@ -505,7 +504,8 @@
   "393889": 17293,
   "393890": 17294,
   "393891": 17295,
-  "393892": 17296
+  "393892": 17296,
+  "393893": 17297
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "شوط يعتبر": 1796476879,
-  "طرف واحد": 1796476879,
-  "تاتي الي": 1796476879,
-  "يعتبر": 1796476879,
-  "خطيره مونيوث": 1796476615,
-  "مونيوث": 1796476615,
   "تصويببهه": 1796480831,
   "تصويببهه باركولا": 1796476610,
   "كانت اسيسست": 1796476593,
@@ -753,7 +747,13 @@
   "تبقت مباراه": 1796481082,
   "يتفوق": 1796481082,
   "المره": 1796481082,
-  "ايراولا": 1796481082
+  "ايراولا": 1796481082,
+  "لاعب برغبته": 1796481394,
+  "الرحيل خلال": 1796481394,
+  "شهر يناير": 1796481394,
+  "انا مستعد": 1796481394,
+  "للاستماع الي": 1796481394,
+  "لكنني لست": 1796481394
  },
  "match_glossary": {
   "Younis Ben Taleb": 1796248007.5199792,
@@ -911,7 +911,7 @@
   "Donyell Malen": 1796420488.6276796,
   "Gigi Gabriel": 1796423504.6669946,
   "Manchester United's": 1796478093.0965579,
-  "José Mourinho": 1796423495.846039,
+  "José Mourinho": 1796481396.61717,
   "Denzel Dumfries January": 1796423783.986279,
   "Denzel Dumfries's": 1796423783.986279,
   "Mac Allister": 1796479059.5744302,
@@ -958,7 +958,6 @@
   "James McConnell": 1796480826.6203501
  },
  "parent_en": {
-  "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon",
   "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
   "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
   "393643": "Al‑Nassr vs Al‑Qadsiah kick off in Saudi Pro League  • Al‑Nassr take on Al‑Qadsiah at Al‑Oula Park, broadcast on 8 1 and 8 app, commentary b",
@@ -1157,15 +1156,10 @@
   "393888": "Gomez shot flies wide  • Gomez fires a shot just past Martínez's post.",
   "393889": "Reds miss early chance  • The Reds nearly opened the scoring with what would have been the player's first career goal.",
   "393890": "Alonso comes out on top against Iraola  • Alonso gets the better of Iraola this time, with another match still to come at Anfield.",
-  "393892": "Chelsea 3-0 Liverpool  ⚽️ Moisés Caicedo scored, assisted by Pedro Neto. ⚽️ Emmanuel Emegha scored. ⚽️ Estêvão scored, assisted by Moisés Ca"
+  "393892": "Chelsea 3-0 Liverpool  ⚽️ Moisés Caicedo scored, assisted by Pedro Neto. ⚽️ Emmanuel Emegha scored. ⚽️ Estêvão scored, assisted by Moisés Ca",
+  "393893": "José Mourinho addresses January transfer plans  • José Mourinho confirmed that no player has asked to leave in January. • He stated that he "
  },
  "sent_recent": {
-  "393663": {
-   "msg_id": 17074,
-   "is_media": false,
-   "src_hash": "s:a5e070a5098d",
-   "body_hash": "s:2b225155eb91"
-  },
   "393664": {
    "msg_id": 17075,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "0159097c6464",
    "body_hash": "947e0d72cc44"
+  },
+  "393893": {
+   "msg_id": 17297,
+   "is_media": true,
+   "src_hash": "c1cd0a688792",
+   "body_hash": "2279f208f153"
   }
  },
  "daily_clubs": {
