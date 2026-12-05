@@ -1,12 +1,6 @@
 {
- "offside": 393893,
+ "offside": 393896,
  "seen": [
-  "da80ad19f3fe",
-  "d02168560d56",
-  "960758f3c3b0",
-  "ba0212a22c6e",
-  "debd854093f6",
-  "0a2a288dfa65",
   "5ecd8c272828",
   "bb13bef2ba7d",
   "22f20ce17151",
@@ -300,15 +294,18 @@
   "0159097c6464",
   "947e0d72cc44",
   "c1cd0a688792",
-  "2279f208f153"
+  "2279f208f153",
+  "dab10a590508",
+  "d123115bedbe",
+  "5d2ae8a411c9",
+  "447facdae72c",
+  "c43fdddd4ccf",
+  "183bc5fab2b2"
  ],
  "seo_msg": 17279,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393664": 17075,
-  "393665": 17076,
-  "393666": 17077,
   "393667": 17078,
   "393669": 17079,
   "393670": 17080,
@@ -505,7 +502,10 @@
   "393890": 17294,
   "393891": 17295,
   "393892": 17296,
-  "393893": 17297
+  "393893": 17297,
+  "393894": 17298,
+  "393895": 17299,
+  "393896": 17300
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 7
+   "ok": 49,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 26,
-   "fail": 32
+   "fail": 33
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تصويببهه": 1796480831,
-  "تصويببهه باركولا": 1796476610,
-  "كانت اسيسست": 1796476593,
-  "تصويببهه مونييوث": 1796476582,
-  "تخرج ركنييهه": 1796476582,
-  "مونييوث": 1796480480,
-  "ركنييهه": 1796476582,
-  "تصصدي ممتاز": 1796476945,
-  "ممتاز": 1796476945,
-  "تصويببهه تشافارييا": 1796476941,
-  "تخرج ركنييه": 1796476941,
-  "تشافارييا": 1796476941,
-  "ركنييه": 1796476941,
-  "للبلوز": 1796476941,
   "ككاد الثثاني": 1796476937,
   "الثثاني": 1796479887,
   "يتصصدي": 1796476937,
@@ -753,7 +739,21 @@
   "شهر يناير": 1796481394,
   "انا مستعد": 1796481394,
   "للاستماع الي": 1796481394,
-  "لكنني لست": 1796481394
+  "لكنني لست": 1796481394,
+  "قال انه": 1796481709,
+  "يستطيع المنافسه": 1796481709,
+  "علي لقب": 1796481709,
+  "فريقه لاعبا": 1796481709,
+  "وجهه نظري": 1796481709,
+  "ينافس بالفعل": 1796481709,
+  "سيعود غدا": 1796481688,
+  "سيعود": 1796481688,
+  "نعتمد علي": 1796481681,
+  "اجل الفوز": 1796481681,
+  "يكون مصيرنا": 1796481681,
+  "نعتمد": 1796481681,
+  "خساره": 1796481681,
+  "الفوز": 1796481681
  },
  "match_glossary": {
   "Younis Ben Taleb": 1796248007.5199792,
@@ -856,7 +856,7 @@
   "Al-Khaleej": 1796396248.6699889,
   "Dayot Upamecano": 1796385112.5746417,
   "The French": 1796385112.5746417,
-  "Lamine Yamal": 1796386022.4480577,
+  "Lamine Yamal": 1796481710.230481,
   "Match Kick-off": 1796389306.56672,
   "Raad Al-Dosari": 1796389306.56672,
   "Prince Mohammed": 1796389306.56672,
@@ -876,7 +876,7 @@
   "Khalil Al-Balushi": 1796395894.7685008,
   "Ahmed Al-Balushi": 1796395890.1277418,
   "Athletic Bilbao": 1796395890.1277418,
-  "Atlético Madrid": 1796395890.1277418,
+  "Atlético Madrid": 1796481710.230481,
   "Ayoub Bouaddi": 1796396806.3085961,
   "Al-Ahli": 1796404584.6827595,
   "Al-Faisaly": 1796404584.6827595,
@@ -911,7 +911,7 @@
   "Donyell Malen": 1796420488.6276796,
   "Gigi Gabriel": 1796423504.6669946,
   "Manchester United's": 1796478093.0965579,
-  "José Mourinho": 1796481396.61717,
+  "José Mourinho": 1796481710.230481,
   "Denzel Dumfries January": 1796423783.986279,
   "Denzel Dumfries's": 1796423783.986279,
   "Mac Allister": 1796479059.5744302,
@@ -958,9 +958,6 @@
   "James McConnell": 1796480826.6203501
  },
  "parent_en": {
-  "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
-  "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
-  "393643": "Al‑Nassr vs Al‑Qadsiah kick off in Saudi Pro League  • Al‑Nassr take on Al‑Qadsiah at Al‑Oula Park, broadcast on 8 1 and 8 app, commentary b",
   "393644": "Half-time stalemate in Saudi Pro League • Al-Nassr and Al-Qadsiah go in level at 0-0 in the first half.",
   "393645": "Bayern Munich arrival at the Allianz Arena  • Bayern Munich players arrived at the Allianz Arena ahead of their match against Paderborn.",
   "393650": "Bayern Munich starting lineup against Paderborn",
@@ -1157,27 +1154,12 @@
   "393889": "Reds miss early chance  • The Reds nearly opened the scoring with what would have been the player's first career goal.",
   "393890": "Alonso comes out on top against Iraola  • Alonso gets the better of Iraola this time, with another match still to come at Anfield.",
   "393892": "Chelsea 3-0 Liverpool  ⚽️ Moisés Caicedo scored, assisted by Pedro Neto. ⚽️ Emmanuel Emegha scored. ⚽️ Estêvão scored, assisted by Moisés Ca",
-  "393893": "José Mourinho addresses January transfer plans  • José Mourinho confirmed that no player has asked to leave in January. • He stated that he "
+  "393893": "José Mourinho addresses January transfer plans  • José Mourinho confirmed that no player has asked to leave in January. • He stated that he ",
+  "393894": "José Mourinho demands title control  • José Mourinho insists he does not want to rely on Barcelona dropping points to win the league, statin",
+  "393895": "José Mourinho confirms Endrick return",
+  "393896": "Mourinho backs Atlético Madrid title hopes  • José Mourinho believes Atlético Madrid are already in the title race, pointing to the league t"
  },
  "sent_recent": {
-  "393664": {
-   "msg_id": 17075,
-   "is_media": false,
-   "src_hash": "c724d2eb006a",
-   "body_hash": "7940932ce947"
-  },
-  "393665": {
-   "msg_id": 17076,
-   "is_media": false,
-   "src_hash": "5bdb349a3306",
-   "body_hash": "c2d946f29e29"
-  },
-  "393666": {
-   "msg_id": 17077,
-   "is_media": true,
-   "src_hash": "ff7727819424",
-   "body_hash": "5da88eb2f649"
-  },
   "393667": {
    "msg_id": 17078,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "c1cd0a688792",
    "body_hash": "2279f208f153"
+  },
+  "393894": {
+   "msg_id": 17298,
+   "is_media": true,
+   "src_hash": "dab10a590508",
+   "body_hash": "d123115bedbe"
+  },
+  "393895": {
+   "msg_id": 17299,
+   "is_media": true,
+   "src_hash": "5d2ae8a411c9",
+   "body_hash": "447facdae72c"
+  },
+  "393896": {
+   "msg_id": 17300,
+   "is_media": true,
+   "src_hash": "c43fdddd4ccf",
+   "body_hash": "183bc5fab2b2"
   }
  },
  "daily_clubs": {
