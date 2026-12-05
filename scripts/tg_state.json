@@ -1,12 +1,6 @@
 {
- "offside": 393902,
+ "offside": 393905,
  "seen": [
-  "090be530e4e4",
-  "1f2ef79e4596",
-  "6d6a067dc82a",
-  "ff18a8946d08",
-  "256ab0ba95c3",
-  "a353307bec46",
   "3aba4bcb864a",
   "41847bb81659",
   "3055575ff3f0",
@@ -300,15 +294,18 @@
   "93e905bb44d7",
   "f338cf330c1a",
   "5bf6b9a7465d",
-  "1a3ef4c1f68b"
+  "1a3ef4c1f68b",
+  "99d0d88dcbd5",
+  "acbdacddc517",
+  "dcced4919f23",
+  "9b5bde27b709",
+  "3488dad210ad",
+  "dada6e28db58"
  ],
  "seo_msg": 17303,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393675": 17086,
-  "393676": 17087,
-  "393677": 17088,
   "393678": 17089,
   "393681": 17090,
   "393682": 17091,
@@ -505,7 +502,10 @@
   "393899": 17305,
   "393900": 17306,
   "393901": 17307,
-  "393902": 17308
+  "393902": 17308,
+  "393903": 17309,
+  "393904": 17310,
+  "393905": 17311
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 6
+   "ok": 49,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 26,
-   "fail": 33
+   "fail": 34
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,22 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ومنع الدخول": 1796477492,
-  "والخروج عبرهما": 1796477492,
-  "بسبب احتجاجات": 1796477492,
-  "لقطه كيركيز": 1796477804,
-  "هذا دوري": 1796477804,
-  "كره طايره": 1796477804,
-  "ومع ذلك": 1796477804,
-  "تحتسب وبعدها": 1796477804,
-  "تتحرك بعد": 1796478092,
-  "زال المتظاهرون": 1796478092,
-  "يمنعون خروج": 1796478092,
-  "الحافلات والسيارات": 1796478092,
-  "وصل نادي": 1796478092,
-  "كوفنتري الي": 1796478092,
-  "بدايه شوط": 1796478085,
-  "تشكيله الفريقين": 1796478705,
   "هال سيتي": 1796478419,
   "تشكيله": 1796478705,
   "الفريقين": 1796478705,
@@ -597,7 +581,7 @@
   "وكوفنتري": 1796480169,
   "ينشروا": 1796478714,
   "التشكيلات": 1796478714,
-  "ابسويتش تاون": 1796478696,
+  "ابسويتش تاون": 1796482935,
   "ابسويتش": 1796478696,
   "دخول تيري": 1796479058,
   "لويس كوماس": 1796479058,
@@ -693,7 +677,7 @@
   "ماكونيل": 1796480825,
   "وقت بدل": 1796480816,
   "نهايه المباراه": 1796481093,
-  "الجوله الرابعه": 1796481093,
+  "الجوله الرابعه": 1796482935,
   "بيدرو نيتو": 1796481093,
   "برادلي باركولا": 1796481093,
   "يتفوق هذه": 1796481082,
@@ -753,14 +737,25 @@
   "علي التحرك": 1796482589,
   "بعيدا عبر": 1796482589,
   "بينما تتقدم": 1796482589,
-  "حافله فريق": 1796482589
+  "حافله فريق": 1796482589,
+  "بدايه المباريات": 1796482935,
+  "منتصر الازهري": 1796482935,
+  "فيلا بارك": 1796482935,
+  "محمد بركات": 1796482935,
+  "قطعت حافله": 1796482900,
+  "ربع الطريق": 1796482900,
+  "ولا يزال": 1796482900,
+  "امامها الكثير": 1796482900,
+  "لكن يبدو": 1796482900,
+  "تدخلات الشرطه": 1796482900,
+  "سكاي سبورت": 1796482893,
+  "وصل عمر": 1796482893,
+  "برادا الي": 1796482893,
+  "اولد ترافورد": 1796482893,
+  "سبورت": 1796482893,
+  "برادا": 1796482893
  },
  "match_glossary": {
-  "David Stückler": 1796248545.9731667,
-  "Lee Kang-in": 1796248357.1002274,
-  "Dani Olmo": 1796250999.643394,
-  "Disallowed Atlético": 1796249025.3415582,
-  "Luke Shaw": 1796251381.1001267,
   "Late Manchester United": 1796249490.904319,
   "Bryan Mbeumo": 1796252484.7068512,
   "First Manchester United": 1796249448.3173988,
@@ -914,14 +909,14 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796478710.732283,
+  "Aston Villa": 1796482936.1974504,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796478399.489958,
+  "Old Trafford": 1796482896.0943422,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
-  "Premier League Matchday": 1796473926.6853225,
+  "Premier League Matchday": 1796482936.1974504,
   "Hafid Derradji": 1796473926.6853225,
   "Stamford Bridge": 1796480210.9793692,
   "Brilliant Alisson": 1796474215.0164504,
@@ -934,13 +929,13 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796482597.6760678,
+  "Manchester United": 1796482902.2004185,
   "Coventry City": 1796480198.3003907,
   "Hull City": 1796478421.423149,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
-  "Leeds United": 1796482305.5341804,
-  "Crystal Palace": 1796478710.732283,
+  "Leeds United": 1796482936.1974504,
+  "Crystal Palace": 1796482936.1974504,
   "Ipswich Town": 1796478700.504806,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -954,13 +949,15 @@
   "The Reds": 1796480836.371702,
   "James McConnell": 1796480826.6203501,
   "Carlos Espí": 1796482002.0248768,
-  "Steven Railston": 1796482300.1747656,
-  "Tyrone Marshall": 1796482591.2960148
+  "Steven Railston": 1796482902.2004185,
+  "Tyrone Marshall": 1796482591.2960148,
+  "Muntaser Al-Azhari": 1796482936.1974504,
+  "Villa Park": 1796482936.1974504,
+  "Red Army": 1796482902.2004185,
+  "Omar Berrada": 1796482896.0943422,
+  "Sky Sports": 1796482896.0943422
  },
  "parent_en": {
-  "393655": "Ronaldo misses chance",
-  "393657": "Al-Nassr penalty appeals",
-  "393658": "Referee lets play continue",
   "393659": "Penalty appeals waved away  • Penalty appeals waved away.",
   "393660": "Nacho denies Ronaldo in a one-on-one  • Nacho stopped Ronaldo when he was clean through on goal.",
   "393661": "Al-Nassr concede first goal against Al-Qadsiah  • Al-Nassr trail 1-0 after Al-Qadsiah scored their first goal",
@@ -1157,27 +1154,12 @@
   "393899": "Manchester United team bus blocked by protesters  • Protesters continue to block the Manchester United bus from leaving, according to Steven",
   "393900": "Leeds United arrival confirmed  • Leeds United announced that their team bus has arrived.",
   "393901": "Police clear protesters as Manchester United bus moves out  • Police are currently forcing protesters to move away from the corridor as the ",
-  "393902": "Pochettino faces brutal fan retort about Manchester United  • Pochettino remarked that there were children crying. • A protestor fired back "
+  "393902": "Pochettino faces brutal fan retort about Manchester United  • Pochettino remarked that there were children crying. • A protestor fired back ",
+  "393903": "Omar Berrada arrives at Old Trafford  • Omar Berrada has arrived at Old Trafford according to Sky Sports.",
+  "393904": "Manchester United team bus makes early progress  • Steven Railston reports that the Manchester United bus has completed the first quarter of",
+  "393905": "Premier League Matchday 14 Kick-Offs  • Aston Villa vs Crystal Palace: beIN SPORTS 3, Muntaser Al-Azhari, Villa Park. • Leeds United vs Ipsw"
  },
  "sent_recent": {
-  "393675": {
-   "msg_id": 17086,
-   "is_media": false,
-   "src_hash": "fcc89b7dc98b",
-   "body_hash": "09966be011c4"
-  },
-  "393676": {
-   "msg_id": 17087,
-   "is_media": true,
-   "src_hash": "9cd279696f12",
-   "body_hash": "704eec1c7d6f"
-  },
-  "393677": {
-   "msg_id": 17088,
-   "is_media": false,
-   "src_hash": "0cb8732829dc",
-   "body_hash": "5366854df76e"
-  },
   "393678": {
    "msg_id": 17089,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "5bf6b9a7465d",
    "body_hash": "1a3ef4c1f68b"
+  },
+  "393903": {
+   "msg_id": 17309,
+   "is_media": true,
+   "src_hash": "99d0d88dcbd5",
+   "body_hash": "acbdacddc517"
+  },
+  "393904": {
+   "msg_id": 17310,
+   "is_media": true,
+   "src_hash": "dcced4919f23",
+   "body_hash": "9b5bde27b709"
+  },
+  "393905": {
+   "msg_id": 17311,
+   "is_media": false,
+   "src_hash": "3488dad210ad",
+   "body_hash": "dada6e28db58"
   }
  },
  "daily_clubs": {
