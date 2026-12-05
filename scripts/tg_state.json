@@ -1,26 +1,6 @@
 {
- "offside": 394005,
+ "offside": 394015,
  "seen": [
-  "4c124f6a51a3",
-  "71d8bc5dcb85",
-  "d217deae3ed5",
-  "7d4757faf6af",
-  "3ba16a84af8a",
-  "fa5d2070ea3c",
-  "748ac6fa301d",
-  "2fb9b2f9be75",
-  "78df2b534d32",
-  "1bf51c38a2be",
-  "ae37a50f4b84",
-  "12f958cc4331",
-  "2bedcb7c3e63",
-  "dc7d118882c2",
-  "cdbc802d6eb7",
-  "a1b9666ba753",
-  "ee785db3ca06",
-  "f3cda8344370",
-  "951a21b14581",
-  "08ff284058a3",
   "7621f244cc11",
   "dc927b6c7ed9",
   "f62c7ed0f4b9",
@@ -300,22 +280,32 @@
   "106b5c12d212",
   "b5bd029b6af8",
   "88daa0e98703",
-  "0001aa633ad2"
+  "0001aa633ad2",
+  "4219f427cfb6",
+  "42c253e5f245",
+  "041b49bb1e30",
+  "e75d9c968a8f",
+  "1594c52b6fbf",
+  "ece4e976dd3a",
+  "a5ed161b327e",
+  "eec97361a303",
+  "b01310fff69e",
+  "3056179e5ae6",
+  "c28f09ad9af6",
+  "4051a1e6f365",
+  "cf49beadeaf7",
+  "9f5042672c23",
+  "e03f895d9a5c",
+  "3dae86fcf2bc",
+  "60f0a1a2a1d6",
+  "7de4e5a8dca5",
+  "adee5ef702c4",
+  "747248c4d27d"
  ],
  "seo_msg": 17400,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393776": 17184,
-  "393777": 17185,
-  "393778": 17186,
-  "393779": 17187,
-  "393780": 17188,
-  "393781": 17189,
-  "393782": 17190,
-  "393783": 17191,
-  "393784": 17192,
-  "393785": 17193,
   "393786": 17194,
   "393787": 17195,
   "393788": 17196,
@@ -505,7 +495,17 @@
   "394002": 17396,
   "394003": 17397,
   "394004": 17398,
-  "394005": 17399
+  "394005": 17399,
+  "394006": 17402,
+  "394007": 17403,
+  "394008": 17404,
+  "394009": 17405,
+  "394010": 17406,
+  "394011": 17407,
+  "394012": 17408,
+  "394013": 17409,
+  "394014": 17410,
+  "394015": 17411
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 13
+   "ok": 42,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
+   "ok": 22,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ولا اهتم": 1796481992,
-  "اسالك": 1796481992,
-  "تخبرني": 1796481992,
-  "بالامر": 1796481992,
-  "عبر اكس": 1796482304,
-  "حافلتنا وصلت": 1796482304,
-  "حافلتنا": 1796482304,
-  "محاولات جديده": 1796482297,
-  "لخروج حافله": 1796482297,
-  "لكن المنظاهرين": 1796482297,
-  "يزالون مصرين": 1796482297,
-  "علي عدم": 1796482297,
-  "ستيفن رايلستون": 1796482297,
-  "هناك اطفال": 1796482595,
   "يبكون هنا": 1796482595,
   "احد المحتجين": 1796482595,
   "ردا عليه": 1796482595,
@@ -598,7 +584,7 @@
   "جاكسون\r\n\r\nاسيست": 1796483209,
   "ماتي كاش": 1796483209,
   "جاكسون": 1796487695,
-  "اسيست": 1796485883,
+  "اسيست": 1796491868,
   "اسيسست الفيديي": 1796483198,
   "الفيديي": 1796483198,
   "كالفيرتت لويين": 1796483194,
@@ -656,8 +642,8 @@
   "الجوله": 1796486178,
   "ابسويتش تاون": 1796491044,
   "نيكو الفيدي": 1796490691,
-  "الثالث": 1796491208,
-  "الثالث كامل": 1796491208,
+  "الثالث": 1796491633,
+  "الثالث كامل": 1796491633,
   "دوبليتا": 1796485883,
   "جول \r\n\r\nالثالث": 1796485879,
   "وصلت حافله": 1796485873,
@@ -678,7 +664,7 @@
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796486803,
-  "فروزينوني": 1796486803,
+  "فروزينوني": 1796491575,
   "مرمي فريقه": 1796487102,
   "فريقه": 1796487102,
   "خروج نيكولاس": 1796487695,
@@ -698,15 +684,15 @@
   "ابسويتش": 1796491044,
   "فلورنتينو لويس": 1796490691,
   "جاك كلارك": 1796488591,
-  "التعادل": 1796491156,
+  "التعادل": 1796491850,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796491524,
-  "كوفنتري سيتي": 1796490107,
+  "كوفنتري سيتي": 1796491600,
   "علي سعيد": 1796488905,
-  "برونو": 1796490107,
-  "برونو فيرنانديز": 1796490107,
-  "كوفنتري": 1796490107,
-  "فيرنانديز": 1796490107,
+  "برونو": 1796491600,
+  "برونو فيرنانديز": 1796491600,
+  "كوفنتري": 1796491600,
+  "فيرنانديز": 1796491600,
   "اسيسست برونو": 1796489758,
   "اسيسست": 1796490409,
   "العوده": 1796489743,
@@ -753,13 +739,23 @@
   "وكانه": 1796491117,
   "الدنماركي": 1796491117,
   "اببراهيم مباي": 1796491112,
-  "اببراهيم": 1796491112
+  "اببراهيم": 1796491112,
+  "جول \r\n\r\nالتعادل": 1796491850,
+  "اسيست دالوت": 1796491629,
+  "دالوت": 1796491629,
+  "دياجو دالوت": 1796491600,
+  "الشياطين حسموها": 1796491596,
+  "الشياطين": 1796491596,
+  "حسموها": 1796491596,
+  "جول \r\n\r\nبرونو": 1796491586,
+  "الدقيقه الاولي": 1796491581,
+  "الدقيقه": 1796491581,
+  "الاولي": 1796491581,
+  "يسسجلون": 1796491581,
+  "فارس غجميس": 1796491575,
+  "غجميس": 1796491575
  },
  "match_glossary": {
-  "Gabriel Martinelli": 1796326375.2104967,
-  "Ollie Watkins": 1796326375.2104967,
-  "Rúben Neves": 1796326375.2104967,
-  "Al-Diriyah": 1796326375.2104967,
   "Tottenham Hotspur": 1796396262.032894,
   "Theo Hernández": 1796326375.2104967,
   "The Times": 1796325788.8646162,
@@ -886,8 +882,8 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796490391.900868,
-  "Coventry City": 1796490138.9720151,
+  "Manchester United": 1796491846.9933205,
+  "Coventry City": 1796491625.8830776,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
@@ -933,7 +929,7 @@
   "Gustavo Fariella": 1796486497.0803761,
   "Ricardo Mangas": 1796486497.0803761,
   "Dani Mota": 1796486497.0803761,
-  "Inter Milan": 1796491526.887223,
+  "Inter Milan": 1796491851.2773259,
   "Nicolás Jackson": 1796487696.7191565,
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796487696.7191565,
@@ -944,7 +940,7 @@
   "Mohamed Amine Belloumi": 1796488315.013665,
   "Ali Saeed Al-Kaabi": 1796488907.6736605,
   "Matheus Cunha": 1796490138.9720151,
-  "Bruno Fernandes": 1796490138.9720151,
+  "Bruno Fernandes": 1796491625.8830776,
   "Brian Madiou": 1796489539.2570312,
   "Aston Villa's": 1796489539.2570312,
   "Ibrahim Mbaye": 1796491200.5950139,
@@ -955,19 +951,13 @@
   "Amine Adli": 1796490171.7118566,
   "Stadio Benito Stirpe": 1796491526.887223,
   "Late Aston Villa": 1796491200.5950139,
-  "Brian Mbeumo": 1796491150.8061993
+  "Brian Mbeumo": 1796491150.8061993,
+  "Marcus Thuram": 1796491869.6063273,
+  "Diogo Dalot": 1796491629.6306953,
+  "Red Devils": 1796491596.5355966,
+  "Faris Moumbagna": 1796491577.227478
  },
  "parent_en": {
-  "393768": "Neto shot blocked",
-  "393770": "Booking following a heavy challenge on Acheampong  • Yellow card shown following a strong tackle on Acheampong.",
-  "393771": "Injury stoppage halts play  • Jacquet goes down injured, requiring medical staff to come onto the pitch for treatment. • Play is stopped for",
-  "393769": "Booking for Araújo  • Araújo was shown a yellow card.",
-  "393772": "Palistri cross cleared by Barcola  • Palistri's cross was cleared by Barcola, resulting in a corner for the Blues.",
-  "393774": "Caicedo",
-  "393775": "Chelsea's first goal  • Chelsea scored their first goal.",
-  "393776": "Chelsea take the lead at Stamford Bridge  • Chelsea take the lead at Stamford Bridge through a header from the Ecuadorian.",
-  "393777": "Pedro Neto assist",
-  "393778": "Chelsea take the lead against Liverpool  • 17th minute: Chelsea score their first goal against Liverpool [1-0]. ⚽ Moisés Caicedo scored, ass",
   "393779": "Goal replay",
   "393781": "Danny Welbeck weak shot saved by Alisson  • Danny Welbeck registered a routine shot straight at Alisson.",
   "393782": "Chelsea take early lead against Liverpool  • Chelsea lead Liverpool 1-0 in the 20th minute.",
@@ -1157,69 +1147,19 @@
   "394002": "Aston Villa 3-3 Crystal Palace  ⚽ Alisson scored for Aston Villa. ⚽ Brian Mbeumo scored, assisted by Ibrahim Mbaye. ⚽ Ibrahim Mbaye scored f",
   "394003": "Late Aston Villa equalizer against Crystal Palace  ⚽ Ibrahim Mbaye scored in the 90+6th minute as Aston Villa drew 3-3 with Crystal Palace.",
   "394004": "Aston Villa third goal  • The complete third goal for Aston Villa.",
-  "394005": "Inter Milan face Frosinone away in Serie A  • Inter Milan visit Frosinone at the Stadio Benito Stirpe in round 14 of Serie A."
+  "394005": "Inter Milan face Frosinone away in Serie A  • Inter Milan visit Frosinone at the Stadio Benito Stirpe in round 14 of Serie A.",
+  "394006": "Inter Milan concede first against Frosinone  • Frosinone opened the scoring against Inter Milan through Faris Moumbagna",
+  "394007": "Early goal conceded  • They conceded in the 1st minute.",
+  "394008": "Goal for Bruno  ⚽ Bruno scored.",
+  "394009": "Manchester United score third  • Manchester United scored their third goal.",
+  "394010": "Red Devils seal the win",
+  "394011": "Manchester United extend lead against Coventry City  • ⚽ Bruno Fernandes scored the third goal for Manchester United in the 30th minute, ass",
+  "394012": "Dalot assist  • Diogo Dalot provided an assist.",
+  "394013": "Third goal for Manchester United  • The third goal for Manchester United.",
+  "394014": "Inter Milan equalize  • Inter Milan score to make it level",
+  "394015": "Marcus Thuram scores, assisted by Dimarco"
  },
  "sent_recent": {
-  "393776": {
-   "msg_id": 17184,
-   "is_media": false,
-   "src_hash": "76e1d4cd0545",
-   "body_hash": "36937ea1f3c8"
-  },
-  "393777": {
-   "msg_id": 17185,
-   "is_media": false,
-   "src_hash": "bdd47208ced5",
-   "body_hash": "e8b50a61b085"
-  },
-  "393778": {
-   "msg_id": 17186,
-   "is_media": true,
-   "src_hash": "80767b5f4b7d",
-   "body_hash": "d9717d44990a"
-  },
-  "393779": {
-   "msg_id": 17187,
-   "is_media": true,
-   "src_hash": "2722fb2e5872",
-   "body_hash": "2f9e60e694b3"
-  },
-  "393780": {
-   "msg_id": 17188,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393781": {
-   "msg_id": 17189,
-   "is_media": false,
-   "src_hash": "688759b0f193",
-   "body_hash": "8882f68de415"
-  },
-  "393782": {
-   "msg_id": 17190,
-   "is_media": false,
-   "src_hash": "dfcfdd4d4ead",
-   "body_hash": "99c623fc6a16"
-  },
-  "393783": {
-   "msg_id": 17191,
-   "is_media": false,
-   "src_hash": "760f3987bad6",
-   "body_hash": "5435e23aed04"
-  },
-  "393784": {
-   "msg_id": 17192,
-   "is_media": false,
-   "src_hash": "12d66934afb2",
-   "body_hash": "845526c36324"
-  },
-  "393785": {
-   "msg_id": 17193,
-   "is_media": false,
-   "src_hash": "093be4f03de7",
-   "body_hash": "500f01111f00"
-  },
   "393786": {
    "msg_id": 17194,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "88daa0e98703",
    "body_hash": "0001aa633ad2"
+  },
+  "394006": {
+   "msg_id": 17402,
+   "is_media": false,
+   "src_hash": "4219f427cfb6",
+   "body_hash": "42c253e5f245"
+  },
+  "394007": {
+   "msg_id": 17403,
+   "is_media": false,
+   "src_hash": "041b49bb1e30",
+   "body_hash": "e75d9c968a8f"
+  },
+  "394008": {
+   "msg_id": 17404,
+   "is_media": false,
+   "src_hash": "1594c52b6fbf",
+   "body_hash": "ece4e976dd3a"
+  },
+  "394009": {
+   "msg_id": 17405,
+   "is_media": false,
+   "src_hash": "a5ed161b327e",
+   "body_hash": "eec97361a303"
+  },
+  "394010": {
+   "msg_id": 17406,
+   "is_media": false,
+   "src_hash": "b01310fff69e",
+   "body_hash": "3056179e5ae6"
+  },
+  "394011": {
+   "msg_id": 17407,
+   "is_media": true,
+   "src_hash": "c28f09ad9af6",
+   "body_hash": "4051a1e6f365"
+  },
+  "394012": {
+   "msg_id": 17408,
+   "is_media": false,
+   "src_hash": "cf49beadeaf7",
+   "body_hash": "9f5042672c23"
+  },
+  "394013": {
+   "msg_id": 17409,
+   "is_media": true,
+   "src_hash": "e03f895d9a5c",
+   "body_hash": "3dae86fcf2bc"
+  },
+  "394014": {
+   "msg_id": 17410,
+   "is_media": false,
+   "src_hash": "60f0a1a2a1d6",
+   "body_hash": "7de4e5a8dca5"
+  },
+  "394015": {
+   "msg_id": 17411,
+   "is_media": false,
+   "src_hash": "adee5ef702c4",
+   "body_hash": "747248c4d27d"
   }
  },
  "daily_clubs": {
