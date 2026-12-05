@@ -1,10 +1,6 @@
 {
- "offside": 394058,
+ "offside": 394060,
  "seen": [
-  "e7ab3900c017",
-  "3c1426d405f9",
-  "98b41db081f2",
-  "2ab6479b84a5",
   "6e98acf17abf",
   "88314056b164",
   "d7a2028d00a6",
@@ -300,14 +296,16 @@
   "034ce0a70802",
   "5872467dbfe9",
   "a45d206750d6",
-  "d73f597b1289"
+  "d73f597b1289",
+  "198267f2ba0e",
+  "52c276b01475",
+  "58e4d0d2456e",
+  "a6067df9872f"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393823": 17234,
-  "393824": 17235,
   "393826": 17236,
   "393827": 17237,
   "393828": 17238,
@@ -505,7 +503,9 @@
   "394055": 17448,
   "394056": 17449,
   "394057": 17450,
-  "394058": 17451
+  "394058": 17451,
+  "394059": 17452,
+  "394060": 17453
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
@@ -554,16 +554,9 @@
   }
  },
  "unknown_ar_names": {
-  "داريو": 1796485300,
-  "اوسوريو": 1796485300,
-  "انهاء رايع": 1796485292,
-  "بطل العالم": 1796485292,
-  "يضاعف النتيجه": 1796485292,
-  "انهاء": 1796485292,
-  "العالم": 1796485292,
-  "نهايه": 1796486178,
-  "الممتاز": 1796486178,
-  "الجوله": 1796486178,
+  "نهايه": 1796494883,
+  "الممتاز": 1796494883,
+  "الجوله": 1796494883,
   "ابسويتش تاون": 1796491044,
   "نيكو الفيدي": 1796490691,
   "الثالث": 1796492851,
@@ -638,7 +631,7 @@
   "فرانك": 1796490698,
   "الرابع": 1796493127,
   "نهايه المباراه": 1796491147,
-  "الجوله الرابعه": 1796493165,
+  "الجوله الرابعه": 1796494883,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -753,7 +746,14 @@
   "براندون توماس": 1796494584,
   "لامنس": 1796494584,
   "يتصدي": 1796494584,
-  "لتسديده": 1796494584
+  "لتسديده": 1796494584,
+  "يركض علي": 1796494891,
+  "التماس للاعتراض": 1796494891,
+  "علي عدم": 1796494891,
+  "السماح لدي": 1796494891,
+  "ليخت بالعوده": 1796494891,
+  "الي ارض": 1796494891,
+  "الرابعه": 1796494883
  },
  "match_glossary": {
   "Rodrigo Muniz": 1796334791.628365,
@@ -919,7 +919,7 @@
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796493454.1196718,
   "Leon Goretzka": 1796487696.7191565,
-  "Nottingham Forest": 1796492848.0094736,
+  "Nottingham Forest": 1796494887.7411056,
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796490693.756862,
   "Mohamed Amine Belloumi": 1796488315.013665,
@@ -946,7 +946,7 @@
   "Disallowed Manchester United": 1796492412.7638733,
   "Tomas Bobcek": 1796493167.8329327,
   "Premier League Round": 1796492848.0094736,
-  "Hove Albion": 1796492848.0094736,
+  "Hove Albion": 1796494887.7411056,
   "City Ground": 1796492848.0094736,
   "Amer Al-Khudairi": 1796492848.0094736,
   "Jack Rudoni": 1796493421.8168957,
@@ -958,8 +958,6 @@
   "Brandon Thomas-Asante": 1796494586.8375716
  },
  "parent_en": {
-  "393819": "Chelsea close to a second  • Alisson made a crucial save to deny Chelsea their second goal.",
-  "393820": "Chavarría shot wins corner for Blues  • Chavarría's shot goes out for a corner.",
   "393821": "Brilliant save by Alisson Becker  • Alisson Becker pulled off an excellent save.",
   "393822": "Alisson makes a save",
   "393823": "Chelsea lead Liverpool at half-time  • Chelsea 1-0 Liverpool at the break ⚽ Moisés Caicedo scored, assisted by Pedro Neto.",
@@ -1157,21 +1155,11 @@
   "394055": "Senne Lammens makes crucial save  • Senne Lammens denies Brandon Thomas-Asante with a vital block.",
   "394056": "Coventry City close to scoring",
   "394057": "Coventry City miss glorious chance for second  • Clark bizarrely misses a golden opportunity for Coventry City's second.",
-  "394058": "Coventry City miss a chance for the second goal • Coventry City missed a chance to score their second goal."
+  "394058": "Coventry City miss a chance for the second goal • Coventry City missed a chance to score their second goal.",
+  "394059": "Half-time score in the Premier League  • Nottingham Forest 0-0 Brighton & Hove Albion",
+  "394060": "Pochettino booked for technical area protest  • Pochettino sprinted down the touchline to protest Matthijs de Ligt being denied a swift retu"
  },
  "sent_recent": {
-  "393823": {
-   "msg_id": 17234,
-   "is_media": true,
-   "src_hash": "5fa50d0ae3be",
-   "body_hash": "1e41870c22b7"
-  },
-  "393824": {
-   "msg_id": 17235,
-   "is_media": true,
-   "src_hash": "5c6f0402fedb",
-   "body_hash": "31af51eceb03"
-  },
   "393826": {
    "msg_id": 17236,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "a45d206750d6",
    "body_hash": "d73f597b1289"
+  },
+  "394059": {
+   "msg_id": 17452,
+   "is_media": true,
+   "src_hash": "198267f2ba0e",
+   "body_hash": "52c276b01475"
+  },
+  "394060": {
+   "msg_id": 17453,
+   "is_media": true,
+   "src_hash": "58e4d0d2456e",
+   "body_hash": "a6067df9872f"
   }
  },
  "daily_clubs": {
