@@ -1,10 +1,6 @@
 {
- "offside": 394105,
+ "offside": 394107,
  "seen": [
-  "642cc4705ccf",
-  "26b063fc5b4b",
-  "fb6e4f8da518",
-  "512ce9e26027",
   "efb5da654e58",
   "f165b5a077e0",
   "9dfe899c91c5",
@@ -300,14 +296,16 @@
   "a3758f3b111a",
   "d78c5fff074f",
   "66147ef7f40c",
-  "a217777e3d63"
+  "a217777e3d63",
+  "5a1062819a34",
+  "792777a25550",
+  "75cb1ab3d3c6",
+  "01f504a547f8"
  ],
  "seo_msg": 17499,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393879": 17283,
-  "393880": 17284,
   "393881": 17285,
   "393882": 17286,
   "393883": 17287,
@@ -505,7 +503,9 @@
   "394102": 17495,
   "394103": 17496,
   "394104": 17497,
-  "394105": 17498
+  "394105": 17498,
+  "394106": 17501,
+  "394107": 17502
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 14,
+   "ok": 15,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بريان مادجو": 1796491147,
-  "سيناريو قاسي": 1796491123,
-  "جدا علي": 1796491123,
   "بعد التقدم": 1796491123,
   "سيناريو": 1796491123,
   "جماهير": 1796491123,
@@ -576,7 +573,7 @@
   "حسموها": 1796491596,
   "جول \r\n\r\nبرونو": 1796491586,
   "الدقيقه الاولي": 1796491581,
-  "الدقيقه": 1796492865,
+  "الدقيقه": 1796501800,
   "الاولي": 1796491581,
   "يسسجلون": 1796491581,
   "فارس غجميس": 1796491575,
@@ -715,9 +712,9 @@
   "الرسميه": 1796498485,
   "لمواجهه": 1796497883,
   "ليتشي": 1796500878,
-  "سيلتا": 1796498493,
+  "سيلتا": 1796501800,
   "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796501185,
+  "سيلتا فيغو": 1796501800,
   "نهايه": 1796498781,
   "الممتاز": 1796500907,
   "الجوله": 1796498781,
@@ -752,8 +749,11 @@
   "اكتسبها": 1796501497,
   "اديمي": 1796501497,
   "تسبب بها": 1796501492,
-  "ماركوس": 1796501492,
-  "البرسسا": 1796501486
+  "ماركوس": 1796501794,
+  "البرسسا": 1796501486,
+  "يلغي كذلك": 1796501794,
+  "الانذار علي": 1796501794,
+  "الانذار": 1796501794
  },
  "match_glossary": {
   "Bayern Munich Lewandowski": 1796376690.984101,
@@ -948,18 +948,16 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796501189.8907275,
+  "Celta Vigo": 1796501801.4557922,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796500619.3127005,
   "Gtech Community Stadium": 1796500909.483055,
   "Willem Geubbels": 1796500902.898002,
   "Spotify Camp Nou": 1796501189.8907275,
-  "Marcos Alonso": 1796501493.0296564
+  "Marcos Alonso": 1796501796.4836366
  },
  "parent_en": {
-  "393874": "Chelsea double lead against Liverpool  • Emmanuel Emegha scored the second goal for Chelsea against Liverpool in the 82nd minute to make it ",
-  "393875": "Substitutions made in the 83rd minute  • Araújo and Wirtz came off for Gómez and Ngumoha in the 83rd minute.",
   "393877": "Substitutions in the 83rd minute  • Estêvão and Valentín Barco came on for Neto and Palmer.",
   "393878": "Yellow card for Víctor Muñoz",
   "393879": "joule",
@@ -1157,21 +1155,11 @@
   "394101": "Referee checking the incident. 🚨",
   "394103": "Referee reviews the incident on the monitor  • The referee is heading over to check the pitchside monitor.",
   "394104": "Referee rules out the penalty  • The referee reviews the incident and overturns the penalty kick.",
-  "394105": "Barcelona penalty appeal waved away  • No penalty was awarded to Barcelona."
+  "394105": "Barcelona penalty appeal waved away  • No penalty was awarded to Barcelona.",
+  "394106": "Marcos Alonso yellow card overturned",
+  "394107": "Barcelona and Celta Vigo deadlocked early  • 10th minute: Barcelona 0-0 Celta Vigo."
  },
  "sent_recent": {
-  "393879": {
-   "msg_id": 17283,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "s:c7bc9bc7d04d"
-  },
-  "393880": {
-   "msg_id": 17284,
-   "is_media": false,
-   "src_hash": "38fc54e5bcd5",
-   "body_hash": "s:d139ddba6375"
-  },
   "393881": {
    "msg_id": 17285,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "66147ef7f40c",
    "body_hash": "a217777e3d63"
+  },
+  "394106": {
+   "msg_id": 17501,
+   "is_media": false,
+   "src_hash": "5a1062819a34",
+   "body_hash": "792777a25550"
+  },
+  "394107": {
+   "msg_id": 17502,
+   "is_media": false,
+   "src_hash": "75cb1ab3d3c6",
+   "body_hash": "01f504a547f8"
   }
  },
  "daily_clubs": {
