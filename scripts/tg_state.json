@@ -1,14 +1,6 @@
 {
- "offside": 394079,
+ "offside": 394083,
  "seen": [
-  "99d0d88dcbd5",
-  "acbdacddc517",
-  "dcced4919f23",
-  "9b5bde27b709",
-  "3488dad210ad",
-  "dada6e28db58",
-  "cf6ebba19162",
-  "63fe3da56d31",
   "b11925cd3f94",
   "c22ebfcf7e25",
   "6e531926ebd3",
@@ -300,16 +292,20 @@
   "96abc8c09e8a",
   "4a96ec573479",
   "2ef1df4f727f",
-  "0dbbdba8a760"
+  "0dbbdba8a760",
+  "ef83cc33db0c",
+  "240292eb0023",
+  "9f2a57461d50",
+  "c37806b92837",
+  "7028b5557d58",
+  "f4501c7502ec",
+  "abaa46c8d6b1",
+  "16e951f25827"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393847": 17253,
-  "393848": 17254,
-  "393849": 17255,
-  "393850": 17256,
   "393851": 17257,
   "393852": 17260,
   "393854": 17261,
@@ -505,7 +501,11 @@
   "394076": 17467,
   "394077": 17468,
   "394078": 17469,
-  "394079": 17470
+  "394079": 17470,
+  "394080": 17473,
+  "394081": 17474,
+  "394082": 17475,
+  "394083": 17476
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 46,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست جاكك": 1796488343,
-  "كلارك": 1796494621,
-  "فلورنتيينو لويس": 1796488339,
-  "فلورنتيينو": 1796488339,
-  "محمد بلومي": 1796488290,
-  "بلومي": 1796488290,
-  "ابسويتش": 1796491044,
-  "فلورنتينو لويس": 1796490691,
-  "جاك كلارك": 1796488591,
   "التعادل": 1796497014,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796492845,
@@ -592,8 +583,8 @@
   "توماس": 1796492861,
   "فرانك": 1796490698,
   "الرابع": 1796495197,
-  "نهايه المباراه": 1796495787,
-  "الجوله الرابعه": 1796495787,
+  "نهايه المباراه": 1796497314,
+  "الجوله الرابعه": 1796497314,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -633,7 +624,7 @@
   "يسسجلون": 1796491581,
   "فارس غجميس": 1796491575,
   "غجميس": 1796491575,
-  "صاروخيه": 1796492498,
+  "صاروخيه": 1796497288,
   "الغابوني": 1796492498,
   "ايونو": 1796492494,
   "كادت ماغواير": 1796492458,
@@ -642,7 +633,7 @@
   "ماغواير \r\n\r\nكانت": 1796492443,
   "اسيست برونو": 1796492443,
   "راشورث": 1796492443,
-  "يتصددي": 1796492443,
+  "يتصددي": 1796497288,
   "للرابع": 1796492443,
   "لازم يوصل": 1796492442,
   "لكل شاب": 1796492442,
@@ -674,9 +665,9 @@
   "علامه الجزاء": 1796493171,
   "علامه": 1796493171,
   "الجزاء": 1796493171,
-  "فارس قدجيميس": 1796493165,
-  "اليسو زيربين": 1796493165,
-  "توماس بوبوتشيك": 1796493165,
+  "فارس قدجيميس": 1796497314,
+  "اليسو زيربين": 1796497314,
+  "توماس بوبوتشيك": 1796497314,
   "اليسسو زيربين": 1796493159,
   "اليسسو": 1796493159,
   "زيربين": 1796493159,
@@ -699,7 +690,7 @@
   "فرصه برونو": 1796494297,
   "الخامس فروزينوني": 1796494290,
   "لكن تسلل": 1796494290,
-  "الخامس": 1796494290,
+  "الخامس": 1796497283,
   "لكوفنتري بغرابه": 1796494621,
   "بغرابه": 1796494621,
   "كادت كوفنتري": 1796494592,
@@ -753,13 +744,18 @@
   "فرانشيسكو بيو": 1796497017,
   "فرانشيسكو": 1796497017,
   "لويس هنرييكي": 1796497001,
-  "هنرييكي": 1796497001
+  "هنرييكي": 1796497001,
+  "تصديات لبالميساني": 1796497292,
+  "تصديات": 1796497292,
+  "لبالميساني": 1796497292,
+  "الليله": 1796497292,
+  "صاروخيه يتصددي": 1796497288,
+  "لها بالميساني": 1796497288,
+  "بالميساني": 1796497288,
+  "الخامس يضيع": 1796497283,
+  "سبينس": 1796497283
  },
  "match_glossary": {
-  "Omar Marmoush": 1796339183.772375,
-  "Dangerous Tottenham": 1796334117.6113894,
-  "Hellas Verona": 1796335039.0216854,
-  "Ronald Araújo": 1796336851.927352,
   "Ronald Araújo's": 1796336851.927352,
   "Cesc Fàbregas": 1796373098.4791656,
   "Premier League Hall": 1796373098.4791656,
@@ -905,7 +901,7 @@
   "Gustavo Fariella": 1796486497.0803761,
   "Ricardo Mangas": 1796486497.0803761,
   "Dani Mota": 1796486497.0803761,
-  "Inter Milan": 1796493167.8329327,
+  "Inter Milan": 1796497318.1324134,
   "Nicolás Jackson": 1796487696.7191565,
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796493454.1196718,
@@ -928,7 +924,7 @@
   "Stadio Benito Stirpe": 1796491526.887223,
   "Late Aston Villa": 1796491200.5950139,
   "Brian Mbeumo": 1796491150.8061993,
-  "Marcus Thuram": 1796493167.8329327,
+  "Marcus Thuram": 1796497318.1324134,
   "Diogo Dalot": 1796495791.263264,
   "Red Devils": 1796491596.5355966,
   "Faris Moumbagna": 1796492194.5847547,
@@ -955,13 +951,13 @@
   "Morgan Gibbs-White": 1796496407.318753,
   "The Italian": 1796497026.0775862,
   "Francesco Pio Esposito": 1796497018.4175107,
-  "Luis Henrique": 1796497003.8411489
+  "Luis Henrique": 1796497003.8411489,
+  "Fares Kadhimis": 1796497318.1324134,
+  "Alessio Zerbin": 1796497318.1324134,
+  "Antony Uyonuo": 1796497318.1324134,
+  "Thomas Bobusic": 1796497318.1324134
  },
  "parent_en": {
-  "393842": "Manchester United and Coventry City lineups unannounced  • Manchester United and Coventry City have not released their starting lineups.",
-  "393843": "Manchester United buses return to Carrington  • Manchester United players and staff returned to the Carrington training ground in their mini",
-  "393844": "Bradley Barcola sent off",
-  "393845": "Second yellow card shown",
   "393847": "Chelsea lead Liverpool at the hour mark  • Chelsea 1-0 Liverpool in the 60th minute • Liverpool are down to ten men",
   "393849": "Substitution at the 61st minute  • Danny Welbeck went off and Emmanuel Emegha came on.",
   "393850": "Emegha's shot flies wide of Alisson  • Emmanuel Emegha's shot was far from Alisson's target.",
@@ -1157,33 +1153,13 @@
   "394076": "Inter draw",
   "394077": "Francesco Pio Esposito",
   "394078": "Never let your guard down until the final whistle",
-  "394079": "Italy talent scores a header against Palmisciano  • The Italian talent scored with a header against Palmisciano."
+  "394079": "Italy talent scores a header against Palmisciano  • The Italian talent scored with a header against Palmisciano.",
+  "394080": "Spence misses fifth chance",
+  "394081": "Balmisani denies thunderbolt  • Balmisani pulls off a save to keep out a powerful strike.",
+  "394082": "Balmisani produces masterclass in goal  • Balmisani made 9 saves tonight.",
+  "394083": "Frosinone 4-4 Inter Milan  ⚽ Fares Kadhimis scored twice, both assisted by Alessio Zerbin. ⚽ Antony Uyonuo scored twice, both assisted by Al"
  },
  "sent_recent": {
-  "393847": {
-   "msg_id": 17253,
-   "is_media": false,
-   "src_hash": "d9e4a77af09d",
-   "body_hash": "489a51234974"
-  },
-  "393848": {
-   "msg_id": 17254,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393849": {
-   "msg_id": 17255,
-   "is_media": false,
-   "src_hash": "be5e2b037e3b",
-   "body_hash": "a7fd3790cb6b"
-  },
-  "393850": {
-   "msg_id": 17256,
-   "is_media": false,
-   "src_hash": "8b9cae281272",
-   "body_hash": "2a1b91040208"
-  },
   "393851": {
    "msg_id": 17257,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "2ef1df4f727f",
    "body_hash": "0dbbdba8a760"
+  },
+  "394080": {
+   "msg_id": 17473,
+   "is_media": false,
+   "src_hash": "ef83cc33db0c",
+   "body_hash": "240292eb0023"
+  },
+  "394081": {
+   "msg_id": 17474,
+   "is_media": false,
+   "src_hash": "9f2a57461d50",
+   "body_hash": "c37806b92837"
+  },
+  "394082": {
+   "msg_id": 17475,
+   "is_media": false,
+   "src_hash": "7028b5557d58",
+   "body_hash": "f4501c7502ec"
+  },
+  "394083": {
+   "msg_id": 17476,
+   "is_media": true,
+   "src_hash": "abaa46c8d6b1",
+   "body_hash": "16e951f25827"
   }
  },
  "daily_clubs": {
