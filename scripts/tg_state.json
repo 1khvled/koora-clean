@@ -1,10 +1,6 @@
 {
- "offside": 394107,
+ "offside": 394109,
  "seen": [
-  "efb5da654e58",
-  "f165b5a077e0",
-  "9dfe899c91c5",
-  "b828b7f97d9f",
   "85de2f017b40",
   "ef2f693c1e16",
   "3eb618ebfbcb",
@@ -300,14 +296,16 @@
   "5a1062819a34",
   "792777a25550",
   "75cb1ab3d3c6",
-  "01f504a547f8"
+  "01f504a547f8",
+  "d7ea098c0698",
+  "bef27011c015",
+  "7f68e5f979a2",
+  "9c675944eb52"
  ],
  "seo_msg": 17499,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393881": 17285,
-  "393882": 17286,
   "393883": 17287,
   "393884": 17288,
   "393885": 17289,
@@ -505,7 +503,9 @@
   "394104": 17497,
   "394105": 17498,
   "394106": 17501,
-  "394107": 17502
+  "394107": 17502,
+  "394108": 17503,
+  "394109": 17504
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد التقدم": 1796491123,
-  "سيناريو": 1796491123,
-  "جماهير": 1796491123,
-  "التقدم": 1796491123,
-  "وكانه كان": 1796491117,
   "يعلم الدنماركي": 1796491117,
   "وكانه": 1796491117,
   "الدنماركي": 1796491117,
@@ -753,7 +748,12 @@
   "البرسسا": 1796501486,
   "يلغي كذلك": 1796501794,
   "الانذار علي": 1796501794,
-  "الانذار": 1796501794
+  "الانذار": 1796501794,
+  "بعيده": 1796502087,
+  "يسد قويه": 1796502082,
+  "لكن تمرر": 1796502082,
+  "فوق المرمي": 1796502082,
+  "المرمي": 1796502082
  },
  "match_glossary": {
   "Bayern Munich Lewandowski": 1796376690.984101,
@@ -958,8 +958,6 @@
   "Marcos Alonso": 1796501796.4836366
  },
  "parent_en": {
-  "393877": "Substitutions in the 83rd minute  • Estêvão and Valentín Barco came on for Neto and Palmer.",
-  "393878": "Yellow card for Víctor Muñoz",
   "393879": "joule",
   "393880": "Estêvão",
   "393881": "Substitutes seal the win with a third  • The substitute brilliantly scored the third goal to wrap up the match.",
@@ -1157,21 +1155,11 @@
   "394104": "Referee rules out the penalty  • The referee reviews the incident and overturns the penalty kick.",
   "394105": "Barcelona penalty appeal waved away  • No penalty was awarded to Barcelona.",
   "394106": "Marcos Alonso yellow card overturned",
-  "394107": "Barcelona and Celta Vigo deadlocked early  • 10th minute: Barcelona 0-0 Celta Vigo."
+  "394107": "Barcelona and Celta Vigo deadlocked early  • 10th minute: Barcelona 0-0 Celta Vigo.",
+  "394108": "Rodri fires over the bar  • Rodri unleashed a powerful shot that went just over the crossbar.",
+  "394109": "Rodri effort flies wide  • Rodri missed with a long-range shot."
  },
  "sent_recent": {
-  "393881": {
-   "msg_id": 17285,
-   "is_media": false,
-   "src_hash": "29ed82f27611",
-   "body_hash": "850b0bafc400"
-  },
-  "393882": {
-   "msg_id": 17286,
-   "is_media": false,
-   "src_hash": "8683c0b89ba4",
-   "body_hash": "d402b780aa0e"
-  },
   "393883": {
    "msg_id": 17287,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "75cb1ab3d3c6",
    "body_hash": "01f504a547f8"
+  },
+  "394108": {
+   "msg_id": 17503,
+   "is_media": false,
+   "src_hash": "d7ea098c0698",
+   "body_hash": "bef27011c015"
+  },
+  "394109": {
+   "msg_id": 17504,
+   "is_media": true,
+   "src_hash": "7f68e5f979a2",
+   "body_hash": "9c675944eb52"
   }
  },
  "daily_clubs": {
