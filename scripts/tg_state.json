@@ -1,14 +1,6 @@
 {
- "offside": 393860,
+ "offside": 393866,
  "seen": [
-  "fcc89b7dc98b",
-  "09966be011c4",
-  "9cd279696f12",
-  "704eec1c7d6f",
-  "0cb8732829dc",
-  "5366854df76e",
-  "d826ffd4af36",
-  "d169c6b53c48",
   "a6f02443aee4",
   "38f82730e750",
   "bbca2790f129",
@@ -300,16 +292,20 @@
   "4c063a549221",
   "d338173a24f8",
   "1326aec1de7e",
-  "aa2769206b6e"
+  "aa2769206b6e",
+  "804aacb48d0b",
+  "8fe7322ab502",
+  "90413f0334b4",
+  "aa2e2b448098",
+  "487a3ad3778b",
+  "8141fa650b33",
+  "f7d59fe833f6",
+  "b78958fa0607"
  ],
  "seo_msg": 17258,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393620": 17043,
-  "393621": 17044,
-  "393622": 17045,
-  "393624": 17046,
   "393625": 17047,
   "393626": 17048,
   "393627": 17049,
@@ -505,7 +501,11 @@
   "393856": 17263,
   "393857": 17264,
   "393858": 17265,
-  "393859": 17266
+  "393859": 17266,
+  "393861": 17267,
+  "393862": 17268,
+  "393864": 17269,
+  "393865": 17270
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 6
+   "ok": 46,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نزول الطاقم": 1796474807,
-  "الطبي ارضيه": 1796474807,
-  "الملعب لتلقي": 1796474807,
-  "العلاج\r\n\r\nيخرج": 1796474807,
-  "دقيقه الان": 1796474807,
-  "اتشيمبونغ": 1796474801,
-  "انذاار": 1796478408,
   "تصويببهه نييتتو": 1796474788,
   "تصطدم بالدفااع": 1796474788,
   "نييتتو": 1796474788,
@@ -623,7 +616,7 @@
   "يعتبر": 1796476879,
   "خطيره مونيوث": 1796476615,
   "مونيوث": 1796476615,
-  "تصويببهه": 1796479585,
+  "تصويببهه": 1796479873,
   "تصويببهه باركولا": 1796476610,
   "كانت اسيسست": 1796476593,
   "تصويببهه مونييوث": 1796476582,
@@ -638,11 +631,11 @@
   "ركنييه": 1796476941,
   "للبلوز": 1796476941,
   "ككاد الثثاني": 1796476937,
-  "الثثاني": 1796476937,
+  "الثثاني": 1796479887,
   "يتصصدي": 1796476937,
   "تسديده": 1796479607,
   "مرمي ديببو": 1796476903,
-  "ديببو": 1796476903,
+  "ديببو": 1796479873,
   "علي التنفييذ": 1796476898,
   "التنفييذ": 1796476898,
   "خطا قرييب": 1796476892,
@@ -724,10 +717,10 @@
   "خروج داني": 1796479047,
   "دخول ايامانويل": 1796479047,
   "ايامانويل": 1796479047,
-  "اميغا": 1796479324,
+  "اميغا": 1796479887,
   "الان بعشره": 1796479015,
   "لاعبين فقط": 1796479015,
-  "الدقيقه": 1796479015,
+  "الدقيقه": 1796479878,
   "بعشره": 1796479015,
   "لاعبين": 1796479015,
   "يتحصل الانذار": 1796479006,
@@ -753,7 +746,14 @@
   "ثاني الاهداف": 1796479592,
   "البرازيلي": 1796479592,
   "الريدز": 1796479592,
-  "الاهداف": 1796479592
+  "الاهداف": 1796479592,
+  "اميغا اضاع": 1796479887,
+  "الثثاني اممام": 1796479887,
+  "اممام": 1796479887,
+  "ضضااع": 1796479883,
+  "تصويببهه سوبسسلاي": 1796479873,
+  "سهله عند": 1796479873,
+  "سوبسسلاي": 1796479873
  },
  "match_glossary": {
   "Serhou Guirassy": 1796247917.9723234,
@@ -954,14 +954,10 @@
   "Terry Nyoni": 1796479059.5744302,
   "Lewis Koumas": 1796479059.5744302,
   "Emmanuel Emegha's": 1796479055.1610837,
-  "Emmanuel Emegha": 1796479326.364983,
+  "Emmanuel Emegha": 1796479888.338972,
   "Disallowed Chelsea": 1796479291.1125062
  },
  "parent_en": {
-  "393603": "Match dates announced  • Matches will be played from 15 to 17 December. • Fixtures take place at the lower-ranked team's stadium provided it",
-  "393605": "Al-Khaleej vs Al-Ittihad: Match Kick-off  • Al-Khaleej face Al-Ittihad in the 14th round of the Saudi Pro League. • Broadcast on Thmanyah 1 ",
-  "393606": "Al-Khaleej 1-0 Al-Ittihad  ⚽ Ahmed Asiri scored the first goal for Al-Khaleej.",
-  "393607": "Danilo Pereira scores an own goal",
   "393608": "Al-Ittihad draw with Al-Khaleej  • Youssef En-Nesyri scored for Al-Ittihad against Al-Khaleej [1-1].",
   "393609": "Al-Khaleej take early lead against Al-Ittihad  • Danilo Pereira scored an own goal in the 10th minute to give Al-Khaleej a 1-0 lead against ",
   "393610": "En-Nesyri equalizes for Al-Ittihad against Al-Khaleej  • 15th-minute equalizer for Al-Ittihad against Al-Khaleej [1-1] ⚽ Youssef En-Nesyri s",
@@ -1157,33 +1153,13 @@
   "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside.",
   "393857": "Rogers shot saved by Alisson",
   "393858": "Brazilian saves the Reds from a second goal",
-  "393859": "Substitution and 73rd-minute goal update  • A substitution was made in the 73rd minute, with Gusto replacing Balestra."
+  "393859": "Substitution and 73rd-minute goal update  • A substitution was made in the 73rd minute, with Gusto replacing Balestra.",
+  "393861": "Easy save by Debbu from Szoboszlai shot • Szoboszlai's weak shot was comfortably saved by Debbu.",
+  "393862": "Chelsea lead Liverpool at Anfield  • ⚽️ Chelsea scored in the 75th minute to lead Liverpool 1-0.",
+  "393864": "Chelsea miss second goal  • Chelsea missed a chance for their second goal.",
+  "393865": "Emmanuel Emegha misses chance against Alisson"
  },
  "sent_recent": {
-  "393620": {
-   "msg_id": 17043,
-   "is_media": false,
-   "src_hash": "9fac6e746e06",
-   "body_hash": "3739c6a3828c"
-  },
-  "393621": {
-   "msg_id": 17044,
-   "is_media": true,
-   "src_hash": "0e6060d3a849",
-   "body_hash": "bafabae674e2"
-  },
-  "393622": {
-   "msg_id": 17045,
-   "is_media": true,
-   "src_hash": "297f988d8243",
-   "body_hash": "eaa309ee1672"
-  },
-  "393624": {
-   "msg_id": 17046,
-   "is_media": true,
-   "src_hash": "6fc250bbe9de",
-   "body_hash": "75b91d5ab070"
-  },
   "393625": {
    "msg_id": 17047,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "1326aec1de7e",
    "body_hash": "aa2769206b6e"
+  },
+  "393861": {
+   "msg_id": 17267,
+   "is_media": false,
+   "src_hash": "804aacb48d0b",
+   "body_hash": "8fe7322ab502"
+  },
+  "393862": {
+   "msg_id": 17268,
+   "is_media": false,
+   "src_hash": "90413f0334b4",
+   "body_hash": "aa2e2b448098"
+  },
+  "393864": {
+   "msg_id": 17269,
+   "is_media": false,
+   "src_hash": "487a3ad3778b",
+   "body_hash": "8141fa650b33"
+  },
+  "393865": {
+   "msg_id": 17270,
+   "is_media": false,
+   "src_hash": "f7d59fe833f6",
+   "body_hash": "b78958fa0607"
   }
  },
  "daily_clubs": {
