@@ -1,10 +1,6 @@
 {
- "offside": 394047,
+ "offside": 394051,
  "seen": [
-  "a7ec4ee61388",
-  "b4a83418f63d",
-  "3076ab013ec1",
-  "8ed0489ba038",
   "4d250d69d8d0",
   "dc013c294329",
   "f50e06139e07",
@@ -300,14 +296,16 @@
   "eaa3f05e1d1d",
   "c1eee2f698cc",
   "89aa1f945c6b",
-  "eb1eaf788548"
+  "eb1eaf788548",
+  "ef33961a1552",
+  "4a5853c60b8b",
+  "2f181fa453f2",
+  "d31fa744a83a"
  ],
- "seo_msg": 17422,
+ "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393815": 17226,
-  "393816": 17227,
   "393817": 17228,
   "393818": 17229,
   "393819": 17230,
@@ -505,7 +503,9 @@
   "394044": 17438,
   "394045": 17439,
   "394046": 17440,
-  "394047": 17441
+  "394047": 17441,
+  "394050": 17442,
+  "394051": 17443
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
+   "ok": 39,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد قليل": 1796484394,
-  "جاكوبس": 1796484394,
-  "طريقه": 1796484394,
-  "تنطلق مباراه": 1796484387,
-  "تمام الساعه": 1796484387,
   "مساء بتوقيت": 1796486488,
   "مكه المكرمه": 1796484387,
   "كريس ويلر": 1796484387,
@@ -629,11 +624,11 @@
   "التعادل": 1796491850,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796492845,
-  "كوفنتري سيتي": 1796493093,
+  "كوفنتري سيتي": 1796493387,
   "علي سعيد": 1796488905,
   "برونو": 1796492198,
   "برونو فيرنانديز": 1796493102,
-  "كوفنتري": 1796493176,
+  "كوفنتري": 1796493426,
   "فيرنانديز": 1796492198,
   "اسيسست برونو": 1796489758,
   "اسيسست": 1796490409,
@@ -717,7 +712,7 @@
   "الملغي كامل": 1796492231,
   "يلغي تسلل": 1796492198,
   "كان اسيست": 1796492198,
-  "مبومو": 1796493102,
+  "مبومو": 1796493426,
   "توماس بوبتشييك": 1796492861,
   "بعد خطا": 1796492861,
   "بوبتشييك": 1796492861,
@@ -753,7 +748,12 @@
   "الرابع فروزينوني": 1796493127,
   "مبومو يضيع": 1796493102,
   "الرابع بغرابه": 1796493102,
-  "كانت اسيست": 1796493102
+  "كانت اسيست": 1796493102,
+  "فرصه مبومو": 1796493426,
+  "الضايعه قبل": 1796493426,
+  "الضايعه": 1796493426,
+  "جاك رودني": 1796493387,
+  "رودني": 1796493387
  },
  "match_glossary": {
   "Van Hecke": 1796330521.1550634,
@@ -870,8 +870,8 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796493097.3749003,
-  "Coventry City": 1796493201.7176404,
+  "Manchester United": 1796493421.8168957,
+  "Coventry City": 1796493454.1196718,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
@@ -920,7 +920,7 @@
   "Inter Milan": 1796493167.8329327,
   "Nicolás Jackson": 1796487696.7191565,
   "João Gomes": 1796487696.7191565,
-  "Bryan Mbeumo": 1796493102.62242,
+  "Bryan Mbeumo": 1796493454.1196718,
   "Leon Goretzka": 1796487696.7191565,
   "Nottingham Forest": 1796492848.0094736,
   "Jack Clarke": 1796488621.3239157,
@@ -952,14 +952,12 @@
   "Hove Albion": 1796492848.0094736,
   "City Ground": 1796492848.0094736,
   "Amer Al-Khudairi": 1796492848.0094736,
-  "Jack Rudoni": 1796493172.4279926,
+  "Jack Rudoni": 1796493421.8168957,
   "Alisso Zerbin": 1796493167.8329327,
   "Faris Qadhimis": 1796493167.8329327,
   "Antony Oyono": 1796493167.8329327
  },
  "parent_en": {
-  "393811": "Barcola's shot flies wide",
-  "393812": "Dangerous Muñoz",
   "393813": "One-sided half at Stamford Bridge  • The first half was entirely one-sided, with Liverpool failing to show up at Stamford Bridge.",
   "393814": "First half stoppage time announced  • 4 minutes of added time were signaled at the end of the first half.",
   "393815": "Close call for the Reds as Isak goes again  • Isak nearly scored after a relatively close error by the Reds.",
@@ -1157,21 +1155,11 @@
   "394044": "Alisso Zerbin",
   "394045": "Frosinone 4-1 Inter Milan at halftime  ⚽ Faris Qadhimis scored twice, both assisted by Alisso Zerbin. ⚽ Antony Oyono scored, assisted by Ali",
   "394046": "Coventry City score first  • Jack Rudoni scored for Coventry City from the penalty spot",
-  "394047": "Coventry penalty  • Penalty awarded to Coventry City."
+  "394047": "Coventry penalty  • Penalty awarded to Coventry City.",
+  "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
+  "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal."
  },
  "sent_recent": {
-  "393815": {
-   "msg_id": 17226,
-   "is_media": false,
-   "src_hash": "56129492112c",
-   "body_hash": "bc8ace12d044"
-  },
-  "393816": {
-   "msg_id": 17227,
-   "is_media": false,
-   "src_hash": "0abfb93ccd78",
-   "body_hash": "5a7acb79e023"
-  },
   "393817": {
    "msg_id": 17228,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "89aa1f945c6b",
    "body_hash": "eb1eaf788548"
+  },
+  "394050": {
+   "msg_id": 17442,
+   "is_media": true,
+   "src_hash": "ef33961a1552",
+   "body_hash": "4a5853c60b8b"
+  },
+  "394051": {
+   "msg_id": 17443,
+   "is_media": true,
+   "src_hash": "2f181fa453f2",
+   "body_hash": "d31fa744a83a"
   }
  },
  "daily_clubs": {
