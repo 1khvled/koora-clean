@@ -1,22 +1,6 @@
 {
- "offside": 394096,
+ "offside": 394105,
  "seen": [
-  "58f42aa88af5",
-  "9b78eaa01fff",
-  "264f0ca709ca",
-  "049008ba2c83",
-  "9e0c3f126196",
-  "edb0ed157125",
-  "349f939ce93a",
-  "0f1c0f1eca28",
-  "4c3b954be233",
-  "42c61204159c",
-  "947cadfdd0d1",
-  "9d2a41a25b9f",
-  "c71b2aa0099b",
-  "41bfd570b160",
-  "37273659496b",
-  "ce97167f4b87",
   "642cc4705ccf",
   "26b063fc5b4b",
   "fb6e4f8da518",
@@ -300,21 +284,28 @@
   "2ccce1f39869",
   "95b51cc3eb64",
   "0d7d71a747fd",
-  "820b76285a5f"
+  "820b76285a5f",
+  "d9f09d972c68",
+  "2d8e19e31de5",
+  "8bb1a3ce849d",
+  "1eff94cd68d4",
+  "1ec325fed471",
+  "7bac723045d6",
+  "0d8b0bfe1f19",
+  "47bde8855d7a",
+  "dcca1a16b4aa",
+  "6e9f9726c064",
+  "5ab4032b3561",
+  "36dbdbaabe87",
+  "a3758f3b111a",
+  "d78c5fff074f",
+  "66147ef7f40c",
+  "a217777e3d63"
  ],
- "seo_msg": 17471,
+ "seo_msg": 17499,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393868": 17272,
-  "393870": 17273,
-  "393871": 17274,
-  "393872": 17275,
-  "393873": 17276,
-  "393874": 17277,
-  "393875": 17278,
-  "393877": 17281,
-  "393878": 17282,
   "393879": 17283,
   "393880": 17284,
   "393881": 17285,
@@ -505,7 +496,16 @@
   "394093": 17486,
   "394094": 17487,
   "394095": 17488,
-  "394096": 17489
+  "394096": 17489,
+  "394097": 17490,
+  "394098": 17491,
+  "394099": 17492,
+  "394100": 17493,
+  "394101": 17494,
+  "394102": 17495,
+  "394103": 17496,
+  "394104": 17497,
+  "394105": 17498
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 12
+   "ok": 46,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
+   "ok": 14,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 45
+   "ok": 12,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لوكاس نميتشا": 1796490691,
-  "لوكاس نميشا": 1796491044,
-  "نميشا": 1796491044,
-  "اسيسست نميتشا": 1796490409,
-  "نميتشا": 1796490409,
-  "ثناييه": 1796491021,
-  "ثناييه كالفيرت": 1796490403,
-  "كالفيرت": 1796490403,
-  "دبل اسيسست": 1796490101,
-  "منقوله عبر": 1796500291,
-  "محمد الشامسي": 1796491524,
-  "المباراه": 1796500907,
   "بريان مادجو": 1796491147,
   "سيناريو قاسي": 1796491123,
   "جدا علي": 1796491123,
@@ -753,10 +741,21 @@
   "كويبيلس": 1796500902,
   "الجوله الخامسه": 1796501185,
   "احمد البلوشي": 1796501185,
-  "سبوتيفاي كامب": 1796501185
+  "سبوتيفاي كامب": 1796501185,
+  "يلغي الركله": 1796501580,
+  "الركله": 1796501580,
+  "راح يشوف": 1796501576,
+  "اللقطه": 1796501576,
+  "الشاشه": 1796501576,
+  "يتاكد": 1796501537,
+  "اكتسبها اديمي": 1796501497,
+  "اكتسبها": 1796501497,
+  "اديمي": 1796501497,
+  "تسبب بها": 1796501492,
+  "ماركوس": 1796501492,
+  "البرسسا": 1796501486
  },
  "match_glossary": {
-  "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
   "Robert Lewandowski": 1796376690.984101,
   "Paris Saint-Germain": 1796420506.9633198,
@@ -955,17 +954,10 @@
   "Scott McTominay": 1796500619.3127005,
   "Gtech Community Stadium": 1796500909.483055,
   "Willem Geubbels": 1796500902.898002,
-  "Spotify Camp Nou": 1796501189.8907275
+  "Spotify Camp Nou": 1796501189.8907275,
+  "Marcos Alonso": 1796501493.0296564
  },
  "parent_en": {
-  "393864": "Chelsea miss second goal  • Chelsea missed a chance for their second goal.",
-  "393865": "Emmanuel Emegha misses chance against Alisson",
-  "393867": "Manchester United and Coventry City fixture postponed",
-  "393868": "Acheampong shot narrowly wide  • Acheampong fired a shot just past the post.",
-  "393870": "Emmiiga  ⚽ Emmiiga scored for Coventry City.",
-  "393871": "Chelsea's second goal  • Chelsea scored their second goal.",
-  "393872": "Palmer assist  🅰️ Palmer provided an assist",
-  "393873": "London side wrap it up at Stamford Bridge",
   "393874": "Chelsea double lead against Liverpool  • Emmanuel Emegha scored the second goal for Chelsea against Liverpool in the 82nd minute to make it ",
   "393875": "Substitutions made in the 83rd minute  • Araújo and Wirtz came off for Gómez and Ngumoha in the 83rd minute.",
   "393877": "Substitutions in the 83rd minute  • Estêvão and Valentín Barco came on for Neto and Palmer.",
@@ -1157,63 +1149,17 @@
   "394093": "Goal for Lecce  • Lecce scored their first goal against Napoli",
   "394094": "Willem Geubbels  • Willem Geubbels.",
   "394095": "Brentford vs Manchester City kicks off  • Premier League, Matchday 14, at Gtech Community Stadium. • Broadcast on beIN SPORTS 1 with Khalil ",
-  "394096": "Barcelona face Celta Vigo in La Liga  • Match underway at Spotify Camp Nou in round 15 of La Liga, broadcast on beIN SPORTS 3 with commentar"
+  "394096": "Barcelona face Celta Vigo in La Liga  • Match underway at Spotify Camp Nou in round 15 of La Liga, broadcast on beIN SPORTS 3 with commentar",
+  "394097": "Penalty appeal for Barcelona",
+  "394098": "Marcos Alonso concedes  • Marcos Alonso conceded the foul.",
+  "394099": "Adeyemi wins possession",
+  "394100": "Penalty for Barcelona",
+  "394101": "Referee checking the incident. 🚨",
+  "394103": "Referee reviews the incident on the monitor  • The referee is heading over to check the pitchside monitor.",
+  "394104": "Referee rules out the penalty  • The referee reviews the incident and overturns the penalty kick.",
+  "394105": "Barcelona penalty appeal waved away  • No penalty was awarded to Barcelona."
  },
  "sent_recent": {
-  "393868": {
-   "msg_id": 17272,
-   "is_media": false,
-   "src_hash": "e5c861fe74d8",
-   "body_hash": "f75bc7cb9fb4"
-  },
-  "393870": {
-   "msg_id": 17273,
-   "is_media": false,
-   "src_hash": "s:91c88044078f",
-   "body_hash": "5d2a588f0405"
-  },
-  "393871": {
-   "msg_id": 17274,
-   "is_media": false,
-   "src_hash": "efda31d78256",
-   "body_hash": "87de904a47e8"
-  },
-  "393872": {
-   "msg_id": 17275,
-   "is_media": false,
-   "src_hash": "1a472f89b5ac",
-   "body_hash": "fe851a0ce481"
-  },
-  "393873": {
-   "msg_id": 17276,
-   "is_media": false,
-   "src_hash": "9ffdab84b838",
-   "body_hash": "daef83dff63d"
-  },
-  "393874": {
-   "msg_id": 17277,
-   "is_media": true,
-   "src_hash": "a7ec4ee61388",
-   "body_hash": "b4a83418f63d"
-  },
-  "393875": {
-   "msg_id": 17278,
-   "is_media": false,
-   "src_hash": "3076ab013ec1",
-   "body_hash": "8ed0489ba038"
-  },
-  "393877": {
-   "msg_id": 17281,
-   "is_media": false,
-   "src_hash": "4d250d69d8d0",
-   "body_hash": "dc013c294329"
-  },
-  "393878": {
-   "msg_id": 17282,
-   "is_media": false,
-   "src_hash": "f50e06139e07",
-   "body_hash": "3851d832599e"
-  },
   "393879": {
    "msg_id": 17283,
    "is_media": false,
@@ -2359,6 +2305,60 @@
    "is_media": true,
    "src_hash": "0d7d71a747fd",
    "body_hash": "820b76285a5f"
+  },
+  "394097": {
+   "msg_id": 17490,
+   "is_media": false,
+   "src_hash": "d9f09d972c68",
+   "body_hash": "2d8e19e31de5"
+  },
+  "394098": {
+   "msg_id": 17491,
+   "is_media": false,
+   "src_hash": "8bb1a3ce849d",
+   "body_hash": "1eff94cd68d4"
+  },
+  "394099": {
+   "msg_id": 17492,
+   "is_media": false,
+   "src_hash": "1ec325fed471",
+   "body_hash": "7bac723045d6"
+  },
+  "394100": {
+   "msg_id": 17493,
+   "is_media": true,
+   "src_hash": "0d8b0bfe1f19",
+   "body_hash": "47bde8855d7a"
+  },
+  "394101": {
+   "msg_id": 17494,
+   "is_media": false,
+   "src_hash": "dcca1a16b4aa",
+   "body_hash": "6e9f9726c064"
+  },
+  "394102": {
+   "msg_id": 17495,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394103": {
+   "msg_id": 17496,
+   "is_media": false,
+   "src_hash": "5ab4032b3561",
+   "body_hash": "36dbdbaabe87"
+  },
+  "394104": {
+   "msg_id": 17497,
+   "is_media": false,
+   "src_hash": "a3758f3b111a",
+   "body_hash": "d78c5fff074f"
+  },
+  "394105": {
+   "msg_id": 17498,
+   "is_media": false,
+   "src_hash": "66147ef7f40c",
+   "body_hash": "a217777e3d63"
   }
  },
  "daily_clubs": {
