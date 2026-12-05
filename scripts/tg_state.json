@@ -1,12 +1,6 @@
 {
- "offside": 393928,
+ "offside": 393933,
  "seen": [
-  "733818b7aa40",
-  "fd3284373ee3",
-  "45d7f1356838",
-  "a7805f703b01",
-  "8ea8bb87b61b",
-  "0e5d3cae6bb1",
   "ce2762af032f",
   "d8c977e2dbde",
   "dc27384f7f6c",
@@ -300,16 +294,18 @@
   "9d2a41a25b9f",
   "c71b2aa0099b",
   "41bfd570b160",
-  "37273659496b"
+  "37273659496b",
+  "ce97167f4b87",
+  "642cc4705ccf",
+  "26b063fc5b4b",
+  "fb6e4f8da518",
+  "512ce9e26027",
+  "efb5da654e58"
  ],
  "seo_msg": 17326,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393706": 17112,
-  "393707": 17113,
-  "393708": 17114,
-  "393709": 17115,
   "393710": 17116,
   "393711": 17117,
   "393712": 17118,
@@ -505,7 +501,11 @@
   "393923": 17331,
   "393925": 17332,
   "393927": 17333,
-  "393928": 17334
+  "393928": 17334,
+  "393929": 17335,
+  "393930": 17336,
+  "393931": 17337,
+  "393933": 17338
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 6
+   "ok": 50,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
+   "ok": 12,
    "fail": 48
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 22,
-   "fail": 31
+   "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الانذار": 1796479006,
-  "تشافاريا": 1796479006,
-  "البديل اميغا": 1796479324,
-  "بعد اسيست": 1796479324,
-  "يرفع الرايه": 1796479324,
-  "ويحتسب تسلل": 1796479324,
-  "البديل": 1796480508,
-  "لكن تسلل": 1796479290,
   "ككادت باليسسترا": 1796479283,
   "ككادت": 1796479283,
   "وتصصدي": 1796479585,
@@ -692,7 +684,7 @@
   "حافله فريق": 1796482589,
   "بدايه المباريات": 1796482935,
   "منتصر الازهري": 1796482935,
-  "فيلا بارك": 1796482935,
+  "فيلا بارك": 1796485292,
   "محمد بركات": 1796482935,
   "قطعت حافله": 1796482900,
   "ربع الطريق": 1796482900,
@@ -753,11 +745,17 @@
   "لوكاس غورنا": 1796484999,
   "سوربا توماس": 1796484999,
   "غورنا": 1796484999,
-  "سوربا": 1796484999
+  "سوربا": 1796484999,
+  "داريو اوسوريو": 1796485300,
+  "داريو": 1796485300,
+  "اوسوريو": 1796485300,
+  "انهاء رايع": 1796485292,
+  "بطل العالم": 1796485292,
+  "يضاعف النتيجه": 1796485292,
+  "انهاء": 1796485292,
+  "العالم": 1796485292
  },
  "match_glossary": {
-  "Ademi Keiv": 1796250863.5463285,
-  "Hafiz Draji": 1796250856.9740095,
   "Abou Trika": 1796251370.7354238,
   "Hansi Flick": 1796387218.1000302,
   "Mikel Arteta": 1796251893.2940958,
@@ -896,7 +894,7 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796485025.463281,
+  "Aston Villa": 1796485334.8735754,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
@@ -922,7 +920,7 @@
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796483240.9903657,
-  "Crystal Palace": 1796485025.463281,
+  "Crystal Palace": 1796485624.0258021,
   "Ipswich Town": 1796483240.9903657,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
@@ -939,7 +937,7 @@
   "Steven Railston": 1796482902.2004185,
   "Tyrone Marshall": 1796482591.2960148,
   "Muntaser Al-Azhari": 1796482936.1974504,
-  "Villa Park": 1796482936.1974504,
+  "Villa Park": 1796485294.4594336,
   "Red Army": 1796482902.2004185,
   "Omar Berrada": 1796482896.0943422,
   "Sky Sports": 1796482896.0943422,
@@ -954,13 +952,12 @@
   "Ben Jacobs": 1796484395.3537192,
   "Chris Wheeler": 1796484389.4904485,
   "Lucas Jurna Duth": 1796485021.1560345,
-  "Jérémie Pino": 1796485028.478412,
-  "Sorba Thomas": 1796485021.1560345
+  "Jérémie Pino": 1796485334.8735754,
+  "Sorba Thomas": 1796485021.1560345,
+  "Darío Osorio": 1796485334.8735754,
+  "The Spanish": 1796485294.4594336
  },
  "parent_en": {
-  "393691": "Joul  • Joul scored a goal",
-  "393692": "First goal for Bayern",
-  "393693": "Ulysses",
   "393694": "🥶🥶🥶",
   "393698": "Bayern Munich take early lead against Paderborn  • 11th minute: Michael Olise scored the first goal for Bayern Munich, assisted by Lennart K",
   "393699": "Paderborn hit the crossbar to miss an equalizer • Paderborn missed an equalizer when their effort struck the crossbar.",
@@ -1157,33 +1154,12 @@
   "393923": "Hull City open the scoring against Bournemouth  ⚽ Lucas Jurna Duth scored the opening goal for Hull City against Bournemouth.",
   "393925": "Hull City take the lead against Bournemouth  • Lucas Jurna Duth scored the opening goal for Hull City in the 29th minute, assisted by Sorba ",
   "393927": "Crystal Palace second goal against Aston Villa",
-  "393928": "Jérémie Pino"
+  "393928": "Jérémie Pino",
+  "393929": "Brilliant finish doubles the lead at Villa Park  • The Spanish world champion finished brilliantly to double the lead at Villa Park.",
+  "393930": "Crystal Palace double their lead against Aston Villa  • 35th minute: Second goal for Crystal Palace against Aston Villa [2-0]. ⚽ Jérémie Pin",
+  "393933": "Full replay of the Crystal Palace second goal"
  },
  "sent_recent": {
-  "393706": {
-   "msg_id": 17112,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393707": {
-   "msg_id": 17113,
-   "is_media": true,
-   "src_hash": "c80fe926dc43",
-   "body_hash": "6f7091029e69"
-  },
-  "393708": {
-   "msg_id": 17114,
-   "is_media": false,
-   "src_hash": "0ec17d8e1bf1",
-   "body_hash": "94f1569ff45b"
-  },
-  "393709": {
-   "msg_id": 17115,
-   "is_media": false,
-   "src_hash": "bcd0aac6104f",
-   "body_hash": "ae98b76d7977"
-  },
   "393710": {
    "msg_id": 17116,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "41bfd570b160",
    "body_hash": "37273659496b"
+  },
+  "393929": {
+   "msg_id": 17335,
+   "is_media": false,
+   "src_hash": "ce97167f4b87",
+   "body_hash": "642cc4705ccf"
+  },
+  "393930": {
+   "msg_id": 17336,
+   "is_media": true,
+   "src_hash": "26b063fc5b4b",
+   "body_hash": "fb6e4f8da518"
+  },
+  "393931": {
+   "msg_id": 17337,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393933": {
+   "msg_id": 17338,
+   "is_media": true,
+   "src_hash": "512ce9e26027",
+   "body_hash": "efb5da654e58"
   }
  },
  "daily_clubs": {
