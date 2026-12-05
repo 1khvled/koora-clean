@@ -1,12 +1,6 @@
 {
- "offside": 393919,
+ "offside": 393922,
  "seen": [
-  "7628e4be15ce",
-  "7c872e199055",
-  "3d4f605cdb3b",
-  "54e237362847",
-  "5dd22ba4e264",
-  "ae5beb79ed99",
   "f111149e9617",
   "75634f78adcd",
   "4381be34f082",
@@ -300,15 +294,18 @@
   "6458df499f02",
   "551aac3fe8df",
   "923d9cc3405e",
-  "58f42aa88af5"
+  "58f42aa88af5",
+  "9b78eaa01fff",
+  "264f0ca709ca",
+  "049008ba2c83",
+  "9e0c3f126196",
+  "edb0ed157125",
+  "349f939ce93a"
  ],
  "seo_msg": 17326,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393699": 17103,
-  "393700": 17104,
-  "393701": 17107,
   "393702": 17108,
   "393703": 17109,
   "393704": 17110,
@@ -505,7 +502,10 @@
   "393916": 17322,
   "393917": 17323,
   "393918": 17324,
-  "393919": 17325
+  "393919": 17325,
+  "393920": 17328,
+  "393921": 17329,
+  "393922": 17330
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 7
+   "ok": 46,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينشروا التشكيلات": 1796478714,
-  "وكوفنتري": 1796480169,
-  "ينشروا": 1796478714,
-  "التشكيلات": 1796478714,
-  "ابسويتش تاون": 1796483217,
-  "ابسويتش": 1796483217,
-  "دخول تيري": 1796479058,
-  "لويس كوماس": 1796479058,
-  "نيوني": 1796479058,
-  "كوماس": 1796479058,
-  "تصويببهه امييغا": 1796479054,
-  "امييغا": 1796480197,
-  "مرممي": 1796479054,
-  "خروج داني": 1796479047,
-  "دخول ايامانويل": 1796479047,
-  "ايامانويل": 1796479047,
-  "اميغا": 1796479887,
   "الان بعشره": 1796479015,
   "لاعبين فقط": 1796479015,
   "الدقيقه": 1796480530,
@@ -753,11 +736,26 @@
   "التوالي بعد": 1796483810,
   "لثاني": 1796483810,
   "التوالي": 1796483810,
-  "اسيست اكسيل": 1796483806
+  "اسيست اكسيل": 1796483806,
+  "يتذيل ترتيب": 1796484398,
+  "البريميرليغ الان": 1796484398,
+  "يتذيل": 1796484398,
+  "ترتيب": 1796484398,
+  "البريميرليغ": 1796484398,
+  "طريقه الي": 1796484394,
+  "موعد انطلاق": 1796484394,
+  "المباراه الجديد": 1796484394,
+  "بعد قليل": 1796484394,
+  "جاكوبس": 1796484394,
+  "طريقه": 1796484394,
+  "تنطلق مباراه": 1796484387,
+  "تمام الساعه": 1796484387,
+  "مساء بتوقيت": 1796484387,
+  "مكه المكرمه": 1796484387,
+  "كريس ويلر": 1796484387,
+  "تنطلق": 1796484387
  },
  "match_glossary": {
-  "David Pedri": 1796250113.2650099,
-  "Bruno Fernandes": 1796250066.4098577,
   "Juan García": 1796250491.4981956,
   "Late Atlético Madrid": 1796250470.2751632,
   "Jonathan David": 1796250999.643394,
@@ -905,7 +903,7 @@
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796482896.0943422,
+  "Old Trafford": 1796484395.3537192,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796482936.1974504,
@@ -921,8 +919,8 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796482902.2004185,
-  "Coventry City": 1796480198.3003907,
+  "Manchester United": 1796484400.0001574,
+  "Coventry City": 1796484389.4904485,
   "Hull City": 1796478421.423149,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
@@ -955,12 +953,11 @@
   "Matty Cash": 1796483210.0078678,
   "Crystal Palace's": 1796484082.2177165,
   "Axel Disasi": 1796483842.290051,
-  "Jean-Philippe Mateta": 1796483842.290051
+  "Jean-Philippe Mateta": 1796483842.290051,
+  "Ben Jacobs": 1796484395.3537192,
+  "Chris Wheeler": 1796484389.4904485
  },
  "parent_en": {
-  "393678": "Referee reviewing the incident",
-  "393681": "No penalty given  • No penalty awarded.",
-  "393682": "Abdullah Al-Hamdan misses chance",
   "393683": "Replay of the chance",
   "393684": "Al-Nassr edge Al-Qadsiah 1-0  • ⚽ Cristiano Ronaldo scored, assisted by João Félix.",
   "393688": "Confirmed starting lineups for Bologna and Roma",
@@ -1157,27 +1154,12 @@
   "393916": "Axel Disasi assist  • Axel Disasi provided an assist.",
   "393917": "Scoring in consecutive games following suspension  • He has scored in his second consecutive match since returning from suspension.",
   "393918": "Crystal Palace lead Aston Villa early  • Jean-Philippe Mateta scored the 14th-minute opening goal for Crystal Palace against Aston Villa, as",
-  "393919": "Crystal Palace's first goal confirmed"
+  "393919": "Crystal Palace's first goal confirmed",
+  "393920": "Kick-off time update for Manchester United vs Coventry City  • Manchester United against Coventry City could kick off at 7:30 or 8:00 Mecca ",
+  "393921": "Ben Jacobs provides Manchester United update  • Manchester United are heading to Old Trafford, with a new kickoff time to be announced short",
+  "393922": "Manchester United bottom of the Premier League table"
  },
  "sent_recent": {
-  "393699": {
-   "msg_id": 17103,
-   "is_media": true,
-   "src_hash": "46b34ef5829e",
-   "body_hash": "2fd15d7a803f"
-  },
-  "393700": {
-   "msg_id": 17104,
-   "is_media": true,
-   "src_hash": "9fc2aa5345e5",
-   "body_hash": "3a331d29a3b3"
-  },
-  "393701": {
-   "msg_id": 17107,
-   "is_media": true,
-   "src_hash": "752687928d8a",
-   "body_hash": "4cd462c13cf6"
-  },
   "393702": {
    "msg_id": 17108,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "923d9cc3405e",
    "body_hash": "58f42aa88af5"
+  },
+  "393920": {
+   "msg_id": 17328,
+   "is_media": false,
+   "src_hash": "9b78eaa01fff",
+   "body_hash": "264f0ca709ca"
+  },
+  "393921": {
+   "msg_id": 17329,
+   "is_media": false,
+   "src_hash": "049008ba2c83",
+   "body_hash": "9e0c3f126196"
+  },
+  "393922": {
+   "msg_id": 17330,
+   "is_media": true,
+   "src_hash": "edb0ed157125",
+   "body_hash": "349f939ce93a"
   }
  },
  "daily_clubs": {
