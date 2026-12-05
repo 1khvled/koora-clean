@@ -1,12 +1,6 @@
 {
- "offside": 394092,
+ "offside": 394095,
  "seen": [
-  "b435a5f02bf1",
-  "473192515bcf",
-  "9e4ab09a8bce",
-  "314629ab3a6b",
-  "570126fd7b21",
-  "6458df499f02",
   "551aac3fe8df",
   "923d9cc3405e",
   "58f42aa88af5",
@@ -300,15 +294,18 @@
   "s:a750bcf772d2",
   "5a4e04b46f09",
   "27f7c9018823",
-  "926561174012"
+  "926561174012",
+  "0235f398a0d1",
+  "98151ceabf4e",
+  "947614de3ea4",
+  "a804db868ce2",
+  "2ccce1f39869",
+  "95b51cc3eb64"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393862": 17268,
-  "393864": 17269,
-  "393865": 17270,
   "393867": 17271,
   "393868": 17272,
   "393870": 17273,
@@ -505,7 +502,10 @@
   "394089": 17482,
   "394090": 17483,
   "394091": 17484,
-  "394092": 17485
+  "394092": 17485,
+  "394093": 17486,
+  "394094": 17487,
+  "394095": 17488
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,54 +513,50 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 13
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
-   "fail": 43
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 43
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 33
+   "ok": 24,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 11,
-   "fail": 49
+   "ok": 10,
+   "fail": 41
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 36
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "الرابع يطالب": 1796490698,
-  "بانهاء المباراه": 1796490698,
-  "توماس": 1796492861,
-  "فرانك": 1796490698,
   "الرابع": 1796495197,
   "نهايه المباراه": 1796498781,
-  "الجوله الرابعه": 1796500291,
+  "الجوله الرابعه": 1796500907,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -572,7 +568,7 @@
   "دبل اسيسست": 1796490101,
   "منقوله عبر": 1796500291,
   "محمد الشامسي": 1796491524,
-  "المباراه": 1796498781,
+  "المباراه": 1796500907,
   "بريان مادجو": 1796491147,
   "سيناريو قاسي": 1796491123,
   "جدا علي": 1796491123,
@@ -733,31 +729,33 @@
   "الرسميه لمواجهه": 1796497883,
   "الرسميه": 1796498485,
   "لمواجهه": 1796497883,
-  "ليتشي": 1796497883,
+  "ليتشي": 1796500878,
   "سيلتا": 1796498493,
   "تشكيله سيلتا": 1796498493,
   "سيلتا فيغو": 1796498485,
   "نهايه": 1796498781,
-  "الممتاز": 1796498781,
+  "الممتاز": 1796500907,
   "الجوله": 1796498781,
   "عوده ماريك": 1796500298,
   "هامشيك الي": 1796500298,
   "ماريك": 1796500298,
   "هامشيك": 1796500298,
   "مارادونا": 1796500298,
-  "بدايه المباراه": 1796500291,
+  "بدايه المباراه": 1796500907,
   "فيصل الهندي": 1796500291,
   "ارماندو مارادونا": 1796500291,
-  "بدايه": 1796500291,
+  "بدايه": 1796500907,
   "سكوت مكتوميناي": 1796500618,
   "مكتوميناي": 1796500618,
   "يهدر ركله": 1796500618,
   "تحصل عليها": 1796500589,
-  "عليها": 1796500589
+  "عليها": 1796500589,
+  "خليل البلوشي": 1796500907,
+  "ويليم كويبيلس": 1796500902,
+  "ويليم": 1796500902,
+  "كويبيلس": 1796500902
  },
  "match_glossary": {
-  "Algerian Football Federation": 1796376393.4499483,
-  "Jorge Sampaoli": 1796376393.4499483,
   "The Algerian Football": 1796376393.4499483,
   "Florian Plettenberg": 1796385112.5746417,
   "Bayern Munich Lewandowski": 1796376690.984101,
@@ -783,10 +781,10 @@
   "George Ilenikhena": 1796395023.2500536,
   "João Pedro": 1796424688.214871,
   "Amer Al-Khodhiri": 1796395894.7685008,
-  "Manchester City": 1796496415.3094974,
+  "Manchester City": 1796500909.483055,
   "Issam Chaouali": 1796395894.7685008,
   "Hassan Al-Eidaroos": 1796396262.032894,
-  "Khalil Al-Balushi": 1796395894.7685008,
+  "Khalil Al-Balushi": 1796500909.483055,
   "Ahmed Al-Balushi": 1796395890.1277418,
   "Athletic Bilbao": 1796495487.1176667,
   "Atlético Madrid": 1796481710.230481,
@@ -955,12 +953,11 @@
   "Celta Vigo": 1796498495.5033224,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
-  "Scott McTominay": 1796500619.3127005
+  "Scott McTominay": 1796500619.3127005,
+  "Gtech Community Stadium": 1796500909.483055,
+  "Willem Geubbels": 1796500902.898002
  },
  "parent_en": {
-  "393858": "Brazilian saves the Reds from a second goal",
-  "393859": "Substitution and 73rd-minute goal update  • A substitution was made in the 73rd minute, with Gusto replacing Balestra.",
-  "393861": "Easy save by Debbu from Szoboszlai shot • Szoboszlai's weak shot was comfortably saved by Debbu.",
   "393862": "Chelsea lead Liverpool at Anfield  • ⚽️ Chelsea scored in the 75th minute to lead Liverpool 1-0.",
   "393864": "Chelsea miss second goal  • Chelsea missed a chance for their second goal.",
   "393865": "Emmanuel Emegha misses chance against Alisson",
@@ -1157,27 +1154,12 @@
   "394089": "Marek Hamšík returns to the Stadio Diego Armando  • Marek Hamšík returns to the Stadio Diego Armando.",
   "394090": "Napoli penalty awarded  • Scott McTominay won a penalty for Napoli.",
   "394091": "It got lost.",
-  "394092": "Scott McTominay penalty miss"
+  "394092": "Scott McTominay penalty miss",
+  "394093": "Goal for Lecce  • Lecce scored their first goal against Napoli",
+  "394094": "Willem Geubbels  • Willem Geubbels.",
+  "394095": "Brentford vs Manchester City kicks off  • Premier League, Matchday 14, at Gtech Community Stadium. • Broadcast on beIN SPORTS 1 with Khalil "
  },
  "sent_recent": {
-  "393862": {
-   "msg_id": 17268,
-   "is_media": false,
-   "src_hash": "90413f0334b4",
-   "body_hash": "aa2e2b448098"
-  },
-  "393864": {
-   "msg_id": 17269,
-   "is_media": false,
-   "src_hash": "487a3ad3778b",
-   "body_hash": "8141fa650b33"
-  },
-  "393865": {
-   "msg_id": 17270,
-   "is_media": false,
-   "src_hash": "f7d59fe833f6",
-   "body_hash": "b78958fa0607"
-  },
   "393867": {
    "msg_id": 17271,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "27f7c9018823",
    "body_hash": "926561174012"
+  },
+  "394093": {
+   "msg_id": 17486,
+   "is_media": false,
+   "src_hash": "0235f398a0d1",
+   "body_hash": "98151ceabf4e"
+  },
+  "394094": {
+   "msg_id": 17487,
+   "is_media": false,
+   "src_hash": "947614de3ea4",
+   "body_hash": "a804db868ce2"
+  },
+  "394095": {
+   "msg_id": 17488,
+   "is_media": true,
+   "src_hash": "2ccce1f39869",
+   "body_hash": "95b51cc3eb64"
   }
  },
  "daily_clubs": {
