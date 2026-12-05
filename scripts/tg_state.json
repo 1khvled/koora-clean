@@ -1,8 +1,6 @@
 {
- "offside": 393960,
+ "offside": 393961,
  "seen": [
-  "0907a099cfa1",
-  "debf65e5f278",
   "1c33ed54ad68",
   "4de529e29f61",
   "2841b993b898",
@@ -300,13 +298,14 @@
   "70491d933b6a",
   "b36993f9d72b",
   "238794afe840",
-  "78ac41b86a57"
+  "78ac41b86a57",
+  "e18cb6b1b9ce",
+  "d1dcee666df4"
  ],
  "seo_msg": 17348,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393736": 17139,
   "393738": 17140,
   "393739": 17141,
   "393740": 17142,
@@ -505,7 +504,8 @@
   "393957": 17358,
   "393958": 17359,
   "393959": 17360,
-  "393960": 17361
+  "393960": 17361,
+  "393961": 17362
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اللقاء ويسججل": 1796480508,
-  "الثثالث ببراعهه": 1796480508,
-  "ويسججل": 1796480508,
-  "انذاار فيكتور": 1796480480,
   "انذاار": 1796480480,
   "فيكتور": 1796480480,
   "خروج نيتو": 1796480474,
@@ -712,7 +708,7 @@
   "نهايه": 1796486178,
   "الممتاز": 1796486178,
   "الجوله": 1796486178,
-  "ابسويتش تاون": 1796486162,
+  "ابسويتش تاون": 1796488591,
   "نيكو الفيدي": 1796486162,
   "الثالث": 1796485913,
   "الثالث كامل": 1796485913,
@@ -753,7 +749,11 @@
   "فلورنتيينو": 1796488339,
   "محمد بلومي": 1796488290,
   "بلومي": 1796488290,
-  "ابسويتش": 1796488284
+  "ابسويتش": 1796488591,
+  "فلورنتينو لويس": 1796488591,
+  "جاك كلارك": 1796488591,
+  "التعادل": 1796488591,
+  "فلورنتينو": 1796488591
  },
  "match_glossary": {
   "Rio Ngumoha": 1796461582.1721587,
@@ -905,9 +905,9 @@
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
-  "Leeds United": 1796488286.8746898,
+  "Leeds United": 1796488621.3239157,
   "Crystal Palace": 1796486180.3488486,
-  "Ipswich Town": 1796488286.8746898,
+  "Ipswich Town": 1796488621.3239157,
   "Alexander Isak": 1796479059.5744302,
   "Terry Nyoni": 1796479059.5744302,
   "Lewis Koumas": 1796479059.5744302,
@@ -953,12 +953,11 @@
   "Bryan Mbeumo": 1796487696.7191565,
   "Leon Goretzka": 1796487696.7191565,
   "Nottingham Forest": 1796487689.2400181,
-  "Jack Clarke": 1796488343.9875476,
-  "Florentino Luís": 1796488340.223185,
+  "Jack Clarke": 1796488621.3239157,
+  "Florentino Luís": 1796488621.3239157,
   "Mohamed Amine Belloumi": 1796488315.013665
  },
  "parent_en": {
-  "393720": "Penalty awarded to Roma",
   "393721": "Missed chance",
   "393722": "Malen misses chance",
   "393725": "Michael Olise. 😶🌫️😶🌫️",
@@ -1157,15 +1156,10 @@
   "393957": "Ipswich Town level against Leeds United  • The first goal for Ipswich Town against Leeds United makes it 1-1.",
   "393958": "Hull City double lead against Bournemouth  • Mohamed Amine Belloumi scored the second goal for Hull City in the 67th minute, making it 2-0.",
   "393959": "Florentino Luís  • Florentino Luís.",
-  "393960": "Jack Clarke assist  • Jack Clarke provided an assist."
+  "393960": "Jack Clarke assist  • Jack Clarke provided an assist.",
+  "393961": "Ipswich Town draw level against Leeds United  ⚽ Florentino Luís scored in the 68th minute to make it 1-1 for Ipswich Town against Leeds Unit"
  },
  "sent_recent": {
-  "393736": {
-   "msg_id": 17139,
-   "is_media": true,
-   "src_hash": "770d2d311a08",
-   "body_hash": "c6932e0f5d79"
-  },
   "393738": {
    "msg_id": 17140,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "238794afe840",
    "body_hash": "78ac41b86a57"
+  },
+  "393961": {
+   "msg_id": 17362,
+   "is_media": true,
+   "src_hash": "e18cb6b1b9ce",
+   "body_hash": "d1dcee666df4"
   }
  },
  "daily_clubs": {
