@@ -1,13 +1,6 @@
 {
- "offside": 393767,
+ "offside": 393771,
  "seen": [
-  "2eb0ddc6dcf5",
-  "1ac3987a4e3f",
-  "05ee2a87f4c9",
-  "5cb5b1c41c34",
-  "f19701f32efb",
-  "6f48fd5adffd",
-  "4a870c0fca33",
   "9a2af84ff3fa",
   "aec583331326",
   "59817d442c9f",
@@ -300,15 +293,21 @@
   "6008092cc48f",
   "4dbf71bb46bd",
   "1539889d3d3b",
-  "8e78049517fb"
+  "8e78049517fb",
+  "02a96e14d351",
+  "c125f2dcd608",
+  "b29db9a2ef04",
+  "e83e69146b58",
+  "a66556d1798b",
+  "91df9fc788f5",
+  "f4e7b79f8425"
  ],
  "seo_msg": 17175,
  "last_promo": 1796472135.260001,
- "post_retry": {},
+ "post_retry": {
+  "393769": 1
+ },
  "msgmap": {
-  "393526": 16946,
-  "393523": 16947,
-  "393527": 16948,
   "393529": 16949,
   "393530": 16950,
   "393531": 16951,
@@ -505,7 +504,10 @@
   "393764": 17169,
   "393765": 17170,
   "393766": 17171,
-  "393767": 17174
+  "393767": 17174,
+  "393768": 17177,
+  "393770": 17178,
+  "393771": 17179
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +515,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 50,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,21 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "بتعليق فهد": 1796410622,
-  "العتيبي بالكامل": 1796410622,
-  "بتعليق": 1796410622,
-  "العتيبي": 1796410622,
-  "بالكامل": 1796410622,
-  "اعاده": 1796415734,
-  "كريستيانو\r\n\r\nنزول": 1796411198,
-  "عبدالله الحمدان": 1796411198,
-  "عبدالله": 1796411198,
-  "الحمدان": 1796411810,
-  "للقادسيه": 1796411572,
-  "يرااجع": 1796411566,
-  "خروج الاسطوره": 1796411490,
-  "الاسطوره": 1796411490,
-  "اعاده الفرصه": 1796411835,
   "الفرصه": 1796411835,
   "الحمدان يضيع": 1796411810,
   "توجد ركله": 1796411800,
@@ -728,7 +715,7 @@
   "الالمماني": 1796474196,
   "المتالق": 1796474196,
   "تصصدي مارتينييز": 1796474188,
-  "تصويببهه": 1796474490,
+  "تصويببهه": 1796474788,
   "تصصدي": 1796474188,
   "مارتينييز": 1796474528,
   "تدخل قوي": 1796474566,
@@ -753,7 +740,22 @@
   "زال متواصل": 1796474486,
   "منتصف ميدان": 1796474486,
   "بدايه": 1796474486,
-  "الدقيقه": 1796474609
+  "الدقيقه": 1796474609,
+  "جاكيه ساقط": 1796474807,
+  "نزول الطاقم": 1796474807,
+  "الطبي ارضيه": 1796474807,
+  "الملعب لتلقي": 1796474807,
+  "العلاج\r\n\r\nيخرج": 1796474807,
+  "دقيقه الان": 1796474807,
+  "بعد تدخل": 1796474801,
+  "قوي علي": 1796474801,
+  "اتشيمبونغ": 1796474801,
+  "انذاار": 1796474795,
+  "تصويببهه نييتتو": 1796474788,
+  "تصطدم بالدفااع": 1796474788,
+  "نييتتو": 1796474788,
+  "تصطدم": 1796474788,
+  "بالدفااع": 1796474788
  },
  "match_glossary": {
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -958,9 +960,6 @@
   "Dangerous Liverpool": 1796474563.211812
  },
  "parent_en": {
-  "393507": "Al-Hilal vs Al-Daraya: Match Kick-Off  • Al-Hilal take on Al-Daraya in the Saudi Pro League's 14th round at the Kingdom Arena. • The match i",
-  "393508": "Hamza Abdel Karim ruled out until late 2026  • Hamza Abdel Karim is sidelined until the end of 2026 due to an injury.",
-  "393509": "Al-Hilal take the lead against Al-Daraya  • Al-Hilal scored the first goal against Al-Daraya to make it 1-0.",
   "393510": "Gabriel Martinelli",
   "393511": "Carlos Tevez's friends XI revealed for farewell match against Boca Junior • Cristiano Ronaldo absent from the lineup.",
   "393513": "Al-Hilal 1-0 Al-Daraya  ⚽ Gabriel Martinelli scored the first goal for Al-Hilal in the 39th minute. 🎯 Ollie Watkins assisted the goal.",
@@ -1157,27 +1156,12 @@
   "393764": "Palmer cross cleared by Araújo",
   "393765": "Dangerous Liverpool attack",
   "393766": "Neto challenge draws Iraola's fury  • Neto makes a heavy challenge on Muñoz, prompting Iraola to protest from the touchline and demand a yel",
-  "393767": "Early action at Stamford Bridge  • Chelsea and Liverpool level at 0-0 in the 10th minute."
+  "393767": "Early action at Stamford Bridge  • Chelsea and Liverpool level at 0-0 in the 10th minute.",
+  "393768": "Neto shot blocked",
+  "393770": "Booking following a heavy challenge on Acheampong  • Yellow card shown following a strong tackle on Acheampong.",
+  "393771": "Injury stoppage halts play  • Jacquet goes down injured, requiring medical staff to come onto the pitch for treatment. • Play is stopped for"
  },
  "sent_recent": {
-  "393526": {
-   "msg_id": 16946,
-   "is_media": true,
-   "src_hash": "e21105000b0d",
-   "body_hash": "252ef283ca2d"
-  },
-  "393523": {
-   "msg_id": 16947,
-   "is_media": true,
-   "src_hash": "92648a092feb",
-   "body_hash": "deafd13326f7"
-  },
-  "393527": {
-   "msg_id": 16948,
-   "is_media": false,
-   "src_hash": "3dc42a258799",
-   "body_hash": "72ee8ba412b4"
-  },
   "393529": {
    "msg_id": 16949,
    "is_media": false,
@@ -2359,6 +2343,24 @@
    "is_media": false,
    "src_hash": "1539889d3d3b",
    "body_hash": "8e78049517fb"
+  },
+  "393768": {
+   "msg_id": 17177,
+   "is_media": false,
+   "src_hash": "c125f2dcd608",
+   "body_hash": "b29db9a2ef04"
+  },
+  "393770": {
+   "msg_id": 17178,
+   "is_media": false,
+   "src_hash": "e83e69146b58",
+   "body_hash": "a66556d1798b"
+  },
+  "393771": {
+   "msg_id": 17179,
+   "is_media": false,
+   "src_hash": "91df9fc788f5",
+   "body_hash": "f4e7b79f8425"
   }
  },
  "daily_clubs": {
