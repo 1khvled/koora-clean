@@ -1,10 +1,6 @@
 {
- "offside": 394069,
+ "offside": 394071,
  "seen": [
-  "dab10a590508",
-  "d123115bedbe",
-  "5d2ae8a411c9",
-  "447facdae72c",
   "c43fdddd4ccf",
   "183bc5fab2b2",
   "3c9b3c7756d4",
@@ -300,14 +296,16 @@
   "1b672de8cc3c",
   "62dde4e2d0c1",
   "35b320ebaf17",
-  "5d3d1a2f4aaf"
+  "5d3d1a2f4aaf",
+  "5673bedc8739",
+  "1b9de3cff549",
+  "0bbe6871f73d",
+  "29463dc43ef1"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393834": 17244,
-  "393835": 17245,
   "393836": 17246,
   "393838": 17247,
   "393840": 17248,
@@ -505,7 +503,9 @@
   "394065": 17458,
   "394066": 17459,
   "394067": 17460,
-  "394069": 17461
+  "394069": 17461,
+  "394070": 17462,
+  "394071": 17463
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "داني موتا": 1796486495,
-  "ستنطلق مباراه": 1796486488,
-  "ستنطلق": 1796486488,
   "البريميرليغ بالتتابع": 1796486815,
   "بدايه": 1796492869,
   "لمباريات": 1796486815,
@@ -571,9 +568,9 @@
   "دخول برايان": 1796487695,
   "مادجو وليون": 1796487695,
   "نيكولاس": 1796487695,
-  "تشكيله الفريقين": 1796487686,
-  "الفريقين": 1796487686,
-  "الرسميه": 1796487686,
+  "تشكيله الفريقين": 1796496411,
+  "الفريقين": 1796496411,
+  "الرسميه": 1796496411,
   "اسيسست جاكك": 1796488343,
   "كلارك": 1796494621,
   "فلورنتيينو لويس": 1796488339,
@@ -753,10 +750,12 @@
   "يتصدي لانفرراد": 1796496101,
   "غيبس وايت": 1796496101,
   "فيربروخن": 1796496101,
-  "لانفرراد": 1796496101
+  "لانفرراد": 1796496101,
+  "تشكيله": 1796496411,
+  "انفراد غيبس": 1796496383,
+  "انفراد": 1796496383
  },
  "match_glossary": {
-  "Randal Kolo Muani": 1796335017.2698698,
   "Italy Cup": 1796335039.0216854,
   "Douglas Luis": 1796331432.3719883,
   "Lucas Bergvall": 1796334791.628365,
@@ -795,7 +794,7 @@
   "George Ilenikhena": 1796395023.2500536,
   "João Pedro": 1796424688.214871,
   "Amer Al-Khodhiri": 1796395894.7685008,
-  "Manchester City": 1796424688.214871,
+  "Manchester City": 1796496415.3094974,
   "Issam Chaouali": 1796395894.7685008,
   "Hassan Al-Eidaroos": 1796396262.032894,
   "Khalil Al-Balushi": 1796395894.7685008,
@@ -955,11 +954,10 @@
   "Dangerous Zirkzee": 1796495226.2413132,
   "Real Madrid": 1796495487.1176667,
   "Inter Milan's": 1796495820.2201378,
-  "Bart Verbruggen": 1796496104.260954
+  "Bart Verbruggen": 1796496104.260954,
+  "Morgan Gibbs-White": 1796496407.318753
  },
  "parent_en": {
-  "393830": "Second half underway  • The second half has kicked off.",
-  "393831": "Coventry arrive at Old Trafford as protests trap Manchester United  • Coventry City have arrived at Old Trafford while Manchester United's t",
   "393832": "Protester at Old Trafford  • One of the demonstrators.",
   "393833": "Quiet start to the second half from both sides",
   "393834": "Booking for Barcola  • Bradley Barcola received a yellow card.",
@@ -1157,21 +1155,11 @@
   "394065": "Manchester United secure second Premier League win  • Manchester United claim their first league win in 97 days.",
   "394066": "Inter Milan's second goal against Frosinone",
   "394067": "Asporito  ⚽ Aspozoito scored",
-  "394069": "Bart Verbruggen denies Gibbs-White  • Bart Verbruggen pulled off a one-on-one save to deny Gibbs-White."
+  "394069": "Bart Verbruggen denies Gibbs-White  • Bart Verbruggen pulled off a one-on-one save to deny Gibbs-White.",
+  "394070": "Morgan Gibbs-White goes through on goal",
+  "394071": "Confirmed lineups for Brentford and Manchester City  • Official starting XIs for Brentford against Manchester City."
  },
  "sent_recent": {
-  "393834": {
-   "msg_id": 17244,
-   "is_media": false,
-   "src_hash": "cdbc802d6eb7",
-   "body_hash": "a1b9666ba753"
-  },
-  "393835": {
-   "msg_id": 17245,
-   "is_media": false,
-   "src_hash": "ee785db3ca06",
-   "body_hash": "f3cda8344370"
-  },
   "393836": {
    "msg_id": 17246,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "35b320ebaf17",
    "body_hash": "5d3d1a2f4aaf"
+  },
+  "394070": {
+   "msg_id": 17462,
+   "is_media": true,
+   "src_hash": "5673bedc8739",
+   "body_hash": "1b9de3cff549"
+  },
+  "394071": {
+   "msg_id": 17463,
+   "is_media": true,
+   "src_hash": "0bbe6871f73d",
+   "body_hash": "29463dc43ef1"
   }
  },
  "daily_clubs": {
