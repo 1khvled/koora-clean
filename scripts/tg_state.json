@@ -1,8 +1,6 @@
 {
- "offside": 394083,
+ "offside": 394084,
  "seen": [
-  "b11925cd3f94",
-  "c22ebfcf7e25",
   "6e531926ebd3",
   "0f6e633ddfc1",
   "3ccae4db71c3",
@@ -300,13 +298,14 @@
   "7028b5557d58",
   "f4501c7502ec",
   "abaa46c8d6b1",
-  "16e951f25827"
+  "16e951f25827",
+  "b20f5ab1a75c",
+  "5c9f726ca186"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393851": 17257,
   "393852": 17260,
   "393854": 17261,
   "393855": 17262,
@@ -505,7 +504,8 @@
   "394080": 17473,
   "394081": 17474,
   "394082": 17475,
-  "394083": 17476
+  "394083": 17476,
+  "394084": 17477
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 12,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التعادل": 1796497014,
-  "فلورنتينو": 1796488591,
-  "بدايه المباراه": 1796492845,
-  "كوفنتري سيتي": 1796495787,
   "علي سعيد": 1796488905,
   "برونو": 1796495197,
   "برونو فيرنانديز": 1796495787,
@@ -725,7 +721,7 @@
   "غيبس وايت": 1796496101,
   "فيربروخن": 1796496101,
   "لانفرراد": 1796496101,
-  "تشكيله": 1796496411,
+  "تشكيله": 1796497883,
   "انفراد غيبس": 1796496383,
   "انفراد": 1796496383,
   "جول \r\n\r\nالثالث": 1796496707,
@@ -753,7 +749,11 @@
   "لها بالميساني": 1796497288,
   "بالميساني": 1796497288,
   "الخامس يضيع": 1796497283,
-  "سبينس": 1796497283
+  "سبينس": 1796497283,
+  "الرسميه لمواجهه": 1796497883,
+  "الرسميه": 1796497883,
+  "لمواجهه": 1796497883,
+  "ليتشي": 1796497883
  },
  "match_glossary": {
   "Ronald Araújo's": 1796336851.927352,
@@ -958,7 +958,6 @@
   "Thomas Bobusic": 1796497318.1324134
  },
  "parent_en": {
-  "393847": "Chelsea lead Liverpool at the hour mark  • Chelsea 1-0 Liverpool in the 60th minute • Liverpool are down to ten men",
   "393849": "Substitution at the 61st minute  • Danny Welbeck went off and Emmanuel Emegha came on.",
   "393850": "Emegha's shot flies wide of Alisson  • Emmanuel Emegha's shot was far from Alisson's target.",
   "393851": "Substitutions made in the 63rd minute  • Mac Allister and Alexander Isak went off in the 63rd minute, replaced by Terry Nyoni and Lewis Koum",
@@ -1157,15 +1156,10 @@
   "394080": "Spence misses fifth chance",
   "394081": "Balmisani denies thunderbolt  • Balmisani pulls off a save to keep out a powerful strike.",
   "394082": "Balmisani produces masterclass in goal  • Balmisani made 9 saves tonight.",
-  "394083": "Frosinone 4-4 Inter Milan  ⚽ Fares Kadhimis scored twice, both assisted by Alessio Zerbin. ⚽ Antony Uyonuo scored twice, both assisted by Al"
+  "394083": "Frosinone 4-4 Inter Milan  ⚽ Fares Kadhimis scored twice, both assisted by Alessio Zerbin. ⚽ Antony Uyonuo scored twice, both assisted by Al",
+  "394084": "Napoli announce official lineup to face Lecce  • Napoli released their starting XI to face Lecce."
  },
  "sent_recent": {
-  "393851": {
-   "msg_id": 17257,
-   "is_media": false,
-   "src_hash": "f9650aaaa190",
-   "body_hash": "eadecf28b829"
-  },
   "393852": {
    "msg_id": 17260,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "abaa46c8d6b1",
    "body_hash": "16e951f25827"
+  },
+  "394084": {
+   "msg_id": 17477,
+   "is_media": true,
+   "src_hash": "b20f5ab1a75c",
+   "body_hash": "5c9f726ca186"
   }
  },
  "daily_clubs": {
