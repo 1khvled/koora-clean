@@ -1,14 +1,6 @@
 {
- "offside": 393851,
+ "offside": 393856,
  "seen": [
-  "c724d2eb006a",
-  "7940932ce947",
-  "5bdb349a3306",
-  "c2d946f29e29",
-  "ff7727819424",
-  "5da88eb2f649",
-  "2293996b0b6f",
-  "d7da6e3c15bc",
   "0ef408aa211a",
   "4fd67a9b10be",
   "6b063f052f7a",
@@ -300,16 +292,20 @@
   "8b9cae281272",
   "2a1b91040208",
   "f9650aaaa190",
-  "eadecf28b829"
+  "eadecf28b829",
+  "4225b9fe7acf",
+  "1544548f1076",
+  "dfb0b95309ec",
+  "b7e70513cb56",
+  "426b6d9c9a05",
+  "07e7769502c7",
+  "62e81e8e93ca",
+  "0020fd8bf079"
  ],
  "seo_msg": 17258,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393613": 17034,
-  "393614": 17035,
-  "393615": 17036,
-  "393616": 17037,
   "393617": 17038,
   "393618": 17039,
   "393619": 17042,
@@ -505,7 +501,11 @@
   "393848": 17254,
   "393849": 17255,
   "393850": 17256,
-  "393851": 17257
+  "393851": 17257,
+  "393852": 17260,
+  "393854": 17261,
+  "393855": 17262,
+  "393856": 17263
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 53,
-   "fail": 7
+   "ok": 48,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يطالب بانذار": 1796474566,
-  "علي نيتو": 1796474566,
-  "خطيره": 1796476615,
-  "تبععد": 1796475082,
-  "كادت باركولاا": 1796474528,
-  "سهله عند": 1796475197,
-  "باركولاا": 1796478723,
-  "الخطيره": 1796474501,
-  "سوبو علي": 1796474496,
   "يمين مارتينيز": 1796474496,
   "التنفيذ": 1796475704,
   "بعييددهه": 1796479054,
@@ -598,7 +589,7 @@
   "ستامفورد": 1796475096,
   "تشيلسيسي": 1796475091,
   "عرضيهه باليسسترا": 1796475082,
-  "باليسسترا": 1796475082,
+  "باليسسترا": 1796479283,
   "باركولا": 1796479012,
   "حكام الفار": 1796475400,
   "يتحدث": 1796475400,
@@ -743,7 +734,7 @@
   "خروج داني": 1796479047,
   "دخول ايامانويل": 1796479047,
   "ايامانويل": 1796479047,
-  "اميغا": 1796479047,
+  "اميغا": 1796479324,
   "الان بعشره": 1796479015,
   "لاعبين فقط": 1796479015,
   "الدقيقه": 1796479015,
@@ -753,10 +744,18 @@
   "علي تشافاريا": 1796479006,
   "يتحصل": 1796479006,
   "الانذار": 1796479006,
-  "تشافاريا": 1796479006
+  "تشافاريا": 1796479006,
+  "البديل اميغا": 1796479324,
+  "بعد اسيست": 1796479324,
+  "يرفع الرايه": 1796479324,
+  "ويحتسب تسلل": 1796479324,
+  "البديل": 1796479324,
+  "لكن تسلل": 1796479290,
+  "ككادت باليسسترا": 1796479283,
+  "ككادت": 1796479283,
+  "وتصصدي": 1796479283
  },
  "match_glossary": {
-  "Felix Nmecha": 1796247917.9723234,
   "Serhou Guirassy": 1796247917.9723234,
   "Jan Ozon": 1796247870.7073953,
   "Philip Azango": 1796247669.3744447,
@@ -955,13 +954,10 @@
   "Terry Nyoni": 1796479059.5744302,
   "Lewis Koumas": 1796479059.5744302,
   "Emmanuel Emegha's": 1796479055.1610837,
-  "Emmanuel Emegha": 1796479047.9661434
+  "Emmanuel Emegha": 1796479326.364983,
+  "Disallowed Chelsea": 1796479291.1125062
  },
  "parent_en": {
-  "393595": "Paris Saint-Germain squad announced to face Toulouse  • Paris Saint-Germain released their official squad list for the upcoming fixture agai",
-  "393596": "Real Madrid secure Valverde extension  • Real Madrid have officially announced the contract renewal of Federico Valverde until 2031.",
-  "393597": "Gennaro Gattuso wins Serie A manager of the month",
-  "393598": "Al-Ittihad lineup for Al-Khaleej match  • Al-Ittihad announced their starting lineup to face Al-Khaleej.",
   "393599": "Barcelona tracking Dayot Upamecano  • Florian Plettenberg reports that Barcelona are among the clubs interested in signing Dayot Upamecano. ",
   "393600": "Hansi Flick on Lamine Yamal's injury  • Flick said Lamine Yamal will be out for two to three weeks, adding the injury is not serious and res",
   "393601": "Hansi Flick reacts to gaming question  • Hansi Flick responded to a question about playing GTA by stating he is 61 years old and does not pl",
@@ -1157,33 +1153,13 @@
   "393847": "Chelsea lead Liverpool at the hour mark  • Chelsea 1-0 Liverpool in the 60th minute • Liverpool are down to ten men",
   "393849": "Substitution at the 61st minute  • Danny Welbeck went off and Emmanuel Emegha came on.",
   "393850": "Emegha's shot flies wide of Alisson  • Emmanuel Emegha's shot was far from Alisson's target.",
-  "393851": "Substitutions made in the 63rd minute  • Mac Allister and Alexander Isak went off in the 63rd minute, replaced by Terry Nyoni and Lewis Koum"
+  "393851": "Substitutions made in the 63rd minute  • Mac Allister and Alexander Isak went off in the 63rd minute, replaced by Terry Nyoni and Lewis Koum",
+  "393852": "Alisson denies Palestra  • Alisson made a crucial save to deny Palestra.",
+  "393854": "Disallowed Chelsea goal disallowed for offside  • Chelsea thought they had scored a second, but it was ruled out for offside.",
+  "393855": "Disallowed goal for Chelsea  • Chelsea had a goal ruled out.",
+  "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside."
  },
  "sent_recent": {
-  "393613": {
-   "msg_id": 17034,
-   "is_media": false,
-   "src_hash": "39b48f657806",
-   "body_hash": "abc04fcb96c7"
-  },
-  "393614": {
-   "msg_id": 17035,
-   "is_media": true,
-   "src_hash": "e895fd4f6d23",
-   "body_hash": "4c0b10c33a16"
-  },
-  "393615": {
-   "msg_id": 17036,
-   "is_media": false,
-   "src_hash": "3ef84767a687",
-   "body_hash": "224974299707"
-  },
-  "393616": {
-   "msg_id": 17037,
-   "is_media": true,
-   "src_hash": "630696bfe887",
-   "body_hash": "525d7df8e65e"
-  },
   "393617": {
    "msg_id": 17038,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "f9650aaaa190",
    "body_hash": "eadecf28b829"
+  },
+  "393852": {
+   "msg_id": 17260,
+   "is_media": false,
+   "src_hash": "4225b9fe7acf",
+   "body_hash": "1544548f1076"
+  },
+  "393854": {
+   "msg_id": 17261,
+   "is_media": false,
+   "src_hash": "dfb0b95309ec",
+   "body_hash": "b7e70513cb56"
+  },
+  "393855": {
+   "msg_id": 17262,
+   "is_media": true,
+   "src_hash": "426b6d9c9a05",
+   "body_hash": "07e7769502c7"
+  },
+  "393856": {
+   "msg_id": 17263,
+   "is_media": false,
+   "src_hash": "62e81e8e93ca",
+   "body_hash": "0020fd8bf079"
   }
  },
  "daily_clubs": {
