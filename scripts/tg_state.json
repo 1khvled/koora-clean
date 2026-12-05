@@ -1,14 +1,6 @@
 {
- "offside": 394054,
+ "offside": 394058,
  "seen": [
-  "s:ea6f9aa39701",
-  "s:c7bc9bc7d04d",
-  "38fc54e5bcd5",
-  "s:d139ddba6375",
-  "29ed82f27611",
-  "850b0bafc400",
-  "8683c0b89ba4",
-  "d402b780aa0e",
   "e7ab3900c017",
   "3c1426d405f9",
   "98b41db081f2",
@@ -300,16 +292,20 @@
   "dd8140db4c3a",
   "3ec5e20e344e",
   "9d66c4511c00",
-  "04adf841c1be"
+  "04adf841c1be",
+  "07fba5f83bcf",
+  "567d56533bb6",
+  "0244ad21771c",
+  "469f6e1ad9be",
+  "034ce0a70802",
+  "5872467dbfe9",
+  "a45d206750d6",
+  "d73f597b1289"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393819": 17230,
-  "393820": 17231,
-  "393821": 17232,
-  "393822": 17233,
   "393823": 17234,
   "393824": 17235,
   "393826": 17236,
@@ -505,7 +501,11 @@
   "394050": 17442,
   "394051": 17443,
   "394053": 17446,
-  "394054": 17447
+  "394054": 17447,
+  "394055": 17448,
+  "394056": 17449,
+  "394057": 17450,
+  "394058": 17451
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 45,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هال سيتي": 1796488290,
-  "لوكاس جورنا": 1796484702,
-  "لوكاس": 1796491044,
-  "جورنا": 1796484702,
-  "لوكاس غورنا": 1796486170,
-  "سوربا توماس": 1796484999,
-  "غورنا": 1796484999,
-  "سوربا": 1796484999,
-  "داريو اوسوريو": 1796486178,
   "داريو": 1796485300,
   "اوسوريو": 1796485300,
   "انهاء رايع": 1796485292,
@@ -609,7 +600,7 @@
   "الفريقين": 1796487686,
   "الرسميه": 1796487686,
   "اسيسست جاكك": 1796488343,
-  "كلارك": 1796488343,
+  "كلارك": 1796494621,
   "فلورنتيينو لويس": 1796488339,
   "فلورنتيينو": 1796488339,
   "محمد بلومي": 1796488290,
@@ -624,7 +615,7 @@
   "علي سعيد": 1796488905,
   "برونو": 1796494297,
   "برونو فيرنانديز": 1796493102,
-  "كوفنتري": 1796493426,
+  "كوفنتري": 1796494626,
   "فيرنانديز": 1796492198,
   "اسيسست برونو": 1796489758,
   "اسيسست": 1796490409,
@@ -735,7 +726,7 @@
   "اليسسو": 1796493159,
   "زيربين": 1796493159,
   "لكوفنتري سيتي": 1796493136,
-  "لكوفنتري": 1796493136,
+  "لكوفنتري": 1796494621,
   "جمله تكتيكيه": 1796493132,
   "رايعه رايعه": 1796493132,
   "تكتيكيه": 1796493132,
@@ -753,12 +744,18 @@
   "فرصه برونو": 1796494297,
   "الخامس فروزينوني": 1796494290,
   "لكن تسلل": 1796494290,
-  "الخامس": 1796494290
+  "الخامس": 1796494290,
+  "لكوفنتري بغرابه": 1796494621,
+  "بغرابه": 1796494621,
+  "كادت كوفنتري": 1796494592,
+  "سيني لامنس": 1796494584,
+  "يتصدي لتسديده": 1796494584,
+  "براندون توماس": 1796494584,
+  "لامنس": 1796494584,
+  "يتصدي": 1796494584,
+  "لتسديده": 1796494584
  },
  "match_glossary": {
-  "Van Hecke": 1796330521.1550634,
-  "Assist Robinson": 1796329622.8292706,
-  "Juan Cabal": 1796335017.2698698,
   "Rodrigo Muniz": 1796334791.628365,
   "Pedro Porro": 1796330208.5200217,
   "Antony Robinson": 1796334791.628365,
@@ -871,7 +868,7 @@
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
   "Manchester United": 1796493421.8168957,
-  "Coventry City": 1796493454.1196718,
+  "Coventry City": 1796494655.2684367,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
@@ -955,13 +952,12 @@
   "Jack Rudoni": 1796493421.8168957,
   "Alisso Zerbin": 1796493167.8329327,
   "Faris Qadhimis": 1796493167.8329327,
-  "Antony Oyono": 1796493167.8329327
+  "Antony Oyono": 1796493167.8329327,
+  "Coventry City's": 1796494622.4146855,
+  "Senne Lammens": 1796494586.8375716,
+  "Brandon Thomas-Asante": 1796494586.8375716
  },
  "parent_en": {
-  "393815": "Close call for the Reds as Isak goes again  • Isak nearly scored after a relatively close error by the Reds.",
-  "393816": "Szoboszlai steps up to take  • Szoboszlai is stepping up to take the set-piece.",
-  "393817": "Far wide of the Depo goal",
-  "393818": "Szoboszlai shot",
   "393819": "Chelsea close to a second  • Alisson made a crucial save to deny Chelsea their second goal.",
   "393820": "Chavarría shot wins corner for Blues  • Chavarría's shot goes out for a corner.",
   "393821": "Brilliant save by Alisson Becker  • Alisson Becker pulled off an excellent save.",
@@ -1157,33 +1153,13 @@
   "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
   "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal.",
   "394053": "Frosinone have a fifth goal ruled out for offside  • Frosinone had the ball in the net for a fifth time, but it was disallowed for offside.",
-  "394054": "Bruno chance"
+  "394054": "Bruno chance",
+  "394055": "Senne Lammens makes crucial save  • Senne Lammens denies Brandon Thomas-Asante with a vital block.",
+  "394056": "Coventry City close to scoring",
+  "394057": "Coventry City miss glorious chance for second  • Clark bizarrely misses a golden opportunity for Coventry City's second.",
+  "394058": "Coventry City miss a chance for the second goal • Coventry City missed a chance to score their second goal."
  },
  "sent_recent": {
-  "393819": {
-   "msg_id": 17230,
-   "is_media": false,
-   "src_hash": "346554ddbfd4",
-   "body_hash": "dff7de349a79"
-  },
-  "393820": {
-   "msg_id": 17231,
-   "is_media": false,
-   "src_hash": "9f110de911a7",
-   "body_hash": "f2532970c671"
-  },
-  "393821": {
-   "msg_id": 17232,
-   "is_media": false,
-   "src_hash": "151aff89e0cd",
-   "body_hash": "b5e97394c9fe"
-  },
-  "393822": {
-   "msg_id": 17233,
-   "is_media": true,
-   "src_hash": "5a3379a3830d",
-   "body_hash": "531bcecea72d"
-  },
   "393823": {
    "msg_id": 17234,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "9d66c4511c00",
    "body_hash": "04adf841c1be"
+  },
+  "394055": {
+   "msg_id": 17448,
+   "is_media": false,
+   "src_hash": "07fba5f83bcf",
+   "body_hash": "567d56533bb6"
+  },
+  "394056": {
+   "msg_id": 17449,
+   "is_media": true,
+   "src_hash": "0244ad21771c",
+   "body_hash": "469f6e1ad9be"
+  },
+  "394057": {
+   "msg_id": 17450,
+   "is_media": false,
+   "src_hash": "034ce0a70802",
+   "body_hash": "5872467dbfe9"
+  },
+  "394058": {
+   "msg_id": 17451,
+   "is_media": true,
+   "src_hash": "a45d206750d6",
+   "body_hash": "d73f597b1289"
   }
  },
  "daily_clubs": {
