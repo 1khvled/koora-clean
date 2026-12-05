@@ -1,16 +1,6 @@
 {
- "offside": 394171,
+ "offside": 394178,
  "seen": [
-  "4219f427cfb6",
-  "42c253e5f245",
-  "041b49bb1e30",
-  "e75d9c968a8f",
-  "1594c52b6fbf",
-  "ece4e976dd3a",
-  "a5ed161b327e",
-  "eec97361a303",
-  "b01310fff69e",
-  "3056179e5ae6",
   "c28f09ad9af6",
   "4051a1e6f365",
   "cf49beadeaf7",
@@ -300,18 +290,22 @@
   "482a6c3eef21",
   "f0f03c72ce6c",
   "38e36c422dc7",
-  "f643c985420a"
+  "f643c985420a",
+  "254419c94e11",
+  "5f4c54f68bd2",
+  "5d1ed80cade6",
+  "2846d8964269",
+  "ebacfb2cf7cb",
+  "623d2157bd2a",
+  "ca51453d7e2f",
+  "17d72c32b62f",
+  "09051081f0cc",
+  "53f089bbe935"
  ],
- "seo_msg": 17552,
+ "seo_msg": 17573,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393943": 17347,
-  "393944": 17350,
-  "393945": 17351,
-  "393946": 17352,
-  "393950": 17353,
-  "393951": 17354,
   "393952": 17355,
   "393953": 17356,
   "393955": 17357,
@@ -505,7 +499,13 @@
   "394168": 17563,
   "394169": 17564,
   "394170": 17565,
-  "394171": 17566
+  "394171": 17566,
+  "394172": 17567,
+  "394173": 17568,
+  "394174": 17569,
+  "394175": 17570,
+  "394176": 17571,
+  "394177": 17572
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 43,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 40
+   "ok": 18,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 9,
+   "ok": 10,
    "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد تمريره": 1796495197,
-  "تمريره": 1796495197,
-  "قايمه": 1796495483,
-  "اسبوزيتو": 1796497017,
-  "يحقق الفوز": 1796495795,
-  "الممتاز هذا": 1796495795,
-  "الشياطين الحمر": 1796495795,
   "يحققون الفوز": 1796495795,
   "مره منذ": 1796495795,
   "الفوز": 1796495795,
@@ -602,9 +595,9 @@
   "الرسميه": 1796498485,
   "لمواجهه": 1796497883,
   "ليتشي": 1796500878,
-  "سيلتا": 1796504237,
+  "سيلتا": 1796506635,
   "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796504237,
+  "سيلتا فيغو": 1796506635,
   "نهايه": 1796504237,
   "الممتاز": 1796503966,
   "الجوله": 1796504237,
@@ -687,7 +680,7 @@
   "تسديدده": 1796502975,
   "جميله": 1796502975,
   "تجاور": 1796502975,
-  "الدقيقه": 1796503961,
+  "الدقيقه": 1796506635,
   "يحاول مرارا": 1796503278,
   "يحاول": 1796503278,
   "مرارا": 1796503278,
@@ -715,12 +708,12 @@
   "كانسيلو يحاوول": 1796504185,
   "وتسديده تمر": 1796504185,
   "بجوار المررمي": 1796504185,
-  "كانسيلو": 1796504185,
+  "كانسيلو": 1796506340,
   "يحاوول": 1796504185,
   "وتسديده": 1796504185,
   "اعادات": 1796503973,
   "الافضليه": 1796503961,
-  "سيلتا فيجو": 1796503923,
+  "سيلتا فيجو": 1796506340,
   "خارج المنطقه": 1796503889,
   "المنطقه": 1796503889,
   "يسججلها": 1796503889,
@@ -753,10 +746,16 @@
   "الثانيي": 1796506017,
   "خروج خيسوس": 1796505986,
   "خيسوس": 1796505986,
-  "قاددمم": 1796505972
+  "قاددمم": 1796505972,
+  "جماهير": 1796506640,
+  "يامن النتيجه": 1796506635,
+  "النتيجه": 1796506635,
+  "اعاده": 1796506377,
+  "جواو كانسيلو": 1796506340,
+  "يقبل الشعار": 1796506320,
+  "الشعار": 1796506320
  },
  "match_glossary": {
-  "Georginio Wijnaldum": 1796392026.0946138,
   "Saudi Roshan League": 1796392026.0946138,
   "Mansour Hamzi": 1796396248.6699889,
   "Miguel Crespo": 1796396248.6699889,
@@ -932,7 +931,7 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796504239.277832,
+  "Celta Vigo": 1796506636.6329014,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796503036.4511695,
@@ -941,7 +940,7 @@
   "Spotify Camp Nou": 1796501189.8907275,
   "Marcos Alonso": 1796502399.0713153,
   "Karim Adeyemi": 1796503612.8709908,
-  "João Cancelo": 1796502678.7534626,
+  "João Cancelo": 1796506373.1110432,
   "The English": 1796503051.0629613,
   "Incredible Gordon": 1796503040.1634147,
   "Yameogo Dorgeles": 1796503036.4511695,
@@ -955,14 +954,10 @@
   "Ayyoub Bouaddi": 1796505392.750668,
   "Phil Foden": 1796505392.750668,
   "Camp Nou": 1796506024.7048945,
-  "Al-Amir": 1796506021.3095052
+  "Al-Amir": 1796506021.3095052,
+  "Anthony Gordon": 1796506631.51181
  },
  "parent_en": {
-  "393941": "Leeds United 1-0 Ipswich Town at half-time  ⚽ Dominic Calvert-Lewin scored, assisted by Nico Orlowski.",
-  "393942": "Hull City lead Bournemouth at the break  • Lucas Gourna-Douath scored the first goal for Hull City [0-1].",
-  "393943": "Crystal Palace lead Aston Villa at the break  • Aston Villa 0-3 Crystal Palace • Jean-Philippe Mateta scored, assisted by Axel Disasi. • Jér",
-  "393944": "Manchester United face Coventry City in upcoming clash  • Manchester United will kick off against Coventry City at 7:35 PM Mecca time.",
-  "393945": "Monza 2-0 Como  ⚽️ Gustavo Fariella scored, assisted by Ricardo Mangas. ⚽️ Ricardo Mangas scored, assisted by Dani Mota.",
   "393946": "Manchester United and Coventry City lineups",
   "393950": "Inter Milan lineup announced",
   "393951": "Second half kicks off across the Premier League  • The second halves of the Premier League matches are underway.",
@@ -1157,45 +1152,14 @@
   "394168": "Al-Amir doubles the lead",
   "394169": "Barcelona lead at Camp Nou  • Barcelona lead 2-0 at Camp Nou.",
   "394170": "Brilliant goal from Antony  • Antony scored a great goal.",
-  "394171": "Gordon fires at goal  • Gordon hits a shot on target."
+  "394171": "Gordon fires at goal  • Gordon hits a shot on target.",
+  "394173": "Gordon kisses the badge",
+  "394174": "Anthony Gordon nets second for Barcelona over Celta Vigo  ⚽ Anthony Gordon scored a second goal for Barcelona, assisted by João Cancelo, at ",
+  "394175": "Goal replay for Anthony Gordon",
+  "394176": "Barcelona double their lead against Celta Vigo  • Gordon scored in the 61st minute to make it 2-0 for Barcelona against Celta Vigo.",
+  "394177": "Barcelona fans chanting"
  },
  "sent_recent": {
-  "393943": {
-   "msg_id": 17347,
-   "is_media": true,
-   "src_hash": "a1f389f739c8",
-   "body_hash": "b15dbdbdf296"
-  },
-  "393944": {
-   "msg_id": 17350,
-   "is_media": false,
-   "src_hash": "31bd758db38e",
-   "body_hash": "5eccbb412c75"
-  },
-  "393945": {
-   "msg_id": 17351,
-   "is_media": true,
-   "src_hash": "c1d21aa84314",
-   "body_hash": "c56f8266461e"
-  },
-  "393946": {
-   "msg_id": 17352,
-   "is_media": true,
-   "src_hash": "ff05c3df1dfc",
-   "body_hash": "1609a924d159"
-  },
-  "393950": {
-   "msg_id": 17353,
-   "is_media": true,
-   "src_hash": "41b4aaff65cf",
-   "body_hash": "95f7256fbfaf"
-  },
-  "393951": {
-   "msg_id": 17354,
-   "is_media": false,
-   "src_hash": "1740982695a4",
-   "body_hash": "c2e25a61fb4c"
-  },
   "393952": {
    "msg_id": 17355,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "38e36c422dc7",
    "body_hash": "f643c985420a"
+  },
+  "394172": {
+   "msg_id": 17567,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394173": {
+   "msg_id": 17568,
+   "is_media": false,
+   "src_hash": "254419c94e11",
+   "body_hash": "5f4c54f68bd2"
+  },
+  "394174": {
+   "msg_id": 17569,
+   "is_media": true,
+   "src_hash": "5d1ed80cade6",
+   "body_hash": "2846d8964269"
+  },
+  "394175": {
+   "msg_id": 17570,
+   "is_media": true,
+   "src_hash": "ebacfb2cf7cb",
+   "body_hash": "623d2157bd2a"
+  },
+  "394176": {
+   "msg_id": 17571,
+   "is_media": false,
+   "src_hash": "ca51453d7e2f",
+   "body_hash": "17d72c32b62f"
+  },
+  "394177": {
+   "msg_id": 17572,
+   "is_media": true,
+   "src_hash": "09051081f0cc",
+   "body_hash": "53f089bbe935"
   }
  },
  "daily_clubs": {
