@@ -1,12 +1,6 @@
 {
- "offside": 394127,
+ "offside": 394130,
  "seen": [
-  "70491d933b6a",
-  "b36993f9d72b",
-  "238794afe840",
-  "78ac41b86a57",
-  "e18cb6b1b9ce",
-  "d1dcee666df4",
   "e9cc7511f9bf",
   "4e0bd0232398",
   "fdd506739102",
@@ -300,15 +294,18 @@
   "33b9a704512f",
   "3589a240ae65",
   "8661b5109d95",
-  "c2923d8813e0"
+  "c2923d8813e0",
+  "4567e05ed57b",
+  "3db864965ca1",
+  "82082d5dcb7b",
+  "4066abda6af6",
+  "67c6089858f1",
+  "ec8ac78aaa2c"
  ],
  "seo_msg": 17523,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393901": 17307,
-  "393902": 17308,
-  "393903": 17309,
   "393904": 17310,
   "393905": 17311,
   "393906": 17312,
@@ -505,7 +502,10 @@
   "394124": 17519,
   "394125": 17520,
   "394126": 17521,
-  "394127": 17522
+  "394127": 17522,
+  "394128": 17525,
+  "394129": 17526,
+  "394130": 17527
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 9
+   "ok": 43,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 13,
-   "fail": 38
+   "ok": 14,
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يلغي تسلل": 1796492198,
-  "كان اسيست": 1796492198,
-  "مبومو": 1796493426,
-  "توماس بوبتشييك": 1796492861,
-  "بعد خطا": 1796492861,
   "بوبتشييك": 1796492861,
   "اكانجي": 1796492861,
   "ماذا يحددث": 1796492856,
@@ -669,9 +664,9 @@
   "الرسميه": 1796498485,
   "لمواجهه": 1796497883,
   "ليتشي": 1796500878,
-  "سيلتا": 1796502403,
+  "سيلتا": 1796503312,
   "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796501800,
+  "سيلتا فيغو": 1796503312,
   "نهايه": 1796503034,
   "الممتاز": 1796500907,
   "الجوله": 1796503034,
@@ -753,7 +748,12 @@
   "تجاور القايم": 1796502975,
   "تسديدده": 1796502975,
   "جميله": 1796502975,
-  "تجاور": 1796502975
+  "تجاور": 1796502975,
+  "الدقيقه": 1796503312,
+  "يحاول مرارا": 1796503278,
+  "يحاول": 1796503278,
+  "مرارا": 1796503278,
+  "وتكرارا": 1796503278
  },
  "match_glossary": {
   "Al-Khaleej": 1796396248.6699889,
@@ -942,7 +942,7 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796502678.7534626,
+  "Celta Vigo": 1796503313.4565222,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796503036.4511695,
@@ -958,9 +958,6 @@
   "Karim Adeyemi's": 1796503003.8059783
  },
  "parent_en": {
-  "393898": "José Mourinho confirms Carlos Espí start  • José Mourinho announced that Carlos Espí will start against Real Ávila in the Copa del Rey.",
-  "393899": "Manchester United team bus blocked by protesters  • Protesters continue to block the Manchester United bus from leaving, according to Steven",
-  "393900": "Leeds United arrival confirmed  • Leeds United announced that their team bus has arrived.",
   "393901": "Police clear protesters as Manchester United bus moves out  • Police are currently forcing protesters to move away from the corridor as the ",
   "393902": "Pochettino faces brutal fan retort about Manchester United  • Pochettino remarked that there were children crying. • A protestor fired back ",
   "393903": "Omar Berrada arrives at Old Trafford  • Omar Berrada has arrived at Old Trafford according to Sky Sports.",
@@ -1157,27 +1154,12 @@
   "394124": "Missed chance in front of goal • Fired it wide of the net.",
   "394125": "An open goal missed  • The English player missed an open net.",
   "394126": "Gordon misses a golden chance",
-  "394127": "Gordon close to the opener"
+  "394127": "Gordon close to the opener",
+  "394128": "Gordon keeps trying  • Gordon makes repeated attempts.",
+  "394129": "Gordon almost scored",
+  "394130": "Goalless stalemate at the 32nd minute  • Barcelona 0-0 Celta Vigo."
  },
  "sent_recent": {
-  "393901": {
-   "msg_id": 17307,
-   "is_media": false,
-   "src_hash": "93e905bb44d7",
-   "body_hash": "f338cf330c1a"
-  },
-  "393902": {
-   "msg_id": 17308,
-   "is_media": true,
-   "src_hash": "5bf6b9a7465d",
-   "body_hash": "1a3ef4c1f68b"
-  },
-  "393903": {
-   "msg_id": 17309,
-   "is_media": true,
-   "src_hash": "99d0d88dcbd5",
-   "body_hash": "acbdacddc517"
-  },
   "393904": {
    "msg_id": 17310,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "8661b5109d95",
    "body_hash": "c2923d8813e0"
+  },
+  "394128": {
+   "msg_id": 17525,
+   "is_media": false,
+   "src_hash": "4567e05ed57b",
+   "body_hash": "3db864965ca1"
+  },
+  "394129": {
+   "msg_id": 17526,
+   "is_media": true,
+   "src_hash": "82082d5dcb7b",
+   "body_hash": "4066abda6af6"
+  },
+  "394130": {
+   "msg_id": 17527,
+   "is_media": false,
+   "src_hash": "67c6089858f1",
+   "body_hash": "ec8ac78aaa2c"
   }
  },
  "daily_clubs": {
