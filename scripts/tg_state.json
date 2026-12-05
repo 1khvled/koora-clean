@@ -1,10 +1,6 @@
 {
- "offside": 393898,
+ "offside": 393900,
  "seen": [
-  "d79dc4591dd2",
-  "199976fa7d2a",
-  "cf3b4fe6a8e5",
-  "s:a750bcf772d2",
   "1e9e676ac86d",
   "50ed7762b727",
   "3dc6d2581d1f",
@@ -300,14 +296,16 @@
   "3c9b3c7756d4",
   "42672015e240",
   "db7f92ca99de",
-  "a665b467faaf"
+  "a665b467faaf",
+  "6538fad11b84",
+  "110ed2f95fca",
+  "709f99b04ca2",
+  "53b9c9a82139"
  ],
  "seo_msg": 17303,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393670": 17080,
-  "393671": 17081,
   "393672": 17082,
   "393674": 17085,
   "393675": 17086,
@@ -505,7 +503,9 @@
   "393895": 17299,
   "393896": 17300,
   "393897": 17301,
-  "393898": 17302
+  "393898": 17302,
+  "393899": 17305,
+  "393900": 17306
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 8
+   "ok": 45,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نسبيا": 1796476892,
-  "احصاييات": 1796477215,
-  "اللقاء": 1796480508,
-  "اكد حكم": 1796477209,
-  "الفيديو المساعد": 1796477209,
-  "بعدم وجود": 1796477209,
-  "دليل قاطع": 1796477209,
-  "علي اصطدام": 1796477209,
-  "الكره بذراع": 1796477209,
   "الممتاز": 1796477199,
   "الجوله": 1796477199,
   "الرابعه": 1796477199,
@@ -753,10 +744,18 @@
   "ولا اهتم": 1796481992,
   "اسالك": 1796481992,
   "تخبرني": 1796481992,
-  "بالامر": 1796481992
+  "بالامر": 1796481992,
+  "عبر اكس": 1796482304,
+  "حافلتنا وصلت": 1796482304,
+  "حافلتنا": 1796482304,
+  "محاولات جديده": 1796482297,
+  "لخروج حافله": 1796482297,
+  "لكن المنظاهرين": 1796482297,
+  "يزالون مصرين": 1796482297,
+  "علي عدم": 1796482297,
+  "ستيفن رايلستون": 1796482297
  },
  "match_glossary": {
-  "Jonathan Borkart": 1796248007.5199792,
   "Tommaso Berti": 1796248545.9731667,
   "David Stückler": 1796248545.9731667,
   "Lee Kang-in": 1796248357.1002274,
@@ -936,12 +935,12 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796480171.53928,
+  "Manchester United": 1796482300.1747656,
   "Coventry City": 1796480198.3003907,
   "Hull City": 1796478421.423149,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
-  "Leeds United": 1796478700.504806,
+  "Leeds United": 1796482305.5341804,
   "Crystal Palace": 1796478710.732283,
   "Ipswich Town": 1796478700.504806,
   "Alexander Isak": 1796479059.5744302,
@@ -955,11 +954,10 @@
   "Valentín Barco": 1796480476.2090797,
   "The Reds": 1796480836.371702,
   "James McConnell": 1796480826.6203501,
-  "Carlos Espí": 1796482002.0248768
+  "Carlos Espí": 1796482002.0248768,
+  "Steven Railston": 1796482300.1747656
  },
  "parent_en": {
-  "393650": "Bayern Munich starting lineup against Paderborn",
-  "393652": "🇨🇴🔥",
   "393653": "Ronaldo misses clear chance  • Ronaldo missed a dangerous chance.",
   "393654": "It was just him and the goalkeeper",
   "393655": "Ronaldo misses chance",
@@ -1157,21 +1155,11 @@
   "393895": "José Mourinho confirms Endrick return",
   "393896": "Mourinho backs Atlético Madrid title hopes  • José Mourinho believes Atlético Madrid are already in the title race, pointing to the league t",
   "393897": "José Mourinho refuses to hear about Deco comments  • José Mourinho shut down a question about Deco, saying he doesn't want to know what was ",
-  "393898": "José Mourinho confirms Carlos Espí start  • José Mourinho announced that Carlos Espí will start against Real Ávila in the Copa del Rey."
+  "393898": "José Mourinho confirms Carlos Espí start  • José Mourinho announced that Carlos Espí will start against Real Ávila in the Copa del Rey.",
+  "393899": "Manchester United team bus blocked by protesters  • Protesters continue to block the Manchester United bus from leaving, according to Steven",
+  "393900": "Leeds United arrival confirmed  • Leeds United announced that their team bus has arrived."
  },
  "sent_recent": {
-  "393670": {
-   "msg_id": 17080,
-   "is_media": true,
-   "src_hash": "6b063f052f7a",
-   "body_hash": "ff85aec8f22a"
-  },
-  "393671": {
-   "msg_id": 17081,
-   "is_media": true,
-   "src_hash": "9746941bab46",
-   "body_hash": "96de709a0b2d"
-  },
   "393672": {
    "msg_id": 17082,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "db7f92ca99de",
    "body_hash": "a665b467faaf"
+  },
+  "393899": {
+   "msg_id": 17305,
+   "is_media": true,
+   "src_hash": "6538fad11b84",
+   "body_hash": "110ed2f95fca"
+  },
+  "393900": {
+   "msg_id": 17306,
+   "is_media": true,
+   "src_hash": "709f99b04ca2",
+   "body_hash": "53b9c9a82139"
   }
  },
  "daily_clubs": {
