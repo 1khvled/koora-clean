@@ -1,25 +1,6 @@
 {
- "offside": 394208,
+ "offside": 394218,
  "seen": [
-  "0aaf5e1b68dc",
-  "6cf3490fcf50",
-  "de2e85b72382",
-  "80f9f38171d3",
-  "1d4cb941f6e4",
-  "c272d07c8f1c",
-  "eaa3f05e1d1d",
-  "c1eee2f698cc",
-  "89aa1f945c6b",
-  "eb1eaf788548",
-  "ef33961a1552",
-  "4a5853c60b8b",
-  "2f181fa453f2",
-  "d31fa744a83a",
-  "dd8140db4c3a",
-  "3ec5e20e344e",
-  "9d66c4511c00",
-  "04adf841c1be",
-  "07fba5f83bcf",
   "567d56533bb6",
   "0244ad21771c",
   "469f6e1ad9be",
@@ -300,22 +281,31 @@
   "26b6f3080618",
   "1d1e90ba36db",
   "6e43d95fdd22",
-  "8c037b3a98dd"
+  "8c037b3a98dd",
+  "055eddd0b2c5",
+  "d4801310891a",
+  "419d72a66402",
+  "97e7c48dfecc",
+  "c2de8882c7b9",
+  "dd320e81619c",
+  "s:77de68daecd8",
+  "732d301adbfb",
+  "2666dccabbc6",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "951f60a25181",
+  "44f3c1568b08",
+  "03c61c80da21",
+  "3704272b26a9",
+  "9f546fdd9ea1",
+  "0857d797da1f",
+  "ffb2f167d67a",
+  "48f04f92b029"
  ],
  "seo_msg": 17595,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393990": 17384,
-  "393991": 17385,
-  "393992": 17386,
-  "393994": 17387,
-  "393995": 17388,
-  "393996": 17389,
-  "393985": 17390,
-  "393993": 17391,
-  "393998": 17392,
-  "393999": 17393,
   "394000": 17394,
   "394001": 17395,
   "394002": 17396,
@@ -505,7 +495,17 @@
   "394205": 17600,
   "394206": 17601,
   "394207": 17602,
-  "394208": 17603
+  "394208": 17603,
+  "394209": 17604,
+  "394210": 17605,
+  "394211": 17606,
+  "394212": 17607,
+  "394213": 17608,
+  "394214": 17609,
+  "394215": 17610,
+  "394216": 17611,
+  "394217": 17612,
+  "394218": 17613
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 45,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
+   "ok": 14,
    "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ليتشي": 1796500878,
-  "سيلتا": 1796507805,
-  "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796506635,
-  "نهايه": 1796508107,
-  "الممتاز": 1796508107,
-  "الجوله": 1796504237,
-  "عوده ماريك": 1796500298,
-  "هامشيك الي": 1796500298,
-  "ماريك": 1796500298,
-  "هامشيك": 1796500298,
-  "مارادونا": 1796500298,
-  "بدايه المباراه": 1796501185,
-  "فيصل الهندي": 1796500291,
-  "ارماندو مارادونا": 1796500291,
-  "بدايه": 1796501185,
-  "سكوت مكتوميناي": 1796503034,
   "مكتوميناي": 1796500618,
   "يهدر ركله": 1796500618,
   "تحصل عليها": 1796503608,
@@ -579,7 +562,7 @@
   "ويليم كويبيلس": 1796507141,
   "ويليم": 1796500902,
   "كويبيلس": 1796500902,
-  "الجوله الخامسه": 1796504237,
+  "الجوله الخامسه": 1796508492,
   "احمد البلوشي": 1796508114,
   "سبوتيفاي كامب": 1796501185,
   "يلغي الركله": 1796501580,
@@ -711,10 +694,10 @@
   "يامن النتيجه": 1796506635,
   "النتيجه": 1796506635,
   "اعاده": 1796506377,
-  "جواو كانسيلو": 1796506340,
+  "جواو كانسيلو": 1796508492,
   "يقبل الشعار": 1796506320,
   "الشعار": 1796506320,
-  "نهايه المباراه": 1796508107,
+  "نهايه المباراه": 1796508492,
   "سكوت ماكتومناي": 1796507141,
   "اسيسست": 1796507558,
   "سسقف المرممي": 1796506893,
@@ -724,7 +707,7 @@
   "هداف الددووري": 1796506884,
   "الددووري": 1796506884,
   "اسيسست ادديممي": 1796507558,
-  "ادديممي": 1796507558,
+  "ادديممي": 1796508471,
   "هداف اللالييغغا": 1796507550,
   "اللالييغغا": 1796507550,
   "والدوورييات": 1796507550,
@@ -751,13 +734,28 @@
   "تعبت وانا": 1796508114,
   "البلوشي": 1796508114,
   "اتغني": 1796508114,
-  "المباراه": 1796508107,
+  "المباراه": 1796508498,
   "اللاليغا": 1796508098,
-  "كريم اديمي": 1796507805
+  "كريم اديمي": 1796508492,
+  "رجل المباراه": 1796508498,
+  "انثوني": 1796508498,
+  "شيء الا": 1796508476,
+  "التسجيل": 1796508476,
+  "ادديممي ضضييع": 1796508471,
+  "هددف ممحقق": 1796508471,
+  "ضضييع": 1796508471,
+  "ممحقق": 1796508471,
+  "الاعاده": 1796508429,
+  "ايليوت": 1796508391,
+  "يوجد كلين": 1796508382,
+  "كالعاده": 1796508382,
+  "طريق الييووت": 1796508378,
+  "الييووت": 1796508378,
+  "سييلتا فييغوو": 1796508372,
+  "سييلتا": 1796508372,
+  "فييغوو": 1796508372
  },
  "match_glossary": {
-  "Atlético Madrid": 1796481710.230481,
-  "Ayoub Bouaddi": 1796396806.3085961,
   "Al-Ahli": 1796404584.6827595,
   "Al-Faisaly": 1796404584.6827595,
   "Prince Abdullah Al-Faisal": 1796397707.011388,
@@ -919,7 +917,7 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796507840.3970914,
+  "Celta Vigo": 1796508494.140806,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796507142.7188532,
@@ -928,7 +926,7 @@
   "Spotify Camp Nou": 1796501189.8907275,
   "Marcos Alonso": 1796502399.0713153,
   "Karim Adeyemi": 1796503612.8709908,
-  "João Cancelo": 1796506373.1110432,
+  "João Cancelo": 1796508494.140806,
   "The English": 1796503051.0629613,
   "Incredible Gordon": 1796503040.1634147,
   "Yameogo Dorgeles": 1796503036.4511695,
@@ -936,17 +934,17 @@
   "Erling Haaland": 1796508110.3224518,
   "Nico O'Reilly": 1796503609.145579,
   "Ilaix Moriba": 1796503578.5633678,
-  "Pablo Gavi": 1796504239.277832,
+  "Pablo Gavi": 1796508494.140806,
   "Mateo Kovačić": 1796505392.750668,
   "Iliman Ndiaye": 1796505392.750668,
   "Ayyoub Bouaddi": 1796505392.750668,
   "Phil Foden": 1796505392.750668,
   "Camp Nou": 1796506024.7048945,
   "Al-Amir": 1796506021.3095052,
-  "Anthony Gordon": 1796506631.51181,
+  "Anthony Gordon": 1796508498.8231862,
   "Ylber Ramadani": 1796507142.7188532,
   "Dani Olmo": 1796507134.391976,
-  "Fermín López": 1796506929.4656591,
+  "Fermín López": 1796508494.140806,
   "Eric García": 1796507525.9041896,
   "Brian Fariñas": 1796507525.9041896,
   "Igor Tiago": 1796508110.3224518,
@@ -955,19 +953,11 @@
   "Dango Ouattara": 1796508242.8829308,
   "Manchester City": 1796508110.3224518,
   "Full Raphinha": 1796508094.4154177,
-  "Karim Ademi": 1796507840.3970914
+  "Karim Ademi": 1796508494.140806,
+  "Late Celta Vigo": 1796508426.04711,
+  "Williot Swedberg": 1796508426.04711
  },
  "parent_en": {
-  "393987": "Manchester United double lead against Coventry City  • Matheus Cunha scored the second goal for Manchester United against Coventry City, ass",
-  "393988": "Bournemouth goal ruled out  • Amine Adli had a goal disallowed for Bournemouth.",
-  "393989": "Manchester United second goal  • The second goal for Manchester United",
-  "393990": "Leeds United take the lead against Ipswich Town  • Second goal for Leeds United against Ipswich Town [2-1]",
-  "393991": "Dominic Calvert-Lewin brace",
-  "393992": "Nmecha assist",
-  "393994": "Leeds United second goal  • The complete build-up to the second goal for Leeds United.",
-  "393995": "Premier League match results  • Leeds United 2-1 Ipswich Town • Dominic Calvert-Lewin scored, assisted by Nico Elvedi. • Dominic Calvert-Lew",
-  "393996": "Thomas Frank demands full-time whistle  • Thomas Frank screams at the fourth official, demanding he blow for full-time immediately.",
-  "393985": "Cunha's double  • Cunha scored a brace",
   "393993": "Leeds United seal 2-1 win with stoppage‑time goal  ⚽ Dominic Calvert-Lewin scored in the 90+1 minute, assisted by Lukas Nmecha, to give Leed",
   "393998": "Aston Villa draw",
   "393999": "Ibrahim Mbaye",
@@ -1157,69 +1147,19 @@
   "394205": "Raphinha reaches 21 La Liga goals",
   "394206": "Brentford 1-1 Manchester City  ⚽ Igor Tiago scored for Brentford. ⚽ Erling Haaland scored a penalty for Manchester City.",
   "394207": "Exhausted by praising Barcelona  • Ahmed Al-Balushi admitted he is tired of constantly praising Barcelona.",
-  "394208": "Dango Ouattara missed chance"
+  "394208": "Dango Ouattara missed chance",
+  "394209": "Celta Vigo score  • First goal for Celta Vigo",
+  "394210": "Elliot assist  • Assisted by Elliot.",
+  "394211": "Barcelona defensive frailties continue  • Barcelona failed to keep a clean sheet once again.",
+  "394212": "+3.",
+  "394213": "Late Celta Vigo goal • Williot Swedberg scored the first goal for Celta Vigo in the 89th minute, making it 4-1.",
+  "394214": "Replay",
+  "394215": "Karim Ademi misses golden opportunity • Karim Ademi missed a clear chance.",
+  "394216": "He did everything except score",
+  "394217": "Barcelona 4-1 Celta Vigo  • Pablo Gavi scored for Barcelona. • Anthony Gordon scored, assisted by João Cancelo. • Raphinha scored, assisted ",
+  "394218": "Anthony Gordon wins man of the match"
  },
  "sent_recent": {
-  "393990": {
-   "msg_id": 17384,
-   "is_media": false,
-   "src_hash": "3825cbcdb597",
-   "body_hash": "3ceab3674d79"
-  },
-  "393991": {
-   "msg_id": 17385,
-   "is_media": false,
-   "src_hash": "90d80b522e2f",
-   "body_hash": "3fd4869a2b68"
-  },
-  "393992": {
-   "msg_id": 17386,
-   "is_media": false,
-   "src_hash": "15f8bf31b6cd",
-   "body_hash": "0263f0d93dc9"
-  },
-  "393994": {
-   "msg_id": 17387,
-   "is_media": true,
-   "src_hash": "8d5011dd8d3f",
-   "body_hash": "bc15dac89b46"
-  },
-  "393995": {
-   "msg_id": 17388,
-   "is_media": true,
-   "src_hash": "b2623da90696",
-   "body_hash": "e8f27d007496"
-  },
-  "393996": {
-   "msg_id": 17389,
-   "is_media": false,
-   "src_hash": "abcf22ad86c7",
-   "body_hash": "579a123fc992"
-  },
-  "393985": {
-   "msg_id": 17390,
-   "is_media": false,
-   "src_hash": "c8ac49457755",
-   "body_hash": "29d8ef181963"
-  },
-  "393993": {
-   "msg_id": 17391,
-   "is_media": true,
-   "src_hash": "99eec3bec8f8",
-   "body_hash": "114c84f09d00"
-  },
-  "393998": {
-   "msg_id": 17392,
-   "is_media": false,
-   "src_hash": "d00788151be8",
-   "body_hash": "aa564b24e9e7"
-  },
-  "393999": {
-   "msg_id": 17393,
-   "is_media": false,
-   "src_hash": "0f45bccc9563",
-   "body_hash": "12ebe3c20f68"
-  },
   "394000": {
    "msg_id": 17394,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "6e43d95fdd22",
    "body_hash": "8c037b3a98dd"
+  },
+  "394209": {
+   "msg_id": 17604,
+   "is_media": false,
+   "src_hash": "055eddd0b2c5",
+   "body_hash": "d4801310891a"
+  },
+  "394210": {
+   "msg_id": 17605,
+   "is_media": false,
+   "src_hash": "419d72a66402",
+   "body_hash": "97e7c48dfecc"
+  },
+  "394211": {
+   "msg_id": 17606,
+   "is_media": false,
+   "src_hash": "c2de8882c7b9",
+   "body_hash": "dd320e81619c"
+  },
+  "394212": {
+   "msg_id": 17607,
+   "is_media": false,
+   "src_hash": "s:77de68daecd8",
+   "body_hash": "s:77de68daecd8"
+  },
+  "394213": {
+   "msg_id": 17608,
+   "is_media": true,
+   "src_hash": "732d301adbfb",
+   "body_hash": "2666dccabbc6"
+  },
+  "394214": {
+   "msg_id": 17609,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "394215": {
+   "msg_id": 17610,
+   "is_media": false,
+   "src_hash": "951f60a25181",
+   "body_hash": "44f3c1568b08"
+  },
+  "394216": {
+   "msg_id": 17611,
+   "is_media": false,
+   "src_hash": "03c61c80da21",
+   "body_hash": "3704272b26a9"
+  },
+  "394217": {
+   "msg_id": 17612,
+   "is_media": true,
+   "src_hash": "9f546fdd9ea1",
+   "body_hash": "0857d797da1f"
+  },
+  "394218": {
+   "msg_id": 17613,
+   "is_media": false,
+   "src_hash": "ffb2f167d67a",
+   "body_hash": "48f04f92b029"
   }
  },
  "daily_clubs": {
