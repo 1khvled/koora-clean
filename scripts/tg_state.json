@@ -1,8 +1,6 @@
 {
- "offside": 394071,
+ "offside": 394073,
  "seen": [
-  "c43fdddd4ccf",
-  "183bc5fab2b2",
   "3c9b3c7756d4",
   "42672015e240",
   "db7f92ca99de",
@@ -300,13 +298,14 @@
   "5673bedc8739",
   "1b9de3cff549",
   "0bbe6871f73d",
-  "29463dc43ef1"
+  "29463dc43ef1",
+  "2eef0b0b647b",
+  "af520b0c3933"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393836": 17246,
   "393838": 17247,
   "393840": 17248,
   "393842": 17249,
@@ -505,7 +504,8 @@
   "394067": 17460,
   "394069": 17461,
   "394070": 17462,
-  "394071": 17463
+  "394071": 17463,
+  "394073": 17464
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
-   "fail": 45
+   "ok": 12,
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 38
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
+   "ok": 22,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,11 @@
   }
  },
  "unknown_ar_names": {
-  "البريميرليغ بالتتابع": 1796486815,
-  "بدايه": 1796492869,
   "لمباريات": 1796486815,
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796495483,
-  "فروزينوني": 1796495819,
+  "فروزينوني": 1796496707,
   "مرمي فريقه": 1796487102,
   "فريقه": 1796487102,
   "خروج نيكولاس": 1796487695,
@@ -753,7 +751,9 @@
   "لانفرراد": 1796496101,
   "تشكيله": 1796496411,
   "انفراد غيبس": 1796496383,
-  "انفراد": 1796496383
+  "انفراد": 1796496383,
+  "جول \r\n\r\nالثالث": 1796496707,
+  "الثالث": 1796496707
  },
  "match_glossary": {
   "Italy Cup": 1796335039.0216854,
@@ -953,12 +953,11 @@
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
   "Real Madrid": 1796495487.1176667,
-  "Inter Milan's": 1796495820.2201378,
+  "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753
  },
  "parent_en": {
-  "393832": "Protester at Old Trafford  • One of the demonstrators.",
   "393833": "Quiet start to the second half from both sides",
   "393834": "Booking for Barcola  • Bradley Barcola received a yellow card.",
   "393835": "Bradley Barcola and Alexis Mac Allister suspended  • Bradley Barcola and Alexis Mac Allister will miss the upcoming match against Leeds Unit",
@@ -1157,15 +1156,10 @@
   "394067": "Asporito  ⚽ Aspozoito scored",
   "394069": "Bart Verbruggen denies Gibbs-White  • Bart Verbruggen pulled off a one-on-one save to deny Gibbs-White.",
   "394070": "Morgan Gibbs-White goes through on goal",
-  "394071": "Confirmed lineups for Brentford and Manchester City  • Official starting XIs for Brentford against Manchester City."
+  "394071": "Confirmed lineups for Brentford and Manchester City  • Official starting XIs for Brentford against Manchester City.",
+  "394073": "Inter Milan's third goal against Frosinone"
  },
  "sent_recent": {
-  "393836": {
-   "msg_id": 17246,
-   "is_media": true,
-   "src_hash": "951a21b14581",
-   "body_hash": "08ff284058a3"
-  },
   "393838": {
    "msg_id": 17247,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "0bbe6871f73d",
    "body_hash": "29463dc43ef1"
+  },
+  "394073": {
+   "msg_id": 17464,
+   "is_media": false,
+   "src_hash": "2eef0b0b647b",
+   "body_hash": "af520b0c3933"
   }
  },
  "daily_clubs": {
