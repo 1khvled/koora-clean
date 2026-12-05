@@ -1,22 +1,6 @@
 {
- "offside": 394027,
+ "offside": 394036,
  "seen": [
-  "4225b9fe7acf",
-  "1544548f1076",
-  "dfb0b95309ec",
-  "b7e70513cb56",
-  "426b6d9c9a05",
-  "07e7769502c7",
-  "62e81e8e93ca",
-  "0020fd8bf079",
-  "28554cb09a93",
-  "b96d469c98a9",
-  "4c063a549221",
-  "d338173a24f8",
-  "1326aec1de7e",
-  "aa2769206b6e",
-  "804aacb48d0b",
-  "8fe7322ab502",
   "90413f0334b4",
   "aa2e2b448098",
   "487a3ad3778b",
@@ -300,20 +284,30 @@
   "dcc231a12885",
   "380042da6973",
   "4a41c4003cd0",
-  "81427c1a53cb"
+  "81427c1a53cb",
+  "dddba1afa9ec",
+  "475081fb63ad",
+  "fab8ea80bb1b",
+  "da7736b0fb1e",
+  "90122ed11db3",
+  "cf1778a7aa1d",
+  "9a3f044966ba",
+  "58c077499022",
+  "9eb9bc22d821",
+  "248c58dd1b1e",
+  "6b1986394c76",
+  "e5c7656ad1e5",
+  "dee2fbf12361",
+  "1e07076acb2a",
+  "debd854093f6",
+  "0a2a288dfa65"
  ],
  "seo_msg": 17422,
  "last_promo": 1796472135.260001,
- "post_retry": {},
+ "post_retry": {
+  "394029": 1
+ },
  "msgmap": {
-  "393796": 17206,
-  "393797": 17207,
-  "393798": 17208,
-  "393799": 17209,
-  "393800": 17210,
-  "393801": 17211,
-  "393802": 17212,
-  "393803": 17213,
   "393805": 17214,
   "393806": 17215,
   "393807": 17216,
@@ -505,7 +499,15 @@
   "394024": 17418,
   "394025": 17419,
   "394026": 17420,
-  "394027": 17421
+  "394027": 17421,
+  "394028": 17424,
+  "394030": 17425,
+  "394031": 17426,
+  "394032": 17427,
+  "394033": 17428,
+  "394034": 17429,
+  "394035": 17430,
+  "394036": 17431
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,27 +515,27 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 39,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 40
+   "ok": 13,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 39
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,22 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "وصل عمر": 1796482893,
-  "برادا الي": 1796482893,
-  "اولد ترافورد": 1796488905,
-  "سبورت": 1796485873,
-  "برادا": 1796482893,
-  "جاكسون\r\n\r\nاسيست": 1796483209,
-  "ماتي كاش": 1796483209,
-  "جاكسون": 1796487695,
-  "اسيست": 1796492198,
-  "اسيسست الفيديي": 1796483198,
-  "الفيديي": 1796483198,
-  "كالفيرتت لويين": 1796483194,
-  "كالفيرتت": 1796483194,
-  "لويين": 1796483194,
-  "ليدزز يوناايتد": 1796490395,
-  "ابسويتش تااون": 1796490395,
   "ليدزز": 1796490395,
   "يوناايتد": 1796490395,
   "تااون": 1796490395,
@@ -620,10 +606,10 @@
   "الجوله": 1796486178,
   "ابسويتش تاون": 1796491044,
   "نيكو الفيدي": 1796490691,
-  "الثالث": 1796491633,
+  "الثالث": 1796492851,
   "الثالث كامل": 1796491633,
   "دوبليتا": 1796485883,
-  "جول \r\n\r\nالثالث": 1796485879,
+  "جول \r\n\r\nالثالث": 1796492851,
   "وصلت حافله": 1796485873,
   "اخيرا الي": 1796485873,
   "حافله": 1796485873,
@@ -637,12 +623,12 @@
   "ستنطلق مباراه": 1796486488,
   "ستنطلق": 1796486488,
   "البريميرليغ بالتتابع": 1796486815,
-  "بدايه": 1796491524,
+  "بدايه": 1796492869,
   "لمباريات": 1796486815,
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796486803,
-  "فروزينوني": 1796492447,
+  "فروزينوني": 1796492865,
   "مرمي فريقه": 1796487102,
   "فريقه": 1796487102,
   "خروج نيكولاس": 1796487695,
@@ -664,11 +650,11 @@
   "جاك كلارك": 1796488591,
   "التعادل": 1796491850,
   "فلورنتينو": 1796488591,
-  "بدايه المباراه": 1796491524,
-  "كوفنتري سيتي": 1796491600,
+  "بدايه المباراه": 1796492845,
+  "كوفنتري سيتي": 1796492821,
   "علي سعيد": 1796488905,
   "برونو": 1796492198,
-  "برونو فيرنانديز": 1796492198,
+  "برونو فيرنانديز": 1796492821,
   "كوفنتري": 1796491600,
   "فيرنانديز": 1796492198,
   "اسيسست برونو": 1796489758,
@@ -688,11 +674,11 @@
   "توماس فرانك": 1796490698,
   "الرابع يطالب": 1796490698,
   "بانهاء المباراه": 1796490698,
-  "توماس": 1796490698,
+  "توماس": 1796492861,
   "فرانك": 1796490698,
   "الرابع": 1796492170,
   "نهايه المباراه": 1796491147,
-  "الجوله الرابعه": 1796491524,
+  "الجوله الرابعه": 1796492845,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -704,7 +690,7 @@
   "دبل اسيسست": 1796490101,
   "منقوله عبر": 1796491524,
   "محمد الشامسي": 1796491524,
-  "المباراه": 1796491524,
+  "المباراه": 1796492845,
   "بريان مادجو": 1796491147,
   "سيناريو قاسي": 1796491123,
   "جدا علي": 1796491123,
@@ -727,7 +713,7 @@
   "حسموها": 1796491596,
   "جول \r\n\r\nبرونو": 1796491586,
   "الدقيقه الاولي": 1796491581,
-  "الدقيقه": 1796491581,
+  "الدقيقه": 1796492865,
   "الاولي": 1796491581,
   "يسسجلون": 1796491581,
   "فارس غجميس": 1796491575,
@@ -753,14 +739,25 @@
   "الملغي كامل": 1796492231,
   "يلغي تسلل": 1796492198,
   "كان اسيست": 1796492198,
-  "مبومو": 1796492194
+  "مبومو": 1796492194,
+  "توماس بوبتشييك": 1796492861,
+  "بعد خطا": 1796492861,
+  "بوبتشييك": 1796492861,
+  "اكانجي": 1796492861,
+  "ماذا يحددث": 1796492856,
+  "يحددث": 1796492856,
+  "لانترر": 1796492856,
+  "عامر الخوذيري": 1796492845,
+  "سيتي غراوند": 1796492845,
+  "مراجعه": 1796492827,
+  "بعد مراجعه": 1796492827,
+  "ديوغو دالو": 1796492821,
+  "ممكن خطا": 1796492812,
+  "لصالح اوغوستو": 1796492812,
+  "لصالح": 1796492812,
+  "اوغوستو": 1796492812
  },
  "match_glossary": {
-  "Kicks Off": 1796328478.9615374,
-  "Ahmad Al-Balushi": 1796328478.9615374,
-  "Tottenham Hotspur Stadium": 1796328478.9615374,
-  "Italy Cup Round": 1796328470.5406582,
-  "Allianz Stadium": 1796328470.5406582,
   "MBC Action": 1796328470.5406582,
   "Ghazi Al-Omari": 1796328470.5406582,
   "Jérémie Boga": 1796335017.2698698,
@@ -926,12 +923,12 @@
   "Gustavo Fariella": 1796486497.0803761,
   "Ricardo Mangas": 1796486497.0803761,
   "Dani Mota": 1796486497.0803761,
-  "Inter Milan": 1796492448.3446343,
+  "Inter Milan": 1796492866.583552,
   "Nicolás Jackson": 1796487696.7191565,
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796487696.7191565,
   "Leon Goretzka": 1796487696.7191565,
-  "Nottingham Forest": 1796487689.2400181,
+  "Nottingham Forest": 1796492848.0094736,
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796490693.756862,
   "Mohamed Amine Belloumi": 1796488315.013665,
@@ -955,17 +952,14 @@
   "Faris Moumbagna": 1796492194.5847547,
   "Antony Ioniou": 1796492495.0172644,
   "Harry Maguire": 1796492484.668417,
-  "Disallowed Manchester United": 1796492412.7638733
+  "Disallowed Manchester United": 1796492412.7638733,
+  "Tomas Bobcek": 1796492862.1158469,
+  "Premier League Round": 1796492848.0094736,
+  "Hove Albion": 1796492848.0094736,
+  "City Ground": 1796492848.0094736,
+  "Amer Al-Khudairi": 1796492848.0094736
  },
  "parent_en": {
-  "393792": "Isak wins the ball for Sweden  • Isak won possession.",
-  "393793": "Szoboszlai steps up for the free-kick  • The Hungarian midfielder Szoboszlai prepares to take the set-piece.",
-  "393794": "Mac Allister and Wirtz alongside him",
-  "393795": "Close foul for the Reds  • Close foul near the wall.",
-  "393796": "Caicedo block denies goal  • It hit Caicedo and was heading straight into the back of the net.",
-  "393797": "Chelsea nearly score the second",
-  "393798": "Unbelievable miss by Palmer  • Palmer missed an unbelievable chance.",
-  "393799": "Unbelievable miss for Chelsea  • Incredible missed chance for Chelsea.",
   "393800": "Mac Allister booked  • Mac Allister received a yellow card.",
   "393801": "Foul on Lavia  • Following a strong challenge on Lavia",
   "393802": "Chelsea chance replay",
@@ -1157,57 +1151,17 @@
   "394024": "Inter Milan concede second goal against Frosinone",
   "394025": "Maguire almost scored  • Harry Maguire came close to scoring.",
   "394026": "Antony Ioniou  • Antony Ioniou.",
-  "394027": "Stunner from the Gabonese star  • A powerful rocket of a shot from the Gabonese player."
+  "394027": "Stunner from the Gabonese star  • A powerful rocket of a shot from the Gabonese player.",
+  "394028": "VAR review for a potential foul on Augusto.",
+  "394030": "Goal upheld after VAR review  • Goal stands following a VAR check.",
+  "394031": "Premier League Round 14: Nottingham Forest vs Brighton & Hove Albion  • Kick-off at City Ground on beIN SPORTS 5, with commentary by Amer Al",
+  "394032": "Inter Milan concede a third against Frosinone",
+  "394033": "What is happening to Inter",
+  "394034": "Tomas Bobcek benefits from Akanji error",
+  "394035": "Frosinone lead Inter Milan 3-1  • Frosinone scored their third goal in the 31st minute against Inter Milan [3-1].",
+  "394036": "Second half underway"
  },
  "sent_recent": {
-  "393796": {
-   "msg_id": 17206,
-   "is_media": false,
-   "src_hash": "77426f7d51c1",
-   "body_hash": "d80faef3ecaf"
-  },
-  "393797": {
-   "msg_id": 17207,
-   "is_media": false,
-   "src_hash": "5a8d30aeb3a9",
-   "body_hash": "c6775f715245"
-  },
-  "393798": {
-   "msg_id": 17208,
-   "is_media": false,
-   "src_hash": "03cef0591573",
-   "body_hash": "adfb0fcdb585"
-  },
-  "393799": {
-   "msg_id": 17209,
-   "is_media": true,
-   "src_hash": "b74ba0cb6b78",
-   "body_hash": "59c54a7a8e0d"
-  },
-  "393800": {
-   "msg_id": 17210,
-   "is_media": false,
-   "src_hash": "81473e0bdab4",
-   "body_hash": "fe9a1f494810"
-  },
-  "393801": {
-   "msg_id": 17211,
-   "is_media": false,
-   "src_hash": "2860bbabe128",
-   "body_hash": "4520b08731c8"
-  },
-  "393802": {
-   "msg_id": 17212,
-   "is_media": true,
-   "src_hash": "cf5a97dc08a4",
-   "body_hash": "6e372c5b6012"
-  },
-  "393803": {
-   "msg_id": 17213,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "393805": {
    "msg_id": 17214,
    "is_media": false,
@@ -2359,6 +2313,54 @@
    "is_media": false,
    "src_hash": "4a41c4003cd0",
    "body_hash": "81427c1a53cb"
+  },
+  "394028": {
+   "msg_id": 17424,
+   "is_media": false,
+   "src_hash": "dddba1afa9ec",
+   "body_hash": "475081fb63ad"
+  },
+  "394030": {
+   "msg_id": 17425,
+   "is_media": false,
+   "src_hash": "fab8ea80bb1b",
+   "body_hash": "da7736b0fb1e"
+  },
+  "394031": {
+   "msg_id": 17426,
+   "is_media": true,
+   "src_hash": "90122ed11db3",
+   "body_hash": "cf1778a7aa1d"
+  },
+  "394032": {
+   "msg_id": 17427,
+   "is_media": false,
+   "src_hash": "9a3f044966ba",
+   "body_hash": "58c077499022"
+  },
+  "394033": {
+   "msg_id": 17428,
+   "is_media": false,
+   "src_hash": "9eb9bc22d821",
+   "body_hash": "248c58dd1b1e"
+  },
+  "394034": {
+   "msg_id": 17429,
+   "is_media": false,
+   "src_hash": "6b1986394c76",
+   "body_hash": "e5c7656ad1e5"
+  },
+  "394035": {
+   "msg_id": 17430,
+   "is_media": false,
+   "src_hash": "dee2fbf12361",
+   "body_hash": "1e07076acb2a"
+  },
+  "394036": {
+   "msg_id": 17431,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
   }
  },
  "daily_clubs": {
