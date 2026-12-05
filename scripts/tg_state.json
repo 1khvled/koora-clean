@@ -1,20 +1,6 @@
 {
- "offside": 393796,
+ "offside": 393805,
  "seen": [
-  "d804a303a780",
-  "fc5ef9866803",
-  "e8caedbde181",
-  "bd451c058595",
-  "92f06eb07222",
-  "611a01b4d532",
-  "89a31ea626f5",
-  "09196bb6d58b",
-  "8fcc7b2b5c39",
-  "938a54ba62f7",
-  "af97f9095505",
-  "7a69edcbc8b8",
-  "98b48df4b6bd",
-  "d8b2d16cfa23",
   "5f7cc5054ba5",
   "4338b6931378",
   "feee4d96f13a",
@@ -300,20 +286,26 @@
   "s:6d6e45f45a43",
   "00e22b9fb096",
   "77426f7d51c1",
-  "d80faef3ecaf"
+  "d80faef3ecaf",
+  "5a8d30aeb3a9",
+  "c6775f715245",
+  "03cef0591573",
+  "adfb0fcdb585",
+  "b74ba0cb6b78",
+  "59c54a7a8e0d",
+  "81473e0bdab4",
+  "fe9a1f494810",
+  "2860bbabe128",
+  "4520b08731c8",
+  "cf5a97dc08a4",
+  "6e372c5b6012",
+  "152f1a367fa1",
+  "1db7ef5a2635"
  ],
  "seo_msg": 17197,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393555": 16976,
-  "393556": 16977,
-  "393557": 16978,
-  "393558": 16979,
-  "393559": 16980,
-  "393560": 16981,
-  "393561": 16982,
-  "393562": 16983,
   "393563": 16984,
   "393564": 16985,
   "393565": 16986,
@@ -505,7 +497,15 @@
   "393793": 17203,
   "393794": 17204,
   "393795": 17205,
-  "393796": 17206
+  "393796": 17206,
+  "393797": 17207,
+  "393798": 17208,
+  "393799": 17209,
+  "393800": 17210,
+  "393801": 17211,
+  "393802": 17212,
+  "393803": 17213,
+  "393805": 17214
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 47,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الثانيه": 1796415694,
-  "جول \r\n\r\nتوماسسوو": 1796416395,
-  "بولونييا ضدد": 1796416395,
-  "توماسسوو": 1796416395,
-  "بوبيغا": 1796416395,
-  "بولونييا": 1796416395,
-  "روومما": 1796417792,
   "توماسو بوبيغا": 1796420484,
   "الثالثه": 1796416643,
   "احتسب عكسيا": 1796417186,
@@ -693,17 +686,17 @@
   "زال متواصل": 1796474486,
   "منتصف ميدان": 1796474486,
   "بدايه": 1796474486,
-  "الدقيقه": 1796475375,
+  "الدقيقه": 1796476036,
   "جاكيه ساقط": 1796474807,
   "نزول الطاقم": 1796474807,
   "الطبي ارضيه": 1796474807,
   "الملعب لتلقي": 1796474807,
   "العلاج\r\n\r\nيخرج": 1796474807,
   "دقيقه الان": 1796474807,
-  "بعد تدخل": 1796474801,
-  "قوي علي": 1796474801,
+  "بعد تدخل": 1796476008,
+  "قوي علي": 1796476008,
   "اتشيمبونغ": 1796474801,
-  "انذاار": 1796475692,
+  "انذاار": 1796476003,
   "تصويببهه نييتتو": 1796474788,
   "تصطدم بالدفااع": 1796474788,
   "نييتتو": 1796474788,
@@ -711,7 +704,7 @@
   "بالدفااع": 1796474788,
   "تصويببهه ويلبييك": 1796475197,
   "ويلبييك": 1796475197,
-  "اعاده": 1796475139,
+  "اعاده": 1796476014,
   "بيدرو": 1796475112,
   "بيدرو نيتو": 1796475112,
   "اسيسست بيدرو": 1796475102,
@@ -753,7 +746,14 @@
   "انذاار كولوييل": 1796475692,
   "كولوييل": 1796475692,
   "فاول قريب": 1796475685,
-  "للريددز": 1796475685
+  "للريددز": 1796475685,
+  "اعاده فرصه": 1796476014,
+  "لافيا": 1796476008,
+  "انذاار ماك": 1796476003,
+  "اليستتر": 1796476003,
+  "مستحيل ماذا": 1796475985,
+  "مستحيل": 1796475985,
+  "اضضااع": 1796475980
  },
  "match_glossary": {
   "Lifi Kuluuil": 1796247092.3312466,
@@ -934,7 +934,7 @@
   "José Mourinho": 1796423495.846039,
   "Denzel Dumfries January": 1796423783.986279,
   "Denzel Dumfries's": 1796423783.986279,
-  "Mac Allister": 1796475710.6294951,
+  "Mac Allister": 1796476003.790751,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
   "Aston Villa": 1796424688.214871,
@@ -946,7 +946,7 @@
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796473926.6853225,
   "Hafid Derradji": 1796473926.6853225,
-  "Stamford Bridge": 1796475097.3186426,
+  "Stamford Bridge": 1796476037.0946827,
   "Brilliant Alisson": 1796474215.0164504,
   "Dangerous Wirtz": 1796474524.1267602,
   "Dangerous Liverpool": 1796474563.211812,
@@ -958,13 +958,6 @@
   "The Hungarian": 1796475704.6689768
  },
  "parent_en": {
-  "393539": "King misses bizarrely  • King misses a glaring chance.",
-  "393540": "Van Hecke yellow card update",
-  "393541": "First goal for Juventus  • Juventus lead Sassuolo 1-0 with the first goal.",
-  "393542": "Douglas Luiz  • Douglas Luiz.",
-  "393543": "Jérémie Boga assist  • Jérémie Boga provided an assist.",
-  "393544": "Douglas Luiz opens the scoring for Juventus  ⚽ Douglas Luiz scored, assisted by Jérémie Boga, as Juventus led Sassuolo 1-0 in the 11th minut",
-  "393545": "Replay",
   "393546": "Tottenham nearly scored",
   "393547": "Fulham close to scoring",
   "393549": "Sassuolo level against Juventus  • First goal Sassuolo vs Juventus [1-1]",
@@ -1157,57 +1150,16 @@
   "393793": "Szoboszlai steps up for the free-kick  • The Hungarian midfielder Szoboszlai prepares to take the set-piece.",
   "393794": "Mac Allister and Wirtz alongside him",
   "393795": "Close foul for the Reds  • Close foul near the wall.",
-  "393796": "Caicedo block denies goal  • It hit Caicedo and was heading straight into the back of the net."
+  "393796": "Caicedo block denies goal  • It hit Caicedo and was heading straight into the back of the net.",
+  "393797": "Chelsea nearly score the second",
+  "393798": "Unbelievable miss by Palmer  • Palmer missed an unbelievable chance.",
+  "393799": "Unbelievable miss for Chelsea  • Incredible missed chance for Chelsea.",
+  "393800": "Mac Allister booked  • Mac Allister received a yellow card.",
+  "393801": "Foul on Lavia  • Following a strong challenge on Lavia",
+  "393802": "Chelsea chance replay",
+  "393805": "Chelsea lead Liverpool at Stamford Bridge  • Chelsea lead 1-0 against Liverpool in the 35th minute."
  },
  "sent_recent": {
-  "393555": {
-   "msg_id": 16976,
-   "is_media": true,
-   "src_hash": "a236131bc50d",
-   "body_hash": "ec3e66a68b2a"
-  },
-  "393556": {
-   "msg_id": 16977,
-   "is_media": true,
-   "src_hash": "11d829b88ffa",
-   "body_hash": "c4845b92c9ee"
-  },
-  "393557": {
-   "msg_id": 16978,
-   "is_media": true,
-   "src_hash": "eb5a8bff1880",
-   "body_hash": "9e4c6d3c99d2"
-  },
-  "393558": {
-   "msg_id": 16979,
-   "is_media": false,
-   "src_hash": "a6c0fccb6685",
-   "body_hash": "a842496eac6d"
-  },
-  "393559": {
-   "msg_id": 16980,
-   "is_media": true,
-   "src_hash": "817d2de55765",
-   "body_hash": "c05c33a044b5"
-  },
-  "393560": {
-   "msg_id": 16981,
-   "is_media": true,
-   "src_hash": "b649a17c58b4",
-   "body_hash": "4dbe4022e422"
-  },
-  "393561": {
-   "msg_id": 16982,
-   "is_media": true,
-   "src_hash": "17e7b13e7238",
-   "body_hash": "c99e6f373f21"
-  },
-  "393562": {
-   "msg_id": 16983,
-   "is_media": true,
-   "src_hash": "317d857c277f",
-   "body_hash": "bd47a5570047"
-  },
   "393563": {
    "msg_id": 16984,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "77426f7d51c1",
    "body_hash": "d80faef3ecaf"
+  },
+  "393797": {
+   "msg_id": 17207,
+   "is_media": false,
+   "src_hash": "5a8d30aeb3a9",
+   "body_hash": "c6775f715245"
+  },
+  "393798": {
+   "msg_id": 17208,
+   "is_media": false,
+   "src_hash": "03cef0591573",
+   "body_hash": "adfb0fcdb585"
+  },
+  "393799": {
+   "msg_id": 17209,
+   "is_media": true,
+   "src_hash": "b74ba0cb6b78",
+   "body_hash": "59c54a7a8e0d"
+  },
+  "393800": {
+   "msg_id": 17210,
+   "is_media": false,
+   "src_hash": "81473e0bdab4",
+   "body_hash": "fe9a1f494810"
+  },
+  "393801": {
+   "msg_id": 17211,
+   "is_media": false,
+   "src_hash": "2860bbabe128",
+   "body_hash": "4520b08731c8"
+  },
+  "393802": {
+   "msg_id": 17212,
+   "is_media": true,
+   "src_hash": "cf5a97dc08a4",
+   "body_hash": "6e372c5b6012"
+  },
+  "393803": {
+   "msg_id": 17213,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393805": {
+   "msg_id": 17214,
+   "is_media": false,
+   "src_hash": "152f1a367fa1",
+   "body_hash": "1db7ef5a2635"
   }
  },
  "daily_clubs": {
