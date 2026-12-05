@@ -1,8 +1,6 @@
 {
- "offside": 393745,
+ "offside": 393746,
  "seen": [
-  "51ee0750d55e",
-  "a3656ba283b6",
   "c755b7b4626d",
   "c9d2f04d44c7",
   "65a7f826792f",
@@ -300,13 +298,14 @@
   "3c04704f4f0e",
   "e4e9dc2a41e4",
   "e89efdc2741a",
-  "75e2d8dba579"
+  "75e2d8dba579",
+  "4629b1207009",
+  "24edbc3890da"
  ],
  "seo_msg": 17150,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393500": 16923,
   "393501": 16924,
   "393502": 16925,
   "393503": 16926,
@@ -505,7 +504,8 @@
   "393741": 17144,
   "393742": 17146,
   "393743": 17147,
-  "393745": 17149
+  "393745": 17149,
+  "393746": 17152
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الامير عبد": 1796397705,
-  "الله الفيصل": 1796397705,
-  "ايفان توني": 1796404581,
-  "ايفان": 1796399303,
-  "مستعد لدفع": 1796399349,
-  "مستعد": 1796399349,
   "مليون": 1796399349,
   "للتعاقد": 1796399349,
   "يناير": 1796399349,
@@ -753,7 +747,13 @@
   "الخروج والسفر": 1796472397,
   "الي اولد": 1796472397,
   "مشجعو": 1796472397,
-  "يحتجون": 1796472397
+  "يحتجون": 1796472397,
+  "هتافات جماهير": 1796472988,
+  "سنبقي طوال": 1796472988,
+  "يستطيع الخروج": 1796472988,
+  "هتافات": 1796472988,
+  "جماهير": 1796472988,
+  "سنبقي": 1796472988
  },
  "match_glossary": {
   "Hafid Derradji": 1796395890.1277418,
@@ -761,7 +761,7 @@
   "Malick Thiaw": 1796249886.1890457,
   "Eberechi Eze": 1796249875.7848852,
   "Atletico Madrid": 1796245442.0529332,
-  "Manchester United": 1796472403.7363286,
+  "Manchester United": 1796472991.9302285,
   "Hove Albion": 1796249811.5486772,
   "Therno Barry": 1796245928.340724,
   "Eintracht Frankfurt's": 1796246208.4117086,
@@ -958,7 +958,6 @@
   "Old Trafford": 1796472403.7363286
  },
  "parent_en": {
-  "393485": "Pochettino highlights crucial January window  • Mauricio Pochettino admitted the upcoming January transfer window will be decisive for the t",
   "393486": "Manchester United struggle defensively  • Manchester United have conceded 42 goals in all competitions this season, the most of any club in ",
   "393488": "Diego Simeone makes Lamine Yamal and Messi comparison  • Diego Simeone admitted that Atlético Madrid cannot sign top talents like Lamine Yam",
   "393489": "Rodri hails Lamine Yamal's defensive shift  • Rodri: \"Lamine wants to become the king of football, and what caught my attention most tonight",
@@ -1157,15 +1156,10 @@
   "393741": "Pedri names toughest opponent  • Pedri revealed that Jude Bellingham is the toughest player he has faced, praising his exceptional physical ",
   "393742": "Bayern Munich monitoring Rio Ngumoha contract situation  • Bayern Munich are fully aware of Liverpool's efforts to tie Rio Ngumoha down to a",
   "393743": "Confirmed starting lineups for Liverpool and Chelsea  • Official starting line-ups announced for the Liverpool against Chelsea match.",
-  "393745": "Manchester United fans protest training ground exit  • Manchester United fans protested outside the training ground to block the team squad "
+  "393745": "Manchester United fans protest training ground exit  • Manchester United fans protested outside the training ground to block the team squad ",
+  "393746": "Manchester United fans chant during protest  • Manchester United fans chanted, \"We'll stay all day, whoever can leave, let them go.\""
  },
  "sent_recent": {
-  "393500": {
-   "msg_id": 16923,
-   "is_media": true,
-   "src_hash": "7a8ccb355449",
-   "body_hash": "0515f24df32d"
-  },
   "393501": {
    "msg_id": 16924,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "e89efdc2741a",
    "body_hash": "75e2d8dba579"
+  },
+  "393746": {
+   "msg_id": 17152,
+   "is_media": false,
+   "src_hash": "4629b1207009",
+   "body_hash": "24edbc3890da"
   }
  },
  "daily_clubs": {
