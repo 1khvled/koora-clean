@@ -1,10 +1,6 @@
 {
- "offside": 394087,
+ "offside": 394089,
  "seen": [
-  "ef022c98a869",
-  "d232f4f567cb",
-  "f393fb3c5f3e",
-  "259c5e4af79c",
   "af1b9f434a90",
   "4c8c6938359c",
   "9a412d179c68",
@@ -300,14 +296,16 @@
   "06159f47b41e",
   "51b078f493d7",
   "250d165e7bcb",
-  "246e9947df97"
+  "246e9947df97",
+  "be21af034cbb",
+  "2d40073a710e",
+  "cce38b52e6b6",
+  "9899e2500f25"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393856": 17263,
-  "393857": 17264,
   "393858": 17265,
   "393859": 17266,
   "393861": 17267,
@@ -505,7 +503,9 @@
   "394084": 17477,
   "394085": 17478,
   "394086": 17479,
-  "394087": 17480
+  "394087": 17480,
+  "394088": 17481,
+  "394089": 17482
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست": 1796490409,
-  "العوده": 1796489743,
-  "مانشستر يوناايتد": 1796489736,
-  "كوفنتريي سيتيي": 1796489736,
-  "مانشستر": 1796489736,
-  "كوفنتريي": 1796489736,
-  "سيتيي": 1796489736,
-  "برايان مادجو": 1796489516,
-  "برايان": 1796489516,
   "مادجو": 1796489516,
   "ابراهيم مباي": 1796491156,
   "ابراهيم": 1796491156,
@@ -574,7 +565,7 @@
   "فرانك": 1796490698,
   "الرابع": 1796495197,
   "نهايه المباراه": 1796498781,
-  "الجوله الرابعه": 1796498781,
+  "الجوله الرابعه": 1796500291,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -584,7 +575,7 @@
   "ثناييه كالفيرت": 1796490403,
   "كالفيرت": 1796490403,
   "دبل اسيسست": 1796490101,
-  "منقوله عبر": 1796491524,
+  "منقوله عبر": 1796500291,
   "محمد الشامسي": 1796491524,
   "المباراه": 1796498781,
   "بريان مادجو": 1796491147,
@@ -753,11 +744,18 @@
   "سيلتا فيغو": 1796498485,
   "نهايه": 1796498781,
   "الممتاز": 1796498781,
-  "الجوله": 1796498781
+  "الجوله": 1796498781,
+  "عوده ماريك": 1796500298,
+  "هامشيك الي": 1796500298,
+  "ماريك": 1796500298,
+  "هامشيك": 1796500298,
+  "مارادونا": 1796500298,
+  "بدايه المباراه": 1796500291,
+  "فيصل الهندي": 1796500291,
+  "ارماندو مارادونا": 1796500291,
+  "بدايه": 1796500291
  },
  "match_glossary": {
-  "Cesc Fàbregas": 1796373098.4791656,
-  "Premier League Hall": 1796373098.4791656,
   "Sol Campbell": 1796373098.4791656,
   "Algerian Football Federation": 1796376393.4499483,
   "Jorge Sampaoli": 1796376393.4499483,
@@ -955,11 +953,11 @@
   "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796498495.5033224
+  "Celta Vigo": 1796498495.5033224,
+  "Stadio Diego Armando": 1796500300.6659677,
+  "Marek Hamšík": 1796500300.6659677
  },
  "parent_en": {
-  "393852": "Alisson denies Palestra  • Alisson made a crucial save to deny Palestra.",
-  "393854": "Disallowed Chelsea goal disallowed for offside  • Chelsea thought they had scored a second, but it was ruled out for offside.",
   "393855": "Disallowed goal for Chelsea  • Chelsea had a goal ruled out.",
   "393856": "Emegha denied by offside flag  • Emmanuel Emegha scored the second goal from a Palmer assist, but the referee ruled it out for offside.",
   "393857": "Rogers shot saved by Alisson",
@@ -1157,21 +1155,11 @@
   "394084": "Napoli announce official lineup to face Lecce  • Napoli released their starting XI to face Lecce.",
   "394085": "Barcelona official lineup against Celta Vigo",
   "394086": "Celta Vigo starting lineup",
-  "394087": "Nottingham Forest and Brighton share spoils in stalemate  • Nottingham Forest 0-0 Brighton & Hove Albion"
+  "394087": "Nottingham Forest and Brighton share spoils in stalemate  • Nottingham Forest 0-0 Brighton & Hove Albion",
+  "394088": "Napoli host Lecce in Serie A  • Napoli face Lecce at Stadio Diego Armando Maradona in round 14 of the Italian league.",
+  "394089": "Marek Hamšík returns to the Stadio Diego Armando  • Marek Hamšík returns to the Stadio Diego Armando."
  },
  "sent_recent": {
-  "393856": {
-   "msg_id": 17263,
-   "is_media": false,
-   "src_hash": "62e81e8e93ca",
-   "body_hash": "0020fd8bf079"
-  },
-  "393857": {
-   "msg_id": 17264,
-   "is_media": false,
-   "src_hash": "28554cb09a93",
-   "body_hash": "b96d469c98a9"
-  },
   "393858": {
    "msg_id": 17265,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "250d165e7bcb",
    "body_hash": "246e9947df97"
+  },
+  "394088": {
+   "msg_id": 17481,
+   "is_media": false,
+   "src_hash": "be21af034cbb",
+   "body_hash": "2d40073a710e"
+  },
+  "394089": {
+   "msg_id": 17482,
+   "is_media": true,
+   "src_hash": "cce38b52e6b6",
+   "body_hash": "9899e2500f25"
   }
  },
  "daily_clubs": {
