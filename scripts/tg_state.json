@@ -1,8 +1,6 @@
 {
- "offside": 394086,
+ "offside": 394087,
  "seen": [
-  "ae7c4be773c3",
-  "2458c43fb927",
   "ef022c98a869",
   "d232f4f567cb",
   "f393fb3c5f3e",
@@ -300,13 +298,14 @@
   "93d2bcea55e8",
   "75e3399b81b7",
   "06159f47b41e",
-  "51b078f493d7"
+  "51b078f493d7",
+  "250d165e7bcb",
+  "246e9947df97"
  ],
  "seo_msg": 17471,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393855": 17262,
   "393856": 17263,
   "393857": 17264,
   "393858": 17265,
@@ -505,7 +504,8 @@
   "394083": 17476,
   "394084": 17477,
   "394085": 17478,
-  "394086": 17479
+  "394086": 17479,
+  "394087": 17480
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كوفنتري": 1796494626,
-  "فيرنانديز": 1796492198,
-  "اسيسست برونو": 1796489758,
   "اسيسست": 1796490409,
   "العوده": 1796489743,
   "مانشستر يوناايتد": 1796489736,
@@ -576,8 +573,8 @@
   "توماس": 1796492861,
   "فرانك": 1796490698,
   "الرابع": 1796495197,
-  "نهايه المباراه": 1796497314,
-  "الجوله الرابعه": 1796497314,
+  "نهايه المباراه": 1796498781,
+  "الجوله الرابعه": 1796498781,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -589,7 +586,7 @@
   "دبل اسيسست": 1796490101,
   "منقوله عبر": 1796491524,
   "محمد الشامسي": 1796491524,
-  "المباراه": 1796492845,
+  "المباراه": 1796498781,
   "بريان مادجو": 1796491147,
   "سيناريو قاسي": 1796491123,
   "جدا علي": 1796491123,
@@ -753,7 +750,10 @@
   "ليتشي": 1796497883,
   "سيلتا": 1796498493,
   "تشكيله سيلتا": 1796498493,
-  "سيلتا فيغو": 1796498485
+  "سيلتا فيغو": 1796498485,
+  "نهايه": 1796498781,
+  "الممتاز": 1796498781,
+  "الجوله": 1796498781
  },
  "match_glossary": {
   "Cesc Fàbregas": 1796373098.4791656,
@@ -905,7 +905,7 @@
   "João Gomes": 1796487696.7191565,
   "Bryan Mbeumo": 1796493454.1196718,
   "Leon Goretzka": 1796487696.7191565,
-  "Nottingham Forest": 1796494887.7411056,
+  "Nottingham Forest": 1796498785.489806,
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796490693.756862,
   "Mohamed Amine Belloumi": 1796488315.013665,
@@ -932,7 +932,7 @@
   "Disallowed Manchester United": 1796492412.7638733,
   "Tomas Bobcek": 1796493167.8329327,
   "Premier League Round": 1796492848.0094736,
-  "Hove Albion": 1796494887.7411056,
+  "Hove Albion": 1796498785.489806,
   "City Ground": 1796492848.0094736,
   "Amer Al-Khudairi": 1796492848.0094736,
   "Jack Rudoni": 1796495791.263264,
@@ -958,7 +958,6 @@
   "Celta Vigo": 1796498495.5033224
  },
  "parent_en": {
-  "393851": "Substitutions made in the 63rd minute  • Mac Allister and Alexander Isak went off in the 63rd minute, replaced by Terry Nyoni and Lewis Koum",
   "393852": "Alisson denies Palestra  • Alisson made a crucial save to deny Palestra.",
   "393854": "Disallowed Chelsea goal disallowed for offside  • Chelsea thought they had scored a second, but it was ruled out for offside.",
   "393855": "Disallowed goal for Chelsea  • Chelsea had a goal ruled out.",
@@ -1157,15 +1156,10 @@
   "394083": "Frosinone 4-4 Inter Milan  ⚽ Fares Kadhimis scored twice, both assisted by Alessio Zerbin. ⚽ Antony Uyonuo scored twice, both assisted by Al",
   "394084": "Napoli announce official lineup to face Lecce  • Napoli released their starting XI to face Lecce.",
   "394085": "Barcelona official lineup against Celta Vigo",
-  "394086": "Celta Vigo starting lineup"
+  "394086": "Celta Vigo starting lineup",
+  "394087": "Nottingham Forest and Brighton share spoils in stalemate  • Nottingham Forest 0-0 Brighton & Hove Albion"
  },
  "sent_recent": {
-  "393855": {
-   "msg_id": 17262,
-   "is_media": true,
-   "src_hash": "426b6d9c9a05",
-   "body_hash": "07e7769502c7"
-  },
   "393856": {
    "msg_id": 17263,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "06159f47b41e",
    "body_hash": "51b078f493d7"
+  },
+  "394087": {
+   "msg_id": 17480,
+   "is_media": true,
+   "src_hash": "250d165e7bcb",
+   "body_hash": "246e9947df97"
   }
  },
  "daily_clubs": {
