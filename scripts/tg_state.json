@@ -1,14 +1,6 @@
 {
- "offside": 394063,
+ "offside": 394068,
  "seen": [
-  "21c49b142644",
-  "02c1d8b12bf2",
-  "bb9951a9c227",
-  "aca9981d1801",
-  "23e861526287",
-  "05593f3c6c08",
-  "0159097c6464",
-  "947e0d72cc44",
   "c1cd0a688792",
   "2279f208f153",
   "dab10a590508",
@@ -300,16 +292,20 @@
   "6ba0de519428",
   "d7a2028d00a6",
   "42da92bdd4b8",
-  "5042c3471208"
+  "5042c3471208",
+  "d21bd07f8584",
+  "873e967f20b3",
+  "ebc174fef2cb",
+  "b831864789a0",
+  "d34a29fc7a44",
+  "bc2e1f35f414",
+  "1b672de8cc3c",
+  "62dde4e2d0c1"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393829": 17239,
-  "393830": 17240,
-  "393831": 17241,
-  "393832": 17242,
   "393833": 17243,
   "393834": 17244,
   "393835": 17245,
@@ -505,7 +501,11 @@
   "394060": 17453,
   "394061": 17454,
   "394062": 17455,
-  "394063": 17456
+  "394063": 17456,
+  "394064": 17457,
+  "394065": 17458,
+  "394066": 17459,
+  "394067": 17460
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 11
+   "ok": 44,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
-   "fail": 43
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 17,
-   "fail": 43
+   "ok": 14,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 35
+   "ok": 21,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
-   "fail": 54
+   "ok": 5,
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 11,
    "fail": 47
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
-   "fail": 41
+   "ok": 17,
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "الثالث كامل": 1796491633,
-  "دوبليتا": 1796485883,
-  "جول \r\n\r\nالثالث": 1796492851,
-  "وصلت حافله": 1796485873,
-  "اخيرا الي": 1796485873,
-  "حافله": 1796485873,
-  "اخيرا": 1796485873,
   "وكوفنتري سيتي": 1796486502,
   "وكوفنتري": 1796486502,
   "تشكيله": 1796487686,
@@ -575,7 +568,7 @@
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796495483,
-  "فروزينوني": 1796494290,
+  "فروزينوني": 1796495819,
   "مرمي فريقه": 1796487102,
   "فريقه": 1796487102,
   "خروج نيكولاس": 1796487695,
@@ -598,10 +591,10 @@
   "التعادل": 1796491850,
   "فلورنتينو": 1796488591,
   "بدايه المباراه": 1796492845,
-  "كوفنتري سيتي": 1796493387,
+  "كوفنتري سيتي": 1796495787,
   "علي سعيد": 1796488905,
   "برونو": 1796495197,
-  "برونو فيرنانديز": 1796495197,
+  "برونو فيرنانديز": 1796495787,
   "كوفنتري": 1796494626,
   "فيرنانديز": 1796492198,
   "اسيسست برونو": 1796489758,
@@ -624,8 +617,8 @@
   "توماس": 1796492861,
   "فرانك": 1796490698,
   "الرابع": 1796495197,
-  "نهايه المباراه": 1796491147,
-  "الجوله الرابعه": 1796494883,
+  "نهايه المباراه": 1796495787,
+  "الجوله الرابعه": 1796495787,
   "لوكاس نميتشا": 1796490691,
   "لوكاس نميشا": 1796491044,
   "نميشا": 1796491044,
@@ -753,10 +746,16 @@
   "يضيع الرابع": 1796495197,
   "بعد تمريره": 1796495197,
   "تمريره": 1796495197,
-  "قايمه": 1796495483
+  "قايمه": 1796495483,
+  "اسبوزيتو": 1796495832,
+  "يحقق الفوز": 1796495795,
+  "الممتاز هذا": 1796495795,
+  "الشياطين الحمر": 1796495795,
+  "يحققون الفوز": 1796495795,
+  "مره منذ": 1796495795,
+  "الفوز": 1796495795
  },
  "match_glossary": {
-  "Disallowed Pedro Porro": 1796330262.1609523,
   "Kolo Muani": 1796330941.1973171,
   "Randal Kolo Muani": 1796335017.2698698,
   "Italy Cup": 1796335039.0216854,
@@ -864,8 +863,8 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796493421.8168957,
-  "Coventry City": 1796494655.2684367,
+  "Manchester United": 1796495797.3826401,
+  "Coventry City": 1796495791.263264,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
@@ -921,8 +920,8 @@
   "Florentino Luís": 1796490693.756862,
   "Mohamed Amine Belloumi": 1796488315.013665,
   "Ali Saeed Al-Kaabi": 1796488907.6736605,
-  "Matheus Cunha": 1796493097.3749003,
-  "Bruno Fernandes": 1796495200.1025286,
+  "Matheus Cunha": 1796495791.263264,
+  "Bruno Fernandes": 1796495791.263264,
   "Brian Madiou": 1796489539.2570312,
   "Aston Villa's": 1796489539.2570312,
   "Ibrahim Mbaye": 1796491200.5950139,
@@ -935,7 +934,7 @@
   "Late Aston Villa": 1796491200.5950139,
   "Brian Mbeumo": 1796491150.8061993,
   "Marcus Thuram": 1796493167.8329327,
-  "Diogo Dalot": 1796493097.3749003,
+  "Diogo Dalot": 1796495791.263264,
   "Red Devils": 1796491596.5355966,
   "Faris Moumbagna": 1796492194.5847547,
   "Antony Ioniou": 1796492495.0172644,
@@ -946,7 +945,7 @@
   "Hove Albion": 1796494887.7411056,
   "City Ground": 1796492848.0094736,
   "Amer Al-Khudairi": 1796492848.0094736,
-  "Jack Rudoni": 1796493421.8168957,
+  "Jack Rudoni": 1796495791.263264,
   "Alisso Zerbin": 1796493167.8329327,
   "Faris Qadhimis": 1796493167.8329327,
   "Antony Oyono": 1796493167.8329327,
@@ -955,13 +954,10 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796495487.1176667
+  "Real Madrid": 1796495487.1176667,
+  "Inter Milan's": 1796495820.2201378
  },
  "parent_en": {
-  "393824": "VAR review clears Kerkez  • VAR confirmed there was no conclusive evidence the ball hit Kerkez on the arm.",
-  "393826": "First-half statistics  • Half-time statistics from the match",
-  "393827": "Manchester United training ground entrances blocked by fan protests  • Both entrances to the Manchester United training ground at Carrington",
-  "393828": "Manchester United team transport leaves Carrington  • Manchester United minor transport vehicles left Carrington after fans protested for an",
   "393829": "Mohamed Aboutrika criticizes refereeing decisions in Chelsea match  • Mohamed Aboutrika questioned if it was the Premier League or volleybal",
   "393830": "Second half underway  • The second half has kicked off.",
   "393831": "Coventry arrive at Old Trafford as protests trap Manchester United  • Coventry City have arrived at Old Trafford while Manchester United's t",
@@ -1157,33 +1153,13 @@
   "394060": "Pochettino booked for technical area protest  • Pochettino sprinted down the touchline to protest Matthijs de Ligt being denied a swift retu",
   "394061": "Joshua Zirkzee misses chance for fourth  • Joshua Zirkzee missed the fourth goal after a pass from Bruno Fernandes.",
   "394062": "Dangerous Zirkzee  • Joshua Zirkzee creates a dangerous moment.",
-  "394063": "Real Madrid squad announced to face Athletic Bilbao"
+  "394063": "Real Madrid squad announced to face Athletic Bilbao",
+  "394064": "Manchester United seal 3-1 win over Coventry City  • Matheus Cunha scored, assisted by Bruno Fernandes. • Bruno Fernandes scored, assisted b",
+  "394065": "Manchester United secure second Premier League win  • Manchester United claim their first league win in 97 days.",
+  "394066": "Inter Milan's second goal against Frosinone",
+  "394067": "Asporito  ⚽ Aspozoito scored"
  },
  "sent_recent": {
-  "393829": {
-   "msg_id": 17239,
-   "is_media": true,
-   "src_hash": "3ba16a84af8a",
-   "body_hash": "fa5d2070ea3c"
-  },
-  "393830": {
-   "msg_id": 17240,
-   "is_media": false,
-   "src_hash": "748ac6fa301d",
-   "body_hash": "2fb9b2f9be75"
-  },
-  "393831": {
-   "msg_id": 17241,
-   "is_media": false,
-   "src_hash": "78df2b534d32",
-   "body_hash": "1bf51c38a2be"
-  },
-  "393832": {
-   "msg_id": 17242,
-   "is_media": true,
-   "src_hash": "ae37a50f4b84",
-   "body_hash": "12f958cc4331"
-  },
   "393833": {
    "msg_id": 17243,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "42da92bdd4b8",
    "body_hash": "5042c3471208"
+  },
+  "394064": {
+   "msg_id": 17457,
+   "is_media": true,
+   "src_hash": "d21bd07f8584",
+   "body_hash": "873e967f20b3"
+  },
+  "394065": {
+   "msg_id": 17458,
+   "is_media": true,
+   "src_hash": "ebc174fef2cb",
+   "body_hash": "b831864789a0"
+  },
+  "394066": {
+   "msg_id": 17459,
+   "is_media": false,
+   "src_hash": "d34a29fc7a44",
+   "body_hash": "bc2e1f35f414"
+  },
+  "394067": {
+   "msg_id": 17460,
+   "is_media": false,
+   "src_hash": "1b672de8cc3c",
+   "body_hash": "62dde4e2d0c1"
   }
  },
  "daily_clubs": {
