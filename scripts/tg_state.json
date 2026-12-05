@@ -1,10 +1,6 @@
 {
- "offside": 394051,
+ "offside": 394054,
  "seen": [
-  "4d250d69d8d0",
-  "dc013c294329",
-  "f50e06139e07",
-  "3851d832599e",
   "s:ea6f9aa39701",
   "s:c7bc9bc7d04d",
   "38fc54e5bcd5",
@@ -300,14 +296,16 @@
   "ef33961a1552",
   "4a5853c60b8b",
   "2f181fa453f2",
-  "d31fa744a83a"
+  "d31fa744a83a",
+  "dd8140db4c3a",
+  "3ec5e20e344e",
+  "9d66c4511c00",
+  "04adf841c1be"
  ],
  "seo_msg": 17444,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393817": 17228,
-  "393818": 17229,
   "393819": 17230,
   "393820": 17231,
   "393821": 17232,
@@ -505,7 +503,9 @@
   "394046": 17440,
   "394047": 17441,
   "394050": 17442,
-  "394051": 17443
+  "394051": 17443,
+  "394053": 17446,
+  "394054": 17447
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مساء بتوقيت": 1796486488,
-  "مكه المكرمه": 1796484387,
-  "كريس ويلر": 1796484387,
-  "تنطلق": 1796484387,
   "هال سيتي": 1796488290,
   "لوكاس جورنا": 1796484702,
   "لوكاس": 1796491044,
@@ -601,7 +597,7 @@
   "بالتتابع": 1796486815,
   "لمواجهه فروزينوني": 1796486803,
   "لمواجهه": 1796486803,
-  "فروزينوني": 1796493127,
+  "فروزينوني": 1796494290,
   "مرمي فريقه": 1796487102,
   "فريقه": 1796487102,
   "خروج نيكولاس": 1796487695,
@@ -626,7 +622,7 @@
   "بدايه المباراه": 1796492845,
   "كوفنتري سيتي": 1796493387,
   "علي سعيد": 1796488905,
-  "برونو": 1796492198,
+  "برونو": 1796494297,
   "برونو فيرنانديز": 1796493102,
   "كوفنتري": 1796493426,
   "فيرنانديز": 1796492198,
@@ -753,7 +749,11 @@
   "الضايعه قبل": 1796493426,
   "الضايعه": 1796493426,
   "جاك رودني": 1796493387,
-  "رودني": 1796493387
+  "رودني": 1796493387,
+  "فرصه برونو": 1796494297,
+  "الخامس فروزينوني": 1796494290,
+  "لكن تسلل": 1796494290,
+  "الخامس": 1796494290
  },
  "match_glossary": {
   "Van Hecke": 1796330521.1550634,
@@ -958,8 +958,6 @@
   "Antony Oyono": 1796493167.8329327
  },
  "parent_en": {
-  "393813": "One-sided half at Stamford Bridge  • The first half was entirely one-sided, with Liverpool failing to show up at Stamford Bridge.",
-  "393814": "First half stoppage time announced  • 4 minutes of added time were signaled at the end of the first half.",
   "393815": "Close call for the Reds as Isak goes again  • Isak nearly scored after a relatively close error by the Reds.",
   "393816": "Szoboszlai steps up to take  • Szoboszlai is stepping up to take the set-piece.",
   "393817": "Far wide of the Depo goal",
@@ -1157,21 +1155,11 @@
   "394046": "Coventry City score first  • Jack Rudoni scored for Coventry City from the penalty spot",
   "394047": "Coventry penalty  • Penalty awarded to Coventry City.",
   "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
-  "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal."
+  "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal.",
+  "394053": "Frosinone have a fifth goal ruled out for offside  • Frosinone had the ball in the net for a fifth time, but it was disallowed for offside.",
+  "394054": "Bruno chance"
  },
  "sent_recent": {
-  "393817": {
-   "msg_id": 17228,
-   "is_media": false,
-   "src_hash": "e6e25389af3c",
-   "body_hash": "2f68e37f96ac"
-  },
-  "393818": {
-   "msg_id": 17229,
-   "is_media": true,
-   "src_hash": "1a4178a48ba7",
-   "body_hash": "1c7949f9a302"
-  },
   "393819": {
    "msg_id": 17230,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "2f181fa453f2",
    "body_hash": "d31fa744a83a"
+  },
+  "394053": {
+   "msg_id": 17446,
+   "is_media": false,
+   "src_hash": "dd8140db4c3a",
+   "body_hash": "3ec5e20e344e"
+  },
+  "394054": {
+   "msg_id": 17447,
+   "is_media": true,
+   "src_hash": "9d66c4511c00",
+   "body_hash": "04adf841c1be"
   }
  },
  "daily_clubs": {
