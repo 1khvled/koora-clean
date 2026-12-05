@@ -1,10 +1,6 @@
 {
- "offside": 393829,
+ "offside": 393831,
  "seen": [
-  "46cd85a8af9a",
-  "537d476505f3",
-  "2f8cb9a2e03a",
-  "2f8491ae5d42",
   "3247b14c2ebe",
   "74821b3853ca",
   "14c34ed9c405",
@@ -300,14 +296,16 @@
   "d217deae3ed5",
   "7d4757faf6af",
   "3ba16a84af8a",
-  "fa5d2070ea3c"
+  "fa5d2070ea3c",
+  "748ac6fa301d",
+  "2fb9b2f9be75",
+  "78df2b534d32",
+  "1bf51c38a2be"
  ],
  "seo_msg": 17222,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393592": 17013,
-  "393593": 17014,
   "393594": 17015,
   "393595": 17018,
   "393596": 17019,
@@ -505,7 +503,9 @@
   "393826": 17236,
   "393827": 17237,
   "393828": 17238,
-  "393829": 17239
+  "393829": 17239,
+  "393830": 17240,
+  "393831": 17241
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دام نغوموها": 1796461579,
-  "يحتجون امام": 1796472397,
-  "لمنع بعثه": 1796472397,
-  "الخروج والسفر": 1796472397,
-  "الي اولد": 1796472397,
-  "مشجعو": 1796472397,
-  "يحتجون": 1796472397,
   "هتافات جماهير": 1796472988,
   "سنبقي طوال": 1796472988,
   "يستطيع الخروج": 1796472988,
@@ -629,7 +622,7 @@
   "اول خمسه": 1796474486,
   "زال متواصل": 1796474486,
   "منتصف ميدان": 1796474486,
-  "بدايه": 1796474486,
+  "بدايه": 1796478085,
   "جاكيه ساقط": 1796474807,
   "نزول الطاقم": 1796474807,
   "الطبي ارضيه": 1796474807,
@@ -727,7 +720,7 @@
   "قرييب": 1796476892,
   "نسبيا": 1796476892,
   "احصاييات": 1796477215,
-  "اللقاء": 1796477215,
+  "اللقاء": 1796478085,
   "اكد حكم": 1796477209,
   "الفيديو المساعد": 1796477209,
   "بعدم وجود": 1796477209,
@@ -753,10 +746,16 @@
   "هذا دوري": 1796477804,
   "كره طايره": 1796477804,
   "ومع ذلك": 1796477804,
-  "تحتسب وبعدها": 1796477804
+  "تحتسب وبعدها": 1796477804,
+  "تتحرك بعد": 1796478092,
+  "زال المتظاهرون": 1796478092,
+  "يمنعون خروج": 1796478092,
+  "الحافلات والسيارات": 1796478092,
+  "وصل نادي": 1796478092,
+  "كوفنتري الي": 1796478092,
+  "بدايه شوط": 1796478085
  },
  "match_glossary": {
-  "Bradley Barcola": 1796247615.9654684,
   "Victor Munyouth": 1796247197.3363066,
   "Wilson Esidor": 1796247197.3363066,
   "Estêvão Willian": 1796247188.396826,
@@ -928,7 +927,7 @@
   "Senny Mayulu": 1796420506.9633198,
   "Donyell Malen": 1796420488.6276796,
   "Gigi Gabriel": 1796423504.6669946,
-  "Manchester United's": 1796423504.6669946,
+  "Manchester United's": 1796478093.0965579,
   "José Mourinho": 1796423495.846039,
   "Denzel Dumfries January": 1796423783.986279,
   "Denzel Dumfries's": 1796423783.986279,
@@ -939,7 +938,7 @@
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
-  "Old Trafford": 1796477500.9456313,
+  "Old Trafford": 1796478093.0965579,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796473926.6853225,
@@ -955,11 +954,10 @@
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
-  "Manchester United": 1796477500.9456313
+  "Manchester United": 1796478093.0965579,
+  "Coventry City": 1796478093.0965579
  },
  "parent_en": {
-  "393577": "Tottenham level against Fulham  • Tottenham scored their first goal against Fulham, making it 1-1.",
-  "393578": "Lucas Bergvall",
   "393579": "Marmoush assist  • Marmoush provided an assist",
   "393580": "Tottenham Hotspur equalize against Fulham  • Lucas Bergvall scored the 60th-minute equalizing goal for Tottenham Hotspur against Fulham, ass",
   "393581": "Goal replay for Tottenham",
@@ -1157,21 +1155,11 @@
   "393826": "First-half statistics  • Half-time statistics from the match",
   "393827": "Manchester United training ground entrances blocked by fan protests  • Both entrances to the Manchester United training ground at Carrington",
   "393828": "Manchester United team transport leaves Carrington  • Manchester United minor transport vehicles left Carrington after fans protested for an",
-  "393829": "Mohamed Aboutrika criticizes refereeing decisions in Chelsea match  • Mohamed Aboutrika questioned if it was the Premier League or volleybal"
+  "393829": "Mohamed Aboutrika criticizes refereeing decisions in Chelsea match  • Mohamed Aboutrika questioned if it was the Premier League or volleybal",
+  "393830": "Second half underway  • The second half has kicked off.",
+  "393831": "Coventry arrive at Old Trafford as protests trap Manchester United  • Coventry City have arrived at Old Trafford while Manchester United's t"
  },
  "sent_recent": {
-  "393592": {
-   "msg_id": 17013,
-   "is_media": true,
-   "src_hash": "64c5e8b89c33",
-   "body_hash": "d2b5b6dfdea2"
-  },
-  "393593": {
-   "msg_id": 17014,
-   "is_media": true,
-   "src_hash": "8ffd3b268adc",
-   "body_hash": "4adfd796198f"
-  },
   "393594": {
    "msg_id": 17015,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "3ba16a84af8a",
    "body_hash": "fa5d2070ea3c"
+  },
+  "393830": {
+   "msg_id": 17240,
+   "is_media": false,
+   "src_hash": "748ac6fa301d",
+   "body_hash": "2fb9b2f9be75"
+  },
+  "393831": {
+   "msg_id": 17241,
+   "is_media": false,
+   "src_hash": "78df2b534d32",
+   "body_hash": "1bf51c38a2be"
   }
  },
  "daily_clubs": {
