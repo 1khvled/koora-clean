@@ -1,8 +1,6 @@
 {
- "offside": 394159,
+ "offside": 394160,
  "seen": [
-  "abcf22ad86c7",
-  "579a123fc992",
   "c8ac49457755",
   "29d8ef181963",
   "99eec3bec8f8",
@@ -300,13 +298,14 @@
   "ea577c0beffd",
   "dd481a1d27eb",
   "fb322241c136",
-  "82efbd6705f9"
+  "82efbd6705f9",
+  "d93f72ee89d1",
+  "98831ae104e1"
  ],
  "seo_msg": 17552,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393930": 17336,
   "393931": 17337,
   "393933": 17338,
   "393934": 17339,
@@ -505,7 +504,8 @@
   "394155": 17550,
   "394156": 17551,
   "394158": 17554,
-  "394159": 17555
+  "394159": 17555,
+  "394160": 17556
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيني لامنس": 1796494584,
-  "يتصدي لتسديده": 1796494584,
-  "براندون توماس": 1796494584,
   "لامنس": 1796494584,
   "يتصدي": 1796502685,
   "لتسديده": 1796494584,
@@ -753,7 +750,10 @@
   "ماتيو": 1796505391,
   "كوفاشيتش": 1796505391,
   "انطلاق": 1796505384,
-  "الكامب": 1796505384
+  "الكامب": 1796505384,
+  "ضضاعع الثاانيي": 1796505689,
+  "ضضاعع": 1796505689,
+  "الثاانيي": 1796505689
  },
  "match_glossary": {
   "Danilo Pereira": 1796396248.6699889,
@@ -958,7 +958,6 @@
   "Camp Nou": 1796505387.1385157
  },
  "parent_en": {
-  "393927": "Crystal Palace second goal against Aston Villa",
   "393928": "Jérémie Pino",
   "393929": "Brilliant finish doubles the lead at Villa Park  • The Spanish world champion finished brilliantly to double the lead at Villa Park.",
   "393930": "Crystal Palace double their lead against Aston Villa  • 35th minute: Second goal for Crystal Palace against Aston Villa [2-0]. ⚽ Jérémie Pin",
@@ -1157,15 +1156,10 @@
   "394155": "First-half stoppage time announced  • 3 minutes of added time at the end of the first half.",
   "394156": "Half-time lead for Barcelona against Celta Vigo  • Barcelona lead Celta Vigo 1-0 at the break in La Liga round 15. ⚽ Pablo Gavi scored the o",
   "394158": "Second half underway at Camp Nou",
-  "394159": "Substitutions made in the match  • Mateo Kovačić came off injured alongside Iliman Ndiaye, replaced by Ayyoub Bouaddi and Phil Foden"
+  "394159": "Substitutions made in the match  • Mateo Kovačić came off injured alongside Iliman Ndiaye, replaced by Ayyoub Bouaddi and Phil Foden",
+  "394160": "Barcelona miss second chance  • Barcelona missed a chance for a second goal."
  },
  "sent_recent": {
-  "393930": {
-   "msg_id": 17336,
-   "is_media": true,
-   "src_hash": "26b063fc5b4b",
-   "body_hash": "fb6e4f8da518"
-  },
   "393931": {
    "msg_id": 17337,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "fb322241c136",
    "body_hash": "82efbd6705f9"
+  },
+  "394160": {
+   "msg_id": 17556,
+   "is_media": false,
+   "src_hash": "d93f72ee89d1",
+   "body_hash": "98831ae104e1"
   }
  },
  "daily_clubs": {
