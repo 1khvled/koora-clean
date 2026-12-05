@@ -1,20 +1,6 @@
 {
- "offside": 393788,
+ "offside": 393796,
  "seen": [
-  "64c5e8b89c33",
-  "d2b5b6dfdea2",
-  "8ffd3b268adc",
-  "4adfd796198f",
-  "95e58b454550",
-  "e52ce82de10c",
-  "dac9e700fb9a",
-  "0edd7e3cd5e4",
-  "b7c1db7a8856",
-  "e2fba752a706",
-  "2e7fe3984d0f",
-  "263c9cc90105",
-  "f8f66cae0096",
-  "c371de50c6e0",
   "d804a303a780",
   "fc5ef9866803",
   "e8caedbde181",
@@ -300,20 +286,26 @@
   "0907a099cfa1",
   "debf65e5f278",
   "1c33ed54ad68",
-  "4de529e29f61"
+  "4de529e29f61",
+  "2841b993b898",
+  "7b252cd2b59a",
+  "ae1a3475ae07",
+  "53694421cb5b",
+  "76aa437b0e05",
+  "da8530dc84da",
+  "8b40e95c5a2b",
+  "78444bd4297b",
+  "404fb93a077f",
+  "d60784491325",
+  "s:6d6e45f45a43",
+  "00e22b9fb096",
+  "77426f7d51c1",
+  "d80faef3ecaf"
  ],
  "seo_msg": 17197,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393547": 16968,
-  "393548": 16969,
-  "393549": 16970,
-  "393550": 16971,
-  "393551": 16972,
-  "393552": 16973,
-  "393553": 16974,
-  "393554": 16975,
   "393555": 16976,
   "393556": 16977,
   "393557": 16978,
@@ -505,7 +497,15 @@
   "393785": 17193,
   "393786": 17194,
   "393787": 17195,
-  "393788": 17196
+  "393788": 17196,
+  "393789": 17199,
+  "393790": 17200,
+  "393791": 17201,
+  "393792": 17202,
+  "393793": 17203,
+  "393794": 17204,
+  "393795": 17205,
+  "393796": 17206
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 48,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 18,
-   "fail": 35
+   "ok": 20,
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,22 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيبقي": 1796413907,
-  "يغادر": 1796413907,
-  "ابلغه": 1796413907,
-  "النادي": 1796413907,
-  "عيسي الحربين": 1796413896,
-  "ريناتو دالارا": 1796413896,
-  "القرش توريسس": 1796414491,
-  "القرش": 1796414491,
-  "توريسس": 1796415403,
-  "بارييس ضدد": 1796415381,
-  "بارييس": 1796415381,
-  "تولوز": 1796417503,
-  "ثناييه توريسس": 1796415403,
-  "باريس": 1796415734,
-  "نونو مينديش": 1796420504,
-  "مينديش": 1796415709,
   "الثانيه": 1796415694,
   "جول \r\n\r\nتوماسسوو": 1796416395,
   "بولونييا ضدد": 1796416395,
@@ -701,7 +685,7 @@
   "الخطيره": 1796474501,
   "سوبو علي": 1796474496,
   "يمين مارتينيز": 1796474496,
-  "التنفيذ": 1796474496,
+  "التنفيذ": 1796475704,
   "بعييددهه": 1796474490,
   "بدايه قويه": 1796474486,
   "اصحاب الارض": 1796474486,
@@ -719,7 +703,7 @@
   "بعد تدخل": 1796474801,
   "قوي علي": 1796474801,
   "اتشيمبونغ": 1796474801,
-  "انذاار": 1796475074,
+  "انذاار": 1796475692,
   "تصويببهه نييتتو": 1796474788,
   "تصطدم بالدفااع": 1796474788,
   "نييتتو": 1796474788,
@@ -753,10 +737,25 @@
   "ركنييهه للبلوز": 1796475389,
   "ركنييهه": 1796475389,
   "للبلوز": 1796475389,
-  "بعيدده": 1796475381
+  "بعيدده": 1796475381,
+  "كانت ستمر": 1796475747,
+  "طريق الشباك": 1796475747,
+  "ارتطمت": 1796475747,
+  "الشباك": 1796475747,
+  "بالجدار": 1796475738,
+  "بجانبه": 1796475709,
+  "الصاروخ المجري": 1796475704,
+  "علي التنفيذ": 1796475704,
+  "الصاروخ": 1796475704,
+  "المجري": 1796475704,
+  "تحصل عليه": 1796475698,
+  "السويدي": 1796475698,
+  "انذاار كولوييل": 1796475692,
+  "كولوييل": 1796475692,
+  "فاول قريب": 1796475685,
+  "للريددز": 1796475685
  },
  "match_glossary": {
-  "African Player": 1796246176.7398114,
   "Lifi Kuluuil": 1796247092.3312466,
   "Josh Atshimbungh": 1796246913.6442714,
   "Bradley Barcola": 1796247615.9654684,
@@ -935,7 +934,7 @@
   "José Mourinho": 1796423495.846039,
   "Denzel Dumfries January": 1796423783.986279,
   "Denzel Dumfries's": 1796423783.986279,
-  "Mac Allister": 1796424082.6407332,
+  "Mac Allister": 1796475710.6294951,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
   "Aston Villa": 1796424688.214871,
@@ -955,16 +954,10 @@
   "Pedro Neto": 1796475136.1608977,
   "Moisés Caicedo": 1796475136.1608977,
   "Potential Chelsea": 1796475400.9414732,
-  "Alisson Becker": 1796475395.715172
+  "Alisson Becker": 1796475395.715172,
+  "The Hungarian": 1796475704.6689768
  },
  "parent_en": {
-  "393530": "Juventus official lineup against Sassuolo  • Juventus have announced their starting lineup for the match against Sassuolo.",
-  "393531": "Al-Hilal extend lead against Al-Diriyah  ⚽ Gabriel Martinelli scored Al-Hilal's third goal in the 69th minute, assisted by Theo Hernández [3",
-  "393532": "Full third goal for Al-Hilal  • Watch the complete build-up and finish for Al-Hilal's third goal.",
-  "393534": "UK officials expect Manchester City appeal failure  • British government officials expect Manchester City to lose their appeal against convi",
-  "393535": "Al-Hilal 3-0 Al-Diriyah  ⚽ Gabriel Martinelli scored, assisted by Ollie Watkins. ⚽ Ollie Watkins scored, assisted by Rúben Neves. ⚽ Gabriel ",
-  "393536": "Italy Cup Round of 16: Juventus vs Sassuolo  • Kick-off at Allianz Stadium on MBC Action, with commentary by Ghazi Al-Omari.",
-  "393537": "Tottenham Hotspur vs Fulham: Premier League Matchday 13 Kicks Off  • The match is broadcast on beIN SPORTS 1 & beIN 4K with commentary by Ah",
   "393539": "King misses bizarrely  • King misses a glaring chance.",
   "393540": "Van Hecke yellow card update",
   "393541": "First goal for Juventus  • Juventus lead Sassuolo 1-0 with the first goal.",
@@ -1157,57 +1150,16 @@
   "393784": "Blues win a corner",
   "393785": "Neto's shot forced a save from Alisson Becker  • Neto's shot to the right of Alisson Becker resulted in a goal kick for the Reds.",
   "393786": "Potential Chelsea penalty under VAR review  • The referee is speaking with the VAR officials regarding a possible penalty for Chelsea.",
-  "393788": "No penalty given  • The referee waved away the penalty appeals."
+  "393788": "No penalty given  • The referee waved away the penalty appeals.",
+  "393790": "Close foul for the Reds",
+  "393791": "Colwill cautioned  • Colwill received a yellow card.",
+  "393792": "Isak wins the ball for Sweden  • Isak won possession.",
+  "393793": "Szoboszlai steps up for the free-kick  • The Hungarian midfielder Szoboszlai prepares to take the set-piece.",
+  "393794": "Mac Allister and Wirtz alongside him",
+  "393795": "Close foul for the Reds  • Close foul near the wall.",
+  "393796": "Caicedo block denies goal  • It hit Caicedo and was heading straight into the back of the net."
  },
  "sent_recent": {
-  "393547": {
-   "msg_id": 16968,
-   "is_media": true,
-   "src_hash": "51ee0750d55e",
-   "body_hash": "a3656ba283b6"
-  },
-  "393548": {
-   "msg_id": 16969,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "393549": {
-   "msg_id": 16970,
-   "is_media": false,
-   "src_hash": "c755b7b4626d",
-   "body_hash": "c9d2f04d44c7"
-  },
-  "393550": {
-   "msg_id": 16971,
-   "is_media": false,
-   "src_hash": "65a7f826792f",
-   "body_hash": "640275f9b720"
-  },
-  "393551": {
-   "msg_id": 16972,
-   "is_media": false,
-   "src_hash": "1d3bd702d0a1",
-   "body_hash": "b47166f1a351"
-  },
-  "393552": {
-   "msg_id": 16973,
-   "is_media": false,
-   "src_hash": "aa659636e7b8",
-   "body_hash": "5bfa3422f074"
-  },
-  "393553": {
-   "msg_id": 16974,
-   "is_media": false,
-   "src_hash": "3198cba75c54",
-   "body_hash": "601278aba27d"
-  },
-  "393554": {
-   "msg_id": 16975,
-   "is_media": true,
-   "src_hash": "4ad285365863",
-   "body_hash": "b2be65d81198"
-  },
   "393555": {
    "msg_id": 16976,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "1c33ed54ad68",
    "body_hash": "4de529e29f61"
+  },
+  "393789": {
+   "msg_id": 17199,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393790": {
+   "msg_id": 17200,
+   "is_media": false,
+   "src_hash": "2841b993b898",
+   "body_hash": "7b252cd2b59a"
+  },
+  "393791": {
+   "msg_id": 17201,
+   "is_media": false,
+   "src_hash": "ae1a3475ae07",
+   "body_hash": "53694421cb5b"
+  },
+  "393792": {
+   "msg_id": 17202,
+   "is_media": false,
+   "src_hash": "76aa437b0e05",
+   "body_hash": "da8530dc84da"
+  },
+  "393793": {
+   "msg_id": 17203,
+   "is_media": false,
+   "src_hash": "8b40e95c5a2b",
+   "body_hash": "78444bd4297b"
+  },
+  "393794": {
+   "msg_id": 17204,
+   "is_media": false,
+   "src_hash": "404fb93a077f",
+   "body_hash": "d60784491325"
+  },
+  "393795": {
+   "msg_id": 17205,
+   "is_media": false,
+   "src_hash": "s:6d6e45f45a43",
+   "body_hash": "00e22b9fb096"
+  },
+  "393796": {
+   "msg_id": 17206,
+   "is_media": false,
+   "src_hash": "77426f7d51c1",
+   "body_hash": "d80faef3ecaf"
   }
  },
  "daily_clubs": {
