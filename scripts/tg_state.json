@@ -1,10 +1,6 @@
 {
- "offside": 393889,
+ "offside": 393892,
  "seen": [
-  "e80054bf0768",
-  "31bfcd66683d",
-  "5f7b19cae1ff",
-  "24af5c795ce6",
   "5207bb25f8a6",
   "06334cc4d1c3",
   "da80ad19f3fe",
@@ -300,15 +296,16 @@
   "21c49b142644",
   "02c1d8b12bf2",
   "bb9951a9c227",
-  "aca9981d1801"
+  "aca9981d1801",
+  "23e861526287",
+  "05593f3c6c08",
+  "0159097c6464",
+  "947e0d72cc44"
  ],
  "seo_msg": 17279,
  "last_promo": 1796472135.260001,
  "post_retry": {},
  "msgmap": {
-  "393659": 17071,
-  "393660": 17072,
-  "393661": 17073,
   "393663": 17074,
   "393664": 17075,
   "393665": 17076,
@@ -505,7 +502,10 @@
   "393886": 17290,
   "393887": 17291,
   "393888": 17292,
-  "393889": 17293
+  "393889": 17293,
+  "393890": 17294,
+  "393891": 17295,
+  "393892": 17296
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796472135.260001,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261205",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 6
+   "ok": 46,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 25,
+   "ok": 26,
    "fail": 32
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انذاار ماك": 1796476003,
-  "اليستتر": 1796476003,
-  "مستحيل ماذا": 1796475985,
-  "مستحيل": 1796475985,
-  "اضضااع": 1796475980,
-  "وقت محتسب": 1796476886,
-  "محتسب": 1796476886,
-  "الضايع": 1796476886,
-  "نهايه": 1796480816,
   "شوط يعتبر": 1796476879,
   "طرف واحد": 1796476879,
   "تاتي الي": 1796476879,
@@ -710,7 +701,7 @@
   "دخول غوميز": 1796480236,
   "غوميز": 1796480236,
   "نغوموها": 1796480236,
-  "ايمانويل ايميغا": 1796480214,
+  "ايمانويل ايميغا": 1796481093,
   "ايمانويل": 1796480214,
   "ايميغا": 1796480214,
   "انهوها ابناء": 1796480210,
@@ -753,7 +744,16 @@
   "دخول جيمس": 1796480825,
   "ماكونيل": 1796480825,
   "وقت بدل": 1796480816,
-  "نهايه المباراه": 1796480816
+  "نهايه المباراه": 1796481093,
+  "الجوله الرابعه": 1796481093,
+  "بيدرو نيتو": 1796481093,
+  "برادلي باركولا": 1796481093,
+  "يتفوق هذه": 1796481082,
+  "المره علي": 1796481082,
+  "تبقت مباراه": 1796481082,
+  "يتفوق": 1796481082,
+  "المره": 1796481082,
+  "ايراولا": 1796481082
  },
  "match_glossary": {
   "Younis Ben Taleb": 1796248007.5199792,
@@ -931,8 +931,8 @@
   "Dangerous Wirtz": 1796474524.1267602,
   "Dangerous Liverpool": 1796474563.211812,
   "Danny Welbeck": 1796479047.9661434,
-  "Pedro Neto": 1796477204.2316916,
-  "Moisés Caicedo": 1796477204.2316916,
+  "Pedro Neto": 1796481095.419931,
+  "Moisés Caicedo": 1796481095.419931,
   "Potential Chelsea": 1796475400.9414732,
   "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
@@ -940,7 +940,7 @@
   "Manchester United": 1796480171.53928,
   "Coventry City": 1796480198.3003907,
   "Hull City": 1796478421.423149,
-  "Bradley Barcola": 1796478723.9532542,
+  "Bradley Barcola": 1796481095.419931,
   "Alexis Mac Allister": 1796478413.821309,
   "Leeds United": 1796478700.504806,
   "Crystal Palace": 1796478710.732283,
@@ -949,7 +949,7 @@
   "Terry Nyoni": 1796479059.5744302,
   "Lewis Koumas": 1796479059.5744302,
   "Emmanuel Emegha's": 1796479055.1610837,
-  "Emmanuel Emegha": 1796480232.9967482,
+  "Emmanuel Emegha": 1796481095.419931,
   "Disallowed Chelsea": 1796479291.1125062,
   "Late Chelsea": 1796480531.339731,
   "Víctor Muñoz": 1796480480.962734,
@@ -958,8 +958,6 @@
   "James McConnell": 1796480826.6203501
  },
  "parent_en": {
-  "393633": "Matteo Moretto: Milan ready to pay €80m for Endrick in January",
-  "393638": "Al-Faisaly 2-1 Al-Ahli  ⚽ Alexandre Mendy scored Al-Faisaly's first goal.",
   "393639": "Al-Faisaly pull one back against Al-Ahli  • ⚽️ Alexandre Mendy scored the first goal for Al-Faisaly in the 80th minute, assisted by Théo Bon",
   "393641": "Al-Ahli edge Al-Faisaly 2-1  • Ivan Toney scored a penalty for Al-Ahli. ⚽ Alexandre Mendy scored for Al-Faisaly, assisted by Théo Bongonda.",
   "393642": "Yasser Al-Zahrani named La Liga Player of the Month",
@@ -1157,27 +1155,11 @@
   "393886": "Five minutes added on  • 5 minutes of stoppage time added at the end of the match.",
   "393887": "Szoboszlai substituted for James McConnell  • Szoboszlai was replaced by James McConnell in the 90+1' minute.",
   "393888": "Gomez shot flies wide  • Gomez fires a shot just past Martínez's post.",
-  "393889": "Reds miss early chance  • The Reds nearly opened the scoring with what would have been the player's first career goal."
+  "393889": "Reds miss early chance  • The Reds nearly opened the scoring with what would have been the player's first career goal.",
+  "393890": "Alonso comes out on top against Iraola  • Alonso gets the better of Iraola this time, with another match still to come at Anfield.",
+  "393892": "Chelsea 3-0 Liverpool  ⚽️ Moisés Caicedo scored, assisted by Pedro Neto. ⚽️ Emmanuel Emegha scored. ⚽️ Estêvão scored, assisted by Moisés Ca"
  },
  "sent_recent": {
-  "393659": {
-   "msg_id": 17071,
-   "is_media": true,
-   "src_hash": "d8ade9080c7f",
-   "body_hash": "c83b824c364b"
-  },
-  "393660": {
-   "msg_id": 17072,
-   "is_media": false,
-   "src_hash": "7f09c1837cf8",
-   "body_hash": "7706089d07cb"
-  },
-  "393661": {
-   "msg_id": 17073,
-   "is_media": false,
-   "src_hash": "fe0a958f8916",
-   "body_hash": "e3577d1d3d3c"
-  },
   "393663": {
    "msg_id": 17074,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "bb9951a9c227",
    "body_hash": "aca9981d1801"
+  },
+  "393890": {
+   "msg_id": 17294,
+   "is_media": false,
+   "src_hash": "23e861526287",
+   "body_hash": "05593f3c6c08"
+  },
+  "393891": {
+   "msg_id": 17295,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "393892": {
+   "msg_id": 17296,
+   "is_media": true,
+   "src_hash": "0159097c6464",
+   "body_hash": "947e0d72cc44"
   }
  },
  "daily_clubs": {
