@@ -1,10 +1,6 @@
 {
- "offside": 394342,
+ "offside": 394345,
  "seen": [
-  "fa2c7b96894d",
-  "7fec07389c85",
-  "482a6c3eef21",
-  "f0f03c72ce6c",
   "38e36c422dc7",
   "f643c985420a",
   "254419c94e11",
@@ -300,14 +296,16 @@
   "4ae1255b58b4",
   "d8a1052e0f96",
   "4803379133fc",
-  "c18b40a2bd79"
+  "c18b40a2bd79",
+  "2b587ac9b6ff",
+  "7af478f04a9a",
+  "e36c0d66c6c9",
+  "e2e3b460deba"
  ],
  "seo_msg": 17736,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394124": 17519,
-  "394125": 17520,
   "394126": 17521,
   "394127": 17522,
   "394128": 17525,
@@ -505,7 +503,9 @@
   "394339": 17740,
   "394340": 17741,
   "394341": 17742,
-  "394342": 17743
+  "394342": 17743,
+  "394344": 17744,
+  "394345": 17745
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 7
+   "ok": 48,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 14,
+   "ok": 15,
    "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خلال اربعه": 1796565387,
-  "بيان اللجنه": 1796566896,
-  "خلصنا الي": 1796565382,
-  "بيرس كذب": 1796565382,
   "باستمرار وبشكل": 1796565382,
   "شهادته امامنا": 1796565382,
   "كانت شهادته": 1796565382,
@@ -733,7 +729,7 @@
   "واصطدم": 1796572012,
   "بالحارس": 1796572012,
   "مصارعه": 1796572005,
-  "انذذارر": 1796572914,
+  "انذذارر": 1796573184,
   "طردد سسامي": 1796572341,
   "خضييره الممساعدد": 1796572341,
   "سسامي": 1796572341,
@@ -753,7 +749,11 @@
   "نهايه المباراه": 1796572615,
   "نهايه ديربي": 1796572921,
   "تاين وير": 1796572921,
-  "انذذارر سانسييت": 1796572914
+  "انذذارر سانسييت": 1796572914,
+  "كروت كثيره": 1796573191,
+  "كثيره": 1796573191,
+  "انذذارر غرييماباريينا": 1796573184,
+  "غرييماباريينا": 1796573184
  },
  "match_glossary": {
   "Dangerous Muñoz": 1796476640.207198,
@@ -958,8 +958,6 @@
   "Amar Dedić": 1796572924.664164
  },
  "parent_en": {
-  "394110": "Celta miss early chance  • Celta missed the opening chance.",
-  "394111": "Marcos Alonso caught offside",
   "394112": "Celta chance ruled out for offside  • Celta saw an attacking chance disallowed for an earlier offside.",
   "394113": "Dangerous cross by Adeyemi  • Karim Adeyemi delivered a dangerous cross that flashed right across the face of goal. • João Cancelo whipped i",
   "394114": "Napoli goal ruled out  • Napoli found the back of the net, but the goal was disallowed.",
@@ -1157,21 +1155,11 @@
   "394338": "Everton and Fulham share the points in a 2-2 draw  • Thierno Barry scored for Everton. • Kiernan Dewsbury-Hall scored for Everton. • Hugo La",
   "394339": "Lazio 2-2 Atalanta  ⚽ Romano Florian Musolini scored, assisted by Visayo Bashiro. ⚽ Mattia Zaccagni scored, assisted by Tijjani Noslin. • Vi",
   "394340": "Sancet booked  • Sancet was shown a yellow card.",
-  "394341": "Sunderland win Tyne-Wear derby  • Newcastle United 0-1 Sunderland in the Premier League. • Amar Dedić was sent off. • Trai Hume scored a pen"
+  "394341": "Sunderland win Tyne-Wear derby  • Newcastle United 0-1 Sunderland in the Premier League. • Amar Dedić was sent off. • Trai Hume scored a pen",
+  "394344": "Gremabariena booked  • Gremabariena received a yellow card.",
+  "394345": "A flurry of first-half bookings  • A high number of yellow cards were handed out before the break."
  },
  "sent_recent": {
-  "394124": {
-   "msg_id": 17519,
-   "is_media": false,
-   "src_hash": "fea7ca9ca2ad",
-   "body_hash": "3162c0b82b6b"
-  },
-  "394125": {
-   "msg_id": 17520,
-   "is_media": false,
-   "src_hash": "4f78098df2a3",
-   "body_hash": "9ac108f74f1e"
-  },
   "394126": {
    "msg_id": 17521,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "394344": {
+   "msg_id": 17744,
+   "is_media": false,
+   "src_hash": "2b587ac9b6ff",
+   "body_hash": "7af478f04a9a"
+  },
+  "394345": {
+   "msg_id": 17745,
+   "is_media": false,
+   "src_hash": "e36c0d66c6c9",
+   "body_hash": "e2e3b460deba"
   }
  },
  "daily_clubs": {
