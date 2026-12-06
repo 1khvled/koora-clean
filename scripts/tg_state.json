@@ -1,12 +1,6 @@
 {
- "offside": 394259,
+ "offside": 394262,
  "seen": [
-  "2d40073a710e",
-  "cce38b52e6b6",
-  "9899e2500f25",
-  "c37b699e5c1c",
-  "91d60c81e0d3",
-  "s:a750bcf772d2",
   "5a4e04b46f09",
   "27f7c9018823",
   "926561174012",
@@ -300,15 +294,18 @@
   "83fa2d020df7",
   "b1a4fc3530b1",
   "72a428759552",
-  "be0ac971afb9"
+  "be0ac971afb9",
+  "fa10f9be5874",
+  "dcf150b2d0d7",
+  "da62d2b43557",
+  "179df4a66868",
+  "91a2a0a19d23",
+  "0db2536c89d6"
  ],
  "seo_msg": 17648,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394041": 17435,
-  "394042": 17436,
-  "394043": 17437,
   "394044": 17438,
   "394045": 17439,
   "394046": 17440,
@@ -505,7 +502,10 @@
   "394256": 17654,
   "394257": 17655,
   "394258": 17656,
-  "394259": 17657
+  "394259": 17657,
+  "394260": 17658,
+  "394261": 17659,
+  "394262": 17660
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 6
+   "ok": 52,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
    "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
+   "ok": 17,
    "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دقايق": 1796504230,
-  "اضافي": 1796504230,
-  "ماتيو كوفاشيتش": 1796505391,
-  "اليمان ندياي": 1796505391,
-  "ايوب بوعدي": 1796505391,
-  "ماتيو": 1796505391,
-  "كوفاشيتش": 1796505391,
-  "انطلاق": 1796505384,
-  "الكامب": 1796506024,
-  "ضضاعع الثاانيي": 1796505689,
-  "ضضاعع": 1796505689,
   "الثاانيي": 1796505689,
   "ططلقهه": 1796506031,
   "الممرمي": 1796506031,
@@ -719,7 +708,7 @@
   "مانشيني ضمن": 1796565387,
   "بياناته الماليه": 1796565387,
   "خلال اربعه": 1796565387,
-  "بيان اللجنه": 1796565382,
+  "بيان اللجنه": 1796566896,
   "خلصنا الي": 1796565382,
   "بيرس كذب": 1796565382,
   "باستمرار وبشكل": 1796565382,
@@ -733,7 +722,7 @@
   "هيل ديكنسون": 1796565703,
   "توصلت الي": 1796565689,
   "روبرتو مانشيني": 1796565689,
-  "كان علي": 1796565689,
+  "كان علي": 1796566891,
   "علم بالطبيعه": 1796565689,
   "الحقيقيه للترتيبات": 1796565689,
   "اصابه عضليه": 1796566005,
@@ -753,10 +742,20 @@
   "بصناعه دافيد": 1796566640,
   "بصناعه": 1796566640,
   "دافيد": 1796566640,
-  "فراتيسي": 1796566640
+  "فراتيسي": 1796566640,
+  "ثيرنو باري": 1796566902,
+  "ثيرنو": 1796566902,
+  "باستخدام التمويل": 1796566896,
+  "تفادي تسجيل": 1796566896,
+  "اكبر خساره": 1796566896,
+  "ماليه لناد": 1796566896,
+  "موسم واحد": 1796566896,
+  "خلدون المبارك": 1796566891,
+  "علم بمخطط": 1796566891,
+  "اخفاء التمويل": 1796566891,
+  "ووافق علي": 1796566891
  },
  "match_glossary": {
-  "Ferran Torres": 1796420506.9633198,
   "Paris Saint-Germain's": 1796415728.3668377,
   "Nuno Mendes": 1796420506.9633198,
   "Tommaso Pobega": 1796420488.6276796,
@@ -928,12 +927,12 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796565692.4804823,
+  "Manchester City": 1796566897.8536308,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
   "Williot Swedberg": 1796508426.04711,
-  "Manchester City's": 1796508863.1706996,
+  "Manchester City's": 1796566893.3365557,
   "Jules Koundé": 1796510784.9659038,
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
@@ -955,12 +954,10 @@
   "Athletic Bilbao": 1796565994.8429923,
   "Tijjani Noslin": 1796566640.7964375,
   "Davide Frattesi": 1796566640.7964375,
-  "Lewis Hall": 1796566636.159169
+  "Lewis Hall": 1796566636.159169,
+  "Thierno Barry": 1796566903.1431363
  },
  "parent_en": {
-  "394030": "Goal upheld after VAR review  • Goal stands following a VAR check.",
-  "394031": "Premier League Round 14: Nottingham Forest vs Brighton & Hove Albion  • Kick-off at City Ground on beIN SPORTS 5, with commentary by Amer Al",
-  "394032": "Inter Milan concede a third against Frosinone",
   "394033": "What is happening to Inter",
   "394034": "Tomas Bobcek benefits from Akanji error",
   "394035": "Frosinone lead Inter Milan 3-1  • Frosinone scored their third goal in the 31st minute against Inter Milan [3-1].",
@@ -1157,27 +1154,12 @@
   "394256": "Kylian Mbappé suffers muscle injury  • Kylian Mbappé is dealing with a left leg muscle injury, according to Alberto Perreiro.",
   "394257": "Newcastle nearly open the scoring  • Lewis Hall went close to scoring the opening goal for Newcastle.",
   "394258": "Lazio take the lead against Atalanta  • Tijjani Noslin scored the opening goal for Lazio against Atalanta, assisted by Davide Frattesi [1-0]",
-  "394259": "Goal ruled out for offside  • Goal ruled out for offside."
+  "394259": "Goal ruled out for offside  • Goal ruled out for offside.",
+  "394260": "Independent commission statement on Manchester City  • Khaldoon Al Mubarak knew about and approved the scheme to disguise Manchester City's ",
+  "394261": "Manchester City hid losses using secret funding  • Manchester City used covert funding to avoid recording the biggest financial loss in Prem",
+  "394262": "Everton 1-0 Fulham  ⚽️ Thierno Barry scored the first goal for Everton."
  },
  "sent_recent": {
-  "394041": {
-   "msg_id": 17435,
-   "is_media": false,
-   "src_hash": "4e90217513f2",
-   "body_hash": "a01f0199e8bc"
-  },
-  "394042": {
-   "msg_id": 17436,
-   "is_media": false,
-   "src_hash": "e69f21fc8743",
-   "body_hash": "ce0812daf024"
-  },
-  "394043": {
-   "msg_id": 17437,
-   "is_media": false,
-   "src_hash": "0aaf5e1b68dc",
-   "body_hash": "6cf3490fcf50"
-  },
   "394044": {
    "msg_id": 17438,
    "is_media": false,
@@ -2321,8 +2303,8 @@
   "394253": {
    "msg_id": 17651,
    "is_media": true,
-   "src_hash": "d97acc10f2a5",
-   "body_hash": "06e4c8d16166"
+   "src_hash": "b41558fbba70",
+   "body_hash": "591ebc5a9a52"
   },
   "394254": {
    "msg_id": 17652,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "72a428759552",
    "body_hash": "be0ac971afb9"
+  },
+  "394260": {
+   "msg_id": 17658,
+   "is_media": true,
+   "src_hash": "fa10f9be5874",
+   "body_hash": "dcf150b2d0d7"
+  },
+  "394261": {
+   "msg_id": 17659,
+   "is_media": true,
+   "src_hash": "da62d2b43557",
+   "body_hash": "179df4a66868"
+  },
+  "394262": {
+   "msg_id": 17660,
+   "is_media": false,
+   "src_hash": "91a2a0a19d23",
+   "body_hash": "0db2536c89d6"
   }
  },
  "daily_clubs": {
