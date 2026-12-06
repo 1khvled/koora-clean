@@ -1,14 +1,6 @@
 {
- "offside": 394301,
+ "offside": 394306,
  "seen": [
-  "4066abda6af6",
-  "67c6089858f1",
-  "ec8ac78aaa2c",
-  "2d347bdd91fb",
-  "39ffc13dce83",
-  "40fa992183e5",
-  "f50a0fc564c1",
-  "d403906ebf0c",
   "14fe44cd10c1",
   "bdec3504ecaa",
   "f9927f91f169",
@@ -300,16 +292,20 @@
   "cda25d79b328",
   "b7992ecfb704",
   "3709ff543290",
-  "b5624853deee"
+  "b5624853deee",
+  "be7fd420aa80",
+  "5822be60e7d9",
+  "3211bdcd0d4d",
+  "4425a82591a1",
+  "1cf3c1efb429",
+  "f335963d9a5b",
+  "34f650214870",
+  "250b763c7699"
  ],
  "seo_msg": 17693,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394086": 17479,
-  "394087": 17480,
-  "394088": 17481,
-  "394089": 17482,
   "394090": 17483,
   "394091": 17484,
   "394092": 17485,
@@ -505,7 +501,11 @@
   "394277": 17698,
   "394299": 17699,
   "394300": 17700,
-  "394301": 17701
+  "394301": 17701,
+  "394302": 17702,
+  "394304": 17703,
+  "394305": 17704,
+  "394306": 17705
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 9
+   "ok": 46,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 21,
    "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نحن مستعدون": 1796510782,
-  "ستكون مباراه": 1796510782,
-  "فهم فريق": 1796510782,
-  "مستعدون": 1796510782,
-  "لمواجهه": 1796565988,
-  "ستكون": 1796510782,
-  "خافي ميغيل": 1796553692,
-  "تشير جميع": 1796553692,
-  "الموشرات الي": 1796553692,
-  "مارك بيرنال": 1796553692,
-  "سيعود امام": 1796553692,
   "الموشرات": 1796553692,
   "كانت اصابه": 1796553683,
   "تبدو مشاركته": 1796553683,
@@ -641,13 +630,13 @@
   "الساق اليسري": 1796566005,
   "البيرتو بيريرو": 1796566005,
   "عضليه": 1796566005,
-  "بدايه المباراه": 1796568379,
+  "بدايه المباراه": 1796570522,
   "منقوله عبر": 1796568379,
   "عامر عبدالله": 1796565998,
-  "بدايه": 1796569889,
+  "بدايه": 1796570522,
   "الرسميه لمواجهه": 1796565988,
   "تشكيله": 1796565988,
-  "الرسميه": 1796565988,
+  "الرسميه": 1796570485,
   "بداعي التسلل": 1796566644,
   "بداعي": 1796566644,
   "التسلل": 1796566644,
@@ -691,7 +680,7 @@
   "رومانو": 1796568385,
   "فلورياني": 1796568385,
   "موسوليني": 1796568385,
-  "الجوله الثانيه": 1796568379,
+  "الجوله الثانيه": 1796570516,
   "عصام عبده": 1796568379,
   "فيلتنيس ارينا": 1796568379,
   "صصددها هوررنتيششك": 1796568842,
@@ -704,9 +693,9 @@
   "انذار": 1796569024,
   "ديدديتش": 1796569024,
   "رركلهه": 1796568813,
-  "نهايه": 1796569171,
+  "نهايه": 1796570516,
   "الممتاز": 1796569171,
-  "الجوله": 1796569171,
+  "الجوله": 1796570516,
   "فيسايو باشيرو": 1796569882,
   "راوول بيلانوفا": 1796569882,
   "مراجعه الفار": 1796568717,
@@ -724,8 +713,8 @@
   "البددييل ييطردد": 1796569119,
   "البددييل": 1796569119,
   "ييطردد": 1796569119,
-  "ماكسيميليان بيير": 1796569085,
-  "شالكه": 1796569085,
+  "ماكسيميليان بيير": 1796570516,
+  "شالكه": 1796570516,
   "ماكسيميليان": 1796569085,
   "بالانذارر الثاانيي": 1796569079,
   "بالانذارر": 1796569079,
@@ -753,13 +742,21 @@
   "سبور امام": 1796570207,
   "طرابزون": 1796570207,
   "تشوروم": 1796570207,
-  "التركي": 1796570207
+  "التركي": 1796570207,
+  "تصصطدمم بالددفاعع": 1796570526,
+  "تسدديدده": 1796570526,
+  "تصصطدمم": 1796570526,
+  "بالددفاعع": 1796570526,
+  "الجوله الخامسه": 1796570522,
+  "حفيظ دراجي": 1796570522,
+  "سان ماميس": 1796570522,
+  "المباراه": 1796570522,
+  "الثانيه": 1796570516,
+  "التشكيله الرسميه": 1796570485,
+  "التشكيله": 1796570485
  },
  "match_glossary": {
-  "Mohamed Aboutrika": 1796477807.8985322,
-  "Xabi Alonso's": 1796473292.4381413,
-  "Premier League Matchday": 1796482936.1974504,
-  "Hafid Derradji": 1796473926.6853225,
+  "Hafid Derradji": 1796570523.404016,
   "Stamford Bridge": 1796480210.9793692,
   "Brilliant Alisson": 1796474215.0164504,
   "Dangerous Wirtz": 1796474524.1267602,
@@ -862,7 +859,7 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796565994.8429923,
+  "Real Madrid": 1796570523.404016,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -931,7 +928,7 @@
   "Hill Dickinson Stadium": 1796565708.6596704,
   "Alberto Perreiro": 1796566005.7717972,
   "Stadio Olimpico": 1796566001.5149078,
-  "Athletic Bilbao": 1796565994.8429923,
+  "Athletic Bilbao": 1796570527.385331,
   "Tijjani Noslin": 1796569631.7029297,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
@@ -943,25 +940,24 @@
   "Christos Mandas": 1796567192.4825776,
   "Raoul Bellanova": 1796569886.246561,
   "Romano Floriani Mussolini": 1796569886.246561,
-  "Borussia Dortmund": 1796568381.9548442,
+  "Borussia Dortmund": 1796570517.873773,
   "Trai Hume": 1796569177.1347528,
   "Ammar Dedic": 1796569621.8006406,
   "Tyneside Derby": 1796569127.2785316,
   "The Tyneside Derby": 1796569127.2785316,
   "Al-Bddyal": 1796569123.597603,
   "Serhou Guirassy's": 1796569114.9427235,
-  "Serhou Guirassy": 1796569114.9427235,
+  "Serhou Guirassy": 1796570517.873773,
   "Maximilian Pierre": 1796569114.9427235,
   "Terrad Dedic": 1796569075.9440618,
   "Mattia Zaccagni": 1796569631.7029297,
   "Fisayo Dele-Bashiru": 1796569886.246561,
-  "Mohamed Salah": 1796570212.567787
+  "Mohamed Salah": 1796570212.567787,
+  "San Mamés": 1796570523.404016,
+  "Maximilian Beier": 1796570517.873773,
+  "Tottenham Hotspur": 1796570488.233516
  },
  "parent_en": {
-  "394076": "Inter draw",
-  "394077": "Francesco Pio Esposito",
-  "394078": "Never let your guard down until the final whistle",
-  "394079": "Italy talent scores a header against Palmisciano  • The Italian talent scored with a header against Palmisciano.",
   "394080": "Spence misses fifth chance",
   "394081": "Balmisani denies thunderbolt  • Balmisani pulls off a save to keep out a powerful strike.",
   "394082": "Balmisani produces masterclass in goal  • Balmisani made 9 saves tonight.",
@@ -1157,33 +1153,13 @@
   "394277": "Half-time lead for Atalanta against Lazio  • Lazio 1-2 Atalanta at the break ⚽️ Romano Floriani Mussolini scored, assisted by Fisayo Dele-Ba",
   "394299": "Tyne-Wear derby second half underway",
   "394300": "Mohamed Salah starts for Trabzonspor against Çorum FK",
-  "394301": "Newcastle close to scoring through Willock backheel  • Willock nearly snatched an equalizer for Newcastle with a clever backheel."
+  "394301": "Newcastle close to scoring through Willock backheel  • Willock nearly snatched an equalizer for Newcastle with a clever backheel.",
+  "394302": "Confirmed starting lineups for Tottenham Hotspur and Arsenal",
+  "394304": "Halftime: Schalke 0-1 Borussia Dortmund  ⚽ Serhou Guirassy scored, assisted by Maximilian Beier.",
+  "394305": "Athletic Bilbao host Real Madrid in La Liga  • Athletic Bilbao face Real Madrid at San Mamés in round 15 of La Liga, with commentary by Hafi",
+  "394306": "Athletic Bilbao shot blocked"
  },
  "sent_recent": {
-  "394086": {
-   "msg_id": 17479,
-   "is_media": true,
-   "src_hash": "06159f47b41e",
-   "body_hash": "51b078f493d7"
-  },
-  "394087": {
-   "msg_id": 17480,
-   "is_media": true,
-   "src_hash": "250d165e7bcb",
-   "body_hash": "246e9947df97"
-  },
-  "394088": {
-   "msg_id": 17481,
-   "is_media": false,
-   "src_hash": "be21af034cbb",
-   "body_hash": "2d40073a710e"
-  },
-  "394089": {
-   "msg_id": 17482,
-   "is_media": true,
-   "src_hash": "cce38b52e6b6",
-   "body_hash": "9899e2500f25"
-  },
   "394090": {
    "msg_id": 17483,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "3709ff543290",
    "body_hash": "b5624853deee"
+  },
+  "394302": {
+   "msg_id": 17702,
+   "is_media": true,
+   "src_hash": "be7fd420aa80",
+   "body_hash": "5822be60e7d9"
+  },
+  "394304": {
+   "msg_id": 17703,
+   "is_media": true,
+   "src_hash": "3211bdcd0d4d",
+   "body_hash": "4425a82591a1"
+  },
+  "394305": {
+   "msg_id": 17704,
+   "is_media": true,
+   "src_hash": "1cf3c1efb429",
+   "body_hash": "f335963d9a5b"
+  },
+  "394306": {
+   "msg_id": 17705,
+   "is_media": false,
+   "src_hash": "34f650214870",
+   "body_hash": "250b763c7699"
   }
  },
  "daily_clubs": {
