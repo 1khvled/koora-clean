@@ -1,8 +1,6 @@
 {
- "offside": 394241,
+ "offside": 394243,
  "seen": [
-  "1b9de3cff549",
-  "0bbe6871f73d",
   "29463dc43ef1",
   "2eef0b0b647b",
   "af520b0c3933",
@@ -300,13 +298,14 @@
   "2a193a0a9cc6",
   "8cb352a15293",
   "50a601fdacd8",
-  "f7a7ecd67fea"
+  "f7a7ecd67fea",
+  "5bce71f5a324",
+  "9fe5c717b7e2"
  ],
  "seo_msg": 17624,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394021": 17416,
   "394023": 17417,
   "394024": 17418,
   "394025": 17419,
@@ -505,7 +504,8 @@
   "394237": 17635,
   "394238": 17636,
   "394239": 17637,
-  "394241": 17638
+  "394241": 17638,
+  "394243": 17639
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
+   "ok": 51,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انجليزي": 1796503050,
-  "امام المرمي": 1796503046,
-  "سددها خارج": 1796503046,
-  "سددها": 1796503046,
-  "الشبككه": 1796503046,
-  "ماذا اضاع": 1796508680,
   "مستحيل": 1796503039,
   "الجوله الرابعه": 1796508107,
   "جميل سيبرت": 1796507141,
@@ -753,7 +747,13 @@
   "تشكيله الفريقين": 1796561491,
   "تشكيله": 1796561491,
   "الفريقين": 1796561491,
-  "الرسميه": 1796561491
+  "الرسميه": 1796561491,
+  "يخسر امام": 1796562100,
+  "مواجهه بالبريميرليغ": 1796562100,
+  "وتعود اخر": 1796562100,
+  "هزيمه للقطط": 1796562100,
+  "ديربي تاين": 1796562100,
+  "وير الي": 1796562100
  },
  "match_glossary": {
   "Oula Park": 1796405506.1089344,
@@ -958,7 +958,6 @@
   "Newcastle United": 1796561493.6082566
  },
  "parent_en": {
-  "394010": "Red Devils seal the win",
   "394011": "Manchester United extend lead against Coventry City  • ⚽ Bruno Fernandes scored the third goal for Manchester United in the 30th minute, ass",
   "394012": "Dalot assist  • Diogo Dalot provided an assist.",
   "394013": "Third goal for Manchester United  • The third goal for Manchester United.",
@@ -1157,15 +1156,10 @@
   "394237": "Atlético Madrid squad named to face Real Betis  • Atlético Madrid have announced their squad to face Real Betis, with Sørloth and Lookman mi",
   "394238": "Pedri injury blow  • Pedri is set to miss the matches against Manchester City and Málaga due to a muscle injury.",
   "394239": "Confirmed Everton and Fulham lineups  • Official starting line-ups announced for Everton against Fulham.",
-  "394241": "Newcastle United and Sunderland starting line-ups"
+  "394241": "Newcastle United and Sunderland starting line-ups",
+  "394243": "Sunderland derby dominance over Newcastle  • Sunderland are unbeaten in their last 11 Premier League matches against Newcastle, with their l"
  },
  "sent_recent": {
-  "394021": {
-   "msg_id": 17416,
-   "is_media": true,
-   "src_hash": "3c7b8370fdfd",
-   "body_hash": "c78aea55a7c0"
-  },
   "394023": {
    "msg_id": 17417,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "50a601fdacd8",
    "body_hash": "f7a7ecd67fea"
+  },
+  "394243": {
+   "msg_id": 17639,
+   "is_media": true,
+   "src_hash": "5bce71f5a324",
+   "body_hash": "9fe5c717b7e2"
   }
  },
  "daily_clubs": {
