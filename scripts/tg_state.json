@@ -1,10 +1,6 @@
 {
- "offside": 394623,
+ "offside": 394625,
  "seen": [
-  "f8021c4e4d2e",
-  "b1fc38d514fe",
-  "b7efdd656fa9",
-  "f3e7b5fc6513",
   "770a80300bc0",
   "cf569ef7966c",
   "304f160d9110",
@@ -300,14 +296,16 @@
   "bc4881a6587e",
   "4cd5ecfc9ce3",
   "4c80d840f041",
-  "7c2a3a1cfc34"
+  "7c2a3a1cfc34",
+  "6976e0407fb7",
+  "6e5e777b0e19",
+  "e6315a07560b",
+  "cc35c6f053b5"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394412": 17814,
-  "394413": 17815,
   "394414": 17816,
   "394415": 17817,
   "394416": 17818,
@@ -505,7 +503,9 @@
   "394619": 18028,
   "394620": 18029,
   "394622": 18030,
-  "394623": 18031
+  "394623": 18031,
+  "394624": 18032,
+  "394625": 18033
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 43,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التعادل غير": 1796581648,
-  "مرضي بالنسبه": 1796581648,
-  "الحسره": 1796581648,
-  "نهايه ديربي": 1796581592,
-  "ديربي": 1796593967,
   "الجوله الرابعه": 1796593286,
   "تشكيله ايه": 1796581919,
   "تشكيله": 1796583093,
@@ -588,14 +583,14 @@
   "تريكه": 1796582230,
   "يفتقر": 1796582230,
   "كريم الايبيغوفيتش": 1796583107,
-  "الثالث": 1796592684,
+  "الثالث": 1796596187,
   "الايبيغوفيتش": 1796582226,
   "الرابع": 1796582353,
   "اودينيزي": 1796582353,
-  "نهايه المباراه": 1796594833,
+  "نهايه المباراه": 1796595992,
   "كريستيان كاباسيلي": 1796583107,
   "غليسون بريمر": 1796583107,
-  "نهايه": 1796593286,
+  "نهايه": 1796595992,
   "بدايه المباراه": 1796587619,
   "منقوله عبر": 1796586688,
   "فارس عوض": 1796586688,
@@ -733,7 +728,7 @@
   "اسيسست الغوليادور": 1796594826,
   "الغوليادور": 1796594826,
   "جول \r\n\r\nالسادس": 1796594788,
-  "السادس": 1796594788,
+  "السادس": 1796595992,
   "كان يستوجب": 1796594781,
   "قام بشد": 1796594781,
   "اذن ناتان": 1796594781,
@@ -744,7 +739,7 @@
   "ملحمه كرويه": 1796595089,
   "فاتته المباراه": 1796595398,
   "فاتته": 1796595398,
-  "المباراه": 1796595398,
+  "المباراه": 1796595992,
   "تنته مباراه": 1796595389,
   "بنتيجه": 1796595389,
   "تستقبل شباك": 1796595707,
@@ -753,7 +748,12 @@
   "واحده": 1796595707,
   "الجنون ليس": 1796595701,
   "وانا اقول": 1796595701,
-  "ذلك دايما": 1796595701
+  "ذلك دايما": 1796595701,
+  "والمركز الثالث": 1796596187,
+  "يبتعد": 1796596187,
+  "المركز": 1796596187,
+  "والمركز": 1796596187,
+  "كاملا": 1796595992
  },
  "match_glossary": {
   "Senne Lammens": 1796494586.8375716,
@@ -816,7 +816,7 @@
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
   "Atlético Madrid": 1796595708.3439982,
-  "Real Betis": 1796595704.0430644,
+  "Real Betis": 1796596183.5115209,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -958,8 +958,6 @@
   "Diego Simeone": 1796595708.3439982
  },
  "parent_en": {
-  "394404": "Weak Madueke shot safely gathered  • Madueke fired a weak shot that was easily handled by Kinsky.",
-  "394405": "Athletic Bilbao close to a second  • Athletic Bilbao nearly scored their second goal.",
   "394406": "Courtois shines in goal",
   "394407": "Dangerous Athletic Bilbao attack",
   "394408": "Easy Madueke shot  • Madueke takes an easy shot.",
@@ -1157,21 +1155,11 @@
   "394619": "Rare 6-5 scoreline in La Liga  • No Spanish league match has ended 6-5 since 1951, exactly 75 years ago.",
   "394620": "That feeling when you miss the match 😶🌫️",
   "394622": "Abde Ezzalzouli speaks out on Real Betis  • Abde Ezzalzouli described Real Betis as something beyond reality and pure madness.",
-  "394623": "Atlético Madrid concede 6 under Diego Simeone  • Atlético Madrid have never conceded 6 goals in a single match throughout the Diego Simeone "
+  "394623": "Atlético Madrid concede 6 under Diego Simeone  • Atlético Madrid have never conceded 6 goals in a single match throughout the Diego Simeone ",
+  "394624": "Real Betis sixth goal and full-time whistle  • Full-time at Real Betis as the sixth goal goes in.",
+  "394625": "Barcelona pull clear in the standings  • Barcelona sit 8 points clear of 2nd place and 11 points ahead of 3rd place."
  },
  "sent_recent": {
-  "394412": {
-   "msg_id": 17814,
-   "is_media": false,
-   "src_hash": "e7d25a87b810",
-   "body_hash": "ae34dce0e8ea"
-  },
-  "394413": {
-   "msg_id": 17815,
-   "is_media": false,
-   "src_hash": "7f829949b40d",
-   "body_hash": "43d9c683c55c"
-  },
   "394414": {
    "msg_id": 17816,
    "is_media": true,
@@ -2357,8 +2345,20 @@
   "394623": {
    "msg_id": 18031,
    "is_media": true,
-   "src_hash": "4c80d840f041",
-   "body_hash": "7c2a3a1cfc34"
+   "src_hash": "73877b0afc8a",
+   "body_hash": "33ef435ff069"
+  },
+  "394624": {
+   "msg_id": 18032,
+   "is_media": true,
+   "src_hash": "6976e0407fb7",
+   "body_hash": "6e5e777b0e19"
+  },
+  "394625": {
+   "msg_id": 18033,
+   "is_media": true,
+   "src_hash": "e6315a07560b",
+   "body_hash": "cc35c6f053b5"
   }
  },
  "daily_clubs": {
