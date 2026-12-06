@@ -1,10 +1,6 @@
 {
- "offside": 394299,
+ "offside": 394301,
  "seen": [
-  "c2923d8813e0",
-  "4567e05ed57b",
-  "3db864965ca1",
-  "82082d5dcb7b",
   "4066abda6af6",
   "67c6089858f1",
   "ec8ac78aaa2c",
@@ -300,14 +296,16 @@
   "1c17f119d57f",
   "9f9d9dd1f7eb",
   "eeb333fdc010",
-  "f81add7a0c3e"
+  "f81add7a0c3e",
+  "cda25d79b328",
+  "b7992ecfb704",
+  "3709ff543290",
+  "b5624853deee"
  ],
  "seo_msg": 17693,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394084": 17477,
-  "394085": 17478,
   "394086": 17479,
   "394087": 17480,
   "394088": 17481,
@@ -505,7 +503,9 @@
   "394296": 17696,
   "394297": 17697,
   "394277": 17698,
-  "394299": 17699
+  "394299": 17699,
+  "394300": 17700,
+  "394301": 17701
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 51,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "واحده فقط": 1796508862,
-  "اخر سبع": 1796508862,
-  "بمباراه": 1796508862,
-  "واحده": 1796508862,
-  "مباريات": 1796508862,
-  "المباراه وهو": 1796510480,
-  "يعاني": 1796566005,
-  "اصابه": 1796566005,
   "نحن مستعدون": 1796510782,
   "ستكون مباراه": 1796510782,
   "فهم فريق": 1796510782,
@@ -742,10 +734,10 @@
   "طرردد": 1796569075,
   "دديديتشش": 1796569075,
   "ماتيا زاكاني": 1796569630,
-  "التعادل": 1796569630,
+  "التعادل": 1796570217,
   "ماتيا": 1796569630,
   "زاكاني": 1796569630,
-  "بالكعب": 1796569630,
+  "بالكعب": 1796570217,
   "اسيست": 1796569630,
   "شارك بديلا": 1796569619,
   "بعد حصوله": 1796569619,
@@ -753,10 +745,17 @@
   "يوم كارثي": 1796569619,
   "لعمار ديديتش": 1796569619,
   "الدقيقه": 1796569619,
-  "ديربي تاين": 1796569889
+  "ديربي تاين": 1796569889,
+  "كاد التعادل": 1796570217,
+  "ويلوك بالكعب": 1796570217,
+  "ويلوك": 1796570217,
+  "يقود طرابزون": 1796570207,
+  "سبور امام": 1796570207,
+  "طرابزون": 1796570207,
+  "تشوروم": 1796570207,
+  "التركي": 1796570207
  },
  "match_glossary": {
-  "Old Trafford": 1796488907.6736605,
   "Mohamed Aboutrika": 1796477807.8985322,
   "Xabi Alonso's": 1796473292.4381413,
   "Premier League Matchday": 1796482936.1974504,
@@ -955,11 +954,10 @@
   "Maximilian Pierre": 1796569114.9427235,
   "Terrad Dedic": 1796569075.9440618,
   "Mattia Zaccagni": 1796569631.7029297,
-  "Fisayo Dele-Bashiru": 1796569886.246561
+  "Fisayo Dele-Bashiru": 1796569886.246561,
+  "Mohamed Salah": 1796570212.567787
  },
  "parent_en": {
-  "394074": "Luis Henrique",
-  "394075": "Joul  ⚽ Joul scored a goal",
   "394076": "Inter draw",
   "394077": "Francesco Pio Esposito",
   "394078": "Never let your guard down until the final whistle",
@@ -1157,21 +1155,11 @@
   "394296": "Second half underway",
   "394297": "Lazio and Atalanta draw 2-2  ⚽ Mattia Zaccagni scored, assisted by Tijjani Noslin.",
   "394277": "Half-time lead for Atalanta against Lazio  • Lazio 1-2 Atalanta at the break ⚽️ Romano Floriani Mussolini scored, assisted by Fisayo Dele-Ba",
-  "394299": "Tyne-Wear derby second half underway"
+  "394299": "Tyne-Wear derby second half underway",
+  "394300": "Mohamed Salah starts for Trabzonspor against Çorum FK",
+  "394301": "Newcastle close to scoring through Willock backheel  • Willock nearly snatched an equalizer for Newcastle with a clever backheel."
  },
  "sent_recent": {
-  "394084": {
-   "msg_id": 17477,
-   "is_media": true,
-   "src_hash": "b20f5ab1a75c",
-   "body_hash": "5c9f726ca186"
-  },
-  "394085": {
-   "msg_id": 17478,
-   "is_media": true,
-   "src_hash": "93d2bcea55e8",
-   "body_hash": "75e3399b81b7"
-  },
   "394086": {
    "msg_id": 17479,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "eeb333fdc010",
    "body_hash": "f81add7a0c3e"
+  },
+  "394300": {
+   "msg_id": 17700,
+   "is_media": true,
+   "src_hash": "cda25d79b328",
+   "body_hash": "b7992ecfb704"
+  },
+  "394301": {
+   "msg_id": 17701,
+   "is_media": true,
+   "src_hash": "3709ff543290",
+   "body_hash": "b5624853deee"
   }
  },
  "daily_clubs": {
