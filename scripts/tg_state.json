@@ -1,13 +1,6 @@
 {
- "offside": 394628,
+ "offside": 394631,
  "seen": [
-  "debfb9055460",
-  "69f604f468c3",
-  "4e6e49e5de92",
-  "515fc913754e",
-  "e6bf29ee2c41",
-  "059ff4b0b619",
-  "08728c18bcf0",
   "42fc58613256",
   "287b3cf4bb65",
   "9de18c50f558",
@@ -300,15 +293,19 @@
   "818d306f9c01",
   "e24d589be62a",
   "3e2989c47a93",
-  "05268af6f72a"
+  "05268af6f72a",
+  "02a96e14d351",
+  "1f79930b9ce1",
+  "96304acd6b5a",
+  "92bbc2dc7638",
+  "c166bbaedffe",
+  "0208ead9cdcc",
+  "f6ebfaf90660"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394417": 17819,
-  "394418": 17820,
-  "394419": 17821,
   "394420": 17822,
   "394421": 17823,
   "394422": 17824,
@@ -505,7 +502,10 @@
   "394625": 18033,
   "394626": 18034,
   "394627": 18035,
-  "394628": 18036
+  "394628": 18036,
+  "394629": 18037,
+  "394630": 18038,
+  "394631": 18039
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 12
+   "ok": 47,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
+   "ok": 18,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بجميع المسابقات": 1796582344,
-  "للمره الاولي": 1796582344,
-  "منذ سبتمبر": 1796582344,
-  "بجميع": 1796582344,
-  "محمد ابو": 1796582230,
-  "يفتقر الي": 1796582230,
-  "الصلابه الدفاعيه": 1796582230,
-  "مياكلش عيش": 1796582230,
-  "تريكه": 1796582230,
-  "يفتقر": 1796582230,
-  "كريم الايبيغوفيتش": 1796583107,
-  "الثالث": 1796596187,
-  "الايبيغوفيتش": 1796582226,
-  "الرابع": 1796582353,
-  "اودينيزي": 1796582353,
-  "نهايه المباراه": 1796595992,
-  "كريستيان كاباسيلي": 1796583107,
   "غليسون بريمر": 1796583107,
   "نهايه": 1796595992,
   "بدايه المباراه": 1796587619,
@@ -753,7 +736,24 @@
   "لكن الغريب": 1796596290,
   "حكم تقنيه": 1796596290,
   "نفسه الذي": 1796596290,
-  "يتدخل حينها": 1796596290
+  "يتدخل حينها": 1796596290,
+  "اجل لقب": 1796596595,
+  "دام حسمه": 1796596595,
+  "يصبح امرا": 1796596595,
+  "محسوما حسابيا": 1796596595,
+  "لدينا حتي": 1796596595,
+  "نتوقف": 1796596595,
+  "انتهي سباق": 1796596591,
+  "ربما كان": 1796596591,
+  "انتهي قبل": 1796596591,
+  "يبدا اصلا": 1796596591,
+  "انتهي": 1796596591,
+  "كنا مذهلين": 1796596585,
+  "الصعب للغايه": 1796596585,
+  "خوض شوط": 1796596585,
+  "كامل بعشره": 1796596585,
+  "لاعبين امام": 1796596585,
+  "لكننا قدمنا": 1796596585
  },
  "match_glossary": {
   "Senne Lammens": 1796494586.8375716,
@@ -928,7 +928,7 @@
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
-  "José Mourinho": 1796596301.9721437,
+  "José Mourinho": 1796596596.5573063,
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
@@ -958,9 +958,6 @@
   "Diego Simeone": 1796595708.3439982
  },
  "parent_en": {
-  "394410": "Athletic Bilbao penalty appeals waved away  • Athletic Bilbao appeals for a penalty were denied by the referee.",
-  "394411": "Ødegaard injured  • Ødegaard dropped down with an injury.",
-  "394412": "Williams shot over",
   "394413": "Maddison booked for heavy challenge  • James Maddison received a yellow card following a strong challenge on the Norwegian player.",
   "394415": "Athletic Bilbao penalty appeal",
   "394416": "He's back  • He's back.",
@@ -1157,27 +1154,12 @@
   "394625": "Barcelona pull clear in the standings  • Barcelona sit 8 points clear of 2nd place and 11 points ahead of 3rd place.",
   "394626": "José Mourinho slams refereeing inconsistency after Real Madrid match  • José Mourinho claimed Tchouaméni deserved a red card but questioned ",
   "394627": "José Mourinho questions VAR consistency  • José Mourinho questioned why VAR officials do their job in some matches but not others, admitting",
-  "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only "
+  "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only ",
+  "394629": "José Mourinho reflects on second-half performance  • José Mourinho praised his team's incredible second-half effort, noting the difficulty o",
+  "394630": "José Mourinho on the La Liga title race  • José Mourinho suggested the title race might have been over before it even started.",
+  "394631": "José Mourinho vows title fight until the end  • José Mourinho confirmed the team will keep fighting for the La Liga title until it is mathem"
  },
  "sent_recent": {
-  "394417": {
-   "msg_id": 17819,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394418": {
-   "msg_id": 17820,
-   "is_media": false,
-   "src_hash": "47d2b0642c20",
-   "body_hash": "16007a34e59b"
-  },
-  "394419": {
-   "msg_id": 17821,
-   "is_media": false,
-   "src_hash": "292fb86e8e8e",
-   "body_hash": "e600158c3d28"
-  },
   "394420": {
    "msg_id": 17822,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "3e2989c47a93",
    "body_hash": "05268af6f72a"
+  },
+  "394629": {
+   "msg_id": 18037,
+   "is_media": true,
+   "src_hash": "1f79930b9ce1",
+   "body_hash": "96304acd6b5a"
+  },
+  "394630": {
+   "msg_id": 18038,
+   "is_media": true,
+   "src_hash": "92bbc2dc7638",
+   "body_hash": "c166bbaedffe"
+  },
+  "394631": {
+   "msg_id": 18039,
+   "is_media": true,
+   "src_hash": "0208ead9cdcc",
+   "body_hash": "f6ebfaf90660"
   }
  },
  "daily_clubs": {
