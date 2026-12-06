@@ -1,10 +1,6 @@
 {
- "offside": 394336,
+ "offside": 394339,
  "seen": [
-  "3ebcbfbfbca1",
-  "2a48231bf24c",
-  "eab72e28f933",
-  "s:094051fd430d",
   "d92fb8f13616",
   "f085699e8aca",
   "f199f745fe72",
@@ -300,15 +296,16 @@
   "2f7230fdce21",
   "e23b581246c0",
   "8a16239f48d5",
-  "53e6d2933cb8"
+  "53e6d2933cb8",
+  "7eba54c15b3f",
+  "7a877d75f206",
+  "7fe4a8b8d725",
+  "fe143c1db8a2"
  ],
  "seo_msg": 17736,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394118": 17513,
-  "394119": 17514,
-  "394120": 17515,
   "394121": 17516,
   "394122": 17517,
   "394123": 17518,
@@ -505,7 +502,10 @@
   "394333": 17732,
   "394334": 17733,
   "394335": 17734,
-  "394336": 17735
+  "394336": 17735,
+  "394337": 17738,
+  "394338": 17739,
+  "394339": 17740
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -514,27 +514,27 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 5
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 43
+   "ok": 14,
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 39
+   "ok": 18,
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يدرج نحو": 1796565387,
   "مستحقات روبرتو": 1796565387,
   "مانشيني ضمن": 1796565387,
   "بياناته الماليه": 1796565387,
@@ -566,7 +565,7 @@
   "شهادته امامنا": 1796565382,
   "كانت شهادته": 1796565382,
   "بدايه المباراتين": 1796565703,
-  "الجوله الرابعه": 1796569882,
+  "الجوله الرابعه": 1796572615,
   "عامر الخوذيري": 1796565703,
   "سانت جيمس": 1796565703,
   "محمد السعدي": 1796565703,
@@ -594,7 +593,7 @@
   "بصناعه": 1796568033,
   "دافيد": 1796566640,
   "فراتيسي": 1796566640,
-  "ثيرنو باري": 1796568762,
+  "ثيرنو باري": 1796572594,
   "ثيرنو": 1796567196,
   "باستخدام التمويل": 1796566896,
   "تفادي تسجيل": 1796566896,
@@ -606,7 +605,7 @@
   "اخفاء التمويل": 1796566891,
   "ووافق علي": 1796566891,
   "لارسون": 1796567456,
-  "هوغو لارسون": 1796568762,
+  "هوغو لارسون": 1796572594,
   "بالكامل": 1796571441,
   "ليفرامينتو": 1796567228,
   "اضطراريا": 1796567228,
@@ -626,7 +625,7 @@
   "بصناعه راوول": 1796568033,
   "كرستوفيتش": 1796572300,
   "راوول": 1796568033,
-  "رومانو فلورياني": 1796569882,
+  "رومانو فلورياني": 1796572615,
   "رومانو": 1796568385,
   "فلورياني": 1796568385,
   "موسوليني": 1796568385,
@@ -646,7 +645,7 @@
   "نهايه": 1796570516,
   "الممتاز": 1796569171,
   "الجوله": 1796570516,
-  "فيسايو باشيرو": 1796571674,
+  "فيسايو باشيرو": 1796572615,
   "راوول بيلانوفا": 1796569882,
   "مراجعه الفار": 1796568717,
   "ممكن ركله": 1796568717,
@@ -672,7 +671,7 @@
   "طرردد دديديتشش": 1796569075,
   "طرردد": 1796572288,
   "دديديتشش": 1796569075,
-  "ماتيا زاكاني": 1796569630,
+  "ماتيا زاكاني": 1796572615,
   "التعادل": 1796572101,
   "ماتيا": 1796569630,
   "زاكاني": 1796569630,
@@ -708,7 +707,7 @@
   "سيمموون": 1796570787,
   "يينقذذ": 1796570787,
   "للرياال": 1796570782,
-  "كيرنان ديوسبري": 1796571142,
+  "كيرنان ديوسبري": 1796572594,
   "كيرنان": 1796571142,
   "ديوسبري": 1796571142,
   "اسيسست ديبلينغ": 1796571137,
@@ -729,7 +728,7 @@
   "ويليياممز": 1796572170,
   "روديغير": 1796572137,
   "تشارلز": 1796572101,
-  "كيني تيتي": 1796572101,
+  "كيني تيتي": 1796572594,
   "اسيسست شيا": 1796572094,
   "خطيره مدريد": 1796572012,
   "خطيره": 1796572012,
@@ -753,12 +752,10 @@
   "الفارر": 1796572288,
   "ضرب الفونسو": 1796572280,
   "بيدرازا بالكوع": 1796572280,
-  "الفونسو": 1796572280
+  "الفونسو": 1796572280,
+  "نهايه المباراه": 1796572615
  },
  "match_glossary": {
-  "Moisés Caicedo": 1796481095.419931,
-  "Potential Chelsea": 1796475400.9414732,
-  "Alisson Becker": 1796476946.4547193,
   "The Hungarian": 1796475704.6689768,
   "Dangerous Muñoz": 1796476640.207198,
   "Manchester United": 1796495797.3826401,
@@ -922,14 +919,14 @@
   "Alberto Perreiro": 1796566005.7717972,
   "Stadio Olimpico": 1796566001.5149078,
   "Athletic Bilbao": 1796570788.4902027,
-  "Tijjani Noslin": 1796569631.7029297,
+  "Tijjani Noslin": 1796572616.5588756,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
-  "Thierno Barry": 1796568764.854481,
-  "Rodrigo Muniz": 1796568764.854481,
-  "Hugo Larsson": 1796568764.854481,
+  "Thierno Barry": 1796572596.9804487,
+  "Rodrigo Muniz": 1796572596.9804487,
+  "Hugo Larsson": 1796572596.9804487,
   "Franck Kessié": 1796569886.246561,
-  "Nikola Krstović": 1796572301.4513023,
+  "Nikola Krstović": 1796572616.5588756,
   "Christos Mandas": 1796567192.4825776,
   "Raoul Bellanova": 1796569886.246561,
   "Romano Floriani Mussolini": 1796569886.246561,
@@ -943,23 +940,24 @@
   "Serhou Guirassy": 1796570517.873773,
   "Maximilian Pierre": 1796569114.9427235,
   "Terrad Dedic": 1796569075.9440618,
-  "Mattia Zaccagni": 1796569631.7029297,
+  "Mattia Zaccagni": 1796572616.5588756,
   "Fisayo Dele-Bashiru": 1796571675.8879528,
   "Mohamed Salah": 1796570212.567787,
   "San Mamés": 1796570523.404016,
   "Maximilian Beier": 1796570517.873773,
   "Tottenham Hotspur": 1796570488.233516,
   "Unai Simón": 1796570788.4902027,
-  "Kiernan Dewsbury-Hall": 1796571170.0343096,
+  "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
-  "Shea Charles": 1796572133.58394,
-  "Kenny Tete": 1796572133.58394,
+  "Shea Charles": 1796572596.9804487,
+  "Kenny Tete": 1796572596.9804487,
   "Sami Khedira": 1796572341.9618773,
-  "Alfonso Pedraza": 1796572283.0666738
+  "Alfonso Pedraza": 1796572283.0666738,
+  "Romano Florian Musolini": 1796572616.5588756,
+  "Visayo Bashiro": 1796572616.5588756,
+  "Franck Kessie": 1796572616.5588756
  },
  "parent_en": {
-  "394106": "Marcos Alonso yellow card overturned",
-  "394107": "Barcelona and Celta Vigo deadlocked early  • 10th minute: Barcelona 0-0 Celta Vigo.",
   "394108": "Rodri fires over the bar  • Rodri unleashed a powerful shot that went just over the crossbar.",
   "394109": "Rodri effort flies wide  • Rodri missed with a long-range shot.",
   "394110": "Celta miss early chance  • Celta missed the opening chance.",
@@ -1157,27 +1155,11 @@
   "394331": "Tchouaméni sent off",
   "394333": "Nikola Krstović red card overturned  • Nikola Krstović had his sending-off rescinded following a VAR review.",
   "394334": "sent off Tchouaméni",
-  "394336": "Sami Khedira sent off"
+  "394336": "Sami Khedira sent off",
+  "394338": "Everton and Fulham share the points in a 2-2 draw  • Thierno Barry scored for Everton. • Kiernan Dewsbury-Hall scored for Everton. • Hugo La",
+  "394339": "Lazio 2-2 Atalanta  ⚽ Romano Florian Musolini scored, assisted by Visayo Bashiro. ⚽ Mattia Zaccagni scored, assisted by Tijjani Noslin. • Vi"
  },
  "sent_recent": {
-  "394118": {
-   "msg_id": 17513,
-   "is_media": false,
-   "src_hash": "d409a4721a1f",
-   "body_hash": "7e102c4032c0"
-  },
-  "394119": {
-   "msg_id": 17514,
-   "is_media": true,
-   "src_hash": "0048b268d893",
-   "body_hash": "bba4ca811445"
-  },
-  "394120": {
-   "msg_id": 17515,
-   "is_media": true,
-   "src_hash": "c3080b0858cc",
-   "body_hash": "31cb3ad150b0"
-  },
   "394121": {
    "msg_id": 17516,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "8a16239f48d5",
    "body_hash": "53e6d2933cb8"
+  },
+  "394337": {
+   "msg_id": 17738,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394338": {
+   "msg_id": 17739,
+   "is_media": true,
+   "src_hash": "7eba54c15b3f",
+   "body_hash": "7a877d75f206"
+  },
+  "394339": {
+   "msg_id": 17740,
+   "is_media": true,
+   "src_hash": "7fe4a8b8d725",
+   "body_hash": "fe143c1db8a2"
   }
  },
  "daily_clubs": {
