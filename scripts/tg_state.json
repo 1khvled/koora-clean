@@ -1,12 +1,6 @@
 {
- "offside": 394636,
+ "offside": 394639,
  "seen": [
-  "a646ca3a2c8c",
-  "93f68850002a",
-  "bae1260f0235",
-  "94b601c9486a",
-  "7ba92561ff50",
-  "a4f0c445dfc5",
   "622bcfec63fb",
   "2f153dde6d68",
   "24b4c1406fa4",
@@ -300,15 +294,18 @@
   "3a7fc44e16a1",
   "735adc4ba776",
   "7ccf9e4473cd",
-  "e10639ac7a4c"
+  "e10639ac7a4c",
+  "4f4d0f1be32e",
+  "f6de98283dc6",
+  "7174506db255",
+  "9e285b49eb19",
+  "d0a11c235385",
+  "8c3dae2aea52"
  ],
- "seo_msg": 18025,
+ "seo_msg": 18048,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394425": 17827,
-  "394426": 17828,
-  "394427": 17831,
   "394428": 17832,
   "394429": 17833,
   "394430": 17834,
@@ -505,7 +502,10 @@
   "394633": 18041,
   "394634": 18042,
   "394635": 18043,
-  "394636": 18044
+  "394636": 18044,
+  "394637": 18045,
+  "394638": 18046,
+  "394639": 18047
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 12
+   "ok": 45,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
-   "fail": 41
+   "ok": 16,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 15,
-   "fail": 36
+   "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بيريز": 1796588206,
-  "اقاله": 1796588206,
-  "روبرتو مانشيني": 1796588484,
-  "ردا علي": 1796588484,
-  "سواله بشان": 1796588484,
-  "وثيقه ادانه": 1796588484,
-  "هذه ليست": 1796588484,
-  "روبرتو": 1796588484,
-  "جوليانو": 1796592697,
-  "الجوله": 1796590886,
-  "الرابعه": 1796589389,
-  "هيكتور": 1796589990,
-  "هيكتور بيليرين": 1796594833,
-  "بيليرين": 1796589990,
-  "اسيسست هيكتور": 1796589984,
-  "بيليريين": 1796589984,
-  "لكن يلغي": 1796590292,
   "بداعي التسلل": 1796590292,
   "بداعي": 1796590292,
   "التسلل": 1796590292,
@@ -723,7 +706,7 @@
   "الصعب للغايه": 1796596585,
   "خوض شوط": 1796596585,
   "كامل بعشره": 1796596585,
-  "لاعبين امام": 1796596585,
+  "لاعبين امام": 1796597220,
   "لكننا قدمنا": 1796596585,
   "هذا البلد": 1796596949,
   "النادي الاكبر": 1796596949,
@@ -753,14 +736,30 @@
   "بيرينغير قبل": 1796596923,
   "لقد ارتكب": 1796596923,
   "شاب وواعد": 1796596923,
-  "وسيحصل قريبا": 1796596923
+  "وسيحصل قريبا": 1796596923,
+  "البيرتو بيريرو": 1796597225,
+  "فلورنتينو بيريز": 1796597225,
+  "يفكر مطلقا": 1796597225,
+  "البيرتو": 1796597225,
+  "بيريرو": 1796597225,
+  "فلورنتينو": 1796597225,
+  "وقتا بعشره": 1796597220,
+  "اكثر مما": 1796597220,
+  "خلال السنوات": 1796597220,
+  "الاربع الماضيه": 1796597220,
+  "بعشره": 1796597220,
+  "اذا كان": 1796597197,
+  "سيشارك امام": 1796597197,
+  "الامر يعتمد": 1796597197,
+  "علي حالته": 1796597197,
+  "البدنيه ونتايج": 1796597197,
+  "الفحوصات الطبيه": 1796597197
  },
  "match_glossary": {
-  "Senne Lammens": 1796494586.8375716,
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796596951.2474895,
+  "Real Madrid": 1796597222.0648463,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -928,10 +927,10 @@
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
-  "José Mourinho": 1796596951.2474895,
+  "José Mourinho": 1796597227.7988677,
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
-  "Florentino Pérez": 1796588209.126535,
+  "Florentino Pérez": 1796597227.7988677,
   "Premier League's": 1796588487.057649,
   "Jonathan David": 1796594835.643136,
   "Giuliano Simeone": 1796594835.643136,
@@ -955,12 +954,10 @@
   "Dani Ceballos": 1796593997.458967,
   "Alejandro Grimaldo": 1796593936.4104338,
   "Mark Bubela": 1796594835.643136,
-  "Diego Simeone": 1796595708.3439982
+  "Diego Simeone": 1796595708.3439982,
+  "Kylian Mbappé's": 1796597200.3701575
  },
  "parent_en": {
-  "394420": "Juventus host Udinese in Serie A clash  • Juventus face Udinese in round 14 of Serie A at Allianz Stadium. • The match is broadcast live on ",
-  "394421": "Rüdiger injury  • Antonio Rüdiger has sustained an injury.",
-  "394422": "back.",
   "394423": "Mbappé misses a chance  • Mbappé missed a scoring chance.",
   "394424": "Mbappé fires for Madrid  • Mbappé takes the shot for Madrid.",
   "394425": "Mbappé misses  • Mbappé missed a chance.",
@@ -1157,27 +1154,12 @@
   "394633": "José Mourinho slams refereeing after red card decision  • José Mourinho described the decision to send off Tchouaméni as very naive. • He cl",
   "394634": "José Mourinho speaks out on truth and peace  • José Mourinho stated that some people prefer to live in a false and corrupt peace, while he p",
   "394635": "Abde Ezzalzouli reacts to historic six-goal haul  • Abde Ezzalzouli: \"I feel euphoric and exhausted, I can't even think right now, but what ",
-  "394636": "José Mourinho slams lack of respect for Real Madrid  • José Mourinho claimed there is no respect for Real Madrid in the country and describe"
+  "394636": "José Mourinho slams lack of respect for Real Madrid  • José Mourinho claimed there is no respect for Real Madrid in the country and describe",
+  "394637": "Mourinho uncertain on Mbappé fitness  • José Mourinho stated that Kylian Mbappé's appearance against Arsenal depends on his physical conditi",
+  "394638": "Real Madrid spends time with ten players, outpacing Barcelona's 11 over four years  • José Mourinho calls it unbelievable.",
+  "394639": "Florentino Pérez backs José Mourinho  • Florentino Pérez has no intention of sacking José Mourinho."
  },
  "sent_recent": {
-  "394425": {
-   "msg_id": 17827,
-   "is_media": true,
-   "src_hash": "cb635f15d9fe",
-   "body_hash": "4df62bde7959"
-  },
-  "394426": {
-   "msg_id": 17828,
-   "is_media": false,
-   "src_hash": "c5091d1a18f2",
-   "body_hash": "453f1ab1b375"
-  },
-  "394427": {
-   "msg_id": 17831,
-   "is_media": true,
-   "src_hash": "8adcc4e4e9d7",
-   "body_hash": "10b751f32dff"
-  },
   "394428": {
    "msg_id": 17832,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "7ccf9e4473cd",
    "body_hash": "e10639ac7a4c"
+  },
+  "394637": {
+   "msg_id": 18045,
+   "is_media": true,
+   "src_hash": "4f4d0f1be32e",
+   "body_hash": "f6de98283dc6"
+  },
+  "394638": {
+   "msg_id": 18046,
+   "is_media": true,
+   "src_hash": "7174506db255",
+   "body_hash": "9e285b49eb19"
+  },
+  "394639": {
+   "msg_id": 18047,
+   "is_media": true,
+   "src_hash": "d0a11c235385",
+   "body_hash": "8c3dae2aea52"
   }
  },
  "daily_clubs": {
