@@ -1,8 +1,6 @@
 {
- "offside": 394616,
+ "offside": 394617,
  "seen": [
-  "9212043a46ca",
-  "924eea588769",
   "57843aefe55d",
   "d46867d8e15b",
   "80a1d6da0a22",
@@ -300,13 +298,14 @@
   "37650f3afe5d",
   "0fdee483ea72",
   "b7631160173c",
-  "bc0f98fd8014"
+  "bc0f98fd8014",
+  "035b90d42ad9",
+  "89bfe550f941"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394407": 17809,
   "394408": 17810,
   "394409": 17811,
   "394410": 17812,
@@ -505,7 +504,8 @@
   "394613": 18021,
   "394614": 18022,
   "394615": 18023,
-  "394616": 18024
+  "394616": 18024,
+  "394617": 18027
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وهناك": 1796581291,
-  "التصصويب وتدخل": 1796581287,
-  "التصصويب": 1796581287,
   "وتدخل": 1796581287,
   "كاد الثثاني": 1796581281,
   "لكن دفاع": 1796581281,
@@ -726,12 +723,12 @@
   "هربانه": 1796593967,
   "اليخاندرو غريمالدو": 1796594833,
   "اليخاندرو": 1796593911,
-  "ريمونتادا": 1796593902,
+  "ريمونتادا": 1796595089,
   "بها هدفيين": 1796594198,
   "علي الاقل": 1796594198,
   "هدفيين": 1796594198,
   "الاقل": 1796594198,
-  "اتليتكو مدريد": 1796594193,
+  "اتليتكو مدريد": 1796595089,
   "اتليتكو": 1796594193,
   "وقت اضافي": 1796594188,
   "اضافي": 1796594188,
@@ -753,7 +750,10 @@
   "قام بشد": 1796594781,
   "اذن ناتان": 1796594781,
   "ارشيفو": 1796594781,
-  "يستوجب": 1796594781
+  "يستوجب": 1796594781,
+  "مباراه واحده": 1796595089,
+  "ثلاث ريمونتادات": 1796595089,
+  "ملحمه كرويه": 1796595089
  },
  "match_glossary": {
   "Coventry City's": 1796494622.4146855,
@@ -816,8 +816,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796594862.9912133,
-  "Real Betis": 1796594862.9912133,
+  "Atlético Madrid": 1796595093.1290777,
+  "Real Betis": 1796595093.1290777,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -958,7 +958,6 @@
   "Mark Bubela": 1796594835.643136
  },
  "parent_en": {
-  "394399": "Early stalemate in north London  • Tottenham Hotspur and Arsenal are level at 0-0 after 20 minutes.",
   "394400": "Maddison shot easily saved  • James Maddison hit a comfortable shot straight to David Raya.",
   "394401": "Rincón booked for Athletic Bilbao  • Rincón received a yellow card for Athletic Bilbao.",
   "394402": "Mbappé free-kick blocked by wall",
@@ -1157,15 +1156,10 @@
   "394613": "Historic finish: Atlético Madrid 5-6 Real Betis  ⚽ Mark Bubela scored, assisted by Lee Kang-in. ⚽ Giuliano Simeone scored, assisted by Jonat",
   "394614": "Real Betis edge Atlético Madrid 6-5 in dramatic 90+6 minute finish  ⚽ Abdul al‑Sammad al‑Zalzuli scored, assisted by Antony.",
   "394615": "Isco named man of the match",
-  "394616": "An unforgettable historic match  • A legendary encounter that will go down in football history."
+  "394616": "An unforgettable historic match  • A legendary encounter that will go down in football history.",
+  "394617": "Epic 11-goal thriller sees Atlético Madrid and Real Betis trade incredible comebacks  • Atlético Madrid 1-0 Real Betis in the 6th minute. • "
  },
  "sent_recent": {
-  "394407": {
-   "msg_id": 17809,
-   "is_media": true,
-   "src_hash": "ea4beb1587dd",
-   "body_hash": "138fa693e5df"
-  },
   "394408": {
    "msg_id": 17810,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b7631160173c",
    "body_hash": "bc0f98fd8014"
+  },
+  "394617": {
+   "msg_id": 18027,
+   "is_media": true,
+   "src_hash": "035b90d42ad9",
+   "body_hash": "89bfe550f941"
   }
  },
  "daily_clubs": {
