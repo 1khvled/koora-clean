@@ -1,26 +1,6 @@
 {
- "offside": 394606,
+ "offside": 394616,
  "seen": [
-  "56277c16e47b",
-  "908f01e18b9f",
-  "e93c0117f720",
-  "f64e93466ff5",
-  "2aaa3a0f155c",
-  "cea448b0dd81",
-  "e5328f449580",
-  "46f3e35eb051",
-  "5aa8e3158093",
-  "208cc3b471c6",
-  "76ca865fff1c",
-  "dd200064f7e8",
-  "016f2034ce82",
-  "010bdb872470",
-  "c47b966e035c",
-  "6dc94edf5727",
-  "e6f08ab2602a",
-  "aad9de697321",
-  "c49e0547abdc",
-  "d85db9ce0086",
   "9212043a46ca",
   "924eea588769",
   "57843aefe55d",
@@ -300,22 +280,32 @@
   "9b0d4e21784b",
   "40eba1936586",
   "1bd875c9d6fd",
-  "794c781ad653"
+  "794c781ad653",
+  "3a794c094a9b",
+  "b59a7cf77ea7",
+  "be5d27581546",
+  "4389b2c06f74",
+  "s:abf2ba9312d8",
+  "ab9f6683e958",
+  "1b8a8db2d133",
+  "s:c4383b8dcf8a",
+  "4b83a40fb8d6",
+  "ecf50f185edc",
+  "7645661b73e1",
+  "752b85a76b2f",
+  "216657488929",
+  "c987940426d8",
+  "2867c83e61a1",
+  "6abf4feab5e7",
+  "37650f3afe5d",
+  "0fdee483ea72",
+  "b7631160173c",
+  "bc0f98fd8014"
  ],
- "seo_msg": 17999,
+ "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394397": 17797,
-  "394398": 17798,
-  "394399": 17799,
-  "394400": 17800,
-  "394401": 17801,
-  "394402": 17802,
-  "394403": 17803,
-  "394404": 17804,
-  "394405": 17805,
-  "394406": 17806,
   "394407": 17809,
   "394408": 17810,
   "394409": 17811,
@@ -505,7 +495,17 @@
   "394603": 18011,
   "394604": 18012,
   "394605": 18013,
-  "394606": 18014
+  "394606": 18014,
+  "394607": 18015,
+  "394608": 18016,
+  "394609": 18017,
+  "394610": 18018,
+  "394611": 18019,
+  "394612": 18020,
+  "394613": 18021,
+  "394614": 18022,
+  "394615": 18023,
+  "394616": 18024
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,63 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 12
+   "ok": 43,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 37
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 44
+   "ok": 12,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 17,
-   "fail": 41
+   "ok": 15,
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 10,
-   "fail": 42
+   "ok": 11,
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 10,
-   "fail": 50
+   "ok": 8,
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 16,
-   "fail": 36
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "خروج تونالي": 1796581313,
-  "تونالي": 1796581313,
-  "وقت بدل": 1796581308,
-  "المباراه": 1796593661,
-  "كولوسيفيسكي": 1796581304,
-  "خروج ويليامز": 1796581304,
-  "ويليامز": 1796581304,
-  "بارنيت": 1796581304,
-  "كولوسيفيسكي ايضا": 1796581300,
-  "زيربي سيدفع": 1796581296,
-  "زيربي": 1796581296,
-  "سيدفع": 1796581296,
-  "هجمات هنا": 1796581291,
-  "الديربي مشتعل": 1796581291,
-  "الدقيقه": 1796581291,
-  "هجمات": 1796581291,
   "وهناك": 1796581291,
   "التصصويب وتدخل": 1796581287,
   "التصصويب": 1796581287,
@@ -623,7 +607,7 @@
   "الايبيغوفيتش": 1796582226,
   "الرابع": 1796582353,
   "اودينيزي": 1796582353,
-  "نهايه المباراه": 1796593286,
+  "نهايه المباراه": 1796594833,
   "كريستيان كاباسيلي": 1796583107,
   "غليسون بريمر": 1796583107,
   "نهايه": 1796593286,
@@ -632,7 +616,7 @@
   "فارس عوض": 1796586688,
   "سان سيرو": 1796586688,
   "بدايه": 1796591495,
-  "الجوله الخامسه": 1796590886,
+  "الجوله الخامسه": 1796594833,
   "احمد البلوشي": 1796587619,
   "طيران الرياض": 1796587619,
   "يشاهد مباراه": 1796587597,
@@ -642,15 +626,15 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796594193,
-  "رياال": 1796593949,
+  "مدريد": 1796594788,
+  "رياال": 1796594788,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
   "فهم بعض": 1796588281,
   "المباريات الاخيره": 1796588281,
   "صعوبه": 1796588281,
-  "مارك بوبيل": 1796590886,
+  "مارك بوبيل": 1796594833,
   "بوبيل": 1796588212,
   "فلورنتينو بيريز": 1796588206,
   "فلورنتينو": 1796588206,
@@ -666,7 +650,7 @@
   "الجوله": 1796590886,
   "الرابعه": 1796589389,
   "هيكتور": 1796589990,
-  "هيكتور بيليرين": 1796590886,
+  "هيكتور بيليرين": 1796594833,
   "بيليرين": 1796589990,
   "اسيسست هيكتور": 1796589984,
   "بيليريين": 1796589984,
@@ -677,10 +661,10 @@
   "جول \r\n\r\nالثاالث": 1796590286,
   "الثاالث": 1796590286,
   "جوناثان دايفيد": 1796590886,
-  "الزلزولي": 1796591510,
-  "عبد الصمد": 1796591510,
+  "الزلزولي": 1796594845,
+  "عبد الصمد": 1796594845,
   "نيلسون ديوسا": 1796592107,
-  "الصمد": 1796591510,
+  "الصمد": 1796594845,
   "نيلسون": 1796592107,
   "عبدالصمد الزلزولي": 1796591505,
   "اسيسست نيلسوون": 1796591505,
@@ -705,16 +689,16 @@
   "الليغا": 1796592762,
   "جوناثان": 1796592755,
   "اليكس": 1796592697,
-  "اليكس بايينا": 1796592697,
+  "اليكس بايينا": 1796594833,
   "بايينا": 1796592697,
   "اسيسست جوليانو": 1796592693,
-  "اليكس باينا": 1796592689,
+  "اليكس باينا": 1796594781,
   "باينا": 1796592689,
   "اردون ياشاري": 1796593286,
   "اردون": 1796592679,
   "ياشاري": 1796592679,
   "التعادل": 1796593971,
-  "اسيسست": 1796593963,
+  "اسيسست": 1796594826,
   "جيوفاني فابيان": 1796593286,
   "قناه الكالتشيو": 1796593286,
   "جيوفاني": 1796593280,
@@ -740,7 +724,7 @@
   "تروي باروت": 1796593971,
   "مباراه هربانه": 1796593967,
   "هربانه": 1796593967,
-  "اليخاندرو غريمالدو": 1796593911,
+  "اليخاندرو غريمالدو": 1796594833,
   "اليخاندرو": 1796593911,
   "ريمونتادا": 1796593902,
   "بها هدفيين": 1796594198,
@@ -753,10 +737,25 @@
   "اضافي": 1796594188,
   "تشاهدونه حقيقي": 1796594182,
   "تشاهدونه": 1796594182,
-  "حقيقي": 1796594182
+  "حقيقي": 1796594182,
+  "كتب التاريخ": 1796594872,
+  "افسحي مكانا": 1796594872,
+  "لهذه المباراه": 1796594872,
+  "بين اعظم": 1796594872,
+  "التاريخ": 1796594872,
+  "افسحي": 1796594872,
+  "رجل المباراه": 1796594866,
+  "اسيسست الغوليادور": 1796594826,
+  "الغوليادور": 1796594826,
+  "جول \r\n\r\nالسادس": 1796594788,
+  "السادس": 1796594788,
+  "كان يستوجب": 1796594781,
+  "قام بشد": 1796594781,
+  "اذن ناتان": 1796594781,
+  "ارشيفو": 1796594781,
+  "يستوجب": 1796594781
  },
  "match_glossary": {
-  "Antony Oyono": 1796493167.8329327,
   "Coventry City's": 1796494622.4146855,
   "Senne Lammens": 1796494586.8375716,
   "Brandon Thomas-Asante": 1796494586.8375716,
@@ -817,8 +816,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796594194.973816,
-  "Real Betis": 1796594194.973816,
+  "Atlético Madrid": 1796594862.9912133,
+  "Real Betis": 1796594862.9912133,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -935,12 +934,12 @@
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
   "Premier League's": 1796588487.057649,
-  "Jonathan David": 1796593617.67811,
-  "Giuliano Simeone": 1796592722.568353,
+  "Jonathan David": 1796594835.643136,
+  "Giuliano Simeone": 1796594835.643136,
   "Hector Bellerin": 1796590056.3085153,
   "Disallowed Atlético Madrid": 1796590628.805696,
   "Marc Bobel": 1796590890.627823,
-  "Lee Kang-in": 1796590890.627823,
+  "Lee Kang-in": 1796594835.643136,
   "Abde Ezzalzouli": 1796591542.683115,
   "Nelson Deossa": 1796592142.2306514,
   "Pablo Fornals": 1796592142.2306514,
@@ -952,22 +951,13 @@
   "Giovanni Fabbian": 1796593288.3707395,
   "Late Marseille": 1796593647.2691677,
   "Pierre-Emile Højbjerg": 1796593613.506374,
-  "Late Real Betis": 1796593997.458967,
+  "Late Real Betis": 1796594788.945774,
   "Troy Parrott": 1796593997.458967,
   "Dani Ceballos": 1796593997.458967,
-  "Alejandro Grimaldo": 1796593936.4104338
+  "Alejandro Grimaldo": 1796593936.4104338,
+  "Mark Bubela": 1796594835.643136
  },
  "parent_en": {
-  "394387": "Williams fires a shot",
-  "394388": "Gabriel shot and Kinski save",
-  "394389": "Mbappé incoming  • Mbappé is on his way",
-  "394391": "Calafiori cross cleared for a corner  • Calafiori's cross was cleared out for a Gunners corner.",
-  "394392": "Ardan and Vinícius off, Dumfries and Mbappé on",
-  "394393": "Vinícius frustration after substitution  • Vinícius complained following his substitution.",
-  "394394": "Rice delivery cleared  • Rice takes the corner, but Kensicki clears it away.",
-  "394395": "Vinícius frustrated after being substituted  • Vinícius looked visibly upset as he left the pitch.",
-  "394397": "Dumfries effort flies wide  • Dumfries sent a long-range shot off target.",
-  "394398": "Kai Havertz close to scoring  • Kai Havertz came close, but the play was ruled out for offside.",
   "394399": "Early stalemate in north London  • Tottenham Hotspur and Arsenal are level at 0-0 after 20 minutes.",
   "394400": "Maddison shot easily saved  • James Maddison hit a comfortable shot straight to David Raya.",
   "394401": "Rincón booked for Athletic Bilbao  • Rincón received a yellow card for Athletic Bilbao.",
@@ -1157,69 +1147,19 @@
   "394603": "Incredible 5-5 draw  • The match ended in an unbelievable 5-5 draw.",
   "394604": "9 minutes of added time",
   "394605": "Thrilling ten-goal stalemate at the Metropolitano  • Atlético Madrid 1-0 Real Betis, 6th minute. • Atlético Madrid 2-0 Real Betis, 31st minu",
-  "394606": "At least two goals expected"
+  "394606": "At least two goals expected",
+  "394607": "VAR review criticizes Álex Baena decision  • Álex Baena should have been sent off in the 60th minute after pulling the ear of Real Betis pla",
+  "394608": "Late Real Betis goal against Atlético Madrid  • Sixth goal: Real Betis against Atlético Madrid [5-6]",
+  "394609": "Pure madness  • Madness.",
+  "394610": "Seismic",
+  "394611": "Late drama in the 90+9th minute  • The decisive action unfolded deep into stoppage time at the 90+9th minute.",
+  "394612": "Antony assist  • Antony provided an assist.",
+  "394613": "Historic finish: Atlético Madrid 5-6 Real Betis  ⚽ Mark Bubela scored, assisted by Lee Kang-in. ⚽ Giuliano Simeone scored, assisted by Jonat",
+  "394614": "Real Betis edge Atlético Madrid 6-5 in dramatic 90+6 minute finish  ⚽ Abdul al‑Sammad al‑Zalzuli scored, assisted by Antony.",
+  "394615": "Isco named man of the match",
+  "394616": "An unforgettable historic match  • A legendary encounter that will go down in football history."
  },
  "sent_recent": {
-  "394397": {
-   "msg_id": 17797,
-   "is_media": true,
-   "src_hash": "f76b3cb23f97",
-   "body_hash": "f625eebb09de"
-  },
-  "394398": {
-   "msg_id": 17798,
-   "is_media": false,
-   "src_hash": "9104d1718727",
-   "body_hash": "64dcf0b2e3e1"
-  },
-  "394399": {
-   "msg_id": 17799,
-   "is_media": false,
-   "src_hash": "d8692dede717",
-   "body_hash": "ac935bd9c481"
-  },
-  "394400": {
-   "msg_id": 17800,
-   "is_media": false,
-   "src_hash": "42ad95a26d2f",
-   "body_hash": "52d765eaed40"
-  },
-  "394401": {
-   "msg_id": 17801,
-   "is_media": false,
-   "src_hash": "262a8cd53c38",
-   "body_hash": "a477e1cb9456"
-  },
-  "394402": {
-   "msg_id": 17802,
-   "is_media": false,
-   "src_hash": "7c145f16dbcd",
-   "body_hash": "0e3c2ee0bff1"
-  },
-  "394403": {
-   "msg_id": 17803,
-   "is_media": true,
-   "src_hash": "d09771d76ff0",
-   "body_hash": "417253ce6df1"
-  },
-  "394404": {
-   "msg_id": 17804,
-   "is_media": false,
-   "src_hash": "76c262dd08df",
-   "body_hash": "c42a2647613b"
-  },
-  "394405": {
-   "msg_id": 17805,
-   "is_media": false,
-   "src_hash": "3ef3282211f2",
-   "body_hash": "afcffb1f038e"
-  },
-  "394406": {
-   "msg_id": 17806,
-   "is_media": false,
-   "src_hash": "5dfa308c1ed0",
-   "body_hash": "13c617c97e9d"
-  },
   "394407": {
    "msg_id": 17809,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "1bd875c9d6fd",
    "body_hash": "794c781ad653"
+  },
+  "394607": {
+   "msg_id": 18015,
+   "is_media": true,
+   "src_hash": "3a794c094a9b",
+   "body_hash": "b59a7cf77ea7"
+  },
+  "394608": {
+   "msg_id": 18016,
+   "is_media": false,
+   "src_hash": "be5d27581546",
+   "body_hash": "4389b2c06f74"
+  },
+  "394609": {
+   "msg_id": 18017,
+   "is_media": false,
+   "src_hash": "s:abf2ba9312d8",
+   "body_hash": "ab9f6683e958"
+  },
+  "394610": {
+   "msg_id": 18018,
+   "is_media": false,
+   "src_hash": "1b8a8db2d133",
+   "body_hash": "s:c4383b8dcf8a"
+  },
+  "394611": {
+   "msg_id": 18019,
+   "is_media": false,
+   "src_hash": "4b83a40fb8d6",
+   "body_hash": "ecf50f185edc"
+  },
+  "394612": {
+   "msg_id": 18020,
+   "is_media": false,
+   "src_hash": "7645661b73e1",
+   "body_hash": "752b85a76b2f"
+  },
+  "394613": {
+   "msg_id": 18021,
+   "is_media": true,
+   "src_hash": "216657488929",
+   "body_hash": "c987940426d8"
+  },
+  "394614": {
+   "msg_id": 18022,
+   "is_media": true,
+   "src_hash": "2867c83e61a1",
+   "body_hash": "6abf4feab5e7"
+  },
+  "394615": {
+   "msg_id": 18023,
+   "is_media": true,
+   "src_hash": "37650f3afe5d",
+   "body_hash": "0fdee483ea72"
+  },
+  "394616": {
+   "msg_id": 18024,
+   "is_media": true,
+   "src_hash": "b7631160173c",
+   "body_hash": "bc0f98fd8014"
   }
  },
  "daily_clubs": {
