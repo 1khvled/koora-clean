@@ -1,14 +1,6 @@
 {
- "offside": 394602,
+ "offside": 394606,
  "seen": [
-  "3353e81a8150",
-  "d4d04d1fcab9",
-  "1fc5ca2ca19b",
-  "581f3566c8cd",
-  "64c6133cfc54",
-  "a018562d2be8",
-  "6a49e0563539",
-  "90bb9ae9007e",
   "56277c16e47b",
   "908f01e18b9f",
   "e93c0117f720",
@@ -300,16 +292,20 @@
   "6a2f010f22d9",
   "3a215563180f",
   "0c28c870c455",
-  "469b324cf4af"
+  "469b324cf4af",
+  "e8f7545daaff",
+  "3662b6e3b05c",
+  "d17ff135f644",
+  "a36d0e83177a",
+  "9b0d4e21784b",
+  "40eba1936586",
+  "1bd875c9d6fd",
+  "794c781ad653"
  ],
  "seo_msg": 17999,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394393": 17793,
-  "394394": 17794,
-  "394395": 17795,
-  "394396": 17796,
   "394397": 17797,
   "394398": 17798,
   "394399": 17799,
@@ -505,7 +501,11 @@
   "394599": 18007,
   "394600": 18008,
   "394601": 18009,
-  "394602": 18010
+  "394602": 18010,
+  "394603": 18011,
+  "394604": 18012,
+  "394605": 18013,
+  "394606": 18014
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 11
+   "ok": 45,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
+   "ok": 16,
    "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وفالعارضضهه المره": 1796580888,
-  "مستحيل": 1796580888,
-  "محظوظ": 1796580888,
-  "بالعارضهه بورو": 1796580884,
-  "بالعارضهه": 1796580884,
-  "الديربي يشتعل": 1796580880,
-  "الديربي": 1796581291,
-  "يشتعل": 1796580880,
-  "اخر دقييقه": 1796581317,
-  "دقييقه": 1796581317,
-  "دخول ارشي": 1796581313,
   "خروج تونالي": 1796581313,
   "تونالي": 1796581313,
   "وقت بدل": 1796581308,
@@ -653,7 +642,7 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796593949,
+  "مدريد": 1796594193,
   "رياال": 1796593949,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
@@ -753,7 +742,18 @@
   "هربانه": 1796593967,
   "اليخاندرو غريمالدو": 1796593911,
   "اليخاندرو": 1796593911,
-  "ريمونتادا": 1796593902
+  "ريمونتادا": 1796593902,
+  "بها هدفيين": 1796594198,
+  "علي الاقل": 1796594198,
+  "هدفيين": 1796594198,
+  "الاقل": 1796594198,
+  "اتليتكو مدريد": 1796594193,
+  "اتليتكو": 1796594193,
+  "وقت اضافي": 1796594188,
+  "اضافي": 1796594188,
+  "تشاهدونه حقيقي": 1796594182,
+  "تشاهدونه": 1796594182,
+  "حقيقي": 1796594182
  },
  "match_glossary": {
   "Antony Oyono": 1796493167.8329327,
@@ -817,8 +817,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796593997.458967,
-  "Real Betis": 1796593997.458967,
+  "Atlético Madrid": 1796594194.973816,
+  "Real Betis": 1796594194.973816,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -958,10 +958,6 @@
   "Alejandro Grimaldo": 1796593936.4104338
  },
  "parent_en": {
-  "394383": "Vini penalty appeal waved away  • Vini appealed for a penalty, but the referee waved play on.",
-  "394384": "Vinícius falls short  • Vinícius suffered a setback.",
-  "394385": "Dean Huijsen denies the second  • Dean Huijsen clears away to prevent the second goal.",
-  "394386": "Dangerous effort from Williams and a world-class save by Howson  • Williams fired a dangerous shot that was denied by a world-class save fro",
   "394387": "Williams fires a shot",
   "394388": "Gabriel shot and Kinski save",
   "394389": "Mbappé incoming  • Mbappé is on his way",
@@ -1157,33 +1153,13 @@
   "394599": "Parrot",
   "394600": "Ceballos assist",
   "394601": "A derby-like game intensity",
-  "394602": "Late Real Betis equalizer makes it 5-5 against Atlético Madrid  • ⚽️ Troy Parrott scored in the 86th minute to make it 5-5 for Real Betis ag"
+  "394602": "Late Real Betis equalizer makes it 5-5 against Atlético Madrid  • ⚽️ Troy Parrott scored in the 86th minute to make it 5-5 for Real Betis ag",
+  "394603": "Incredible 5-5 draw  • The match ended in an unbelievable 5-5 draw.",
+  "394604": "9 minutes of added time",
+  "394605": "Thrilling ten-goal stalemate at the Metropolitano  • Atlético Madrid 1-0 Real Betis, 6th minute. • Atlético Madrid 2-0 Real Betis, 31st minu",
+  "394606": "At least two goals expected"
  },
  "sent_recent": {
-  "394393": {
-   "msg_id": 17793,
-   "is_media": false,
-   "src_hash": "66f5dd0e75f2",
-   "body_hash": "3dd51d46d0a6"
-  },
-  "394394": {
-   "msg_id": 17794,
-   "is_media": false,
-   "src_hash": "23e8fa7835e3",
-   "body_hash": "ca38742c618f"
-  },
-  "394395": {
-   "msg_id": 17795,
-   "is_media": true,
-   "src_hash": "93407d2184fd",
-   "body_hash": "b59a234cc302"
-  },
-  "394396": {
-   "msg_id": 17796,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "394397": {
    "msg_id": 17797,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "0c28c870c455",
    "body_hash": "469b324cf4af"
+  },
+  "394603": {
+   "msg_id": 18011,
+   "is_media": true,
+   "src_hash": "e8f7545daaff",
+   "body_hash": "3662b6e3b05c"
+  },
+  "394604": {
+   "msg_id": 18012,
+   "is_media": false,
+   "src_hash": "d17ff135f644",
+   "body_hash": "a36d0e83177a"
+  },
+  "394605": {
+   "msg_id": 18013,
+   "is_media": true,
+   "src_hash": "9b0d4e21784b",
+   "body_hash": "40eba1936586"
+  },
+  "394606": {
+   "msg_id": 18014,
+   "is_media": false,
+   "src_hash": "1bd875c9d6fd",
+   "body_hash": "794c781ad653"
   }
  },
  "daily_clubs": {
