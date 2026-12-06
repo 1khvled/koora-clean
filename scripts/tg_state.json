@@ -1,10 +1,6 @@
 {
- "offside": 394346,
+ "offside": 394348,
  "seen": [
-  "254419c94e11",
-  "5f4c54f68bd2",
-  "5d1ed80cade6",
-  "2846d8964269",
   "ebacfb2cf7cb",
   "623d2157bd2a",
   "ca51453d7e2f",
@@ -300,14 +296,16 @@
   "e36c0d66c6c9",
   "e2e3b460deba",
   "dd47c41f39e0",
-  "bb5929d3b107"
+  "bb5929d3b107",
+  "1cfca8b69a46",
+  "e6d51122e895",
+  "3764221a92d3",
+  "7ad54f08209b"
  ],
  "seo_msg": 17736,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394127": 17522,
-  "394128": 17525,
   "394129": 17526,
   "394130": 17527,
   "394131": 17528,
@@ -505,7 +503,9 @@
   "394342": 17743,
   "394344": 17744,
   "394345": 17745,
-  "394346": 17746
+  "394346": 17746,
+  "394347": 17747,
+  "394348": 17748
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 8
+   "ok": 50,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
+   "ok": 16,
    "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "شهادته امامنا": 1796565382,
-  "كانت شهادته": 1796565382,
-  "بدايه المباراتين": 1796565703,
-  "الجوله الرابعه": 1796572921,
   "عامر الخوذيري": 1796565703,
   "سانت جيمس": 1796565703,
   "محمد السعدي": 1796565703,
@@ -644,7 +640,7 @@
   "مراجعه": 1796568717,
   "الفار": 1796568717,
   "اعاده التدخل": 1796569183,
-  "اعاده": 1796569183,
+  "اعاده": 1796573831,
   "التدخل": 1796569183,
   "تراي هيوم": 1796572921,
   "عمار ديديتش": 1796572921,
@@ -681,8 +677,8 @@
   "ويلوك": 1796570217,
   "يقود طرابزون": 1796570207,
   "سبور امام": 1796570207,
-  "طرابزون": 1796570207,
-  "تشوروم": 1796570207,
+  "طرابزون": 1796573800,
+  "تشوروم": 1796573800,
   "التركي": 1796570207,
   "تصصطدمم بالددفاعع": 1796570526,
   "تسدديدده": 1796570526,
@@ -753,10 +749,13 @@
   "كثيره": 1796573191,
   "انذذارر غرييماباريينا": 1796573184,
   "غرييماباريينا": 1796573184,
-  "الخامسه": 1796573483
+  "الخامسه": 1796573483,
+  "الملك": 1796573831,
+  "طرابزون سبور": 1796573800,
+  "فاغنر بينا": 1796573800,
+  "فاغنر": 1796573800
  },
  "match_glossary": {
-  "Manchester United": 1796495797.3826401,
   "Coventry City": 1796495791.263264,
   "Hull City": 1796488315.013665,
   "Bradley Barcola": 1796481095.419931,
@@ -940,7 +939,7 @@
   "Terrad Dedic": 1796569075.9440618,
   "Mattia Zaccagni": 1796572616.5588756,
   "Fisayo Dele-Bashiru": 1796571675.8879528,
-  "Mohamed Salah": 1796570212.567787,
+  "Mohamed Salah": 1796573872.9461741,
   "San Mamés": 1796570523.404016,
   "Maximilian Beier": 1796570517.873773,
   "Tottenham Hotspur": 1796570488.233516,
@@ -955,11 +954,10 @@
   "Visayo Bashiro": 1796572616.5588756,
   "Franck Kessie": 1796572616.5588756,
   "Amar Dedić": 1796572924.664164,
-  "Aurélien Tchouaméni": 1796573485.390384
+  "Aurélien Tchouaméni": 1796573485.390384,
+  "Wagner Penna": 1796573827.4356687
  },
  "parent_en": {
-  "394113": "Dangerous cross by Adeyemi  • Karim Adeyemi delivered a dangerous cross that flashed right across the face of goal. • João Cancelo whipped i",
-  "394114": "Napoli goal ruled out  • Napoli found the back of the net, but the goal was disallowed.",
   "394115": "Garcia makes the save",
   "394116": "Brilliant save from Juan denies the opener  • Brilliant save from Juan to keep it out",
   "394117": "Brilliant save by Garcia  • Garcia made a crucial save.",
@@ -1157,21 +1155,11 @@
   "394341": "Sunderland win Tyne-Wear derby  • Newcastle United 0-1 Sunderland in the Premier League. • Amar Dedić was sent off. • Trai Hume scored a pen",
   "394344": "Gremabariena booked  • Gremabariena received a yellow card.",
   "394345": "A flurry of first-half bookings  • A high number of yellow cards were handed out before the break.",
-  "394346": "Athletic Bilbao and Real Madrid go in level at the break  • Athletic Bilbao 0-0 Real Madrid at half-time in La Liga. • Aurélien Tchouaméni r"
+  "394346": "Athletic Bilbao and Real Madrid go in level at the break  • Athletic Bilbao 0-0 Real Madrid at half-time in La Liga. • Aurélien Tchouaméni r",
+  "394347": "Trabzonspor take early lead against Çorum FK  • 10th minute: First goal for Trabzonspor against Çorum FK [1-0]. ⚽ Mohamed Salah scored, assi",
+  "394348": "Goal replay for Mohamed Salah"
  },
  "sent_recent": {
-  "394127": {
-   "msg_id": 17522,
-   "is_media": false,
-   "src_hash": "8661b5109d95",
-   "body_hash": "c2923d8813e0"
-  },
-  "394128": {
-   "msg_id": 17525,
-   "is_media": false,
-   "src_hash": "4567e05ed57b",
-   "body_hash": "3db864965ca1"
-  },
   "394129": {
    "msg_id": 17526,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "dd47c41f39e0",
    "body_hash": "bb5929d3b107"
+  },
+  "394347": {
+   "msg_id": 17747,
+   "is_media": true,
+   "src_hash": "1cfca8b69a46",
+   "body_hash": "e6d51122e895"
+  },
+  "394348": {
+   "msg_id": 17748,
+   "is_media": true,
+   "src_hash": "3764221a92d3",
+   "body_hash": "7ad54f08209b"
   }
  },
  "daily_clubs": {
