@@ -1,25 +1,6 @@
 {
- "offside": 394262,
+ "offside": 394271,
  "seen": [
-  "5a4e04b46f09",
-  "27f7c9018823",
-  "926561174012",
-  "0235f398a0d1",
-  "98151ceabf4e",
-  "947614de3ea4",
-  "a804db868ce2",
-  "2ccce1f39869",
-  "95b51cc3eb64",
-  "0d7d71a747fd",
-  "820b76285a5f",
-  "d9f09d972c68",
-  "2d8e19e31de5",
-  "8bb1a3ce849d",
-  "1eff94cd68d4",
-  "1ec325fed471",
-  "7bac723045d6",
-  "0d8b0bfe1f19",
-  "47bde8855d7a",
   "dcca1a16b4aa",
   "6e9f9726c064",
   "5ab4032b3561",
@@ -300,21 +281,31 @@
   "da62d2b43557",
   "179df4a66868",
   "91a2a0a19d23",
-  "0db2536c89d6"
+  "0db2536c89d6",
+  "591ebc5a9a52",
+  "1abe71ed9167",
+  "09b28f16853b",
+  "91c7d86f7267",
+  "0468efe95c3c",
+  "847d3fc6275d",
+  "cbd3ff84978b",
+  "5174ab5ae406",
+  "d650d96133ed",
+  "6ffed6de4ca8",
+  "31db88ae7bb6",
+  "5dfc97e5024d",
+  "663c0aa6b995",
+  "s:bc0ebae74c9f",
+  "s:166adf7cb43f",
+  "abcda74b9286",
+  "373f60626204",
+  "ae3745c1174b",
+  "5d93d430c435"
  ],
- "seo_msg": 17648,
+ "seo_msg": 17670,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394044": 17438,
-  "394045": 17439,
-  "394046": 17440,
-  "394047": 17441,
-  "394050": 17442,
-  "394051": 17443,
-  "394053": 17446,
-  "394054": 17447,
-  "394055": 17448,
   "394056": 17449,
   "394057": 17450,
   "394058": 17451,
@@ -505,7 +496,16 @@
   "394259": 17657,
   "394260": 17658,
   "394261": 17659,
-  "394262": 17660
+  "394262": 17660,
+  "394263": 17661,
+  "394264": 17662,
+  "394265": 17663,
+  "394266": 17664,
+  "394267": 17665,
+  "394268": 17666,
+  "394269": 17667,
+  "394270": 17668,
+  "394271": 17669
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,71 +513,53 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 51,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 42
+   "ok": 17,
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 38
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 21,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "الثاانيي": 1796505689,
-  "ططلقهه": 1796506031,
-  "الممرمي": 1796506031,
-  "هددف جممييل": 1796506027,
-  "جممييل": 1796506027,
-  "انثووني": 1796506027,
-  "الامميير ييضضاععف": 1796506020,
-  "الامميير": 1796506020,
-  "ييضضاععف": 1796506020,
-  "النتيججهه": 1796506020,
-  "الثانيي": 1796506017,
-  "خروج خيسوس": 1796505986,
-  "خيسوس": 1796505986,
-  "قاددمم": 1796505972,
-  "جماهير": 1796506640,
-  "يامن النتيجه": 1796506635,
-  "النتيجه": 1796506635,
-  "اعاده": 1796506377,
   "جواو كانسيلو": 1796508492,
   "يقبل الشعار": 1796506320,
   "الشعار": 1796506320,
   "نهايه المباراه": 1796508492,
   "سكوت ماكتومناي": 1796507141,
-  "اسيسست": 1796507558,
+  "اسيسست": 1796567451,
   "سسقف المرممي": 1796506893,
   "قذذييفهه": 1796506893,
   "ررافا": 1796506893,
@@ -599,7 +581,7 @@
   "ايغور": 1796507563,
   "تياغو": 1796507563,
   "جول\r\n\r\nالتعادل": 1796507497,
-  "التعادل": 1796507563,
+  "التعادل": 1796567456,
   "جيرارد مارتن": 1796507492,
   "جيرارد": 1796507492,
   "مارتن": 1796507492,
@@ -743,8 +725,8 @@
   "بصناعه": 1796566640,
   "دافيد": 1796566640,
   "فراتيسي": 1796566640,
-  "ثيرنو باري": 1796566902,
-  "ثيرنو": 1796566902,
+  "ثيرنو باري": 1796567196,
+  "ثيرنو": 1796567196,
   "باستخدام التمويل": 1796566896,
   "تفادي تسجيل": 1796566896,
   "اكبر خساره": 1796566896,
@@ -753,14 +735,27 @@
   "خلدون المبارك": 1796566891,
   "علم بمخطط": 1796566891,
   "اخفاء التمويل": 1796566891,
-  "ووافق علي": 1796566891
+  "ووافق علي": 1796566891,
+  "لارسون": 1796567456,
+  "هوغو لارسون": 1796567456,
+  "بالكامل": 1796567237,
+  "ليفرامينتو": 1796567228,
+  "اضطراريا": 1796567228,
+  "ديديتش": 1796567228,
+  "فرانك كيسيه": 1796567225,
+  "علامه الجزاء": 1796567225,
+  "فرانك": 1796567225,
+  "كيسيه": 1796567225,
+  "علامه": 1796567225,
+  "الجزاء": 1796567225,
+  "تحصل عليها": 1796567189,
+  "نيكولا كرستوفيتش": 1796567189,
+  "يبعد عرقله": 1796567189,
+  "كريستوس مانداس": 1796567189,
+  "عليها": 1796567189,
+  "نيكولا": 1796567189
  },
  "match_glossary": {
-  "Paris Saint-Germain's": 1796415728.3668377,
-  "Nuno Mendes": 1796420506.9633198,
-  "Tommaso Pobega": 1796420488.6276796,
-  "French Ligue": 1796416647.5119367,
-  "Mark McKenzie": 1796420506.9633198,
   "Senny Mayulu": 1796420506.9633198,
   "Donyell Malen": 1796420488.6276796,
   "Gigi Gabriel": 1796423504.6669946,
@@ -955,18 +950,14 @@
   "Tijjani Noslin": 1796566640.7964375,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
-  "Thierno Barry": 1796566903.1431363
+  "Thierno Barry": 1796567217.410695,
+  "Rodrigo Muniz": 1796567477.8494568,
+  "Hugo Larsson": 1796567477.8494568,
+  "Franck Kessié": 1796567225.599474,
+  "Nikola Krstović": 1796567192.4825776,
+  "Christos Mandas": 1796567192.4825776
  },
  "parent_en": {
-  "394033": "What is happening to Inter",
-  "394034": "Tomas Bobcek benefits from Akanji error",
-  "394035": "Frosinone lead Inter Milan 3-1  • Frosinone scored their third goal in the 31st minute against Inter Milan [3-1].",
-  "394036": "Second half underway",
-  "394029": "Manchester United lead Coventry City at the break  • Manchester United 3-0 Coventry City. ⚽ Matheus Cunha scored, assisted by Bruno Fernande",
-  "394038": "Mbeumo misses a sitter  • Bryan Mbeumo missed a bizarre chance for the fourth goal, following an assist from Bruno Fernandes.",
-  "394041": "Fourth goal for Frosinone against Inter Milan",
-  "394042": "Brilliant tactical corner routine",
-  "394043": "Coventry City awarded penalty",
   "394044": "Alisso Zerbin",
   "394045": "Frosinone 4-1 Inter Milan at halftime  ⚽ Faris Qadhimis scored twice, both assisted by Alisso Zerbin. ⚽ Antony Oyono scored, assisted by Ali",
   "394046": "Coventry City score first  • Jack Rudoni scored for Coventry City from the penalty spot",
@@ -1157,63 +1148,18 @@
   "394259": "Goal ruled out for offside  • Goal ruled out for offside.",
   "394260": "Independent commission statement on Manchester City  • Khaldoon Al Mubarak knew about and approved the scheme to disguise Manchester City's ",
   "394261": "Manchester City hid losses using secret funding  • Manchester City used covert funding to avoid recording the biggest financial loss in Prem",
-  "394262": "Everton 1-0 Fulham  ⚽️ Thierno Barry scored the first goal for Everton."
+  "394262": "Everton 1-0 Fulham  ⚽️ Thierno Barry scored the first goal for Everton.",
+  "394263": "Atalanta penalty awarded against Lazio  • Nikola Krstović won the penalty after being fouled by Christos Mandas.",
+  "394264": "Everton take the lead against Fulham  • ⚽️ Thierno Barry scored the opening goal in the 19th minute, putting Everton ahead 1-0 against Fulha",
+  "394265": "Atalanta take the lead against Lazio  • Franck Kessié scored the first goal for Atalanta from the penalty spot [1-0].",
+  "394266": "Livramento forced off  • Livramento came off injured and was replaced by Dedić.",
+  "394267": "Fulham level things up against Everton  • The first goal makes it Fulham against Everton [1-1].",
+  "394268": "Full build-up to Everton's opening goal",
+  "394269": "Cooper.",
+  "394270": "Rodrigo Muniz assist  • Rodrigo Muniz provided an assist.",
+  "394271": "Fulham level against Everton  • Hugo Larsson scores the 22nd-minute equaliser for Fulham against Everton, making it 1-1, assisted by Rodrigo"
  },
  "sent_recent": {
-  "394044": {
-   "msg_id": 17438,
-   "is_media": false,
-   "src_hash": "de2e85b72382",
-   "body_hash": "80f9f38171d3"
-  },
-  "394045": {
-   "msg_id": 17439,
-   "is_media": true,
-   "src_hash": "1d4cb941f6e4",
-   "body_hash": "c272d07c8f1c"
-  },
-  "394046": {
-   "msg_id": 17440,
-   "is_media": false,
-   "src_hash": "eaa3f05e1d1d",
-   "body_hash": "c1eee2f698cc"
-  },
-  "394047": {
-   "msg_id": 17441,
-   "is_media": true,
-   "src_hash": "89aa1f945c6b",
-   "body_hash": "eb1eaf788548"
-  },
-  "394050": {
-   "msg_id": 17442,
-   "is_media": true,
-   "src_hash": "ef33961a1552",
-   "body_hash": "4a5853c60b8b"
-  },
-  "394051": {
-   "msg_id": 17443,
-   "is_media": true,
-   "src_hash": "2f181fa453f2",
-   "body_hash": "d31fa744a83a"
-  },
-  "394053": {
-   "msg_id": 17446,
-   "is_media": false,
-   "src_hash": "dd8140db4c3a",
-   "body_hash": "3ec5e20e344e"
-  },
-  "394054": {
-   "msg_id": 17447,
-   "is_media": true,
-   "src_hash": "9d66c4511c00",
-   "body_hash": "04adf841c1be"
-  },
-  "394055": {
-   "msg_id": 17448,
-   "is_media": false,
-   "src_hash": "07fba5f83bcf",
-   "body_hash": "567d56533bb6"
-  },
   "394056": {
    "msg_id": 17449,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": false,
    "src_hash": "91a2a0a19d23",
    "body_hash": "0db2536c89d6"
+  },
+  "394263": {
+   "msg_id": 17661,
+   "is_media": false,
+   "src_hash": "1abe71ed9167",
+   "body_hash": "09b28f16853b"
+  },
+  "394264": {
+   "msg_id": 17662,
+   "is_media": true,
+   "src_hash": "91c7d86f7267",
+   "body_hash": "0468efe95c3c"
+  },
+  "394265": {
+   "msg_id": 17663,
+   "is_media": false,
+   "src_hash": "847d3fc6275d",
+   "body_hash": "cbd3ff84978b"
+  },
+  "394266": {
+   "msg_id": 17664,
+   "is_media": false,
+   "src_hash": "5174ab5ae406",
+   "body_hash": "d650d96133ed"
+  },
+  "394267": {
+   "msg_id": 17665,
+   "is_media": false,
+   "src_hash": "6ffed6de4ca8",
+   "body_hash": "31db88ae7bb6"
+  },
+  "394268": {
+   "msg_id": 17666,
+   "is_media": true,
+   "src_hash": "5dfc97e5024d",
+   "body_hash": "663c0aa6b995"
+  },
+  "394269": {
+   "msg_id": 17667,
+   "is_media": false,
+   "src_hash": "s:bc0ebae74c9f",
+   "body_hash": "s:166adf7cb43f"
+  },
+  "394270": {
+   "msg_id": 17668,
+   "is_media": false,
+   "src_hash": "abcda74b9286",
+   "body_hash": "373f60626204"
+  },
+  "394271": {
+   "msg_id": 17669,
+   "is_media": true,
+   "src_hash": "ae3745c1174b",
+   "body_hash": "5d93d430c435"
   }
  },
  "daily_clubs": {
