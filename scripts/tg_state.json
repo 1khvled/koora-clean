@@ -1,10 +1,6 @@
 {
- "offside": 394463,
+ "offside": 394465,
  "seen": [
-  "s:0496823f7c81",
-  "8782a14b0df3",
-  "5ad8ca4ceffc",
-  "8d5e3a155e91",
   "e10fdbc75187",
   "1712b4ffe434",
   "e4073dc85bd7",
@@ -300,14 +296,16 @@
   "80a1d6da0a22",
   "3014539e275b",
   "43ea9c8f5661",
-  "54f429c57de9"
+  "54f429c57de9",
+  "bd6674ee39aa",
+  "a2cdf46dd515",
+  "f8021c4e4d2e",
+  "b1fc38d514fe"
  ],
  "seo_msg": 17851,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394250": 17646,
-  "394251": 17647,
   "394252": 17650,
   "394253": 17651,
   "394254": 17652,
@@ -505,7 +503,9 @@
   "394460": 17862,
   "394461": 17863,
   "394462": 17864,
-  "394463": 17865
+  "394463": 17865,
+  "394464": 17866,
+  "394465": 17867
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 9
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بييلي": 1796575002,
-  "بدايه ديربي": 1796574997,
-  "شمال لندن": 1796574997,
-  "الجوله الرابعه": 1796577995,
-  "حسن العيدروس": 1796574997,
-  "بدايه": 1796576805,
-  "تقدم مستحق": 1796574975,
-  "مستحق": 1796574975,
-  "للباسك": 1796574975,
   "اسسبيي يححممي": 1796575328,
   "اسسبيي": 1796576871,
   "يححممي": 1796575328,
@@ -677,7 +668,7 @@
   "الدقيقه": 1796577445,
   "لنهايه اللقاء": 1796577217,
   "لنهايه": 1796577217,
-  "اللقاء": 1796577217,
+  "اللقاء": 1796578609,
   "اسيست روبرتسون": 1796577212,
   "اسيست": 1796577212,
   "روبرتسون": 1796577393,
@@ -753,7 +744,16 @@
   "علي كريستيان": 1796578318,
   "اودينيزي": 1796578318,
   "كريستيان": 1796578318,
-  "كاباسيلي": 1796578318
+  "كاباسيلي": 1796578318,
+  "بدايه احداث": 1796578609,
+  "شوط اللقاء": 1796578609,
+  "احداث": 1796578609,
+  "الجناح الوحيد": 1796578601,
+  "التاريخ الذي": 1796578601,
+  "حقق هذه": 1796578601,
+  "الاسطوره": 1796578601,
+  "الجناح": 1796578601,
+  "الوحيد": 1796578601
  },
  "match_glossary": {
   "Axel Disasi": 1796491150.8061993,
@@ -907,7 +907,7 @@
   "Terrad Dedic": 1796569075.9440618,
   "Mattia Zaccagni": 1796572616.5588756,
   "Fisayo Dele-Bashiru": 1796571675.8879528,
-  "Mohamed Salah": 1796578334.5390146,
+  "Mohamed Salah": 1796578605.2212718,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
   "Tottenham Hotspur": 1796577997.1719584,
@@ -958,8 +958,6 @@
   "Christian Kabasele": 1796578321.1802824
  },
  "parent_en": {
-  "394235": "Raphinha chases Pichichi crown  • Kylian Mbappé won the Pichichi trophy last season with 25 goals. • Raphinha has already reached 21 goals t",
-  "394236": "Barcelona equal Aston Villa record  • Barcelona matched Aston Villa's all-time record of 51 consecutive league games without a draw, a miles",
   "394237": "Atlético Madrid squad named to face Real Betis  • Atlético Madrid have announced their squad to face Real Betis, with Sørloth and Lookman mi",
   "394238": "Pedri injury blow  • Pedri is set to miss the matches against Manchester City and Málaga due to a muscle injury.",
   "394239": "Confirmed Everton and Fulham lineups  • Official starting line-ups announced for Everton against Fulham.",
@@ -1157,21 +1155,11 @@
   "394460": "Tottenham Hotspur lead Arsenal at the break  • Tottenham Hotspur 1-0 Arsenal at half-time in the Premier League. ⚽ Mohammed Kudus scored, as",
   "394461": "Juventus lead Udinese  • First goal Juventus vs Udinese [1-0] • An own goal was scored by Christian Kabasele.",
   "394462": "Andrew Robertson sets Premier League assist record • Andrew Robertson has equaled Trent Alexander-Arnold as the defender with the most assis",
-  "394463": "Mohamed Salah enters football history books  • Mohamed Salah becomes the 5th player in history to score in every minute of a match, joining "
+  "394463": "Mohamed Salah enters football history books  • Mohamed Salah becomes the 5th player in history to score in every minute of a match, joining ",
+  "394464": "Mohamed Salah sets unique history  • Mohamed Salah is the only winger in football history to achieve this statistical feat.",
+  "394465": "Second half underway in London"
  },
  "sent_recent": {
-  "394250": {
-   "msg_id": 17646,
-   "is_media": false,
-   "src_hash": "83f0bcdd3a69",
-   "body_hash": "e9a8ca8f26ed"
-  },
-  "394251": {
-   "msg_id": 17647,
-   "is_media": true,
-   "src_hash": "60938c9cacac",
-   "body_hash": "6bcf1b58fe68"
-  },
   "394252": {
    "msg_id": 17650,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "43ea9c8f5661",
    "body_hash": "54f429c57de9"
+  },
+  "394464": {
+   "msg_id": 17866,
+   "is_media": true,
+   "src_hash": "bd6674ee39aa",
+   "body_hash": "a2cdf46dd515"
+  },
+  "394465": {
+   "msg_id": 17867,
+   "is_media": false,
+   "src_hash": "f8021c4e4d2e",
+   "body_hash": "b1fc38d514fe"
   }
  },
  "daily_clubs": {
