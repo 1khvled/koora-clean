@@ -1,10 +1,6 @@
 {
- "offside": 394528,
+ "offside": 394529,
  "seen": [
-  "299a02061624",
-  "6c50004aa203",
-  "8f159bb658b0",
-  "df93747bd89f",
   "8aeb75e4650e",
   "ebf8c8f89e72",
   "7983534230aa",
@@ -300,16 +296,16 @@
   "70185f92d78e",
   "e9488c647dd7",
   "05cfbc6d3186",
-  "01f088631070"
+  "01f088631070",
+  "6175033b537b",
+  "e6cda2578724",
+  "7bc4f610631a",
+  "907675bb9eab"
  ],
  "seo_msg": 17928,
  "last_promo": 1796559087.959637,
- "post_retry": {
-  "394523": 2
- },
+ "post_retry": {},
  "msgmap": {
-  "394316": 17717,
-  "394317": 17718,
   "394318": 17719,
   "394319": 17720,
   "394321": 17721,
@@ -507,7 +503,9 @@
   "394525": 17931,
   "394526": 17932,
   "394527": 17933,
-  "394528": 17934
+  "394528": 17934,
+  "394523": 17935,
+  "394529": 17936
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -515,12 +513,12 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 3
+   "ok": 49,
+   "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 42
+   "ok": 16,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
@@ -556,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "احداث": 1796578609,
-  "الجناح الوحيد": 1796578601,
   "التاريخ الذي": 1796578601,
   "حقق هذه": 1796578601,
   "الاسطوره": 1796578601,
@@ -716,7 +712,7 @@
   "السبييرز": 1796581281,
   "بالممرصصاد": 1796581281,
   "مباريات بين": 1796581652,
-  "مباريات": 1796582219,
+  "مباريات": 1796582344,
   "الحسره تظهر": 1796581648,
   "علي وجوه": 1796581648,
   "لاعبي كلا": 1796581648,
@@ -742,11 +738,11 @@
   "ديربي شمال": 1796581906,
   "وهي اسوا": 1796581906,
   "تحقيق": 1796581906,
-  "اخر خمس": 1796582219,
-  "بجميع المسابقات": 1796582219,
-  "للمره الاولي": 1796582219,
-  "منذ سبتمبر": 1796582219,
-  "بجميع": 1796582219,
+  "اخر خمس": 1796582344,
+  "بجميع المسابقات": 1796582344,
+  "للمره الاولي": 1796582344,
+  "منذ سبتمبر": 1796582344,
+  "بجميع": 1796582344,
   "محمد ابو": 1796582230,
   "يفتقر الي": 1796582230,
   "الصلابه الدفاعيه": 1796582230,
@@ -755,10 +751,11 @@
   "يفتقر": 1796582230,
   "كريم الايبيغوفيتش": 1796582226,
   "الثالث": 1796582226,
-  "الايبيغوفيتش": 1796582226
+  "الايبيغوفيتش": 1796582226,
+  "الرابع": 1796582353,
+  "اودينيزي": 1796582353
  },
  "match_glossary": {
-  "Nottingham Forest": 1796498785.489806,
   "Jack Clarke": 1796488621.3239157,
   "Florentino Luís": 1796490693.756862,
   "Mohamed Amine Belloumi": 1796488315.013665,
@@ -842,7 +839,7 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796566897.8536308,
+  "Manchester City": 1796582347.4821415,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -855,7 +852,7 @@
   "Atlético Madrid": 1796559981.46428,
   "Real Betis": 1796559981.46428,
   "Confirmed Everton": 1796561487.318653,
-  "Newcastle United": 1796572924.664164,
+  "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
   "Abu Dhabi": 1796565092.7631705,
   "Abu Dhabi-based": 1796565092.7631705,
@@ -878,7 +875,7 @@
   "Christos Mandas": 1796567192.4825776,
   "Raoul Bellanova": 1796569886.246561,
   "Romano Floriani Mussolini": 1796569886.246561,
-  "Borussia Dortmund": 1796574411.2269597,
+  "Borussia Dortmund": 1796582347.4821415,
   "Trai Hume": 1796572924.664164,
   "Ammar Dedic": 1796569621.8006406,
   "Tyneside Derby": 1796569127.2785316,
@@ -893,7 +890,7 @@
   "Mohamed Salah": 1796578605.2212718,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
-  "Tottenham Hotspur": 1796581654.460122,
+  "Tottenham Hotspur": 1796582347.4821415,
   "Unai Simón": 1796577482.963352,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
@@ -957,11 +954,10 @@
   "Archie Gray": 1796581314.0269048,
   "Williams Barnett": 1796581305.437393,
   "Mohamed Aboutrika": 1796582231.5293977,
-  "Karim Alajbegović": 1796582227.3461802
+  "Karim Alajbegović": 1796582227.3461802,
+  "Jérémie Boga": 1796582354.1940196
  },
  "parent_en": {
-  "394301": "Newcastle close to scoring through Willock backheel  • Willock nearly snatched an equalizer for Newcastle with a clever backheel.",
-  "394302": "Confirmed starting lineups for Tottenham Hotspur and Arsenal",
   "394304": "Halftime: Schalke 0-1 Borussia Dortmund  ⚽ Serhou Guirassy scored, assisted by Maximilian Beier.",
   "394305": "Athletic Bilbao host Real Madrid in La Liga  • Athletic Bilbao face Real Madrid at San Mamés in round 15 of La Liga, with commentary by Hafi",
   "394306": "Athletic Bilbao shot blocked",
@@ -1159,21 +1155,11 @@
   "394525": "Arsenal defensive frailties continue  • Arsenal have failed to keep a clean sheet in each of their last four consecutive Premier League matc",
   "394526": "Milan starting lineup against Parma  • Milan announced their official starting lineup to face Parma.",
   "394527": "Juventus 3-0 Udinese  • Karim Alajbegović scored the third goal for Juventus against Udinese.",
-  "394528": "Mohamed Aboutrika criticizes Arsenal  • Mohamed Aboutrika claims Arsenal lack defensive solidity and their attack is toothless."
+  "394528": "Mohamed Aboutrika criticizes Arsenal  • Mohamed Aboutrika claims Arsenal lack defensive solidity and their attack is toothless.",
+  "394523": "Unprecedented draw streak for Arsenal  • Arsenal drew five consecutive matches across all competitions for the first time since September 19",
+  "394529": "Juventus extend lead over Udinese  • Fourth goal for Juventus against Udinese [4-0]. • Jérémie Boga scored."
  },
  "sent_recent": {
-  "394316": {
-   "msg_id": 17717,
-   "is_media": true,
-   "src_hash": "fb37466feb84",
-   "body_hash": "19c67f57d31c"
-  },
-  "394317": {
-   "msg_id": 17718,
-   "is_media": true,
-   "src_hash": "75fd3a98615f",
-   "body_hash": "0b88c2bc84c6"
-  },
   "394318": {
    "msg_id": 17719,
    "is_media": true,
@@ -2361,6 +2347,18 @@
    "is_media": false,
    "src_hash": "05cfbc6d3186",
    "body_hash": "01f088631070"
+  },
+  "394523": {
+   "msg_id": 17935,
+   "is_media": true,
+   "src_hash": "6175033b537b",
+   "body_hash": "e6cda2578724"
+  },
+  "394529": {
+   "msg_id": 17936,
+   "is_media": false,
+   "src_hash": "7bc4f610631a",
+   "body_hash": "907675bb9eab"
   }
  },
  "daily_clubs": {
