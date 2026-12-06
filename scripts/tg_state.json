@@ -1,8 +1,6 @@
 {
- "offside": 394235,
+ "offside": 394236,
  "seen": [
-  "873e967f20b3",
-  "ebc174fef2cb",
   "b831864789a0",
   "d34a29fc7a44",
   "bc2e1f35f414",
@@ -300,13 +298,14 @@
   "6b7c44f9d78f",
   "d7a2028d00a6",
   "f8c4b33e1e26",
-  "67838c59f8e1"
+  "67838c59f8e1",
+  "60a7ec1bbba7",
+  "79411218b600"
  ],
  "seo_msg": 17624,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394015": 17411,
   "394017": 17412,
   "394018": 17413,
   "394019": 17414,
@@ -505,7 +504,8 @@
   "394230": 17627,
   "394233": 17630,
   "394234": 17631,
-  "394235": 17632
+  "394235": 17632,
+  "394236": 17634
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قبلها تسلل": 1796502403,
-  "محاوله": 1796502403,
-  "قبلها": 1796502403,
-  "قبل ذلك": 1796502398,
-  "يوجد حاله": 1796502398,
-  "تسلل علي": 1796502398,
   "علي سيلتا": 1796503577,
   "غارسيا": 1796507525,
   "تصدي غارسيا": 1796502693,
@@ -753,7 +747,13 @@
   "هدفا هذا": 1796559081,
   "مباراه فقط": 1796559081,
   "وما زلنا": 1796559081,
-  "شهر ديسمبر": 1796559081
+  "شهر ديسمبر": 1796559081,
+  "يعادل الرقم": 1796559710,
+  "القياسي التاريخي": 1796559710,
+  "مباراه متتاليه": 1796559710,
+  "حقق هذا": 1796559710,
+  "الرقم بين": 1796559710,
+  "وظل صامدا": 1796559710
  },
  "match_glossary": {
   "Alexandre Mendy": 1796404584.6827595,
@@ -790,7 +790,7 @@
   "Mac Allister": 1796479059.5744302,
   "Mac Allister's": 1796424082.6407332,
   "Xabi Alonso": 1796473292.4381413,
-  "Aston Villa": 1796491520.2591956,
+  "Aston Villa": 1796559713.983074,
   "Jude Bellingham": 1796455905.8887596,
   "Bayern Munich's": 1796461582.1721587,
   "Luis Díaz": 1796461582.1721587,
@@ -870,7 +870,7 @@
   "Matheus Cunha": 1796495791.263264,
   "Bruno Fernandes": 1796495791.263264,
   "Brian Madiou": 1796489539.2570312,
-  "Aston Villa's": 1796489539.2570312,
+  "Aston Villa's": 1796559713.983074,
   "Ibrahim Mbaye": 1796491200.5950139,
   "Bryan Madiou": 1796489497.1430633,
   "Thomas Frank": 1796491117.9951656,
@@ -958,7 +958,6 @@
   "Kylian Mbappé": 1796559085.6797009
  },
  "parent_en": {
-  "394005": "Inter Milan face Frosinone away in Serie A  • Inter Milan visit Frosinone at the Stadio Benito Stirpe in round 14 of Serie A.",
   "394006": "Inter Milan concede first against Frosinone  • Frosinone opened the scoring against Inter Milan through Faris Moumbagna",
   "394007": "Early goal conceded  • They conceded in the 1st minute.",
   "394008": "Goal for Bruno  ⚽ Bruno scored.",
@@ -1157,15 +1156,10 @@
   "394230": "Jules Koundé sounds off on Manchester City showdown  • Jules Koundé stated that they are ready to face Manchester City in what will be a fan",
   "394233": "Pedri doubtful for Manchester City clash  • Javi Miguel reports that even if Pedri's injury is minor, facing Manchester City looks difficult",
   "394234": "Marc Bernal lined up for Manchester City return  • Javi Miguel reports that all signs point to Marc Bernal returning against Manchester City",
-  "394235": "Raphinha chases Pichichi crown  • Kylian Mbappé won the Pichichi trophy last season with 25 goals. • Raphinha has already reached 21 goals t"
+  "394235": "Raphinha chases Pichichi crown  • Kylian Mbappé won the Pichichi trophy last season with 25 goals. • Raphinha has already reached 21 goals t",
+  "394236": "Barcelona equal Aston Villa record  • Barcelona matched Aston Villa's all-time record of 51 consecutive league games without a draw, a miles"
  },
  "sent_recent": {
-  "394015": {
-   "msg_id": 17411,
-   "is_media": false,
-   "src_hash": "adee5ef702c4",
-   "body_hash": "747248c4d27d"
-  },
   "394017": {
    "msg_id": 17412,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f8c4b33e1e26",
    "body_hash": "67838c59f8e1"
+  },
+  "394236": {
+   "msg_id": 17634,
+   "is_media": true,
+   "src_hash": "60a7ec1bbba7",
+   "body_hash": "79411218b600"
   }
  },
  "daily_clubs": {
