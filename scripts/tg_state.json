@@ -1,24 +1,6 @@
 {
- "offside": 394489,
+ "offside": 394500,
  "seen": [
-  "0b88c2bc84c6",
-  "80a8edbb98d8",
-  "e31abf91edba",
-  "9b3946d52014",
-  "dd391af1491a",
-  "555f8e01c86a",
-  "5582237cbb2f",
-  "bb9d6a7db429",
-  "s:023fcbf4ccdd",
-  "s:f7e79ca8eb0b",
-  "5db776ec1bb1",
-  "57980fe74f39",
-  "1e5ad7edc9a3",
-  "68107460c984",
-  "422392e8553a",
-  "5c5c1130134e",
-  "888291633203",
-  "aebbaa336211",
   "20b2cfb0555c",
   "42bdb4e8d221",
   "7e108aa1e6e4",
@@ -300,22 +282,30 @@
   "8e8879c11da6",
   "1630617cb52b",
   "1835741165bc",
-  "4d07f02cf2ee"
+  "4d07f02cf2ee",
+  "dec20be7e0b0",
+  "5cacc78e29d1",
+  "dc2f6150d7d5",
+  "b6c30c577ff1",
+  "73d2978671ab",
+  "d5b3e3e4bfdd",
+  "caba05448dd4",
+  "0bf25be863f5",
+  "s:480ee36567c8",
+  "s:6d7884671c22",
+  "6383d2511de2",
+  "ad6603fe295a",
+  "608f39b02c1e",
+  "b414027a718b",
+  "8e907dc1fd61",
+  "a8463a98b0a8",
+  "23782801be90",
+  "64bc6b123bab"
  ],
- "seo_msg": 17880,
+ "seo_msg": 17904,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394276": 17676,
-  "394278": 17677,
-  "394279": 17678,
-  "394280": 17679,
-  "394282": 17680,
-  "394284": 17681,
-  "394285": 17682,
-  "394283": 17683,
-  "394286": 17684,
-  "394287": 17685,
   "394288": 17686,
   "394289": 17687,
   "394290": 17688,
@@ -505,7 +495,17 @@
   "394487": 17890,
   "394482": 17891,
   "394488": 17892,
-  "394489": 17893
+  "394489": 17893,
+  "394490": 17894,
+  "394491": 17895,
+  "394492": 17896,
+  "394493": 17897,
+  "394495": 17898,
+  "394496": 17899,
+  "394497": 17900,
+  "394498": 17901,
+  "394499": 17902,
+  "394500": 17903
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,72 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 47,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 40
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 40
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 19,
-   "fail": 37
+   "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 49
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 17,
-   "fail": 35
+   "ok": 18,
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "هافيرتز": 1796576205,
-  "قبلها": 1796576205,
-  "بعيده دومفريس": 1796576177,
-  "لقطه مطالبه": 1796576549,
-  "مطالبه": 1796576549,
-  "بجزاء": 1796576549,
-  "بعد تدخل": 1796576540,
-  "قوي علي": 1796576540,
-  "انذاار": 1796577887,
-  "النرويجي": 1796576540,
-  "تسدديدده ويليياممزز": 1796576536,
-  "فووق المرممي": 1796576536,
-  "تسدديدده": 1796576536,
-  "المرممي": 1796576536,
-  "اوديجارد ساقط": 1796576531,
-  "اوديجارد": 1796579546,
-  "مصابا": 1796576531,
-  "ممططالبهه بججزاءء": 1796576527,
-  "ممططالبهه": 1796576527,
-  "بججزاءء": 1796576527,
-  "ششييء": 1796576527,
-  "تسديده سهله": 1796576497,
-  "مادويكي": 1796580089,
-  "اسسبيي قاددمم": 1796576871,
-  "ششاطها لمدرييدد": 1796576838,
   "ششاطها": 1796576838,
   "لمدرييدد": 1796576838,
   "ييضييع فرصصهه": 1796576835,
@@ -601,14 +576,14 @@
   "اسيست": 1796577212,
   "روبرتسون": 1796579265,
   "تونالي": 1796577177,
-  "عالمي": 1796577172,
+  "عالمي": 1796580391,
   "بوششكاشي": 1796577172,
   "ماذا اضضااع": 1796577134,
   "تصصدي عالممي": 1796577134,
   "راييا ينقذ": 1796577134,
   "اضضااع": 1796577134,
   "توننالي": 1796579528,
-  "تصصدي": 1796577134,
+  "تصصدي": 1796580391,
   "ككااد": 1796577129,
   "توتهام": 1796579188,
   "خروج ديوماندي": 1796577118,
@@ -753,13 +728,34 @@
   "بيرغفال": 1796580093,
   "دخول ماكس": 1796580089,
   "خروج مادويكي": 1796580089,
-  "دومان": 1796580089
+  "دومان": 1796580089,
+  "التعادل": 1796580489,
+  "غابرييل ماغالايس": 1796580489,
+  "غابرييل": 1796580489,
+  "ماغالايس": 1796580489,
+  "اسيسست": 1796580484,
+  "ماجالييش يعود": 1796580477,
+  "راسسييهه يعود": 1796580477,
+  "بها بالقلعه": 1796580477,
+  "ماجالييش": 1796580477,
+  "راسسييهه": 1796580477,
+  "بالقلعه": 1796580477,
+  "التعادل الغانرزز": 1796580473,
+  "الغانرزز": 1796580473,
+  "غابريال": 1796580463,
+  "كانت اسيسست": 1796580400,
+  "البدييل دوممان": 1796580400,
+  "البدييل": 1796580400,
+  "دوممان": 1796580400,
+  "عالمي كينسكي": 1796580391,
+  "تصصدي رايعع": 1796580391,
+  "كينسكي": 1796580391,
+  "رايعع": 1796580391,
+  "ككاد التععادل": 1796580382,
+  "التععادل": 1796580382,
+  "جيوكيرييس": 1796580382
  },
  "match_glossary": {
-  "Darío Osorio": 1796486180.3488486,
-  "The Spanish": 1796485294.4594336,
-  "Lucas Gourna-Douath": 1796486171.6960828,
-  "Nico Orlowski": 1796486163.5443218,
   "Gustavo Fariella": 1796486497.0803761,
   "Ricardo Mangas": 1796486497.0803761,
   "Dani Mota": 1796486497.0803761,
@@ -903,7 +899,7 @@
   "Mohamed Salah": 1796578605.2212718,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
-  "Tottenham Hotspur": 1796579784.4363577,
+  "Tottenham Hotspur": 1796580519.8001454,
   "Unai Simón": 1796577482.963352,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
@@ -949,24 +945,19 @@
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
   "Christian Kabasele": 1796578321.1802824,
-  "Declan Rice": 1796579551.4977322,
+  "Declan Rice": 1796580519.8001454,
   "Tottenham Stadium": 1796579271.5610178,
   "Williams Barnet": 1796579193.5077465,
-  "Viktor Gyökeres": 1796579547.3310912,
+  "Viktor Gyökeres": 1796580441.9885292,
   "Mikel Merino": 1796579547.3310912,
   "Lucas Bergvall": 1796580093.726128,
-  "Max Doman": 1796580089.9846382
+  "Max Doman": 1796580401.6242995,
+  "Gabriel Magalhães": 1796580519.8001454,
+  "Red Castle": 1796580481.04064,
+  "The Gunners' Draw": 1796580474.3983254,
+  "Brilliant Kinsky": 1796580397.4160504
  },
  "parent_en": {
-  "394262": "Everton 1-0 Fulham  ⚽️ Thierno Barry scored the first goal for Everton.",
-  "394263": "Atalanta penalty awarded against Lazio  • Nikola Krstović won the penalty after being fouled by Christos Mandas.",
-  "394264": "Everton take the lead against Fulham  • ⚽️ Thierno Barry scored the opening goal in the 19th minute, putting Everton ahead 1-0 against Fulha",
-  "394265": "Atalanta take the lead against Lazio  • Franck Kessié scored the first goal for Atalanta from the penalty spot [1-0].",
-  "394266": "Livramento forced off  • Livramento came off injured and was replaced by Dedić.",
-  "394267": "Fulham level things up against Everton  • The first goal makes it Fulham against Everton [1-1].",
-  "394268": "Full build-up to Everton's opening goal",
-  "394269": "Cooper.",
-  "394270": "Rodrigo Muniz assist  • Rodrigo Muniz provided an assist.",
   "394271": "Fulham level against Everton  • Hugo Larsson scores the 22nd-minute equaliser for Fulham against Everton, making it 1-1, assisted by Rodrigo",
   "394272": "Fulham score their opening goal  • The buildup to the first Fulham goal.",
   "394273": "Atalanta lead Lazio 2-0  ⚽ Nikola Krstović scored Atalanta's second goal, assisted by Raoul Bellanova.",
@@ -1157,69 +1148,18 @@
   "394487": "Tottenham miss a golden chance for a second goal  • Tottenham bizarrely missed a clear chance to score their second.",
   "394482": "Brilliant derby debut from young Barnet down the left wing  • The youngster put in a creative shift on the left flank in his first-ever derb",
   "394488": "Max Doman comes on for Madueke  • Max Doman came on in the 70th minute, replacing Madueke.",
-  "394489": "Bergvall enters the match  • 70th minute: Lucas Bergvall came on, replacing Maddison."
+  "394489": "Bergvall enters the match  • 70th minute: Lucas Bergvall came on, replacing Maddison.",
+  "394490": "Viktor Gyökeres close to scoring  • Viktor Gyökeres missed a chance to equalize.",
+  "394491": "Brilliant Kinsky save denies the Gunners  • Kinsky pulled off a stunning save to prevent the Gunners from equalizing.",
+  "394492": "Max Doman assist",
+  "394493": "Viktor Gyökeres close to scoring  • Viktor Gyökeres nearly found the back of the net.",
+  "394495": "Gavray",
+  "394496": "The Gunners' Draw",
+  "394497": "Magallães returns for the Red Castle with a header  • Magallães scored with a header for the Red Castle.",
+  "394498": "Assist by Rice  • Declan Rice provided an assist.",
+  "394499": "Arsenal equalize against Tottenham Hotspur  ⚽ Gabriel Magalhães scored in the 74th minute for Arsenal, assisted by Declan Rice, to make it 1"
  },
  "sent_recent": {
-  "394276": {
-   "msg_id": 17676,
-   "is_media": false,
-   "src_hash": "fb8a8bcc31b3",
-   "body_hash": "d7a03a906a39"
-  },
-  "394278": {
-   "msg_id": 17677,
-   "is_media": true,
-   "src_hash": "c606c1a3d122",
-   "body_hash": "9f8ea34eac12"
-  },
-  "394279": {
-   "msg_id": 17678,
-   "is_media": true,
-   "src_hash": "19d17943ee23",
-   "body_hash": "7d826434a1f4"
-  },
-  "394280": {
-   "msg_id": 17679,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394282": {
-   "msg_id": 17680,
-   "is_media": false,
-   "src_hash": "2f1798356b1e",
-   "body_hash": "d1a78efe9ac6"
-  },
-  "394284": {
-   "msg_id": 17681,
-   "is_media": false,
-   "src_hash": "8b7cabcbc821",
-   "body_hash": "fbc235f92e9f"
-  },
-  "394285": {
-   "msg_id": 17682,
-   "is_media": false,
-   "src_hash": "bb18502cd01b",
-   "body_hash": "e4073dc85bd7"
-  },
-  "394283": {
-   "msg_id": 17683,
-   "is_media": false,
-   "src_hash": "ec1f24d5efb3",
-   "body_hash": "df8c7283f369"
-  },
-  "394286": {
-   "msg_id": 17684,
-   "is_media": true,
-   "src_hash": "53a4fe745973",
-   "body_hash": "7b0e9e65bfa9"
-  },
-  "394287": {
-   "msg_id": 17685,
-   "is_media": false,
-   "src_hash": "85f342d3a6d3",
-   "body_hash": "17bb53961407"
-  },
   "394288": {
    "msg_id": 17686,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "1835741165bc",
    "body_hash": "4d07f02cf2ee"
+  },
+  "394490": {
+   "msg_id": 17894,
+   "is_media": false,
+   "src_hash": "dec20be7e0b0",
+   "body_hash": "5cacc78e29d1"
+  },
+  "394491": {
+   "msg_id": 17895,
+   "is_media": false,
+   "src_hash": "dc2f6150d7d5",
+   "body_hash": "b6c30c577ff1"
+  },
+  "394492": {
+   "msg_id": 17896,
+   "is_media": false,
+   "src_hash": "73d2978671ab",
+   "body_hash": "d5b3e3e4bfdd"
+  },
+  "394493": {
+   "msg_id": 17897,
+   "is_media": true,
+   "src_hash": "caba05448dd4",
+   "body_hash": "0bf25be863f5"
+  },
+  "394495": {
+   "msg_id": 17898,
+   "is_media": false,
+   "src_hash": "s:480ee36567c8",
+   "body_hash": "s:6d7884671c22"
+  },
+  "394496": {
+   "msg_id": 17899,
+   "is_media": false,
+   "src_hash": "6383d2511de2",
+   "body_hash": "ad6603fe295a"
+  },
+  "394497": {
+   "msg_id": 17900,
+   "is_media": false,
+   "src_hash": "608f39b02c1e",
+   "body_hash": "b414027a718b"
+  },
+  "394498": {
+   "msg_id": 17901,
+   "is_media": false,
+   "src_hash": "8e907dc1fd61",
+   "body_hash": "a8463a98b0a8"
+  },
+  "394499": {
+   "msg_id": 17902,
+   "is_media": true,
+   "src_hash": "23782801be90",
+   "body_hash": "64bc6b123bab"
+  },
+  "394500": {
+   "msg_id": 17903,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
