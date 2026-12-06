@@ -1,10 +1,6 @@
 {
- "offside": 394249,
+ "offside": 394251,
  "seen": [
-  "4a96ec573479",
-  "2ef1df4f727f",
-  "0dbbdba8a760",
-  "ef83cc33db0c",
   "240292eb0023",
   "9f2a57461d50",
   "c37806b92837",
@@ -300,14 +296,16 @@
   "24a912937b55",
   "58f54c5121b9",
   "7da80f7f55a9",
-  "c478db31e154"
+  "c478db31e154",
+  "83f0bcdd3a69",
+  "e9a8ca8f26ed",
+  "60938c9cacac",
+  "6bcf1b58fe68"
  ],
- "seo_msg": 17624,
+ "seo_msg": 17648,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394030": 17425,
-  "394031": 17426,
   "394032": 17427,
   "394033": 17428,
   "394034": 17429,
@@ -505,7 +503,9 @@
   "394246": 17642,
   "394247": 17643,
   "394248": 17644,
-  "394249": 17645
+  "394249": 17645,
+  "394250": 17646,
+  "394251": 17647
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 51,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يحاول": 1796503278,
-  "مرارا": 1796503278,
-  "وتكرارا": 1796503278,
-  "احتجاج ومطالبات": 1796503624,
-  "بجزاء لاديمي": 1796503624,
-  "يشير باستمرار": 1796503624,
-  "احتجاج": 1796503624,
-  "ومطالبات": 1796503624,
-  "بجزاء": 1796503624,
-  "اديمي يسقط": 1796503619,
-  "مصابا": 1796505391,
   "واديمي يسدد": 1796503616,
   "عرضيه": 1796503616,
   "واديمي": 1796503616,
@@ -733,7 +722,7 @@
   "مخالفات ماليه": 1796564527,
   "امتدت علي": 1796564527,
   "تسجيل تمويل": 1796564527,
-  "مليون جنيه": 1796564799,
+  "مليون جنيه": 1796565387,
   "استرليني علي": 1796564527,
   "انه ايرادات": 1796564527,
   "ثبتت ادانه": 1796564518,
@@ -753,10 +742,20 @@
   "استينافه الشامل": 1796565089,
   "قرار لجنه": 1796565089,
   "فيما يتعلق": 1796565089,
-  "بمسالته التاديبيه": 1796565089
+  "بمسالته التاديبيه": 1796565089,
+  "يدرج نحو": 1796565387,
+  "مستحقات روبرتو": 1796565387,
+  "مانشيني ضمن": 1796565387,
+  "بياناته الماليه": 1796565387,
+  "خلال اربعه": 1796565387,
+  "بيان اللجنه": 1796565382,
+  "خلصنا الي": 1796565382,
+  "بيرس كذب": 1796565382,
+  "باستمرار وبشكل": 1796565382,
+  "شهادته امامنا": 1796565382,
+  "كانت شهادته": 1796565382
  },
  "match_glossary": {
-  "Al-Qadsiah": 1796412409.8983364,
   "Allianz Arena": 1796412714.1936584,
   "João Félix": 1796412409.8983364,
   "Classic Portuguese": 1796410351.5156903,
@@ -939,7 +938,7 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796565097.555708,
+  "Manchester City": 1796565389.1317658,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -955,11 +954,10 @@
   "Newcastle United": 1796561493.6082566,
   "Key Barcelona": 1796563601.1521828,
   "Abu Dhabi": 1796565092.7631705,
-  "Abu Dhabi-based": 1796565092.7631705
+  "Abu Dhabi-based": 1796565092.7631705,
+  "Roberto Mancini": 1796565389.1317658
  },
  "parent_en": {
-  "394018": "Mboumou  ⚽ Faris Moumbagna scored for Mboumou.",
-  "394019": "Bruno Fernandes assist ruled out  • Bruno Fernandes had an assist ruled out for offside.",
   "394020": "Manchester United disallowed goal",
   "394021": "Disallowed Manchester United goal footage",
   "394023": "Rashworth denies Maguire fourth  • Bruno Fernandes provided the assist from a corner kick.",
@@ -1157,21 +1155,11 @@
   "394246": "Manchester City faces major verdict in 115 charges case  • Manchester City was found guilty of 114 out of 115 charges. • The financial breac",
   "394247": "Financial breakdown revealed from tribunal document  • £949.94 million: total sponsorship revenue recorded from Abu Dhabi companies. • £119.",
   "394248": "Manchester City club statement on Premier League appeal  • Manchester City confirmed they filed their comprehensive appeal on 1 October agai",
-  "394249": "Manchester City independent panel ruling  • The independent panel handling the Manchester City case stated that several key witnesses provid"
+  "394249": "Manchester City independent panel ruling  • The independent panel handling the Manchester City case stated that several key witnesses provid",
+  "394250": "Independent commission finds Pierce lied repeatedly in testimony  • The independent commission concluded that Pierce repeatedly lied in his ",
+  "394251": "Referee documents reveal Manchester City financial omission  • Referee documents show Manchester City failed to include around £8.86 million"
  },
  "sent_recent": {
-  "394030": {
-   "msg_id": 17425,
-   "is_media": false,
-   "src_hash": "fab8ea80bb1b",
-   "body_hash": "da7736b0fb1e"
-  },
-  "394031": {
-   "msg_id": 17426,
-   "is_media": true,
-   "src_hash": "90122ed11db3",
-   "body_hash": "cf1778a7aa1d"
-  },
   "394032": {
    "msg_id": 17427,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "7da80f7f55a9",
    "body_hash": "c478db31e154"
+  },
+  "394250": {
+   "msg_id": 17646,
+   "is_media": false,
+   "src_hash": "83f0bcdd3a69",
+   "body_hash": "e9a8ca8f26ed"
+  },
+  "394251": {
+   "msg_id": 17647,
+   "is_media": true,
+   "src_hash": "60938c9cacac",
+   "body_hash": "6bcf1b58fe68"
   }
  },
  "daily_clubs": {
