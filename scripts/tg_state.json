@@ -1,20 +1,6 @@
 {
- "offside": 394378,
+ "offside": 394386,
  "seen": [
-  "4ae397cf92ab",
-  "ebe023ac84b5",
-  "26b6f3080618",
-  "1d1e90ba36db",
-  "6e43d95fdd22",
-  "8c037b3a98dd",
-  "055eddd0b2c5",
-  "d4801310891a",
-  "419d72a66402",
-  "97e7c48dfecc",
-  "c2de8882c7b9",
-  "dd320e81619c",
-  "s:77de68daecd8",
-  "732d301adbfb",
   "2666dccabbc6",
   "s:aaa3d5e34bd2",
   "s:341d953e69dd",
@@ -300,19 +286,26 @@
   "01be26b04dff",
   "2e777c87da88",
   "8eb6868c090d",
-  "e16db830f996"
+  "e16db830f996",
+  "314d5f518766",
+  "57043bc9f15b",
+  "876fce4ddc95",
+  "80f5a9a5d30b",
+  "3ed472c14b91",
+  "56ba7392b9b8",
+  "251b15feddef",
+  "36263e0a97fb",
+  "cdcceeaca914",
+  "7af6fd63f19d",
+  "25febabd3209",
+  "2aa29562a9b5",
+  "9e9276f9b9dd",
+  "37fcfdca6c89"
  ],
- "seo_msg": 17763,
+ "seo_msg": 17785,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394161": 17557,
-  "394162": 17558,
-  "394163": 17559,
-  "394164": 17560,
-  "394166": 17561,
-  "394167": 17562,
-  "394168": 17563,
   "394169": 17564,
   "394170": 17565,
   "394171": 17566,
@@ -505,7 +498,14 @@
   "394376": 17774,
   "394374": 17775,
   "394377": 17776,
-  "394378": 17777
+  "394378": 17777,
+  "394380": 17778,
+  "394381": 17779,
+  "394382": 17780,
+  "394383": 17781,
+  "394384": 17782,
+  "394385": 17783,
+  "394386": 17784
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 41,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
-   "fail": 37
+   "ok": 17,
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 21,
    "fail": 38
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,26 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وتددخخل": 1796568842,
-  "جول \r\n\r\nهيوومم": 1796568838,
-  "هيوومم": 1796568838,
-  "انذار ديدديتش": 1796569024,
-  "انذار": 1796569024,
-  "ديدديتش": 1796569024,
-  "رركلهه": 1796568813,
-  "نهايه": 1796574409,
-  "الممتاز": 1796569171,
-  "الجوله": 1796573483,
-  "فيسايو باشيرو": 1796572615,
-  "راوول بيلانوفا": 1796569882,
-  "مراجعه الفار": 1796568717,
-  "ممكن ركله": 1796568717,
-  "مراجعه": 1796568717,
-  "الفار": 1796568717,
-  "اعاده التدخل": 1796569183,
-  "اعاده": 1796575137,
-  "التدخل": 1796569183,
-  "تراي هيوم": 1796572921,
   "عمار ديديتش": 1796572921,
   "ديربي التاين": 1796569126,
   "ديربي": 1796574997,
@@ -601,7 +581,7 @@
   "علي الانذار": 1796569619,
   "يوم كارثي": 1796569619,
   "لعمار ديديتش": 1796569619,
-  "الدقيقه": 1796575292,
+  "الدقيقه": 1796575601,
   "ديربي تاين": 1796569889,
   "كاد التعادل": 1796570217,
   "ويلوك بالكعب": 1796570217,
@@ -612,7 +592,7 @@
   "تشوروم": 1796573800,
   "التركي": 1796570207,
   "تصصطدمم بالددفاعع": 1796570526,
-  "تسدديدده": 1796570526,
+  "تسدديدده": 1796575692,
   "تصصطدمم": 1796570526,
   "بالددفاعع": 1796570526,
   "الجوله الخامسه": 1796573483,
@@ -753,7 +733,27 @@
   "يححممي": 1796575328,
   "انذذار علي": 1796575301,
   "برادووس": 1796575301,
-  "الددكه": 1796575301
+  "الددكه": 1796575301,
+  "تسدديدده خطييرهه": 1796575692,
+  "ويليياممزز وهاووسن": 1796575692,
+  "خطييرهه": 1796575692,
+  "ويليياممزز": 1796575692,
+  "وهاووسن": 1796575692,
+  "هاووسسن يبعدد": 1796575686,
+  "هاووسسن": 1796575686,
+  "يبعدد": 1796575686,
+  "الثااني": 1796575686,
+  "فيني طالب": 1796575647,
+  "والحكم يقول": 1796575647,
+  "بركله": 1796575647,
+  "والحكم": 1796575647,
+  "بعيده": 1796575612,
+  "راسيهه اوديججارد": 1796575607,
+  "مرمي كينسسكي": 1796575607,
+  "راسيهه": 1796575607,
+  "اوديججارد": 1796575607,
+  "بعيدده": 1796575607,
+  "كينسسكي": 1796575607
  },
  "match_glossary": {
   "Lewis Koumas": 1796479059.5744302,
@@ -933,7 +933,7 @@
   "Mohamed Salah": 1796573872.9461741,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
-  "Tottenham Hotspur": 1796574999.1300547,
+  "Tottenham Hotspur": 1796575603.5396729,
   "Unai Simón": 1796570788.4902027,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
@@ -950,21 +950,14 @@
   "Ruhr Derby": 1796574411.2269597,
   "Aymeric Laporte": 1796574772.6232717,
   "Inaki Williams": 1796574681.8914328,
-  "Dean Huijsen": 1796575134.3187778,
+  "Dean Huijsen": 1796575687.2149408,
   "Bernardo Silva": 1796575082.1775815,
-  "North London Derby": 1796574999.1300547,
+  "North London Derby": 1796575603.5396729,
   "Premier League Matchweek": 1796574999.1300547,
   "Hassan Al-Aidrous": 1796574999.1300547,
   "Tottenham Hotspur Stadium": 1796574999.1300547
  },
  "parent_en": {
-  "394145": "Barcelona goal  • Barcelona scored the first goal",
-  "394146": "Gavi screamer finds the back of the net  • Gavi unleashed a thunderous strike into the net.",
-  "394147": "Long-range strike finds the net  • Scored from outside the area.",
-  "394148": "Manchester City lead Brentford  • 45th minute: Erling Haaland scored the first goal for Manchester City against Brentford to make it 1-0 fro",
-  "394149": "Barcelona lead Celta Vigo 1-0  • Pablo Gavi scored the opening goal for Barcelona in the 42nd minute to make it 1-0.",
-  "394150": "Gavi fires Barcelona ahead  • Gavi scored in the 43rd minute to give Barcelona a 1-0 lead over Celta Vigo.",
-  "394151": "Manchester City lead Brentford at half-time  • Erling Haaland scored a penalty for Manchester City to make it 1-0.",
   "394152": "Goal replay for Gavi",
   "394154": "Cancelo pushes for a second goal  • Cancelo tries for a second with a shot that drifts just wide of the target.",
   "394155": "First-half stoppage time announced  • 3 minutes of added time at the end of the first half.",
@@ -1157,51 +1150,16 @@
   "394376": "Goal replay",
   "394374": "Athletic Bilbao and Real Madrid level  • Athletic Bilbao 1-1 Real Madrid in the 56th minute.",
   "394377": "Yellow card from the bench for Prados",
-  "394378": "Essbi on the defensive"
+  "394378": "Essbi on the defensive",
+  "394380": "Early action in the North London Derby  • 10 minutes played, Tottenham Hotspur 0-0 Arsenal.",
+  "394381": "Ødegaard header misses the target  • Martin Ødegaard missed the target with a header against Kinsky.",
+  "394382": "Bellingham effort off target  • Bellingham's shot went wide.",
+  "394383": "Vini penalty appeal waved away  • Vini appealed for a penalty, but the referee waved play on.",
+  "394384": "Vinícius falls short  • Vinícius suffered a setback.",
+  "394385": "Dean Huijsen denies the second  • Dean Huijsen clears away to prevent the second goal.",
+  "394386": "Dangerous effort from Williams and a world-class save by Howson  • Williams fired a dangerous shot that was denied by a world-class save fro"
  },
  "sent_recent": {
-  "394161": {
-   "msg_id": 17557,
-   "is_media": false,
-   "src_hash": "250d1897eac9",
-   "body_hash": "3cd2bf00e96c"
-  },
-  "394162": {
-   "msg_id": 17558,
-   "is_media": false,
-   "src_hash": "4f6cc243b97c",
-   "body_hash": "288e3bbc6e57"
-  },
-  "394163": {
-   "msg_id": 17559,
-   "is_media": false,
-   "src_hash": "485a944a4617",
-   "body_hash": "5275ad997267"
-  },
-  "394164": {
-   "msg_id": 17560,
-   "is_media": true,
-   "src_hash": "3ebcbfbfbca1",
-   "body_hash": "2a48231bf24c"
-  },
-  "394166": {
-   "msg_id": 17561,
-   "is_media": false,
-   "src_hash": "eab72e28f933",
-   "body_hash": "s:094051fd430d"
-  },
-  "394167": {
-   "msg_id": 17562,
-   "is_media": false,
-   "src_hash": "d92fb8f13616",
-   "body_hash": "f085699e8aca"
-  },
-  "394168": {
-   "msg_id": 17563,
-   "is_media": false,
-   "src_hash": "f199f745fe72",
-   "body_hash": "ddb34a52d68c"
-  },
   "394169": {
    "msg_id": 17564,
    "is_media": false,
@@ -2291,8 +2249,8 @@
   "394364": {
    "msg_id": 17766,
    "is_media": true,
-   "src_hash": "7983534230aa",
-   "body_hash": "b769bb66bfa1"
+   "src_hash": "748447f5dbcd",
+   "body_hash": "035f1ddc99aa"
   },
   "394365": {
    "msg_id": 17767,
@@ -2359,6 +2317,48 @@
    "is_media": false,
    "src_hash": "8eb6868c090d",
    "body_hash": "e16db830f996"
+  },
+  "394380": {
+   "msg_id": 17778,
+   "is_media": false,
+   "src_hash": "314d5f518766",
+   "body_hash": "57043bc9f15b"
+  },
+  "394381": {
+   "msg_id": 17779,
+   "is_media": false,
+   "src_hash": "876fce4ddc95",
+   "body_hash": "80f5a9a5d30b"
+  },
+  "394382": {
+   "msg_id": 17780,
+   "is_media": true,
+   "src_hash": "3ed472c14b91",
+   "body_hash": "56ba7392b9b8"
+  },
+  "394383": {
+   "msg_id": 17781,
+   "is_media": false,
+   "src_hash": "251b15feddef",
+   "body_hash": "36263e0a97fb"
+  },
+  "394384": {
+   "msg_id": 17782,
+   "is_media": true,
+   "src_hash": "cdcceeaca914",
+   "body_hash": "7af6fd63f19d"
+  },
+  "394385": {
+   "msg_id": 17783,
+   "is_media": false,
+   "src_hash": "25febabd3209",
+   "body_hash": "2aa29562a9b5"
+  },
+  "394386": {
+   "msg_id": 17784,
+   "is_media": false,
+   "src_hash": "9e9276f9b9dd",
+   "body_hash": "37fcfdca6c89"
   }
  },
  "daily_clubs": {
