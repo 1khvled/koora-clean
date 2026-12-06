@@ -1,26 +1,6 @@
 {
- "offside": 394581,
+ "offside": 394591,
  "seen": [
-  "a689484e55c4",
-  "387f20d09b34",
-  "s:89b36c098648",
-  "s:61bb8d29b5be",
-  "3f8da4affed1",
-  "4a5401e982cb",
-  "ffb3367beaca",
-  "787b47681b63",
-  "cb635f15d9fe",
-  "4df62bde7959",
-  "c5091d1a18f2",
-  "453f1ab1b375",
-  "8adcc4e4e9d7",
-  "10b751f32dff",
-  "8f8f6cb11987",
-  "c4eabec92254",
-  "d8a57f256274",
-  "f36b736eed40",
-  "35d477f8ffb8",
-  "83db8cc5a5aa",
   "s:a319a146a62a",
   "s:b9321aba0b14",
   "b06eae6f8ba1",
@@ -300,22 +280,32 @@
   "4cfd45193770",
   "b1fea186f9fb",
   "657f007fb863",
-  "f7449b5549d5"
+  "f7449b5549d5",
+  "c772a7285cc0",
+  "e97c6b8c3118",
+  "56ae47628aad",
+  "334374f59783",
+  "0533d5261f0e",
+  "17e0e93b0381",
+  "a94170e7b6a3",
+  "449a3195a403",
+  "180a23de3252",
+  "62938921e6e9",
+  "6a94cc352413",
+  "d03f1862af37",
+  "cfc3133047a4",
+  "104956ea1fbc",
+  "f897e7645c75",
+  "6afee5728cab",
+  "d1f45ac628b2",
+  "f0fb04a90d01",
+  "2c60ed5e9b4c",
+  "4472ca79e907"
  ],
- "seo_msg": 17975,
+ "seo_msg": 17999,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394372": 17771,
-  "394373": 17772,
-  "394375": 17773,
-  "394376": 17774,
-  "394374": 17775,
-  "394377": 17776,
-  "394378": 17777,
-  "394380": 17778,
-  "394381": 17779,
-  "394382": 17780,
   "394383": 17781,
   "394384": 17782,
   "394385": 17783,
@@ -505,7 +495,17 @@
   "394578": 17985,
   "394579": 17986,
   "394580": 17987,
-  "394581": 17988
+  "394581": 17988,
+  "394582": 17989,
+  "394583": 17990,
+  "394584": 17991,
+  "394585": 17992,
+  "394586": 17993,
+  "394587": 17994,
+  "394588": 17995,
+  "394589": 17996,
+  "394590": 17997,
+  "394591": 17998
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,64 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 8
+   "ok": 45,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 39
+   "ok": 17,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
-   "fail": 41
+   "ok": 13,
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 17,
-   "fail": 38
+   "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 47
+   "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
+   "ok": 19,
    "fail": 41
   }
  },
  "unknown_ar_names": {
-  "تصصدي رايعع": 1796580391,
-  "كينسكي": 1796580391,
-  "رايعع": 1796580391,
-  "ككاد التععادل": 1796580382,
-  "التععادل": 1796580382,
-  "جيوكيرييس": 1796580382,
-  "دخول لويس": 1796580954,
-  "خروج برونو": 1796580954,
-  "سكيلي": 1796580954,
-  "برونو": 1796580954,
-  "غيماريش": 1796580954,
-  "فولتماده": 1796580949,
-  "بصناعه": 1796580949,
-  "تبقت عشر": 1796580945,
-  "دقايق علي": 1796580945,
-  "نهايه الوقت": 1796580945,
-  "الاصلي للمباراه": 1796580945,
   "ملحمه اخري": 1796580945,
   "ستبدا الان": 1796580945,
   "بورو علي": 1796580893,
@@ -592,7 +575,7 @@
   "خروج تونالي": 1796581313,
   "تونالي": 1796581313,
   "وقت بدل": 1796581308,
-  "المباراه": 1796587619,
+  "المباراه": 1796593661,
   "كولوسيفيسكي": 1796581304,
   "خروج ويليامز": 1796581304,
   "ويليامز": 1796581304,
@@ -677,8 +660,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796593291,
-  "رياال": 1796592725,
+  "مدريد": 1796593744,
+  "رياال": 1796593744,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -753,11 +736,26 @@
   "جيوفاني فابيان": 1796593286,
   "قناه الكالتشيو": 1796593286,
   "جيوفاني": 1796593280,
-  "فابيان": 1796593280
+  "فابيان": 1796593280,
+  "جول \r\n\r\nالخامس": 1796593744,
+  "الخامس": 1796593744,
+  "غريمالدو": 1796593706,
+  "غريمالدو يضيع": 1796593706,
+  "هذه المباراه": 1796593661,
+  "تعاد بالفعل": 1796593654,
+  "بالفعل": 1796593654,
+  "الممكن": 1796593650,
+  "يعيدها": 1796593650,
+  "مباراه": 1796593646,
+  "تحصل عليها": 1796593617,
+  "عليها": 1796593617,
+  "جوناثاان": 1796593617,
+  "بيير ايميل": 1796593574,
+  "اولمبيك": 1796593574,
+  "ايميل": 1796593574,
+  "هويبيرغ": 1796593574
  },
  "match_glossary": {
-  "Hove Albion": 1796498785.489806,
-  "City Ground": 1796492848.0094736,
   "Amer Al-Khudairi": 1796492848.0094736,
   "Jack Rudoni": 1796495791.263264,
   "Alisso Zerbin": 1796493167.8329327,
@@ -823,8 +821,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796593292.0956867,
-  "Real Betis": 1796593068.282981,
+  "Atlético Madrid": 1796593744.7596714,
+  "Real Betis": 1796593744.7596714,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -941,7 +939,7 @@
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
   "Premier League's": 1796588487.057649,
-  "Jonathan David": 1796593068.282981,
+  "Jonathan David": 1796593617.67811,
   "Giuliano Simeone": 1796592722.568353,
   "Hector Bellerin": 1796590056.3085153,
   "Disallowed Atlético Madrid": 1796590628.805696,
@@ -955,19 +953,11 @@
   "Fourth Atlético Madrid": 1796592726.2254581,
   "Alex Baena": 1796592722.568353,
   "Ardon Jashari": 1796593288.3707395,
-  "Giovanni Fabbian": 1796593288.3707395
+  "Giovanni Fabbian": 1796593288.3707395,
+  "Late Marseille": 1796593647.2691677,
+  "Pierre-Emile Højbjerg": 1796593613.506374
  },
  "parent_en": {
-  "394360": "The tie is broken.",
-  "394361": "Athletic Bilbao take the lead against Real Madrid  • 51st minute: Aymeric Laporte scored the opening goal for Athletic Bilbao to make it 1-0",
-  "394362": "Assist by Berenguer",
-  "394363": "Athletic Bilbao lead Real Madrid  • Athletic Bilbao lead Real Madrid 1-0 in the 52nd minute with a deserved goal.",
-  "394364": "North London Derby kicks off • Tottenham Hotspur vs Arsenal, Premier League Matchweek 14. • Broadcast on beIN SPORTS 1, commentary by Hassan",
-  "394365": "Distant header from Pelé  • Pelé missed with a long-range header.",
-  "394366": "Athletic Bilbao goal replay  • Goal replay Athletic Bilbao",
-  "394367": "Carreras and Bernardo Silva warm up",
-  "394369": "Hawson  ⚽ Hawson scored for Hawson.",
-  "394372": "Real Madrid draw",
   "394373": "Disastrous error from Cillessen  • Cillessen made a disastrous mistake.",
   "394375": "Real Madrid level against Athletic Bilbao  • Dean Huijsen scored in the 56th minute to make it 1-1 for Real Madrid against Athletic Bilbao.",
   "394376": "Goal replay",
@@ -1157,69 +1147,19 @@
   "394578": "Atlético Madrid level against Real Betis  • 67th minute: Jonathan David scores to make it 4-4 for Atlético Madrid, assisted by Julián Álvare",
   "394579": "Giovanni Fabbian red card and goal  • Giovanni Fabbian was sent off and also scored.",
   "394580": "AC Milan 1-0 Parma full-time  • Ardon Jashari scored for AC Milan. • Giovanni Fabbian scored a goal and was sent off.",
-  "394581": "Penalty for Atlético Madrid"
+  "394581": "Penalty for Atlético Madrid",
+  "394582": "Late Marseille winner against Nice  • Pierre-Emile Højbjerg scored in the 90+4th minute to give Marseille a 1-0 lead against Nice.",
+  "394583": "Jonathan David wins the ball  • Jonathan David won possession.",
+  "394584": "Grimaldo misses a chance",
+  "394585": "Grimaldo misses a chance  • Grimaldo missed a chance for Late Marseille",
+  "394586": "Referee may review the decision",
+  "394587": "Scores level already",
+  "394588": "What a match  • What a game",
+  "394589": "Penalty awarded to Atlético Madrid  • Penalty awarded to Atlético Madrid.",
+  "394590": "Grimaldo misses penalty  • Grimaldo missed a penalty kick.",
+  "394591": "Fifth goal for Atlético Madrid against Real Betis  • Fifth goal for Atlético Madrid against Real Betis [5-4]"
  },
  "sent_recent": {
-  "394372": {
-   "msg_id": 17771,
-   "is_media": false,
-   "src_hash": "3fd2151087ba",
-   "body_hash": "616403d582eb"
-  },
-  "394373": {
-   "msg_id": 17772,
-   "is_media": false,
-   "src_hash": "15207e6889e8",
-   "body_hash": "b7c67c30e4dc"
-  },
-  "394375": {
-   "msg_id": 17773,
-   "is_media": true,
-   "src_hash": "122b8d0de8fe",
-   "body_hash": "57e58dda398a"
-  },
-  "394376": {
-   "msg_id": 17774,
-   "is_media": true,
-   "src_hash": "2722fb2e5872",
-   "body_hash": "2f9e60e694b3"
-  },
-  "394374": {
-   "msg_id": 17775,
-   "is_media": false,
-   "src_hash": "7a9240867377",
-   "body_hash": "1a7e707a2b2a"
-  },
-  "394377": {
-   "msg_id": 17776,
-   "is_media": false,
-   "src_hash": "01be26b04dff",
-   "body_hash": "2e777c87da88"
-  },
-  "394378": {
-   "msg_id": 17777,
-   "is_media": false,
-   "src_hash": "8eb6868c090d",
-   "body_hash": "e16db830f996"
-  },
-  "394380": {
-   "msg_id": 17778,
-   "is_media": false,
-   "src_hash": "314d5f518766",
-   "body_hash": "57043bc9f15b"
-  },
-  "394381": {
-   "msg_id": 17779,
-   "is_media": false,
-   "src_hash": "876fce4ddc95",
-   "body_hash": "80f5a9a5d30b"
-  },
-  "394382": {
-   "msg_id": 17780,
-   "is_media": true,
-   "src_hash": "3ed472c14b91",
-   "body_hash": "56ba7392b9b8"
-  },
   "394383": {
    "msg_id": 17781,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "657f007fb863",
    "body_hash": "f7449b5549d5"
+  },
+  "394582": {
+   "msg_id": 17989,
+   "is_media": true,
+   "src_hash": "c772a7285cc0",
+   "body_hash": "e97c6b8c3118"
+  },
+  "394583": {
+   "msg_id": 17990,
+   "is_media": false,
+   "src_hash": "56ae47628aad",
+   "body_hash": "334374f59783"
+  },
+  "394584": {
+   "msg_id": 17991,
+   "is_media": false,
+   "src_hash": "0533d5261f0e",
+   "body_hash": "17e0e93b0381"
+  },
+  "394585": {
+   "msg_id": 17992,
+   "is_media": false,
+   "src_hash": "a94170e7b6a3",
+   "body_hash": "449a3195a403"
+  },
+  "394586": {
+   "msg_id": 17993,
+   "is_media": false,
+   "src_hash": "180a23de3252",
+   "body_hash": "62938921e6e9"
+  },
+  "394587": {
+   "msg_id": 17994,
+   "is_media": false,
+   "src_hash": "6a94cc352413",
+   "body_hash": "d03f1862af37"
+  },
+  "394588": {
+   "msg_id": 17995,
+   "is_media": false,
+   "src_hash": "cfc3133047a4",
+   "body_hash": "104956ea1fbc"
+  },
+  "394589": {
+   "msg_id": 17996,
+   "is_media": true,
+   "src_hash": "f897e7645c75",
+   "body_hash": "6afee5728cab"
+  },
+  "394590": {
+   "msg_id": 17997,
+   "is_media": true,
+   "src_hash": "d1f45ac628b2",
+   "body_hash": "f0fb04a90d01"
+  },
+  "394591": {
+   "msg_id": 17998,
+   "is_media": false,
+   "src_hash": "2c60ed5e9b4c",
+   "body_hash": "4472ca79e907"
   }
  },
  "daily_clubs": {
