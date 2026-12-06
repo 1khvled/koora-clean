@@ -1,10 +1,6 @@
 {
- "offside": 394617,
+ "offside": 394620,
  "seen": [
-  "57843aefe55d",
-  "d46867d8e15b",
-  "80a1d6da0a22",
-  "3014539e275b",
   "43ea9c8f5661",
   "54f429c57de9",
   "bd6674ee39aa",
@@ -300,14 +296,16 @@
   "b7631160173c",
   "bc0f98fd8014",
   "035b90d42ad9",
-  "89bfe550f941"
+  "89bfe550f941",
+  "3c0b9d76f80c",
+  "179dae3180be",
+  "7d3b906be094",
+  "b7e5ce923537"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394408": 17810,
-  "394409": 17811,
   "394410": 17812,
   "394411": 17813,
   "394412": 17814,
@@ -505,7 +503,9 @@
   "394614": 18022,
   "394615": 18023,
   "394616": 18024,
-  "394617": 18027
+  "394617": 18027,
+  "394619": 18028,
+  "394620": 18029
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 46,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وتدخل": 1796581287,
-  "كاد الثثاني": 1796581281,
-  "لكن دفاع": 1796581281,
-  "السبييرز بالممرصصاد": 1796581281,
-  "الثثاني": 1796581281,
   "السبييرز": 1796581281,
   "بالممرصصاد": 1796581281,
   "مباريات بين": 1796581652,
@@ -709,7 +704,7 @@
   "بالفعل": 1796593654,
   "الممكن": 1796593650,
   "يعيدها": 1796593650,
-  "مباراه": 1796593967,
+  "مباراه": 1796595389,
   "تحصل عليها": 1796593617,
   "عليها": 1796593617,
   "جوناثاان": 1796593617,
@@ -753,7 +748,12 @@
   "يستوجب": 1796594781,
   "مباراه واحده": 1796595089,
   "ثلاث ريمونتادات": 1796595089,
-  "ملحمه كرويه": 1796595089
+  "ملحمه كرويه": 1796595089,
+  "فاتته المباراه": 1796595398,
+  "فاتته": 1796595398,
+  "المباراه": 1796595398,
+  "تنته مباراه": 1796595389,
+  "بنتيجه": 1796595389
  },
  "match_glossary": {
   "Coventry City's": 1796494622.4146855,
@@ -958,8 +958,6 @@
   "Mark Bubela": 1796594835.643136
  },
  "parent_en": {
-  "394400": "Maddison shot easily saved  • James Maddison hit a comfortable shot straight to David Raya.",
-  "394401": "Rincón booked for Athletic Bilbao  • Rincón received a yellow card for Athletic Bilbao.",
   "394402": "Mbappé free-kick blocked by wall",
   "394403": "Easy save from Maddison  • Maddison's shot was saved easily by Raya.",
   "394404": "Weak Madueke shot safely gathered  • Madueke fired a weak shot that was easily handled by Kinsky.",
@@ -1157,21 +1155,11 @@
   "394614": "Real Betis edge Atlético Madrid 6-5 in dramatic 90+6 minute finish  ⚽ Abdul al‑Sammad al‑Zalzuli scored, assisted by Antony.",
   "394615": "Isco named man of the match",
   "394616": "An unforgettable historic match  • A legendary encounter that will go down in football history.",
-  "394617": "Epic 11-goal thriller sees Atlético Madrid and Real Betis trade incredible comebacks  • Atlético Madrid 1-0 Real Betis in the 6th minute. • "
+  "394617": "Epic 11-goal thriller sees Atlético Madrid and Real Betis trade incredible comebacks  • Atlético Madrid 1-0 Real Betis in the 6th minute. • ",
+  "394619": "Rare 6-5 scoreline in La Liga  • No Spanish league match has ended 6-5 since 1951, exactly 75 years ago.",
+  "394620": "That feeling when you miss the match 😶🌫️"
  },
  "sent_recent": {
-  "394408": {
-   "msg_id": 17810,
-   "is_media": true,
-   "src_hash": "d8f812607e7e",
-   "body_hash": "b22bc1fee00d"
-  },
-  "394409": {
-   "msg_id": 17811,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "394410": {
    "msg_id": 17812,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "035b90d42ad9",
    "body_hash": "89bfe550f941"
+  },
+  "394619": {
+   "msg_id": 18028,
+   "is_media": true,
+   "src_hash": "3c0b9d76f80c",
+   "body_hash": "179dae3180be"
+  },
+  "394620": {
+   "msg_id": 18029,
+   "is_media": true,
+   "src_hash": "7d3b906be094",
+   "body_hash": "b7e5ce923537"
   }
  },
  "daily_clubs": {
