@@ -1,24 +1,6 @@
 {
- "offside": 394426,
+ "offside": 394437,
  "seen": [
-  "b1a4fc3530b1",
-  "72a428759552",
-  "be0ac971afb9",
-  "fa10f9be5874",
-  "dcf150b2d0d7",
-  "da62d2b43557",
-  "179df4a66868",
-  "91a2a0a19d23",
-  "0db2536c89d6",
-  "591ebc5a9a52",
-  "1abe71ed9167",
-  "09b28f16853b",
-  "91c7d86f7267",
-  "0468efe95c3c",
-  "847d3fc6275d",
-  "cbd3ff84978b",
-  "5174ab5ae406",
-  "d650d96133ed",
   "6ffed6de4ca8",
   "31db88ae7bb6",
   "5dfc97e5024d",
@@ -300,22 +282,30 @@
   "cb635f15d9fe",
   "4df62bde7959",
   "c5091d1a18f2",
-  "453f1ab1b375"
+  "453f1ab1b375",
+  "8adcc4e4e9d7",
+  "10b751f32dff",
+  "8f8f6cb11987",
+  "c4eabec92254",
+  "d8a57f256274",
+  "f36b736eed40",
+  "35d477f8ffb8",
+  "83db8cc5a5aa",
+  "s:a319a146a62a",
+  "s:b9321aba0b14",
+  "b06eae6f8ba1",
+  "4132e084e5bd",
+  "c8c6a4f82617",
+  "c7217040506c",
+  "7d9bd8263b20",
+  "bac96f3eb96b",
+  "64463a0e5377",
+  "736b6f6c8075"
  ],
  "seo_msg": 17829,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394213": 17608,
-  "394214": 17609,
-  "394215": 17610,
-  "394216": 17611,
-  "394217": 17612,
-  "394218": 17613,
-  "394219": 17614,
-  "394220": 17615,
-  "394221": 17616,
-  "394222": 17617,
   "394223": 17618,
   "394224": 17619,
   "394225": 17620,
@@ -505,7 +495,17 @@
   "394423": 17825,
   "394424": 17826,
   "394425": 17827,
-  "394426": 17828
+  "394426": 17828,
+  "394427": 17831,
+  "394428": 17832,
+  "394429": 17833,
+  "394430": 17834,
+  "394431": 17835,
+  "394433": 17836,
+  "394434": 17837,
+  "394435": 17838,
+  "394436": 17839,
+  "394437": 17840
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -514,67 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 46,
-   "fail": 11
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 18,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 47
-  },
-  "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 12,
    "fail": 48
   },
+  "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "ok": 10,
+   "fail": 41
+  },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "الممساعدد": 1796572341,
-  "بعد العوده": 1796572300,
-  "لتقنيه الفيديو": 1796572300,
-  "الغاء": 1796572300,
-  "ططرردد": 1796572292,
-  "ممراججعهه الفارر": 1796572288,
-  "مكن طرردد": 1796572288,
-  "ممراججعهه": 1796572288,
-  "الفارر": 1796572288,
-  "ضرب الفونسو": 1796572280,
-  "بيدرازا بالكوع": 1796572280,
-  "الفونسو": 1796572280,
-  "نهايه المباراه": 1796572615,
-  "نهايه ديربي": 1796574409,
-  "تاين وير": 1796572921,
-  "انذذارر سانسييت": 1796572914,
-  "كروت كثيره": 1796573191,
-  "كثيره": 1796573191,
-  "انذذارر غرييماباريينا": 1796573184,
-  "غرييماباريينا": 1796573184,
-  "الخامسه": 1796573483,
   "الملك": 1796573831,
   "طرابزون سبور": 1796573800,
   "فاغنر بينا": 1796573800,
@@ -753,11 +732,30 @@
   "ايينياكي عررضييهه": 1796576801,
   "عررضييهه": 1796576801,
   "سسيييهه": 1796576801,
-  "الدقيقه": 1796576794
+  "الدقيقه": 1796576794,
+  "لنهايه اللقاء": 1796577217,
+  "لنهايه": 1796577217,
+  "اللقاء": 1796577217,
+  "اسيست روبرتسون": 1796577212,
+  "اسيست": 1796577212,
+  "روبرتسون": 1796577212,
+  "تونالي": 1796577177,
+  "عالمي": 1796577172,
+  "بوششكاشي": 1796577172,
+  "ماذا اضضااع": 1796577134,
+  "تصصدي عالممي": 1796577134,
+  "راييا ينقذ": 1796577134,
+  "اضضااع": 1796577134,
+  "توننالي": 1796577134,
+  "تصصدي": 1796577134,
+  "ككااد": 1796577129,
+  "توتهام": 1796577129,
+  "خروج ديوماندي": 1796577118,
+  "ديوماندي": 1796577118,
+  "اعاده فرصه": 1796577081,
+  "اعاده": 1796577081
  },
  "match_glossary": {
-  "Steven Railston": 1796482902.2004185,
-  "Tyrone Marshall": 1796482591.2960148,
   "Muntaser Al-Azhari": 1796482936.1974504,
   "Villa Park": 1796489505.9546058,
   "Red Army": 1796482902.2004185,
@@ -827,7 +825,7 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796575296.88217,
+  "Real Madrid": 1796577217.806753,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -896,7 +894,7 @@
   "Hill Dickinson Stadium": 1796565708.6596704,
   "Alberto Perreiro": 1796566005.7717972,
   "Stadio Olimpico": 1796566001.5149078,
-  "Athletic Bilbao": 1796576568.9287047,
+  "Athletic Bilbao": 1796577217.806753,
   "Tijjani Noslin": 1796572616.5588756,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
@@ -948,25 +946,18 @@
   "Tottenham Hotspur Stadium": 1796574999.1300547,
   "Weak Madueke": 1796576258.0241618,
   "James Maddison": 1796576541.0114348,
-  "David Raya": 1796576214.4527264,
+  "David Raya": 1796577135.080874,
   "Kai Havertz": 1796576206.435472,
   "Easy Madueke": 1796576519.9123466,
   "Dangerous Athletic Bilbao": 1796576493.6316154,
   "Antonio Rüdiger": 1796576809.5741034,
   "Allianz Stadium": 1796576805.9568279,
   "Abdullah Al-Saadi": 1796576805.9568279,
-  "Iñaki Williams": 1796576801.7964904
+  "Iñaki Williams": 1796576801.7964904,
+  "Brilliant Raya": 1796577135.080874,
+  "Carlos Espí": 1796577119.128236
  },
  "parent_en": {
-  "394193": "Igor Tiago",
-  "394194": "Eric García substituted off  • Eric García made way for Brian Fariñas in the 79th minute.",
-  "394197": "With all four.",
-  "394198": "Barcelona score a fourth  • Barcelona's 4th goal",
-  "394199": "La Liga and leagues top scorer",
-  "394200": "Adedemi assisted  • Adedemi provided an assist.",
-  "394201": "Late equalizer for Brentford against Manchester City  • Igor Tiago scored in the 88th minute to make it 1-1 for Brentford against Manchester",
-  "394202": "Raphinha's 80th‑minute strike seals 4-0 win for Barcelona over Celta Vigo  ⚽ Raphinha scored a 80th‑minute goal, assisted by Karim Ademi.",
-  "394203": "Watara misses a chance for the second goal",
   "394204": "Full Raphinha goal",
   "394205": "Raphinha reaches 21 La Liga goals",
   "394206": "Brentford 1-1 Manchester City  ⚽ Igor Tiago scored for Brentford. ⚽ Erling Haaland scored a penalty for Manchester City.",
@@ -1157,69 +1148,18 @@
   "394423": "Mbappé misses a chance  • Mbappé missed a scoring chance.",
   "394424": "Mbappé fires for Madrid  • Mbappé takes the shot for Madrid.",
   "394425": "Mbappé misses  • Mbappé missed a chance.",
-  "394426": "Issbi pushes forward"
+  "394426": "Issbi pushes forward",
+  "394427": "Replay of the chance for Mbappé",
+  "394428": "Late substitution for Carlos Espí  • Carlos Espí came on for Diomande in the 87th minute.",
+  "394430": "Tottenham so close to the opener",
+  "394431": "Brilliant Raya save denies Tonali  • David Raya pulled off a world-class save to deny Tonali and rescue the Gunners.",
+  "394433": "sainted",
+  "394434": "Stunner of a Puskas-worthy goal  • A world-class Puskas-worthy goal was scored.",
+  "394435": "Tonali misses first chance  • Tonali missed a chance to score the first goal.",
+  "394436": "Robertson assist  • Robertson provided an assist.",
+  "394437": "Stoppage time announced in Athletic Bilbao vs Real Madrid  • 4 added minutes at the end of the match between Athletic Bilbao and Real Madrid"
  },
  "sent_recent": {
-  "394213": {
-   "msg_id": 17608,
-   "is_media": true,
-   "src_hash": "732d301adbfb",
-   "body_hash": "2666dccabbc6"
-  },
-  "394214": {
-   "msg_id": 17609,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "394215": {
-   "msg_id": 17610,
-   "is_media": false,
-   "src_hash": "951f60a25181",
-   "body_hash": "44f3c1568b08"
-  },
-  "394216": {
-   "msg_id": 17611,
-   "is_media": false,
-   "src_hash": "03c61c80da21",
-   "body_hash": "3704272b26a9"
-  },
-  "394217": {
-   "msg_id": 17612,
-   "is_media": true,
-   "src_hash": "9f546fdd9ea1",
-   "body_hash": "0857d797da1f"
-  },
-  "394218": {
-   "msg_id": 17613,
-   "is_media": false,
-   "src_hash": "ffb2f167d67a",
-   "body_hash": "48f04f92b029"
-  },
-  "394219": {
-   "msg_id": 17614,
-   "is_media": true,
-   "src_hash": "57c9c87b7b79",
-   "body_hash": "47c8a22a4b3b"
-  },
-  "394220": {
-   "msg_id": 17615,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394221": {
-   "msg_id": 17616,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394222": {
-   "msg_id": 17617,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "394223": {
    "msg_id": 17618,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "c5091d1a18f2",
    "body_hash": "453f1ab1b375"
+  },
+  "394427": {
+   "msg_id": 17831,
+   "is_media": true,
+   "src_hash": "8adcc4e4e9d7",
+   "body_hash": "10b751f32dff"
+  },
+  "394428": {
+   "msg_id": 17832,
+   "is_media": false,
+   "src_hash": "8f8f6cb11987",
+   "body_hash": "c4eabec92254"
+  },
+  "394429": {
+   "msg_id": 17833,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394430": {
+   "msg_id": 17834,
+   "is_media": false,
+   "src_hash": "d8a57f256274",
+   "body_hash": "f36b736eed40"
+  },
+  "394431": {
+   "msg_id": 17835,
+   "is_media": false,
+   "src_hash": "35d477f8ffb8",
+   "body_hash": "83db8cc5a5aa"
+  },
+  "394433": {
+   "msg_id": 17836,
+   "is_media": false,
+   "src_hash": "s:a319a146a62a",
+   "body_hash": "s:b9321aba0b14"
+  },
+  "394434": {
+   "msg_id": 17837,
+   "is_media": false,
+   "src_hash": "b06eae6f8ba1",
+   "body_hash": "4132e084e5bd"
+  },
+  "394435": {
+   "msg_id": 17838,
+   "is_media": true,
+   "src_hash": "c8c6a4f82617",
+   "body_hash": "c7217040506c"
+  },
+  "394436": {
+   "msg_id": 17839,
+   "is_media": false,
+   "src_hash": "7d9bd8263b20",
+   "body_hash": "bac96f3eb96b"
+  },
+  "394437": {
+   "msg_id": 17840,
+   "is_media": false,
+   "src_hash": "64463a0e5377",
+   "body_hash": "736b6f6c8075"
   }
  },
  "daily_clubs": {
