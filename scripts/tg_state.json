@@ -1,14 +1,6 @@
 {
- "offside": 394560,
+ "offside": 394564,
  "seen": [
-  "f625eebb09de",
-  "9104d1718727",
-  "64dcf0b2e3e1",
-  "d8692dede717",
-  "ac935bd9c481",
-  "42ad95a26d2f",
-  "52d765eaed40",
-  "262a8cd53c38",
   "a477e1cb9456",
   "7c145f16dbcd",
   "0e3c2ee0bff1",
@@ -300,16 +292,20 @@
   "174f4aae45b2",
   "da4b6d5a7a9b",
   "29f59a727f0b",
-  "e87015623f79"
+  "e87015623f79",
+  "748f84c1905b",
+  "38df6ad235cf",
+  "265558c193dd",
+  "13f8b5fe77c8",
+  "1ffeb3a2b141",
+  "b80e238c545c",
+  "466dc2e81c47",
+  "f7f7ba12f8da"
  ],
  "seo_msg": 17953,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394349": 17749,
-  "394350": 17750,
-  "394351": 17751,
-  "394352": 17752,
   "394353": 17753,
   "394354": 17754,
   "394355": 17755,
@@ -505,7 +501,11 @@
   "394557": 17963,
   "394558": 17964,
   "394559": 17965,
-  "394560": 17966
+  "394560": 17966,
+  "394561": 17967,
+  "394562": 17968,
+  "394563": 17969,
+  "394564": 17970
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,56 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 7
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
-   "fail": 41
+   "ok": 16,
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 45
+   "ok": 11,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 17,
-   "fail": 34
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
-   "fail": 44
+   "ok": 12,
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "قرعه تصفيات": 1796579788,
-  "تصفيات": 1796579788,
-  "رايع بارنييت": 1796580083,
-  "اول ديربي": 1796580083,
-  "مبدع الولد": 1796580083,
-  "علي الطرف": 1796580083,
-  "بارنييت": 1796580083,
-  "الصغيير": 1796580083,
-  "دخول لوكاس": 1796580093,
   "لوكاس": 1796580093,
   "بيرغفال": 1796580093,
   "دخول ماكس": 1796580089,
@@ -572,7 +563,7 @@
   "غابرييل ماغالايس": 1796581583,
   "غابرييل": 1796580489,
   "ماغالايس": 1796580489,
-  "اسيسست": 1796591505,
+  "اسيسست": 1796591816,
   "ماجالييش يعود": 1796580477,
   "راسسييهه يعود": 1796580477,
   "بها بالقلعه": 1796580477,
@@ -687,7 +678,7 @@
   "تريكه": 1796582230,
   "يفتقر": 1796582230,
   "كريم الايبيغوفيتش": 1796583107,
-  "الثالث": 1796582226,
+  "الثالث": 1796591782,
   "الايبيغوفيتش": 1796582226,
   "الرابع": 1796582353,
   "اودينيزي": 1796582353,
@@ -710,8 +701,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796591501,
-  "رياال": 1796591501,
+  "مدريد": 1796591782,
+  "رياال": 1796591782,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -753,11 +744,18 @@
   "عبدالصمد الزلزولي": 1796591505,
   "اسيسست نيلسوون": 1796591505,
   "عبدالصمد": 1796591505,
-  "نيلسوون": 1796591505
+  "نيلسوون": 1796591505,
+  "بابلو": 1796591823,
+  "بابلو فورنالس": 1796591823,
+  "فورنالس": 1796591823,
+  "اسيسست بابلو": 1796591816,
+  "فورنالييس": 1796591816,
+  "كوتشو هيرناندييز": 1796591812,
+  "كوتشو": 1796591812,
+  "هيرناندييز": 1796591812,
+  "جول \r\n\r\nالثالث": 1796591782
  },
  "match_glossary": {
-  "Red Devils": 1796491596.5355966,
-  "Faris Moumbagna": 1796492194.5847547,
   "Antony Ioniou": 1796492495.0172644,
   "Harry Maguire": 1796492484.668417,
   "Disallowed Manchester United": 1796492412.7638733,
@@ -830,8 +828,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796591542.683115,
-  "Real Betis": 1796591542.683115,
+  "Atlético Madrid": 1796591784.4203107,
+  "Real Betis": 1796591852.062392,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -955,13 +953,11 @@
   "Marc Bobel": 1796590890.627823,
   "Lee Kang-in": 1796590890.627823,
   "Abde Ezzalzouli": 1796591542.683115,
-  "Nelson Deossa": 1796591542.683115
+  "Nelson Deossa": 1796591542.683115,
+  "Pablo Fornals": 1796591852.062392,
+  "Cucho Hernández": 1796591852.062392
  },
  "parent_en": {
-  "394338": "Everton and Fulham share the points in a 2-2 draw  • Thierno Barry scored for Everton. • Kiernan Dewsbury-Hall scored for Everton. • Hugo La",
-  "394339": "Lazio 2-2 Atalanta  ⚽ Romano Florian Musolini scored, assisted by Visayo Bashiro. ⚽ Mattia Zaccagni scored, assisted by Tijjani Noslin. • Vi",
-  "394340": "Sancet booked  • Sancet was shown a yellow card.",
-  "394341": "Sunderland win Tyne-Wear derby  • Newcastle United 0-1 Sunderland in the Premier League. • Amar Dedić was sent off. • Trai Hume scored a pen",
   "394344": "Gremabariena booked  • Gremabariena received a yellow card.",
   "394345": "A flurry of first-half bookings  • A high number of yellow cards were handed out before the break.",
   "394346": "Athletic Bilbao and Real Madrid go in level at the break  • Athletic Bilbao 0-0 Real Madrid at half-time in La Liga. • Aurélien Tchouaméni r",
@@ -1157,33 +1153,13 @@
   "394557": "Second half underway",
   "394558": "Real Betis concede second against Atlético Madrid  • Atlético Madrid score their second goal to make it 2-2 against Real Betis.",
   "394559": "Abde Ezzalzouli assist  • Nelson Deossa provided the assist.",
-  "394560": "Real Betis level the score against Atlético Madrid  • ⚽️ Abde Ezzalzouli scored, assisted by Nelson Deossa in the 46th minute to make it 2-2"
+  "394560": "Real Betis level the score against Atlético Madrid  • ⚽️ Abde Ezzalzouli scored, assisted by Nelson Deossa in the 46th minute to make it 2-2",
+  "394561": "Third goal for Atlético Madrid against Real Betis  • Atlético Madrid scored their 3rd goal against Real Betis, making the score 3-2.",
+  "394562": "Cucho Hernández",
+  "394563": "Pablo Fornals assist  • Pablo Fornals provided an assist.",
+  "394564": "Cucho Hernández nets third for Betis to edge Atlético 3-2  ⚽ Cucho Hernández scored the third goal for Real Betis at 51', assisted by Pablo "
  },
  "sent_recent": {
-  "394349": {
-   "msg_id": 17749,
-   "is_media": true,
-   "src_hash": "60504bbffedb",
-   "body_hash": "cf85e2b4ae0a"
-  },
-  "394350": {
-   "msg_id": 17750,
-   "is_media": false,
-   "src_hash": "3502e7899970",
-   "body_hash": "e128ba002a49"
-  },
-  "394351": {
-   "msg_id": 17751,
-   "is_media": true,
-   "src_hash": "f1cf263879ea",
-   "body_hash": "1ec3734b1fd0"
-  },
-  "394352": {
-   "msg_id": 17752,
-   "is_media": false,
-   "src_hash": "c19052bad45d",
-   "body_hash": "fd16b17594f5"
-  },
   "394353": {
    "msg_id": 17753,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "29f59a727f0b",
    "body_hash": "e87015623f79"
+  },
+  "394561": {
+   "msg_id": 17967,
+   "is_media": false,
+   "src_hash": "748f84c1905b",
+   "body_hash": "38df6ad235cf"
+  },
+  "394562": {
+   "msg_id": 17968,
+   "is_media": false,
+   "src_hash": "265558c193dd",
+   "body_hash": "13f8b5fe77c8"
+  },
+  "394563": {
+   "msg_id": 17969,
+   "is_media": false,
+   "src_hash": "1ffeb3a2b141",
+   "body_hash": "b80e238c545c"
+  },
+  "394564": {
+   "msg_id": 17970,
+   "is_media": true,
+   "src_hash": "466dc2e81c47",
+   "body_hash": "f7f7ba12f8da"
   }
  },
  "daily_clubs": {
