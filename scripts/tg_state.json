@@ -1,10 +1,6 @@
 {
- "offside": 394552,
+ "offside": 394555,
  "seen": [
-  "6aa12bde4de4",
-  "b1d4dba69e8b",
-  "225759d3c369",
-  "77e7c81bba2b",
   "b3a4e50436a5",
   "d37c4a2631d3",
   "7c34017b413e",
@@ -300,14 +296,18 @@
   "bb1d36598747",
   "a5167f5a11cd",
   "26d4c097f4c6",
-  "d6daa0d71a80"
+  "d6daa0d71a80",
+  "9ca4495ed6ca",
+  "701f95261ae0",
+  "383bda3182f2",
+  "be0ac971afb9"
  ],
  "seo_msg": 17953,
  "last_promo": 1796559087.959637,
- "post_retry": {},
+ "post_retry": {
+  "394555": 1
+ },
  "msgmap": {
-  "394340": 17741,
-  "394341": 17742,
   "394342": 17743,
   "394344": 17744,
   "394345": 17745,
@@ -505,7 +505,9 @@
   "394549": 17955,
   "394550": 17956,
   "394551": 17957,
-  "394552": 17958
+  "394552": 17958,
+  "394553": 17959,
+  "394554": 17960
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +515,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 49,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "لكن تباطا": 1796579528,
-  "تباطا": 1796581287,
-  "التسديدد": 1796579528,
-  "هينكابي قادمان": 1796579522,
-  "جيوكيرس": 1796579522,
-  "هينكابي": 1796579522,
   "قادمان": 1796579522,
   "بغرابه": 1796579801,
   "راييا انقذ": 1796579797,
@@ -726,8 +722,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796589976,
-  "رياال": 1796589976,
+  "مدريد": 1796590286,
+  "رياال": 1796590286,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -753,7 +749,13 @@
   "هيكتور بيليرين": 1796589990,
   "بيليرين": 1796589990,
   "اسيسست هيكتور": 1796589984,
-  "بيليريين": 1796589984
+  "بيليريين": 1796589984,
+  "لكن يلغي": 1796590292,
+  "بداعي التسلل": 1796590292,
+  "بداعي": 1796590292,
+  "التسلل": 1796590292,
+  "جول \r\n\r\nالثاالث": 1796590286,
+  "الثاالث": 1796590286
  },
  "match_glossary": {
   "Stadio Benito Stirpe": 1796491526.887223,
@@ -835,8 +837,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796590056.3085153,
-  "Real Betis": 1796590056.3085153,
+  "Atlético Madrid": 1796590289.033061,
+  "Real Betis": 1796590289.033061,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -958,8 +960,6 @@
   "Hector Bellerin": 1796590056.3085153
  },
  "parent_en": {
-  "394327": "Rüdiger nearly scores  • Rüdiger came close to scoring.",
-  "394328": "Booking for Nico Williams  • Nico Williams received a yellow card.",
   "394329": "Nikola Krstović sent off  • Nikola Krstović was sent off for elbowing Alfonso Pedraza.",
   "394330": "VAR review for Tchouaméni red card",
   "394331": "Tchouaméni sent off",
@@ -1157,21 +1157,11 @@
   "394549": "Atlético Madrid trail Real Betis  • Atlético Madrid conceded their first goal against Real Betis, leaving the score at 2-1.",
   "394550": "Isco",
   "394551": "Hector Bellerin assist  • Hector Bellerin provided an assist",
-  "394552": "Real Betis trail Atlético Madrid after first goal  • Isco scored in the 39th minute, assisted by Hector Bellerin, to make it 1-2."
+  "394552": "Real Betis trail Atlético Madrid after first goal  • Isco scored in the 39th minute, assisted by Hector Bellerin, to make it 1-2.",
+  "394553": "Atlético Madrid extend lead against Real Betis  • Third goal for Atlético Madrid against Real Betis [3-1]",
+  "394554": "Goal ruled out for offside  • Goal ruled out for offside."
  },
  "sent_recent": {
-  "394340": {
-   "msg_id": 17741,
-   "is_media": false,
-   "src_hash": "4ae1255b58b4",
-   "body_hash": "d8a1052e0f96"
-  },
-  "394341": {
-   "msg_id": 17742,
-   "is_media": true,
-   "src_hash": "4803379133fc",
-   "body_hash": "c18b40a2bd79"
-  },
   "394342": {
    "msg_id": 17743,
    "is_media": true,
@@ -2359,6 +2349,18 @@
    "is_media": true,
    "src_hash": "26d4c097f4c6",
    "body_hash": "d6daa0d71a80"
+  },
+  "394553": {
+   "msg_id": 17959,
+   "is_media": false,
+   "src_hash": "9ca4495ed6ca",
+   "body_hash": "701f95261ae0"
+  },
+  "394554": {
+   "msg_id": 17960,
+   "is_media": false,
+   "src_hash": "383bda3182f2",
+   "body_hash": "be0ac971afb9"
   }
  },
  "daily_clubs": {
