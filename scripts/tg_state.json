@@ -1,10 +1,6 @@
 {
- "offside": 394620,
+ "offside": 394623,
  "seen": [
-  "43ea9c8f5661",
-  "54f429c57de9",
-  "bd6674ee39aa",
-  "a2cdf46dd515",
   "f8021c4e4d2e",
   "b1fc38d514fe",
   "b7efdd656fa9",
@@ -300,14 +296,16 @@
   "3c0b9d76f80c",
   "179dae3180be",
   "7d3b906be094",
-  "b7e5ce923537"
+  "b7e5ce923537",
+  "bc4881a6587e",
+  "4cd5ecfc9ce3",
+  "4c80d840f041",
+  "7c2a3a1cfc34"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394410": 17812,
-  "394411": 17813,
   "394412": 17814,
   "394413": 17815,
   "394414": 17816,
@@ -505,7 +503,9 @@
   "394616": 18024,
   "394617": 18027,
   "394619": 18028,
-  "394620": 18029
+  "394620": 18029,
+  "394622": 18030,
+  "394623": 18031
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 13
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "السبييرز": 1796581281,
-  "بالممرصصاد": 1796581281,
-  "مباريات بين": 1796581652,
-  "مباريات": 1796582344,
-  "الحسره تظهر": 1796581648,
-  "علي وجوه": 1796581648,
-  "لاعبي كلا": 1796581648,
   "التعادل غير": 1796581648,
   "مرضي بالنسبه": 1796581648,
   "الحسره": 1796581648,
@@ -653,10 +646,10 @@
   "جول \r\n\r\nالثاالث": 1796590286,
   "الثاالث": 1796590286,
   "جوناثان دايفيد": 1796590886,
-  "الزلزولي": 1796594845,
-  "عبد الصمد": 1796594845,
+  "الزلزولي": 1796595701,
+  "عبد الصمد": 1796595701,
   "نيلسون ديوسا": 1796592107,
-  "الصمد": 1796594845,
+  "الصمد": 1796595701,
   "نيلسون": 1796592107,
   "عبدالصمد الزلزولي": 1796591505,
   "اسيسست نيلسوون": 1796591505,
@@ -704,7 +697,7 @@
   "بالفعل": 1796593654,
   "الممكن": 1796593650,
   "يعيدها": 1796593650,
-  "مباراه": 1796595389,
+  "مباراه": 1796595707,
   "تحصل عليها": 1796593617,
   "عليها": 1796593617,
   "جوناثاان": 1796593617,
@@ -746,17 +739,23 @@
   "اذن ناتان": 1796594781,
   "ارشيفو": 1796594781,
   "يستوجب": 1796594781,
-  "مباراه واحده": 1796595089,
+  "مباراه واحده": 1796595707,
   "ثلاث ريمونتادات": 1796595089,
   "ملحمه كرويه": 1796595089,
   "فاتته المباراه": 1796595398,
   "فاتته": 1796595398,
   "المباراه": 1796595398,
   "تنته مباراه": 1796595389,
-  "بنتيجه": 1796595389
+  "بنتيجه": 1796595389,
+  "تستقبل شباك": 1796595707,
+  "خلال حقبه": 1796595707,
+  "تستقبل": 1796595707,
+  "واحده": 1796595707,
+  "الجنون ليس": 1796595701,
+  "وانا اقول": 1796595701,
+  "ذلك دايما": 1796595701
  },
  "match_glossary": {
-  "Coventry City's": 1796494622.4146855,
   "Senne Lammens": 1796494586.8375716,
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
@@ -816,8 +815,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796595093.1290777,
-  "Real Betis": 1796595093.1290777,
+  "Atlético Madrid": 1796595708.3439982,
+  "Real Betis": 1796595704.0430644,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -940,7 +939,7 @@
   "Disallowed Atlético Madrid": 1796590628.805696,
   "Marc Bobel": 1796590890.627823,
   "Lee Kang-in": 1796594835.643136,
-  "Abde Ezzalzouli": 1796591542.683115,
+  "Abde Ezzalzouli": 1796595704.0430644,
   "Nelson Deossa": 1796592142.2306514,
   "Pablo Fornals": 1796592142.2306514,
   "Cucho Hernández": 1796591852.062392,
@@ -955,11 +954,10 @@
   "Troy Parrott": 1796593997.458967,
   "Dani Ceballos": 1796593997.458967,
   "Alejandro Grimaldo": 1796593936.4104338,
-  "Mark Bubela": 1796594835.643136
+  "Mark Bubela": 1796594835.643136,
+  "Diego Simeone": 1796595708.3439982
  },
  "parent_en": {
-  "394402": "Mbappé free-kick blocked by wall",
-  "394403": "Easy save from Maddison  • Maddison's shot was saved easily by Raya.",
   "394404": "Weak Madueke shot safely gathered  • Madueke fired a weak shot that was easily handled by Kinsky.",
   "394405": "Athletic Bilbao close to a second  • Athletic Bilbao nearly scored their second goal.",
   "394406": "Courtois shines in goal",
@@ -1157,21 +1155,11 @@
   "394616": "An unforgettable historic match  • A legendary encounter that will go down in football history.",
   "394617": "Epic 11-goal thriller sees Atlético Madrid and Real Betis trade incredible comebacks  • Atlético Madrid 1-0 Real Betis in the 6th minute. • ",
   "394619": "Rare 6-5 scoreline in La Liga  • No Spanish league match has ended 6-5 since 1951, exactly 75 years ago.",
-  "394620": "That feeling when you miss the match 😶🌫️"
+  "394620": "That feeling when you miss the match 😶🌫️",
+  "394622": "Abde Ezzalzouli speaks out on Real Betis  • Abde Ezzalzouli described Real Betis as something beyond reality and pure madness.",
+  "394623": "Atlético Madrid concede 6 under Diego Simeone  • Atlético Madrid have never conceded 6 goals in a single match throughout the Diego Simeone "
  },
  "sent_recent": {
-  "394410": {
-   "msg_id": 17812,
-   "is_media": false,
-   "src_hash": "5f4aaaa6394c",
-   "body_hash": "b7a6b8cc3ebe"
-  },
-  "394411": {
-   "msg_id": 17813,
-   "is_media": false,
-   "src_hash": "519d80dc1a02",
-   "body_hash": "3f7db6efc8f1"
-  },
   "394412": {
    "msg_id": 17814,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "7d3b906be094",
    "body_hash": "b7e5ce923537"
+  },
+  "394622": {
+   "msg_id": 18030,
+   "is_media": true,
+   "src_hash": "bc4881a6587e",
+   "body_hash": "4cd5ecfc9ce3"
+  },
+  "394623": {
+   "msg_id": 18031,
+   "is_media": true,
+   "src_hash": "4c80d840f041",
+   "body_hash": "7c2a3a1cfc34"
   }
  },
  "daily_clubs": {
