@@ -1,11 +1,6 @@
 {
- "offside": 394576,
+ "offside": 394578,
  "seen": [
-  "43d9c683c55c",
-  "9c9a27ced78f",
-  "5fa5c9ddff10",
-  "s:7429bbd1f76c",
-  "9cfee502f54d",
   "47d2b0642c20",
   "16007a34e59b",
   "292fb86e8e8e",
@@ -300,14 +295,17 @@
   "bda6ffe0e203",
   "37cb35b06fdf",
   "a9591fe67b5a",
-  "d802ce87bdb6"
+  "d802ce87bdb6",
+  "d7a2028d00a6",
+  "2f228aaba744",
+  "5ad649956dbf",
+  "a1e93ac1b31d",
+  "eb7ae437f3ab"
  ],
  "seo_msg": 17975,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394364": 17766,
-  "394365": 17767,
   "394366": 17768,
   "394367": 17769,
   "394369": 17770,
@@ -505,7 +503,9 @@
   "394572": 17980,
   "394573": 17981,
   "394574": 17982,
-  "394576": 17983
+  "394576": 17983,
+  "394577": 17984,
+  "394578": 17985
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غابريال": 1796580463,
-  "كانت اسيسست": 1796580400,
   "البدييل دوممان": 1796580400,
   "البدييل": 1796580400,
   "دوممان": 1796580400,
@@ -753,7 +751,9 @@
   "باينا": 1796592689,
   "اردون ياشاري": 1796592679,
   "اردون": 1796592679,
-  "ياشاري": 1796592679
+  "ياشاري": 1796592679,
+  "التعادل": 1796593030,
+  "اسيسست": 1796593023
  },
  "match_glossary": {
   "Premier League Round": 1796492848.0094736,
@@ -824,8 +824,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796592726.2254581,
-  "Real Betis": 1796592726.2254581,
+  "Atlético Madrid": 1796593068.282981,
+  "Real Betis": 1796593068.282981,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -942,7 +942,7 @@
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
   "Premier League's": 1796588487.057649,
-  "Jonathan David": 1796590890.627823,
+  "Jonathan David": 1796593068.282981,
   "Giuliano Simeone": 1796592722.568353,
   "Hector Bellerin": 1796590056.3085153,
   "Disallowed Atlético Madrid": 1796590628.805696,
@@ -958,8 +958,6 @@
   "Ardon Jashari": 1796592681.400373
  },
  "parent_en": {
-  "394355": "joule",
-  "394356": "Athletic Bilbao lead  • Athletic Bilbao scored the first goal",
   "394357": "Laborrat",
   "394358": "First goal at San Mamés  • The first goal has been scored at San Mamés.",
   "394359": "Aymeric Laporte scores with header  • Aymeric Laporte scored with a header into the back of the net.",
@@ -1157,21 +1155,11 @@
   "394572": "Assist from Giuliano Simeone",
   "394573": "Atlético Madrid edge ahead in seven-goal thriller  • ⚽️ Alex Baena scored the third goal for Atlético Madrid in the 64th minute, assisted by",
   "394574": "Fourth goal for Atlético Madrid against Real Betis  • Fourth Atlético Madrid goal against Real Betis [4-4]",
-  "394576": "La Liga Madness"
+  "394576": "La Liga Madness",
+  "394577": "Julián Álvarez assist",
+  "394578": "Atlético Madrid level against Real Betis  • 67th minute: Jonathan David scores to make it 4-4 for Atlético Madrid, assisted by Julián Álvare"
  },
  "sent_recent": {
-  "394364": {
-   "msg_id": 17766,
-   "is_media": true,
-   "src_hash": "748447f5dbcd",
-   "body_hash": "035f1ddc99aa"
-  },
-  "394365": {
-   "msg_id": 17767,
-   "is_media": false,
-   "src_hash": "98a8059eb674",
-   "body_hash": "2c5085312e51"
-  },
   "394366": {
    "msg_id": 17768,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "a9591fe67b5a",
    "body_hash": "d802ce87bdb6"
+  },
+  "394577": {
+   "msg_id": 17984,
+   "is_media": false,
+   "src_hash": "2f228aaba744",
+   "body_hash": "5ad649956dbf"
+  },
+  "394578": {
+   "msg_id": 17985,
+   "is_media": true,
+   "src_hash": "a1e93ac1b31d",
+   "body_hash": "eb7ae437f3ab"
   }
  },
  "daily_clubs": {
