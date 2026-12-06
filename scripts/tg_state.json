@@ -1,10 +1,6 @@
 {
- "offside": 394231,
+ "offside": 394234,
  "seen": [
-  "2239b76a7719",
-  "cba497374b95",
-  "6ba0de519428",
-  "d7a2028d00a6",
   "42da92bdd4b8",
   "5042c3471208",
   "d21bd07f8584",
@@ -300,14 +296,16 @@
   "b6bc11332729",
   "b879edf9d0c2",
   "26f32dbb128d",
-  "d3a350ce7e87"
+  "d3a350ce7e87",
+  "36011e21deb2",
+  "d5cf50e89c3e",
+  "48ae036b82a7",
+  "6b7c44f9d78f"
  ],
  "seo_msg": 17624,
  "last_promo": 1796515595.636854,
  "post_retry": {},
  "msgmap": {
-  "394012": 17408,
-  "394013": 17409,
   "394014": 17410,
   "394015": 17411,
   "394017": 17412,
@@ -505,7 +503,9 @@
   "394227": 17622,
   "394228": 17623,
   "394229": 17626,
-  "394230": 17627
+  "394230": 17627,
+  "394233": 17630,
+  "394234": 17631
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796515595.636854,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 44,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتاكد": 1796501537,
-  "اكتسبها اديمي": 1796501497,
-  "اكتسبها": 1796501497,
-  "اديمي": 1796508680,
-  "تسبب بها": 1796501492,
-  "ماركوس": 1796502398,
-  "البرسسا": 1796501486,
-  "يلغي كذلك": 1796501794,
-  "الانذار علي": 1796501794,
-  "الانذار": 1796501794,
   "بعيده": 1796503007,
   "يسد قويه": 1796502082,
   "لكن تمرر": 1796502082,
@@ -747,17 +737,25 @@
   "مباريات": 1796508862,
   "المباراه وهو": 1796510480,
   "يعاني": 1796510480,
-  "اصابه": 1796510480,
+  "اصابه": 1796553683,
   "نحن مستعدون": 1796510782,
   "ستكون مباراه": 1796510782,
   "فهم فريق": 1796510782,
   "مستعدون": 1796510782,
   "لمواجهه": 1796510782,
-  "ستكون": 1796510782
+  "ستكون": 1796510782,
+  "خافي ميغيل": 1796553692,
+  "تشير جميع": 1796553692,
+  "الموشرات الي": 1796553692,
+  "مارك بيرنال": 1796553692,
+  "سيعود امام": 1796553692,
+  "الموشرات": 1796553692,
+  "كانت اصابه": 1796553683,
+  "تبدو مشاركته": 1796553683,
+  "امرا صعبا": 1796553683,
+  "ميغيل": 1796553683
  },
  "match_glossary": {
-  "Prince Abdullah Al-Faisal": 1796397707.011388,
-  "Ivan Toney": 1796404584.6827595,
   "Matteo Moretto": 1796399352.9241853,
   "Alexandre Mendy": 1796404584.6827595,
   "Théo Bongonda": 1796404584.6827595,
@@ -949,17 +947,17 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796510784.9659038,
+  "Manchester City": 1796553693.8985703,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
   "Williot Swedberg": 1796508426.04711,
   "Manchester City's": 1796508863.1706996,
-  "Jules Koundé": 1796510784.9659038
+  "Jules Koundé": 1796510784.9659038,
+  "Javi Miguel": 1796553693.8985703,
+  "Marc Bernal": 1796553693.8985703
  },
  "parent_en": {
-  "394002": "Aston Villa 3-3 Crystal Palace  ⚽ Alisson scored for Aston Villa. ⚽ Brian Mbeumo scored, assisted by Ibrahim Mbaye. ⚽ Ibrahim Mbaye scored f",
-  "394003": "Late Aston Villa equalizer against Crystal Palace  ⚽ Ibrahim Mbaye scored in the 90+6th minute as Aston Villa drew 3-3 with Crystal Palace.",
   "394004": "Aston Villa third goal  • The complete third goal for Aston Villa.",
   "394005": "Inter Milan face Frosinone away in Serie A  • Inter Milan visit Frosinone at the Stadio Benito Stirpe in round 14 of Serie A.",
   "394006": "Inter Milan concede first against Frosinone  • Frosinone opened the scoring against Inter Milan through Faris Moumbagna",
@@ -1157,21 +1155,11 @@
   "394227": "Manchester City's poor Premier League run  • Manchester City has won just one of their last seven Premier League matches.",
   "394228": "Raphinha reaches century for Barcelona  • Raphinha has officially scored 100 goals for Barcelona.",
   "394229": "Pedri forced off with injury  • Pedri limped off injured during the match.",
-  "394230": "Jules Koundé sounds off on Manchester City showdown  • Jules Koundé stated that they are ready to face Manchester City in what will be a fan"
+  "394230": "Jules Koundé sounds off on Manchester City showdown  • Jules Koundé stated that they are ready to face Manchester City in what will be a fan",
+  "394233": "Pedri doubtful for Manchester City clash  • Javi Miguel reports that even if Pedri's injury is minor, facing Manchester City looks difficult",
+  "394234": "Marc Bernal lined up for Manchester City return  • Javi Miguel reports that all signs point to Marc Bernal returning against Manchester City"
  },
  "sent_recent": {
-  "394012": {
-   "msg_id": 17408,
-   "is_media": false,
-   "src_hash": "cf49beadeaf7",
-   "body_hash": "9f5042672c23"
-  },
-  "394013": {
-   "msg_id": 17409,
-   "is_media": true,
-   "src_hash": "e03f895d9a5c",
-   "body_hash": "3dae86fcf2bc"
-  },
   "394014": {
    "msg_id": 17410,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "b6bc11332729",
    "body_hash": "b879edf9d0c2"
+  },
+  "394233": {
+   "msg_id": 17630,
+   "is_media": true,
+   "src_hash": "36011e21deb2",
+   "body_hash": "d5cf50e89c3e"
+  },
+  "394234": {
+   "msg_id": 17631,
+   "is_media": true,
+   "src_hash": "48ae036b82a7",
+   "body_hash": "6b7c44f9d78f"
   }
  },
  "daily_clubs": {
