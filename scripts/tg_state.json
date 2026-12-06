@@ -1,10 +1,6 @@
 {
- "offside": 394529,
+ "offside": 394531,
  "seen": [
-  "8aeb75e4650e",
-  "ebf8c8f89e72",
-  "7983534230aa",
-  "b769bb66bfa1",
   "98a8059eb674",
   "2c5085312e51",
   "2b943d115b8f",
@@ -300,14 +296,16 @@
   "6175033b537b",
   "e6cda2578724",
   "7bc4f610631a",
-  "907675bb9eab"
+  "907675bb9eab",
+  "fa6781207bf7",
+  "e4153c70cb5a",
+  "a7a9df9f95d0",
+  "9ae5fc0463ed"
  ],
  "seo_msg": 17928,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394318": 17719,
-  "394319": 17720,
   "394321": 17721,
   "394322": 17722,
   "394323": 17723,
@@ -505,7 +503,9 @@
   "394527": 17933,
   "394528": 17934,
   "394523": 17935,
-  "394529": 17936
+  "394529": 17936,
+  "394530": 17937,
+  "394531": 17938
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 4
+   "ok": 50,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
+   "ok": 17,
    "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التاريخ الذي": 1796578601,
-  "حقق هذه": 1796578601,
-  "الاسطوره": 1796578601,
-  "الجناح": 1796578601,
   "الوحيد": 1796578601,
   "مططالببات ججزاء": 1796579183,
   "الحمم يستكمل": 1796579183,
@@ -721,10 +717,10 @@
   "الحسره": 1796581648,
   "نهايه ديربي": 1796581592,
   "ديربي": 1796581592,
-  "الجوله الرابعه": 1796581583,
+  "الجوله الرابعه": 1796583107,
   "تشكيله ايه": 1796581919,
-  "تشكيله": 1796581919,
-  "الرسميه": 1796581919,
+  "تشكيله": 1796583093,
+  "الرسميه": 1796583093,
   "بارما": 1796581919,
   "الحفاظ علي": 1796581912,
   "نظافه شباكه": 1796581912,
@@ -749,11 +745,15 @@
   "مياكلش عيش": 1796582230,
   "تريكه": 1796582230,
   "يفتقر": 1796582230,
-  "كريم الايبيغوفيتش": 1796582226,
+  "كريم الايبيغوفيتش": 1796583107,
   "الثالث": 1796582226,
   "الايبيغوفيتش": 1796582226,
   "الرابع": 1796582353,
-  "اودينيزي": 1796582353
+  "اودينيزي": 1796582353,
+  "نهايه المباراه": 1796583107,
+  "كريستيان كاباسيلي": 1796583107,
+  "غليسون بريمر": 1796583107,
+  "نهايه": 1796583107
  },
  "match_glossary": {
   "Jack Clarke": 1796488621.3239157,
@@ -849,8 +849,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796559981.46428,
-  "Real Betis": 1796559981.46428,
+  "Atlético Madrid": 1796583098.231752,
+  "Real Betis": 1796583098.231752,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -935,7 +935,7 @@
   "Luis Suárez": 1796578334.5390146,
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
-  "Christian Kabasele": 1796578321.1802824,
+  "Christian Kabasele": 1796583109.4687276,
   "Declan Rice": 1796581588.0254176,
   "Tottenham Stadium": 1796579271.5610178,
   "Williams Barnet": 1796579193.5077465,
@@ -948,18 +948,16 @@
   "The Gunners' Draw": 1796580474.3983254,
   "Brilliant Kinsky": 1796580397.4160504,
   "Bruno Guimarães": 1796580954.7457905,
-  "Nick Woltemade": 1796580950.625671,
-  "Francisco Conceição": 1796580950.625671,
+  "Nick Woltemade": 1796583109.4687276,
+  "Francisco Conceição": 1796583109.4687276,
   "White Hart Lane": 1796580880.9956744,
   "Archie Gray": 1796581314.0269048,
   "Williams Barnett": 1796581305.437393,
   "Mohamed Aboutrika": 1796582231.5293977,
-  "Karim Alajbegović": 1796582227.3461802,
-  "Jérémie Boga": 1796582354.1940196
+  "Karim Alajbegović": 1796583109.4687276,
+  "Jérémie Boga": 1796583109.4687276
  },
  "parent_en": {
-  "394304": "Halftime: Schalke 0-1 Borussia Dortmund  ⚽ Serhou Guirassy scored, assisted by Maximilian Beier.",
-  "394305": "Athletic Bilbao host Real Madrid in La Liga  • Athletic Bilbao face Real Madrid at San Mamés in round 15 of La Liga, with commentary by Hafi",
   "394306": "Athletic Bilbao shot blocked",
   "394307": "Real Madrid nearly score the opener",
   "394308": "Simon saves Athletic Bilbao  • Unai Simón produced crucial saves to rescue Athletic Bilbao.",
@@ -1157,21 +1155,11 @@
   "394527": "Juventus 3-0 Udinese  • Karim Alajbegović scored the third goal for Juventus against Udinese.",
   "394528": "Mohamed Aboutrika criticizes Arsenal  • Mohamed Aboutrika claims Arsenal lack defensive solidity and their attack is toothless.",
   "394523": "Unprecedented draw streak for Arsenal  • Arsenal drew five consecutive matches across all competitions for the first time since September 19",
-  "394529": "Juventus extend lead over Udinese  • Fourth goal for Juventus against Udinese [4-0]. • Jérémie Boga scored."
+  "394529": "Juventus extend lead over Udinese  • Fourth goal for Juventus against Udinese [4-0]. • Jérémie Boga scored.",
+  "394530": "Atlético Madrid starting lineup announced  • Atlético Madrid released their official starting lineup to face Real Betis.",
+  "394531": "Juventus cruise to victory over Udinese  • Juventus 4-0 Udinese • Christian Kabasele scored an own goal. • Nick Woltemade scored, assisted b"
  },
  "sent_recent": {
-  "394318": {
-   "msg_id": 17719,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394319": {
-   "msg_id": 17720,
-   "is_media": false,
-   "src_hash": "e31abf91edba",
-   "body_hash": "9b3946d52014"
-  },
   "394321": {
    "msg_id": 17721,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "7bc4f610631a",
    "body_hash": "907675bb9eab"
+  },
+  "394530": {
+   "msg_id": 17937,
+   "is_media": true,
+   "src_hash": "fa6781207bf7",
+   "body_hash": "e4153c70cb5a"
+  },
+  "394531": {
+   "msg_id": 17938,
+   "is_media": true,
+   "src_hash": "a7a9df9f95d0",
+   "body_hash": "9ae5fc0463ed"
   }
  },
  "daily_clubs": {
