@@ -1,24 +1,6 @@
 {
- "offside": 394448,
+ "offside": 394460,
  "seen": [
-  "c606c1a3d122",
-  "9f8ea34eac12",
-  "19d17943ee23",
-  "7d826434a1f4",
-  "2f1798356b1e",
-  "d1a78efe9ac6",
-  "8b7cabcbc821",
-  "fbc235f92e9f",
-  "ff3f8c33a78d",
-  "b6be446071c8",
-  "ec1f24d5efb3",
-  "df8c7283f369",
-  "53a4fe745973",
-  "7b0e9e65bfa9",
-  "85f342d3a6d3",
-  "17bb53961407",
-  "8373e223b716",
-  "e4c330383225",
   "384a34ddf300",
   "ae4a3c4e51cb",
   "602e02cdbd20",
@@ -300,22 +282,30 @@
   "56277c16e47b",
   "908f01e18b9f",
   "e93c0117f720",
-  "f64e93466ff5"
+  "f64e93466ff5",
+  "2aaa3a0f155c",
+  "cea448b0dd81",
+  "e5328f449580",
+  "46f3e35eb051",
+  "5aa8e3158093",
+  "208cc3b471c6",
+  "76ca865fff1c",
+  "dd200064f7e8",
+  "016f2034ce82",
+  "010bdb872470",
+  "c47b966e035c",
+  "6dc94edf5727",
+  "e6f08ab2602a",
+  "aad9de697321",
+  "c49e0547abdc",
+  "d85db9ce0086",
+  "9212043a46ca",
+  "924eea588769"
  ],
  "seo_msg": 17851,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394235": 17632,
-  "394236": 17634,
-  "394237": 17635,
-  "394238": 17636,
-  "394239": 17637,
-  "394241": 17638,
-  "394243": 17639,
-  "394244": 17640,
-  "394245": 17641,
-  "394246": 17642,
   "394247": 17643,
   "394248": 17644,
   "394249": 17645,
@@ -505,7 +495,17 @@
   "394445": 17847,
   "394446": 17848,
   "394447": 17849,
-  "394448": 17850
+  "394448": 17850,
+  "394449": 17853,
+  "394450": 17854,
+  "394451": 17855,
+  "394452": 17856,
+  "394454": 17857,
+  "394456": 17858,
+  "394457": 17859,
+  "394458": 17860,
+  "394459": 17861,
+  "394460": 17862
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,68 +513,51 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 10
+   "ok": 47,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 18,
-   "fail": 36
+   "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 13,
-   "fail": 47
+   "ok": 11,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "ييكسسرر": 1796574745,
-  "لابووررت تسسكن": 1796574735,
-  "رراسييهه": 1796577482,
-  "لابووررت": 1796574735,
-  "تسسكن": 1796574735,
-  "الششباكك": 1796574735,
-  "السسان مامميسس": 1796574731,
-  "السسان": 1796574731,
-  "مامميسس": 1796574731,
-  "لابوررت": 1796574725,
-  "ايينياكي تذذهب": 1796574681,
-  "ايينياكي": 1796576801,
-  "تذذهب": 1796574681,
-  "ركنييهه": 1796574681,
-  "كييلييان ييججري": 1796574675,
-  "عمملييات الاحمماءء": 1796574675,
-  "كييلييان": 1796574675,
   "ييججري": 1796574675,
   "عمملييات": 1796574675,
   "الاحمماءء": 1796574675,
-  "دين هاوسن": 1796575110,
+  "دين هاوسن": 1796577875,
   "هاوسن": 1796575110,
   "خططا ككاررثي": 1796575100,
   "ككاررثي": 1796575100,
@@ -590,7 +573,7 @@
   "بييلي": 1796575002,
   "بدايه ديربي": 1796574997,
   "شمال لندن": 1796574997,
-  "الجوله الرابعه": 1796576805,
+  "الجوله الرابعه": 1796577995,
   "حسن العيدروس": 1796574997,
   "بدايه": 1796576805,
   "تقدم مستحق": 1796574975,
@@ -638,7 +621,7 @@
   "تبععد وتخرج": 1796575950,
   "ركنييهه للغنارز": 1796575950,
   "عرضيهه": 1796575950,
-  "كالافييوري": 1796575950,
+  "كالافييوري": 1796577934,
   "تبععد": 1796575950,
   "قاددمم": 1796576871,
   "تصويببهه غابرييل": 1796575937,
@@ -666,7 +649,7 @@
   "رينكون": 1796576219,
   "راييا": 1796576213,
   "كاددتت هافيرتز": 1796576205,
-  "لكن تسلل": 1796576205,
+  "لكن تسلل": 1796577934,
   "كاددتت": 1796576205,
   "هافيرتز": 1796576205,
   "قبلها": 1796576205,
@@ -676,7 +659,7 @@
   "بجزاء": 1796576549,
   "بعد تدخل": 1796576540,
   "قوي علي": 1796576540,
-  "انذاار": 1796576540,
+  "انذاار": 1796577887,
   "النرويجي": 1796576540,
   "تسدديدده ويليياممزز": 1796576536,
   "فووق المرممي": 1796576536,
@@ -703,7 +686,7 @@
   "بدايه المباراه": 1796576805,
   "منقوله عبر": 1796576805,
   "عبدالله السعدي": 1796576805,
-  "المباراه": 1796576805,
+  "المباراه": 1796577881,
   "ايينياكي عررضييهه": 1796576801,
   "عررضييهه": 1796576801,
   "سسيييهه": 1796576801,
@@ -748,16 +731,31 @@
   "لنددن": 1796577437,
   "فقد عادت": 1796577437,
   "استعددي": 1796577437,
-  "محمد قدوس": 1796577393,
-  "اندرو روبرتسون": 1796577393,
+  "محمد قدوس": 1796577995,
+  "اندرو روبرتسون": 1796577995,
   "اندرو": 1796577393,
   "ابنناء شمال": 1796577384,
   "ابنناء": 1796577384,
-  "ستاديوم": 1796577384
+  "ستاديوم": 1796577384,
+  "نهايه": 1796577995,
+  "الممتاز": 1796577995,
+  "الجوله": 1796577995,
+  "وقت محتسب": 1796577938,
+  "محتسب": 1796577938,
+  "الضايع": 1796577938,
+  "ضحكه حفيظ": 1796577911,
+  "انذاار كونسسا": 1796577887,
+  "كونسسا": 1796577887,
+  "رجل المباراه": 1796577881,
+  "نهايه المباراه": 1796577875,
+  "الجوله الخامسه": 1796577875,
+  "ايميرك لابورت": 1796577875,
+  "اليكس بيرنغير": 1796577875,
+  "قدوس الرايع": 1796577702,
+  "الرايع": 1796577702,
+  "بالكامل": 1796577702
  },
  "match_glossary": {
-  "Omar Berrada": 1796482896.0943422,
-  "Sky Sports": 1796482896.0943422,
   "Disallowed Aston Villa": 1796483265.8043344,
   "Dominic Calvert-Lewin": 1796491092.314102,
   "Early Leeds United": 1796483240.9903657,
@@ -822,7 +820,7 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796577217.806753,
+  "Real Madrid": 1796577876.7354758,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -891,7 +889,7 @@
   "Hill Dickinson Stadium": 1796565708.6596704,
   "Alberto Perreiro": 1796566005.7717972,
   "Stadio Olimpico": 1796566001.5149078,
-  "Athletic Bilbao": 1796577217.806753,
+  "Athletic Bilbao": 1796577876.7354758,
   "Tijjani Noslin": 1796572616.5588756,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
@@ -918,7 +916,7 @@
   "Mohamed Salah": 1796573872.9461741,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
-  "Tottenham Hotspur": 1796577446.2335486,
+  "Tottenham Hotspur": 1796577997.1719584,
   "Unai Simón": 1796577482.963352,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
@@ -930,12 +928,12 @@
   "Visayo Bashiro": 1796572616.5588756,
   "Franck Kessie": 1796572616.5588756,
   "Amar Dedić": 1796572924.664164,
-  "Aurélien Tchouaméni": 1796573485.390384,
+  "Aurélien Tchouaméni": 1796577876.7354758,
   "Wagner Penna": 1796573827.4356687,
   "Ruhr Derby": 1796574411.2269597,
-  "Aymeric Laporte": 1796574772.6232717,
+  "Aymeric Laporte": 1796577876.7354758,
   "Inaki Williams": 1796574681.8914328,
-  "Dean Huijsen": 1796575687.2149408,
+  "Dean Huijsen": 1796577876.7354758,
   "Bernardo Silva": 1796575082.1775815,
   "North London Derby": 1796576794.9540668,
   "Premier League Matchweek": 1796574999.1300547,
@@ -952,21 +950,14 @@
   "Abdullah Al-Saadi": 1796576805.9568279,
   "Iñaki Williams": 1796576801.7964904,
   "Brilliant Raya": 1796577135.080874,
-  "Carlos Espí": 1796577482.963352,
+  "Carlos Espí": 1796577929.9542823,
   "North London": 1796577430.5451605,
-  "Mohammed Kudus": 1796577430.5451605,
-  "Andrew Robertson": 1796577430.5451605
+  "Mohammed Kudus": 1796577997.1719584,
+  "Andrew Robertson": 1796577997.1719584,
+  "Arda Güler": 1796577882.8074915,
+  "Brilliant Mohammed Kudus": 1796577870.4220626
  },
  "parent_en": {
-  "394214": "Replay",
-  "394215": "Karim Ademi misses golden opportunity • Karim Ademi missed a clear chance.",
-  "394216": "He did everything except score",
-  "394217": "Barcelona 4-1 Celta Vigo  • Pablo Gavi scored for Barcelona. • Anthony Gordon scored, assisted by João Cancelo. • Raphinha scored, assisted ",
-  "394218": "Anthony Gordon wins man of the match",
-  "394219": "What a miss by Karim Ademi!",
-  "394227": "Manchester City's poor Premier League run  • Manchester City has won just one of their last seven Premier League matches.",
-  "394228": "Raphinha reaches century for Barcelona  • Raphinha has officially scored 100 goals for Barcelona.",
-  "394229": "Pedri forced off with injury  • Pedri limped off injured during the match.",
   "394230": "Jules Koundé sounds off on Manchester City showdown  • Jules Koundé stated that they are ready to face Manchester City in what will be a fan",
   "394233": "Pedri doubtful for Manchester City clash  • Javi Miguel reports that even if Pedri's injury is minor, facing Manchester City looks difficult",
   "394234": "Marc Bernal lined up for Manchester City return  • Javi Miguel reports that all signs point to Marc Bernal returning against Manchester City",
@@ -1157,69 +1148,18 @@
   "394445": "Dumfries booked  • Dumfries received a yellow card.",
   "394446": "Yellow card for Paredes",
   "394447": "Carlos Espí header saved  • Carlos Espí had a dangerous header saved by Unai Simón.",
-  "394448": "Carlos nearly scored a late winner  • Carlos almost scored a decisive late goal."
+  "394448": "Carlos nearly scored a late winner  • Carlos almost scored a decisive late goal.",
+  "394449": "Brilliant Mohammed Kudus goal  • Mohammed Kudus scored a brilliant goal.",
+  "394450": "Athletic Bilbao and Real Madrid share the spoils  • Athletic Bilbao 1-1 Real Madrid at the final whistle. ⚽ Aymeric Laporte scored, assisted",
+  "394451": "Arda Güler takes man of the match",
+  "394452": "Bookings update  • Conceição was booked.",
+  "394454": "Carlos Espí chance",
+  "394456": "Calafiori goal ruled out for offside",
+  "394457": "First-half stoppage time announced  • 1 minute of added time played at the end of the first half.",
+  "394458": "Arsenal disallowed goal  • Arsenal had a goal ruled out.",
+  "394460": "Tottenham Hotspur lead Arsenal at the break  • Tottenham Hotspur 1-0 Arsenal at half-time in the Premier League. ⚽ Mohammed Kudus scored, as"
  },
  "sent_recent": {
-  "394235": {
-   "msg_id": 17632,
-   "is_media": true,
-   "src_hash": "f8c4b33e1e26",
-   "body_hash": "67838c59f8e1"
-  },
-  "394236": {
-   "msg_id": 17634,
-   "is_media": true,
-   "src_hash": "60a7ec1bbba7",
-   "body_hash": "79411218b600"
-  },
-  "394237": {
-   "msg_id": 17635,
-   "is_media": true,
-   "src_hash": "c6032063018d",
-   "body_hash": "d9982a9efe07"
-  },
-  "394238": {
-   "msg_id": 17636,
-   "is_media": true,
-   "src_hash": "d7cd36aa76d0",
-   "body_hash": "96db76918aae"
-  },
-  "394239": {
-   "msg_id": 17637,
-   "is_media": true,
-   "src_hash": "2a193a0a9cc6",
-   "body_hash": "8cb352a15293"
-  },
-  "394241": {
-   "msg_id": 17638,
-   "is_media": true,
-   "src_hash": "50a601fdacd8",
-   "body_hash": "f7a7ecd67fea"
-  },
-  "394243": {
-   "msg_id": 17639,
-   "is_media": true,
-   "src_hash": "5bce71f5a324",
-   "body_hash": "9fe5c717b7e2"
-  },
-  "394244": {
-   "msg_id": 17640,
-   "is_media": true,
-   "src_hash": "12f3687d4cd7",
-   "body_hash": "aead23f5d2ce"
-  },
-  "394245": {
-   "msg_id": 17641,
-   "is_media": true,
-   "src_hash": "8424cb4bb3c8",
-   "body_hash": "bd0617b33740"
-  },
-  "394246": {
-   "msg_id": 17642,
-   "is_media": true,
-   "src_hash": "0b860337b3fe",
-   "body_hash": "1b8d3f9adb64"
-  },
   "394247": {
    "msg_id": 17643,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "e93c0117f720",
    "body_hash": "f64e93466ff5"
+  },
+  "394449": {
+   "msg_id": 17853,
+   "is_media": true,
+   "src_hash": "2aaa3a0f155c",
+   "body_hash": "cea448b0dd81"
+  },
+  "394450": {
+   "msg_id": 17854,
+   "is_media": true,
+   "src_hash": "e5328f449580",
+   "body_hash": "46f3e35eb051"
+  },
+  "394451": {
+   "msg_id": 17855,
+   "is_media": true,
+   "src_hash": "5aa8e3158093",
+   "body_hash": "208cc3b471c6"
+  },
+  "394452": {
+   "msg_id": 17856,
+   "is_media": false,
+   "src_hash": "76ca865fff1c",
+   "body_hash": "dd200064f7e8"
+  },
+  "394454": {
+   "msg_id": 17857,
+   "is_media": true,
+   "src_hash": "016f2034ce82",
+   "body_hash": "010bdb872470"
+  },
+  "394456": {
+   "msg_id": 17858,
+   "is_media": false,
+   "src_hash": "c47b966e035c",
+   "body_hash": "6dc94edf5727"
+  },
+  "394457": {
+   "msg_id": 17859,
+   "is_media": false,
+   "src_hash": "e6f08ab2602a",
+   "body_hash": "aad9de697321"
+  },
+  "394458": {
+   "msg_id": 17860,
+   "is_media": true,
+   "src_hash": "c49e0547abdc",
+   "body_hash": "d85db9ce0086"
+  },
+  "394459": {
+   "msg_id": 17861,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394460": {
+   "msg_id": 17862,
+   "is_media": true,
+   "src_hash": "9212043a46ca",
+   "body_hash": "924eea588769"
   }
  },
  "daily_clubs": {
