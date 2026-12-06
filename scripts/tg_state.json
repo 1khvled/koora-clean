@@ -1,18 +1,6 @@
 {
- "offside": 394275,
+ "offside": 394285,
  "seen": [
-  "5a1062819a34",
-  "792777a25550",
-  "75cb1ab3d3c6",
-  "01f504a547f8",
-  "d7ea098c0698",
-  "bef27011c015",
-  "7f68e5f979a2",
-  "9c675944eb52",
-  "e8b3fce52b4b",
-  "e46882276136",
-  "acae4f39f23a",
-  "1e7357ac9f9d",
   "29467d341338",
   "1abea711a7f0",
   "65e1a568ee27",
@@ -300,19 +288,27 @@
   "29f7d4af98eb",
   "b13908b6dbff",
   "b1a0c56ca69e",
-  "30dde9ab8df3"
+  "30dde9ab8df3",
+  "fb8a8bcc31b3",
+  "d7a03a906a39",
+  "c606c1a3d122",
+  "9f8ea34eac12",
+  "19d17943ee23",
+  "7d826434a1f4",
+  "2f1798356b1e",
+  "d1a78efe9ac6",
+  "8b7cabcbc821",
+  "fbc235f92e9f",
+  "ff3f8c33a78d",
+  "b6be446071c8"
  ],
  "seo_msg": 17670,
  "last_promo": 1796559087.959637,
- "post_retry": {},
+ "post_retry": {
+  "394277": 1,
+  "394283": 1
+ },
  "msgmap": {
-  "394060": 17453,
-  "394061": 17454,
-  "394062": 17455,
-  "394063": 17456,
-  "394064": 17457,
-  "394065": 17458,
-  "394066": 17459,
   "394067": 17460,
   "394069": 17461,
   "394070": 17462,
@@ -505,7 +501,14 @@
   "394272": 17672,
   "394273": 17673,
   "394274": 17674,
-  "394275": 17675
+  "394275": 17675,
+  "394276": 17676,
+  "394278": 17677,
+  "394279": 17678,
+  "394280": 17679,
+  "394282": 17680,
+  "394284": 17681,
+  "394285": 17682
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,66 +516,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 45,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 43
+   "ok": 15,
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 40
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 21,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
+   "ok": 20,
    "fail": 39
   }
  },
  "unknown_ar_names": {
-  "هداف الددووري": 1796506884,
-  "الددووري": 1796506884,
-  "اسيسست ادديممي": 1796507558,
-  "ادديممي": 1796508471,
-  "هداف اللالييغغا": 1796507550,
-  "اللالييغغا": 1796507550,
-  "والدوورييات": 1796507550,
-  "الرابعع": 1796507546,
-  "بالاربعهه": 1796507542,
-  "خروج اريك": 1796507525,
-  "دخول براين": 1796507525,
-  "براين": 1796507525,
-  "فارينياس": 1796507525,
-  "ايغور تياغو": 1796508107,
-  "ايغور": 1796507563,
-  "تياغو": 1796507563,
-  "جول\r\n\r\nالتعادل": 1796507497,
-  "التعادل": 1796567456,
-  "جيرارد مارتن": 1796507492,
   "جيرارد": 1796507492,
   "مارتن": 1796507492,
   "يشارك": 1796507479,
@@ -687,7 +671,7 @@
   "شهادته امامنا": 1796565382,
   "كانت شهادته": 1796565382,
   "بدايه المباراتين": 1796565703,
-  "الجوله الرابعه": 1796565998,
+  "الجوله الرابعه": 1796568762,
   "عامر الخوذيري": 1796565703,
   "سانت جيمس": 1796565703,
   "محمد السعدي": 1796565703,
@@ -715,7 +699,7 @@
   "بصناعه": 1796568033,
   "دافيد": 1796566640,
   "فراتيسي": 1796566640,
-  "ثيرنو باري": 1796567196,
+  "ثيرنو باري": 1796568762,
   "ثيرنو": 1796567196,
   "باستخدام التمويل": 1796566896,
   "تفادي تسجيل": 1796566896,
@@ -727,19 +711,19 @@
   "اخفاء التمويل": 1796566891,
   "ووافق علي": 1796566891,
   "لارسون": 1796567456,
-  "هوغو لارسون": 1796567456,
+  "هوغو لارسون": 1796568762,
   "بالكامل": 1796567791,
   "ليفرامينتو": 1796567228,
   "اضطراريا": 1796567228,
   "ديديتش": 1796567228,
-  "فرانك كيسيه": 1796567225,
+  "فرانك كيسيه": 1796568755,
   "علامه الجزاء": 1796567225,
   "فرانك": 1796567225,
   "كيسيه": 1796567225,
   "علامه": 1796567225,
   "الجزاء": 1796567225,
   "تحصل عليها": 1796567189,
-  "نيكولا كرستوفيتش": 1796568033,
+  "نيكولا كرستوفيتش": 1796568755,
   "يبعد عرقله": 1796567189,
   "كريستوس مانداس": 1796567189,
   "عليها": 1796567189,
@@ -747,13 +731,32 @@
   "بصناعه راوول": 1796568033,
   "كرستوفيتش": 1796568033,
   "راوول": 1796568033,
-  "رومانو فلورياني": 1796568385,
+  "رومانو فلورياني": 1796568755,
   "رومانو": 1796568385,
   "فلورياني": 1796568385,
   "موسوليني": 1796568385,
   "الجوله الثانيه": 1796568379,
   "عصام عبده": 1796568379,
-  "فيلتنيس ارينا": 1796568379
+  "فيلتنيس ارينا": 1796568379,
+  "صصددها هوررنتيششك": 1796568842,
+  "صصددها": 1796568842,
+  "هوررنتيششك": 1796568842,
+  "وتددخخل": 1796568842,
+  "جول \r\n\r\nهيوومم": 1796568838,
+  "هيوومم": 1796568838,
+  "انذار ديدديتش": 1796568833,
+  "انذار": 1796568833,
+  "ديدديتش": 1796568833,
+  "رركلهه": 1796568813,
+  "نهايه": 1796568762,
+  "الممتاز": 1796568762,
+  "الجوله": 1796568762,
+  "فيسايو باشيرو": 1796568755,
+  "راوول بيلانوفا": 1796568755,
+  "مراجعه الفار": 1796568717,
+  "ممكن ركله": 1796568717,
+  "مراجعه": 1796568717,
+  "الفار": 1796568717
  },
  "match_glossary": {
   "Manchester United's": 1796478093.0965579,
@@ -947,9 +950,9 @@
   "Tijjani Noslin": 1796566640.7964375,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
-  "Thierno Barry": 1796567217.410695,
-  "Rodrigo Muniz": 1796567477.8494568,
-  "Hugo Larsson": 1796567477.8494568,
+  "Thierno Barry": 1796568764.854481,
+  "Rodrigo Muniz": 1796568764.854481,
+  "Hugo Larsson": 1796568764.854481,
   "Franck Kessié": 1796567225.599474,
   "Nikola Krstović": 1796568034.139114,
   "Christos Mandas": 1796567192.4825776,
@@ -958,12 +961,6 @@
   "Borussia Dortmund": 1796568381.9548442
  },
  "parent_en": {
-  "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
-  "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal.",
-  "394053": "Frosinone have a fifth goal ruled out for offside  • Frosinone had the ball in the net for a fifth time, but it was disallowed for offside.",
-  "394054": "Bruno chance",
-  "394055": "Senne Lammens makes crucial save  • Senne Lammens denies Brandon Thomas-Asante with a vital block.",
-  "394056": "Coventry City close to scoring",
   "394057": "Coventry City miss glorious chance for second  • Clark bizarrely misses a golden opportunity for Coventry City's second.",
   "394058": "Coventry City miss a chance for the second goal • Coventry City missed a chance to score their second goal.",
   "394059": "Half-time score in the Premier League  • Nottingham Forest 0-0 Brighton & Hove Albion",
@@ -1157,51 +1154,15 @@
   "394272": "Fulham score their opening goal  • The buildup to the first Fulham goal.",
   "394273": "Atalanta lead Lazio 2-0  ⚽ Nikola Krstović scored Atalanta's second goal, assisted by Raoul Bellanova.",
   "394274": "Derby clash kicks off in Germany  • Schalke face Borussia Dortmund in the Bundesliga.",
-  "394275": "Romano Floriani Mussolini  • Lazio trail Atalanta 1-2 with the first goal scored by Romano Floriani Mussolini."
+  "394275": "Romano Floriani Mussolini  • Lazio trail Atalanta 1-2 with the first goal scored by Romano Floriani Mussolini.",
+  "394276": "VAR check for Sunderland penalty",
+  "394278": "Half-time score in Premier League clash  • Everton 1-1 Fulham at the break. ⚽ Thierno Barry scored for Everton. ⚽ Hugo Larsson scored for Fu",
+  "394279": "Sunderland penalty appeal?",
+  "394282": "Penalty awarded to Sunderland",
+  "394284": "Sunderland take the lead against Newcastle  • Sunderland scored their first goal against Newcastle",
+  "394285": "Brilliant save denies the attack  • Horvatishchek pulled off a crucial save to block the attempt."
  },
  "sent_recent": {
-  "394060": {
-   "msg_id": 17453,
-   "is_media": true,
-   "src_hash": "58e4d0d2456e",
-   "body_hash": "a6067df9872f"
-  },
-  "394061": {
-   "msg_id": 17454,
-   "is_media": false,
-   "src_hash": "ce2eedeb8a1f",
-   "body_hash": "2239b76a7719"
-  },
-  "394062": {
-   "msg_id": 17455,
-   "is_media": true,
-   "src_hash": "cba497374b95",
-   "body_hash": "6ba0de519428"
-  },
-  "394063": {
-   "msg_id": 17456,
-   "is_media": true,
-   "src_hash": "42da92bdd4b8",
-   "body_hash": "5042c3471208"
-  },
-  "394064": {
-   "msg_id": 17457,
-   "is_media": true,
-   "src_hash": "d21bd07f8584",
-   "body_hash": "873e967f20b3"
-  },
-  "394065": {
-   "msg_id": 17458,
-   "is_media": true,
-   "src_hash": "ebc174fef2cb",
-   "body_hash": "b831864789a0"
-  },
-  "394066": {
-   "msg_id": 17459,
-   "is_media": false,
-   "src_hash": "d34a29fc7a44",
-   "body_hash": "bc2e1f35f414"
-  },
   "394067": {
    "msg_id": 17460,
    "is_media": false,
@@ -2359,6 +2320,48 @@
    "is_media": false,
    "src_hash": "b1a0c56ca69e",
    "body_hash": "30dde9ab8df3"
+  },
+  "394276": {
+   "msg_id": 17676,
+   "is_media": false,
+   "src_hash": "fb8a8bcc31b3",
+   "body_hash": "d7a03a906a39"
+  },
+  "394278": {
+   "msg_id": 17677,
+   "is_media": true,
+   "src_hash": "c606c1a3d122",
+   "body_hash": "9f8ea34eac12"
+  },
+  "394279": {
+   "msg_id": 17678,
+   "is_media": true,
+   "src_hash": "19d17943ee23",
+   "body_hash": "7d826434a1f4"
+  },
+  "394280": {
+   "msg_id": 17679,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394282": {
+   "msg_id": 17680,
+   "is_media": false,
+   "src_hash": "2f1798356b1e",
+   "body_hash": "d1a78efe9ac6"
+  },
+  "394284": {
+   "msg_id": 17681,
+   "is_media": false,
+   "src_hash": "8b7cabcbc821",
+   "body_hash": "fbc235f92e9f"
+  },
+  "394285": {
+   "msg_id": 17682,
+   "is_media": false,
+   "src_hash": "ff3f8c33a78d",
+   "body_hash": "b6be446071c8"
   }
  },
  "daily_clubs": {
