@@ -1,8 +1,6 @@
 {
- "offside": 394639,
+ "offside": 394640,
  "seen": [
-  "622bcfec63fb",
-  "2f153dde6d68",
   "24b4c1406fa4",
   "2efb414a64b9",
   "7baa77f9afb7",
@@ -300,13 +298,14 @@
   "7174506db255",
   "9e285b49eb19",
   "d0a11c235385",
-  "8c3dae2aea52"
+  "8c3dae2aea52",
+  "fca6cf5cdb53",
+  "883b32d7bed3"
  ],
  "seo_msg": 18048,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394428": 17832,
   "394429": 17833,
   "394430": 17834,
   "394431": 17835,
@@ -505,7 +504,8 @@
   "394636": 18044,
   "394637": 18045,
   "394638": 18046,
-  "394639": 18047
+  "394639": 18047,
+  "394640": 18050
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بداعي التسلل": 1796590292,
-  "بداعي": 1796590292,
-  "التسلل": 1796590292,
-  "جول \r\n\r\nالثاالث": 1796590286,
-  "الثاالث": 1796590286,
-  "جوناثان دايفيد": 1796590886,
   "الزلزولي": 1796595701,
   "عبد الصمد": 1796596943,
   "نيلسون ديوسا": 1796592107,
@@ -753,7 +747,13 @@
   "الامر يعتمد": 1796597197,
   "علي حالته": 1796597197,
   "البدنيه ونتايج": 1796597197,
-  "الفحوصات الطبيه": 1796597197
+  "الفحوصات الطبيه": 1796597197,
+  "ارتكبنا العديد": 1796597530,
+  "الاخطاء ومن": 1796597530,
+  "تحلينا بالشجاعه": 1796597530,
+  "لكننا افتقدنا": 1796597530,
+  "للتنظيم طوال": 1796597530,
+  "المباراه وواجهنا": 1796597530
  },
  "match_glossary": {
   "Brandon Thomas-Asante": 1796494586.8375716,
@@ -954,11 +954,10 @@
   "Dani Ceballos": 1796593997.458967,
   "Alejandro Grimaldo": 1796593936.4104338,
   "Mark Bubela": 1796594835.643136,
-  "Diego Simeone": 1796595708.3439982,
+  "Diego Simeone": 1796597534.8048155,
   "Kylian Mbappé's": 1796597200.3701575
  },
  "parent_en": {
-  "394423": "Mbappé misses a chance  • Mbappé missed a scoring chance.",
   "394424": "Mbappé fires for Madrid  • Mbappé takes the shot for Madrid.",
   "394425": "Mbappé misses  • Mbappé missed a chance.",
   "394426": "Issbi pushes forward",
@@ -1157,15 +1156,10 @@
   "394636": "José Mourinho slams lack of respect for Real Madrid  • José Mourinho claimed there is no respect for Real Madrid in the country and describe",
   "394637": "Mourinho uncertain on Mbappé fitness  • José Mourinho stated that Kylian Mbappé's appearance against Arsenal depends on his physical conditi",
   "394638": "Real Madrid spends time with ten players, outpacing Barcelona's 11 over four years  • José Mourinho calls it unbelievable.",
-  "394639": "Florentino Pérez backs José Mourinho  • Florentino Pérez has no intention of sacking José Mourinho."
+  "394639": "Florentino Pérez backs José Mourinho  • Florentino Pérez has no intention of sacking José Mourinho.",
+  "394640": "Diego Simeone on defensive struggles  • Diego Simeone admitted his side made numerous mistakes, lacked organization throughout the match, an"
  },
  "sent_recent": {
-  "394428": {
-   "msg_id": 17832,
-   "is_media": false,
-   "src_hash": "8f8f6cb11987",
-   "body_hash": "c4eabec92254"
-  },
   "394429": {
    "msg_id": 17833,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d0a11c235385",
    "body_hash": "8c3dae2aea52"
+  },
+  "394640": {
+   "msg_id": 18050,
+   "is_media": true,
+   "src_hash": "fca6cf5cdb53",
+   "body_hash": "883b32d7bed3"
   }
  },
  "daily_clubs": {
