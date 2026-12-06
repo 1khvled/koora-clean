@@ -1,10 +1,6 @@
 {
- "offside": 394271,
+ "offside": 394273,
  "seen": [
-  "dcca1a16b4aa",
-  "6e9f9726c064",
-  "5ab4032b3561",
-  "36dbdbaabe87",
   "a3758f3b111a",
   "d78c5fff074f",
   "66147ef7f40c",
@@ -300,14 +296,16 @@
   "abcda74b9286",
   "373f60626204",
   "ae3745c1174b",
-  "5d93d430c435"
+  "5d93d430c435",
+  "b4d2d3ede3ce",
+  "74531521fd78",
+  "0039a79dd840",
+  "65fccb887d0c"
  ],
  "seo_msg": 17670,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394056": 17449,
-  "394057": 17450,
   "394058": 17451,
   "394059": 17452,
   "394060": 17453,
@@ -505,7 +503,9 @@
   "394268": 17666,
   "394269": 17667,
   "394270": 17668,
-  "394271": 17669
+  "394271": 17669,
+  "394272": 17672,
+  "394273": 17673
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 8
+   "ok": 45,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جواو كانسيلو": 1796508492,
-  "يقبل الشعار": 1796506320,
-  "الشعار": 1796506320,
   "نهايه المباراه": 1796508492,
   "سكوت ماكتومناي": 1796507141,
   "اسيسست": 1796567451,
@@ -722,7 +719,7 @@
   "بداعي": 1796566644,
   "التسلل": 1796566644,
   "بصناعه دافيد": 1796566640,
-  "بصناعه": 1796566640,
+  "بصناعه": 1796568033,
   "دافيد": 1796566640,
   "فراتيسي": 1796566640,
   "ثيرنو باري": 1796567196,
@@ -738,7 +735,7 @@
   "ووافق علي": 1796566891,
   "لارسون": 1796567456,
   "هوغو لارسون": 1796567456,
-  "بالكامل": 1796567237,
+  "بالكامل": 1796567791,
   "ليفرامينتو": 1796567228,
   "اضطراريا": 1796567228,
   "ديديتش": 1796567228,
@@ -749,14 +746,16 @@
   "علامه": 1796567225,
   "الجزاء": 1796567225,
   "تحصل عليها": 1796567189,
-  "نيكولا كرستوفيتش": 1796567189,
+  "نيكولا كرستوفيتش": 1796568033,
   "يبعد عرقله": 1796567189,
   "كريستوس مانداس": 1796567189,
   "عليها": 1796567189,
-  "نيكولا": 1796567189
+  "نيكولا": 1796568033,
+  "بصناعه راوول": 1796568033,
+  "كرستوفيتش": 1796568033,
+  "راوول": 1796568033
  },
  "match_glossary": {
-  "Senny Mayulu": 1796420506.9633198,
   "Donyell Malen": 1796420488.6276796,
   "Gigi Gabriel": 1796423504.6669946,
   "Manchester United's": 1796478093.0965579,
@@ -954,12 +953,11 @@
   "Rodrigo Muniz": 1796567477.8494568,
   "Hugo Larsson": 1796567477.8494568,
   "Franck Kessié": 1796567225.599474,
-  "Nikola Krstović": 1796567192.4825776,
-  "Christos Mandas": 1796567192.4825776
+  "Nikola Krstović": 1796568034.139114,
+  "Christos Mandas": 1796567192.4825776,
+  "Raoul Bellanova": 1796568034.139114
  },
  "parent_en": {
-  "394044": "Alisso Zerbin",
-  "394045": "Frosinone 4-1 Inter Milan at halftime  ⚽ Faris Qadhimis scored twice, both assisted by Alisso Zerbin. ⚽ Antony Oyono scored, assisted by Ali",
   "394046": "Coventry City score first  • Jack Rudoni scored for Coventry City from the penalty spot",
   "394047": "Coventry penalty  • Penalty awarded to Coventry City.",
   "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
@@ -1157,21 +1155,11 @@
   "394268": "Full build-up to Everton's opening goal",
   "394269": "Cooper.",
   "394270": "Rodrigo Muniz assist  • Rodrigo Muniz provided an assist.",
-  "394271": "Fulham level against Everton  • Hugo Larsson scores the 22nd-minute equaliser for Fulham against Everton, making it 1-1, assisted by Rodrigo"
+  "394271": "Fulham level against Everton  • Hugo Larsson scores the 22nd-minute equaliser for Fulham against Everton, making it 1-1, assisted by Rodrigo",
+  "394272": "Fulham score their opening goal  • The buildup to the first Fulham goal.",
+  "394273": "Atalanta lead Lazio 2-0  ⚽ Nikola Krstović scored Atalanta's second goal, assisted by Raoul Bellanova."
  },
  "sent_recent": {
-  "394056": {
-   "msg_id": 17449,
-   "is_media": true,
-   "src_hash": "0244ad21771c",
-   "body_hash": "469f6e1ad9be"
-  },
-  "394057": {
-   "msg_id": 17450,
-   "is_media": false,
-   "src_hash": "034ce0a70802",
-   "body_hash": "5872467dbfe9"
-  },
   "394058": {
    "msg_id": 17451,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "ae3745c1174b",
    "body_hash": "5d93d430c435"
+  },
+  "394272": {
+   "msg_id": 17672,
+   "is_media": true,
+   "src_hash": "b4d2d3ede3ce",
+   "body_hash": "74531521fd78"
+  },
+  "394273": {
+   "msg_id": 17673,
+   "is_media": false,
+   "src_hash": "0039a79dd840",
+   "body_hash": "65fccb887d0c"
   }
  },
  "daily_clubs": {
