@@ -1,14 +1,6 @@
 {
- "offside": 394564,
+ "offside": 394568,
  "seen": [
-  "a477e1cb9456",
-  "7c145f16dbcd",
-  "0e3c2ee0bff1",
-  "d09771d76ff0",
-  "417253ce6df1",
-  "76c262dd08df",
-  "c42a2647613b",
-  "3ef3282211f2",
   "afcffb1f038e",
   "5dfa308c1ed0",
   "13c617c97e9d",
@@ -300,16 +292,20 @@
   "1ffeb3a2b141",
   "b80e238c545c",
   "466dc2e81c47",
-  "f7f7ba12f8da"
+  "f7f7ba12f8da",
+  "d63fedcb82fc",
+  "63fde2cdb59a",
+  "f0038c442fe6",
+  "8a3af1af8f53",
+  "5746de10b187",
+  "bc8451d11f3d",
+  "75a1bff219d8",
+  "21464d78af67"
  ],
- "seo_msg": 17953,
+ "seo_msg": 17975,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394353": 17753,
-  "394354": 17754,
-  "394355": 17755,
-  "394356": 17756,
   "394357": 17757,
   "394358": 17758,
   "394359": 17759,
@@ -505,7 +501,11 @@
   "394561": 17967,
   "394562": 17968,
   "394563": 17969,
-  "394564": 17970
+  "394564": 17970,
+  "394565": 17971,
+  "394566": 17972,
+  "394567": 17973,
+  "394568": 17974
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 9
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,16 +554,10 @@
   }
  },
  "unknown_ar_names": {
-  "لوكاس": 1796580093,
-  "بيرغفال": 1796580093,
-  "دخول ماكس": 1796580089,
-  "خروج مادويكي": 1796580089,
-  "دومان": 1796580089,
-  "التعادل": 1796591510,
   "غابرييل ماغالايس": 1796581583,
   "غابرييل": 1796580489,
   "ماغالايس": 1796580489,
-  "اسيسست": 1796591816,
+  "اسيسست": 1796592102,
   "ماجالييش يعود": 1796580477,
   "راسسييهه يعود": 1796580477,
   "بها بالقلعه": 1796580477,
@@ -701,8 +695,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796591782,
-  "رياال": 1796591782,
+  "مدريد": 1796592092,
+  "رياال": 1796592092,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -738,22 +732,28 @@
   "جوناثان دايفيد": 1796590886,
   "الزلزولي": 1796591510,
   "عبد الصمد": 1796591510,
-  "نيلسون ديوسا": 1796591510,
+  "نيلسون ديوسا": 1796592107,
   "الصمد": 1796591510,
-  "نيلسون": 1796591510,
+  "نيلسون": 1796592107,
   "عبدالصمد الزلزولي": 1796591505,
   "اسيسست نيلسوون": 1796591505,
   "عبدالصمد": 1796591505,
   "نيلسوون": 1796591505,
-  "بابلو": 1796591823,
-  "بابلو فورنالس": 1796591823,
-  "فورنالس": 1796591823,
+  "بابلو": 1796592107,
+  "بابلو فورنالس": 1796592107,
+  "فورنالس": 1796592107,
   "اسيسست بابلو": 1796591816,
-  "فورنالييس": 1796591816,
+  "فورنالييس": 1796592102,
   "كوتشو هيرناندييز": 1796591812,
   "كوتشو": 1796591812,
   "هيرناندييز": 1796591812,
-  "جول \r\n\r\nالثالث": 1796591782
+  "جول \r\n\r\nالثالث": 1796591782,
+  "ديوسا": 1796592107,
+  "دبل اسيسست": 1796592102,
+  "بابلو فورنالييس": 1796592102,
+  "صاروخيه": 1796592098,
+  "جول \r\n\r\nالراابع": 1796592092,
+  "الراابع": 1796592092
  },
  "match_glossary": {
   "Antony Ioniou": 1796492495.0172644,
@@ -828,8 +828,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796591784.4203107,
-  "Real Betis": 1796591852.062392,
+  "Atlético Madrid": 1796592142.2306514,
+  "Real Betis": 1796592142.2306514,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -953,15 +953,11 @@
   "Marc Bobel": 1796590890.627823,
   "Lee Kang-in": 1796590890.627823,
   "Abde Ezzalzouli": 1796591542.683115,
-  "Nelson Deossa": 1796591542.683115,
-  "Pablo Fornals": 1796591852.062392,
+  "Nelson Deossa": 1796592142.2306514,
+  "Pablo Fornals": 1796592142.2306514,
   "Cucho Hernández": 1796591852.062392
  },
  "parent_en": {
-  "394344": "Gremabariena booked  • Gremabariena received a yellow card.",
-  "394345": "A flurry of first-half bookings  • A high number of yellow cards were handed out before the break.",
-  "394346": "Athletic Bilbao and Real Madrid go in level at the break  • Athletic Bilbao 0-0 Real Madrid at half-time in La Liga. • Aurélien Tchouaméni r",
-  "394347": "Trabzonspor take early lead against Çorum FK  • 10th minute: First goal for Trabzonspor against Çorum FK [1-0]. ⚽ Mohamed Salah scored, assi",
   "394348": "Goal replay for Mohamed Salah",
   "394349": "Juventus lineup announced  • Juventus starting lineup for the Udinese fixture.",
   "394350": "Second half underway at San Mamés",
@@ -1157,33 +1153,13 @@
   "394561": "Third goal for Atlético Madrid against Real Betis  • Atlético Madrid scored their 3rd goal against Real Betis, making the score 3-2.",
   "394562": "Cucho Hernández",
   "394563": "Pablo Fornals assist  • Pablo Fornals provided an assist.",
-  "394564": "Cucho Hernández nets third for Betis to edge Atlético 3-2  ⚽ Cucho Hernández scored the third goal for Real Betis at 51', assisted by Pablo "
+  "394564": "Cucho Hernández nets third for Betis to edge Atlético 3-2  ⚽ Cucho Hernández scored the third goal for Real Betis at 51', assisted by Pablo ",
+  "394565": "Fourth goal for Real Betis  • Fourth goal for Real Betis against Atlético Madrid [2-4]",
+  "394566": "Thunderbolt from Nelson Deossa  • Nelson Deossa unleashed a thunderous strike.",
+  "394567": "Pablo Fornals double assist  • Pablo Fornals provided two assists.",
+  "394568": "Real Betis extend lead against Atlético Madrid  • Nelson Deossa scored the fourth goal for Real Betis against Atlético Madrid in the 55th mi"
  },
  "sent_recent": {
-  "394353": {
-   "msg_id": 17753,
-   "is_media": false,
-   "src_hash": "0e892a4f6689",
-   "body_hash": "a6a16cafacd2"
-  },
-  "394354": {
-   "msg_id": 17754,
-   "is_media": false,
-   "src_hash": "afae10ac1b34",
-   "body_hash": "41c05a490988"
-  },
-  "394355": {
-   "msg_id": 17755,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "s:c7bc9bc7d04d"
-  },
-  "394356": {
-   "msg_id": 17756,
-   "is_media": false,
-   "src_hash": "bbc6ce70dfda",
-   "body_hash": "42e7e156e21f"
-  },
   "394357": {
    "msg_id": 17757,
    "is_media": false,
@@ -2327,8 +2303,8 @@
   "394559": {
    "msg_id": 17965,
    "is_media": false,
-   "src_hash": "174f4aae45b2",
-   "body_hash": "da4b6d5a7a9b"
+   "src_hash": "8ff788d433fd",
+   "body_hash": "3966ba2138a7"
   },
   "394560": {
    "msg_id": 17966,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "466dc2e81c47",
    "body_hash": "f7f7ba12f8da"
+  },
+  "394565": {
+   "msg_id": 17971,
+   "is_media": false,
+   "src_hash": "d63fedcb82fc",
+   "body_hash": "63fde2cdb59a"
+  },
+  "394566": {
+   "msg_id": 17972,
+   "is_media": false,
+   "src_hash": "f0038c442fe6",
+   "body_hash": "8a3af1af8f53"
+  },
+  "394567": {
+   "msg_id": 17973,
+   "is_media": false,
+   "src_hash": "5746de10b187",
+   "body_hash": "bc8451d11f3d"
+  },
+  "394568": {
+   "msg_id": 17974,
+   "is_media": true,
+   "src_hash": "75a1bff219d8",
+   "body_hash": "21464d78af67"
   }
  },
  "daily_clubs": {
