@@ -1,12 +1,6 @@
 {
- "offside": 394253,
+ "offside": 394256,
  "seen": [
-  "f4501c7502ec",
-  "abaa46c8d6b1",
-  "16e951f25827",
-  "b20f5ab1a75c",
-  "5c9f726ca186",
-  "93d2bcea55e8",
   "75e3399b81b7",
   "06159f47b41e",
   "51b078f493d7",
@@ -300,15 +294,18 @@
   "53d54d56dd5c",
   "0a47ed92037e",
   "d97acc10f2a5",
-  "06e4c8d16166"
+  "06e4c8d16166",
+  "5dbcb48e5db3",
+  "6915ee686e82",
+  "1e9c4535d42c",
+  "5b30f309b6f6",
+  "f5df7745030d",
+  "fc4280d9a9b3"
  ],
  "seo_msg": 17648,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394034": 17429,
-  "394035": 17430,
-  "394036": 17431,
   "394029": 17432,
   "394038": 17433,
   "394039": 17434,
@@ -505,7 +502,10 @@
   "394250": 17646,
   "394251": 17647,
   "394252": 17650,
-  "394253": 17651
+  "394253": 17651,
+  "394254": 17652,
+  "394255": 17653,
+  "394256": 17654
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 8
+   "ok": 47,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مووريبا": 1796503577,
-  "كانسيلو يحاوول": 1796504185,
-  "وتسديده تمر": 1796504185,
-  "بجوار المررمي": 1796504185,
-  "كانسيلو": 1796506340,
-  "يحاوول": 1796504185,
-  "وتسديده": 1796504185,
-  "اعادات": 1796506933,
-  "الافضليه": 1796503961,
-  "سيلتا فيجو": 1796507805,
-  "خارج المنطقه": 1796503889,
   "المنطقه": 1796503889,
   "يسججلها": 1796503889,
   "صاروخ": 1796503885,
@@ -641,7 +630,7 @@
   "تعبت وانا": 1796508114,
   "البلوشي": 1796508114,
   "اتغني": 1796508114,
-  "المباراه": 1796510480,
+  "المباراه": 1796565998,
   "اللاليغا": 1796508098,
   "كريم اديمي": 1796508492,
   "رجل المباراه": 1796508498,
@@ -669,13 +658,13 @@
   "واحده": 1796508862,
   "مباريات": 1796508862,
   "المباراه وهو": 1796510480,
-  "يعاني": 1796510480,
-  "اصابه": 1796553683,
+  "يعاني": 1796566005,
+  "اصابه": 1796566005,
   "نحن مستعدون": 1796510782,
   "ستكون مباراه": 1796510782,
   "فهم فريق": 1796510782,
   "مستعدون": 1796510782,
-  "لمواجهه": 1796559978,
+  "لمواجهه": 1796565988,
   "ستكون": 1796510782,
   "خافي ميغيل": 1796553692,
   "تشير جميع": 1796553692,
@@ -744,7 +733,7 @@
   "شهادته امامنا": 1796565382,
   "كانت شهادته": 1796565382,
   "بدايه المباراتين": 1796565703,
-  "الجوله الرابعه": 1796565703,
+  "الجوله الرابعه": 1796565998,
   "عامر الخوذيري": 1796565703,
   "سانت جيمس": 1796565703,
   "محمد السعدي": 1796565703,
@@ -753,12 +742,20 @@
   "روبرتو مانشيني": 1796565689,
   "كان علي": 1796565689,
   "علم بالطبيعه": 1796565689,
-  "الحقيقيه للترتيبات": 1796565689
+  "الحقيقيه للترتيبات": 1796565689,
+  "اصابه عضليه": 1796566005,
+  "الساق اليسري": 1796566005,
+  "البيرتو بيريرو": 1796566005,
+  "عضليه": 1796566005,
+  "بدايه المباراه": 1796565998,
+  "منقوله عبر": 1796565998,
+  "عامر عبدالله": 1796565998,
+  "بدايه": 1796565998,
+  "الرسميه لمواجهه": 1796565988,
+  "تشكيله": 1796565988,
+  "الرسميه": 1796565988
  },
  "match_glossary": {
-  "Abdullah Al-Hamdan": 1796411832.5228546,
-  "Mohamed Hussein": 1796412714.1936584,
-  "Michael Olise": 1796419607.3110642,
   "Lennart Karl": 1796419607.3110642,
   "Prolific French": 1796413920.8012896,
   "Stadio Renato Dall'Ara": 1796413899.841812,
@@ -889,7 +886,7 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796495487.1176667,
+  "Real Madrid": 1796565994.8429923,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -943,7 +940,7 @@
   "Jules Koundé": 1796510784.9659038,
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
-  "Kylian Mbappé": 1796559085.6797009,
+  "Kylian Mbappé": 1796566005.7717972,
   "Atlético Madrid": 1796559981.46428,
   "Real Betis": 1796559981.46428,
   "Confirmed Everton": 1796561487.318653,
@@ -955,12 +952,12 @@
   "Amer Al-Khoudiri": 1796565708.6596704,
   "James' Park": 1796565708.6596704,
   "Mohammed Al-Saadi": 1796565708.6596704,
-  "Hill Dickinson Stadium": 1796565708.6596704
+  "Hill Dickinson Stadium": 1796565708.6596704,
+  "Alberto Perreiro": 1796566005.7717972,
+  "Stadio Olimpico": 1796566001.5149078,
+  "Athletic Bilbao": 1796565994.8429923
  },
  "parent_en": {
-  "394023": "Rashworth denies Maguire fourth  • Bruno Fernandes provided the assist from a corner kick.",
-  "394024": "Inter Milan concede second goal against Frosinone",
-  "394025": "Maguire almost scored  • Harry Maguire came close to scoring.",
   "394026": "Antony Ioniou  • Antony Ioniou.",
   "394027": "Stunner from the Gabonese star  • A powerful rocket of a shot from the Gabonese player.",
   "394028": "VAR review for a potential foul on Augusto.",
@@ -1157,27 +1154,12 @@
   "394250": "Independent commission finds Pierce lied repeatedly in testimony  • The independent commission concluded that Pierce repeatedly lied in his ",
   "394251": "Referee documents reveal Manchester City financial omission  • Referee documents show Manchester City failed to include around £8.86 million",
   "394252": "Roberto Mancini aware of financial arrangements  • The independent commission concluded that Roberto Mancini knew the true nature of the fin",
-  "394253": "Matchday kick-offs in the Premier League  • Newcastle United vs Sunderland is starting on beIN SPORTS 1, with Amer Al-Khoudiri commentating "
+  "394253": "Matchday kick-offs in the Premier League  • Newcastle United vs Sunderland is starting on beIN SPORTS 1, with Amer Al-Khoudiri commentating ",
+  "394254": "Real Madrid line-up announced  • Real Madrid announce their starting XI to face Athletic Bilbao.",
+  "394255": "Lazio face Atalanta in Serie A  • Lazio play Atalanta at Stadio Olimpico in round 14 of Serie A.",
+  "394256": "Kylian Mbappé suffers muscle injury  • Kylian Mbappé is dealing with a left leg muscle injury, according to Alberto Perreiro."
  },
  "sent_recent": {
-  "394034": {
-   "msg_id": 17429,
-   "is_media": false,
-   "src_hash": "6b1986394c76",
-   "body_hash": "e5c7656ad1e5"
-  },
-  "394035": {
-   "msg_id": 17430,
-   "is_media": false,
-   "src_hash": "dee2fbf12361",
-   "body_hash": "1e07076acb2a"
-  },
-  "394036": {
-   "msg_id": 17431,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
   "394029": {
    "msg_id": 17432,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "d97acc10f2a5",
    "body_hash": "06e4c8d16166"
+  },
+  "394254": {
+   "msg_id": 17652,
+   "is_media": true,
+   "src_hash": "5dbcb48e5db3",
+   "body_hash": "6915ee686e82"
+  },
+  "394255": {
+   "msg_id": 17653,
+   "is_media": true,
+   "src_hash": "1e9c4535d42c",
+   "body_hash": "5b30f309b6f6"
+  },
+  "394256": {
+   "msg_id": 17654,
+   "is_media": false,
+   "src_hash": "f5df7745030d",
+   "body_hash": "fc4280d9a9b3"
   }
  },
  "daily_clubs": {
