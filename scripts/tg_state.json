@@ -1,10 +1,6 @@
 {
- "offside": 394273,
+ "offside": 394275,
  "seen": [
-  "a3758f3b111a",
-  "d78c5fff074f",
-  "66147ef7f40c",
-  "a217777e3d63",
   "5a1062819a34",
   "792777a25550",
   "75cb1ab3d3c6",
@@ -300,14 +296,16 @@
   "b4d2d3ede3ce",
   "74531521fd78",
   "0039a79dd840",
-  "65fccb887d0c"
+  "65fccb887d0c",
+  "29f7d4af98eb",
+  "b13908b6dbff",
+  "b1a0c56ca69e",
+  "30dde9ab8df3"
  ],
  "seo_msg": 17670,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394058": 17451,
-  "394059": 17452,
   "394060": 17453,
   "394061": 17454,
   "394062": 17455,
@@ -505,7 +503,9 @@
   "394270": 17668,
   "394271": 17669,
   "394272": 17672,
-  "394273": 17673
+  "394273": 17673,
+  "394274": 17674,
+  "394275": 17675
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نهايه المباراه": 1796508492,
-  "سكوت ماكتومناي": 1796507141,
-  "اسيسست": 1796567451,
-  "سسقف المرممي": 1796506893,
-  "قذذييفهه": 1796506893,
-  "ررافا": 1796506893,
-  "المرممي": 1796506893,
   "هداف الددووري": 1796506884,
   "الددووري": 1796506884,
   "اسيسست ادديممي": 1796507558,
@@ -708,10 +701,10 @@
   "الساق اليسري": 1796566005,
   "البيرتو بيريرو": 1796566005,
   "عضليه": 1796566005,
-  "بدايه المباراه": 1796565998,
-  "منقوله عبر": 1796565998,
+  "بدايه المباراه": 1796568379,
+  "منقوله عبر": 1796568379,
   "عامر عبدالله": 1796565998,
-  "بدايه": 1796565998,
+  "بدايه": 1796568379,
   "الرسميه لمواجهه": 1796565988,
   "تشكيله": 1796565988,
   "الرسميه": 1796565988,
@@ -753,11 +746,16 @@
   "نيكولا": 1796568033,
   "بصناعه راوول": 1796568033,
   "كرستوفيتش": 1796568033,
-  "راوول": 1796568033
+  "راوول": 1796568033,
+  "رومانو فلورياني": 1796568385,
+  "رومانو": 1796568385,
+  "فلورياني": 1796568385,
+  "موسوليني": 1796568385,
+  "الجوله الثانيه": 1796568379,
+  "عصام عبده": 1796568379,
+  "فيلتنيس ارينا": 1796568379
  },
  "match_glossary": {
-  "Donyell Malen": 1796420488.6276796,
-  "Gigi Gabriel": 1796423504.6669946,
   "Manchester United's": 1796478093.0965579,
   "José Mourinho": 1796482002.0248768,
   "Denzel Dumfries January": 1796423783.986279,
@@ -955,11 +953,11 @@
   "Franck Kessié": 1796567225.599474,
   "Nikola Krstović": 1796568034.139114,
   "Christos Mandas": 1796567192.4825776,
-  "Raoul Bellanova": 1796568034.139114
+  "Raoul Bellanova": 1796568034.139114,
+  "Romano Floriani Mussolini": 1796568385.7940536,
+  "Borussia Dortmund": 1796568381.9548442
  },
  "parent_en": {
-  "394046": "Coventry City score first  • Jack Rudoni scored for Coventry City from the penalty spot",
-  "394047": "Coventry penalty  • Penalty awarded to Coventry City.",
   "394050": "Coventry City strike against Manchester United  • 53': Jack Rudoni scored a penalty for Coventry City, making it 1-3.",
   "394051": "Bryan Mbeumo chance before Coventry City goal  • Bryan Mbeumo missed a chance prior to the Coventry City goal.",
   "394053": "Frosinone have a fifth goal ruled out for offside  • Frosinone had the ball in the net for a fifth time, but it was disallowed for offside.",
@@ -1157,21 +1155,11 @@
   "394270": "Rodrigo Muniz assist  • Rodrigo Muniz provided an assist.",
   "394271": "Fulham level against Everton  • Hugo Larsson scores the 22nd-minute equaliser for Fulham against Everton, making it 1-1, assisted by Rodrigo",
   "394272": "Fulham score their opening goal  • The buildup to the first Fulham goal.",
-  "394273": "Atalanta lead Lazio 2-0  ⚽ Nikola Krstović scored Atalanta's second goal, assisted by Raoul Bellanova."
+  "394273": "Atalanta lead Lazio 2-0  ⚽ Nikola Krstović scored Atalanta's second goal, assisted by Raoul Bellanova.",
+  "394274": "Derby clash kicks off in Germany  • Schalke face Borussia Dortmund in the Bundesliga.",
+  "394275": "Romano Floriani Mussolini  • Lazio trail Atalanta 1-2 with the first goal scored by Romano Floriani Mussolini."
  },
  "sent_recent": {
-  "394058": {
-   "msg_id": 17451,
-   "is_media": true,
-   "src_hash": "a45d206750d6",
-   "body_hash": "d73f597b1289"
-  },
-  "394059": {
-   "msg_id": 17452,
-   "is_media": true,
-   "src_hash": "198267f2ba0e",
-   "body_hash": "52c276b01475"
-  },
   "394060": {
    "msg_id": 17453,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "0039a79dd840",
    "body_hash": "65fccb887d0c"
+  },
+  "394274": {
+   "msg_id": 17674,
+   "is_media": false,
+   "src_hash": "29f7d4af98eb",
+   "body_hash": "b13908b6dbff"
+  },
+  "394275": {
+   "msg_id": 17675,
+   "is_media": false,
+   "src_hash": "b1a0c56ca69e",
+   "body_hash": "30dde9ab8df3"
   }
  },
  "daily_clubs": {
