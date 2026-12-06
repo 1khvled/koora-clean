@@ -1,14 +1,6 @@
 {
- "offside": 394477,
+ "offside": 394481,
  "seen": [
-  "f335963d9a5b",
-  "34f650214870",
-  "250b763c7699",
-  "4809aee73767",
-  "a537d78fd6be",
-  "e61cd4dd1bec",
-  "6afa0552495b",
-  "55fa786a4b01",
   "f1ba84718179",
   "bedcef33d19b",
   "a6c7ac4bf7da",
@@ -300,16 +292,20 @@
   "8d76ac2247db",
   "584070ceb50a",
   "749d9f99db5f",
-  "08f278aa658d"
+  "08f278aa658d",
+  "b1710d043355",
+  "d37470de9887",
+  "41e643b6ec91",
+  "a646ca3a2c8c",
+  "93f68850002a",
+  "bae1260f0235",
+  "94b601c9486a",
+  "7ba92561ff50"
  ],
  "seo_msg": 17880,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394264": 17662,
-  "394265": 17663,
-  "394266": 17664,
-  "394267": 17665,
   "394268": 17666,
   "394269": 17667,
   "394270": 17668,
@@ -505,7 +501,11 @@
   "394474": 17876,
   "394475": 17877,
   "394476": 17878,
-  "394477": 17879
+  "394477": 17879,
+  "394478": 17882,
+  "394479": 17883,
+  "394480": 17884,
+  "394481": 17885
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 6
+   "ok": 49,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
-   "fail": 47
+   "ok": 11,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
+   "ok": 19,
    "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,26 +554,10 @@
   }
  },
  "unknown_ar_names": {
-  "يشتكي": 1796575970,
-  "التبديل": 1796575970,
-  "خروج اردا": 1796575965,
-  "دخول دومفريس": 1796575965,
-  "دومفريس": 1796576177,
-  "عرضيهه كالافييوري": 1796575950,
-  "تبععد وتخرج": 1796575950,
-  "ركنييهه للغنارز": 1796575950,
-  "عرضيهه": 1796575950,
-  "كالافييوري": 1796577934,
-  "تبععد": 1796575950,
-  "قاددمم": 1796576871,
-  "تصويببهه غابرييل": 1796575937,
-  "وتصصدي كينسسكي": 1796575937,
-  "تصويببهه": 1796579225,
-  "غابرييل": 1796575937,
   "وتصصدي": 1796575937,
   "تسديده ويليامز": 1796575900,
   "تسديده": 1796576497,
-  "ويليامز": 1796575900,
+  "ويليامز": 1796579550,
   "ييتعمملق": 1796576265,
   "كادد الثااني": 1796576261,
   "تصويببهه مادوييكي": 1796576257,
@@ -608,7 +592,7 @@
   "تسدديدده": 1796576536,
   "المرممي": 1796576536,
   "اوديجارد ساقط": 1796576531,
-  "اوديجارد": 1796576531,
+  "اوديجارد": 1796579546,
   "مصابا": 1796576531,
   "ممططالبهه بججزاءء": 1796576527,
   "ممططالبهه": 1796576527,
@@ -646,7 +630,7 @@
   "تصصدي عالممي": 1796577134,
   "راييا ينقذ": 1796577134,
   "اضضااع": 1796577134,
-  "توننالي": 1796577134,
+  "توننالي": 1796579528,
   "تصصدي": 1796577134,
   "ككااد": 1796577129,
   "توتهام": 1796579188,
@@ -729,7 +713,7 @@
   "يستكمل": 1796579183,
   "كاددت اوديججارد": 1796578919,
   "لكن سهله": 1796578919,
-  "كاددت": 1796579188,
+  "كاددت": 1796579528,
   "تصويببهه رايسس": 1796578882,
   "مرممي كينسكيي": 1796578882,
   "رايسس": 1796578882,
@@ -753,11 +737,25 @@
   "لكن الكره": 1796579192,
   "تعتلي عارضه": 1796579192,
   "ويلياممز": 1796579192,
-  "بارنييتت": 1796579192
+  "بارنييتت": 1796579192,
+  "عرضيهه ويليامز": 1796579550,
+  "تببعد": 1796579550,
+  "راييس": 1796579550,
+  "خروج كالافيوري": 1796579546,
+  "ميكيل ميرينو": 1796579546,
+  "كالافيوري": 1796579546,
+  "ميكيل": 1796579546,
+  "ميرينو": 1796579546,
+  "كاددت توننالي": 1796579528,
+  "لكن تباطا": 1796579528,
+  "تباطا": 1796579528,
+  "التسديدد": 1796579528,
+  "هينكابي قادمان": 1796579522,
+  "جيوكيرس": 1796579522,
+  "هينكابي": 1796579522,
+  "قادمان": 1796579522
  },
  "match_glossary": {
-  "Chris Wheeler": 1796484389.4904485,
-  "Lucas Jurna Duth": 1796485021.1560345,
   "Jérémie Pino": 1796486180.3488486,
   "Sorba Thomas": 1796485021.1560345,
   "Darío Osorio": 1796486180.3488486,
@@ -933,7 +931,7 @@
   "Weak Madueke": 1796576258.0241618,
   "James Maddison": 1796576541.0114348,
   "David Raya": 1796577135.080874,
-  "Kai Havertz": 1796576206.435472,
+  "Kai Havertz": 1796579547.3310912,
   "Easy Madueke": 1796576519.9123466,
   "Dangerous Athletic Bilbao": 1796576493.6316154,
   "Antonio Rüdiger": 1796576809.5741034,
@@ -953,15 +951,13 @@
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
   "Christian Kabasele": 1796578321.1802824,
-  "Declan Rice": 1796578916.388192,
+  "Declan Rice": 1796579551.4977322,
   "Tottenham Stadium": 1796579271.5610178,
-  "Williams Barnet": 1796579193.5077465
+  "Williams Barnet": 1796579193.5077465,
+  "Viktor Gyökeres": 1796579547.3310912,
+  "Mikel Merino": 1796579547.3310912
  },
  "parent_en": {
-  "394250": "Independent commission finds Pierce lied repeatedly in testimony  • The independent commission concluded that Pierce repeatedly lied in his ",
-  "394251": "Referee documents reveal Manchester City financial omission  • Referee documents show Manchester City failed to include around £8.86 million",
-  "394252": "Roberto Mancini aware of financial arrangements  • The independent commission concluded that Roberto Mancini knew the true nature of the fin",
-  "394253": "Matchday kick-offs in the Premier League  • Newcastle United vs Sunderland is starting on beIN SPORTS 1, with Amer Al-Khoudiri commentating ",
   "394254": "Real Madrid line-up announced  • Real Madrid announce their starting XI to face Athletic Bilbao.",
   "394255": "Lazio face Atalanta in Serie A  • Lazio play Atalanta at Stadio Olimpico in round 14 of Serie A.",
   "394256": "Kylian Mbappé suffers muscle injury  • Kylian Mbappé is dealing with a left leg muscle injury, according to Alberto Perreiro.",
@@ -1157,33 +1153,13 @@
   "394473": "Porro long-range shot",
   "394475": "Boro push forward  • Boro are trying to find a way through.",
   "394476": "Robertson shines in vintage Klopp style  • Andrew Robertson put in a stellar performance reminiscent of the Klopp era.",
-  "394477": "Spurs hold Gunners to a standstill at Tottenham Stadium as Arteta runs out of ideas  • Arteta is unable to find a solution at Tottenham Stad"
+  "394477": "Spurs hold Gunners to a standstill at Tottenham Stadium as Arteta runs out of ideas  • Arteta is unable to find a solution at Tottenham Stad",
+  "394478": "Gyökeres and Hincapié incoming  • Gyökeres and Hincapié are on their way.",
+  "394479": "Tonali close to scoring",
+  "394480": "61st minute: Substitutions  ⚽ Calafiori, Kai Havertz and Ødegaard off; Viktor Gyökeres, Mikel Merino and Hincapié on.",
+  "394481": "Williams cross cleared by Rice  • Williams sent in a cross that was cleared by Declan Rice."
  },
  "sent_recent": {
-  "394264": {
-   "msg_id": 17662,
-   "is_media": true,
-   "src_hash": "91c7d86f7267",
-   "body_hash": "0468efe95c3c"
-  },
-  "394265": {
-   "msg_id": 17663,
-   "is_media": false,
-   "src_hash": "847d3fc6275d",
-   "body_hash": "cbd3ff84978b"
-  },
-  "394266": {
-   "msg_id": 17664,
-   "is_media": false,
-   "src_hash": "5174ab5ae406",
-   "body_hash": "d650d96133ed"
-  },
-  "394267": {
-   "msg_id": 17665,
-   "is_media": false,
-   "src_hash": "6ffed6de4ca8",
-   "body_hash": "31db88ae7bb6"
-  },
   "394268": {
    "msg_id": 17666,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "749d9f99db5f",
    "body_hash": "08f278aa658d"
+  },
+  "394478": {
+   "msg_id": 17882,
+   "is_media": false,
+   "src_hash": "b1710d043355",
+   "body_hash": "d37470de9887"
+  },
+  "394479": {
+   "msg_id": 17883,
+   "is_media": false,
+   "src_hash": "41e643b6ec91",
+   "body_hash": "a646ca3a2c8c"
+  },
+  "394480": {
+   "msg_id": 17884,
+   "is_media": false,
+   "src_hash": "93f68850002a",
+   "body_hash": "bae1260f0235"
+  },
+  "394481": {
+   "msg_id": 17885,
+   "is_media": false,
+   "src_hash": "94b601c9486a",
+   "body_hash": "7ba92561ff50"
   }
  },
  "daily_clubs": {
