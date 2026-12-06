@@ -1,10 +1,6 @@
 {
- "offside": 394532,
+ "offside": 394534,
  "seen": [
-  "2b943d115b8f",
-  "7491fa1f905c",
-  "c5a8e0f1bda8",
-  "49b4d37cc7f1",
   "s:b4c55ddea1df",
   "8c917b5fba3a",
   "3fd2151087ba",
@@ -300,14 +296,16 @@
   "a7a9df9f95d0",
   "9ae5fc0463ed",
   "88fa027e7cfd",
-  "a317b5ba4da9"
+  "a317b5ba4da9",
+  "e288d8ac07c0",
+  "4f43e0c0370f",
+  "bf410f08a888",
+  "b3a2153582f3"
  ],
  "seo_msg": 17928,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394322": 17722,
-  "394323": 17723,
   "394324": 17724,
   "394325": 17725,
   "394326": 17726,
@@ -505,7 +503,9 @@
   "394529": 17936,
   "394530": 17937,
   "394531": 17938,
-  "394532": 17939
+  "394532": 17939,
+  "394533": 17940,
+  "394534": 17941
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 5
+   "ok": 52,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 19,
+   "ok": 20,
    "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحمم": 1796579183,
-  "يستكمل": 1796579183,
-  "كاددت اوديججارد": 1796578919,
-  "لكن سهله": 1796578919,
-  "كاددت": 1796579528,
-  "تصويببهه رايسس": 1796578882,
-  "مرممي كينسكيي": 1796578882,
   "رايسس": 1796578882,
   "بعيددهه": 1796578882,
   "مرممي": 1796578882,
@@ -569,7 +562,7 @@
   "الغنارز": 1796579797,
   "الحلول": 1796579271,
   "بذكريات ايام": 1796579265,
-  "مباراه": 1796579265,
+  "مباراه": 1796587597,
   "بذكريات": 1796579265,
   "بورو يحاول": 1796579234,
   "يحاول": 1796579234,
@@ -679,7 +672,7 @@
   "خروج تونالي": 1796581313,
   "تونالي": 1796581313,
   "وقت بدل": 1796581308,
-  "المباراه": 1796581308,
+  "المباراه": 1796587619,
   "كولوسيفيسكي": 1796581304,
   "خروج ويليامز": 1796581304,
   "ويليامز": 1796581304,
@@ -749,17 +742,20 @@
   "كريستيان كاباسيلي": 1796583107,
   "غليسون بريمر": 1796583107,
   "نهايه": 1796583107,
-  "بدايه المباراه": 1796586688,
+  "بدايه المباراه": 1796587619,
   "منقوله عبر": 1796586688,
   "فارس عوض": 1796586688,
   "سان سيرو": 1796586688,
-  "بدايه": 1796586688
+  "بدايه": 1796587619,
+  "الجوله الخامسه": 1796587619,
+  "احمد البلوشي": 1796587619,
+  "طيران الرياض": 1796587619,
+  "يشاهد مباراه": 1796587597,
+  "يشاهد": 1796587597,
+  "وبارما": 1796587597,
+  "المدرجات": 1796587597
  },
  "match_glossary": {
-  "Florentino Luís": 1796490693.756862,
-  "Mohamed Amine Belloumi": 1796488315.013665,
-  "Ali Saeed Al-Kaabi": 1796488907.6736605,
-  "Matheus Cunha": 1796495791.263264,
   "Bruno Fernandes": 1796495791.263264,
   "Brian Madiou": 1796489539.2570312,
   "Aston Villa's": 1796559713.983074,
@@ -848,8 +844,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796583098.231752,
-  "Real Betis": 1796583098.231752,
+  "Atlético Madrid": 1796587620.9011087,
+  "Real Betis": 1796587620.9011087,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -955,11 +951,13 @@
   "Mohamed Aboutrika": 1796582231.5293977,
   "Karim Alajbegović": 1796583109.4687276,
   "Jérémie Boga": 1796583109.4687276,
-  "San Siro": 1796586691.569463
+  "San Siro": 1796586691.569463,
+  "Liga Matchday": 1796587620.9011087,
+  "Riyadh Air Metropolitano": 1796587620.9011087,
+  "Ahmad Al-Balushi": 1796587620.9011087,
+  "Carlo Ancelotti": 1796587600.405387
  },
  "parent_en": {
-  "394307": "Real Madrid nearly score the opener",
-  "394308": "Simon saves Athletic Bilbao  • Unai Simón produced crucial saves to rescue Athletic Bilbao.",
   "394309": "Real Madrid.",
   "394310": "Courtois denies Sancet  • Courtois makes a save to deny Sancet.",
   "394312": "Everton take 2-1 lead against Fulham  • Fulham concede a second goal as Everton pull ahead to 2-1.",
@@ -1157,21 +1155,11 @@
   "394529": "Juventus extend lead over Udinese  • Fourth goal for Juventus against Udinese [4-0]. • Jérémie Boga scored.",
   "394530": "Atlético Madrid starting lineup announced  • Atlético Madrid released their official starting lineup to face Real Betis.",
   "394531": "Juventus cruise to victory over Udinese  • Juventus 4-0 Udinese • Christian Kabasele scored an own goal. • Nick Woltemade scored, assisted b",
-  "394532": "AC Milan faces Parma in Serie A  • AC Milan hosts Parma at San Siro in round 14 of Serie A."
+  "394532": "AC Milan faces Parma in Serie A  • AC Milan hosts Parma at San Siro in round 14 of Serie A.",
+  "394533": "Carlo Ancelotti watches from the stands  • Carlo Ancelotti watches the match between AC Milan and Parma from the stands.",
+  "394534": "Atlético Madrid vs Real Betis kicks off  • La Liga Matchday 15: Atlético Madrid face Real Betis at the Riyadh Air Metropolitano. • Broadcast"
  },
  "sent_recent": {
-  "394322": {
-   "msg_id": 17722,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394323": {
-   "msg_id": 17723,
-   "is_media": false,
-   "src_hash": "5582237cbb2f",
-   "body_hash": "bb9d6a7db429"
-  },
   "394324": {
    "msg_id": 17724,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "88fa027e7cfd",
    "body_hash": "a317b5ba4da9"
+  },
+  "394533": {
+   "msg_id": 17940,
+   "is_media": true,
+   "src_hash": "e288d8ac07c0",
+   "body_hash": "4f43e0c0370f"
+  },
+  "394534": {
+   "msg_id": 17941,
+   "is_media": true,
+   "src_hash": "bf410f08a888",
+   "body_hash": "b3a2153582f3"
   }
  },
  "daily_clubs": {
