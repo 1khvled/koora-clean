@@ -1,13 +1,6 @@
 {
- "offside": 394625,
+ "offside": 394628,
  "seen": [
-  "770a80300bc0",
-  "cf569ef7966c",
-  "304f160d9110",
-  "b60d8943ce03",
-  "02a96e14d351",
-  "78abc2e73b9c",
-  "3ac120b1054c",
   "debfb9055460",
   "69f604f468c3",
   "4e6e49e5de92",
@@ -300,15 +293,19 @@
   "6976e0407fb7",
   "6e5e777b0e19",
   "e6315a07560b",
-  "cc35c6f053b5"
+  "cc35c6f053b5",
+  "33ef435ff069",
+  "2e94cb68d1a5",
+  "c6c8f7ef40d8",
+  "818d306f9c01",
+  "e24d589be62a",
+  "3e2989c47a93",
+  "05268af6f72a"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394414": 17816,
-  "394415": 17817,
-  "394416": 17818,
   "394417": 17819,
   "394418": 17820,
   "394419": 17821,
@@ -505,7 +502,10 @@
   "394622": 18030,
   "394623": 18031,
   "394624": 18032,
-  "394625": 18033
+  "394625": 18033,
+  "394626": 18034,
+  "394627": 18035,
+  "394628": 18036
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 11
+   "ok": 45,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
+   "ok": 17,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,24 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله الرابعه": 1796593286,
-  "تشكيله ايه": 1796581919,
-  "تشكيله": 1796583093,
-  "الرسميه": 1796583093,
-  "بارما": 1796592679,
-  "الحفاظ علي": 1796581912,
-  "نظافه شباكه": 1796581912,
-  "خلال اخر": 1796581912,
-  "اربع مباريات": 1796581912,
-  "الحفاظ": 1796581912,
-  "نظافه": 1796581912,
-  "انتصار خلال": 1796581906,
-  "اخر تسع": 1796581906,
-  "مواجهات متتاليه": 1796581906,
-  "ديربي شمال": 1796581906,
-  "وهي اسوا": 1796581906,
-  "تحقيق": 1796581906,
-  "اخر خمس": 1796582344,
   "بجميع المسابقات": 1796582344,
   "للمره الاولي": 1796582344,
   "منذ سبتمبر": 1796582344,
@@ -753,14 +735,32 @@
   "يبتعد": 1796596187,
   "المركز": 1796596187,
   "والمركز": 1796596187,
-  "كاملا": 1796595992
+  "كاملا": 1796595992,
+  "كانت مباراه": 1796596301,
+  "للغايه بالنسبه": 1796596301,
+  "يكن قادرا": 1796596301,
+  "علي اللعب": 1796596301,
+  "ولذلك كان": 1796596301,
+  "علينا ايجاد": 1796596301,
+  "لقد ادي": 1796596296,
+  "حكام تقنيه": 1796596296,
+  "الفيديو عملهم": 1796596296,
+  "لكن لماذا": 1796596296,
+  "يودون عملهم": 1796596296,
+  "فالامر ليس": 1796596296,
+  "الموتمر الصحفي": 1796596290,
+  "بعد نهايه": 1796596290,
+  "لكن الغريب": 1796596290,
+  "حكم تقنيه": 1796596290,
+  "نفسه الذي": 1796596290,
+  "يتدخل حينها": 1796596290
  },
  "match_glossary": {
   "Senne Lammens": 1796494586.8375716,
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796588281.9993646,
+  "Real Madrid": 1796596292.5713816,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -928,7 +928,7 @@
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
-  "José Mourinho": 1796588281.9993646,
+  "José Mourinho": 1796596301.9721437,
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
@@ -958,9 +958,6 @@
   "Diego Simeone": 1796595708.3439982
  },
  "parent_en": {
-  "394406": "Courtois shines in goal",
-  "394407": "Dangerous Athletic Bilbao attack",
-  "394408": "Easy Madueke shot  • Madueke takes an easy shot.",
   "394410": "Athletic Bilbao penalty appeals waved away  • Athletic Bilbao appeals for a penalty were denied by the referee.",
   "394411": "Ødegaard injured  • Ødegaard dropped down with an injury.",
   "394412": "Williams shot over",
@@ -1157,27 +1154,12 @@
   "394622": "Abde Ezzalzouli speaks out on Real Betis  • Abde Ezzalzouli described Real Betis as something beyond reality and pure madness.",
   "394623": "Atlético Madrid concede 6 under Diego Simeone  • Atlético Madrid have never conceded 6 goals in a single match throughout the Diego Simeone ",
   "394624": "Real Betis sixth goal and full-time whistle  • Full-time at Real Betis as the sixth goal goes in.",
-  "394625": "Barcelona pull clear in the standings  • Barcelona sit 8 points clear of 2nd place and 11 points ahead of 3rd place."
+  "394625": "Barcelona pull clear in the standings  • Barcelona sit 8 points clear of 2nd place and 11 points ahead of 3rd place.",
+  "394626": "José Mourinho slams refereeing inconsistency after Real Madrid match  • José Mourinho claimed Tchouaméni deserved a red card but questioned ",
+  "394627": "José Mourinho questions VAR consistency  • José Mourinho questioned why VAR officials do their job in some matches but not others, admitting",
+  "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only "
  },
  "sent_recent": {
-  "394414": {
-   "msg_id": 17816,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394415": {
-   "msg_id": 17817,
-   "is_media": true,
-   "src_hash": "9c9a27ced78f",
-   "body_hash": "5fa5c9ddff10"
-  },
-  "394416": {
-   "msg_id": 17818,
-   "is_media": false,
-   "src_hash": "s:7429bbd1f76c",
-   "body_hash": "9cfee502f54d"
-  },
   "394417": {
    "msg_id": 17819,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "e6315a07560b",
    "body_hash": "cc35c6f053b5"
+  },
+  "394626": {
+   "msg_id": 18034,
+   "is_media": true,
+   "src_hash": "2e94cb68d1a5",
+   "body_hash": "c6c8f7ef40d8"
+  },
+  "394627": {
+   "msg_id": 18035,
+   "is_media": true,
+   "src_hash": "818d306f9c01",
+   "body_hash": "e24d589be62a"
+  },
+  "394628": {
+   "msg_id": 18036,
+   "is_media": true,
+   "src_hash": "3e2989c47a93",
+   "body_hash": "05268af6f72a"
   }
  },
  "daily_clubs": {
