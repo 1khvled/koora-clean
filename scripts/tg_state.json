@@ -1,10 +1,6 @@
 {
- "offside": 394534,
+ "offside": 394537,
  "seen": [
-  "s:b4c55ddea1df",
-  "8c917b5fba3a",
-  "3fd2151087ba",
-  "616403d582eb",
   "15207e6889e8",
   "b7c67c30e4dc",
   "122b8d0de8fe",
@@ -300,14 +296,16 @@
   "e288d8ac07c0",
   "4f43e0c0370f",
   "bf410f08a888",
-  "b3a2153582f3"
+  "b3a2153582f3",
+  "9aec47493451",
+  "974eba3871cd",
+  "733bc7c1f4ea",
+  "83cffcfb17f3"
  ],
  "seo_msg": 17928,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394324": 17724,
-  "394325": 17725,
   "394326": 17726,
   "394327": 17727,
   "394328": 17728,
@@ -505,7 +503,9 @@
   "394531": 17938,
   "394532": 17939,
   "394533": 17940,
-  "394534": 17941
+  "394534": 17941,
+  "394535": 17942,
+  "394537": 17943
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 45,
    "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 36
+   "ok": 18,
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 36
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "رايسس": 1796578882,
-  "بعيددهه": 1796578882,
-  "مرممي": 1796578882,
-  "السبيرز تحجم": 1796579271,
-  "السبيرز": 1796579271,
   "الغنارز": 1796579797,
   "الحلول": 1796579271,
   "بذكريات ايام": 1796579265,
@@ -619,7 +614,7 @@
   "غابرييل ماغالايس": 1796581583,
   "غابرييل": 1796580489,
   "ماغالايس": 1796580489,
-  "اسيسست": 1796580484,
+  "اسيسست": 1796587928,
   "ماجالييش يعود": 1796580477,
   "راسسييهه يعود": 1796580477,
   "بها بالقلعه": 1796580477,
@@ -753,10 +748,14 @@
   "يشاهد مباراه": 1796587597,
   "يشاهد": 1796587597,
   "وبارما": 1796587597,
-  "المدرجات": 1796587597
+  "المدرجات": 1796587597,
+  "اسيسست كانغ": 1796587928,
+  "مارك بوبييل": 1796587926,
+  "بوبييل": 1796587926,
+  "مدريد": 1796587904,
+  "رياال": 1796587904
  },
  "match_glossary": {
-  "Bruno Fernandes": 1796495791.263264,
   "Brian Madiou": 1796489539.2570312,
   "Aston Villa's": 1796559713.983074,
   "Ibrahim Mbaye": 1796491200.5950139,
@@ -844,8 +843,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796587620.9011087,
-  "Real Betis": 1796587620.9011087,
+  "Atlético Madrid": 1796587906.1627674,
+  "Real Betis": 1796587906.1627674,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -955,11 +954,10 @@
   "Liga Matchday": 1796587620.9011087,
   "Riyadh Air Metropolitano": 1796587620.9011087,
   "Ahmad Al-Balushi": 1796587620.9011087,
-  "Carlo Ancelotti": 1796587600.405387
+  "Carlo Ancelotti": 1796587600.405387,
+  "Kang-in Lee": 1796587928.950227
  },
  "parent_en": {
-  "394309": "Real Madrid.",
-  "394310": "Courtois denies Sancet  • Courtois makes a save to deny Sancet.",
   "394312": "Everton take 2-1 lead against Fulham  • Fulham concede a second goal as Everton pull ahead to 2-1.",
   "394313": "Dewsbury-Hall",
   "394314": "Dewsbury-Hall assist  • Dewsbury-Hall provided an assist.",
@@ -1157,21 +1155,11 @@
   "394531": "Juventus cruise to victory over Udinese  • Juventus 4-0 Udinese • Christian Kabasele scored an own goal. • Nick Woltemade scored, assisted b",
   "394532": "AC Milan faces Parma in Serie A  • AC Milan hosts Parma at San Siro in round 14 of Serie A.",
   "394533": "Carlo Ancelotti watches from the stands  • Carlo Ancelotti watches the match between AC Milan and Parma from the stands.",
-  "394534": "Atlético Madrid vs Real Betis kicks off  • La Liga Matchday 15: Atlético Madrid face Real Betis at the Riyadh Air Metropolitano. • Broadcast"
+  "394534": "Atlético Madrid vs Real Betis kicks off  • La Liga Matchday 15: Atlético Madrid face Real Betis at the Riyadh Air Metropolitano. • Broadcast",
+  "394535": "Atlético Madrid take the lead  • Atlético Madrid scored the first goal against Real Betis [1-0].",
+  "394537": "Kang-in Lee assist  • Kang-in Lee provided an assist."
  },
  "sent_recent": {
-  "394324": {
-   "msg_id": 17724,
-   "is_media": false,
-   "src_hash": "s:023fcbf4ccdd",
-   "body_hash": "s:f7e79ca8eb0b"
-  },
-  "394325": {
-   "msg_id": 17725,
-   "is_media": false,
-   "src_hash": "5db776ec1bb1",
-   "body_hash": "57980fe74f39"
-  },
   "394326": {
    "msg_id": 17726,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "bf410f08a888",
    "body_hash": "b3a2153582f3"
+  },
+  "394535": {
+   "msg_id": 17942,
+   "is_media": false,
+   "src_hash": "9aec47493451",
+   "body_hash": "974eba3871cd"
+  },
+  "394537": {
+   "msg_id": 17943,
+   "is_media": false,
+   "src_hash": "733bc7c1f4ea",
+   "body_hash": "83cffcfb17f3"
   }
  },
  "daily_clubs": {
