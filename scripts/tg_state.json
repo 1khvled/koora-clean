@@ -1,22 +1,6 @@
 {
- "offside": 394386,
+ "offside": 394396,
  "seen": [
-  "2666dccabbc6",
-  "s:aaa3d5e34bd2",
-  "s:341d953e69dd",
-  "951f60a25181",
-  "44f3c1568b08",
-  "03c61c80da21",
-  "3704272b26a9",
-  "9f546fdd9ea1",
-  "0857d797da1f",
-  "ffb2f167d67a",
-  "48f04f92b029",
-  "57c9c87b7b79",
-  "47c8a22a4b3b",
-  "07987afc6ed4",
-  "cb34d5453570",
-  "c80463450767",
   "2f5955dd3498",
   "48168d49a9b8",
   "509f330baa80",
@@ -300,22 +284,28 @@
   "25febabd3209",
   "2aa29562a9b5",
   "9e9276f9b9dd",
-  "37fcfdca6c89"
+  "37fcfdca6c89",
+  "6aa12bde4de4",
+  "b1d4dba69e8b",
+  "225759d3c369",
+  "77e7c81bba2b",
+  "b3a4e50436a5",
+  "d37c4a2631d3",
+  "7c34017b413e",
+  "60bc4b711a50",
+  "145b9447c672",
+  "9dc6e9c153b5",
+  "66f5dd0e75f2",
+  "3dd51d46d0a6",
+  "23e8fa7835e3",
+  "ca38742c618f",
+  "93407d2184fd",
+  "b59a234cc302"
  ],
  "seo_msg": 17785,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394169": 17564,
-  "394170": 17565,
-  "394171": 17566,
-  "394172": 17567,
-  "394173": 17568,
-  "394174": 17569,
-  "394175": 17570,
-  "394176": 17571,
-  "394177": 17572,
-  "394180": 17575,
   "394181": 17576,
   "394182": 17577,
   "394183": 17578,
@@ -505,7 +495,17 @@
   "394383": 17781,
   "394384": 17782,
   "394385": 17783,
-  "394386": 17784
+  "394386": 17784,
+  "394387": 17787,
+  "394388": 17788,
+  "394389": 17789,
+  "394390": 17790,
+  "394391": 17791,
+  "394392": 17792,
+  "394393": 17793,
+  "394394": 17794,
+  "394395": 17795,
+  "394396": 17796
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,36 +513,36 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 12
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 38
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 41
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 38
+   "ok": 18,
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 55
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 12,
@@ -554,33 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عمار ديديتش": 1796572921,
-  "ديربي التاين": 1796569126,
-  "ديربي": 1796574997,
-  "التاين": 1796569126,
-  "البددييل ييطردد": 1796569119,
-  "البددييل": 1796569119,
-  "ييطردد": 1796569119,
-  "ماكسيميليان بيير": 1796574409,
-  "شالكه": 1796570516,
-  "ماكسيميليان": 1796569085,
-  "بالانذارر الثاانيي": 1796569079,
-  "بالانذارر": 1796569079,
-  "الثاانيي": 1796569079,
-  "طرردد دديديتشش": 1796569075,
-  "طرردد": 1796572288,
-  "دديديتشش": 1796569075,
-  "ماتيا زاكاني": 1796572615,
-  "التعادل": 1796575110,
-  "ماتيا": 1796569630,
-  "زاكاني": 1796569630,
-  "بالكعب": 1796570217,
-  "اسيست": 1796569630,
-  "شارك بديلا": 1796569619,
-  "بعد حصوله": 1796569619,
-  "علي الانذار": 1796569619,
-  "يوم كارثي": 1796569619,
-  "لعمار ديديتش": 1796569619,
   "الدقيقه": 1796575601,
   "ديربي تاين": 1796569889,
   "كاد التعادل": 1796570217,
@@ -753,7 +726,34 @@
   "راسيهه": 1796575607,
   "اوديججارد": 1796575607,
   "بعيدده": 1796575607,
-  "كينسسكي": 1796575607
+  "كينسسكي": 1796575974,
+  "يبدو منزعجا": 1796575980,
+  "منزعجا": 1796575980,
+  "الخروج": 1796575980,
+  "يبعددها كينسسكي": 1796575974,
+  "ينففذ": 1796575974,
+  "يبعددها": 1796575974,
+  "يشتكي بعد": 1796575970,
+  "يشتكي": 1796575970,
+  "التبديل": 1796575970,
+  "خروج اردا": 1796575965,
+  "دخول دومفريس": 1796575965,
+  "دومفريس": 1796575965,
+  "عرضيهه كالافييوري": 1796575950,
+  "تبععد وتخرج": 1796575950,
+  "ركنييهه للغنارز": 1796575950,
+  "عرضيهه": 1796575950,
+  "كالافييوري": 1796575950,
+  "تبععد": 1796575950,
+  "قاددمم": 1796575941,
+  "تصويببهه غابرييل": 1796575937,
+  "وتصصدي كينسسكي": 1796575937,
+  "تصويببهه": 1796575937,
+  "غابرييل": 1796575937,
+  "وتصصدي": 1796575937,
+  "تسديده ويليامز": 1796575900,
+  "تسديده": 1796575900,
+  "ويليامز": 1796575900
  },
  "match_glossary": {
   "Lewis Koumas": 1796479059.5744302,
@@ -958,14 +958,6 @@
   "Tottenham Hotspur Stadium": 1796574999.1300547
  },
  "parent_en": {
-  "394152": "Goal replay for Gavi",
-  "394154": "Cancelo pushes for a second goal  • Cancelo tries for a second with a shot that drifts just wide of the target.",
-  "394155": "First-half stoppage time announced  • 3 minutes of added time at the end of the first half.",
-  "394156": "Half-time lead for Barcelona against Celta Vigo  • Barcelona lead Celta Vigo 1-0 at the break in La Liga round 15. ⚽ Pablo Gavi scored the o",
-  "394158": "Second half underway at Camp Nou",
-  "394159": "Substitutions made in the match  • Mateo Kovačić came off injured alongside Iliman Ndiaye, replaced by Ayyoub Bouaddi and Phil Foden",
-  "394160": "Barcelona miss second chance  • Barcelona missed a chance for a second goal.",
-  "394161": "Pedri is on the way  • Pedri is coming.",
   "394162": "Raphinha is also involved.",
   "394163": "Substitutions at 55'  • Raphinha and Pedri come on for Jesus and Gavi.",
   "394164": "Easy finish for Fermín",
@@ -1157,69 +1149,17 @@
   "394383": "Vini penalty appeal waved away  • Vini appealed for a penalty, but the referee waved play on.",
   "394384": "Vinícius falls short  • Vinícius suffered a setback.",
   "394385": "Dean Huijsen denies the second  • Dean Huijsen clears away to prevent the second goal.",
-  "394386": "Dangerous effort from Williams and a world-class save by Howson  • Williams fired a dangerous shot that was denied by a world-class save fro"
+  "394386": "Dangerous effort from Williams and a world-class save by Howson  • Williams fired a dangerous shot that was denied by a world-class save fro",
+  "394387": "Williams fires a shot",
+  "394388": "Gabriel shot and Kinski save",
+  "394389": "Mbappé incoming  • Mbappé is on his way",
+  "394391": "Calafiori cross cleared for a corner  • Calafiori's cross was cleared out for a Gunners corner.",
+  "394392": "Ardan and Vinícius off, Dumfries and Mbappé on",
+  "394393": "Vinícius frustration after substitution  • Vinícius complained following his substitution.",
+  "394394": "Rice delivery cleared  • Rice takes the corner, but Kensicki clears it away.",
+  "394395": "Vinícius frustrated after being substituted  • Vinícius looked visibly upset as he left the pitch."
  },
  "sent_recent": {
-  "394169": {
-   "msg_id": 17564,
-   "is_media": false,
-   "src_hash": "fa2c7b96894d",
-   "body_hash": "7fec07389c85"
-  },
-  "394170": {
-   "msg_id": 17565,
-   "is_media": false,
-   "src_hash": "482a6c3eef21",
-   "body_hash": "f0f03c72ce6c"
-  },
-  "394171": {
-   "msg_id": 17566,
-   "is_media": false,
-   "src_hash": "38e36c422dc7",
-   "body_hash": "f643c985420a"
-  },
-  "394172": {
-   "msg_id": 17567,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394173": {
-   "msg_id": 17568,
-   "is_media": false,
-   "src_hash": "254419c94e11",
-   "body_hash": "5f4c54f68bd2"
-  },
-  "394174": {
-   "msg_id": 17569,
-   "is_media": true,
-   "src_hash": "5d1ed80cade6",
-   "body_hash": "2846d8964269"
-  },
-  "394175": {
-   "msg_id": 17570,
-   "is_media": true,
-   "src_hash": "ebacfb2cf7cb",
-   "body_hash": "623d2157bd2a"
-  },
-  "394176": {
-   "msg_id": 17571,
-   "is_media": false,
-   "src_hash": "ca51453d7e2f",
-   "body_hash": "17d72c32b62f"
-  },
-  "394177": {
-   "msg_id": 17572,
-   "is_media": true,
-   "src_hash": "09051081f0cc",
-   "body_hash": "53f089bbe935"
-  },
-  "394180": {
-   "msg_id": 17575,
-   "is_media": false,
-   "src_hash": "1cd578d6efc7",
-   "body_hash": "86ff9bed1ca8"
-  },
   "394181": {
    "msg_id": 17576,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "9e9276f9b9dd",
    "body_hash": "37fcfdca6c89"
+  },
+  "394387": {
+   "msg_id": 17787,
+   "is_media": true,
+   "src_hash": "6aa12bde4de4",
+   "body_hash": "b1d4dba69e8b"
+  },
+  "394388": {
+   "msg_id": 17788,
+   "is_media": false,
+   "src_hash": "225759d3c369",
+   "body_hash": "77e7c81bba2b"
+  },
+  "394389": {
+   "msg_id": 17789,
+   "is_media": false,
+   "src_hash": "b3a4e50436a5",
+   "body_hash": "d37c4a2631d3"
+  },
+  "394390": {
+   "msg_id": 17790,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394391": {
+   "msg_id": 17791,
+   "is_media": false,
+   "src_hash": "7c34017b413e",
+   "body_hash": "60bc4b711a50"
+  },
+  "394392": {
+   "msg_id": 17792,
+   "is_media": false,
+   "src_hash": "145b9447c672",
+   "body_hash": "9dc6e9c153b5"
+  },
+  "394393": {
+   "msg_id": 17793,
+   "is_media": false,
+   "src_hash": "66f5dd0e75f2",
+   "body_hash": "3dd51d46d0a6"
+  },
+  "394394": {
+   "msg_id": 17794,
+   "is_media": false,
+   "src_hash": "23e8fa7835e3",
+   "body_hash": "ca38742c618f"
+  },
+  "394395": {
+   "msg_id": 17795,
+   "is_media": true,
+   "src_hash": "93407d2184fd",
+   "body_hash": "b59a234cc302"
+  },
+  "394396": {
+   "msg_id": 17796,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
