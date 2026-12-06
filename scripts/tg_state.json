@@ -1,16 +1,6 @@
 {
- "offside": 394631,
+ "offside": 394636,
  "seen": [
-  "42fc58613256",
-  "287b3cf4bb65",
-  "9de18c50f558",
-  "8d76ac2247db",
-  "584070ceb50a",
-  "749d9f99db5f",
-  "08f278aa658d",
-  "b1710d043355",
-  "d37470de9887",
-  "41e643b6ec91",
   "a646ca3a2c8c",
   "93f68850002a",
   "bae1260f0235",
@@ -300,17 +290,22 @@
   "92bbc2dc7638",
   "c166bbaedffe",
   "0208ead9cdcc",
-  "f6ebfaf90660"
+  "f6ebfaf90660",
+  "1c37ae0c87a9",
+  "7b809b26feda",
+  "510e88e1a359",
+  "79979c9fde22",
+  "36000692955a",
+  "237742f8f5d5",
+  "3a7fc44e16a1",
+  "735adc4ba776",
+  "7ccf9e4473cd",
+  "e10639ac7a4c"
  ],
  "seo_msg": 18025,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394420": 17822,
-  "394421": 17823,
-  "394422": 17824,
-  "394423": 17825,
-  "394424": 17826,
   "394425": 17827,
   "394426": 17828,
   "394427": 17831,
@@ -505,7 +500,12 @@
   "394628": 18036,
   "394629": 18037,
   "394630": 18038,
-  "394631": 18039
+  "394631": 18039,
+  "394632": 18040,
+  "394633": 18041,
+  "394634": 18042,
+  "394635": 18043,
+  "394636": 18044
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 43,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
+   "ok": 19,
    "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,35 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غليسون بريمر": 1796583107,
-  "نهايه": 1796595992,
-  "بدايه المباراه": 1796587619,
-  "منقوله عبر": 1796586688,
-  "فارس عوض": 1796586688,
-  "سان سيرو": 1796586688,
-  "بدايه": 1796591495,
-  "الجوله الخامسه": 1796594833,
-  "احمد البلوشي": 1796587619,
-  "طيران الرياض": 1796587619,
-  "يشاهد مباراه": 1796587597,
-  "يشاهد": 1796587597,
-  "وبارما": 1796587597,
-  "المدرجات": 1796587597,
-  "اسيسست كانغ": 1796587928,
-  "مارك بوبييل": 1796587926,
-  "بوبييل": 1796587926,
-  "مدريد": 1796594788,
-  "رياال": 1796594788,
-  "بيبي الفاريز": 1796588281,
-  "الفاريز": 1796588281,
-  "يجد صعوبه": 1796588281,
-  "فهم بعض": 1796588281,
-  "المباريات الاخيره": 1796588281,
-  "صعوبه": 1796588281,
-  "مارك بوبيل": 1796594833,
-  "بوبيل": 1796588212,
-  "فلورنتينو بيريز": 1796588206,
-  "فلورنتينو": 1796588206,
   "بيريز": 1796588206,
   "اقاله": 1796588206,
   "روبرتو مانشيني": 1796588484,
@@ -607,7 +578,7 @@
   "الثاالث": 1796590286,
   "جوناثان دايفيد": 1796590886,
   "الزلزولي": 1796595701,
-  "عبد الصمد": 1796595701,
+  "عبد الصمد": 1796596943,
   "نيلسون ديوسا": 1796592107,
   "الصمد": 1796595701,
   "نيلسون": 1796592107,
@@ -753,14 +724,43 @@
   "خوض شوط": 1796596585,
   "كامل بعشره": 1796596585,
   "لاعبين امام": 1796596585,
-  "لكننا قدمنا": 1796596585
+  "لكننا قدمنا": 1796596585,
+  "هذا البلد": 1796596949,
+  "النادي الاكبر": 1796596949,
+  "وسنذهب يوم": 1796596949,
+  "الاربعاء لتمثيل": 1796596949,
+  "المسابقات الاوروبيه": 1796596949,
+  "احترام": 1796596949,
+  "اشعر بنشوه": 1796596943,
+  "انا متعب": 1796596943,
+  "ولا استطيع": 1796596943,
+  "التفكير الان": 1796596943,
+  "حدث كان": 1796596943,
+  "يفضل البعض": 1796596937,
+  "سلام زايف": 1796596937,
+  "اما انا": 1796596937,
+  "فافضل الحديث": 1796596937,
+  "البعض": 1796596937,
+  "العيش": 1796596937,
+  "قرارا ساذجا": 1796596931,
+  "الذي ارتكب": 1796596931,
+  "المخالفه يلعب": 1796596931,
+  "لاستمر حكم": 1796596931,
+  "تقنيه الفيديو": 1796596931,
+  "احتساء قهوته": 1796596931,
+  "ربما تلقي": 1796596923,
+  "بعدم انذار": 1796596923,
+  "بيرينغير قبل": 1796596923,
+  "لقد ارتكب": 1796596923,
+  "شاب وواعد": 1796596923,
+  "وسيحصل قريبا": 1796596923
  },
  "match_glossary": {
   "Senne Lammens": 1796494586.8375716,
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796596292.5713816,
+  "Real Madrid": 1796596951.2474895,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -928,7 +928,7 @@
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
-  "José Mourinho": 1796596596.5573063,
+  "José Mourinho": 1796596951.2474895,
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
@@ -939,7 +939,7 @@
   "Disallowed Atlético Madrid": 1796590628.805696,
   "Marc Bobel": 1796590890.627823,
   "Lee Kang-in": 1796594835.643136,
-  "Abde Ezzalzouli": 1796595704.0430644,
+  "Abde Ezzalzouli": 1796596945.6585178,
   "Nelson Deossa": 1796592142.2306514,
   "Pablo Fornals": 1796592142.2306514,
   "Cucho Hernández": 1796591852.062392,
@@ -958,11 +958,6 @@
   "Diego Simeone": 1796595708.3439982
  },
  "parent_en": {
-  "394413": "Maddison booked for heavy challenge  • James Maddison received a yellow card following a strong challenge on the Norwegian player.",
-  "394415": "Athletic Bilbao penalty appeal",
-  "394416": "He's back  • He's back.",
-  "394418": "North London Derby goalless at the half-hour  • Tottenham Hotspur 0-0 Arsenal in the 30th minute.",
-  "394419": "Iñaki Williams delivers a poor cross.",
   "394420": "Juventus host Udinese in Serie A clash  • Juventus face Udinese in round 14 of Serie A at Allianz Stadium. • The match is broadcast live on ",
   "394421": "Rüdiger injury  • Antonio Rüdiger has sustained an injury.",
   "394422": "back.",
@@ -1157,39 +1152,14 @@
   "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only ",
   "394629": "José Mourinho reflects on second-half performance  • José Mourinho praised his team's incredible second-half effort, noting the difficulty o",
   "394630": "José Mourinho on the La Liga title race  • José Mourinho suggested the title race might have been over before it even started.",
-  "394631": "José Mourinho vows title fight until the end  • José Mourinho confirmed the team will keep fighting for the La Liga title until it is mathem"
+  "394631": "José Mourinho vows title fight until the end  • José Mourinho confirmed the team will keep fighting for the La Liga title until it is mathem",
+  "394632": "José Mourinho questions referee after match  • José Mourinho claimed the referee may have been instructed not to book Berenguer before he co",
+  "394633": "José Mourinho slams refereeing after red card decision  • José Mourinho described the decision to send off Tchouaméni as very naive. • He cl",
+  "394634": "José Mourinho speaks out on truth and peace  • José Mourinho stated that some people prefer to live in a false and corrupt peace, while he p",
+  "394635": "Abde Ezzalzouli reacts to historic six-goal haul  • Abde Ezzalzouli: \"I feel euphoric and exhausted, I can't even think right now, but what ",
+  "394636": "José Mourinho slams lack of respect for Real Madrid  • José Mourinho claimed there is no respect for Real Madrid in the country and describe"
  },
  "sent_recent": {
-  "394420": {
-   "msg_id": 17822,
-   "is_media": false,
-   "src_hash": "5ba9f6dce059",
-   "body_hash": "92bb6509b359"
-  },
-  "394421": {
-   "msg_id": 17823,
-   "is_media": false,
-   "src_hash": "a689484e55c4",
-   "body_hash": "387f20d09b34"
-  },
-  "394422": {
-   "msg_id": 17824,
-   "is_media": false,
-   "src_hash": "s:89b36c098648",
-   "body_hash": "s:61bb8d29b5be"
-  },
-  "394423": {
-   "msg_id": 17825,
-   "is_media": false,
-   "src_hash": "3f8da4affed1",
-   "body_hash": "4a5401e982cb"
-  },
-  "394424": {
-   "msg_id": 17826,
-   "is_media": false,
-   "src_hash": "ffb3367beaca",
-   "body_hash": "787b47681b63"
-  },
   "394425": {
    "msg_id": 17827,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "0208ead9cdcc",
    "body_hash": "f6ebfaf90660"
+  },
+  "394632": {
+   "msg_id": 18040,
+   "is_media": true,
+   "src_hash": "1c37ae0c87a9",
+   "body_hash": "7b809b26feda"
+  },
+  "394633": {
+   "msg_id": 18041,
+   "is_media": true,
+   "src_hash": "510e88e1a359",
+   "body_hash": "79979c9fde22"
+  },
+  "394634": {
+   "msg_id": 18042,
+   "is_media": true,
+   "src_hash": "36000692955a",
+   "body_hash": "237742f8f5d5"
+  },
+  "394635": {
+   "msg_id": 18043,
+   "is_media": true,
+   "src_hash": "3a7fc44e16a1",
+   "body_hash": "735adc4ba776"
+  },
+  "394636": {
+   "msg_id": 18044,
+   "is_media": true,
+   "src_hash": "7ccf9e4473cd",
+   "body_hash": "e10639ac7a4c"
   }
  },
  "daily_clubs": {
