@@ -1,8 +1,6 @@
 {
- "offside": 394236,
+ "offside": 394237,
  "seen": [
-  "b831864789a0",
-  "d34a29fc7a44",
   "bc2e1f35f414",
   "1b672de8cc3c",
   "62dde4e2d0c1",
@@ -300,13 +298,14 @@
   "f8c4b33e1e26",
   "67838c59f8e1",
   "60a7ec1bbba7",
-  "79411218b600"
+  "79411218b600",
+  "c6032063018d",
+  "d9982a9efe07"
  ],
  "seo_msg": 17624,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394017": 17412,
   "394018": 17413,
   "394019": 17414,
   "394020": 17415,
@@ -505,7 +504,8 @@
   "394233": 17630,
   "394234": 17631,
   "394235": 17632,
-  "394236": 17634
+  "394236": 17634,
+  "394237": 17635
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "علي سيلتا": 1796503577,
-  "غارسيا": 1796507525,
-  "تصدي غارسيا": 1796502693,
-  "تصدي روعه": 1796502688,
-  "خوان ينقذ": 1796502688,
   "غارسيا يتصدي": 1796502685,
   "لكن يلغي": 1796502681,
   "التعاادل": 1796502681,
@@ -730,7 +725,7 @@
   "ستكون مباراه": 1796510782,
   "فهم فريق": 1796510782,
   "مستعدون": 1796510782,
-  "لمواجهه": 1796510782,
+  "لمواجهه": 1796559978,
   "ستكون": 1796510782,
   "خافي ميغيل": 1796553692,
   "تشير جميع": 1796553692,
@@ -753,11 +748,14 @@
   "مباراه متتاليه": 1796559710,
   "حقق هذا": 1796559710,
   "الرقم بين": 1796559710,
-  "وظل صامدا": 1796559710
+  "وظل صامدا": 1796559710,
+  "عوده روميرو": 1796559978,
+  "قايمه": 1796559978,
+  "ولوكمان": 1796559978,
+  "روميرو": 1796559978,
+  "وبوبيل": 1796559978
  },
  "match_glossary": {
-  "Alexandre Mendy": 1796404584.6827595,
-  "Théo Bongonda": 1796404584.6827595,
   "Yasser Al-Zahrani": 1796404907.723447,
   "Liga Player": 1796404907.723447,
   "Oula Park": 1796405506.1089344,
@@ -955,10 +953,11 @@
   "Jules Koundé": 1796510784.9659038,
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
-  "Kylian Mbappé": 1796559085.6797009
+  "Kylian Mbappé": 1796559085.6797009,
+  "Atlético Madrid": 1796559981.46428,
+  "Real Betis": 1796559981.46428
  },
  "parent_en": {
-  "394006": "Inter Milan concede first against Frosinone  • Frosinone opened the scoring against Inter Milan through Faris Moumbagna",
   "394007": "Early goal conceded  • They conceded in the 1st minute.",
   "394008": "Goal for Bruno  ⚽ Bruno scored.",
   "394009": "Manchester United score third  • Manchester United scored their third goal.",
@@ -1157,15 +1156,10 @@
   "394233": "Pedri doubtful for Manchester City clash  • Javi Miguel reports that even if Pedri's injury is minor, facing Manchester City looks difficult",
   "394234": "Marc Bernal lined up for Manchester City return  • Javi Miguel reports that all signs point to Marc Bernal returning against Manchester City",
   "394235": "Raphinha chases Pichichi crown  • Kylian Mbappé won the Pichichi trophy last season with 25 goals. • Raphinha has already reached 21 goals t",
-  "394236": "Barcelona equal Aston Villa record  • Barcelona matched Aston Villa's all-time record of 51 consecutive league games without a draw, a miles"
+  "394236": "Barcelona equal Aston Villa record  • Barcelona matched Aston Villa's all-time record of 51 consecutive league games without a draw, a miles",
+  "394237": "Atlético Madrid squad named to face Real Betis  • Atlético Madrid have announced their squad to face Real Betis, with Sørloth and Lookman mi"
  },
  "sent_recent": {
-  "394017": {
-   "msg_id": 17412,
-   "is_media": false,
-   "src_hash": "4cad8f46e991",
-   "body_hash": "00a171ad3f16"
-  },
   "394018": {
    "msg_id": 17413,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "60a7ec1bbba7",
    "body_hash": "79411218b600"
+  },
+  "394237": {
+   "msg_id": 17635,
+   "is_media": true,
+   "src_hash": "c6032063018d",
+   "body_hash": "d9982a9efe07"
   }
  },
  "daily_clubs": {
