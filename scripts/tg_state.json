@@ -1,14 +1,6 @@
 {
- "offside": 394543,
+ "offside": 394547,
  "seen": [
-  "01be26b04dff",
-  "2e777c87da88",
-  "8eb6868c090d",
-  "e16db830f996",
-  "314d5f518766",
-  "57043bc9f15b",
-  "876fce4ddc95",
-  "80f5a9a5d30b",
   "3ed472c14b91",
   "56ba7392b9b8",
   "251b15feddef",
@@ -300,16 +292,20 @@
   "9d3c5feb43a8",
   "5e82954d9fbf",
   "48593e986b11",
-  "a565af5de1d0"
+  "a565af5de1d0",
+  "c33bba81e1b3",
+  "17ed11ebc19a",
+  "86087bd40edd",
+  "70a74a83eb45",
+  "02cc06b145ec",
+  "f1f6012ff8ea",
+  "42c48b40da79",
+  "a845b4b05793"
  ],
  "seo_msg": 17928,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394330": 17730,
-  "394331": 17731,
-  "394333": 17732,
-  "394334": 17733,
   "394335": 17734,
   "394336": 17735,
   "394337": 17738,
@@ -505,7 +501,11 @@
   "394539": 17944,
   "394540": 17945,
   "394542": 17946,
-  "394543": 17947
+  "394543": 17947,
+  "394544": 17948,
+  "394545": 17949,
+  "394546": 17950,
+  "394547": 17951
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 6
+   "ok": 52,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 44
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 18,
-   "fail": 37
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "تببعد": 1796579550,
-  "راييس": 1796579550,
-  "خروج كالافيوري": 1796579546,
   "ميكيل ميرينو": 1796579546,
   "كالافيوري": 1796579546,
   "ميكيل": 1796579546,
@@ -596,7 +593,7 @@
   "غابرييل ماغالايس": 1796581583,
   "غابرييل": 1796580489,
   "ماغالايس": 1796580489,
-  "اسيسست": 1796587928,
+  "اسيسست": 1796589424,
   "ماجالييش يعود": 1796580477,
   "راسسييهه يعود": 1796580477,
   "بها بالقلعه": 1796580477,
@@ -682,11 +679,11 @@
   "الحسره": 1796581648,
   "نهايه ديربي": 1796581592,
   "ديربي": 1796581592,
-  "الجوله الرابعه": 1796586688,
+  "الجوله الرابعه": 1796589389,
   "تشكيله ايه": 1796581919,
   "تشكيله": 1796583093,
   "الرسميه": 1796583093,
-  "بارما": 1796581919,
+  "بارما": 1796589389,
   "الحفاظ علي": 1796581912,
   "نظافه شباكه": 1796581912,
   "خلال اخر": 1796581912,
@@ -718,7 +715,7 @@
   "نهايه المباراه": 1796583107,
   "كريستيان كاباسيلي": 1796583107,
   "غليسون بريمر": 1796583107,
-  "نهايه": 1796583107,
+  "نهايه": 1796589389,
   "بدايه المباراه": 1796587619,
   "منقوله عبر": 1796586688,
   "فارس عوض": 1796586688,
@@ -734,8 +731,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796587904,
-  "رياال": 1796587904,
+  "مدريد": 1796589396,
+  "رياال": 1796589396,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -753,11 +750,12 @@
   "سواله بشان": 1796588484,
   "وثيقه ادانه": 1796588484,
   "هذه ليست": 1796588484,
-  "روبرتو": 1796588484
+  "روبرتو": 1796588484,
+  "جوليانو": 1796589420,
+  "الجوله": 1796589389,
+  "الرابعه": 1796589389
  },
  "match_glossary": {
-  "Nico Elvedi": 1796490693.756862,
-  "Lukas Nmecha": 1796491092.314102,
   "Amine Adli": 1796490171.7118566,
   "Stadio Benito Stirpe": 1796491526.887223,
   "Late Aston Villa": 1796491200.5950139,
@@ -838,8 +836,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796588277.416642,
-  "Real Betis": 1796588277.416642,
+  "Atlético Madrid": 1796589397.545975,
+  "Real Betis": 1796589397.545975,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -955,13 +953,11 @@
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796588209.126535,
-  "Premier League's": 1796588487.057649
+  "Premier League's": 1796588487.057649,
+  "Jonathan David": 1796589425.3868725,
+  "Giuliano Simeone": 1796589421.2956796
  },
  "parent_en": {
-  "394311": "Courtois makes vital save  • Courtois pulled off a crucial save.",
-  "394316": "Everton second goal  • The complete build-up to the second goal for Everton.",
-  "394317": "Bashiru red card  • Fisayo Dele-Bashiru was sent off.",
-  "394319": "Camavinga booked  • Camavinga received a yellow card.",
   "394321": "Vinícius' dangerous chance for Madrid ends in clash with the keeper",
   "394323": "Fulham draw level with Everton  • Fulham scored their second goal against Everton, making it 2-2.",
   "394324": "TITI",
@@ -1157,33 +1153,13 @@
   "394539": "Florentino Pérez considers sacking José Mourinho",
   "394540": "Atlético Madrid lead Real Betis early  • Marc Pubill scored the opening goal for Atlético Madrid in the 6th minute, assisted by Kang-in Lee ",
   "394542": "Real Madrid president perplexed by José Mourinho decisions  • Real Madrid president finds it hard to understand some of José Mourinho's rece",
-  "394543": "Roberto Mancini responds to Premier League charges against Manchester City  • Roberto Mancini on the Premier League's document condemning Ma"
+  "394543": "Roberto Mancini responds to Premier League charges against Manchester City  • Roberto Mancini on the Premier League's document condemning Ma",
+  "394544": "Half-time stalemate in Serie A  • AC Milan 0-0 Parma at the break in round 14",
+  "394545": "Atlético Madrid double lead against Real Betis  • Second goal for Atlético Madrid against Real Betis [2-0]",
+  "394546": "Giuliano Simeone",
+  "394547": "Jonathan David assist  • Jonathan David provided an assist"
  },
  "sent_recent": {
-  "394330": {
-   "msg_id": 17730,
-   "is_media": false,
-   "src_hash": "7e108aa1e6e4",
-   "body_hash": "f0f613dfc7a3"
-  },
-  "394331": {
-   "msg_id": 17731,
-   "is_media": false,
-   "src_hash": "53dd92762da1",
-   "body_hash": "3399a5768cc5"
-  },
-  "394333": {
-   "msg_id": 17732,
-   "is_media": false,
-   "src_hash": "bf65db28321f",
-   "body_hash": "18dd00897725"
-  },
-  "394334": {
-   "msg_id": 17733,
-   "is_media": true,
-   "src_hash": "2f7230fdce21",
-   "body_hash": "e23b581246c0"
-  },
   "394335": {
    "msg_id": 17734,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "48593e986b11",
    "body_hash": "a565af5de1d0"
+  },
+  "394544": {
+   "msg_id": 17948,
+   "is_media": true,
+   "src_hash": "c33bba81e1b3",
+   "body_hash": "17ed11ebc19a"
+  },
+  "394545": {
+   "msg_id": 17949,
+   "is_media": false,
+   "src_hash": "86087bd40edd",
+   "body_hash": "70a74a83eb45"
+  },
+  "394546": {
+   "msg_id": 17950,
+   "is_media": false,
+   "src_hash": "02cc06b145ec",
+   "body_hash": "f1f6012ff8ea"
+  },
+  "394547": {
+   "msg_id": 17951,
+   "is_media": false,
+   "src_hash": "42c48b40da79",
+   "body_hash": "a845b4b05793"
   }
  },
  "daily_clubs": {
