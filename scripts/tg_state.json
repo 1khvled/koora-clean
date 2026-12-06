@@ -1,12 +1,6 @@
 {
- "offside": 394376,
+ "offside": 394378,
  "seen": [
-  "4c54f2a324c5",
-  "abd6deaa2428",
-  "9637aba532e3",
-  "1768cb2cfbb2",
-  "239991dffa86",
-  "5db001653786",
   "4ae397cf92ab",
   "ebe023ac84b5",
   "26b6f3080618",
@@ -300,17 +294,18 @@
   "122b8d0de8fe",
   "57e58dda398a",
   "2722fb2e5872",
-  "2f9e60e694b3"
+  "2f9e60e694b3",
+  "7a9240867377",
+  "1a7e707a2b2a",
+  "01be26b04dff",
+  "2e777c87da88",
+  "8eb6868c090d",
+  "e16db830f996"
  ],
  "seo_msg": 17763,
  "last_promo": 1796559087.959637,
- "post_retry": {
-  "394374": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "394158": 17554,
-  "394159": 17555,
-  "394160": 17556,
   "394161": 17557,
   "394162": 17558,
   "394163": 17559,
@@ -507,7 +502,10 @@
   "394372": 17771,
   "394373": 17772,
   "394375": 17773,
-  "394376": 17774
+  "394376": 17774,
+  "394374": 17775,
+  "394377": 17776,
+  "394378": 17777
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -515,31 +513,31 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 11
+   "ok": 44,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 37
+   "fail": 38
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
@@ -556,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله الثانيه": 1796574409,
-  "عصام عبده": 1796568379,
-  "فيلتنيس ارينا": 1796568379,
-  "صصددها هوررنتيششك": 1796568842,
-  "صصددها": 1796568842,
-  "هوررنتيششك": 1796568842,
   "وتددخخل": 1796568842,
   "جول \r\n\r\nهيوومم": 1796568838,
   "هيوومم": 1796568838,
@@ -609,7 +601,7 @@
   "علي الانذار": 1796569619,
   "يوم كارثي": 1796569619,
   "لعمار ديديتش": 1796569619,
-  "الدقيقه": 1796575105,
+  "الدقيقه": 1796575292,
   "ديربي تاين": 1796569889,
   "كاد التعادل": 1796570217,
   "ويلوك بالكعب": 1796570217,
@@ -650,7 +642,7 @@
   "فيسايو": 1796571674,
   "باشيرو": 1796571674,
   "انذذار نييكوو": 1796572170,
-  "انذذار": 1796572170,
+  "انذذار": 1796575301,
   "نييكوو": 1796572170,
   "ويليياممز": 1796572170,
   "روديغير": 1796572137,
@@ -755,7 +747,13 @@
   "بدايه": 1796574997,
   "تقدم مستحق": 1796574975,
   "مستحق": 1796574975,
-  "للباسك": 1796574975
+  "للباسك": 1796574975,
+  "اسسبيي يححممي": 1796575328,
+  "اسسبيي": 1796575328,
+  "يححممي": 1796575328,
+  "انذذار علي": 1796575301,
+  "برادووس": 1796575301,
+  "الددكه": 1796575301
  },
  "match_glossary": {
   "Lewis Koumas": 1796479059.5744302,
@@ -839,7 +837,7 @@
   "Brandon Thomas-Asante": 1796494586.8375716,
   "Joshua Zirkzee": 1796495226.2413132,
   "Dangerous Zirkzee": 1796495226.2413132,
-  "Real Madrid": 1796575134.3187778,
+  "Real Madrid": 1796575296.88217,
   "Inter Milan's": 1796496709.4894137,
   "Bart Verbruggen": 1796496104.260954,
   "Morgan Gibbs-White": 1796496407.318753,
@@ -908,7 +906,7 @@
   "Hill Dickinson Stadium": 1796565708.6596704,
   "Alberto Perreiro": 1796566005.7717972,
   "Stadio Olimpico": 1796566001.5149078,
-  "Athletic Bilbao": 1796575134.3187778,
+  "Athletic Bilbao": 1796575296.88217,
   "Tijjani Noslin": 1796572616.5588756,
   "Davide Frattesi": 1796566640.7964375,
   "Lewis Hall": 1796566636.159169,
@@ -960,9 +958,6 @@
   "Tottenham Hotspur Stadium": 1796574999.1300547
  },
  "parent_en": {
-  "394140": "Penalty awarded to Manchester City",
-  "394141": "Manchester City take the lead against Brentford  • Erling Haaland scored the first goal for Manchester City against Brentford from the penal",
-  "394143": "Gavi",
   "394145": "Barcelona goal  • Barcelona scored the first goal",
   "394146": "Gavi screamer finds the back of the net  • Gavi unleashed a thunderous strike into the net.",
   "394147": "Long-range strike finds the net  • Scored from outside the area.",
@@ -1159,27 +1154,12 @@
   "394372": "Real Madrid draw",
   "394373": "Disastrous error from Cillessen  • Cillessen made a disastrous mistake.",
   "394375": "Real Madrid level against Athletic Bilbao  • Dean Huijsen scored in the 56th minute to make it 1-1 for Real Madrid against Athletic Bilbao.",
-  "394376": "Goal replay"
+  "394376": "Goal replay",
+  "394374": "Athletic Bilbao and Real Madrid level  • Athletic Bilbao 1-1 Real Madrid in the 56th minute.",
+  "394377": "Yellow card from the bench for Prados",
+  "394378": "Essbi on the defensive"
  },
  "sent_recent": {
-  "394158": {
-   "msg_id": 17554,
-   "is_media": false,
-   "src_hash": "ea577c0beffd",
-   "body_hash": "dd481a1d27eb"
-  },
-  "394159": {
-   "msg_id": 17555,
-   "is_media": true,
-   "src_hash": "fb322241c136",
-   "body_hash": "82efbd6705f9"
-  },
-  "394160": {
-   "msg_id": 17556,
-   "is_media": false,
-   "src_hash": "d93f72ee89d1",
-   "body_hash": "98831ae104e1"
-  },
   "394161": {
    "msg_id": 17557,
    "is_media": false,
@@ -2361,6 +2341,24 @@
    "is_media": true,
    "src_hash": "2722fb2e5872",
    "body_hash": "2f9e60e694b3"
+  },
+  "394374": {
+   "msg_id": 17775,
+   "is_media": false,
+   "src_hash": "7a9240867377",
+   "body_hash": "1a7e707a2b2a"
+  },
+  "394377": {
+   "msg_id": 17776,
+   "is_media": false,
+   "src_hash": "01be26b04dff",
+   "body_hash": "2e777c87da88"
+  },
+  "394378": {
+   "msg_id": 17777,
+   "is_media": false,
+   "src_hash": "8eb6868c090d",
+   "body_hash": "e16db830f996"
   }
  },
  "daily_clubs": {
