@@ -1,14 +1,6 @@
 {
- "offside": 394548,
+ "offside": 394552,
  "seen": [
-  "251b15feddef",
-  "36263e0a97fb",
-  "cdcceeaca914",
-  "7af6fd63f19d",
-  "25febabd3209",
-  "2aa29562a9b5",
-  "9e9276f9b9dd",
-  "37fcfdca6c89",
   "6aa12bde4de4",
   "b1d4dba69e8b",
   "225759d3c369",
@@ -300,16 +292,20 @@
   "42c48b40da79",
   "a845b4b05793",
   "fdd054186cca",
-  "b1f8e2757575"
+  "b1f8e2757575",
+  "bdef3fd4511d",
+  "3a7afed51e8e",
+  "s:8591695cef67",
+  "s:7f429f684043",
+  "bb1d36598747",
+  "a5167f5a11cd",
+  "26d4c097f4c6",
+  "d6daa0d71a80"
  ],
  "seo_msg": 17953,
  "last_promo": 1796559087.959637,
  "post_retry": {},
  "msgmap": {
-  "394336": 17735,
-  "394337": 17738,
-  "394338": 17739,
-  "394339": 17740,
   "394340": 17741,
   "394341": 17742,
   "394342": 17743,
@@ -505,7 +501,11 @@
   "394545": 17949,
   "394546": 17950,
   "394547": 17951,
-  "394548": 17952
+  "394548": 17952,
+  "394549": 17955,
+  "394550": 17956,
+  "394551": 17957,
+  "394552": 17958
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796559087.959637,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261206",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 53,
-   "fail": 7
+   "ok": 46,
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
+   "ok": 12,
    "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ميكيل ميرينو": 1796579546,
-  "كالافيوري": 1796579546,
-  "ميكيل": 1796579546,
-  "ميرينو": 1796579546,
-  "كاددت توننالي": 1796579528,
   "لكن تباطا": 1796579528,
   "تباطا": 1796581287,
   "التسديدد": 1796579528,
@@ -593,7 +588,7 @@
   "غابرييل ماغالايس": 1796581583,
   "غابرييل": 1796580489,
   "ماغالايس": 1796580489,
-  "اسيسست": 1796589424,
+  "اسيسست": 1796589984,
   "ماجالييش يعود": 1796580477,
   "راسسييهه يعود": 1796580477,
   "بها بالقلعه": 1796580477,
@@ -731,8 +726,8 @@
   "اسيسست كانغ": 1796587928,
   "مارك بوبييل": 1796587926,
   "بوبييل": 1796587926,
-  "مدريد": 1796589396,
-  "رياال": 1796589396,
+  "مدريد": 1796589976,
+  "رياال": 1796589976,
   "بيبي الفاريز": 1796588281,
   "الفاريز": 1796588281,
   "يجد صعوبه": 1796588281,
@@ -753,10 +748,14 @@
   "روبرتو": 1796588484,
   "جوليانو": 1796589682,
   "الجوله": 1796589389,
-  "الرابعه": 1796589389
+  "الرابعه": 1796589389,
+  "هيكتور": 1796589990,
+  "هيكتور بيليرين": 1796589990,
+  "بيليرين": 1796589990,
+  "اسيسست هيكتور": 1796589984,
+  "بيليريين": 1796589984
  },
  "match_glossary": {
-  "Amine Adli": 1796490171.7118566,
   "Stadio Benito Stirpe": 1796491526.887223,
   "Late Aston Villa": 1796491200.5950139,
   "Brian Mbeumo": 1796491150.8061993,
@@ -836,8 +835,8 @@
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796574677.849987,
-  "Atlético Madrid": 1796589737.6197128,
-  "Real Betis": 1796589737.6197128,
+  "Atlético Madrid": 1796590056.3085153,
+  "Real Betis": 1796590056.3085153,
   "Confirmed Everton": 1796561487.318653,
   "Newcastle United": 1796582347.4821415,
   "Key Barcelona": 1796563601.1521828,
@@ -955,13 +954,10 @@
   "Florentino Pérez": 1796588209.126535,
   "Premier League's": 1796588487.057649,
   "Jonathan David": 1796589737.6197128,
-  "Giuliano Simeone": 1796589737.6197128
+  "Giuliano Simeone": 1796589737.6197128,
+  "Hector Bellerin": 1796590056.3085153
  },
  "parent_en": {
-  "394323": "Fulham draw level with Everton  • Fulham scored their second goal against Everton, making it 2-2.",
-  "394324": "TITI",
-  "394325": "Shea Charles assist  • Shea Charles provided an assist.",
-  "394326": "Late equalizer for Fulham against Everton  ⚽ Kenny Tete scored in the 82nd minute to make it 2-2 for Fulham, assisted by Shea Charles.",
   "394327": "Rüdiger nearly scores  • Rüdiger came close to scoring.",
   "394328": "Booking for Nico Williams  • Nico Williams received a yellow card.",
   "394329": "Nikola Krstović sent off  • Nikola Krstović was sent off for elbowing Alfonso Pedraza.",
@@ -1157,33 +1153,13 @@
   "394545": "Atlético Madrid double lead against Real Betis  • Second goal for Atlético Madrid against Real Betis [2-0]",
   "394546": "Giuliano Simeone",
   "394547": "Jonathan David assist  • Jonathan David provided an assist",
-  "394548": "Atlético Madrid double lead against Real Betis  • Giuliano Simeone scored the second goal for Atlético Madrid in the 31st minute, assisted b"
+  "394548": "Atlético Madrid double lead against Real Betis  • Giuliano Simeone scored the second goal for Atlético Madrid in the 31st minute, assisted b",
+  "394549": "Atlético Madrid trail Real Betis  • Atlético Madrid conceded their first goal against Real Betis, leaving the score at 2-1.",
+  "394550": "Isco",
+  "394551": "Hector Bellerin assist  • Hector Bellerin provided an assist",
+  "394552": "Real Betis trail Atlético Madrid after first goal  • Isco scored in the 39th minute, assisted by Hector Bellerin, to make it 1-2."
  },
  "sent_recent": {
-  "394336": {
-   "msg_id": 17735,
-   "is_media": false,
-   "src_hash": "8a16239f48d5",
-   "body_hash": "53e6d2933cb8"
-  },
-  "394337": {
-   "msg_id": 17738,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394338": {
-   "msg_id": 17739,
-   "is_media": true,
-   "src_hash": "7eba54c15b3f",
-   "body_hash": "7a877d75f206"
-  },
-  "394339": {
-   "msg_id": 17740,
-   "is_media": true,
-   "src_hash": "7fe4a8b8d725",
-   "body_hash": "fe143c1db8a2"
-  },
   "394340": {
    "msg_id": 17741,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "fdd054186cca",
    "body_hash": "b1f8e2757575"
+  },
+  "394549": {
+   "msg_id": 17955,
+   "is_media": false,
+   "src_hash": "bdef3fd4511d",
+   "body_hash": "3a7afed51e8e"
+  },
+  "394550": {
+   "msg_id": 17956,
+   "is_media": false,
+   "src_hash": "s:8591695cef67",
+   "body_hash": "s:7f429f684043"
+  },
+  "394551": {
+   "msg_id": 17957,
+   "is_media": false,
+   "src_hash": "bb1d36598747",
+   "body_hash": "a5167f5a11cd"
+  },
+  "394552": {
+   "msg_id": 17958,
+   "is_media": true,
+   "src_hash": "26d4c097f4c6",
+   "body_hash": "d6daa0d71a80"
   }
  },
  "daily_clubs": {
