@@ -1,10 +1,6 @@
 {
- "offside": 394652,
+ "offside": 394654,
  "seen": [
-  "ad6603fe295a",
-  "608f39b02c1e",
-  "b414027a718b",
-  "8e907dc1fd61",
   "a8463a98b0a8",
   "23782801be90",
   "64bc6b123bab",
@@ -300,14 +296,16 @@
   "dec7d5fa2bda",
   "16ce4503ae6e",
   "98f86dc7c5ab",
-  "13d30cb16f80"
+  "13d30cb16f80",
+  "e1087659faf3",
+  "6914816e3abc",
+  "ca3a9d4c6790",
+  "b674747e16c0"
  ],
  "seo_msg": 18048,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394441": 17844,
-  "394442": 17845,
   "394443": 17846,
   "394445": 17847,
   "394446": 17848,
@@ -505,7 +503,9 @@
   "394649": 18060,
   "394650": 18061,
   "394651": 18063,
-  "394652": 18064
+  "394652": 18064,
+  "394653": 18065,
+  "394654": 18066
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,14 +526,14 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 0,
-   "fail": 53
+   "ok": 1,
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 15,
+   "ok": 16,
    "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ريمونتادا": 1796595089,
-  "بها هدفيين": 1796594198,
-  "علي الاقل": 1796594198,
-  "هدفيين": 1796594198,
-  "الاقل": 1796594198,
-  "اتليتكو مدريد": 1796595089,
-  "اتليتكو": 1796594193,
-  "وقت اضافي": 1796594188,
-  "اضافي": 1796594188,
-  "تشاهدونه حقيقي": 1796594182,
-  "تشاهدونه": 1796594182,
-  "حقيقي": 1796594182,
   "كتب التاريخ": 1796594872,
   "افسحي مكانا": 1796594872,
   "لهذه المباراه": 1796594872,
@@ -753,10 +741,21 @@
   "كنا نمتلك": 1796645799,
   "هذا الفارق": 1796645799,
   "لاجبتك بطريقه": 1796645799,
-  "لكننا الان": 1796645799
+  "لكننا الان": 1796645799,
+  "انا بمثابه": 1796646414,
+  "الاب بالنسبه": 1796646414,
+  "ازعجه طوال": 1796646414,
+  "بمثابه": 1796646414,
+  "بالنسبه": 1796646414,
+  "ازعجه": 1796646414,
+  "العمل للتركيز": 1796646395,
+  "علي انفسنا": 1796646395,
+  "الانشغال بما": 1796646395,
+  "تفعله الانديه": 1796646395,
+  "لدينا": 1796646395,
+  "يكفينا": 1796646395
  },
  "match_glossary": {
-  "Alessio Zerbin": 1796497318.1324134,
   "Antony Uyonuo": 1796497318.1324134,
   "Thomas Bobusic": 1796497318.1324134,
   "Celta Vigo": 1796508494.140806,
@@ -955,11 +954,10 @@
   "Leny Yoro": 1796644907.408378,
   "Nathan Salt": 1796644907.408378,
   "Daily Mail": 1796644907.408378,
-  "Marcus Rashford": 1796644916.0616958
+  "Marcus Rashford": 1796644916.0616958,
+  "Lamine Yamal": 1796646415.8672652
  },
  "parent_en": {
-  "394437": "Stoppage time announced in Athletic Bilbao vs Real Madrid  • 4 added minutes at the end of the match between Athletic Bilbao and Real Madrid",
-  "394438": "Stunner from Kudus  • Kudus scored a brilliant goal.",
   "394439": "North London rivals strike at Tottenham Hotspur Stadium  • A goal is scored by the north London side at Tottenham Hotspur Stadium.",
   "394440": "Tottenham Hotspur lead Arsenal in North London  ⚽ Mohammed Kudus scored the opening goal for Tottenham Hotspur in the 38th minute, assisted ",
   "394441": "Get ready London, Tottenham are back",
@@ -1157,21 +1155,11 @@
   "394649": "Rodri highlights defensive progress  • Rodri noted that the team has improved significantly in defense, becoming much more solid and allowin",
   "394650": "Rodri responds to Mourinho  • Rodri stated that he respects all managers' opinions, but the team stays focused on themselves rather than out",
   "394651": "Rodri rules out La Liga race being over  • Rodri insisted that the title race is far from over with the season still in December. • The midf",
-  "394652": "Rodri praises Flick's squad management  • Rodri praised Flick as an exceptional manager for his handling of player minutes and squad managem"
+  "394652": "Rodri praises Flick's squad management  • Rodri praised Flick as an exceptional manager for his handling of player minutes and squad managem",
+  "394653": "Rodri: Focus on own work  • Rodri said they have enough work to focus on themselves rather than getting distracted by other clubs.",
+  "394654": "Rodri: \"I'm like a father to Lamine Yamal, annoying him all day with my instructions.\""
  },
  "sent_recent": {
-  "394441": {
-   "msg_id": 17844,
-   "is_media": false,
-   "src_hash": "c31449a04d8f",
-   "body_hash": "5db4c6123581"
-  },
-  "394442": {
-   "msg_id": 17845,
-   "is_media": false,
-   "src_hash": "3353e81a8150",
-   "body_hash": "d4d04d1fcab9"
-  },
   "394443": {
    "msg_id": 17846,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "98f86dc7c5ab",
    "body_hash": "13d30cb16f80"
+  },
+  "394653": {
+   "msg_id": 18065,
+   "is_media": true,
+   "src_hash": "e1087659faf3",
+   "body_hash": "6914816e3abc"
+  },
+  "394654": {
+   "msg_id": 18066,
+   "is_media": true,
+   "src_hash": "ca3a9d4c6790",
+   "body_hash": "b674747e16c0"
   }
  },
  "daily_clubs": {
