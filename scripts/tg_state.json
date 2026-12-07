@@ -1,10 +1,6 @@
 {
- "offside": 394676,
+ "offside": 394678,
  "seen": [
-  "e0ad8b045fac",
-  "829f421838ed",
-  "f962e5ae3b7e",
-  "72c2d0505dca",
   "028cf2bbc409",
   "50849408e0e2",
   "1d1b5528f6ff",
@@ -300,14 +296,16 @@
   "36f9f03cb298",
   "3c21fe85c2aa",
   "60c58a193b85",
-  "0632d922058e"
+  "0632d922058e",
+  "0fb9e2d49693",
+  "d46793067392",
+  "c8d2ad899e3a",
+  "13e5c1604f71"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394468": 17870,
-  "394469": 17871,
   "394470": 17872,
   "394471": 17873,
   "394472": 17874,
@@ -505,7 +503,9 @@
   "394673": 18087,
   "394674": 18088,
   "394675": 18089,
-  "394676": 18090
+  "394676": 18090,
+  "394677": 18091,
+  "394678": 18092
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 7
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,14 +526,14 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 17,
+   "ok": 19,
    "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خلال فتره": 1796597790,
-  "الانتقالات الشتويه": 1796597790,
-  "حال وصول": 1796597790,
-  "عرض بقيمه": 1796597790,
-  "مليون يورو": 1796597790,
-  "تود مواجهته": 1796637085,
-  "الدور الثالث": 1796637085,
   "دين برينان": 1796637085,
   "مدرب بارنت": 1796637085,
   "الدرجه الرابعه": 1796637085,
@@ -753,10 +746,16 @@
   "انا شخص": 1796652997,
   "عاطفي للغايه": 1796652997,
   "وهذا الشغف": 1796652997,
-  "المشتعل بداخلنا": 1796652997
+  "المشتعل بداخلنا": 1796652997,
+  "ينسي ابدا": 1796653309,
+  "حول تذبذب": 1796653302,
+  "مستوي لاعبي": 1796653302,
+  "اسبوع لاخر": 1796653302,
+  "حتي بالنسبه": 1796653302,
+  "لنا كلاعبين": 1796653302,
+  "المحبط بعض": 1796653302
  },
  "match_glossary": {
-  "Spotify Camp Nou": 1796501189.8907275,
   "Marcos Alonso": 1796502399.0713153,
   "Karim Adeyemi": 1796503612.8709908,
   "João Cancelo": 1796508494.140806,
@@ -784,7 +783,7 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796652518.9361002,
+  "Manchester City": 1796653310.6788332,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -955,11 +954,10 @@
   "Real Madrid": 1796650327.2183542,
   "Ibrahima Konaté": 1796650327.2183542,
   "Enzo Maresca": 1796652510.6268597,
-  "Marc Guéhi": 1796652518.9361002
+  "Marc Guéhi": 1796653310.6788332,
+  "Manchester United's": 1796653304.960108
  },
  "parent_en": {
-  "394465": "Second half underway in London",
-  "394466": "Rice misses the target  • Declan Rice fired a long-range shot well wide of Kinsky's goal.",
   "394467": "Rice effort goes wide  • Declan Rice fired a shot off target.",
   "394468": "Ødegaard close  • Ødegaard came close, but his effort was comfortably gathered by Kinsky.",
   "394469": "Tottenham penalty appeals waved away  • Tottenham penalty appeals ignored as play continues.",
@@ -1157,21 +1155,11 @@
   "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl",
   "394674": "Enzo Maresca addresses Manchester City charges talk  • Enzo Maresca revealed that Manchester City's charges were never discussed before he t",
   "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig",
-  "394676": "Cunha speaks on fan bond and passion  • Cunha says he feels a strong connection to the supporters and understands their frustration. • Cunha"
+  "394676": "Cunha speaks on fan bond and passion  • Cunha says he feels a strong connection to the supporters and understands their frustration. • Cunha",
+  "394677": "Cunha on Manchester United's week-to-week inconsistency  • Cunha admitted it is frustrating for players, stressing the need to approach ever",
+  "394678": "Guéhi: Rodri will never be forgotten at Manchester City  • Marc Guéhi stated that Rodri is a player who will never be forgotten at Mancheste"
  },
  "sent_recent": {
-  "394468": {
-   "msg_id": 17870,
-   "is_media": false,
-   "src_hash": "304f160d9110",
-   "body_hash": "b60d8943ce03"
-  },
-  "394469": {
-   "msg_id": 17871,
-   "is_media": false,
-   "src_hash": "78abc2e73b9c",
-   "body_hash": "3ac120b1054c"
-  },
   "394470": {
    "msg_id": 17872,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "60c58a193b85",
    "body_hash": "0632d922058e"
+  },
+  "394677": {
+   "msg_id": 18091,
+   "is_media": true,
+   "src_hash": "0fb9e2d49693",
+   "body_hash": "d46793067392"
+  },
+  "394678": {
+   "msg_id": 18092,
+   "is_media": true,
+   "src_hash": "c8d2ad899e3a",
+   "body_hash": "13e5c1604f71"
   }
  },
  "daily_clubs": {
