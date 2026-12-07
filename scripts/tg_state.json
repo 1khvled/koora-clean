@@ -1,16 +1,6 @@
 {
- "offside": 394717,
+ "offside": 394724,
  "seen": [
-  "29f59a727f0b",
-  "e87015623f79",
-  "748f84c1905b",
-  "38df6ad235cf",
-  "265558c193dd",
-  "13f8b5fe77c8",
-  "1ffeb3a2b141",
-  "b80e238c545c",
-  "466dc2e81c47",
-  "f7f7ba12f8da",
   "d63fedcb82fc",
   "63fde2cdb59a",
   "f0038c442fe6",
@@ -300,17 +290,22 @@
   "0e6848ce6ac1",
   "be3900fcafed",
   "4e8873269e7c",
-  "b2f768530a8f"
+  "b2f768530a8f",
+  "bfd15dd86fc3",
+  "6661c15de7af",
+  "7d316a877be3",
+  "2c0fc83108f0",
+  "c480a30f0344",
+  "eec2bdf32479",
+  "0a38bc99aa84",
+  "35e08e733fe7",
+  "d273e94ce746",
+  "168ba06a90d9"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394505": 17910,
-  "394506": 17911,
-  "394507": 17912,
-  "394508": 17913,
-  "394509": 17914,
   "394510": 17915,
   "394511": 17916,
   "394512": 17917,
@@ -505,7 +500,12 @@
   "394714": 18127,
   "394715": 18128,
   "394716": 18129,
-  "394717": 18130
+  "394717": 18130,
+  "394719": 18131,
+  "394720": 18132,
+  "394721": 18133,
+  "394722": 18134,
+  "394724": 18135
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 15
+   "ok": 41,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,44 +526,34 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 31
+   "ok": 24,
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 16,
-   "fail": 41
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 54
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
+   "ok": 19,
    "fail": 38
   }
  },
  "unknown_ar_names": {
-  "لكن يمكننا": 1796646704,
-  "بغض النظر": 1796646699,
-  "سنواصل اللعب": 1796646699,
-  "نحن نثق": 1796646699,
-  "باسلوب لعبنا": 1796646699,
-  "هانسي": 1796647393,
-  "النظر": 1796646699,
-  "الاصابات المتكرره": 1796646688,
-  "وضغط المباريات": 1796646688,
-  "الامر مرتبط": 1796646688,
   "بجدول المباريات": 1796646688,
   "تكن لدي": 1796646688,
   "علي مقاعد": 1796646688,
@@ -715,8 +705,8 @@
   "تشكيله": 1796657211,
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
-  "الوصل": 1796664071,
-  "الاتحاد": 1796664071,
+  "الوصل": 1796664530,
+  "الاتحاد": 1796664530,
   "المرشحون لجايزه": 1796658119,
   "لاعب الجوله": 1796658119,
   "الرابعه عشر": 1796658119,
@@ -729,13 +719,13 @@
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796662673,
-  "الشمال": 1796663788,
+  "الشمال": 1796664494,
   "جوليان": 1796662630,
   "كينيونيس": 1796660515,
-  "ماتيو ريتيغي": 1796662673,
-  "ماتيو": 1796662630,
+  "ماتيو ريتيغي": 1796664406,
+  "ماتيو": 1796664406,
   "اسيست ماتيو": 1796660503,
-  "اسيست": 1796662624,
+  "اسيست": 1796664486,
   "بالكامل": 1796662679,
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
@@ -746,20 +736,26 @@
   "سياكا": 1796662026,
   "اسيست سياكا": 1796662010,
   "اسيست حوليان": 1796662624,
-  "ريتيغي": 1796662630,
+  "ريتيغي": 1796664406,
   "نهايه": 1796662619,
   "نيوكلاس": 1796664064,
   "الاعاده": 1796663825,
   "ستيفن بيرغوين": 1796663794,
   "جورج الينيخينا": 1796663794,
   "ستيفن": 1796663794,
-  "بيرغوين": 1796663794
+  "بيرغوين": 1796663794,
+  "اليكس كويادو": 1796664494,
+  "اليكس": 1796664494,
+  "كويادو": 1796664494,
+  "رياض محرز": 1796664494,
+  "اسيست رياض": 1796664486,
+  "بغداد بونجاح": 1796664439,
+  "تياغو سيلفا": 1796664439,
+  "بغداد": 1796664439,
+  "بونجاح": 1796664439,
+  "تياغو": 1796664439
  },
  "match_glossary": {
-  "Igor Tiago": 1796508110.3224518,
-  "Gerard Martin": 1796507492.800408,
-  "Iago Aspas": 1796507481.9571338,
-  "Dango Ouattara": 1796508242.8829308,
   "Manchester City": 1796653310.6788332,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
@@ -937,32 +933,31 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796663790.0673885,
-  "Al-Shamal": 1796663790.0673885,
+  "Al-Qadsiah": 1796664526.0665903,
+  "Al-Shamal": 1796664526.0665903,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796664089.9735527,
-  "Al-Ittihad": 1796664089.9735527,
+  "Al-Wasl": 1796664531.3293478,
+  "Al-Ittihad": 1796664531.3293478,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
   "Julián Quiñones": 1796663522.617104,
-  "Mateo Retegui": 1796662676.139056,
+  "Mateo Retegui": 1796664430.6046991,
   "Nicolás Giménez": 1796661542.2579126,
   "Mehdi Taremi": 1796662621.51863,
   "Siaka Sidibé": 1796662621.51863,
   "Nicolas Giménez": 1796664089.9735527,
   "Steven Bergwijn": 1796663822.1625276,
-  "George Ilenikhena": 1796663822.1625276
+  "George Ilenikhena": 1796663822.1625276,
+  "Alex Cuadado": 1796664526.0665903,
+  "Riyad Mahrez": 1796664526.0665903,
+  "Alex Cuadado's": 1796664526.0665903,
+  "Tiago Silva": 1796664483.4086957
  },
  "parent_en": {
-  "394504": "Unlucky woodwork denies Poro  • Poro hit the post first, then struck the crossbar.",
-  "394505": "Middlesbrough miss a double chance to score their second goal",
-  "394506": "Replay of Porro's chance",
-  "394507": "Ten minutes left as the game enters a dramatic finish  • Ten minutes remaining of normal time as a new epic battle begins.",
-  "394508": "Juventus double their lead against Udinese  • Nick Woltemade scored Juventus's second goal, assisted by Francisco Conceição, to make it 2-0.",
   "394509": "Late substitution for Bruno Guimarães  • 81st minute: Lewis-Skelly came on, replacing Bruno Guimarães.",
   "394510": "Arsenal nearly double their lead  • Arsenal came close to scoring their second goal, but the Spurs defense stood firm.",
   "394511": "Timber slows down and van de Ven intervenes  • Timber hesitated on the shot before van de Ven made a brilliant defensive intervention.",
@@ -1157,39 +1152,14 @@
   "394714": "Al-Ittihad score first goal against Al-Wasl  • ⚽️ Steven Bergwijn scored in the 47th minute for Al-Ittihad against Al-Wasl, assisted by Geor",
   "394715": "Replay",
   "394716": "Al-Wasl 4-1 Al-Ittihad  ⚽ Al-Wasl scored their fourth goal against Al-Ittihad. ⚽ Giménez scored a penalty for Newcastle.",
-  "394717": "Al-Wasl 4-1 Al-Ittihad  ⚽ Nicolas Giménez scored a penalty in the 55th minute."
+  "394717": "Al-Wasl 4-1 Al-Ittihad  ⚽ Nicolas Giménez scored a penalty in the 55th minute.",
+  "394719": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Mateo Retegui scored Al-Qadsiah's third goal in the 46th minute.",
+  "394720": "Al-Qadsiah 3-1 Al-Shamal  ⚽ D49' | first goal for Al-Shamal against Al-Qadsiah. [3-1] • D49' | goal by D49' for Al-Shamal, assisted by Tiago",
+  "394721": "Al-Shamal 3-2 Al-Qadsiah  ⚽ Alex Cuadado scored Al-Shamal's second goal, assisted by Riyad Mahrez.",
+  "394722": "Alex Cuadado's second strike puts Al-Shamal 3-2 up on Al-Qadsiah  ⚽ Alex Cuadado scored in the 60th minute, assisted by Riyad Mahrez.",
+  "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2."
  },
  "sent_recent": {
-  "394505": {
-   "msg_id": 17910,
-   "is_media": true,
-   "src_hash": "0ee32fffcf62",
-   "body_hash": "8b6e444290cb"
-  },
-  "394506": {
-   "msg_id": 17911,
-   "is_media": true,
-   "src_hash": "8926e8baf5ed",
-   "body_hash": "65834207a02c"
-  },
-  "394507": {
-   "msg_id": 17912,
-   "is_media": false,
-   "src_hash": "30920e30f491",
-   "body_hash": "6aea69387425"
-  },
-  "394508": {
-   "msg_id": 17913,
-   "is_media": false,
-   "src_hash": "d47ac14b6f64",
-   "body_hash": "770c60f0ce19"
-  },
-  "394509": {
-   "msg_id": 17914,
-   "is_media": false,
-   "src_hash": "dd394b82700e",
-   "body_hash": "c1d47617fae3"
-  },
   "394510": {
    "msg_id": 17915,
    "is_media": false,
@@ -2315,20 +2285,20 @@
   "394708": {
    "msg_id": 18123,
    "is_media": false,
-   "src_hash": "a3526702c9ae",
-   "body_hash": "6ed563a2cce6"
+   "src_hash": "9488bc0db894",
+   "body_hash": "36548ac2ac63"
   },
   "394710": {
    "msg_id": 18124,
    "is_media": false,
-   "src_hash": "e045a68d572f",
-   "body_hash": "e897b93fba2a"
+   "src_hash": "e86668a46534",
+   "body_hash": "294ab8a21b63"
   },
   "394711": {
    "msg_id": 18125,
    "is_media": false,
-   "src_hash": "ff162d10546f",
-   "body_hash": "fb1e10ab51eb"
+   "src_hash": "5680772e4553",
+   "body_hash": "8b9156e847d4"
   },
   "394713": {
    "msg_id": 18126,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "4e8873269e7c",
    "body_hash": "b2f768530a8f"
+  },
+  "394719": {
+   "msg_id": 18131,
+   "is_media": true,
+   "src_hash": "bfd15dd86fc3",
+   "body_hash": "6661c15de7af"
+  },
+  "394720": {
+   "msg_id": 18132,
+   "is_media": true,
+   "src_hash": "7d316a877be3",
+   "body_hash": "2c0fc83108f0"
+  },
+  "394721": {
+   "msg_id": 18133,
+   "is_media": false,
+   "src_hash": "c480a30f0344",
+   "body_hash": "eec2bdf32479"
+  },
+  "394722": {
+   "msg_id": 18134,
+   "is_media": true,
+   "src_hash": "0a38bc99aa84",
+   "body_hash": "35e08e733fe7"
+  },
+  "394724": {
+   "msg_id": 18135,
+   "is_media": false,
+   "src_hash": "d273e94ce746",
+   "body_hash": "168ba06a90d9"
   }
  },
  "daily_clubs": {
