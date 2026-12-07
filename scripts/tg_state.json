@@ -1,10 +1,6 @@
 {
- "offside": 394726,
+ "offside": 394728,
  "seen": [
-  "21464d78af67",
-  "3966ba2138a7",
-  "767e0ab6a410",
-  "640037820100",
   "36d4db54aa4f",
   "3d039f275a2f",
   "9e869ee4fa62",
@@ -300,14 +296,16 @@
   "aea34fe58ffb",
   "23fd0a81001b",
   "728d0ac90721",
-  "216e3f38bdc7"
+  "216e3f38bdc7",
+  "e930c1f97a5b",
+  "80438ef85e8d",
+  "425ca8e281ad",
+  "432b34631e81"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394511": 17916,
-  "394512": 17917,
   "394513": 17918,
   "394514": 17919,
   "394515": 17920,
@@ -505,7 +503,9 @@
   "394721": 18133,
   "394722": 18134,
   "394724": 18135,
-  "394725": 18136
+  "394725": 18136,
+  "394727": 18137,
+  "394728": 18138
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,27 +514,27 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 17
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
-   "fail": 35
+   "ok": 23,
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تكن لدي": 1796646688,
-  "علي مقاعد": 1796646688,
-  "الام قبل": 1796647015,
   "مواجهه سيلتا": 1796647015,
   "يعاني": 1796647015,
   "سيلتا": 1796647015,
@@ -573,7 +570,7 @@
   "فريقي ولا": 1796647408,
   "لقد تفاجات": 1796647393,
   "اعتقدت انك": 1796647393,
-  "دوري ابطال": 1796662673,
+  "دوري ابطال": 1796666209,
   "لاننا سنتحدث": 1796647393,
   "دوري الابطال": 1796647393,
   "هناك امكانيه": 1796647379,
@@ -700,10 +697,10 @@
   "لمواجهه": 1796654499,
   "يراقب": 1796654893,
   "وكيفن": 1796654893,
-  "تشكيله الفريقين": 1796657211,
-  "تشكيله": 1796657211,
-  "الفريقين": 1796657211,
-  "الرسميه": 1796657211,
+  "تشكيله الفريقين": 1796666218,
+  "تشكيله": 1796666218,
+  "الفريقين": 1796666218,
+  "الرسميه": 1796666218,
   "الوصل": 1796664727,
   "الاتحاد": 1796664727,
   "المرشحون لجايزه": 1796658119,
@@ -713,8 +710,8 @@
   "لجايزه": 1796658119,
   "الجوله": 1796658119,
   "بدايه المباراتين": 1796659322,
-  "اسيا للنخبه": 1796662673,
-  "الجوله السادسه": 1796662673,
+  "اسيا للنخبه": 1796666209,
+  "الجوله السادسه": 1796666209,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796662673,
@@ -729,9 +726,9 @@
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
   "نيكولاس": 1796664071,
-  "مهدي طارمي": 1796662619,
+  "مهدي طارمي": 1796666209,
   "طارمي": 1796662026,
-  "سياكا سيديبي": 1796662619,
+  "سياكا سيديبي": 1796666209,
   "سياكا": 1796662026,
   "اسيست سياكا": 1796662010,
   "اسيست حوليان": 1796662624,
@@ -753,13 +750,12 @@
   "بغداد": 1796664439,
   "بونجاح": 1796664439,
   "تياغو": 1796664439,
-  "الينيخينا": 1796664727
+  "الينيخينا": 1796664727,
+  "الهلال": 1796666218,
+  "العين": 1796666218,
+  "نهايه المباراه": 1796666209
  },
  "match_glossary": {
-  "Full Raphinha": 1796508094.4154177,
-  "Karim Ademi": 1796508703.8418403,
-  "Late Celta Vigo": 1796508426.04711,
-  "Williot Swedberg": 1796508426.04711,
   "Manchester City's": 1796652510.6268597,
   "Jules Koundé": 1796510784.9659038,
   "Javi Miguel": 1796553693.8985703,
@@ -937,16 +933,16 @@
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796664531.3293478,
-  "Al-Ittihad": 1796664756.6638122,
+  "Al-Wasl": 1796666214.4420278,
+  "Al-Ittihad": 1796666214.4420278,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
   "Julián Quiñones": 1796663522.617104,
   "Mateo Retegui": 1796664430.6046991,
-  "Nicolás Giménez": 1796661542.2579126,
-  "Mehdi Taremi": 1796662621.51863,
+  "Nicolás Giménez": 1796666214.4420278,
+  "Mehdi Taremi": 1796666214.4420278,
   "Siaka Sidibé": 1796662621.51863,
   "Nicolas Giménez": 1796664089.9735527,
   "Steven Bergwijn": 1796663822.1625276,
@@ -955,11 +951,13 @@
   "Riyad Mahrez": 1796664526.0665903,
   "Alex Cuadado's": 1796664526.0665903,
   "Tiago Silva": 1796664483.4086957,
-  "George Elinihena": 1796664756.6638122
+  "George Elinihena": 1796664756.6638122,
+  "Al-Hilal": 1796666219.7087224,
+  "Al-Ain": 1796666219.7087224,
+  "Seydou Sylla": 1796666214.4420278,
+  "Steven Berghuis": 1796666214.4420278
  },
  "parent_en": {
-  "394510": "Arsenal nearly double their lead  • Arsenal came close to scoring their second goal, but the Spurs defense stood firm.",
-  "394511": "Timber slows down and van de Ven intervenes  • Timber hesitated on the shot before van de Ven made a brilliant defensive intervention.",
   "394512": "Fierce north London derby level late on  • Tottenham Hotspur 1-1 Arsenal at the 87th minute with end-to-end attacks.",
   "394513": "De Zerbi to hand Marmoush a start",
   "394514": "Kulusevski included too  • Kulusevski is also in the mix.",
@@ -1157,21 +1155,11 @@
   "394721": "Al-Shamal 3-2 Al-Qadsiah  ⚽ Alex Cuadado scored Al-Shamal's second goal, assisted by Riyad Mahrez.",
   "394722": "Alex Cuadado's second strike puts Al-Shamal 3-2 up on Al-Qadsiah  ⚽ Alex Cuadado scored in the 60th minute, assisted by Riyad Mahrez.",
   "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2.",
-  "394725": "Al-Ittihad double the lead with second goal  ⚽ George Elinihena scored the second goal for Al-Ittihad in the 66th minute, making it 4-2."
+  "394725": "Al-Ittihad double the lead with second goal  ⚽ George Elinihena scored the second goal for Al-Ittihad in the 66th minute, making it 4-2.",
+  "394727": "Al-Wasl 4-2 Al-Ittihad  ⚽ Adrielsson scored, assisted by Nicolás Giménez. ⚽ Mehdi Taremi scored, assisted by Seydou Sylla. ⚽ Nicolás Giménez",
+  "394728": "Official lineups: Al-Hilal vs Al-Ain"
  },
  "sent_recent": {
-  "394511": {
-   "msg_id": 17916,
-   "is_media": false,
-   "src_hash": "3645f80ac88f",
-   "body_hash": "993b77b64870"
-  },
-  "394512": {
-   "msg_id": 17917,
-   "is_media": false,
-   "src_hash": "47197dddb2b8",
-   "body_hash": "d9d739b90fb0"
-  },
   "394513": {
    "msg_id": 17918,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "aea34fe58ffb",
    "body_hash": "23fd0a81001b"
+  },
+  "394727": {
+   "msg_id": 18137,
+   "is_media": true,
+   "src_hash": "e930c1f97a5b",
+   "body_hash": "80438ef85e8d"
+  },
+  "394728": {
+   "msg_id": 18138,
+   "is_media": true,
+   "src_hash": "425ca8e281ad",
+   "body_hash": "432b34631e81"
   }
  },
  "daily_clubs": {
