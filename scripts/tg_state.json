@@ -1,8 +1,6 @@
 {
- "offside": 394687,
+ "offside": 394689,
  "seen": [
-  "a317b5ba4da9",
-  "e288d8ac07c0",
   "4f43e0c0370f",
   "bf410f08a888",
   "b3a2153582f3",
@@ -300,13 +298,14 @@
   "aff9955f2324",
   "202df643874c",
   "18dcfb781db6",
-  "901d1919837e"
+  "901d1919837e",
+  "bd2947b4fd2c",
+  "44fcb39080d6"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394479": 17883,
   "394480": 17884,
   "394481": 17885,
   "394483": 17886,
@@ -505,7 +504,8 @@
   "394684": 18100,
   "394685": 18101,
   "394686": 18102,
-  "394687": 18103
+  "394687": 18103,
+  "394689": 18104
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -738,11 +738,15 @@
   "الشمال القطري": 1796654499,
   "لمواجهه": 1796654499,
   "يراقب": 1796654893,
-  "وكيفن": 1796654893
+  "وكيفن": 1796654893,
+  "تشكيله الفريقين": 1796657211,
+  "تشكيله": 1796657211,
+  "الفريقين": 1796657211,
+  "الرسميه": 1796657211,
+  "الوصل": 1796657211,
+  "الاتحاد": 1796657211
  },
  "match_glossary": {
-  "Ilaix Moriba": 1796503578.5633678,
-  "Pablo Gavi": 1796508494.140806,
   "Mateo Kovačić": 1796505392.750668,
   "Iliman Ndiaye": 1796505392.750668,
   "Ayyoub Bouaddi": 1796505392.750668,
@@ -940,10 +944,11 @@
   "Al-Shamal": 1796656097.3596995,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
-  "Gustavo Fariola": 1796654896.3274844
+  "Gustavo Fariola": 1796654896.3274844,
+  "Al-Wasl": 1796657217.527549,
+  "Al-Ittihad": 1796657217.527549
  },
  "parent_en": {
-  "394477": "Spurs hold Gunners to a standstill at Tottenham Stadium as Arteta runs out of ideas  • Arteta is unable to find a solution at Tottenham Stad",
   "394478": "Gyökeres and Hincapié incoming  • Gyökeres and Hincapié are on their way.",
   "394479": "Tonali close to scoring",
   "394480": "61st minute: Substitutions  ⚽ Calafiori, Kai Havertz and Ødegaard off; Viktor Gyökeres, Mikel Merino and Hincapié on.",
@@ -1142,15 +1147,10 @@
   "394684": "Al-Qadsiah line-up against Al-Shamal",
   "394685": "Arsenal eyeing Antonio Nusa, Kevin Shadi and Gustavo Fariola",
   "394686": "Kylian Mbappé faces late fitness test ahead of Arsenal clash  • Kylian Mbappé is not ruled out of the Arsenal match, though his appearance i",
-  "394687": "Al-Qadsiah and Al-Shamal lineups announced"
+  "394687": "Al-Qadsiah and Al-Shamal lineups announced",
+  "394689": "Official line-ups for Al-Wasl against Al-Ittihad"
  },
  "sent_recent": {
-  "394479": {
-   "msg_id": 17883,
-   "is_media": false,
-   "src_hash": "41e643b6ec91",
-   "body_hash": "a646ca3a2c8c"
-  },
   "394480": {
    "msg_id": 17884,
    "is_media": false,
@@ -2344,6 +2344,12 @@
    "is_media": true,
    "src_hash": "18dcfb781db6",
    "body_hash": "901d1919837e"
+  },
+  "394689": {
+   "msg_id": 18104,
+   "is_media": true,
+   "src_hash": "bd2947b4fd2c",
+   "body_hash": "44fcb39080d6"
   }
  },
  "daily_clubs": {
