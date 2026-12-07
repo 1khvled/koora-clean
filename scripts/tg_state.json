@@ -1,10 +1,6 @@
 {
- "offside": 394657,
+ "offside": 394659,
  "seen": [
-  "1be22bbe903c",
-  "977a0f2f2e75",
-  "5d07d2fae847",
-  "2ef551f3aa5b",
   "2b385e6c81bf",
   "0ee32fffcf62",
   "8b6e444290cb",
@@ -300,14 +296,16 @@
   "d9f7e42518f2",
   "5238ee719651",
   "cf5025c3ebf2",
-  "8ba24ec42bb6"
+  "8ba24ec42bb6",
+  "82043536c92b",
+  "c7b7d3271cd2",
+  "ac1b32cf577c",
+  "317f44249526"
  ],
- "seo_msg": 18048,
+ "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394447": 17849,
-  "394448": 17850,
   "394449": 17853,
   "394450": 17854,
   "394451": 17855,
@@ -505,7 +503,9 @@
   "394654": 18066,
   "394655": 18067,
   "394656": 18068,
-  "394657": 18069
+  "394657": 18069,
+  "394658": 18070,
+  "394659": 18071
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 46,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ملحمه كرويه": 1796595089,
-  "فاتته المباراه": 1796595398,
-  "فاتته": 1796595398,
-  "المباراه": 1796595992,
-  "تنته مباراه": 1796595389,
-  "بنتيجه": 1796595389,
-  "تستقبل شباك": 1796595707,
-  "خلال حقبه": 1796595707,
-  "تستقبل": 1796595707,
-  "واحده": 1796595707,
-  "الجنون ليس": 1796595701,
   "وانا اقول": 1796595701,
   "ذلك دايما": 1796595701,
   "والمركز الثالث": 1796596187,
@@ -746,18 +735,29 @@
   "سنواصل اللعب": 1796646699,
   "نحن نثق": 1796646699,
   "باسلوب لعبنا": 1796646699,
-  "هانسي": 1796646699,
+  "هانسي": 1796647015,
   "النظر": 1796646699,
   "الاصابات المتكرره": 1796646688,
   "وضغط المباريات": 1796646688,
   "الامر مرتبط": 1796646688,
   "بجدول المباريات": 1796646688,
   "تكن لدي": 1796646688,
-  "علي مقاعد": 1796646688
+  "علي مقاعد": 1796646688,
+  "الام قبل": 1796647015,
+  "مواجهه سيلتا": 1796647015,
+  "يعاني": 1796647015,
+  "مواجهه": 1796647015,
+  "سيلتا": 1796647015,
+  "امكانيه اللعب": 1796647008,
+  "باربعه لاعبين": 1796647008,
+  "وسط الملعب": 1796647008,
+  "يكون خيارا": 1796647008,
+  "ربما علينا": 1796647008,
+  "مناقشه الامر": 1796647008
  },
  "match_glossary": {
   "Thomas Bobusic": 1796497318.1324134,
-  "Celta Vigo": 1796646706.1993937,
+  "Celta Vigo": 1796647016.2659569,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796507142.7188532,
@@ -791,7 +791,7 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796588487.057649,
+  "Manchester City": 1796647011.309909,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -955,11 +955,9 @@
   "Daily Mail": 1796644907.408378,
   "Marcus Rashford": 1796644916.0616958,
   "Lamine Yamal": 1796646415.8672652,
-  "Hansi Flick": 1796646706.1993937
+  "Hansi Flick": 1796647016.2659569
  },
  "parent_en": {
-  "394442": "Tottenham Hotspur lead Arsenal in the north London derby  • Tottenham Hotspur scored in the 40th minute to make it 1-0 against Arsenal.",
-  "394443": "Iñaki attempts to pass but fails",
   "394445": "Dumfries booked  • Dumfries received a yellow card.",
   "394446": "Yellow card for Paredes",
   "394447": "Carlos Espí header saved  • Carlos Espí had a dangerous header saved by Unai Simón.",
@@ -1157,21 +1155,11 @@
   "394654": "Rodri: \"I'm like a father to Lamine Yamal, annoying him all day with my instructions.\"",
   "394655": "Hansi Flick addresses injuries and fixture congestion  • Hansi Flick blames the fixture schedule for frequent injuries and noted he had no p",
   "394656": "Hansi Flick on tactical approach  • Hansi Flick stated that regardless of the opponent, the team will continue playing their own way and tru",
-  "394657": "Hansi Flick on defensive lapses  • Hansi Flick admitted his side could discuss conceding against Celta Vigo, but emphasized they scored four"
+  "394657": "Hansi Flick on defensive lapses  • Hansi Flick admitted his side could discuss conceding against Celta Vigo, but emphasized they scored four",
+  "394658": "Hansi Flick addresses Manchester City midfield setup  • Hansi Flick admitted playing four in midfield against Manchester City is a good opti",
+  "394659": "Hansi Flick denies Pedri suffered pain before Celta Vigo clash  • Hansi Flick confirmed that Pedri was not experiencing any pain prior to th"
  },
  "sent_recent": {
-  "394447": {
-   "msg_id": 17849,
-   "is_media": false,
-   "src_hash": "56277c16e47b",
-   "body_hash": "908f01e18b9f"
-  },
-  "394448": {
-   "msg_id": 17850,
-   "is_media": false,
-   "src_hash": "e93c0117f720",
-   "body_hash": "f64e93466ff5"
-  },
   "394449": {
    "msg_id": 17853,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "cf5025c3ebf2",
    "body_hash": "8ba24ec42bb6"
+  },
+  "394658": {
+   "msg_id": 18070,
+   "is_media": true,
+   "src_hash": "82043536c92b",
+   "body_hash": "c7b7d3271cd2"
+  },
+  "394659": {
+   "msg_id": 18071,
+   "is_media": true,
+   "src_hash": "ac1b32cf577c",
+   "body_hash": "317f44249526"
   }
  },
  "daily_clubs": {
