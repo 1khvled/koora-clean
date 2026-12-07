@@ -1,10 +1,6 @@
 {
- "offside": 394708,
+ "offside": 394711,
  "seen": [
-  "701f95261ae0",
-  "383bda3182f2",
-  "be0ac971afb9",
-  "ed45b1dcead2",
   "389a83c1c337",
   "d121a80e345e",
   "8253d0fdc2ef",
@@ -300,14 +296,16 @@
   "00b17c97feca",
   "4d67774c4d71",
   "a3526702c9ae",
-  "6ed563a2cce6"
+  "6ed563a2cce6",
+  "e045a68d572f",
+  "e897b93fba2a",
+  "ff162d10546f",
+  "fb1e10ab51eb"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394498": 17901,
-  "394499": 17902,
   "394500": 17903,
   "394501": 17906,
   "394502": 17907,
@@ -505,7 +503,9 @@
   "394704": 18118,
   "394705": 18119,
   "394706": 18120,
-  "394708": 18123
+  "394708": 18123,
+  "394710": 18124,
+  "394711": 18125
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,42 +514,42 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 16
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 35
+   "ok": 24,
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 16,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 17,
+   "ok": 18,
    "fail": 38
   }
  },
@@ -721,8 +721,8 @@
   "تشكيله": 1796657211,
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
-  "الوصل": 1796663192,
-  "الاتحاد": 1796663192,
+  "الوصل": 1796663519,
+  "الاتحاد": 1796663519,
   "المرشحون لجايزه": 1796658119,
   "لاعب الجوله": 1796658119,
   "الرابعه عشر": 1796658119,
@@ -735,7 +735,7 @@
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796662673,
-  "الشمال": 1796662630,
+  "الشمال": 1796663525,
   "جوليان": 1796662630,
   "كينيونيس": 1796660515,
   "ماتيو ريتيغي": 1796662673,
@@ -939,18 +939,18 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796662910.510313,
-  "Al-Shamal": 1796662676.139056,
+  "Al-Qadsiah": 1796663526.4117777,
+  "Al-Shamal": 1796663526.4117777,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796663194.591487,
-  "Al-Ittihad": 1796663194.591487,
+  "Al-Wasl": 1796663522.617104,
+  "Al-Ittihad": 1796663522.617104,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
-  "Julián Quiñones": 1796662676.139056,
+  "Julián Quiñones": 1796663522.617104,
   "Mateo Retegui": 1796662676.139056,
   "Nicolás Giménez": 1796661542.2579126,
   "Mehdi Taremi": 1796662621.51863,
@@ -958,8 +958,6 @@
   "Nicolas Giménez": 1796662621.51863
  },
  "parent_en": {
-  "394496": "The Gunners' Draw",
-  "394497": "Magallães returns for the Red Castle with a header  • Magallães scored with a header for the Red Castle.",
   "394498": "Assist by Rice  • Declan Rice provided an assist.",
   "394499": "Arsenal equalize against Tottenham Hotspur  ⚽ Gabriel Magalhães scored in the 74th minute for Arsenal, assisted by Declan Rice, to make it 1",
   "394501": "Arsenal first goal  • Full build-up to the first Arsenal goal.",
@@ -1157,21 +1155,11 @@
   "394704": "Al-Qadsiah double secures 2-0 win over Al-Shamal  ⚽ Mateo Retegui scored the second goal in the 48+2' minute, assisted by Julián Quiñones.",
   "394705": "Al-Qadsiah lead at halftime  ⚽ Al-Qadsiah 2-0 Al-Shamal • Julián Quiñones scored, assisted by Mateo Retegui. • Mateo Retegui scored, assiste",
   "394706": "Al-Qadsiah's second goal in full.",
-  "394708": "Al-Ittihad score against Al-Wasl  • First goal for Al-Ittihad against Al-Wasl [2-1]"
+  "394708": "Al-Ittihad score against Al-Wasl  • First goal for Al-Ittihad against Al-Wasl [2-1]",
+  "394710": "Al-Wasl 3-01 Al-Ittihad  ⚽️ Julián Quiñones scored the third goal for Al-Wasl.",
+  "394711": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Al-Qadsiah scored their third goal to make it 3-0 against Al-Shamal."
  },
  "sent_recent": {
-  "394498": {
-   "msg_id": 17901,
-   "is_media": false,
-   "src_hash": "8e907dc1fd61",
-   "body_hash": "a8463a98b0a8"
-  },
-  "394499": {
-   "msg_id": 17902,
-   "is_media": true,
-   "src_hash": "23782801be90",
-   "body_hash": "64bc6b123bab"
-  },
   "394500": {
    "msg_id": 17903,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "a3526702c9ae",
    "body_hash": "6ed563a2cce6"
+  },
+  "394710": {
+   "msg_id": 18124,
+   "is_media": false,
+   "src_hash": "e045a68d572f",
+   "body_hash": "e897b93fba2a"
+  },
+  "394711": {
+   "msg_id": 18125,
+   "is_media": false,
+   "src_hash": "ff162d10546f",
+   "body_hash": "fb1e10ab51eb"
   }
  },
  "daily_clubs": {
