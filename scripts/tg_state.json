@@ -1,8 +1,6 @@
 {
- "offside": 394732,
+ "offside": 394733,
  "seen": [
-  "2d4b350564d7",
-  "63c32b2631d9",
   "91895866eb0d",
   "b949b1367e2e",
   "bda6ffe0e203",
@@ -300,13 +298,14 @@
   "438a2b235953",
   "5f2a1803ef5a",
   "48bd0c67125c",
-  "e82c97dd483d"
+  "e82c97dd483d",
+  "c96784eddca7",
+  "6db9f6c889d9"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394515": 17920,
   "394516": 17921,
   "394517": 17922,
   "394518": 17923,
@@ -505,7 +504,8 @@
   "394727": 18137,
   "394728": 18138,
   "394730": 18139,
-  "394732": 18140
+  "394732": 18140,
+  "394733": 18141
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
+   "ok": 36,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيلتا": 1796647015,
-  "امكانيه اللعب": 1796647008,
-  "باربعه لاعبين": 1796647008,
-  "وسط الملعب": 1796647008,
-  "يكون خيارا": 1796647008,
-  "ربما علينا": 1796647008,
   "مناقشه الامر": 1796647008,
   "بشان لقطات": 1796647408,
   "لقد قرات": 1796647408,
@@ -753,10 +747,16 @@
   "العين": 1796666218,
   "نهايه المباراه": 1796666614,
   "القوه الجويه": 1796666594,
-  "القوه": 1796666594
+  "القوه": 1796666594,
+  "يتوقع جاهزيه": 1796667408,
+  "يوم الاربعاء": 1796667408,
+  "غييرمو راي": 1796667408,
+  "يتوقع": 1796667408,
+  "جاهزيه": 1796667408,
+  "للمشاركه": 1796667408
  },
  "match_glossary": {
-  "Kylian Mbappé": 1796655705.6505435,
+  "Kylian Mbappé": 1796667412.2216077,
   "Atlético Madrid": 1796595708.3439982,
   "Real Betis": 1796596183.5115209,
   "Confirmed Everton": 1796561487.318653,
@@ -915,7 +915,7 @@
   "Alejandro Balde": 1796647381.9913862,
   "Fabrizio Romano": 1796650021.898272,
   "The Glazer": 1796650021.898272,
-  "Real Madrid": 1796650327.2183542,
+  "Real Madrid": 1796667412.2216077,
   "Ibrahima Konaté": 1796650327.2183542,
   "Enzo Maresca": 1796652510.6268597,
   "Marc Guéhi": 1796653310.6788332,
@@ -958,7 +958,6 @@
   "Al-Quwa Al-Jawiya": 1796666597.9095702
  },
  "parent_en": {
-  "394514": "Kulusevski included too  • Kulusevski is also in the mix.",
   "394515": "Late double changes in the 88th minute  • Marmoush and Kulusevski came on, replacing Williams Barnett and Kudus in the 88th minute.",
   "394516": "3 added minutes",
   "394517": "Archie Gray comes on in late change  • Archie Gray replaced Tonali in the 90th minute.",
@@ -1157,15 +1156,10 @@
   "394727": "Al-Wasl 4-2 Al-Ittihad  ⚽ Adrielsson scored, assisted by Nicolás Giménez. ⚽ Mehdi Taremi scored, assisted by Seydou Sylla. ⚽ Nicolás Giménez",
   "394728": "Official lineups: Al-Hilal vs Al-Ain",
   "394730": "Official lineups confirmed for Al-Sadd against Al-Quwa Al-Jawiya",
-  "394732": "Al-Qadsiah 3-2 Al-Shamal  ⚽ Julián Quiñones scored, assisted by Mateo Retegui. ⚽ Mateo Retegui scored, assisted by Julián Quiñones. ⚽ Mateo "
+  "394732": "Al-Qadsiah 3-2 Al-Shamal  ⚽ Julián Quiñones scored, assisted by Mateo Retegui. ⚽ Mateo Retegui scored, assisted by Julián Quiñones. ⚽ Mateo ",
+  "394733": "Mbappé expected back for Real Madrid  • Real Madrid expect Kylian Mbappé to be fit to face Arsenal on Wednesday."
  },
  "sent_recent": {
-  "394515": {
-   "msg_id": 17920,
-   "is_media": false,
-   "src_hash": "773cd4bd92fa",
-   "body_hash": "5c02bc104082"
-  },
   "394516": {
    "msg_id": 17921,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "48bd0c67125c",
    "body_hash": "e82c97dd483d"
+  },
+  "394733": {
+   "msg_id": 18141,
+   "is_media": true,
+   "src_hash": "c96784eddca7",
+   "body_hash": "6db9f6c889d9"
   }
  },
  "daily_clubs": {
