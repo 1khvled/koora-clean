@@ -1,8 +1,6 @@
 {
- "offside": 394741,
+ "offside": 394742,
  "seen": [
-  "657f007fb863",
-  "f7449b5549d5",
   "c772a7285cc0",
   "e97c6b8c3118",
   "56ae47628aad",
@@ -300,13 +298,14 @@
   "6107c2c248ad",
   "b15282865d5f",
   "562e5d313397",
-  "d7a2028d00a6"
+  "d7a2028d00a6",
+  "e181c9a6cf54",
+  "8e7f1ffa7e89"
  ],
  "seo_msg": 18143,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394524": 17930,
   "394525": 17931,
   "394526": 17932,
   "394527": 17933,
@@ -505,7 +504,8 @@
   "394738": 18147,
   "394739": 18148,
   "394740": 18149,
-  "394741": 18150
+  "394741": 18150,
+  "394742": 18151
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لاننا سنتحدث": 1796647393,
   "دوري الابطال": 1796647393,
   "هناك امكانيه": 1796647379,
   "لان يشارك": 1796647379,
@@ -738,7 +737,7 @@
   "العين": 1796666218,
   "نهايه المباراه": 1796666614,
   "القوه الجويه": 1796668280,
-  "القوه": 1796668280,
+  "القوه": 1796668896,
   "يتوقع جاهزيه": 1796667408,
   "يوم الاربعاء": 1796667408,
   "غييرمو راي": 1796667408,
@@ -747,16 +746,16 @@
   "للمشاركه": 1796667408,
   "حسن العيدروس": 1796667704,
   "المملكه ارينا": 1796667704,
-  "الجويه": 1796668280,
+  "الجويه": 1796668896,
   "محمد كامارا": 1796668280,
   "كامارا": 1796668280,
   "يوسف عبد": 1796668102,
   "الرزاق": 1796668102,
   "هاشم علي": 1796668280,
-  "السدد": 1796668091
+  "السدد": 1796668896,
+  "عباس فوزي": 1796668896
  },
  "match_glossary": {
-  "Roberto Mancini": 1796588487.057649,
   "Amer Al-Khoudiri": 1796565708.6596704,
   "James' Park": 1796565708.6596704,
   "Mohammed Al-Saadi": 1796565708.6596704,
@@ -946,8 +945,8 @@
   "Steven Berghuis": 1796666214.4420278,
   "Baghdad Bounedjah": 1796666616.4290512,
   "Thiago Silva": 1796666616.4290512,
-  "Al-Sadd": 1796668403.7849998,
-  "Al-Quwa Al-Jawiya": 1796668131.4980335,
+  "Al-Sadd": 1796668898.7691102,
+  "Al-Quwa Al-Jawiya": 1796668898.7691102,
   "Kingdom Arena": 1796667706.7050202,
   "Hassan Al-Eidaroos": 1796667706.7050202,
   "Mohamed Camara": 1796668304.7426183,
@@ -955,10 +954,10 @@
   "Mohammed Kamara": 1796668131.4980335,
   "Yousef Abdulreszak": 1796668123.6878927,
   "Hashim Ali": 1796668123.6878927,
-  "Yousef Abdulrahman": 1796668092.8000185
+  "Yousef Abdulrahman": 1796668092.8000185,
+  "Abbas Fawzi": 1796668898.7691102
  },
  "parent_en": {
-  "394522": "Head-to-head record between Tottenham Hotspur and Arsenal  • Breakdown of the last [6] meetings between Tottenham Hotspur and Arsenal.",
   "394524": "Tottenham's dismal North London derby run continues  • Tottenham failed to win any of their last nine consecutive matches against Arsenal in",
   "394525": "Arsenal defensive frailties continue  • Arsenal have failed to keep a clean sheet in each of their last four consecutive Premier League matc",
   "394526": "Milan starting lineup against Parma  • Milan announced their official starting lineup to face Parma.",
@@ -1157,15 +1156,10 @@
   "394738": "Al-Sadd lead Al-Quwa Al-Jawiya 2-0  ⚽️ The second goal for Al-Sadd was scored by Mohammed Kamara.",
   "394739": "Full build-up to Al-Sadd's opener  • The complete passage of play leading to the first goal for Al-Sadd.",
   "394740": "9' | A second goal for Al Sadd against Al Quwa Al Jawiya. [2-0]  ⚽ Mohamed Camara. 🎯 Hashem Ali.",
-  "394741": "Al-Sadd's second goal in full."
+  "394741": "Al-Sadd's second goal in full.",
+  "394742": "Al-Quwa Al-Jawiya trail Al-Sadd 2-1  • Abbas Fawzi scored the first goal for Al-Quwa Al-Jawiya against Al-Sadd [2-1]."
  },
  "sent_recent": {
-  "394524": {
-   "msg_id": 17930,
-   "is_media": true,
-   "src_hash": "72c2d0505dca",
-   "body_hash": "028cf2bbc409"
-  },
   "394525": {
    "msg_id": 17931,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b15282865d5f",
    "body_hash": "562e5d313397"
+  },
+  "394742": {
+   "msg_id": 18151,
+   "is_media": false,
+   "src_hash": "e181c9a6cf54",
+   "body_hash": "8e7f1ffa7e89"
   }
  },
  "daily_clubs": {
