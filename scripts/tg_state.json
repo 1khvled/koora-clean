@@ -1,12 +1,6 @@
 {
- "offside": 394678,
+ "offside": 394681,
  "seen": [
-  "028cf2bbc409",
-  "50849408e0e2",
-  "1d1b5528f6ff",
-  "9545010d4fe3",
-  "0fd605a36629",
-  "70185f92d78e",
   "e9488c647dd7",
   "05cfbc6d3186",
   "01f088631070",
@@ -300,15 +294,18 @@
   "0fb9e2d49693",
   "d46793067392",
   "c8d2ad899e3a",
-  "13e5c1604f71"
+  "13e5c1604f71",
+  "403f59ae9727",
+  "68a7db88261e",
+  "5b7954104243",
+  "bde7a2ccc5e7",
+  "12064bc5a576",
+  "f9b47c08b2ab"
  ],
- "seo_msg": 18072,
+ "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394470": 17872,
-  "394471": 17873,
-  "394472": 17874,
   "394473": 17875,
   "394474": 17876,
   "394475": 17877,
@@ -505,7 +502,10 @@
   "394675": 18089,
   "394676": 18090,
   "394677": 18091,
-  "394678": 18092
+  "394678": 18092,
+  "394679": 18093,
+  "394680": 18094,
+  "394681": 18095
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 8
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,18 +526,18 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 19,
-   "fail": 39
+   "ok": 17,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
+   "ok": 15,
    "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دين برينان": 1796637085,
-  "مدرب بارنت": 1796637085,
-  "الدرجه الرابعه": 1796637085,
-  "الجميع سيحب": 1796637085,
-  "مايك كيغان": 1796644599,
-  "تحالف سعودي": 1796644297,
-  "يدرس تقديم": 1796644297,
-  "عرض لشراء": 1796644297,
-  "كيغان": 1796644297,
-  "تحالف": 1796644297,
-  "تطلب عايله": 1796644608,
-  "مليار دولار": 1796644608,
-  "جاكوبس": 1796644608,
-  "عايله": 1796644608,
-  "الغليزر": 1796644608,
   "مليار": 1796644608,
   "يضم مستثمرين": 1796644599,
   "القطاع الخاص": 1796644599,
@@ -666,7 +651,7 @@
   "لان يشارك": 1796647379,
   "اساسيا غدا": 1796647379,
   "امكانيه": 1796647379,
-  "يشارك": 1796647379,
+  "يشارك": 1796653724,
   "لاعب مذهل": 1796647330,
   "ويتمتع ببنيه": 1796647330,
   "جسديه استثناييه": 1796647330,
@@ -753,13 +738,24 @@
   "اسبوع لاخر": 1796653302,
   "حتي بالنسبه": 1796653302,
   "لنا كلاعبين": 1796653302,
-  "المحبط بعض": 1796653302
+  "المحبط بعض": 1796653302,
+  "الاحتجاجات الاضافيه": 1796653738,
+  "سنلتزم بخطتنا": 1796653738,
+  "تسير الامور": 1796653738,
+  "وان نتمكن": 1796653738,
+  "الموعد المحدد": 1796653738,
+  "لخوض المباراه": 1796653738,
+  "كنت افضل": 1796653724,
+  "مباراه الغد": 1796653724,
+  "مباراه": 1796653724,
+  "ماغواير كان": 1796653717,
+  "يودي بعض": 1796653717,
+  "التدريبات داخل": 1796653717,
+  "ونحتاج الي": 1796653717,
+  "تقييم حالته": 1796653717,
+  "كان مريضا": 1796653717
  },
  "match_glossary": {
-  "Marcos Alonso": 1796502399.0713153,
-  "Karim Adeyemi": 1796503612.8709908,
-  "João Cancelo": 1796508494.140806,
-  "The English": 1796503051.0629613,
   "Incredible Gordon": 1796503040.1634147,
   "Yameogo Dorgeles": 1796503036.4511695,
   "Karim Adeyemi's": 1796503003.8059783,
@@ -946,7 +942,7 @@
   "Nathan Salt": 1796644907.408378,
   "Daily Mail": 1796644907.408378,
   "Marcus Rashford": 1796644916.0616958,
-  "Lamine Yamal": 1796646415.8672652,
+  "Lamine Yamal": 1796653726.0499423,
   "Hansi Flick": 1796649719.477181,
   "Alejandro Balde": 1796647381.9913862,
   "Fabrizio Romano": 1796650021.898272,
@@ -955,12 +951,13 @@
   "Ibrahima Konaté": 1796650327.2183542,
   "Enzo Maresca": 1796652510.6268597,
   "Marc Guéhi": 1796653310.6788332,
-  "Manchester United's": 1796653304.960108
+  "Manchester United's": 1796653304.960108,
+  "Mauricio Pochettino": 1796653739.5137575,
+  "Harry Maguire": 1796653721.3974564,
+  "Kobbie Mainoo": 1796653721.3974564,
+  "Lisandro Martinez": 1796653721.3974564
  },
  "parent_en": {
-  "394467": "Rice effort goes wide  • Declan Rice fired a shot off target.",
-  "394468": "Ødegaard close  • Ødegaard came close, but his effort was comfortably gathered by Kinsky.",
-  "394469": "Tottenham penalty appeals waved away  • Tottenham penalty appeals ignored as play continues.",
   "394470": "Tottenham almost scored the second",
   "394471": "Tottenham miss chance for second  • Williams Barnet nearly scored Tottenham's second goal, but his shot flew over Raya's crossbar.",
   "394472": "Dangerous moment for Tottenham  • Tottenham created a dangerous chance.",
@@ -1157,27 +1154,12 @@
   "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig",
   "394676": "Cunha speaks on fan bond and passion  • Cunha says he feels a strong connection to the supporters and understands their frustration. • Cunha",
   "394677": "Cunha on Manchester United's week-to-week inconsistency  • Cunha admitted it is frustrating for players, stressing the need to approach ever",
-  "394678": "Guéhi: Rodri will never be forgotten at Manchester City  • Marc Guéhi stated that Rodri is a player who will never be forgotten at Mancheste"
+  "394678": "Guéhi: Rodri will never be forgotten at Manchester City  • Marc Guéhi stated that Rodri is a player who will never be forgotten at Mancheste",
+  "394679": "Pochettino on injury updates  • Mauricio Pochettino said Harry Maguire was doing indoor training and needs assessment tomorrow, Kobbie Maino",
+  "394680": "Guéhi: I would have preferred Lamine Yamal to play tomorrow",
+  "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in "
  },
  "sent_recent": {
-  "394470": {
-   "msg_id": 17872,
-   "is_media": false,
-   "src_hash": "debfb9055460",
-   "body_hash": "69f604f468c3"
-  },
-  "394471": {
-   "msg_id": 17873,
-   "is_media": false,
-   "src_hash": "4e6e49e5de92",
-   "body_hash": "515fc913754e"
-  },
-  "394472": {
-   "msg_id": 17874,
-   "is_media": true,
-   "src_hash": "e6bf29ee2c41",
-   "body_hash": "059ff4b0b619"
-  },
   "394473": {
    "msg_id": 17875,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "c8d2ad899e3a",
    "body_hash": "13e5c1604f71"
+  },
+  "394679": {
+   "msg_id": 18093,
+   "is_media": true,
+   "src_hash": "403f59ae9727",
+   "body_hash": "68a7db88261e"
+  },
+  "394680": {
+   "msg_id": 18094,
+   "is_media": true,
+   "src_hash": "5b7954104243",
+   "body_hash": "bde7a2ccc5e7"
+  },
+  "394681": {
+   "msg_id": 18095,
+   "is_media": true,
+   "src_hash": "12064bc5a576",
+   "body_hash": "f9b47c08b2ab"
   }
  },
  "daily_clubs": {
