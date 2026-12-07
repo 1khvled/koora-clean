@@ -1,10 +1,6 @@
 {
- "offside": 394650,
+ "offside": 394652,
  "seen": [
-  "0bf25be863f5",
-  "s:480ee36567c8",
-  "s:6d7884671c22",
-  "6383d2511de2",
   "ad6603fe295a",
   "608f39b02c1e",
   "b414027a718b",
@@ -300,14 +296,16 @@
   "d5efbf077e6e",
   "aa454c62df46",
   "b4eeb8150b20",
-  "41d922edf649"
+  "41d922edf649",
+  "dec7d5fa2bda",
+  "16ce4503ae6e",
+  "98f86dc7c5ab",
+  "13d30cb16f80"
  ],
  "seo_msg": 18048,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394439": 17842,
-  "394440": 17843,
   "394441": 17844,
   "394442": 17845,
   "394443": 17846,
@@ -505,7 +503,9 @@
   "394647": 18058,
   "394648": 18059,
   "394649": 18060,
-  "394650": 18061
+  "394650": 18061,
+  "394651": 18063,
+  "394652": 18064
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 49,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عليها": 1796593617,
-  "جوناثاان": 1796593617,
-  "بيير ايميل": 1796593574,
-  "اولمبيك": 1796593574,
-  "ايميل": 1796593574,
-  "هويبيرغ": 1796593574,
-  "باروت": 1796593971,
-  "تروي باروت": 1796593971,
-  "مباراه هربانه": 1796593967,
-  "هربانه": 1796593967,
-  "اليخاندرو غريمالدو": 1796594833,
-  "اليخاندرو": 1796593911,
   "ريمونتادا": 1796595089,
   "بها هدفيين": 1796594198,
   "علي الاقل": 1796594198,
@@ -753,7 +741,19 @@
   "اصبحنا اكثر": 1796645504,
   "صلابه ولم": 1796645504,
   "يعد المنافسون": 1796645504,
-  "يصلون الي": 1796645504
+  "يصلون الي": 1796645504,
+  "مدرب رايع": 1796645806,
+  "اداره دقايق": 1796645806,
+  "ويعرف جيدا": 1796645806,
+  "كيفيه اداره": 1796645806,
+  "اداره": 1796645806,
+  "دقايق": 1796645806,
+  "نفكر اطلاقا": 1796645799,
+  "المنافسه علي": 1796645799,
+  "كنا نمتلك": 1796645799,
+  "هذا الفارق": 1796645799,
+  "لاجبتك بطريقه": 1796645799,
+  "لكننا الان": 1796645799
  },
  "match_glossary": {
   "Alessio Zerbin": 1796497318.1324134,
@@ -958,8 +958,6 @@
   "Marcus Rashford": 1796644916.0616958
  },
  "parent_en": {
-  "394435": "Tonali misses first chance  • Tonali missed a chance to score the first goal.",
-  "394436": "Robertson assist  • Robertson provided an assist.",
   "394437": "Stoppage time announced in Athletic Bilbao vs Real Madrid  • 4 added minutes at the end of the match between Athletic Bilbao and Real Madrid",
   "394438": "Stunner from Kudus  • Kudus scored a brilliant goal.",
   "394439": "North London rivals strike at Tottenham Hotspur Stadium  • A goal is scored by the north London side at Tottenham Hotspur Stadium.",
@@ -1157,21 +1155,11 @@
   "394647": "Leny Yoro ruled out for weeks  • Leny Yoro will miss several weeks due to injury, according to Nathan Salt of the Daily Mail.",
   "394648": "Marcus Rashford returns to training  • Marcus Rashford has returned to full group training with Manchester United.",
   "394649": "Rodri highlights defensive progress  • Rodri noted that the team has improved significantly in defense, becoming much more solid and allowin",
-  "394650": "Rodri responds to Mourinho  • Rodri stated that he respects all managers' opinions, but the team stays focused on themselves rather than out"
+  "394650": "Rodri responds to Mourinho  • Rodri stated that he respects all managers' opinions, but the team stays focused on themselves rather than out",
+  "394651": "Rodri rules out La Liga race being over  • Rodri insisted that the title race is far from over with the season still in December. • The midf",
+  "394652": "Rodri praises Flick's squad management  • Rodri praised Flick as an exceptional manager for his handling of player minutes and squad managem"
  },
  "sent_recent": {
-  "394439": {
-   "msg_id": 17842,
-   "is_media": false,
-   "src_hash": "9ca8861fdc8b",
-   "body_hash": "3442eddfcb07"
-  },
-  "394440": {
-   "msg_id": 17843,
-   "is_media": true,
-   "src_hash": "70144bc1e1dc",
-   "body_hash": "7516dff2e7e0"
-  },
   "394441": {
    "msg_id": 17844,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "b4eeb8150b20",
    "body_hash": "41d922edf649"
+  },
+  "394651": {
+   "msg_id": 18063,
+   "is_media": true,
+   "src_hash": "dec7d5fa2bda",
+   "body_hash": "16ce4503ae6e"
+  },
+  "394652": {
+   "msg_id": 18064,
+   "is_media": true,
+   "src_hash": "98f86dc7c5ab",
+   "body_hash": "13d30cb16f80"
   }
  },
  "daily_clubs": {
