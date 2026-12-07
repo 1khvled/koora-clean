@@ -1,8 +1,6 @@
 {
- "offside": 394664,
+ "offside": 394665,
  "seen": [
-  "c1d47617fae3",
-  "f5fe78cd8385",
   "1ae404299208",
   "3645f80ac88f",
   "993b77b64870",
@@ -300,13 +298,14 @@
   "17e0aa7b8c99",
   "0211aea9810d",
   "e7f36a614728",
-  "4ed45bac5e78"
+  "4ed45bac5e78",
+  "bf2df5409c11",
+  "017790085b8d"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394456": 17858,
   "394457": 17859,
   "394458": 17860,
   "394459": 17861,
@@ -505,7 +504,8 @@
   "394661": 18075,
   "394662": 18076,
   "394663": 18077,
-  "394664": 18078
+  "394664": 18078,
+  "394665": 18079
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يصبح امرا": 1796596595,
-  "محسوما حسابيا": 1796596595,
-  "لدينا حتي": 1796596595,
-  "نتوقف": 1796596595,
-  "انتهي سباق": 1796596591,
-  "ربما كان": 1796596591,
   "انتهي قبل": 1796596591,
   "يبدا اصلا": 1796596591,
   "انتهي": 1796596591,
@@ -753,7 +747,13 @@
   "يناسب": 1796647603,
   "تتخيل": 1796647603,
   "تدريبه": 1796647603,
-  "مستقبلا": 1796647603
+  "مستقبلا": 1796647603,
+  "انه لاعب": 1796649715,
+  "الطراز الرفيع": 1796649715,
+  "يحتاج الي": 1796649715,
+  "استعاده ايقاعه": 1796649715,
+  "والحصول علي": 1796649715,
+  "دقايق لعب": 1796649715
  },
  "match_glossary": {
   "Celta Vigo": 1796647016.2659569,
@@ -954,11 +954,10 @@
   "Daily Mail": 1796644907.408378,
   "Marcus Rashford": 1796644916.0616958,
   "Lamine Yamal": 1796646415.8672652,
-  "Hansi Flick": 1796647606.6085255,
+  "Hansi Flick": 1796649719.477181,
   "Alejandro Balde": 1796647381.9913862
  },
  "parent_en": {
-  "394450": "Athletic Bilbao and Real Madrid share the spoils  • Athletic Bilbao 1-1 Real Madrid at the final whistle. ⚽ Aymeric Laporte scored, assisted",
   "394451": "Arda Güler takes man of the match",
   "394452": "Bookings update  • Conceição was booked.",
   "394454": "Carlos Espí chance",
@@ -1157,15 +1156,10 @@
   "394661": "Hansi Flick hints at Alejandro Balde starting against Manchester City  • Hansi Flick says Balde could start in tomorrow's match vs Mancheste",
   "394662": "Hansi Flick on the 8-point gap in La Liga  • Flick admitted he was surprised, joking he thought it was an 8-point gap in the Champions Leagu",
   "394663": "Hansi Flick dismisses Mourinho's video tech comments  • Hansi Flick says he knows what the video tech comments mean but will not discuss oth",
-  "394664": "Hansi Flick heaps praise on Haaland and Raphinha  • Hansi Flick gave an emphatic yes when asked if Erling Haaland suits any team, if he coul"
+  "394664": "Hansi Flick heaps praise on Haaland and Raphinha  • Hansi Flick gave an emphatic yes when asked if Erling Haaland suits any team, if he coul",
+  "394665": "Hansi Flick praises Gavi's quality and passion  • Hansi Flick described Gavi as a top-class player who needs to regain his rhythm and get mi"
  },
  "sent_recent": {
-  "394456": {
-   "msg_id": 17858,
-   "is_media": false,
-   "src_hash": "c47b966e035c",
-   "body_hash": "6dc94edf5727"
-  },
   "394457": {
    "msg_id": 17859,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "e7f36a614728",
    "body_hash": "4ed45bac5e78"
+  },
+  "394665": {
+   "msg_id": 18079,
+   "is_media": true,
+   "src_hash": "bf2df5409c11",
+   "body_hash": "017790085b8d"
   }
  },
  "daily_clubs": {
