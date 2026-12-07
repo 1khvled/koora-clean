@@ -1,18 +1,6 @@
 {
- "offside": 394734,
+ "offside": 394741,
  "seen": [
-  "bda6ffe0e203",
-  "37cb35b06fdf",
-  "a9591fe67b5a",
-  "d802ce87bdb6",
-  "d7a2028d00a6",
-  "2f228aaba744",
-  "5ad649956dbf",
-  "a1e93ac1b31d",
-  "eb7ae437f3ab",
-  "473d65b1a0d6",
-  "6679cc431eb4",
-  "4cfd45193770",
   "b1fea186f9fb",
   "657f007fb863",
   "f7449b5549d5",
@@ -300,18 +288,24 @@
   "c96784eddca7",
   "6db9f6c889d9",
   "e177f5118c53",
-  "10da6596f032"
+  "10da6596f032",
+  "65f4e1374bf8",
+  "8c29c81de19e",
+  "0adb9d476367",
+  "8530ad72f6c1",
+  "2542b2a08674",
+  "3ef4e6e6153f",
+  "0ecbcf4d0a49",
+  "a0e799ff95de",
+  "d3b70501fba6",
+  "6107c2c248ad",
+  "b15282865d5f",
+  "562e5d313397"
  ],
  "seo_msg": 18143,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394517": 17922,
-  "394518": 17923,
-  "394519": 17924,
-  "394520": 17925,
-  "394521": 17926,
-  "394522": 17927,
   "394524": 17930,
   "394525": 17931,
   "394526": 17932,
@@ -505,7 +499,13 @@
   "394730": 18139,
   "394732": 18140,
   "394733": 18141,
-  "394734": 18142
+  "394734": 18142,
+  "394736": 18145,
+  "394737": 18146,
+  "394738": 18147,
+  "394739": 18148,
+  "394740": 18149,
+  "394741": 18150
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 16
+   "ok": 40,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 13,
-   "fail": 47
+   "ok": 11,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
-   "fail": 42
+   "ok": 11,
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 29
+   "ok": 25,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 37
+   "fail": 38
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 46
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "لقد قرات": 1796647408,
-  "ذلك واعرف": 1796647408,
-  "لكنني المسوول": 1796647408,
-  "فريقي ولا": 1796647408,
-  "لقد تفاجات": 1796647393,
-  "اعتقدت انك": 1796647393,
-  "دوري ابطال": 1796667704,
   "لاننا سنتحدث": 1796647393,
   "دوري الابطال": 1796647393,
   "هناك امكانيه": 1796647379,
@@ -712,7 +705,7 @@
   "ماتيو": 1796664406,
   "اسيست ماتيو": 1796660503,
   "اسيست": 1796664486,
-  "بالكامل": 1796662679,
+  "بالكامل": 1796668307,
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
   "نيكولاس": 1796664071,
@@ -744,8 +737,8 @@
   "الهلال": 1796666218,
   "العين": 1796666218,
   "نهايه المباراه": 1796666614,
-  "القوه الجويه": 1796666594,
-  "القوه": 1796666594,
+  "القوه الجويه": 1796668280,
+  "القوه": 1796668280,
   "يتوقع جاهزيه": 1796667408,
   "يوم الاربعاء": 1796667408,
   "غييرمو راي": 1796667408,
@@ -753,15 +746,16 @@
   "جاهزيه": 1796667408,
   "للمشاركه": 1796667408,
   "حسن العيدروس": 1796667704,
-  "المملكه ارينا": 1796667704
+  "المملكه ارينا": 1796667704,
+  "الجويه": 1796668280,
+  "محمد كامارا": 1796668280,
+  "كامارا": 1796668280,
+  "يوسف عبد": 1796668102,
+  "الرزاق": 1796668102,
+  "هاشم علي": 1796668280,
+  "السدد": 1796668091
  },
  "match_glossary": {
-  "Real Betis": 1796596183.5115209,
-  "Confirmed Everton": 1796561487.318653,
-  "Newcastle United": 1796582347.4821415,
-  "Key Barcelona": 1796563601.1521828,
-  "Abu Dhabi": 1796565092.7631705,
-  "Abu Dhabi-based": 1796565092.7631705,
   "Roberto Mancini": 1796588487.057649,
   "Amer Al-Khoudiri": 1796565708.6596704,
   "James' Park": 1796565708.6596704,
@@ -952,18 +946,18 @@
   "Steven Berghuis": 1796666214.4420278,
   "Baghdad Bounedjah": 1796666616.4290512,
   "Thiago Silva": 1796666616.4290512,
-  "Al-Sadd": 1796667706.7050202,
-  "Al-Quwa Al-Jawiya": 1796666597.9095702,
+  "Al-Sadd": 1796668403.7849998,
+  "Al-Quwa Al-Jawiya": 1796668131.4980335,
   "Kingdom Arena": 1796667706.7050202,
-  "Hassan Al-Eidaroos": 1796667706.7050202
+  "Hassan Al-Eidaroos": 1796667706.7050202,
+  "Mohamed Camara": 1796668304.7426183,
+  "Hashem Ali": 1796668304.7426183,
+  "Mohammed Kamara": 1796668131.4980335,
+  "Yousef Abdulreszak": 1796668123.6878927,
+  "Hashim Ali": 1796668123.6878927,
+  "Yousef Abdulrahman": 1796668092.8000185
  },
  "parent_en": {
-  "394516": "3 added minutes",
-  "394517": "Archie Gray comes on in late change  • Archie Gray replaced Tonali in the 90th minute.",
-  "394518": "Final minutes ticking down  • The match is in the final minute.",
-  "394519": "Tottenham Hotspur and Arsenal draw in North London  • Tottenham Hotspur 1-1 Arsenal ⚽ Mohammed Kudus scored, assisted by Andrew Robertson. ⚽",
-  "394520": "Full-time in the London derby",
-  "394521": "Frustration for both teams after a draw  • Disappointment shows on the players' faces as the draw satisfies neither side.",
   "394522": "Head-to-head record between Tottenham Hotspur and Arsenal  • Breakdown of the last [6] meetings between Tottenham Hotspur and Arsenal.",
   "394524": "Tottenham's dismal North London derby run continues  • Tottenham failed to win any of their last nine consecutive matches against Arsenal in",
   "394525": "Arsenal defensive frailties continue  • Arsenal have failed to keep a clean sheet in each of their last four consecutive Premier League matc",
@@ -1157,45 +1151,15 @@
   "394730": "Official lineups confirmed for Al-Sadd against Al-Quwa Al-Jawiya",
   "394732": "Al-Qadsiah 3-2 Al-Shamal  ⚽ Julián Quiñones scored, assisted by Mateo Retegui. ⚽ Mateo Retegui scored, assisted by Julián Quiñones. ⚽ Mateo ",
   "394733": "Mbappé expected back for Real Madrid  • Real Madrid expect Kylian Mbappé to be fit to face Arsenal on Wednesday.",
-  "394734": "AFC Champions League Elite action gets underway  • Al-Hilal face Al-Ain at the Kingdom Arena, broadcast on beIN SPORTS 1 with commentary fro"
+  "394734": "AFC Champions League Elite action gets underway  • Al-Hilal face Al-Ain at the Kingdom Arena, broadcast on beIN SPORTS 1 with commentary fro",
+  "394736": "Al-Sadd trail Al-Quwa Al-Jawiya 1-0  • Yousef Abdulrahman scored the opening goal for Al-Sadd against Al-Quwa Al-Jawiya in the 1-0 match.",
+  "394737": "Al-Sadd take early lead against Al-Quwa Al-Jawiya  ⚽ Yousef Abdulreszak scored the opening goal for Al-Sadd in the 7th minute, assisted by H",
+  "394738": "Al-Sadd lead Al-Quwa Al-Jawiya 2-0  ⚽️ The second goal for Al-Sadd was scored by Mohammed Kamara.",
+  "394739": "Full build-up to Al-Sadd's opener  • The complete passage of play leading to the first goal for Al-Sadd.",
+  "394740": "9' | A second goal for Al Sadd against Al Quwa Al Jawiya. [2-0]  ⚽ Mohamed Camara. 🎯 Hashem Ali.",
+  "394741": "Al-Sadd's second goal in full."
  },
  "sent_recent": {
-  "394517": {
-   "msg_id": 17922,
-   "is_media": false,
-   "src_hash": "bfd12244a26f",
-   "body_hash": "f3df9b0d08a5"
-  },
-  "394518": {
-   "msg_id": 17923,
-   "is_media": false,
-   "src_hash": "eab41366d6f0",
-   "body_hash": "a4f9c7888341"
-  },
-  "394519": {
-   "msg_id": 17924,
-   "is_media": true,
-   "src_hash": "2bd770204f06",
-   "body_hash": "5b6bd3552033"
-  },
-  "394520": {
-   "msg_id": 17925,
-   "is_media": true,
-   "src_hash": "ea2a964aa678",
-   "body_hash": "d2c154f77678"
-  },
-  "394521": {
-   "msg_id": 17926,
-   "is_media": false,
-   "src_hash": "b2248020b675",
-   "body_hash": "e0ad8b045fac"
-  },
-  "394522": {
-   "msg_id": 17927,
-   "is_media": true,
-   "src_hash": "829f421838ed",
-   "body_hash": "f962e5ae3b7e"
-  },
   "394524": {
    "msg_id": 17930,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "e177f5118c53",
    "body_hash": "10da6596f032"
+  },
+  "394736": {
+   "msg_id": 18145,
+   "is_media": false,
+   "src_hash": "65f4e1374bf8",
+   "body_hash": "8c29c81de19e"
+  },
+  "394737": {
+   "msg_id": 18146,
+   "is_media": true,
+   "src_hash": "0adb9d476367",
+   "body_hash": "8530ad72f6c1"
+  },
+  "394738": {
+   "msg_id": 18147,
+   "is_media": false,
+   "src_hash": "2542b2a08674",
+   "body_hash": "3ef4e6e6153f"
+  },
+  "394739": {
+   "msg_id": 18148,
+   "is_media": true,
+   "src_hash": "0ecbcf4d0a49",
+   "body_hash": "a0e799ff95de"
+  },
+  "394740": {
+   "msg_id": 18149,
+   "is_media": true,
+   "src_hash": "d3b70501fba6",
+   "body_hash": "6107c2c248ad"
+  },
+  "394741": {
+   "msg_id": 18150,
+   "is_media": true,
+   "src_hash": "b15282865d5f",
+   "body_hash": "562e5d313397"
   }
  },
  "daily_clubs": {
