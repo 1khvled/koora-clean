@@ -1,10 +1,6 @@
 {
- "offside": 394728,
+ "offside": 394732,
  "seen": [
-  "36d4db54aa4f",
-  "3d039f275a2f",
-  "9e869ee4fa62",
-  "93447719d986",
   "2d4b350564d7",
   "63c32b2631d9",
   "91895866eb0d",
@@ -300,14 +296,16 @@
   "e930c1f97a5b",
   "80438ef85e8d",
   "425ca8e281ad",
-  "432b34631e81"
+  "432b34631e81",
+  "438a2b235953",
+  "5f2a1803ef5a",
+  "48bd0c67125c",
+  "e82c97dd483d"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394513": 17918,
-  "394514": 17919,
   "394515": 17920,
   "394516": 17921,
   "394517": 17922,
@@ -505,7 +503,9 @@
   "394724": 18135,
   "394725": 18136,
   "394727": 18137,
-  "394728": 18138
+  "394728": 18138,
+  "394730": 18139,
+  "394732": 18140
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 46
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مواجهه سيلتا": 1796647015,
-  "يعاني": 1796647015,
   "سيلتا": 1796647015,
   "امكانيه اللعب": 1796647008,
   "باربعه لاعبين": 1796647008,
@@ -570,7 +568,7 @@
   "فريقي ولا": 1796647408,
   "لقد تفاجات": 1796647393,
   "اعتقدت انك": 1796647393,
-  "دوري ابطال": 1796666209,
+  "دوري ابطال": 1796666614,
   "لاننا سنتحدث": 1796647393,
   "دوري الابطال": 1796647393,
   "هناك امكانيه": 1796647379,
@@ -697,10 +695,10 @@
   "لمواجهه": 1796654499,
   "يراقب": 1796654893,
   "وكيفن": 1796654893,
-  "تشكيله الفريقين": 1796666218,
-  "تشكيله": 1796666218,
-  "الفريقين": 1796666218,
-  "الرسميه": 1796666218,
+  "تشكيله الفريقين": 1796666594,
+  "تشكيله": 1796666594,
+  "الفريقين": 1796666594,
+  "الرسميه": 1796666594,
   "الوصل": 1796664727,
   "الاتحاد": 1796664727,
   "المرشحون لجايزه": 1796658119,
@@ -710,15 +708,15 @@
   "لجايزه": 1796658119,
   "الجوله": 1796658119,
   "بدايه المباراتين": 1796659322,
-  "اسيا للنخبه": 1796666209,
-  "الجوله السادسه": 1796666209,
+  "اسيا للنخبه": 1796666614,
+  "الجوله السادسه": 1796666614,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
-  "جوليان كينيونيس": 1796662673,
+  "جوليان كينيونيس": 1796666614,
   "الشمال": 1796664494,
   "جوليان": 1796662630,
   "كينيونيس": 1796660515,
-  "ماتيو ريتيغي": 1796664406,
+  "ماتيو ريتيغي": 1796666614,
   "ماتيو": 1796664406,
   "اسيست ماتيو": 1796660503,
   "اسيست": 1796664486,
@@ -753,13 +751,11 @@
   "الينيخينا": 1796664727,
   "الهلال": 1796666218,
   "العين": 1796666218,
-  "نهايه المباراه": 1796666209
+  "نهايه المباراه": 1796666614,
+  "القوه الجويه": 1796666594,
+  "القوه": 1796666594
  },
  "match_glossary": {
-  "Manchester City's": 1796652510.6268597,
-  "Jules Koundé": 1796510784.9659038,
-  "Javi Miguel": 1796553693.8985703,
-  "Marc Bernal": 1796553693.8985703,
   "Kylian Mbappé": 1796655705.6505435,
   "Atlético Madrid": 1796595708.3439982,
   "Real Betis": 1796596183.5115209,
@@ -928,8 +924,8 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796664526.0665903,
-  "Al-Shamal": 1796664526.0665903,
+  "Al-Qadsiah": 1796666616.4290512,
+  "Al-Shamal": 1796666616.4290512,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
@@ -939,8 +935,8 @@
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
-  "Julián Quiñones": 1796663522.617104,
-  "Mateo Retegui": 1796664430.6046991,
+  "Julián Quiñones": 1796666616.4290512,
+  "Mateo Retegui": 1796666616.4290512,
   "Nicolás Giménez": 1796666214.4420278,
   "Mehdi Taremi": 1796666214.4420278,
   "Siaka Sidibé": 1796662621.51863,
@@ -955,11 +951,13 @@
   "Al-Hilal": 1796666219.7087224,
   "Al-Ain": 1796666219.7087224,
   "Seydou Sylla": 1796666214.4420278,
-  "Steven Berghuis": 1796666214.4420278
+  "Steven Berghuis": 1796666214.4420278,
+  "Baghdad Bounedjah": 1796666616.4290512,
+  "Thiago Silva": 1796666616.4290512,
+  "Al-Sadd": 1796666597.9095702,
+  "Al-Quwa Al-Jawiya": 1796666597.9095702
  },
  "parent_en": {
-  "394512": "Fierce north London derby level late on  • Tottenham Hotspur 1-1 Arsenal at the 87th minute with end-to-end attacks.",
-  "394513": "De Zerbi to hand Marmoush a start",
   "394514": "Kulusevski included too  • Kulusevski is also in the mix.",
   "394515": "Late double changes in the 88th minute  • Marmoush and Kulusevski came on, replacing Williams Barnett and Kudus in the 88th minute.",
   "394516": "3 added minutes",
@@ -1157,21 +1155,11 @@
   "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2.",
   "394725": "Al-Ittihad double the lead with second goal  ⚽ George Elinihena scored the second goal for Al-Ittihad in the 66th minute, making it 4-2.",
   "394727": "Al-Wasl 4-2 Al-Ittihad  ⚽ Adrielsson scored, assisted by Nicolás Giménez. ⚽ Mehdi Taremi scored, assisted by Seydou Sylla. ⚽ Nicolás Giménez",
-  "394728": "Official lineups: Al-Hilal vs Al-Ain"
+  "394728": "Official lineups: Al-Hilal vs Al-Ain",
+  "394730": "Official lineups confirmed for Al-Sadd against Al-Quwa Al-Jawiya",
+  "394732": "Al-Qadsiah 3-2 Al-Shamal  ⚽ Julián Quiñones scored, assisted by Mateo Retegui. ⚽ Mateo Retegui scored, assisted by Julián Quiñones. ⚽ Mateo "
  },
  "sent_recent": {
-  "394513": {
-   "msg_id": 17918,
-   "is_media": false,
-   "src_hash": "0f5f91067751",
-   "body_hash": "3bae043b6abb"
-  },
-  "394514": {
-   "msg_id": 17919,
-   "is_media": false,
-   "src_hash": "094abad3b57c",
-   "body_hash": "b03d28bb762d"
-  },
   "394515": {
    "msg_id": 17920,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "425ca8e281ad",
    "body_hash": "432b34631e81"
+  },
+  "394730": {
+   "msg_id": 18139,
+   "is_media": true,
+   "src_hash": "438a2b235953",
+   "body_hash": "5f2a1803ef5a"
+  },
+  "394732": {
+   "msg_id": 18140,
+   "is_media": true,
+   "src_hash": "48bd0c67125c",
+   "body_hash": "e82c97dd483d"
   }
  },
  "daily_clubs": {
