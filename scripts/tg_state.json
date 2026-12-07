@@ -1,8 +1,6 @@
 {
- "offside": 394689,
+ "offside": 394691,
  "seen": [
-  "4f43e0c0370f",
-  "bf410f08a888",
   "b3a2153582f3",
   "9aec47493451",
   "974eba3871cd",
@@ -300,13 +298,14 @@
   "18dcfb781db6",
   "901d1919837e",
   "bd2947b4fd2c",
-  "44fcb39080d6"
+  "44fcb39080d6",
+  "e95dffbb35ce",
+  "883139773ee5"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394480": 17884,
   "394481": 17885,
   "394483": 17886,
   "394484": 17887,
@@ -505,7 +504,8 @@
   "394685": 18101,
   "394686": 18102,
   "394687": 18103,
-  "394689": 18104
+  "394689": 18104,
+  "394691": 18105
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -744,7 +744,13 @@
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
   "الوصل": 1796657211,
-  "الاتحاد": 1796657211
+  "الاتحاد": 1796657211,
+  "المرشحون لجايزه": 1796658119,
+  "لاعب الجوله": 1796658119,
+  "الرابعه عشر": 1796658119,
+  "المرشحون": 1796658119,
+  "لجايزه": 1796658119,
+  "الجوله": 1796658119
  },
  "match_glossary": {
   "Mateo Kovačić": 1796505392.750668,
@@ -949,7 +955,6 @@
   "Al-Ittihad": 1796657217.527549
  },
  "parent_en": {
-  "394478": "Gyökeres and Hincapié incoming  • Gyökeres and Hincapié are on their way.",
   "394479": "Tonali close to scoring",
   "394480": "61st minute: Substitutions  ⚽ Calafiori, Kai Havertz and Ødegaard off; Viktor Gyökeres, Mikel Merino and Hincapié on.",
   "394481": "Williams cross cleared by Rice  • Williams sent in a cross that was cleared by Declan Rice.",
@@ -1148,15 +1153,10 @@
   "394685": "Arsenal eyeing Antonio Nusa, Kevin Shadi and Gustavo Fariola",
   "394686": "Kylian Mbappé faces late fitness test ahead of Arsenal clash  • Kylian Mbappé is not ruled out of the Arsenal match, though his appearance i",
   "394687": "Al-Qadsiah and Al-Shamal lineups announced",
-  "394689": "Official line-ups for Al-Wasl against Al-Ittihad"
+  "394689": "Official line-ups for Al-Wasl against Al-Ittihad",
+  "394691": "Premier League round 14 player of the month nominees announced"
  },
  "sent_recent": {
-  "394480": {
-   "msg_id": 17884,
-   "is_media": false,
-   "src_hash": "93f68850002a",
-   "body_hash": "bae1260f0235"
-  },
   "394481": {
    "msg_id": 17885,
    "is_media": false,
@@ -2350,6 +2350,12 @@
    "is_media": true,
    "src_hash": "bd2947b4fd2c",
    "body_hash": "44fcb39080d6"
+  },
+  "394691": {
+   "msg_id": 18105,
+   "is_media": true,
+   "src_hash": "e95dffbb35ce",
+   "body_hash": "883139773ee5"
   }
  },
  "daily_clubs": {
