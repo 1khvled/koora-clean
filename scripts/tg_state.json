@@ -1,8 +1,6 @@
 {
- "offside": 394675,
+ "offside": 394676,
  "seen": [
-  "d2c154f77678",
-  "b2248020b675",
   "e0ad8b045fac",
   "829f421838ed",
   "f962e5ae3b7e",
@@ -300,13 +298,14 @@
   "c36424c8f869",
   "bfe65b5c5969",
   "36f9f03cb298",
-  "3c21fe85c2aa"
+  "3c21fe85c2aa",
+  "60c58a193b85",
+  "0632d922058e"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394467": 17869,
   "394468": 17870,
   "394469": 17871,
   "394470": 17872,
@@ -505,7 +504,8 @@
   "394672": 18086,
   "394673": 18087,
   "394674": 18088,
-  "394675": 18089
+  "394675": 18089,
+  "394676": 18090
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 9
+   "ok": 44,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الاخطاء ومن": 1796597530,
-  "تحلينا بالشجاعه": 1796597530,
-  "لكننا افتقدنا": 1796597530,
-  "للتنظيم طوال": 1796597530,
-  "المباراه وواجهنا": 1796597530,
-  "مستعد للتخلي": 1796597790,
   "خلال فتره": 1796597790,
   "الانتقالات الشتويه": 1796597790,
   "حال وصول": 1796597790,
@@ -753,7 +747,13 @@
   "قبل توليه": 1796652507,
   "منصب المدير": 1796652507,
   "نتحدث مطلقا": 1796652507,
-  "الاتهامات لانني": 1796652507
+  "الاتهامات لانني": 1796652507,
+  "اشعر بقرب": 1796652997,
+  "واتفهم احباطهم": 1796652997,
+  "انا شخص": 1796652997,
+  "عاطفي للغايه": 1796652997,
+  "وهذا الشغف": 1796652997,
+  "المشتعل بداخلنا": 1796652997
  },
  "match_glossary": {
   "Spotify Camp Nou": 1796501189.8907275,
@@ -958,7 +958,6 @@
   "Marc Guéhi": 1796652518.9361002
  },
  "parent_en": {
-  "394464": "Mohamed Salah sets unique history  • Mohamed Salah is the only winger in football history to achieve this statistical feat.",
   "394465": "Second half underway in London",
   "394466": "Rice misses the target  • Declan Rice fired a long-range shot well wide of Kinsky's goal.",
   "394467": "Rice effort goes wide  • Declan Rice fired a shot off target.",
@@ -1157,15 +1156,10 @@
   "394672": "Enzo Maresca reacts to Manchester City verdict • Enzo Maresca stated he was unaware that Manchester City had received their verdict on 20 Ju",
   "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl",
   "394674": "Enzo Maresca addresses Manchester City charges talk  • Enzo Maresca revealed that Manchester City's charges were never discussed before he t",
-  "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig"
+  "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig",
+  "394676": "Cunha speaks on fan bond and passion  • Cunha says he feels a strong connection to the supporters and understands their frustration. • Cunha"
  },
  "sent_recent": {
-  "394467": {
-   "msg_id": 17869,
-   "is_media": true,
-   "src_hash": "770a80300bc0",
-   "body_hash": "cf569ef7966c"
-  },
   "394468": {
    "msg_id": 17870,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "36f9f03cb298",
    "body_hash": "3c21fe85c2aa"
+  },
+  "394676": {
+   "msg_id": 18090,
+   "is_media": true,
+   "src_hash": "60c58a193b85",
+   "body_hash": "0632d922058e"
   }
  },
  "daily_clubs": {
