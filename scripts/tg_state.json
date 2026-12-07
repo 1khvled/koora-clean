@@ -1,18 +1,6 @@
 {
- "offside": 394769,
+ "offside": 394778,
  "seen": [
-  "9b0d4e21784b",
-  "40eba1936586",
-  "1bd875c9d6fd",
-  "794c781ad653",
-  "3a794c094a9b",
-  "b59a7cf77ea7",
-  "be5d27581546",
-  "4389b2c06f74",
-  "s:abf2ba9312d8",
-  "ab9f6683e958",
-  "1b8a8db2d133",
-  "s:c4383b8dcf8a",
   "4b83a40fb8d6",
   "ecf50f185edc",
   "7645661b73e1",
@@ -300,18 +288,24 @@
   "6a4004f63c3c",
   "6809208ab692",
   "s:ca16e267167d",
-  "s:6c5116703e89"
+  "s:6c5116703e89",
+  "ec8ea5e6d438",
+  "4e9161c9575e",
+  "ac75dde77b8d",
+  "a4e741ef1105",
+  "042c91650c06",
+  "068a470916f7",
+  "5ee5aba3ab62",
+  "51eba4c8631d",
+  "3f6d54189cef",
+  "06bde87f1191",
+  "39480de01779",
+  "a3d5ff2e46e1"
  ],
  "seo_msg": 18173,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394548": 17952,
-  "394549": 17955,
-  "394550": 17956,
-  "394551": 17957,
-  "394552": 17958,
-  "394553": 17959,
   "394554": 17960,
   "394555": 17961,
   "394556": 17962,
@@ -505,7 +499,13 @@
   "394766": 18169,
   "394767": 18170,
   "394768": 18171,
-  "394769": 18172
+  "394769": 18172,
+  "394770": 18175,
+  "394771": 18176,
+  "394772": 18177,
+  "394773": 18178,
+  "394775": 18179,
+  "394776": 18180
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 15
+   "ok": 39,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 43
+   "ok": 12,
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 44
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 27,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
+   "ok": 20,
    "fail": 40
   }
  },
  "unknown_ar_names": {
-  "الاشخاص القايمين": 1796651204,
-  "مثل خلدون": 1796651204,
-  "التحدي الذي": 1796651496,
-  "انه اختبار": 1796651496,
-  "افضل فريق": 1796651496,
-  "احد افضل": 1796651496,
-  "الفرق فيها": 1796651496,
   "لذا فالامر": 1796651496,
   "لاعبين بعد": 1796651490,
   "علمه بصدور": 1796651490,
@@ -646,8 +639,8 @@
   "لجايزه": 1796658119,
   "الجوله": 1796658119,
   "بدايه المباراتين": 1796667704,
-  "اسيا للنخبه": 1796670443,
-  "الجوله السادسه": 1796670443,
+  "اسيا للنخبه": 1796682580,
+  "الجوله السادسه": 1796682580,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796666614,
@@ -669,7 +662,7 @@
   "اسيست سياكا": 1796662010,
   "اسيست حوليان": 1796662624,
   "ريتيغي": 1796664406,
-  "نهايه": 1796670443,
+  "نهايه": 1796682580,
   "نيوكلاس": 1796664064,
   "الاعاده": 1796663825,
   "ستيفن بيرغوين": 1796663794,
@@ -687,10 +680,10 @@
   "بونجاح": 1796664439,
   "تياغو": 1796664439,
   "الينيخينا": 1796664727,
-  "الهلال": 1796666218,
-  "العين": 1796666218,
-  "نهايه المباراه": 1796666614,
-  "القوه الجويه": 1796681882,
+  "الهلال": 1796682469,
+  "العين": 1796682419,
+  "نهايه المباراه": 1796682580,
+  "القوه الجويه": 1796682462,
   "القوه": 1796681882,
   "يتوقع جاهزيه": 1796667408,
   "يوم الاربعاء": 1796667408,
@@ -703,12 +696,12 @@
   "الجويه": 1796681882,
   "محمد كامارا": 1796668280,
   "كامارا": 1796668280,
-  "يوسف عبد": 1796670436,
+  "يوسف عبد": 1796682462,
   "الرزاق": 1796670130,
   "هاشم علي": 1796670436,
   "السدد": 1796682016,
   "عباس فوزي": 1796669195,
-  "اعاده": 1796681922,
+  "اعاده": 1796682469,
   "محمد جواد": 1796669195,
   "الثالث السد": 1796669570,
   "اكرمم عفيف": 1796669570,
@@ -730,11 +723,11 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796670443,
+  "دوري ابطال": 1796682580,
   "ابطال": 1796670443,
   "للنخبه": 1796670443,
   "الهلاال": 1796682038,
-  "العيين": 1796682038,
+  "العيين": 1796682523,
   "لكن يلغي": 1796682028,
   "القووه الجوويه": 1796682016,
   "القووه": 1796682016,
@@ -753,11 +746,16 @@
   "هبوطه الي": 1796681851,
   "درجه ادني": 1796681851,
   "تيليغراف": 1796681851,
-  "بدايه": 1796681843
+  "بدايه": 1796681843,
+  "المباراه": 1796682580,
+  "لكنه يحسب": 1796682556,
+  "اعتراضات كبييره": 1796682523,
+  "لاعبي العيين": 1796682523,
+  "اعتراضات": 1796682523,
+  "كبييره": 1796682523,
+  "لاعبي": 1796682523
  },
  "match_glossary": {
-  "Hugo Larsson": 1796572596.9804487,
-  "Franck Kessié": 1796569886.246561,
   "Nikola Krstović": 1796572616.5588756,
   "Christos Mandas": 1796567192.4825776,
   "Raoul Bellanova": 1796569886.246561,
@@ -910,7 +908,7 @@
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796666214.4420278,
   "Al-Ittihad": 1796666214.4420278,
-  "AFC Champions League": 1796670443.7375972,
+  "AFC Champions League": 1796682583.5925727,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
@@ -927,25 +925,25 @@
   "Alex Cuadado's": 1796664526.0665903,
   "Tiago Silva": 1796664483.4086957,
   "George Elinihena": 1796664756.6638122,
-  "Al-Hilal": 1796682039.5724769,
-  "Al-Ain": 1796682039.5724769,
+  "Al-Hilal": 1796682583.5925727,
+  "Al-Ain": 1796682583.5925727,
   "Seydou Sylla": 1796666214.4420278,
   "Steven Berghuis": 1796666214.4420278,
   "Baghdad Bounedjah": 1796666616.4290512,
   "Thiago Silva": 1796666616.4290512,
-  "Al-Sadd": 1796682017.3275917,
-  "Al-Quwa Al-Jawiya": 1796682017.3275917,
+  "Al-Sadd": 1796682465.6668324,
+  "Al-Quwa Al-Jawiya": 1796682465.6668324,
   "Kingdom Arena": 1796667706.7050202,
   "Hassan Al-Eidaroos": 1796667706.7050202,
-  "Mohamed Camara": 1796668304.7426183,
-  "Hashem Ali": 1796670440.2927935,
+  "Mohamed Camara": 1796682465.6668324,
+  "Hashem Ali": 1796682465.6668324,
   "Mohammed Kamara": 1796668131.4980335,
   "Yousef Abdulreszak": 1796668123.6878927,
   "Hashim Ali": 1796668123.6878927,
   "Yousef Abdulrahman": 1796668092.8000185,
   "Abbas Fawzi": 1796669214.4735703,
   "Mohamed Jawad": 1796669214.4735703,
-  "Akram Afif": 1796670440.2927935,
+  "Akram Afif": 1796682465.6668324,
   "Roberto Firmino": 1796670121.2180111,
   "Yousuf Abdulrazzaq": 1796670153.0604131,
   "Paulo Otávio": 1796670153.0604131,
@@ -955,15 +953,11 @@
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
   "Manchester City": 1796681853.11721,
-  "Enzo Maresca's": 1796681853.11721
+  "Enzo Maresca's": 1796681853.11721,
+  "Youssef Abdelrazag": 1796682465.6668324,
+  "Ollie Watkins": 1796682583.5925727
  },
  "parent_en": {
-  "394547": "Jonathan David assist  • Jonathan David provided an assist",
-  "394548": "Atlético Madrid double lead against Real Betis  • Giuliano Simeone scored the second goal for Atlético Madrid in the 31st minute, assisted b",
-  "394549": "Atlético Madrid trail Real Betis  • Atlético Madrid conceded their first goal against Real Betis, leaving the score at 2-1.",
-  "394550": "Isco",
-  "394551": "Hector Bellerin assist  • Hector Bellerin provided an assist",
-  "394552": "Real Betis trail Atlético Madrid after first goal  • Isco scored in the 39th minute, assisted by Hector Bellerin, to make it 1-2.",
   "394553": "Atlético Madrid extend lead against Real Betis  • Third goal for Atlético Madrid against Real Betis [3-1]",
   "394554": "Goal ruled out for offside  • Goal ruled out for offside.",
   "394555": "Disallowed Atlético Madrid goal",
@@ -1157,45 +1151,15 @@
   "394766": "Al-Sadd 7-1 Al-Quwa Al-Jawiya",
   "394767": "Goal disallowed  • The goal was ruled out.",
   "394768": "Al-Hilal take the lead against Al-Ain  • Al-Hilal scored the opening goal against Al-Ain to make it 1-0.",
-  "394769": "Watkins"
+  "394769": "Watkins",
+  "394770": "Al-Hilal take late lead against Al-Ain  • ⚽ Ollie Watkins scored the first goal for Al-Hilal against Al-Ain in the 88th minute [1-0].",
+  "394771": "Al-Sadd thrash Al-Quwa Al-Jawiya 6-1  • Youssef Abdelrazag scored, assisted by Hashem Ali. • Mohamed Camara scored, assisted by Hashem Ali. ",
+  "394772": "Goal replay for Al-Hilal  • Goal replay for Al-Hilal.",
+  "394773": "Heavy protests from Al-Ain players",
+  "394775": "Al-Ain  ⚽️ but counts",
+  "394776": "Al-Hilal edge Al-Ain in AFC Champions League Elite  • Al-Hilal 1-0 Al-Ain. ⚽ Ollie Watkins scored for Al-Hilal."
  },
  "sent_recent": {
-  "394548": {
-   "msg_id": 17952,
-   "is_media": true,
-   "src_hash": "fdd054186cca",
-   "body_hash": "b1f8e2757575"
-  },
-  "394549": {
-   "msg_id": 17955,
-   "is_media": false,
-   "src_hash": "bdef3fd4511d",
-   "body_hash": "3a7afed51e8e"
-  },
-  "394550": {
-   "msg_id": 17956,
-   "is_media": false,
-   "src_hash": "s:8591695cef67",
-   "body_hash": "s:7f429f684043"
-  },
-  "394551": {
-   "msg_id": 17957,
-   "is_media": false,
-   "src_hash": "bb1d36598747",
-   "body_hash": "a5167f5a11cd"
-  },
-  "394552": {
-   "msg_id": 17958,
-   "is_media": true,
-   "src_hash": "26d4c097f4c6",
-   "body_hash": "d6daa0d71a80"
-  },
-  "394553": {
-   "msg_id": 17959,
-   "is_media": false,
-   "src_hash": "9ca4495ed6ca",
-   "body_hash": "701f95261ae0"
-  },
   "394554": {
    "msg_id": 17960,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "s:ca16e267167d",
    "body_hash": "s:6c5116703e89"
+  },
+  "394770": {
+   "msg_id": 18175,
+   "is_media": true,
+   "src_hash": "ec8ea5e6d438",
+   "body_hash": "4e9161c9575e"
+  },
+  "394771": {
+   "msg_id": 18176,
+   "is_media": true,
+   "src_hash": "ac75dde77b8d",
+   "body_hash": "a4e741ef1105"
+  },
+  "394772": {
+   "msg_id": 18177,
+   "is_media": true,
+   "src_hash": "042c91650c06",
+   "body_hash": "068a470916f7"
+  },
+  "394773": {
+   "msg_id": 18178,
+   "is_media": false,
+   "src_hash": "5ee5aba3ab62",
+   "body_hash": "51eba4c8631d"
+  },
+  "394775": {
+   "msg_id": 18179,
+   "is_media": false,
+   "src_hash": "3f6d54189cef",
+   "body_hash": "06bde87f1191"
+  },
+  "394776": {
+   "msg_id": 18180,
+   "is_media": true,
+   "src_hash": "39480de01779",
+   "body_hash": "a3d5ff2e46e1"
   }
  },
  "daily_clubs": {
