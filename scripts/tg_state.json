@@ -1,8 +1,6 @@
 {
- "offside": 394684,
+ "offside": 394685,
  "seen": [
-  "907675bb9eab",
-  "fa6781207bf7",
   "e4153c70cb5a",
   "a7a9df9f95d0",
   "9ae5fc0463ed",
@@ -300,13 +298,14 @@
   "5cab2dcaf0f7",
   "84c2421ef804",
   "3bc2ffa5539d",
-  "f6ab591c1d33"
+  "f6ab591c1d33",
+  "8ac8186b953e",
+  "0a00c6821098"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394476": 17878,
   "394477": 17879,
   "394478": 17882,
   "394479": 17883,
@@ -505,7 +504,8 @@
   "394681": 18095,
   "394682": 18098,
   "394683": 18099,
-  "394684": 18100
+  "394684": 18100,
+  "394685": 18101
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,18 +526,18 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
-   "fail": 59
+   "ok": 0,
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 19,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 15,
+   "ok": 16,
    "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بان الليغا": 1796645511,
-  "ربما ضاعت": 1796645511,
-  "احترم اراء": 1796645511,
-  "جميع المدربين": 1796645511,
-  "ننشغل بما": 1796645511,
-  "يقال خارج": 1796645511,
   "تطورنا كثيرا": 1796645504,
   "الناحيه الدفاعيه": 1796645504,
   "اصبحنا اكثر": 1796645504,
@@ -753,12 +747,15 @@
   "تشكيله": 1796654499,
   "الرسميه": 1796654499,
   "لمواجهه": 1796654499,
-  "الشمال": 1796654499
+  "الشمال": 1796654499,
+  "وكيفن شادي": 1796654893,
+  "وكذلك غوستافو": 1796654893,
+  "مهاجم مونزا": 1796654893,
+  "سكاي سبورت": 1796654893,
+  "يراقب": 1796654893,
+  "وكيفن": 1796654893
  },
  "match_glossary": {
-  "Karim Adeyemi's": 1796503003.8059783,
-  "Erling Haaland": 1796652094.7045228,
-  "Nico O'Reilly": 1796503609.145579,
   "Ilaix Moriba": 1796503578.5633678,
   "Pablo Gavi": 1796508494.140806,
   "Mateo Kovačić": 1796505392.750668,
@@ -955,10 +952,12 @@
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
   "Al-Qadsiah": 1796654503.1358042,
-  "Al-Shamal": 1796654503.1358042
+  "Al-Shamal": 1796654503.1358042,
+  "Antonio Nusa": 1796654896.3274844,
+  "Kevin Shadi": 1796654896.3274844,
+  "Gustavo Fariola": 1796654896.3274844
  },
  "parent_en": {
-  "394473": "Porro long-range shot",
   "394475": "Boro push forward  • Boro are trying to find a way through.",
   "394476": "Robertson shines in vintage Klopp style  • Andrew Robertson put in a stellar performance reminiscent of the Klopp era.",
   "394477": "Spurs hold Gunners to a standstill at Tottenham Stadium as Arteta runs out of ideas  • Arteta is unable to find a solution at Tottenham Stad",
@@ -1157,15 +1156,10 @@
   "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in ",
   "394682": "Pochettino on analysts: \"Stop inventing stories\"  • Pochettino criticized analysts for fabricating events to gain followers, calling the pra",
   "394683": "Pochettino on fans: \"When they protest, we must accept the criticism\"  • Pochettino said the team must understand they are not winning when ",
-  "394684": "Al-Qadsiah line-up against Al-Shamal"
+  "394684": "Al-Qadsiah line-up against Al-Shamal",
+  "394685": "Arsenal eyeing Antonio Nusa, Kevin Shadi and Gustavo Fariola"
  },
  "sent_recent": {
-  "394476": {
-   "msg_id": 17878,
-   "is_media": false,
-   "src_hash": "8d76ac2247db",
-   "body_hash": "584070ceb50a"
-  },
   "394477": {
    "msg_id": 17879,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "3bc2ffa5539d",
    "body_hash": "f6ab591c1d33"
+  },
+  "394685": {
+   "msg_id": 18101,
+   "is_media": true,
+   "src_hash": "8ac8186b953e",
+   "body_hash": "0a00c6821098"
   }
  },
  "daily_clubs": {
