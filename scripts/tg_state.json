@@ -1,14 +1,6 @@
 {
- "offside": 394747,
+ "offside": 394753,
  "seen": [
-  "180a23de3252",
-  "62938921e6e9",
-  "6a94cc352413",
-  "d03f1862af37",
-  "cfc3133047a4",
-  "104956ea1fbc",
-  "f897e7645c75",
-  "6afee5728cab",
   "d1f45ac628b2",
   "f0fb04a90d01",
   "2c60ed5e9b4c",
@@ -300,16 +292,20 @@
   "87cafdcbccb7",
   "0c6a0dbbdcc5",
   "2383a5a92c6b",
-  "07546542ac2c"
+  "07546542ac2c",
+  "3015134ee283",
+  "8434f8de6e30",
+  "488a6d2de7f2",
+  "225bdef545d0",
+  "4fb8caf1b197",
+  "c5c6a9e4a1e0",
+  "32daff55fa9d",
+  "8f6558bbf612"
  ],
  "seo_msg": 18143,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394523": 17935,
-  "394529": 17936,
-  "394530": 17937,
-  "394531": 17938,
   "394532": 17939,
   "394533": 17940,
   "394534": 17941,
@@ -505,7 +501,11 @@
   "394743": 18152,
   "394744": 18153,
   "394745": 18154,
-  "394746": 18155
+  "394746": 18155,
+  "394748": 18156,
+  "394749": 18157,
+  "394750": 18158,
+  "394751": 18159
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
+   "ok": 42,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جسديه استثناييه": 1796647330,
-  "فريق كبير": 1796647330,
-  "يمتلك الكثير": 1796647330,
-  "ويشكل خطوره": 1796647330,
-  "تتخيل تدريبه": 1796647603,
-  "العالم حاليا": 1796647603,
-  "يناسب": 1796647603,
-  "تتخيل": 1796647603,
   "تدريبه": 1796647603,
   "مستقبلا": 1796647603,
   "انه لاعب": 1796649715,
@@ -728,8 +720,8 @@
   "الهلال": 1796666218,
   "العين": 1796666218,
   "نهايه المباراه": 1796666614,
-  "القوه الجويه": 1796669800,
-  "القوه": 1796669800,
+  "القوه الجويه": 1796670130,
+  "القوه": 1796670130,
   "يتوقع جاهزيه": 1796667408,
   "يوم الاربعاء": 1796667408,
   "غييرمو راي": 1796667408,
@@ -738,27 +730,32 @@
   "للمشاركه": 1796667408,
   "حسن العيدروس": 1796667704,
   "المملكه ارينا": 1796667704,
-  "الجويه": 1796669800,
+  "الجويه": 1796670130,
   "محمد كامارا": 1796668280,
   "كامارا": 1796668280,
-  "يوسف عبد": 1796668102,
-  "الرزاق": 1796668102,
+  "يوسف عبد": 1796670130,
+  "الرزاق": 1796670130,
   "هاشم علي": 1796668280,
   "السدد": 1796668896,
   "عباس فوزي": 1796669195,
-  "اعاده": 1796669217,
+  "اعاده": 1796670157,
   "محمد جواد": 1796669195,
   "الثالث السد": 1796669570,
   "اكرمم عفيف": 1796669570,
   "الثالث": 1796669570,
   "اكرم عفيف": 1796669800,
-  "روبرتو فيرمينو": 1796669800,
-  "روبرتو": 1796669800
+  "روبرتو فيرمينو": 1796670097,
+  "روبرتو": 1796670097,
+  "الخامس": 1796670157,
+  "الرابع": 1796670156,
+  "باولو اوتافيو": 1796670130,
+  "صارت خمسه": 1796670125,
+  "مصطفي مشعل": 1796670097,
+  "الرابعع السد": 1796670082,
+  "الرابعع": 1796670082,
+  "فيرمينييو": 1796670082
  },
  "match_glossary": {
-  "Hill Dickinson Stadium": 1796565708.6596704,
-  "Alberto Perreiro": 1796566005.7717972,
-  "Stadio Olimpico": 1796566001.5149078,
   "Athletic Bilbao": 1796577876.7354758,
   "Tijjani Noslin": 1796572616.5588756,
   "Davide Frattesi": 1796566640.7964375,
@@ -942,8 +939,8 @@
   "Steven Berghuis": 1796666214.4420278,
   "Baghdad Bounedjah": 1796666616.4290512,
   "Thiago Silva": 1796666616.4290512,
-  "Al-Sadd": 1796669826.1233685,
-  "Al-Quwa Al-Jawiya": 1796669826.1233685,
+  "Al-Sadd": 1796670153.0604131,
+  "Al-Quwa Al-Jawiya": 1796670153.0604131,
   "Kingdom Arena": 1796667706.7050202,
   "Hassan Al-Eidaroos": 1796667706.7050202,
   "Mohamed Camara": 1796668304.7426183,
@@ -955,13 +952,12 @@
   "Abbas Fawzi": 1796669214.4735703,
   "Mohamed Jawad": 1796669214.4735703,
   "Akram Afif": 1796669826.1233685,
-  "Roberto Firmino": 1796669826.1233685
+  "Roberto Firmino": 1796670121.2180111,
+  "Yousuf Abdulrazzaq": 1796670153.0604131,
+  "Paulo Otávio": 1796670153.0604131,
+  "Mostafa Meshaal": 1796670121.2180111
  },
  "parent_en": {
-  "394528": "Mohamed Aboutrika criticizes Arsenal  • Mohamed Aboutrika claims Arsenal lack defensive solidity and their attack is toothless.",
-  "394523": "Unprecedented draw streak for Arsenal  • Arsenal drew five consecutive matches across all competitions for the first time since September 19",
-  "394529": "Juventus extend lead over Udinese  • Fourth goal for Juventus against Udinese [4-0]. • Jérémie Boga scored.",
-  "394530": "Atlético Madrid starting lineup announced  • Atlético Madrid released their official starting lineup to face Real Betis.",
   "394531": "Juventus cruise to victory over Udinese  • Juventus 4-0 Udinese • Christian Kabasele scored an own goal. • Nick Woltemade scored, assisted b",
   "394532": "AC Milan faces Parma in Serie A  • AC Milan hosts Parma at San Siro in round 14 of Serie A.",
   "394533": "Carlo Ancelotti watches from the stands  • Carlo Ancelotti watches the match between AC Milan and Parma from the stands.",
@@ -1157,33 +1153,13 @@
   "394743": "Al-Quwa Al-Jawiya pull one back against Al-Sadd  • 25th minute: Abbas Fawzi scored the first goal for Al-Quwa Al-Jawiya against Al-Sadd, ass",
   "394744": "Goal replay",
   "394745": "Al-Sadd 3-1 Al-Quwa Al-Jawiya  ⚽ Akram Afif scored the third goal for Al-Sadd.",
-  "394746": "Akram Afif extends Al-Sadd lead  • ⚽ 37' Akram Afif scored the third goal for Al-Sadd against Al-Quwa Al-Jawiya, assisted by Roberto Firmino"
+  "394746": "Akram Afif extends Al-Sadd lead  • ⚽ 37' Akram Afif scored the third goal for Al-Sadd against Al-Quwa Al-Jawiya, assisted by Roberto Firmino",
+  "394748": "Al-Sadd score their 4th against Al-Quwa Al-Jawiya  • Roberto Firmino scored the fourth goal for Al-Sadd against Al-Quwa Al-Jawiya [4-1].",
+  "394749": "Al-Sadd extend lead over Al-Quwa Al-Jawiya  • Roberto Firmino scored the fourth goal for Al-Sadd in the 42nd minute, assisted by Mostafa Mes",
+  "394750": "Al-Sadd extend lead against Al-Quwa Al-Jawiya  • Yousuf Abdulrazzaq scored Al-Sadd's fifth goal against Al-Quwa Al-Jawiya [5-1].",
+  "394751": "Al-Sadd extend lead over Al-Quwa Al-Jawiya  • ⚽️ Yousuf Abdulrazzaq scored in the 43rd minute for Al-Sadd against Al-Quwa Al-Jawiya, assiste"
  },
  "sent_recent": {
-  "394523": {
-   "msg_id": 17935,
-   "is_media": true,
-   "src_hash": "6175033b537b",
-   "body_hash": "e6cda2578724"
-  },
-  "394529": {
-   "msg_id": 17936,
-   "is_media": false,
-   "src_hash": "7bc4f610631a",
-   "body_hash": "907675bb9eab"
-  },
-  "394530": {
-   "msg_id": 17937,
-   "is_media": true,
-   "src_hash": "fa6781207bf7",
-   "body_hash": "e4153c70cb5a"
-  },
-  "394531": {
-   "msg_id": 17938,
-   "is_media": true,
-   "src_hash": "a7a9df9f95d0",
-   "body_hash": "9ae5fc0463ed"
-  },
   "394532": {
    "msg_id": 17939,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "2383a5a92c6b",
    "body_hash": "07546542ac2c"
+  },
+  "394748": {
+   "msg_id": 18156,
+   "is_media": false,
+   "src_hash": "3015134ee283",
+   "body_hash": "8434f8de6e30"
+  },
+  "394749": {
+   "msg_id": 18157,
+   "is_media": true,
+   "src_hash": "488a6d2de7f2",
+   "body_hash": "225bdef545d0"
+  },
+  "394750": {
+   "msg_id": 18158,
+   "is_media": false,
+   "src_hash": "4fb8caf1b197",
+   "body_hash": "c5c6a9e4a1e0"
+  },
+  "394751": {
+   "msg_id": 18159,
+   "is_media": true,
+   "src_hash": "32daff55fa9d",
+   "body_hash": "8f6558bbf612"
   }
  },
  "daily_clubs": {
