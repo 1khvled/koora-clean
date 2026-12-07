@@ -1,14 +1,6 @@
 {
- "offside": 394659,
+ "offside": 394663,
  "seen": [
-  "2b385e6c81bf",
-  "0ee32fffcf62",
-  "8b6e444290cb",
-  "8926e8baf5ed",
-  "65834207a02c",
-  "30920e30f491",
-  "6aea69387425",
-  "d47ac14b6f64",
   "770c60f0ce19",
   "dd394b82700e",
   "c1d47617fae3",
@@ -300,16 +292,20 @@
   "82043536c92b",
   "c7b7d3271cd2",
   "ac1b32cf577c",
-  "317f44249526"
+  "317f44249526",
+  "3c4ce2868b57",
+  "36eaa5a83e23",
+  "1563234c2f70",
+  "f339a9aef287",
+  "0dd76348d843",
+  "5ca8743d287c",
+  "17e0aa7b8c99",
+  "0211aea9810d"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394449": 17853,
-  "394450": 17854,
-  "394451": 17855,
-  "394452": 17856,
   "394454": 17857,
   "394456": 17858,
   "394457": 17859,
@@ -505,7 +501,11 @@
   "394656": 18068,
   "394657": 18069,
   "394658": 18070,
-  "394659": 18071
+  "394659": 18071,
+  "394660": 18074,
+  "394661": 18075,
+  "394662": 18076,
+  "394663": 18077
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 10
+   "ok": 47,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,18 +526,18 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 16,
-   "fail": 37
+   "ok": 17,
+   "fail": 39
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
+   "ok": 14,
    "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,27 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وانا اقول": 1796595701,
-  "ذلك دايما": 1796595701,
-  "والمركز الثالث": 1796596187,
-  "يبتعد": 1796596187,
-  "المركز": 1796596187,
-  "والمركز": 1796596187,
-  "كاملا": 1796595992,
-  "كانت مباراه": 1796596301,
-  "للغايه بالنسبه": 1796596301,
-  "يكن قادرا": 1796596301,
-  "علي اللعب": 1796596301,
-  "ولذلك كان": 1796596301,
-  "علينا ايجاد": 1796596301,
-  "لقد ادي": 1796596296,
-  "حكام تقنيه": 1796596296,
-  "الفيديو عملهم": 1796596296,
-  "لكن لماذا": 1796596296,
-  "يودون عملهم": 1796596296,
-  "فالامر ليس": 1796596296,
-  "الموتمر الصحفي": 1796596290,
-  "بعد نهايه": 1796596290,
   "لكن الغريب": 1796596290,
   "حكم تقنيه": 1796596290,
   "نفسه الذي": 1796596290,
@@ -617,7 +596,7 @@
   "الذي ارتكب": 1796596931,
   "المخالفه يلعب": 1796596931,
   "لاستمر حكم": 1796596931,
-  "تقنيه الفيديو": 1796596931,
+  "تقنيه الفيديو": 1796647408,
   "احتساء قهوته": 1796596931,
   "ربما تلقي": 1796596923,
   "بعدم انذار": 1796596923,
@@ -735,7 +714,7 @@
   "سنواصل اللعب": 1796646699,
   "نحن نثق": 1796646699,
   "باسلوب لعبنا": 1796646699,
-  "هانسي": 1796647015,
+  "هانسي": 1796647393,
   "النظر": 1796646699,
   "الاصابات المتكرره": 1796646688,
   "وضغط المباريات": 1796646688,
@@ -753,10 +732,30 @@
   "وسط الملعب": 1796647008,
   "يكون خيارا": 1796647008,
   "ربما علينا": 1796647008,
-  "مناقشه الامر": 1796647008
+  "مناقشه الامر": 1796647008,
+  "بشان لقطات": 1796647408,
+  "لقد قرات": 1796647408,
+  "ذلك واعرف": 1796647408,
+  "لكنني المسوول": 1796647408,
+  "فريقي ولا": 1796647408,
+  "لقد تفاجات": 1796647393,
+  "اعتقدت انك": 1796647393,
+  "دوري ابطال": 1796647393,
+  "لاننا سنتحدث": 1796647393,
+  "دوري الابطال": 1796647393,
+  "هناك امكانيه": 1796647379,
+  "لان يشارك": 1796647379,
+  "اساسيا غدا": 1796647379,
+  "امكانيه": 1796647379,
+  "يشارك": 1796647379,
+  "لاعب مذهل": 1796647330,
+  "ويتمتع ببنيه": 1796647330,
+  "جسديه استثناييه": 1796647330,
+  "فريق كبير": 1796647330,
+  "يمتلك الكثير": 1796647330,
+  "ويشكل خطوره": 1796647330
  },
  "match_glossary": {
-  "Thomas Bobusic": 1796497318.1324134,
   "Celta Vigo": 1796647016.2659569,
   "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
@@ -791,7 +790,7 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796647011.309909,
+  "Manchester City": 1796647381.9913862,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -955,13 +954,10 @@
   "Daily Mail": 1796644907.408378,
   "Marcus Rashford": 1796644916.0616958,
   "Lamine Yamal": 1796646415.8672652,
-  "Hansi Flick": 1796647016.2659569
+  "Hansi Flick": 1796647410.0876665,
+  "Alejandro Balde": 1796647381.9913862
  },
  "parent_en": {
-  "394445": "Dumfries booked  • Dumfries received a yellow card.",
-  "394446": "Yellow card for Paredes",
-  "394447": "Carlos Espí header saved  • Carlos Espí had a dangerous header saved by Unai Simón.",
-  "394448": "Carlos nearly scored a late winner  • Carlos almost scored a decisive late goal.",
   "394449": "Brilliant Mohammed Kudus goal  • Mohammed Kudus scored a brilliant goal.",
   "394450": "Athletic Bilbao and Real Madrid share the spoils  • Athletic Bilbao 1-1 Real Madrid at the final whistle. ⚽ Aymeric Laporte scored, assisted",
   "394451": "Arda Güler takes man of the match",
@@ -1157,33 +1153,13 @@
   "394656": "Hansi Flick on tactical approach  • Hansi Flick stated that regardless of the opponent, the team will continue playing their own way and tru",
   "394657": "Hansi Flick on defensive lapses  • Hansi Flick admitted his side could discuss conceding against Celta Vigo, but emphasized they scored four",
   "394658": "Hansi Flick addresses Manchester City midfield setup  • Hansi Flick admitted playing four in midfield against Manchester City is a good opti",
-  "394659": "Hansi Flick denies Pedri suffered pain before Celta Vigo clash  • Hansi Flick confirmed that Pedri was not experiencing any pain prior to th"
+  "394659": "Hansi Flick denies Pedri suffered pain before Celta Vigo clash  • Hansi Flick confirmed that Pedri was not experiencing any pain prior to th",
+  "394660": "Hansi Flick praises Haaland and Manchester City  • Hansi Flick described Haaland as an incredible player with exceptional physical attribute",
+  "394661": "Hansi Flick hints at Alejandro Balde starting against Manchester City  • Hansi Flick says Balde could start in tomorrow's match vs Mancheste",
+  "394662": "Hansi Flick on the 8-point gap in La Liga  • Flick admitted he was surprised, joking he thought it was an 8-point gap in the Champions Leagu",
+  "394663": "Hansi Flick dismisses Mourinho's video tech comments  • Hansi Flick says he knows what the video tech comments mean but will not discuss oth"
  },
  "sent_recent": {
-  "394449": {
-   "msg_id": 17853,
-   "is_media": true,
-   "src_hash": "2aaa3a0f155c",
-   "body_hash": "cea448b0dd81"
-  },
-  "394450": {
-   "msg_id": 17854,
-   "is_media": true,
-   "src_hash": "e5328f449580",
-   "body_hash": "46f3e35eb051"
-  },
-  "394451": {
-   "msg_id": 17855,
-   "is_media": true,
-   "src_hash": "5aa8e3158093",
-   "body_hash": "208cc3b471c6"
-  },
-  "394452": {
-   "msg_id": 17856,
-   "is_media": false,
-   "src_hash": "76ca865fff1c",
-   "body_hash": "dd200064f7e8"
-  },
   "394454": {
    "msg_id": 17857,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "ac1b32cf577c",
    "body_hash": "317f44249526"
+  },
+  "394660": {
+   "msg_id": 18074,
+   "is_media": true,
+   "src_hash": "3c4ce2868b57",
+   "body_hash": "36eaa5a83e23"
+  },
+  "394661": {
+   "msg_id": 18075,
+   "is_media": true,
+   "src_hash": "1563234c2f70",
+   "body_hash": "f339a9aef287"
+  },
+  "394662": {
+   "msg_id": 18076,
+   "is_media": true,
+   "src_hash": "0dd76348d843",
+   "body_hash": "5ca8743d287c"
+  },
+  "394663": {
+   "msg_id": 18077,
+   "is_media": true,
+   "src_hash": "17e0aa7b8c99",
+   "body_hash": "0211aea9810d"
   }
  },
  "daily_clubs": {
