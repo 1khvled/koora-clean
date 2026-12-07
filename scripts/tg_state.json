@@ -1,11 +1,6 @@
 {
- "offside": 394724,
+ "offside": 394726,
  "seen": [
-  "d63fedcb82fc",
-  "63fde2cdb59a",
-  "f0038c442fe6",
-  "8a3af1af8f53",
-  "5746de10b187",
   "bc8451d11f3d",
   "75a1bff219d8",
   "21464d78af67",
@@ -300,13 +295,17 @@
   "0a38bc99aa84",
   "35e08e733fe7",
   "d273e94ce746",
-  "168ba06a90d9"
+  "168ba06a90d9",
+  "36548ac2ac63",
+  "294ab8a21b63",
+  "8b9156e847d4",
+  "aea34fe58ffb",
+  "23fd0a81001b"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394510": 17915,
   "394511": 17916,
   "394512": 17917,
   "394513": 17918,
@@ -505,7 +504,8 @@
   "394720": 18132,
   "394721": 18133,
   "394722": 18134,
-  "394724": 18135
+  "394724": 18135,
+  "394725": 18136
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 16
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,22 +526,22 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 33
+   "ok": 25,
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 16,
-   "fail": 43
+   "ok": 14,
+   "fail": 37
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بجدول المباريات": 1796646688,
   "تكن لدي": 1796646688,
   "علي مقاعد": 1796646688,
   "الام قبل": 1796647015,
@@ -705,8 +704,8 @@
   "تشكيله": 1796657211,
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
-  "الوصل": 1796664530,
-  "الاتحاد": 1796664530,
+  "الوصل": 1796664727,
+  "الاتحاد": 1796664727,
   "المرشحون لجايزه": 1796658119,
   "لاعب الجوله": 1796658119,
   "الرابعه عشر": 1796658119,
@@ -741,7 +740,7 @@
   "نيوكلاس": 1796664064,
   "الاعاده": 1796663825,
   "ستيفن بيرغوين": 1796663794,
-  "جورج الينيخينا": 1796663794,
+  "جورج الينيخينا": 1796664727,
   "ستيفن": 1796663794,
   "بيرغوين": 1796663794,
   "اليكس كويادو": 1796664494,
@@ -753,10 +752,10 @@
   "تياغو سيلفا": 1796664439,
   "بغداد": 1796664439,
   "بونجاح": 1796664439,
-  "تياغو": 1796664439
+  "تياغو": 1796664439,
+  "الينيخينا": 1796664727
  },
  "match_glossary": {
-  "Manchester City": 1796653310.6788332,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
@@ -939,7 +938,7 @@
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796664531.3293478,
-  "Al-Ittihad": 1796664531.3293478,
+  "Al-Ittihad": 1796664756.6638122,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
@@ -955,10 +954,10 @@
   "Alex Cuadado": 1796664526.0665903,
   "Riyad Mahrez": 1796664526.0665903,
   "Alex Cuadado's": 1796664526.0665903,
-  "Tiago Silva": 1796664483.4086957
+  "Tiago Silva": 1796664483.4086957,
+  "George Elinihena": 1796664756.6638122
  },
  "parent_en": {
-  "394509": "Late substitution for Bruno Guimarães  • 81st minute: Lewis-Skelly came on, replacing Bruno Guimarães.",
   "394510": "Arsenal nearly double their lead  • Arsenal came close to scoring their second goal, but the Spurs defense stood firm.",
   "394511": "Timber slows down and van de Ven intervenes  • Timber hesitated on the shot before van de Ven made a brilliant defensive intervention.",
   "394512": "Fierce north London derby level late on  • Tottenham Hotspur 1-1 Arsenal at the 87th minute with end-to-end attacks.",
@@ -1157,15 +1156,10 @@
   "394720": "Al-Qadsiah 3-1 Al-Shamal  ⚽ D49' | first goal for Al-Shamal against Al-Qadsiah. [3-1] • D49' | goal by D49' for Al-Shamal, assisted by Tiago",
   "394721": "Al-Shamal 3-2 Al-Qadsiah  ⚽ Alex Cuadado scored Al-Shamal's second goal, assisted by Riyad Mahrez.",
   "394722": "Alex Cuadado's second strike puts Al-Shamal 3-2 up on Al-Qadsiah  ⚽ Alex Cuadado scored in the 60th minute, assisted by Riyad Mahrez.",
-  "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2."
+  "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2.",
+  "394725": "Al-Ittihad double the lead with second goal  ⚽ George Elinihena scored the second goal for Al-Ittihad in the 66th minute, making it 4-2."
  },
  "sent_recent": {
-  "394510": {
-   "msg_id": 17915,
-   "is_media": false,
-   "src_hash": "f5fe78cd8385",
-   "body_hash": "1ae404299208"
-  },
   "394511": {
    "msg_id": 17916,
    "is_media": false,
@@ -2303,8 +2297,8 @@
   "394713": {
    "msg_id": 18126,
    "is_media": false,
-   "src_hash": "402aa5a15edc",
-   "body_hash": "d15f24d7ee2a"
+   "src_hash": "82ead658c6b4",
+   "body_hash": "728d0ac90721"
   },
   "394714": {
    "msg_id": 18127,
@@ -2357,8 +2351,14 @@
   "394724": {
    "msg_id": 18135,
    "is_media": false,
-   "src_hash": "d273e94ce746",
-   "body_hash": "168ba06a90d9"
+   "src_hash": "fe9a0aae85ea",
+   "body_hash": "216e3f38bdc7"
+  },
+  "394725": {
+   "msg_id": 18136,
+   "is_media": true,
+   "src_hash": "aea34fe58ffb",
+   "body_hash": "23fd0a81001b"
   }
  },
  "daily_clubs": {
