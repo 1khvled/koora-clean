@@ -1,10 +1,6 @@
 {
- "offside": 394673,
+ "offside": 394675,
  "seen": [
-  "a4f9c7888341",
-  "2bd770204f06",
-  "5b6bd3552033",
-  "ea2a964aa678",
   "d2c154f77678",
   "b2248020b675",
   "e0ad8b045fac",
@@ -300,14 +296,16 @@
   "57e463578018",
   "2f8fe934abb8",
   "820df9d302a3",
-  "fe34d9c09709"
+  "fe34d9c09709",
+  "c36424c8f869",
+  "bfe65b5c5969",
+  "36f9f03cb298",
+  "3c21fe85c2aa"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394465": 17867,
-  "394466": 17868,
   "394467": 17869,
   "394468": 17870,
   "394469": 17871,
@@ -505,7 +503,9 @@
   "394670": 18084,
   "394671": 18085,
   "394672": 18086,
-  "394673": 18087
+  "394673": 18087,
+  "394674": 18088,
+  "394675": 18089
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 51,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اكثر مما": 1796597220,
-  "خلال السنوات": 1796597220,
-  "الاربع الماضيه": 1796597220,
-  "بعشره": 1796597220,
-  "اذا كان": 1796597197,
-  "سيشارك امام": 1796597197,
-  "الامر يعتمد": 1796597197,
-  "علي حالته": 1796597197,
-  "البدنيه ونتايج": 1796597197,
-  "الفحوصات الطبيه": 1796597197,
-  "ارتكبنا العديد": 1796597530,
   "الاخطاء ومن": 1796597530,
   "تحلينا بالشجاعه": 1796597530,
   "لكننا افتقدنا": 1796597530,
@@ -745,7 +734,7 @@
   "بحق النادي": 1796651490,
   "نكتف بشراء": 1796651490,
   "اللاعبين فحسب": 1796651490,
-  "عما اذا": 1796651789,
+  "عما اذا": 1796652517,
   "كان يعلم": 1796651789,
   "يوليو": 1796651789,
   "اذا سالت": 1796652091,
@@ -753,10 +742,20 @@
   "فسيخبرك بانه": 1796652091,
   "انضمام ايرلينغ": 1796652091,
   "الي ناديه": 1796652091,
-  "الامر يتعلق": 1796652091
+  "الامر يتعلق": 1796652091,
+  "مارك غيهي": 1796652517,
+  "كان يندم": 1796652517,
+  "علي الانضمام": 1796652517,
+  "منذ انضمامي": 1796652517,
+  "قبل ثمانيه": 1796652517,
+  "المحادثات التي": 1796652507,
+  "بشان الاتهامات": 1796652507,
+  "قبل توليه": 1796652507,
+  "منصب المدير": 1796652507,
+  "نتحدث مطلقا": 1796652507,
+  "الاتهامات لانني": 1796652507
  },
  "match_glossary": {
-  "Willem Geubbels": 1796507142.7188532,
   "Spotify Camp Nou": 1796501189.8907275,
   "Marcos Alonso": 1796502399.0713153,
   "Karim Adeyemi": 1796503612.8709908,
@@ -785,12 +784,12 @@
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
   "Dango Ouattara": 1796508242.8829308,
-  "Manchester City": 1796651792.4818797,
+  "Manchester City": 1796652518.9361002,
   "Full Raphinha": 1796508094.4154177,
   "Karim Ademi": 1796508703.8418403,
   "Late Celta Vigo": 1796508426.04711,
   "Williot Swedberg": 1796508426.04711,
-  "Manchester City's": 1796566893.3365557,
+  "Manchester City's": 1796652510.6268597,
   "Jules Koundé": 1796510784.9659038,
   "Javi Miguel": 1796553693.8985703,
   "Marc Bernal": 1796553693.8985703,
@@ -955,11 +954,10 @@
   "The Glazer": 1796650021.898272,
   "Real Madrid": 1796650327.2183542,
   "Ibrahima Konaté": 1796650327.2183542,
-  "Enzo Maresca": 1796652094.7045228
+  "Enzo Maresca": 1796652510.6268597,
+  "Marc Guéhi": 1796652518.9361002
  },
  "parent_en": {
-  "394462": "Andrew Robertson sets Premier League assist record • Andrew Robertson has equaled Trent Alexander-Arnold as the defender with the most assis",
-  "394463": "Mohamed Salah enters football history books  • Mohamed Salah becomes the 5th player in history to score in every minute of a match, joining ",
   "394464": "Mohamed Salah sets unique history  • Mohamed Salah is the only winger in football history to achieve this statistical feat.",
   "394465": "Second half underway in London",
   "394466": "Rice misses the target  • Declan Rice fired a long-range shot well wide of Kinsky's goal.",
@@ -1157,21 +1155,11 @@
   "394670": "Enzo Maresca addresses Manchester City signings  • Enzo Maresca noted that they not only signed players, but also sold players.",
   "394671": "Enzo Maresca previews Barcelona clash  • Enzo Maresca described facing Barcelona as a major test and called them one of Europe's top teams.",
   "394672": "Enzo Maresca reacts to Manchester City verdict • Enzo Maresca stated he was unaware that Manchester City had received their verdict on 20 Ju",
-  "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl"
+  "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl",
+  "394674": "Enzo Maresca addresses Manchester City charges talk  • Enzo Maresca revealed that Manchester City's charges were never discussed before he t",
+  "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig"
  },
  "sent_recent": {
-  "394465": {
-   "msg_id": 17867,
-   "is_media": false,
-   "src_hash": "f8021c4e4d2e",
-   "body_hash": "b1fc38d514fe"
-  },
-  "394466": {
-   "msg_id": 17868,
-   "is_media": false,
-   "src_hash": "b7efdd656fa9",
-   "body_hash": "f3e7b5fc6513"
-  },
   "394467": {
    "msg_id": 17869,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "820df9d302a3",
    "body_hash": "fe34d9c09709"
+  },
+  "394674": {
+   "msg_id": 18088,
+   "is_media": true,
+   "src_hash": "c36424c8f869",
+   "body_hash": "bfe65b5c5969"
+  },
+  "394675": {
+   "msg_id": 18089,
+   "is_media": true,
+   "src_hash": "36f9f03cb298",
+   "body_hash": "3c21fe85c2aa"
   }
  },
  "daily_clubs": {
