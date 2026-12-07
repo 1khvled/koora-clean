@@ -1,8 +1,6 @@
 {
- "offside": 394665,
+ "offside": 394666,
  "seen": [
-  "1ae404299208",
-  "3645f80ac88f",
   "993b77b64870",
   "47197dddb2b8",
   "d9d739b90fb0",
@@ -300,13 +298,14 @@
   "e7f36a614728",
   "4ed45bac5e78",
   "bf2df5409c11",
-  "017790085b8d"
+  "017790085b8d",
+  "da8874e5af62",
+  "27fe23386059"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394457": 17859,
   "394458": 17860,
   "394459": 17861,
   "394460": 17862,
@@ -505,7 +504,8 @@
   "394662": 18076,
   "394663": 18077,
   "394664": 18078,
-  "394665": 18079
+  "394665": 18079,
+  "394666": 18080
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انتهي قبل": 1796596591,
-  "يبدا اصلا": 1796596591,
-  "انتهي": 1796596591,
-  "كنا مذهلين": 1796596585,
-  "الصعب للغايه": 1796596585,
-  "خوض شوط": 1796596585,
   "كامل بعشره": 1796596585,
   "لاعبين امام": 1796597220,
   "لكننا قدمنا": 1796596585,
@@ -753,11 +747,15 @@
   "يحتاج الي": 1796649715,
   "استعاده ايقاعه": 1796649715,
   "والحصول علي": 1796649715,
-  "دقايق لعب": 1796649715
+  "دقايق لعب": 1796649715,
+  "بدات التحركات": 1796650019,
+  "بالفعل للاستحواذ": 1796650019,
+  "خلال اهتمام": 1796650019,
+  "هناك تحركات": 1796650019,
+  "جديده بشان": 1796650019,
+  "الاستحواذ المحتمل": 1796650019
  },
  "match_glossary": {
-  "Celta Vigo": 1796647016.2659569,
-  "Stadio Diego Armando": 1796500300.6659677,
   "Marek Hamšík": 1796500300.6659677,
   "Scott McTominay": 1796507142.7188532,
   "Gtech Community Stadium": 1796500909.483055,
@@ -944,7 +942,7 @@
   "Kylian Mbappé's": 1796597200.3701575,
   "Vinícius Júnior": 1796597794.7375453,
   "Dean Brennan": 1796637088.8543336,
-  "Manchester United": 1796644916.0616958,
+  "Manchester United": 1796650021.898272,
   "Mike Keegan": 1796644603.6550758,
   "Public Investment Fund": 1796644603.6550758,
   "The Qataris": 1796644603.6550758,
@@ -955,10 +953,11 @@
   "Marcus Rashford": 1796644916.0616958,
   "Lamine Yamal": 1796646415.8672652,
   "Hansi Flick": 1796649719.477181,
-  "Alejandro Balde": 1796647381.9913862
+  "Alejandro Balde": 1796647381.9913862,
+  "Fabrizio Romano": 1796650021.898272,
+  "The Glazer": 1796650021.898272
  },
  "parent_en": {
-  "394451": "Arda Güler takes man of the match",
   "394452": "Bookings update  • Conceição was booked.",
   "394454": "Carlos Espí chance",
   "394456": "Calafiori goal ruled out for offside",
@@ -1157,15 +1156,10 @@
   "394662": "Hansi Flick on the 8-point gap in La Liga  • Flick admitted he was surprised, joking he thought it was an 8-point gap in the Champions Leagu",
   "394663": "Hansi Flick dismisses Mourinho's video tech comments  • Hansi Flick says he knows what the video tech comments mean but will not discuss oth",
   "394664": "Hansi Flick heaps praise on Haaland and Raphinha  • Hansi Flick gave an emphatic yes when asked if Erling Haaland suits any team, if he coul",
-  "394665": "Hansi Flick praises Gavi's quality and passion  • Hansi Flick described Gavi as a top-class player who needs to regain his rhythm and get mi"
+  "394665": "Hansi Flick praises Gavi's quality and passion  • Hansi Flick described Gavi as a top-class player who needs to regain his rhythm and get mi",
+  "394666": "Manchester United takeover interest grows  • Fabrizio Romano reports that moves have already begun regarding a potential Manchester United t"
  },
  "sent_recent": {
-  "394457": {
-   "msg_id": 17859,
-   "is_media": false,
-   "src_hash": "e6f08ab2602a",
-   "body_hash": "aad9de697321"
-  },
   "394458": {
    "msg_id": 17860,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "bf2df5409c11",
    "body_hash": "017790085b8d"
+  },
+  "394666": {
+   "msg_id": 18080,
+   "is_media": true,
+   "src_hash": "da8874e5af62",
+   "body_hash": "27fe23386059"
   }
  },
  "daily_clubs": {
