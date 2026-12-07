@@ -1,16 +1,6 @@
 {
- "offside": 394701,
+ "offside": 394706,
  "seen": [
-  "a845b4b05793",
-  "fdd054186cca",
-  "b1f8e2757575",
-  "bdef3fd4511d",
-  "3a7afed51e8e",
-  "s:8591695cef67",
-  "s:7f429f684043",
-  "bb1d36598747",
-  "a5167f5a11cd",
-  "26d4c097f4c6",
   "d6daa0d71a80",
   "9ca4495ed6ca",
   "701f95261ae0",
@@ -300,17 +290,22 @@
   "097703a4b668",
   "6b79946aa341",
   "d58d8e8df18d",
-  "81856f923167"
+  "81856f923167",
+  "132b5c1cdca1",
+  "bcd13131fcda",
+  "2c67505c4b5d",
+  "d4092c5844a8",
+  "b969b3766bbf",
+  "fdbf97122341",
+  "c7e6b4e6b7fe",
+  "3949ceb0e510",
+  "00b17c97feca",
+  "4d67774c4d71"
  ],
- "seo_msg": 18096,
+ "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394491": 17895,
-  "394492": 17896,
-  "394493": 17897,
-  "394495": 17898,
-  "394496": 17899,
   "394497": 17900,
   "394498": 17901,
   "394499": 17902,
@@ -505,7 +500,12 @@
   "394698": 18112,
   "394699": 18113,
   "394700": 18114,
-  "394701": 18115
+  "394701": 18115,
+  "394702": 18116,
+  "394703": 18117,
+  "394704": 18118,
+  "394705": 18119,
+  "394706": 18120
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,49 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 32
+   "ok": 23,
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 15,
-   "fail": 37
+   "ok": 16,
+   "fail": 39
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 4,
-   "fail": 52
+   "ok": 5,
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 16,
+   "ok": 17,
    "fail": 38
   }
  },
  "unknown_ar_names": {
-  "الانشغال بما": 1796646395,
-  "تفعله الانديه": 1796646395,
-  "لدينا": 1796646395,
   "يكفينا": 1796646395,
   "عدم الحفاظ": 1796646704,
   "علي نظافه": 1796646704,
@@ -593,7 +590,7 @@
   "فريقي ولا": 1796647408,
   "لقد تفاجات": 1796647393,
   "اعتقدت انك": 1796647393,
-  "دوري ابطال": 1796659322,
+  "دوري ابطال": 1796662673,
   "لاننا سنتحدث": 1796647393,
   "دوري الابطال": 1796647393,
   "هناك امكانيه": 1796647379,
@@ -733,30 +730,32 @@
   "لجايزه": 1796658119,
   "الجوله": 1796658119,
   "بدايه المباراتين": 1796659322,
-  "اسيا للنخبه": 1796659322,
-  "الجوله السادسه": 1796659322,
+  "اسيا للنخبه": 1796662673,
+  "الجوله السادسه": 1796662673,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
-  "جوليان كينيونيس": 1796660515,
-  "الشمال": 1796660515,
-  "جوليان": 1796660515,
+  "جوليان كينيونيس": 1796662673,
+  "الشمال": 1796662630,
+  "جوليان": 1796662630,
   "كينيونيس": 1796660515,
-  "ماتيو ريتيغي": 1796660515,
-  "ماتيو": 1796660515,
+  "ماتيو ريتيغي": 1796662673,
+  "ماتيو": 1796662630,
   "اسيست ماتيو": 1796660503,
-  "اسيست": 1796662010,
-  "بالكامل": 1796662055,
+  "اسيست": 1796662624,
+  "بالكامل": 1796662679,
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
   "نيكولاس": 1796661518,
-  "مهدي طارمي": 1796662026,
+  "مهدي طارمي": 1796662619,
   "طارمي": 1796662026,
-  "سياكا سيديبي": 1796662026,
+  "سياكا سيديبي": 1796662619,
   "سياكا": 1796662026,
-  "اسيست سياكا": 1796662010
+  "اسيست سياكا": 1796662010,
+  "اسيست حوليان": 1796662624,
+  "ريتيغي": 1796662630,
+  "نهايه": 1796662619
  },
  "match_glossary": {
-  "Fermín López": 1796508494.140806,
   "Eric García": 1796507525.9041896,
   "Brian Fariñas": 1796507525.9041896,
   "Igor Tiago": 1796508110.3224518,
@@ -940,29 +939,25 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796661006.6492884,
-  "Al-Shamal": 1796660547.946874,
+  "Al-Qadsiah": 1796662910.510313,
+  "Al-Shamal": 1796662676.139056,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796662248.2531674,
-  "Al-Ittihad": 1796662051.6451511,
+  "Al-Wasl": 1796662621.51863,
+  "Al-Ittihad": 1796662621.51863,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
-  "Julián Quiñones": 1796660547.946874,
-  "Mateo Retegui": 1796660547.946874,
+  "Julián Quiñones": 1796662676.139056,
+  "Mateo Retegui": 1796662676.139056,
   "Nicolás Giménez": 1796661542.2579126,
-  "Mehdi Taremi": 1796662051.6451511,
-  "Siaka Sidibé": 1796662051.6451511
+  "Mehdi Taremi": 1796662621.51863,
+  "Siaka Sidibé": 1796662621.51863,
+  "Nicolas Giménez": 1796662621.51863
  },
  "parent_en": {
-  "394489": "Bergvall enters the match  • 70th minute: Lucas Bergvall came on, replacing Maddison.",
-  "394490": "Viktor Gyökeres close to scoring  • Viktor Gyökeres missed a chance to equalize.",
-  "394491": "Brilliant Kinsky save denies the Gunners  • Kinsky pulled off a stunning save to prevent the Gunners from equalizing.",
-  "394492": "Max Doman assist",
-  "394493": "Viktor Gyökeres close to scoring  • Viktor Gyökeres nearly found the back of the net.",
   "394495": "Gavray",
   "394496": "The Gunners' Draw",
   "394497": "Magallães returns for the Red Castle with a header  • Magallães scored with a header for the Red Castle.",
@@ -1157,39 +1152,14 @@
   "394698": "Al-Wasl's first goal in full.",
   "394699": "Al-Wasl lead Al-Ittihad 2-0  ⚽ Mehdi Taremi scored Al-Wasl's second goal, assisted by Siaka Sidibé.",
   "394700": "Al-Wasl double gives 2-0 win over Al-Ittihad  ⚽ Mehdi Taremi scored a second goal for Al-Wasl in the 40th minute, assisted by Siaka Sidibé.",
-  "394701": "Al-Wasl's second goal in full."
+  "394701": "Al-Wasl's second goal in full.",
+  "394702": "Al-Wasl 2-0 Al-Ittihad at halftime  • ⚽ Adrilson scored, assisted by Nicolas Giménez. • ⚽ Mehdi Taremi scored, assisted by Siaka Sidibé. • 🟡",
+  "394703": "Al-Qadsiah 2-0 Al-Shamal  ⚽ Mateo Retegui scored Al-Qadsiah's second goal, assisted by Julián Quiñones.",
+  "394704": "Al-Qadsiah double secures 2-0 win over Al-Shamal  ⚽ Mateo Retegui scored the second goal in the 48+2' minute, assisted by Julián Quiñones.",
+  "394705": "Al-Qadsiah lead at halftime  ⚽ Al-Qadsiah 2-0 Al-Shamal • Julián Quiñones scored, assisted by Mateo Retegui. • Mateo Retegui scored, assiste",
+  "394706": "Al-Qadsiah's second goal in full."
  },
  "sent_recent": {
-  "394491": {
-   "msg_id": 17895,
-   "is_media": false,
-   "src_hash": "dc2f6150d7d5",
-   "body_hash": "b6c30c577ff1"
-  },
-  "394492": {
-   "msg_id": 17896,
-   "is_media": false,
-   "src_hash": "73d2978671ab",
-   "body_hash": "d5b3e3e4bfdd"
-  },
-  "394493": {
-   "msg_id": 17897,
-   "is_media": true,
-   "src_hash": "caba05448dd4",
-   "body_hash": "0bf25be863f5"
-  },
-  "394495": {
-   "msg_id": 17898,
-   "is_media": false,
-   "src_hash": "s:480ee36567c8",
-   "body_hash": "s:6d7884671c22"
-  },
-  "394496": {
-   "msg_id": 17899,
-   "is_media": false,
-   "src_hash": "6383d2511de2",
-   "body_hash": "ad6603fe295a"
-  },
   "394497": {
    "msg_id": 17900,
    "is_media": false,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "d58d8e8df18d",
    "body_hash": "81856f923167"
+  },
+  "394702": {
+   "msg_id": 18116,
+   "is_media": false,
+   "src_hash": "132b5c1cdca1",
+   "body_hash": "bcd13131fcda"
+  },
+  "394703": {
+   "msg_id": 18117,
+   "is_media": false,
+   "src_hash": "2c67505c4b5d",
+   "body_hash": "d4092c5844a8"
+  },
+  "394704": {
+   "msg_id": 18118,
+   "is_media": true,
+   "src_hash": "b969b3766bbf",
+   "body_hash": "fdbf97122341"
+  },
+  "394705": {
+   "msg_id": 18119,
+   "is_media": true,
+   "src_hash": "c7e6b4e6b7fe",
+   "body_hash": "3949ceb0e510"
+  },
+  "394706": {
+   "msg_id": 18120,
+   "is_media": true,
+   "src_hash": "00b17c97feca",
+   "body_hash": "4d67774c4d71"
   }
  },
  "daily_clubs": {
