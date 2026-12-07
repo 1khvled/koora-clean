@@ -1,10 +1,6 @@
 {
- "offside": 394692,
+ "offside": 394694,
  "seen": [
-  "974eba3871cd",
-  "733bc7c1f4ea",
-  "83cffcfb17f3",
-  "405508ab40b3",
   "c274b8224bfe",
   "93873fe4d07c",
   "03f18647edd8",
@@ -300,14 +296,16 @@
   "e95dffbb35ce",
   "883139773ee5",
   "49f278232b3f",
-  "9faa96a7c49b"
+  "9faa96a7c49b",
+  "e9a1665e22ae",
+  "a7303456e405",
+  "fd22b9767740",
+  "14b4cfd26633"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394483": 17886,
-  "394484": 17887,
   "394485": 17888,
   "394486": 17889,
   "394487": 17890,
@@ -505,7 +503,9 @@
   "394687": 18103,
   "394689": 18104,
   "394691": 18105,
-  "394692": 18106
+  "394692": 18106,
+  "394693": 18107,
+  "394694": 18108
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,54 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 43
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 35
+   "ok": 21,
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 16,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 16,
-   "fail": 37
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "كيفيه اداره": 1796645806,
-  "اداره": 1796645806,
-  "دقايق": 1796645806,
-  "نفكر اطلاقا": 1796645799,
-  "المنافسه علي": 1796645799,
-  "كنا نمتلك": 1796645799,
-  "هذا الفارق": 1796645799,
-  "لاجبتك بطريقه": 1796645799,
   "لكننا الان": 1796645799,
   "انا بمثابه": 1796646414,
   "الاب بالنسبه": 1796646414,
@@ -753,11 +745,17 @@
   "اسيا للنخبه": 1796659322,
   "الجوله السادسه": 1796659322,
   "علي سعيد": 1796659322,
-  "احمد البلوشي": 1796659322
+  "احمد البلوشي": 1796659322,
+  "جوليان كينيونيس": 1796660515,
+  "الشمال": 1796660515,
+  "جوليان": 1796660515,
+  "كينيونيس": 1796660515,
+  "ماتيو ريتيغي": 1796660515,
+  "ماتيو": 1796660515,
+  "اسيست ماتيو": 1796660503,
+  "اسيست": 1796660503
  },
  "match_glossary": {
-  "Camp Nou": 1796506024.7048945,
-  "Al-Amir": 1796506021.3095052,
   "Anthony Gordon": 1796508498.8231862,
   "Ylber Ramadani": 1796507142.7188532,
   "Dani Olmo": 1796507134.391976,
@@ -945,8 +943,8 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796659324.462615,
-  "Al-Shamal": 1796659324.462615,
+  "Al-Qadsiah": 1796660547.946874,
+  "Al-Shamal": 1796660547.946874,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
@@ -955,11 +953,11 @@
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
-  "Prince Mohammed": 1796659324.462615
+  "Prince Mohammed": 1796659324.462615,
+  "Julián Quiñones": 1796660547.946874,
+  "Mateo Retegui": 1796660547.946874
  },
  "parent_en": {
-  "394480": "61st minute: Substitutions  ⚽ Calafiori, Kai Havertz and Ødegaard off; Viktor Gyökeres, Mikel Merino and Hincapié on.",
-  "394481": "Williams cross cleared by Rice  • Williams sent in a cross that was cleared by Declan Rice.",
   "394483": "Tottenham lead Arsenal at the hour mark  • Tottenham Hotspur lead Arsenal 1-0 in the 65th minute",
   "394484": "Euro 2028 qualifiers draw confirmed",
   "394485": "Williams misses huge chance  • Williams missed a golden chance to score the second.",
@@ -1157,21 +1155,11 @@
   "394687": "Al-Qadsiah and Al-Shamal lineups announced",
   "394689": "Official line-ups for Al-Wasl against Al-Ittihad",
   "394691": "Premier League round 14 player of the month nominees announced",
-  "394692": "AFC Champions League Elite Round 6 kick-off  • Al-Qadsiah vs Al-Shamal: beIN SPORTS 1, Ali Saeed Al-Kaabi, Prince Mohammed bin Fahd Stadium."
+  "394692": "AFC Champions League Elite Round 6 kick-off  • Al-Qadsiah vs Al-Shamal: beIN SPORTS 1, Ali Saeed Al-Kaabi, Prince Mohammed bin Fahd Stadium.",
+  "394693": "Al-Qadsiah lead Al-Shamal 1-0  ⚽ Julián Quiñones scored, assisted by Mateo Retegui.",
+  "394694": "Al-Qadsiah take early lead against Al-Shamal • Julián Quiñones scored the first goal for Al-Qadsiah, assisted by Mateo Retegui, in the 16th "
  },
  "sent_recent": {
-  "394483": {
-   "msg_id": 17886,
-   "is_media": false,
-   "src_hash": "a4f0c445dfc5",
-   "body_hash": "622bcfec63fb"
-  },
-  "394484": {
-   "msg_id": 17887,
-   "is_media": true,
-   "src_hash": "2f153dde6d68",
-   "body_hash": "24b4c1406fa4"
-  },
   "394485": {
    "msg_id": 17888,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "49f278232b3f",
    "body_hash": "9faa96a7c49b"
+  },
+  "394693": {
+   "msg_id": 18107,
+   "is_media": false,
+   "src_hash": "e9a1665e22ae",
+   "body_hash": "a7303456e405"
+  },
+  "394694": {
+   "msg_id": 18108,
+   "is_media": true,
+   "src_hash": "fd22b9767740",
+   "body_hash": "14b4cfd26633"
   }
  },
  "daily_clubs": {
