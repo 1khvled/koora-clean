@@ -1,12 +1,6 @@
 {
- "offside": 394698,
+ "offside": 394701,
  "seen": [
-  "17ed11ebc19a",
-  "86087bd40edd",
-  "70a74a83eb45",
-  "02cc06b145ec",
-  "f1f6012ff8ea",
-  "42c48b40da79",
   "a845b4b05793",
   "fdd054186cca",
   "b1f8e2757575",
@@ -300,15 +294,18 @@
   "49cdf4720180",
   "61a1989f4f78",
   "32a9f3d9006b",
-  "ca7b967187e7"
+  "ca7b967187e7",
+  "d26bb1f1abcf",
+  "83d0d185146b",
+  "097703a4b668",
+  "6b79946aa341",
+  "d58d8e8df18d",
+  "81856f923167"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394488": 17892,
-  "394489": 17893,
-  "394490": 17894,
   "394491": 17895,
   "394492": 17896,
   "394493": 17897,
@@ -505,7 +502,10 @@
   "394695": 18109,
   "394696": 18110,
   "394697": 18111,
-  "394698": 18112
+  "394698": 18112,
+  "394699": 18113,
+  "394700": 18114,
+  "394701": 18115
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 37
+   "ok": 21,
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
+   "ok": 15,
    "fail": 37
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بمثابه": 1796646414,
-  "بالنسبه": 1796646414,
-  "ازعجه": 1796646414,
-  "العمل للتركيز": 1796646395,
-  "علي انفسنا": 1796646395,
   "الانشغال بما": 1796646395,
   "تفعله الانديه": 1796646395,
   "لدينا": 1796646395,
@@ -729,8 +724,8 @@
   "تشكيله": 1796657211,
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
-  "الوصل": 1796661557,
-  "الاتحاد": 1796661518,
+  "الوصل": 1796662055,
+  "الاتحاد": 1796662026,
   "المرشحون لجايزه": 1796658119,
   "لاعب الجوله": 1796658119,
   "الرابعه عشر": 1796658119,
@@ -749,15 +744,18 @@
   "ماتيو ريتيغي": 1796660515,
   "ماتيو": 1796660515,
   "اسيست ماتيو": 1796660503,
-  "اسيست": 1796661196,
-  "بالكامل": 1796661557,
+  "اسيست": 1796662010,
+  "بالكامل": 1796662055,
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
-  "نيكولاس": 1796661518
+  "نيكولاس": 1796661518,
+  "مهدي طارمي": 1796662026,
+  "طارمي": 1796662026,
+  "سياكا سيديبي": 1796662026,
+  "سياكا": 1796662026,
+  "اسيست سياكا": 1796662010
  },
  "match_glossary": {
-  "Ylber Ramadani": 1796507142.7188532,
-  "Dani Olmo": 1796507134.391976,
   "Fermín López": 1796508494.140806,
   "Eric García": 1796507525.9041896,
   "Brian Fariñas": 1796507525.9041896,
@@ -947,20 +945,19 @@
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796661691.1961346,
-  "Al-Ittihad": 1796661542.2579126,
+  "Al-Wasl": 1796662248.2531674,
+  "Al-Ittihad": 1796662051.6451511,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
   "Julián Quiñones": 1796660547.946874,
   "Mateo Retegui": 1796660547.946874,
-  "Nicolás Giménez": 1796661542.2579126
+  "Nicolás Giménez": 1796661542.2579126,
+  "Mehdi Taremi": 1796662051.6451511,
+  "Siaka Sidibé": 1796662051.6451511
  },
  "parent_en": {
-  "394487": "Tottenham miss a golden chance for a second goal  • Tottenham bizarrely missed a clear chance to score their second.",
-  "394482": "Brilliant derby debut from young Barnet down the left wing  • The youngster put in a creative shift on the left flank in his first-ever derb",
-  "394488": "Max Doman comes on for Madueke  • Max Doman came on in the 70th minute, replacing Madueke.",
   "394489": "Bergvall enters the match  • 70th minute: Lucas Bergvall came on, replacing Maddison.",
   "394490": "Viktor Gyökeres close to scoring  • Viktor Gyökeres missed a chance to equalize.",
   "394491": "Brilliant Kinsky save denies the Gunners  • Kinsky pulled off a stunning save to prevent the Gunners from equalizing.",
@@ -1157,27 +1154,12 @@
   "394695": "Al-Qadsiah opening goal",
   "394696": "Al-Wasl lead Al-Ittihad 1-0  ⚽ Adrielson scored, assisted by Nicolás Giménez.",
   "394697": "Al-Wasl take 1-0 lead over Al-Ittihad  ⚽ Adreilson scored a 30th‑minute goal, assisted by Nicolás Giménez.",
-  "394698": "Al-Wasl's first goal in full."
+  "394698": "Al-Wasl's first goal in full.",
+  "394699": "Al-Wasl lead Al-Ittihad 2-0  ⚽ Mehdi Taremi scored Al-Wasl's second goal, assisted by Siaka Sidibé.",
+  "394700": "Al-Wasl double gives 2-0 win over Al-Ittihad  ⚽ Mehdi Taremi scored a second goal for Al-Wasl in the 40th minute, assisted by Siaka Sidibé.",
+  "394701": "Al-Wasl's second goal in full."
  },
  "sent_recent": {
-  "394488": {
-   "msg_id": 17892,
-   "is_media": false,
-   "src_hash": "8e8879c11da6",
-   "body_hash": "1630617cb52b"
-  },
-  "394489": {
-   "msg_id": 17893,
-   "is_media": false,
-   "src_hash": "1835741165bc",
-   "body_hash": "4d07f02cf2ee"
-  },
-  "394490": {
-   "msg_id": 17894,
-   "is_media": false,
-   "src_hash": "dec20be7e0b0",
-   "body_hash": "5cacc78e29d1"
-  },
   "394491": {
    "msg_id": 17895,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "32a9f3d9006b",
    "body_hash": "ca7b967187e7"
+  },
+  "394699": {
+   "msg_id": 18113,
+   "is_media": false,
+   "src_hash": "d26bb1f1abcf",
+   "body_hash": "83d0d185146b"
+  },
+  "394700": {
+   "msg_id": 18114,
+   "is_media": true,
+   "src_hash": "097703a4b668",
+   "body_hash": "6b79946aa341"
+  },
+  "394701": {
+   "msg_id": 18115,
+   "is_media": true,
+   "src_hash": "d58d8e8df18d",
+   "body_hash": "81856f923167"
   }
  },
  "daily_clubs": {
