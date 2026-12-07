@@ -1,8 +1,6 @@
 {
- "offside": 394668,
+ "offside": 394669,
  "seen": [
-  "3bae043b6abb",
-  "094abad3b57c",
   "b03d28bb762d",
   "773cd4bd92fa",
   "5c02bc104082",
@@ -300,13 +298,14 @@
   "eb90e77110bd",
   "f96279a140e9",
   "a4c13a45ddee",
-  "e8696f35c74e"
+  "e8696f35c74e",
+  "45d82ae0cd70",
+  "ab2cbc641ec1"
  ],
  "seo_msg": 18072,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394460": 17862,
   "394461": 17863,
   "394462": 17864,
   "394463": 17865,
@@ -505,7 +504,8 @@
   "394665": 18079,
   "394666": 18080,
   "394667": 18081,
-  "394668": 18082
+  "394668": 18082,
+  "394669": 18083
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التفكير الان": 1796596943,
-  "حدث كان": 1796596943,
-  "يفضل البعض": 1796596937,
-  "سلام زايف": 1796596937,
-  "اما انا": 1796596937,
-  "فافضل الحديث": 1796596937,
   "البعض": 1796596937,
   "العيش": 1796596937,
   "قرارا ساذجا": 1796596931,
@@ -753,10 +747,15 @@
   "السفر الي": 1796650318,
   "تعتمد علي": 1796650318,
   "مشاعره غدا": 1796650318,
-  "سيرخيو": 1796650318
+  "سيرخيو": 1796650318,
+  "قررت الانضمام": 1796651204,
+  "الي هذا": 1796651204,
+  "النادي لانني": 1796651204,
+  "اثق كثيرا": 1796651204,
+  "الاشخاص القايمين": 1796651204,
+  "مثل خلدون": 1796651204
  },
  "match_glossary": {
-  "Gtech Community Stadium": 1796500909.483055,
   "Willem Geubbels": 1796507142.7188532,
   "Spotify Camp Nou": 1796501189.8907275,
   "Marcos Alonso": 1796502399.0713153,
@@ -955,10 +954,10 @@
   "Fabrizio Romano": 1796650021.898272,
   "The Glazer": 1796650021.898272,
   "Real Madrid": 1796650327.2183542,
-  "Ibrahima Konaté": 1796650327.2183542
+  "Ibrahima Konaté": 1796650327.2183542,
+  "Enzo Maresca": 1796651207.5385332
  },
  "parent_en": {
-  "394456": "Calafiori goal ruled out for offside",
   "394457": "First-half stoppage time announced  • 1 minute of added time played at the end of the first half.",
   "394458": "Arsenal disallowed goal  • Arsenal had a goal ruled out.",
   "394460": "Tottenham Hotspur lead Arsenal at the break  • Tottenham Hotspur 1-0 Arsenal at half-time in the Premier League. ⚽ Mohammed Kudus scored, as",
@@ -1157,15 +1156,10 @@
   "394665": "Hansi Flick praises Gavi's quality and passion  • Hansi Flick described Gavi as a top-class player who needs to regain his rhythm and get mi",
   "394666": "Manchester United takeover interest grows  • Fabrizio Romano reports that moves have already begun regarding a potential Manchester United t",
   "394667": "Mbappé injury doubt for London trip  • Kylian Mbappé has informed Real Madrid of his desire to travel to London, with his involvement agains",
-  "394668": "Ibrahima Konaté returns to training for Real Madrid  • Ibrahima Konaté has returned to Real Madrid training and is gearing up to be fit for "
+  "394668": "Ibrahima Konaté returns to training for Real Madrid  • Ibrahima Konaté has returned to Real Madrid training and is gearing up to be fit for ",
+  "394669": "Enzo Maresca on joining the club  • Enzo Maresca stated that he decided to join the club from day one because he has great trust in the lead"
  },
  "sent_recent": {
-  "394460": {
-   "msg_id": 17862,
-   "is_media": true,
-   "src_hash": "9212043a46ca",
-   "body_hash": "924eea588769"
-  },
   "394461": {
    "msg_id": 17863,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a4c13a45ddee",
    "body_hash": "e8696f35c74e"
+  },
+  "394669": {
+   "msg_id": 18083,
+   "is_media": true,
+   "src_hash": "45d82ae0cd70",
+   "body_hash": "ab2cbc641ec1"
   }
  },
  "daily_clubs": {
