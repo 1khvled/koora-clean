@@ -1,16 +1,6 @@
 {
- "offside": 394711,
+ "offside": 394717,
  "seen": [
-  "389a83c1c337",
-  "d121a80e345e",
-  "8253d0fdc2ef",
-  "aa4f6d3411f1",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "5cdb6c2dfa82",
-  "982c8bf23024",
-  "174f4aae45b2",
-  "da4b6d5a7a9b",
   "29f59a727f0b",
   "e87015623f79",
   "748f84c1905b",
@@ -300,17 +290,22 @@
   "e045a68d572f",
   "e897b93fba2a",
   "ff162d10546f",
-  "fb1e10ab51eb"
+  "fb1e10ab51eb",
+  "402aa5a15edc",
+  "d15f24d7ee2a",
+  "878d22f3be87",
+  "89331c1d0593",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "0e6848ce6ac1",
+  "be3900fcafed",
+  "4e8873269e7c",
+  "b2f768530a8f"
  ],
  "seo_msg": 18121,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394500": 17903,
-  "394501": 17906,
-  "394502": 17907,
-  "394503": 17908,
-  "394504": 17909,
   "394505": 17910,
   "394506": 17911,
   "394507": 17912,
@@ -505,7 +500,12 @@
   "394706": 18120,
   "394708": 18123,
   "394710": 18124,
-  "394711": 18125
+  "394711": 18125,
+  "394713": 18126,
+  "394714": 18127,
+  "394715": 18128,
+  "394716": 18129,
+  "394717": 18130
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261207",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 17
+   "ok": 38,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 36
+   "ok": 21,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 16,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 5,
+   "ok": 6,
    "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يكفينا": 1796646395,
-  "عدم الحفاظ": 1796646704,
-  "علي نظافه": 1796646704,
-  "يمكننا الحديث": 1796646704,
-  "استقبلناه امام": 1796646704,
-  "سيلتا فيغو": 1796646704,
   "لكن يمكننا": 1796646704,
   "بغض النظر": 1796646699,
   "سنواصل اللعب": 1796646699,
@@ -721,8 +715,8 @@
   "تشكيله": 1796657211,
   "الفريقين": 1796657211,
   "الرسميه": 1796657211,
-  "الوصل": 1796663519,
-  "الاتحاد": 1796663519,
+  "الوصل": 1796664071,
+  "الاتحاد": 1796664071,
   "المرشحون لجايزه": 1796658119,
   "لاعب الجوله": 1796658119,
   "الرابعه عشر": 1796658119,
@@ -735,7 +729,7 @@
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796662673,
-  "الشمال": 1796663525,
+  "الشمال": 1796663788,
   "جوليان": 1796662630,
   "كينيونيس": 1796660515,
   "ماتيو ريتيغي": 1796662673,
@@ -745,7 +739,7 @@
   "بالكامل": 1796662679,
   "اسيست نيكولاس": 1796661196,
   "ادريلسون": 1796661518,
-  "نيكولاس": 1796661518,
+  "نيكولاس": 1796664071,
   "مهدي طارمي": 1796662619,
   "طارمي": 1796662026,
   "سياكا سيديبي": 1796662619,
@@ -753,11 +747,15 @@
   "اسيست سياكا": 1796662010,
   "اسيست حوليان": 1796662624,
   "ريتيغي": 1796662630,
-  "نهايه": 1796662619
+  "نهايه": 1796662619,
+  "نيوكلاس": 1796664064,
+  "الاعاده": 1796663825,
+  "ستيفن بيرغوين": 1796663794,
+  "جورج الينيخينا": 1796663794,
+  "ستيفن": 1796663794,
+  "بيرغوين": 1796663794
  },
  "match_glossary": {
-  "Eric García": 1796507525.9041896,
-  "Brian Fariñas": 1796507525.9041896,
   "Igor Tiago": 1796508110.3224518,
   "Gerard Martin": 1796507492.800408,
   "Iago Aspas": 1796507481.9571338,
@@ -939,13 +937,13 @@
   "Harry Maguire": 1796653721.3974564,
   "Kobbie Mainoo": 1796653721.3974564,
   "Lisandro Martinez": 1796653721.3974564,
-  "Al-Qadsiah": 1796663526.4117777,
-  "Al-Shamal": 1796663526.4117777,
+  "Al-Qadsiah": 1796663790.0673885,
+  "Al-Shamal": 1796663790.0673885,
   "Antonio Nusa": 1796654896.3274844,
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
-  "Al-Wasl": 1796663522.617104,
-  "Al-Ittihad": 1796663522.617104,
+  "Al-Wasl": 1796664089.9735527,
+  "Al-Ittihad": 1796664089.9735527,
   "AFC Champions League": 1796659324.462615,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
@@ -955,14 +953,11 @@
   "Nicolás Giménez": 1796661542.2579126,
   "Mehdi Taremi": 1796662621.51863,
   "Siaka Sidibé": 1796662621.51863,
-  "Nicolas Giménez": 1796662621.51863
+  "Nicolas Giménez": 1796664089.9735527,
+  "Steven Bergwijn": 1796663822.1625276,
+  "George Ilenikhena": 1796663822.1625276
  },
  "parent_en": {
-  "394498": "Assist by Rice  • Declan Rice provided an assist.",
-  "394499": "Arsenal equalize against Tottenham Hotspur  ⚽ Gabriel Magalhães scored in the 74th minute for Arsenal, assisted by Declan Rice, to make it 1",
-  "394501": "Arsenal first goal  • Full build-up to the first Arsenal goal.",
-  "394502": "North London derby heats up at White Hart Lane  • Tottenham Hotspur 1-1 Arsenal in the 75th minute.",
-  "394503": "Boro hit the crossbar  • Boro hit the crossbar.",
   "394504": "Unlucky woodwork denies Poro  • Poro hit the post first, then struck the crossbar.",
   "394505": "Middlesbrough miss a double chance to score their second goal",
   "394506": "Replay of Porro's chance",
@@ -1157,39 +1152,14 @@
   "394706": "Al-Qadsiah's second goal in full.",
   "394708": "Al-Ittihad score against Al-Wasl  • First goal for Al-Ittihad against Al-Wasl [2-1]",
   "394710": "Al-Wasl 3-01 Al-Ittihad  ⚽️ Julián Quiñones scored the third goal for Al-Wasl.",
-  "394711": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Al-Qadsiah scored their third goal to make it 3-0 against Al-Shamal."
+  "394711": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Al-Qadsiah scored their third goal to make it 3-0 against Al-Shamal.",
+  "394713": "Al-Shamal goal against Al-Qadsiah  • First goal for Al-Shamal against Al-Qadsiah [3-1]",
+  "394714": "Al-Ittihad score first goal against Al-Wasl  • ⚽️ Steven Bergwijn scored in the 47th minute for Al-Ittihad against Al-Wasl, assisted by Geor",
+  "394715": "Replay",
+  "394716": "Al-Wasl 4-1 Al-Ittihad  ⚽ Al-Wasl scored their fourth goal against Al-Ittihad. ⚽ Giménez scored a penalty for Newcastle.",
+  "394717": "Al-Wasl 4-1 Al-Ittihad  ⚽ Nicolas Giménez scored a penalty in the 55th minute."
  },
  "sent_recent": {
-  "394500": {
-   "msg_id": 17903,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394501": {
-   "msg_id": 17906,
-   "is_media": true,
-   "src_hash": "33ece8a38cf2",
-   "body_hash": "0aa1185c847f"
-  },
-  "394502": {
-   "msg_id": 17907,
-   "is_media": false,
-   "src_hash": "ca540a4f9219",
-   "body_hash": "1be22bbe903c"
-  },
-  "394503": {
-   "msg_id": 17908,
-   "is_media": false,
-   "src_hash": "977a0f2f2e75",
-   "body_hash": "5d07d2fae847"
-  },
-  "394504": {
-   "msg_id": 17909,
-   "is_media": false,
-   "src_hash": "2ef551f3aa5b",
-   "body_hash": "2b385e6c81bf"
-  },
   "394505": {
    "msg_id": 17910,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "ff162d10546f",
    "body_hash": "fb1e10ab51eb"
+  },
+  "394713": {
+   "msg_id": 18126,
+   "is_media": false,
+   "src_hash": "402aa5a15edc",
+   "body_hash": "d15f24d7ee2a"
+  },
+  "394714": {
+   "msg_id": 18127,
+   "is_media": true,
+   "src_hash": "878d22f3be87",
+   "body_hash": "89331c1d0593"
+  },
+  "394715": {
+   "msg_id": 18128,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "394716": {
+   "msg_id": 18129,
+   "is_media": false,
+   "src_hash": "0e6848ce6ac1",
+   "body_hash": "be3900fcafed"
+  },
+  "394717": {
+   "msg_id": 18130,
+   "is_media": true,
+   "src_hash": "4e8873269e7c",
+   "body_hash": "b2f768530a8f"
   }
  },
  "daily_clubs": {
