@@ -1,8 +1,6 @@
 {
- "offside": 394681,
+ "offside": 394682,
  "seen": [
-  "e9488c647dd7",
-  "05cfbc6d3186",
   "01f088631070",
   "6175033b537b",
   "e6cda2578724",
@@ -300,13 +298,14 @@
   "5b7954104243",
   "bde7a2ccc5e7",
   "12064bc5a576",
-  "f9b47c08b2ab"
+  "f9b47c08b2ab",
+  "8cea84797433",
+  "b3a9bef1553b"
  ],
  "seo_msg": 18096,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394473": 17875,
   "394474": 17876,
   "394475": 17877,
   "394476": 17878,
@@ -505,7 +504,8 @@
   "394678": 18092,
   "394679": 18093,
   "394680": 18094,
-  "394681": 18095
+  "394681": 18095,
+  "394682": 18098
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 9
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,14 +526,14 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 17,
+   "ok": 18,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مليار": 1796644608,
-  "يضم مستثمرين": 1796644599,
-  "القطاع الخاص": 1796644599,
-  "وليس صندوق": 1796644599,
-  "الاستثمارات العامه": 1796644599,
-  "ويدرس تقديم": 1796644599,
   "تايرون مارشال": 1796644911,
   "ماركوس راشفورد": 1796644911,
   "يعود الي": 1796644911,
@@ -753,7 +747,13 @@
   "التدريبات داخل": 1796653717,
   "ونحتاج الي": 1796653717,
   "تقييم حالته": 1796653717,
-  "كان مريضا": 1796653717
+  "كان مريضا": 1796653717,
+  "اختلاق امور": 1796653906,
+  "بعض الاحيان": 1796653906,
+  "لمجرد انكم": 1796653906,
+  "تريدون زياده": 1796653906,
+  "عدد المتابعين": 1796653906,
+  "جذب الجمهور": 1796653906
  },
  "match_glossary": {
   "Incredible Gordon": 1796503040.1634147,
@@ -958,7 +958,6 @@
   "Lisandro Martinez": 1796653721.3974564
  },
  "parent_en": {
-  "394470": "Tottenham almost scored the second",
   "394471": "Tottenham miss chance for second  • Williams Barnet nearly scored Tottenham's second goal, but his shot flew over Raya's crossbar.",
   "394472": "Dangerous moment for Tottenham  • Tottenham created a dangerous chance.",
   "394473": "Porro long-range shot",
@@ -1157,15 +1156,10 @@
   "394678": "Guéhi: Rodri will never be forgotten at Manchester City  • Marc Guéhi stated that Rodri is a player who will never be forgotten at Mancheste",
   "394679": "Pochettino on injury updates  • Mauricio Pochettino said Harry Maguire was doing indoor training and needs assessment tomorrow, Kobbie Maino",
   "394680": "Guéhi: I would have preferred Lamine Yamal to play tomorrow",
-  "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in "
+  "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in ",
+  "394682": "Pochettino on analysts: \"Stop inventing stories\"  • Pochettino criticized analysts for fabricating events to gain followers, calling the pra"
  },
  "sent_recent": {
-  "394473": {
-   "msg_id": 17875,
-   "is_media": false,
-   "src_hash": "08728c18bcf0",
-   "body_hash": "42fc58613256"
-  },
   "394474": {
    "msg_id": 17876,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "12064bc5a576",
    "body_hash": "f9b47c08b2ab"
+  },
+  "394682": {
+   "msg_id": 18098,
+   "is_media": true,
+   "src_hash": "8cea84797433",
+   "body_hash": "b3a9bef1553b"
   }
  },
  "daily_clubs": {
