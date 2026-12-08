@@ -1,8 +1,6 @@
 {
- "offside": 394800,
+ "offside": 394801,
  "seen": [
-  "0208ead9cdcc",
-  "f6ebfaf90660",
   "1c37ae0c87a9",
   "7b809b26feda",
   "510e88e1a359",
@@ -300,13 +298,14 @@
   "a24ce4f1b993",
   "eae85bfec33e",
   "12b9c2281c86",
-  "02a96e14d351"
+  "02a96e14d351",
+  "ef041cfd772c",
+  "b7badc16bd4d"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394572": 17980,
   "394573": 17981,
   "394574": 17982,
   "394576": 17983,
@@ -505,7 +504,8 @@
   "394794": 18200,
   "394798": 18201,
   "394799": 18202,
-  "394800": 18203
+  "394800": 18203,
+  "394801": 18204
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,27 +514,27 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 38,
-   "fail": 13
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 14,
-   "fail": 46
+   "ok": 11,
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
-   "fail": 32
+   "ok": 24,
+   "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
@@ -568,8 +568,8 @@
   "لجايزه": 1796658119,
   "الجوله": 1796735496,
   "بدايه المباراتين": 1796667704,
-  "اسيا للنخبه": 1796745701,
-  "الجوله السادسه": 1796745701,
+  "اسيا للنخبه": 1796748707,
+  "الجوله السادسه": 1796748707,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796666614,
@@ -591,7 +591,7 @@
   "اسيست سياكا": 1796662010,
   "اسيست حوليان": 1796662624,
   "ريتيغي": 1796664406,
-  "نهايه": 1796682580,
+  "نهايه": 1796748707,
   "نيوكلاس": 1796664064,
   "الاعاده": 1796663825,
   "ستيفن بيرغوين": 1796663794,
@@ -652,9 +652,9 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796745701,
-  "ابطال": 1796670443,
-  "للنخبه": 1796670443,
+  "دوري ابطال": 1796748707,
+  "ابطال": 1796748707,
+  "للنخبه": 1796748707,
   "الهلاال": 1796682038,
   "العيين": 1796682523,
   "لكن يلغي": 1796682028,
@@ -887,7 +887,7 @@
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796666214.4420278,
   "Al-Ittihad": 1796688412.0324278,
-  "AFC Champions League": 1796745707.2152898,
+  "AFC Champions League": 1796748711.3874357,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
@@ -947,7 +947,6 @@
   "Sabah Baku": 1796747816.6310496
  },
  "parent_en": {
-  "394571": "Álex Baena",
   "394572": "Assist from Giuliano Simeone",
   "394573": "Atlético Madrid edge ahead in seven-goal thriller  • ⚽️ Alex Baena scored the third goal for Atlético Madrid in the 64th minute, assisted by",
   "394574": "Fourth goal for Atlético Madrid against Real Betis  • Fourth Atlético Madrid goal against Real Betis [4-4]",
@@ -1146,15 +1145,10 @@
   "394794": "Mikel Arteta declines Vinícius Júnior comments  • Mikel Arteta refused to answer any questions about Vinícius Júnior ahead of the Real Madri",
   "394798": "Match start: AFC Champions League Elite - Matchday 6  • Al Gharafa vs Al Nassr • beIN SPORTS 3 is broadcasting the match. • Hassan Al Aidaro",
   "394799": "Official lineups announced for Villarreal x Sabah Baku",
-  "394800": "Confirmed starting XIs for Viking and Feyenoord  • Viking and Feyenoord announced their starting line-ups."
+  "394800": "Confirmed starting XIs for Viking and Feyenoord  • Viking and Feyenoord announced their starting line-ups.",
+  "394801": "Al Gharafa 0-0 Al Nassr at halftime  • No goals in the first half of the AFC Champions League Elite match."
  },
  "sent_recent": {
-  "394572": {
-   "msg_id": 17980,
-   "is_media": false,
-   "src_hash": "2d4b350564d7",
-   "body_hash": "63c32b2631d9"
-  },
   "394573": {
    "msg_id": 17981,
    "is_media": true,
@@ -2348,6 +2342,12 @@
    "is_media": true,
    "src_hash": "eae85bfec33e",
    "body_hash": "12b9c2281c86"
+  },
+  "394801": {
+   "msg_id": 18204,
+   "is_media": false,
+   "src_hash": "ef041cfd772c",
+   "body_hash": "b7badc16bd4d"
   }
  },
  "daily_clubs": {
