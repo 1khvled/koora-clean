@@ -1,10 +1,6 @@
 {
- "offside": 394807,
+ "offside": 394809,
  "seen": [
-  "7ccf9e4473cd",
-  "e10639ac7a4c",
-  "4f4d0f1be32e",
-  "f6de98283dc6",
   "7174506db255",
   "9e285b49eb19",
   "d0a11c235385",
@@ -300,14 +296,16 @@
   "46b39c0b3705",
   "c6dcd4dc7f71",
   "87b6d4084142",
-  "bbe0b95f07dd"
+  "bbe0b95f07dd",
+  "50448e94f1e8",
+  "e27e658ef54e",
+  "425bea2d3ef2",
+  "8851ab957a71"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394578": 17985,
-  "394579": 17986,
   "394580": 17987,
   "394581": 17988,
   "394582": 17989,
@@ -505,7 +503,9 @@
   "394803": 18205,
   "394804": 18206,
   "394805": 18207,
-  "394807": 18208
+  "394807": 18208,
+  "394808": 18209,
+  "394809": 18210
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,7 +514,7 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -522,40 +522,38 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
-   "fail": 27
+   "ok": 26,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 9,
+   "ok": 10,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "تشكيله الفريقين": 1796747824,
-  "تشكيله": 1796750593,
   "الفريقين": 1796747824,
   "الرسميه": 1796750593,
   "الوصل": 1796664727,
@@ -742,8 +740,8 @@
   "فايكينغ": 1796747824,
   "فاينورد": 1796747824,
   "صباح باكو": 1796747813,
-  "النصرر": 1796749899,
-  "الغراافه": 1796749899,
+  "النصرر": 1796751409,
+  "الغراافه": 1796751409,
   "عمرو سراج": 1796750264,
   "النصر": 1796750264,
   "الغرافه": 1796750264,
@@ -753,7 +751,9 @@
   "تشكيله الاهلي": 1796750593,
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796750593
+  "الاهلي": 1796750593,
+  "ايوب العلوي": 1796751420,
+  "العلوي": 1796751420
  },
  "match_glossary": {
   "Fisayo Dele-Bashiru": 1796571675.8879528,
@@ -951,15 +951,13 @@
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796747816.6310496,
-  "Al-Nassr": 1796750301.2280414,
-  "Al-Gharafa": 1796750301.2280414,
+  "Al-Nassr": 1796751412.1764967,
+  "Al-Gharafa": 1796751412.1764967,
   "Amr Saraj": 1796750301.2280414,
   "Amr Abdel Fattah": 1796750218.1883757,
   "Al-Ahli Saudi": 1796750598.1147826
  },
  "parent_en": {
-  "394577": "Julián Álvarez assist",
-  "394578": "Atlético Madrid level against Real Betis  • 67th minute: Jonathan David scores to make it 4-4 for Atlético Madrid, assisted by Julián Álvare",
   "394579": "Giovanni Fabbian red card and goal  • Giovanni Fabbian was sent off and also scored.",
   "394580": "AC Milan 1-0 Parma full-time  • Ardon Jashari scored for AC Milan. • Giovanni Fabbian scored a goal and was sent off.",
   "394581": "Penalty for Atlético Madrid",
@@ -1157,21 +1155,11 @@
   "394803": "Al-Nassr concede opening goal against Al-Gharafa  • Al-Nassr trail Al-Gharafa 0-1 after conceding the first goal.",
   "394804": "Own goal conceded by Amr Abdel Fattah Surag  • Amr Abdel Fattah Surag scored an own goal.",
   "394805": "Al-Nassr 1-0 Al-Gharafa  ⚽ Amr Saraj scored an own goal for Al-Nassr in the 50th minute.",
-  "394807": "Al-Ahli Saudi starting lineup announced"
+  "394807": "Al-Ahli Saudi starting lineup announced",
+  "394808": "Al-Gharafa 1-1 Al-Nassr  ⚽ Al-Gharafa scored their first goal to level the match at 1-1.",
+  "394809": "Ayoub El Kaabi  • Ayoub El Kaabi."
  },
  "sent_recent": {
-  "394578": {
-   "msg_id": 17985,
-   "is_media": true,
-   "src_hash": "a1e93ac1b31d",
-   "body_hash": "eb7ae437f3ab"
-  },
-  "394579": {
-   "msg_id": 17986,
-   "is_media": false,
-   "src_hash": "473d65b1a0d6",
-   "body_hash": "6679cc431eb4"
-  },
   "394580": {
    "msg_id": 17987,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "87b6d4084142",
    "body_hash": "bbe0b95f07dd"
+  },
+  "394808": {
+   "msg_id": 18209,
+   "is_media": false,
+   "src_hash": "50448e94f1e8",
+   "body_hash": "e27e658ef54e"
+  },
+  "394809": {
+   "msg_id": 18210,
+   "is_media": false,
+   "src_hash": "425bea2d3ef2",
+   "body_hash": "8851ab957a71"
   }
  },
  "daily_clubs": {
