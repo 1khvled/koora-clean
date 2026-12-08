@@ -1,10 +1,6 @@
 {
- "offside": 395163,
+ "offside": 395166,
  "seen": [
-  "a230add9762e",
-  "83412f086950",
-  "d87ffc28993c",
-  "599170c20a50",
   "6de7f744069c",
   "ee977445df8f",
   "613ed3bbf4f9",
@@ -300,14 +296,16 @@
   "a5cdfdef5d59",
   "27eb0b227f6f",
   "563355f258e7",
-  "36a0fc164add"
+  "36a0fc164add",
+  "43988448c780",
+  "1ab42066f0ee",
+  "2f39e8f881dd",
+  "226b8f21902e"
  ],
  "seo_msg": 18482,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394859": 18264,
-  "394862": 18265,
   "394864": 18266,
   "394865": 18267,
   "394866": 18270,
@@ -505,7 +503,9 @@
   "395159": 18478,
   "395160": 18479,
   "395162": 18480,
-  "395163": 18481
+  "395163": 18481,
+  "395164": 18484,
+  "395166": 18485
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 45,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,23 +554,12 @@
   }
  },
  "unknown_ar_names": {
-  "نيكولو تريسولدي": 1796767737,
-  "سلافياا برااغ": 1796766158,
-  "اوسكاار كابيااك": 1796763361,
-  "اسيسست دافييد": 1796763361,
-  "سلافياا": 1796766158,
-  "برااغ": 1796763361,
-  "ميوونخ": 1796763361,
-  "مباراه": 1796768409,
-  "تممرييرهه سيييهه": 1796763077,
-  "تهددر ممرتدده": 1796763077,
-  "تممرييرهه": 1796763077,
   "سيييهه": 1796763077,
   "تهددر": 1796763077,
   "ممرتدده": 1796763077,
   "سلافيا": 1796766093,
   "كاملا": 1796763834,
-  "سلافيا براغ": 1796767586,
+  "سلافيا براغ": 1796768498,
   "ميشال ساديليك": 1796763801,
   "دافيد": 1796763801,
   "جوراسيك": 1796763801,
@@ -753,11 +742,20 @@
   "نهايه مباراه": 1796768219,
   "معركه": 1796768219,
   "برايان": 1796768214,
-  "لوكا يوفيتش": 1796768196
+  "لوكا يوفيتش": 1796768196,
+  "ينهي سلسله": 1796768498,
+  "القياسيه دون": 1796768498,
+  "هزيمه علي": 1796768498,
+  "دور المجموعات": 1796768498,
+  "بدوري ابطال": 1796768498,
+  "عليك الركض": 1796768491,
+  "كثيرا والا": 1796768491,
+  "سيضغط عليك": 1796768491,
+  "الركض": 1796768491,
+  "كثيرا": 1796768491,
+  "سيضغط": 1796768491
  },
  "match_glossary": {
-  "Kobbie Mainoo": 1796653721.3974564,
-  "Lisandro Martinez": 1796653721.3974564,
   "Al-Qadsiah": 1796666616.4290512,
   "Al-Shamal": 1796666616.4290512,
   "Antonio Nusa": 1796654896.3274844,
@@ -809,7 +807,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796767404.1469607,
+  "Manchester City": 1796768500.600313,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -864,8 +862,8 @@
   "Henrik Bjørda": 1796755053.852903,
   "Jerino Schakkin": 1796755053.852903,
   "Shabab Al-Ahli": 1796755029.1748338,
-  "Bayern Munich": 1796767591.9320724,
-  "Slavia Prague": 1796767591.9320724,
+  "Bayern Munich": 1796768500.600313,
+  "Slavia Prague": 1796768500.600313,
   "Aston Villa": 1796767467.3982773,
   "Paris Saint-Germain": 1796768412.2615988,
   "AEK Athens": 1796768307.055402,
@@ -894,7 +892,7 @@
   "Firas Al-Buraikan": 1796761340.9565532,
   "Erling Haaland's": 1796760139.2410789,
   "Hiroki Ito": 1796767591.9320724,
-  "Fermín López": 1796767404.1469607,
+  "Fermín López": 1796768495.3833861,
   "Hiroki Ito's": 1796760736.3679032,
   "Alexander Pavlovic": 1796760736.3679032,
   "Klopp Brouj": 1796767739.2557805,
@@ -948,18 +946,18 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796768412.2615988,
+  "UEFA Champions League": 1796768500.600313,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
   "Benoît Badiashile": 1796768327.9747403,
   "John McGinn": 1796768322.8875601,
   "Lucas Torreira": 1796768202.954153,
-  "Aleksandr Patrakov": 1796768202.954153
+  "Aleksandr Patrakov": 1796768202.954153,
+  "Bayern Munich's": 1796768500.600313,
+  "Hansi Flick's": 1796768495.3833861
  },
  "parent_en": {
-  "394852": "Al Ahly 1-0 Shabab Al Ahli Dubai  ⚽ Edouard Spertsyan scored Al Ahly's first goal.",
-  "394853": "Al Ahli 1-0 Al Ahli Dubai  ⚽ Edward Spertsyan scored the first goal in the 17th minute for Al Ahli against Al Ahli Dubai.",
   "394854": "José Mourinho speaks ahead of tomorrow  • José Mourinho said Kylian Mbappé's starting status depends on him and the medical staff, while ref",
   "394855": "Barcelona starting lineup announced  • Barcelona released their official starting lineup to face Manchester City.",
   "394856": "Manchester City starting lineup announced  • Manchester City announced their official starting lineup to face Barcelona.",
@@ -1157,21 +1155,11 @@
   "395159": "Mario Hermoso named man of the match",
   "395160": "Zini Salvador claims man of the match",
   "395162": "Replay of Lazaros Rota pushing Okan Buruk",
-  "395163": "Paris Saint-Germain unbeaten in UEFA Champions League run  • Paris Saint-Germain are unbeaten in their last 16 UEFA Champions League matches"
+  "395163": "Paris Saint-Germain unbeaten in UEFA Champions League run  • Paris Saint-Germain are unbeaten in their last 16 UEFA Champions League matches",
+  "395164": "Fermín López warns of Hansi Flick's intense demands  • Fermín López revealed that players must run constantly or face pressure from Flick.",
+  "395166": "Slavia Prague end Bayern Munich home run  • Slavia Prague ended Bayern Munich's 40-game unbeaten home run in the UEFA Champions League group"
  },
  "sent_recent": {
-  "394859": {
-   "msg_id": 18264,
-   "is_media": true,
-   "src_hash": "795f636e24e4",
-   "body_hash": "9720b5d2a41f"
-  },
-  "394862": {
-   "msg_id": 18265,
-   "is_media": true,
-   "src_hash": "6cfc5a936164",
-   "body_hash": "90e1e43e2eeb"
-  },
   "394864": {
    "msg_id": 18266,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "563355f258e7",
    "body_hash": "36a0fc164add"
+  },
+  "395164": {
+   "msg_id": 18484,
+   "is_media": true,
+   "src_hash": "43988448c780",
+   "body_hash": "1ab42066f0ee"
+  },
+  "395166": {
+   "msg_id": 18485,
+   "is_media": true,
+   "src_hash": "2f39e8f881dd",
+   "body_hash": "226b8f21902e"
   }
  },
  "daily_clubs": {
