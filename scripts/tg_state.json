@@ -1,20 +1,6 @@
 {
- "offside": 394846,
+ "offside": 394853,
  "seen": [
-  "36f9f03cb298",
-  "3c21fe85c2aa",
-  "60c58a193b85",
-  "0632d922058e",
-  "0fb9e2d49693",
-  "d46793067392",
-  "c8d2ad899e3a",
-  "13e5c1604f71",
-  "403f59ae9727",
-  "68a7db88261e",
-  "5b7954104243",
-  "bde7a2ccc5e7",
-  "12064bc5a576",
-  "f9b47c08b2ab",
   "8cea84797433",
   "b3a9bef1553b",
   "5cab2dcaf0f7",
@@ -300,19 +286,26 @@
   "324b62fc751b",
   "91d5c957db01",
   "07e36da99f55",
-  "e1bc8b110a32"
+  "e1bc8b110a32",
+  "2c21273f3e65",
+  "1e449d3ba733",
+  "309760fc890d",
+  "8f09f54474c8",
+  "96995f1b982e",
+  "2f6f56169b20",
+  "2194db3071ef",
+  "1efdcbd243b1",
+  "e538c3a42b35",
+  "5d309c12704b",
+  "4f2f95e26b12",
+  "7cd08b2bd21b",
+  "1d0014d83daa",
+  "e7ce0fccf509"
  ],
  "seo_msg": 18240,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394619": 18028,
-  "394620": 18029,
-  "394622": 18030,
-  "394623": 18031,
-  "394624": 18032,
-  "394625": 18033,
-  "394626": 18034,
   "394627": 18035,
   "394628": 18036,
   "394629": 18037,
@@ -505,7 +498,14 @@
   "394843": 18248,
   "394844": 18249,
   "394845": 18250,
-  "394846": 18251
+  "394846": 18251,
+  "394847": 18252,
+  "394848": 18253,
+  "394849": 18254,
+  "394850": 18255,
+  "394851": 18256,
+  "394852": 18257,
+  "394853": 18258
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 17
+   "ok": 37,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
@@ -522,44 +522,38 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 27,
-   "fail": 31
+   "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 15,
+   "ok": 16,
    "fail": 37
   }
  },
  "unknown_ar_names": {
-  "يوم الاربعاء": 1796667408,
-  "غييرمو راي": 1796667408,
-  "يتوقع": 1796667408,
-  "جاهزيه": 1796667408,
-  "للمشاركه": 1796667408,
-  "حسن العيدروس": 1796745701,
   "المملكه ارينا": 1796667704,
   "الجويه": 1796681882,
   "محمد كامارا": 1796668280,
@@ -573,7 +567,7 @@
   "محمد جواد": 1796669195,
   "الثالث السد": 1796669570,
   "اكرمم عفيف": 1796669570,
-  "الثالث": 1796752673,
+  "الثالث": 1796755028,
   "اكرم عفيف": 1796669800,
   "روبرتو فيرمينو": 1796670097,
   "روبرتو": 1796670097,
@@ -591,7 +585,7 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796754286,
+  "دوري ابطال": 1796755057,
   "ابطال": 1796748707,
   "للنخبه": 1796748707,
   "الهلاال": 1796682038,
@@ -678,10 +672,10 @@
   "تريد خوضها": 1796737588,
   "نتايجنا السابقه": 1796737588,
   "كانت جيده": 1796737588,
-  "بدايه المباراه": 1796745701,
+  "بدايه المباراه": 1796755007,
   "فايكينغ": 1796754547,
   "فاينورد": 1796754547,
-  "صباح باكو": 1796752005,
+  "صباح باكو": 1796755057,
   "النصرر": 1796752673,
   "الغراافه": 1796752673,
   "عمرو سراج": 1796750264,
@@ -693,7 +687,7 @@
   "تشكيله الاهلي": 1796750593,
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796750593,
+  "الاهلي": 1796755070,
   "ايوب العلوي": 1796754286,
   "العلوي": 1796751688,
   "التعادل": 1796751688,
@@ -716,11 +710,11 @@
   "جواو فيليكس": 1796752592,
   "فيليكس": 1796752592,
   "جول \r\n\r\nالثالث": 1796752673,
-  "ايوزي بيريز": 1796753236,
+  "ايوزي بيريز": 1796755057,
   "ايوزي": 1796753236,
   "بيريز": 1796753236,
   "انجيلو غابرييل": 1796752592,
-  "كريستوفر اسكيلدسن": 1796753270,
+  "كريستوفر اسكيلدسن": 1796755052,
   "كريستوفر": 1796753270,
   "اسكيلدسن": 1796753676,
   "جيرارد ريمينو": 1796753236,
@@ -734,17 +728,17 @@
   "اسيسست نواف": 1796753002,
   "راكان الغمدي": 1796752982,
   "الغمدي": 1796752982,
-  "نيكولاس بيبي": 1796752935,
-  "جيفايرو ريد": 1796754547,
+  "نيكولاس بيبي": 1796755057,
+  "جيفايرو ريد": 1796755052,
   "جيفايرو": 1796754547,
-  "بيتر كريستيانسن": 1796754325,
+  "بيتر كريستيانسن": 1796755052,
   "كريستيانسن": 1796754325,
-  "هنريك بيوردا": 1796753747,
+  "هنريك بيوردا": 1796755052,
   "هنريك": 1796753747,
   "كريستفور اسكيلدسن": 1796753676,
   "كريستفور": 1796753676,
-  "اسيا للنخبه": 1796754286,
-  "الجوله السادسه": 1796754286,
+  "اسيا للنخبه": 1796755007,
+  "الجوله السادسه": 1796755057,
   "عمرو عبد": 1796754286,
   "فيلجكو سيميتش": 1796754607,
   "فيلجكو": 1796754607,
@@ -753,21 +747,15 @@
   "ايفان": 1796754607,
   "ليبينيتشا": 1796754607,
   "جيرينو شاكين": 1796754547,
-  "جيرينو": 1796754547
+  "جيرينو": 1796754547,
+  "شباب الاهلي": 1796755070,
+  "ادوارد سبيرتسيان": 1796755070,
+  "ادوارد": 1796755070,
+  "ايفان توني": 1796755070,
+  "سبيرتسيان": 1796755060,
+  "عبد الله": 1796755007
  },
  "match_glossary": {
-  "Premier League Matchweek": 1796574999.1300547,
-  "Hassan Al-Aidrous": 1796574999.1300547,
-  "Tottenham Hotspur Stadium": 1796577384.8981497,
-  "Weak Madueke": 1796576258.0241618,
-  "James Maddison": 1796576541.0114348,
-  "David Raya": 1796577135.080874,
-  "Kai Havertz": 1796579547.3310912,
-  "Easy Madueke": 1796576519.9123466,
-  "Dangerous Athletic Bilbao": 1796576493.6316154,
-  "Antonio Rüdiger": 1796576809.5741034,
-  "Allianz Stadium": 1796576805.9568279,
-  "Abdullah Al-Saadi": 1796576805.9568279,
   "Iñaki Williams": 1796576801.7964904,
   "Brilliant Raya": 1796577135.080874,
   "Carlos Espí": 1796577929.9542823,
@@ -869,7 +857,7 @@
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796666214.4420278,
   "Al-Ittihad": 1796688412.0324278,
-  "AFC Champions League": 1796754288.3862133,
+  "AFC Champions League": 1796755012.9643087,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
@@ -926,7 +914,7 @@
   "Jude Bellingham": 1796737596.7157595,
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
-  "Sabah Baku": 1796753192.7790306,
+  "Sabah Baku": 1796755057.957497,
   "Al-Nassr": 1796754288.3862133,
   "Al-Gharafa": 1796752674.7682595,
   "Amr Saraj": 1796750301.2280414,
@@ -945,26 +933,31 @@
   "Rakan Al-Ghamdi": 1796752983.228935,
   "Nicolas Bibi": 1796752967.9909482,
   "Jevairo Reed": 1796753993.6909895,
-  "Peter Christiansen": 1796754325.7371116,
+  "Peter Christiansen": 1796755053.852903,
   "Henrik Bjørdal": 1796753769.9652488,
   "Kristoffer Askildsen": 1796753699.2769234,
   "Veljko Simić": 1796754634.21843,
   "Ivan Lepenica": 1796754634.21843,
   "Filip Jovic": 1796754592.1138818,
-  "Javairo Dilrosun": 1796754581.484598,
+  "Javairo Dilrosun": 1796755053.852903,
   "Geronimo Shakkin": 1796754581.484598,
   "Al-Gharrafa": 1796754288.3862133,
   "Ayoub Al-Alawi": 1796754288.3862133,
-  "Amr Abdul Fatah": 1796754288.3862133
+  "Amr Abdul Fatah": 1796754288.3862133,
+  "Ahli Dubai": 1796755092.6838896,
+  "Edward Spertsyan": 1796755092.6838896,
+  "Edouard Spertsyan": 1796755061.3352334,
+  "Ayoub Perez": 1796755057.957497,
+  "Nicolas Pepe": 1796755057.957497,
+  "Gerard Moreno": 1796755057.957497,
+  "Viljko Simic": 1796755057.957497,
+  "Ivan Ljubicic": 1796755057.957497,
+  "Christopher Askildsen": 1796755053.852903,
+  "Henrik Bjørda": 1796755053.852903,
+  "Jerino Schakkin": 1796755053.852903,
+  "Shabab Al-Ahli": 1796755029.1748338
  },
  "parent_en": {
-  "394619": "Rare 6-5 scoreline in La Liga  • No Spanish league match has ended 6-5 since 1951, exactly 75 years ago.",
-  "394620": "That feeling when you miss the match 😶🌫️",
-  "394622": "Abde Ezzalzouli speaks out on Real Betis  • Abde Ezzalzouli described Real Betis as something beyond reality and pure madness.",
-  "394623": "Atlético Madrid concede 6 under Diego Simeone  • Atlético Madrid have never conceded 6 goals in a single match throughout the Diego Simeone ",
-  "394624": "Real Betis sixth goal and full-time whistle  • Full-time at Real Betis as the sixth goal goes in.",
-  "394625": "Barcelona pull clear in the standings  • Barcelona sit 8 points clear of 2nd place and 11 points ahead of 3rd place.",
-  "394626": "José Mourinho slams refereeing inconsistency after Real Madrid match  • José Mourinho claimed Tchouaméni deserved a red card but questioned ",
   "394627": "José Mourinho questions VAR consistency  • José Mourinho questioned why VAR officials do their job in some matches but not others, admitting",
   "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only ",
   "394629": "José Mourinho reflects on second-half performance  • José Mourinho praised his team's incredible second-half effort, noting the difficulty o",
@@ -1157,51 +1150,16 @@
   "394843": "Villarreal lead 2-1  ⚽ First goal for Villarreal.",
   "394844": "Filip Jovic",
   "394845": "27' | First goal by Sabah against Villarreal. [1-2]  ⚽️ Veljko Simić 🎯 Ivan Lepenica.",
-  "394846": "Kamel's first goal of the morning"
+  "394846": "Kamel's first goal of the morning",
+  "394847": "Al-Ahli face Shabab Al-Ahli in Asian Elite Champions League  • Al-Ahli take on Shabab Al-Ahli in the AFC Champions League Elite sixth round ",
+  "394848": "Villarreal 3-1 Shabab Al-Ahli  • Goal disallowed.",
+  "394849": "Villarreal goal disallowed",
+  "394850": "Viking 2-1 Feyenoord at half-time  ⚽ Christopher Askildsen scored for Viking. ⚽ Peter Christiansen scored, assisted by Henrik Bjørda. ⚽ Java",
+  "394851": "Villarreal lead Sabah Baku 2-1 at the break  ⚽ Ayoub Perez scored twice, assisted by Nicolas Pepe and Gerard Moreno. ⚽ Viljko Simic scored f",
+  "394852": "Al Ahly 1-0 Shabab Al Ahli Dubai  ⚽ Edouard Spertsyan scored Al Ahly's first goal.",
+  "394853": "Al Ahli 1-0 Al Ahli Dubai  ⚽ Edward Spertsyan scored the first goal in the 17th minute for Al Ahli against Al Ahli Dubai."
  },
  "sent_recent": {
-  "394619": {
-   "msg_id": 18028,
-   "is_media": true,
-   "src_hash": "3c0b9d76f80c",
-   "body_hash": "179dae3180be"
-  },
-  "394620": {
-   "msg_id": 18029,
-   "is_media": true,
-   "src_hash": "7d3b906be094",
-   "body_hash": "b7e5ce923537"
-  },
-  "394622": {
-   "msg_id": 18030,
-   "is_media": true,
-   "src_hash": "bc4881a6587e",
-   "body_hash": "4cd5ecfc9ce3"
-  },
-  "394623": {
-   "msg_id": 18031,
-   "is_media": true,
-   "src_hash": "73877b0afc8a",
-   "body_hash": "33ef435ff069"
-  },
-  "394624": {
-   "msg_id": 18032,
-   "is_media": true,
-   "src_hash": "6976e0407fb7",
-   "body_hash": "6e5e777b0e19"
-  },
-  "394625": {
-   "msg_id": 18033,
-   "is_media": true,
-   "src_hash": "e6315a07560b",
-   "body_hash": "cc35c6f053b5"
-  },
-  "394626": {
-   "msg_id": 18034,
-   "is_media": true,
-   "src_hash": "2e94cb68d1a5",
-   "body_hash": "c6c8f7ef40d8"
-  },
   "394627": {
    "msg_id": 18035,
    "is_media": true,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "07e36da99f55",
    "body_hash": "e1bc8b110a32"
+  },
+  "394847": {
+   "msg_id": 18252,
+   "is_media": false,
+   "src_hash": "2c21273f3e65",
+   "body_hash": "1e449d3ba733"
+  },
+  "394848": {
+   "msg_id": 18253,
+   "is_media": false,
+   "src_hash": "309760fc890d",
+   "body_hash": "8f09f54474c8"
+  },
+  "394849": {
+   "msg_id": 18254,
+   "is_media": true,
+   "src_hash": "96995f1b982e",
+   "body_hash": "2f6f56169b20"
+  },
+  "394850": {
+   "msg_id": 18255,
+   "is_media": true,
+   "src_hash": "2194db3071ef",
+   "body_hash": "1efdcbd243b1"
+  },
+  "394851": {
+   "msg_id": 18256,
+   "is_media": true,
+   "src_hash": "e538c3a42b35",
+   "body_hash": "5d309c12704b"
+  },
+  "394852": {
+   "msg_id": 18257,
+   "is_media": false,
+   "src_hash": "4f2f95e26b12",
+   "body_hash": "7cd08b2bd21b"
+  },
+  "394853": {
+   "msg_id": 18258,
+   "is_media": true,
+   "src_hash": "1d0014d83daa",
+   "body_hash": "e7ce0fccf509"
   }
  },
  "daily_clubs": {
