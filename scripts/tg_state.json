@@ -1,20 +1,6 @@
 {
- "offside": 394902,
+ "offside": 394914,
  "seen": [
-  "6db9f6c889d9",
-  "e177f5118c53",
-  "10da6596f032",
-  "65f4e1374bf8",
-  "8c29c81de19e",
-  "0adb9d476367",
-  "8530ad72f6c1",
-  "2542b2a08674",
-  "3ef4e6e6153f",
-  "0ecbcf4d0a49",
-  "a0e799ff95de",
-  "d3b70501fba6",
-  "6107c2c248ad",
-  "b15282865d5f",
   "562e5d313397",
   "d7a2028d00a6",
   "e181c9a6cf54",
@@ -300,20 +286,26 @@
   "a79137a16166",
   "eacd7e0565a0",
   "57b80be48264",
-  "8cb13aee6909"
+  "8cb13aee6909",
+  "c0ad36f1f4d9",
+  "e3ba56481fe9",
+  "b1d4cae45c62",
+  "05bc11ce3435",
+  "511d3fea6cac",
+  "cd879027cfa6",
+  "5c7504b5c76e",
+  "1ccb90231942",
+  "7bb6f6242a59",
+  "d17f5b2904d7",
+  "a230add9762e",
+  "83412f086950",
+  "d87ffc28993c",
+  "599170c20a50"
  ],
  "seo_msg": 18295,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394672": 18086,
-  "394673": 18087,
-  "394674": 18088,
-  "394675": 18089,
-  "394676": 18090,
-  "394677": 18091,
-  "394678": 18092,
-  "394679": 18093,
   "394680": 18094,
   "394681": 18095,
   "394682": 18098,
@@ -505,7 +497,15 @@
   "394899": 18303,
   "394900": 18304,
   "394901": 18305,
-  "394902": 18306
+  "394902": 18306,
+  "394903": 18307,
+  "394904": 18308,
+  "394905": 18309,
+  "394906": 18310,
+  "394907": 18311,
+  "394908": 18312,
+  "394910": 18313,
+  "394912": 18314
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,72 +513,47 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 24
+   "ok": 35,
+   "fail": 23
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
-   "fail": 40
+   "ok": 14,
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 41
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 31,
-   "fail": 28
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 40
+   "fail": 41
   }
  },
  "unknown_ar_names": {
-  "بعد عام": 1796690844,
-  "وان احاول": 1796690844,
-  "الوصول الي": 1796691105,
-  "افضل مستوياتي": 1796691105,
-  "الناحيه الفنيه": 1796691105,
-  "سافرت الي": 1796691105,
-  "عده مرات": 1796691105,
-  "بسبب الحاله": 1796691105,
-  "كان النصف": 1796691099,
-  "العام صعبا": 1796691099,
-  "للغايه بالنسبه": 1796691099,
-  "بسبب الظروف": 1796691099,
-  "الشخصيه التي": 1796691099,
-  "مررت بها": 1796691099,
-  "الدوريات الخمسه": 1796698909,
-  "الاهداف": 1796698909,
-  "يعادل": 1796698909,
-  "يتجاوز": 1796698909,
-  "فريقا": 1796698909,
-  "يعلن تجديد": 1796724701,
-  "عقد لاعبه": 1796724701,
-  "حتي يونيو": 1796724701,
-  "ورسميا": 1796735496,
-  "تجديد": 1796724701,
-  "لاعبه": 1796724701,
   "فلورينتينو بيريز": 1796727386,
   "يتعرض لتمزق": 1796727386,
   "وتر اخيل": 1796727386,
@@ -612,7 +587,7 @@
   "تشكيله الاهلي": 1796750593,
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796759631,
+  "الاهلي": 1796760151,
   "ايوب العلوي": 1796754286,
   "العلوي": 1796751688,
   "التعادل": 1796759202,
@@ -663,7 +638,7 @@
   "كريستفور اسكيلدسن": 1796753676,
   "كريستفور": 1796753676,
   "اسيا للنخبه": 1796756829,
-  "الجوله السادسه": 1796759935,
+  "الجوله السادسه": 1796760238,
   "عمرو عبد": 1796754286,
   "فيلجكو سيميتش": 1796754607,
   "فيلجكو": 1796754607,
@@ -673,10 +648,10 @@
   "ليبينيتشا": 1796754607,
   "جيرينو شاكين": 1796754547,
   "جيرينو": 1796754547,
-  "شباب الاهلي": 1796759260,
+  "شباب الاهلي": 1796760151,
   "ادوارد سبيرتسيان": 1796756829,
   "ادوارد": 1796755070,
-  "ايفان توني": 1796756829,
+  "ايفان توني": 1796760151,
   "سبيرتسيان": 1796755060,
   "عبد الله": 1796755007,
   "الرسميه لمواجهه": 1796755605,
@@ -714,12 +689,12 @@
   "جياني ستينسنس": 1796758112,
   "جياني": 1796758112,
   "ستينسنس": 1796758112,
-  "زلاتكو تريبيتش": 1796758112,
+  "زلاتكو تريبيتش": 1796760106,
   "الثالث فايكينغ": 1796758094,
   "باب غايي": 1796758049,
   "جورج ميكاوتادزي": 1796758049,
   "ميكاوتادزي": 1796758049,
-  "باب غاي": 1796758039,
+  "باب غاي": 1796760083,
   "اسيست ميكوتادزي": 1796758039,
   "اسيست": 1796758039,
   "ميكوتادزي": 1796759676,
@@ -743,7 +718,7 @@
   "لوتشيانو": 1796758931,
   "فالينتي": 1796758931,
   "نهايه المباراه": 1796759935,
-  "دوري ابطال": 1796759935,
+  "دوري ابطال": 1796760238,
   "الرابع كامل": 1796759710,
   "الرابع": 1796759710,
   "جيورج ميكوتادزي": 1796759676,
@@ -753,11 +728,34 @@
   "لاعب صباح": 1796759611,
   "جونيور": 1796759611,
   "الميدا": 1796759611,
-  "الراابع": 1796759563
+  "الراابع": 1796759563,
+  "بدايه المباريات": 1796760238,
+  "عامر الخوذيري": 1796760238,
+  "سبوتيفاي كامب": 1796760238,
+  "احمد البلوشي": 1796760238,
+  "فراس البريكان": 1796760151,
+  "البريكان": 1796760151,
+  "حضور الغايبان": 1796760143,
+  "الغايبان": 1796760143,
+  "امكانيه استغلال": 1796760137,
+  "هذه احدي": 1796760137,
+  "الاسلحه التي": 1796760137,
+  "سنحاول استخدامها": 1796760137,
+  "امكانيه": 1796760137,
+  "استغلال": 1796760137,
+  "الثثالثث الاهلي": 1796760118,
+  "الثثالثث": 1796760118,
+  "نكون محظوظين": 1796760111,
+  "مثل المره": 1796760111,
+  "عندما واجهنا": 1796760111,
+  "وحققنا الفوز": 1796760111,
+  "اتمني": 1796760111,
+  "رجل المباراه": 1796760106,
+  "المباراه": 1796760106,
+  "زلاتكو": 1796760106,
+  "تريبيتش": 1796760106
  },
  "match_glossary": {
-  "Francisco Conceição": 1796583109.4687276,
-  "White Hart Lane": 1796580880.9956744,
   "Archie Gray": 1796581314.0269048,
   "Williams Barnett": 1796581305.437393,
   "Mohamed Aboutrika": 1796582231.5293977,
@@ -809,14 +807,14 @@
   "Nathan Salt": 1796644907.408378,
   "Daily Mail": 1796644907.408378,
   "Marcus Rashford": 1796644916.0616958,
-  "Lamine Yamal": 1796653726.0499423,
+  "Lamine Yamal": 1796760145.2800834,
   "Hansi Flick": 1796649719.477181,
   "Alejandro Balde": 1796647381.9913862,
   "Fabrizio Romano": 1796650021.898272,
   "The Glazer": 1796650021.898272,
   "Real Madrid": 1796739095.5361555,
   "Ibrahima Konaté": 1796650327.2183542,
-  "Enzo Maresca": 1796681853.11721,
+  "Enzo Maresca": 1796760139.2410789,
   "Marc Guéhi": 1796653310.6788332,
   "Manchester United's": 1796653304.960108,
   "Mauricio Pochettino": 1796653739.5137575,
@@ -917,7 +915,7 @@
   "Al-Gharrafa": 1796754288.3862133,
   "Ayoub Al-Alawi": 1796754288.3862133,
   "Amr Abdul Fatah": 1796754288.3862133,
-  "Ahli Dubai": 1796755092.6838896,
+  "Ahli Dubai": 1796760118.775496,
   "Edward Spertsyan": 1796755092.6838896,
   "Edouard Spertsyan": 1796755061.3352334,
   "Ayoub Perez": 1796755057.957497,
@@ -937,11 +935,11 @@
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796756838.843043,
-  "Ivan Toney": 1796756838.843043,
+  "Ivan Toney": 1796760184.5660148,
   "Steff Solveit": 1796757170.6621501,
   "Gianni Stensnes": 1796759622.873253,
-  "Zlatko Tripic": 1796758151.5243506,
-  "Pape Gueye": 1796759936.5458198,
+  "Zlatko Tripic": 1796760107.138283,
+  "Pape Gueye": 1796760098.6972246,
   "Georges Mikautadze": 1796759936.5458198,
   "Winderzon Galino": 1796759292.2304804,
   "Mohamed Abdelrahman": 1796759292.2304804,
@@ -955,16 +953,11 @@
   "George Mikautadze": 1796759699.596456,
   "Zlatko Tripić": 1796759622.873253,
   "Gjivai Zechiël": 1796759622.873253,
-  "Junior Almeida": 1796759611.537039
+  "Junior Almeida": 1796759611.537039,
+  "Firas Al-Buraikan": 1796760184.5660148,
+  "Erling Haaland's": 1796760139.2410789
  },
  "parent_en": {
-  "394672": "Enzo Maresca reacts to Manchester City verdict • Enzo Maresca stated he was unaware that Manchester City had received their verdict on 20 Ju",
-  "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl",
-  "394674": "Enzo Maresca addresses Manchester City charges talk  • Enzo Maresca revealed that Manchester City's charges were never discussed before he t",
-  "394675": "Marc Guéhi on Manchester City move  • Marc Guéhi has no regrets about joining Manchester City, noting he has already won a trophy in his eig",
-  "394676": "Cunha speaks on fan bond and passion  • Cunha says he feels a strong connection to the supporters and understands their frustration. • Cunha",
-  "394677": "Cunha on Manchester United's week-to-week inconsistency  • Cunha admitted it is frustrating for players, stressing the need to approach ever",
-  "394678": "Guéhi: Rodri will never be forgotten at Manchester City  • Marc Guéhi stated that Rodri is a player who will never be forgotten at Mancheste",
   "394679": "Pochettino on injury updates  • Mauricio Pochettino said Harry Maguire was doing indoor training and needs assessment tomorrow, Kobbie Maino",
   "394680": "Guéhi: I would have preferred Lamine Yamal to play tomorrow",
   "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in ",
@@ -1157,57 +1150,16 @@
   "394899": "Goal replay for Al Ahly",
   "394900": "Villarreal seal 4-2 win against Sabah  • ⚽️ Fourth goal for Villarreal against Sabah in the 90+5th minute to make it 4-2, scored by George M",
   "394901": "Full Villarreal fourth goal replay",
-  "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored"
+  "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored",
+  "394903": "Pape Gueye named man of the match",
+  "394904": "Zlatko Tripic named man of the match",
+  "394905": "Enzo Maresca eyes repeat of famous Barcelona win  • Enzo Maresca hopes his Chelsea side can repeat their previous 3-0 Champions League win a",
+  "394906": "Al Ahli extend lead over Shabab Al Ahli Dubai  • Firas Al-Buraikan scored the third goal for Al Ahli against Shabab Al Ahli Dubai [3-0].",
+  "394907": "Enzo Maresca eyes Haaland's pace against Barcelona's high line  • Enzo Maresca confirmed that exploiting Erling Haaland's speed against the ",
+  "394908": "Pedri and Lamine Yamal return to training",
+  "394910": "Al Ahli take a 3-0 lead over Shabab Al Ahli  ⚽ Firas Al-Buraikan scored the third goal for Al Ahli in the 75th minute, assisted by Ivan Tone"
  },
  "sent_recent": {
-  "394672": {
-   "msg_id": 18086,
-   "is_media": true,
-   "src_hash": "57e463578018",
-   "body_hash": "2f8fe934abb8"
-  },
-  "394673": {
-   "msg_id": 18087,
-   "is_media": true,
-   "src_hash": "820df9d302a3",
-   "body_hash": "fe34d9c09709"
-  },
-  "394674": {
-   "msg_id": 18088,
-   "is_media": true,
-   "src_hash": "c36424c8f869",
-   "body_hash": "bfe65b5c5969"
-  },
-  "394675": {
-   "msg_id": 18089,
-   "is_media": true,
-   "src_hash": "36f9f03cb298",
-   "body_hash": "3c21fe85c2aa"
-  },
-  "394676": {
-   "msg_id": 18090,
-   "is_media": true,
-   "src_hash": "60c58a193b85",
-   "body_hash": "0632d922058e"
-  },
-  "394677": {
-   "msg_id": 18091,
-   "is_media": true,
-   "src_hash": "0fb9e2d49693",
-   "body_hash": "d46793067392"
-  },
-  "394678": {
-   "msg_id": 18092,
-   "is_media": true,
-   "src_hash": "c8d2ad899e3a",
-   "body_hash": "13e5c1604f71"
-  },
-  "394679": {
-   "msg_id": 18093,
-   "is_media": true,
-   "src_hash": "403f59ae9727",
-   "body_hash": "68a7db88261e"
-  },
   "394680": {
    "msg_id": 18094,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": true,
    "src_hash": "57b80be48264",
    "body_hash": "8cb13aee6909"
+  },
+  "394903": {
+   "msg_id": 18307,
+   "is_media": false,
+   "src_hash": "c0ad36f1f4d9",
+   "body_hash": "e3ba56481fe9"
+  },
+  "394904": {
+   "msg_id": 18308,
+   "is_media": false,
+   "src_hash": "b1d4cae45c62",
+   "body_hash": "05bc11ce3435"
+  },
+  "394905": {
+   "msg_id": 18309,
+   "is_media": true,
+   "src_hash": "511d3fea6cac",
+   "body_hash": "cd879027cfa6"
+  },
+  "394906": {
+   "msg_id": 18310,
+   "is_media": false,
+   "src_hash": "5c7504b5c76e",
+   "body_hash": "1ccb90231942"
+  },
+  "394907": {
+   "msg_id": 18311,
+   "is_media": true,
+   "src_hash": "7bb6f6242a59",
+   "body_hash": "d17f5b2904d7"
+  },
+  "394908": {
+   "msg_id": 18312,
+   "is_media": true,
+   "src_hash": "a230add9762e",
+   "body_hash": "83412f086950"
+  },
+  "394910": {
+   "msg_id": 18313,
+   "is_media": true,
+   "src_hash": "d87ffc28993c",
+   "body_hash": "599170c20a50"
+  },
+  "394912": {
+   "msg_id": 18314,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
