@@ -1,12 +1,6 @@
 {
- "offside": 394853,
+ "offside": 394856,
  "seen": [
-  "8cea84797433",
-  "b3a9bef1553b",
-  "5cab2dcaf0f7",
-  "84c2421ef804",
-  "3bc2ffa5539d",
-  "f6ab591c1d33",
   "8ac8186b953e",
   "0a00c6821098",
   "aff9955f2324",
@@ -300,15 +294,18 @@
   "4f2f95e26b12",
   "7cd08b2bd21b",
   "1d0014d83daa",
-  "e7ce0fccf509"
+  "e7ce0fccf509",
+  "c0b4a3fa9d7e",
+  "e9b5c7bb26ec",
+  "2ea4b9ed60ab",
+  "cb75f1f74aa9",
+  "c1aad9acb6d0",
+  "d111133a5cab"
  ],
  "seo_msg": 18240,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394627": 18035,
-  "394628": 18036,
-  "394629": 18037,
   "394630": 18038,
   "394631": 18039,
   "394632": 18040,
@@ -505,7 +502,10 @@
   "394850": 18255,
   "394851": 18256,
   "394852": 18257,
-  "394853": 18258
+  "394853": 18258,
+  "394854": 18259,
+  "394855": 18260,
+  "394856": 18261
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
+   "ok": 40,
    "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "المملكه ارينا": 1796667704,
-  "الجويه": 1796681882,
-  "محمد كامارا": 1796668280,
-  "كامارا": 1796668280,
-  "يوسف عبد": 1796682462,
-  "الرزاق": 1796670130,
-  "هاشم علي": 1796670436,
-  "السدد": 1796682016,
-  "عباس فوزي": 1796669195,
   "اعاده": 1796682469,
   "محمد جواد": 1796669195,
   "الثالث السد": 1796669570,
@@ -753,7 +744,16 @@
   "ادوارد": 1796755070,
   "ايفان توني": 1796755070,
   "سبيرتسيان": 1796755060,
-  "عبد الله": 1796755007
+  "عبد الله": 1796755007,
+  "الرسميه لمواجهه": 1796755605,
+  "تشكيله": 1796755605,
+  "الرسميه": 1796755605,
+  "لمواجهه": 1796755605,
+  "هذا يعود": 1796755585,
+  "الطاقم الطبي": 1796755585,
+  "سيبدا": 1796755585,
+  "الطاقم": 1796755585,
+  "الطبي": 1796755585
  },
  "match_glossary": {
   "Iñaki Williams": 1796576801.7964904,
@@ -796,7 +796,7 @@
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
-  "José Mourinho": 1796738795.6654515,
+  "José Mourinho": 1796755592.727285,
   "José Mourinho's": 1796588281.9993646,
   "Marc Pubill": 1796588277.416642,
   "Florentino Pérez": 1796727393.4921877,
@@ -824,7 +824,7 @@
   "Alejandro Grimaldo": 1796593936.4104338,
   "Mark Bubela": 1796594835.643136,
   "Diego Simeone": 1796597534.8048155,
-  "Kylian Mbappé's": 1796597200.3701575,
+  "Kylian Mbappé's": 1796755592.727285,
   "Vinícius Júnior": 1796739095.5361555,
   "Dean Brennan": 1796637088.8543336,
   "Manchester United": 1796650021.898272,
@@ -901,7 +901,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796732822.8986797,
+  "Manchester City": 1796755607.5579643,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -958,9 +958,6 @@
   "Shabab Al-Ahli": 1796755029.1748338
  },
  "parent_en": {
-  "394627": "José Mourinho questions VAR consistency  • José Mourinho questioned why VAR officials do their job in some matches but not others, admitting",
-  "394628": "José Mourinho addresses tactical challenges  • José Mourinho explained that today's match was extremely difficult because Mbappé could only ",
-  "394629": "José Mourinho reflects on second-half performance  • José Mourinho praised his team's incredible second-half effort, noting the difficulty o",
   "394630": "José Mourinho on the La Liga title race  • José Mourinho suggested the title race might have been over before it even started.",
   "394631": "José Mourinho vows title fight until the end  • José Mourinho confirmed the team will keep fighting for the La Liga title until it is mathem",
   "394632": "José Mourinho questions referee after match  • José Mourinho claimed the referee may have been instructed not to book Berenguer before he co",
@@ -1157,27 +1154,12 @@
   "394850": "Viking 2-1 Feyenoord at half-time  ⚽ Christopher Askildsen scored for Viking. ⚽ Peter Christiansen scored, assisted by Henrik Bjørda. ⚽ Java",
   "394851": "Villarreal lead Sabah Baku 2-1 at the break  ⚽ Ayoub Perez scored twice, assisted by Nicolas Pepe and Gerard Moreno. ⚽ Viljko Simic scored f",
   "394852": "Al Ahly 1-0 Shabab Al Ahli Dubai  ⚽ Edouard Spertsyan scored Al Ahly's first goal.",
-  "394853": "Al Ahli 1-0 Al Ahli Dubai  ⚽ Edward Spertsyan scored the first goal in the 17th minute for Al Ahli against Al Ahli Dubai."
+  "394853": "Al Ahli 1-0 Al Ahli Dubai  ⚽ Edward Spertsyan scored the first goal in the 17th minute for Al Ahli against Al Ahli Dubai.",
+  "394854": "José Mourinho speaks ahead of tomorrow  • José Mourinho said Kylian Mbappé's starting status depends on him and the medical staff, while ref",
+  "394855": "Barcelona starting lineup announced  • Barcelona released their official starting lineup to face Manchester City.",
+  "394856": "Manchester City starting lineup announced  • Manchester City announced their official starting lineup to face Barcelona."
  },
  "sent_recent": {
-  "394627": {
-   "msg_id": 18035,
-   "is_media": true,
-   "src_hash": "818d306f9c01",
-   "body_hash": "e24d589be62a"
-  },
-  "394628": {
-   "msg_id": 18036,
-   "is_media": true,
-   "src_hash": "3e2989c47a93",
-   "body_hash": "05268af6f72a"
-  },
-  "394629": {
-   "msg_id": 18037,
-   "is_media": true,
-   "src_hash": "1f79930b9ce1",
-   "body_hash": "96304acd6b5a"
-  },
   "394630": {
    "msg_id": 18038,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "1d0014d83daa",
    "body_hash": "e7ce0fccf509"
+  },
+  "394854": {
+   "msg_id": 18259,
+   "is_media": true,
+   "src_hash": "c0b4a3fa9d7e",
+   "body_hash": "e9b5c7bb26ec"
+  },
+  "394855": {
+   "msg_id": 18260,
+   "is_media": true,
+   "src_hash": "2ea4b9ed60ab",
+   "body_hash": "cb75f1f74aa9"
+  },
+  "394856": {
+   "msg_id": 18261,
+   "is_media": true,
+   "src_hash": "c1aad9acb6d0",
+   "body_hash": "d111133a5cab"
   }
  },
  "daily_clubs": {
