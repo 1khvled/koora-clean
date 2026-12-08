@@ -1,26 +1,6 @@
 {
- "offside": 395108,
+ "offside": 395130,
  "seen": [
-  "951d23978495",
-  "0344bde789b9",
-  "f5ee16a2781c",
-  "f83b639c64e6",
-  "cbe432bbfc94",
-  "2d3f885f6b7e",
-  "8e26e350dc3a",
-  "793fb850bbb7",
-  "58ea7cf69d06",
-  "f5d865fb7287",
-  "8dc7be7193c7",
-  "a53f6a0672c9",
-  "6f522e486fe9",
-  "9293c4ad1347",
-  "2739fae87f73",
-  "6796fec38d7b",
-  "2ac031cd0a9e",
-  "ec946c7f10eb",
-  "78694cf3c336",
-  "29009412fd23",
   "92a40b2896a2",
   "bb0fae9188b3",
   "bccbc7277d53",
@@ -300,22 +280,32 @@
   "1a3a844c1960",
   "18ebfa6c8c4c",
   "4b12d3cabb9a",
-  "8d80ef385e22"
+  "8d80ef385e22",
+  "0307b0076990",
+  "f95e4fcb287d",
+  "a01cabafa8ee",
+  "3785a0946fcd",
+  "17fb7dfafb6a",
+  "71927222278e",
+  "227693f3551a",
+  "e1dab8843aef",
+  "489ca3fa75d6",
+  "e777ec1cbf71",
+  "358c688ea727",
+  "9dc06c3ee60c",
+  "d8ffcd7bf484",
+  "b2d1601997ae",
+  "3de22dddd516",
+  "52fbbf6ad393",
+  "23169a045eb3",
+  "18c3e207df7b",
+  "eedb0a705e66",
+  "48054e8b616f"
  ],
  "seo_msg": 18438,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394819": 18222,
-  "394820": 18223,
-  "394821": 18224,
-  "394822": 18225,
-  "394823": 18226,
-  "394824": 18227,
-  "394825": 18228,
-  "394826": 18229,
-  "394827": 18230,
-  "394828": 18231,
   "394829": 18232,
   "394830": 18233,
   "394831": 18234,
@@ -505,7 +495,17 @@
   "395105": 18434,
   "395106": 18435,
   "395107": 18436,
-  "395108": 18437
+  "395108": 18437,
+  "395121": 18440,
+  "395122": 18441,
+  "395123": 18442,
+  "395124": 18443,
+  "395125": 18444,
+  "395126": 18445,
+  "395127": 18446,
+  "395128": 18447,
+  "395129": 18448,
+  "395130": 18449
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,67 +513,47 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 12
+   "ok": 44,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
-   "fail": 33
+   "ok": 22,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 46
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 43
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
+   "ok": 19,
    "fail": 36
   }
  },
  "unknown_ar_names": {
-  "وتذذهب": 1796761965,
-  "ييممنع مرتدده": 1796761954,
-  "ييممنع": 1796761954,
-  "مرتدده": 1796761954,
-  "نددياي": 1796761954,
-  "غارسيا يتعملق": 1796761911,
-  "غارسيا": 1796761911,
-  "يتعملق": 1796761911,
-  "بالقايمم واررتطممت": 1796761895,
-  "بالقايمم": 1796761895,
-  "واررتطممت": 1796761895,
-  "بغاررسييا": 1796761895,
-  "انزوو وخووان": 1796761890,
-  "وخووان": 1796761890,
-  "يتصصددي": 1796764744,
-  "عررضييهه دووكوو": 1796761869,
-  "دووكوو": 1796764744,
-  "يبعدد": 1796761869,
-  "الكتلان بالاول": 1796762348,
-  "الكتلان": 1796762348,
   "بالاول": 1796762348,
   "لووبيزز": 1796762325,
   "ممجهودد خييالي": 1796762266,
@@ -594,7 +574,7 @@
   "خطييره": 1796764670,
   "وتصددي": 1796762206,
   "الهداف نيكولو": 1796762647,
-  "التعادل": 1796765480,
+  "التعادل": 1796766769,
   "الهداف": 1796762647,
   "نيكولو": 1796763370,
   "تريسولدي": 1796763370,
@@ -614,7 +594,7 @@
   "ياتي باول": 1796762576,
   "اللقاء": 1796762576,
   "غورييتسكا": 1796762571,
-  "باريس": 1796762555,
+  "باريس": 1796766769,
   "الاولد ترافورد": 1796762492,
   "يتقدمم": 1796762492,
   "الاولد": 1796762492,
@@ -640,7 +620,7 @@
   "سلافياا": 1796766158,
   "برااغ": 1796763361,
   "ميوونخ": 1796763361,
-  "مباراه": 1796763081,
+  "مباراه": 1796766829,
   "تممرييرهه سيييهه": 1796763077,
   "تهددر ممرتدده": 1796763077,
   "تممرييرهه": 1796763077,
@@ -753,10 +733,29 @@
   "ييضضاعف النتييججهه": 1796766089,
   "ييضضاعف": 1796766089,
   "النتييججهه": 1796766089,
-  "الثاانيي": 1796766068
+  "الثاانيي": 1796766068,
+  "بالكامل": 1796766837,
+  "ضاعع التعاددل": 1796766832,
+  "التعاددل": 1796766832,
+  "اووراييلي": 1796766832,
+  "لنهايه مباراه": 1796766829,
+  "لنهايه": 1796766829,
+  "بالعارضه": 1796766796,
+  "اعاده فرصه": 1796766796,
+  "يونايتد بالعارضه": 1796766796,
+  "اعاده": 1796766796,
+  "يونايتد": 1796766796,
+  "باريس سان": 1796766769,
+  "ويليان باتشو": 1796766769,
+  "جرمان": 1796766769,
+  "ويليان": 1796766769,
+  "جول \r\n\r\nالتعادل": 1796766736,
+  "باريس\r\n\r\nباتشو": 1796766736,
+  "اسيسست فيتينيا": 1796766736,
+  "باتشو": 1796766736,
+  "سهله ريان": 1796766694
  },
  "match_glossary": {
-  "Manchester United": 1796765523.406133,
   "Mike Keegan": 1796644603.6550758,
   "Public Investment Fund": 1796644603.6550758,
   "The Qataris": 1796644603.6550758,
@@ -830,7 +829,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796766154.2237568,
+  "Manchester City": 1796767107.6014285,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -887,8 +886,8 @@
   "Shabab Al-Ahli": 1796755029.1748338,
   "Bayern Munich": 1796766158.6851737,
   "Slavia Prague": 1796766158.6851737,
-  "Aston Villa": 1796763351.2799692,
-  "Paris Saint-Germain": 1796762607.6921701,
+  "Aston Villa": 1796766792.74596,
+  "Paris Saint-Germain": 1796767080.8162658,
   "AEK Athens": 1796764938.1956778,
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
@@ -952,22 +951,13 @@
   "Brajan Gruda": 1796765523.406133,
   "Mubarak Suleiman": 1796766158.6851737,
   "Emmanuel Ayawsi": 1796766158.6851737,
-  "Dani Olmo": 1796766154.2237568,
+  "Dani Olmo": 1796766732.8649242,
   "Michael Olise": 1796766118.9915576,
   "Joshua Kimmich": 1796766118.9915576,
-  "Facing Manchester City": 1796766077.6212287
+  "Facing Manchester City": 1796766077.6212287,
+  "Willian Pacho": 1796766792.74596
  },
  "parent_en": {
-  "394812": "Yacine Brahimi steps up to take the free-kick",
-  "394813": "Champions League matches kick off  • Villarreal face Sabah Baku at Estadio de la Ceramica on beIN SPORTS 4, with commentary by Nawfal Bachi.",
-  "394814": "It's far away.",
-  "394815": "Al-Nassr pull one back against Al-Gharafa  • Al-Nassr scored their second goal against Al-Gharafa, making the score 1-2.",
-  "394816": "João Félix",
-  "394817": "Angelo assist  • Angelo provided the assist for João Félix.",
-  "394818": "Al-Nassr take the lead against Al-Gharafa  • João Félix scored the second goal for Al-Nassr against Al-Gharafa in the 89th minute, assisted ",
-  "394819": "Villarreal strike first against Sabah  • Villarreal lead Sabah [1-0] with the first goal.",
-  "394820": "Ayoze Pérez",
-  "394821": "Al-Nassr 1-3 Al-Gharafa  ⚽ Al-Nassr scored their third goal against Al-Gharafa.",
   "394822": "Ayoze Pérez goal gives Villarreal 1-0 win over Sabah  ⚽ Ayoze Pérez scored a 10th‑minute goal, assisted by Nicolas Bibi.",
   "394823": "Rakan Al-Ghamdi  • Rakan Al-Ghamdi.",
   "394824": "Nawfal Bachi  • Nawfal Bachi.",
@@ -1157,69 +1147,19 @@
   "395104": "I can't take this, Barça",
   "395105": "Raphinha puts Barcelona ahead against Manchester City  • Raphinha scored the second goal for Barcelona in the 78th minute against Manchester",
   "395106": "Slavia Prague pull one back against Bayern Munich  • Fifth goal for Slavia Prague against Bayern Munich [3-5] ⚽ Mubarak Suleiman scored, ass",
-  "395108": "Raphinha goal replays"
+  "395108": "Raphinha goal replays",
+  "395121": "Ryan scores easily  • Ryan scored easily",
+  "395122": "Dani Olmo replaced by Gavi in the 88th minute",
+  "395123": "Paris equalize  ⚽️ Willian Pacho scored, assisted by Vitinha.",
+  "395124": "Manchester United hit the crossbar • Manchester United hit the crossbar.",
+  "395125": "Paris Saint-Germain level against Aston Villa  • Willian Pacho scored in the 88th minute to make it 1-1 against Aston Villa, assisted by Vit",
+  "395126": "Replay of Manchester United chance hitting the crossbar",
+  "395127": "3 added minutes in Barcelona and Manchester City match",
+  "395128": "O'Reilly misses chance",
+  "395129": "Paris Saint-Germain opening goal",
+  "395130": "Manchester City chance"
  },
  "sent_recent": {
-  "394819": {
-   "msg_id": 18222,
-   "is_media": false,
-   "src_hash": "d4b2542a82c5",
-   "body_hash": "e5024bc499c4"
-  },
-  "394820": {
-   "msg_id": 18223,
-   "is_media": false,
-   "src_hash": "d78aaec527a6",
-   "body_hash": "978bcc885ed7"
-  },
-  "394821": {
-   "msg_id": 18224,
-   "is_media": false,
-   "src_hash": "4d0ef250a740",
-   "body_hash": "3c6e962cdf3f"
-  },
-  "394822": {
-   "msg_id": 18225,
-   "is_media": true,
-   "src_hash": "d98e66e379cd",
-   "body_hash": "38ad9467926e"
-  },
-  "394823": {
-   "msg_id": 18226,
-   "is_media": false,
-   "src_hash": "967ff7dae409",
-   "body_hash": "14258fc9ba20"
-  },
-  "394824": {
-   "msg_id": 18227,
-   "is_media": false,
-   "src_hash": "9d38c54a839d",
-   "body_hash": "2ec7d14ddf5b"
-  },
-  "394825": {
-   "msg_id": 18228,
-   "is_media": true,
-   "src_hash": "6a11265ba72e",
-   "body_hash": "35fd0dbdd631"
-  },
-  "394826": {
-   "msg_id": 18229,
-   "is_media": false,
-   "src_hash": "2e5f18ef429c",
-   "body_hash": "5fe94d1c8c12"
-  },
-  "394827": {
-   "msg_id": 18230,
-   "is_media": true,
-   "src_hash": "a62b28c1eca0",
-   "body_hash": "bfdd1403cc27"
-  },
-  "394828": {
-   "msg_id": 18231,
-   "is_media": false,
-   "src_hash": "c681492e96b0",
-   "body_hash": "6a582c363142"
-  },
   "394829": {
    "msg_id": 18232,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "4b12d3cabb9a",
    "body_hash": "8d80ef385e22"
+  },
+  "395121": {
+   "msg_id": 18440,
+   "is_media": true,
+   "src_hash": "0307b0076990",
+   "body_hash": "f95e4fcb287d"
+  },
+  "395122": {
+   "msg_id": 18441,
+   "is_media": false,
+   "src_hash": "a01cabafa8ee",
+   "body_hash": "3785a0946fcd"
+  },
+  "395123": {
+   "msg_id": 18442,
+   "is_media": false,
+   "src_hash": "17fb7dfafb6a",
+   "body_hash": "71927222278e"
+  },
+  "395124": {
+   "msg_id": 18443,
+   "is_media": true,
+   "src_hash": "227693f3551a",
+   "body_hash": "e1dab8843aef"
+  },
+  "395125": {
+   "msg_id": 18444,
+   "is_media": true,
+   "src_hash": "489ca3fa75d6",
+   "body_hash": "e777ec1cbf71"
+  },
+  "395126": {
+   "msg_id": 18445,
+   "is_media": true,
+   "src_hash": "358c688ea727",
+   "body_hash": "9dc06c3ee60c"
+  },
+  "395127": {
+   "msg_id": 18446,
+   "is_media": false,
+   "src_hash": "d8ffcd7bf484",
+   "body_hash": "b2d1601997ae"
+  },
+  "395128": {
+   "msg_id": 18447,
+   "is_media": false,
+   "src_hash": "3de22dddd516",
+   "body_hash": "52fbbf6ad393"
+  },
+  "395129": {
+   "msg_id": 18448,
+   "is_media": true,
+   "src_hash": "23169a045eb3",
+   "body_hash": "18c3e207df7b"
+  },
+  "395130": {
+   "msg_id": 18449,
+   "is_media": true,
+   "src_hash": "eedb0a705e66",
+   "body_hash": "48054e8b616f"
   }
  },
  "daily_clubs": {
