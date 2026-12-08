@@ -1,16 +1,6 @@
 {
- "offside": 394831,
+ "offside": 394840,
  "seen": [
-  "3c4ce2868b57",
-  "36eaa5a83e23",
-  "1563234c2f70",
-  "f339a9aef287",
-  "0dd76348d843",
-  "5ca8743d287c",
-  "17e0aa7b8c99",
-  "0211aea9810d",
-  "e7f36a614728",
-  "4ed45bac5e78",
   "bf2df5409c11",
   "017790085b8d",
   "da8874e5af62",
@@ -300,17 +290,27 @@
   "3c6684317d49",
   "c75a161b3aec",
   "4b2cc706c040",
-  "883e539d735c"
+  "883e539d735c",
+  "996cb861dad5",
+  "1687c1d8acd1",
+  "5276d6b0b6ce",
+  "64cbe844d97c",
+  "ecd52378ae2d",
+  "c6d479aa7a50",
+  "a3e39bae8d8d",
+  "148e17b91127",
+  "19a3c6dc8050",
+  "b25b35595d05"
  ],
- "seo_msg": 18216,
+ "seo_msg": 18240,
  "last_promo": 1796732183.685029,
- "post_retry": {},
+ "post_retry": {
+  "394832": 1,
+  "394833": 1,
+  "394835": 1,
+  "394836": 1
+ },
  "msgmap": {
-  "394603": 18011,
-  "394604": 18012,
-  "394605": 18013,
-  "394606": 18014,
-  "394607": 18015,
   "394608": 18016,
   "394609": 18017,
   "394610": 18018,
@@ -505,7 +505,12 @@
   "394828": 18231,
   "394829": 18232,
   "394830": 18233,
-  "394831": 18234
+  "394831": 18234,
+  "394834": 18235,
+  "394837": 18236,
+  "394838": 18237,
+  "394839": 18238,
+  "394840": 18239
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,63 +518,52 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 19
+   "ok": 40,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 45
+   "fail": 47
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 41
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
-   "fail": 30
+   "ok": 24,
+   "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 39
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 46
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 42
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 39
+   "fail": 41
   }
  },
  "unknown_ar_names": {
-  "ستيفن": 1796663794,
-  "بيرغوين": 1796663794,
-  "اليكس كويادو": 1796664494,
-  "اليكس": 1796664494,
-  "كويادو": 1796664494,
-  "رياض محرز": 1796664494,
-  "اسيست رياض": 1796664486,
-  "بغداد بونجاح": 1796664439,
-  "تياغو سيلفا": 1796664439,
-  "بغداد": 1796664439,
-  "بونجاح": 1796664439,
   "تياغو": 1796664439,
   "الينيخينا": 1796664727,
   "الهلال": 1796682469,
   "العين": 1796682419,
-  "نهايه المباراه": 1796682580,
+  "نهايه المباراه": 1796753667,
   "القوه الجويه": 1796682462,
   "القوه": 1796681882,
   "يتوقع جاهزيه": 1796667408,
@@ -610,7 +604,7 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796752005,
+  "دوري ابطال": 1796753667,
   "ابطال": 1796748707,
   "للنخبه": 1796748707,
   "الهلاال": 1796682038,
@@ -698,8 +692,8 @@
   "نتايجنا السابقه": 1796737588,
   "كانت جيده": 1796737588,
   "بدايه المباراه": 1796745701,
-  "فايكينغ": 1796753266,
-  "فاينورد": 1796747824,
+  "فايكينغ": 1796753981,
+  "فاينورد": 1796753747,
   "صباح باكو": 1796752005,
   "النصرر": 1796752673,
   "الغراافه": 1796752673,
@@ -713,7 +707,7 @@
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
   "الاهلي": 1796750593,
-  "ايوب العلوي": 1796751688,
+  "ايوب العلوي": 1796753667,
   "العلوي": 1796751688,
   "التعادل": 1796751688,
   "محمد مبروكي": 1796752005,
@@ -741,7 +735,7 @@
   "انجيلو غابرييل": 1796752592,
   "كريستوفر اسكيلدسن": 1796753270,
   "كريستوفر": 1796753270,
-  "اسكيلدسن": 1796753270,
+  "اسكيلدسن": 1796753676,
   "جيرارد ريمينو": 1796753236,
   "جيرارد": 1796753236,
   "ريمينو": 1796753236,
@@ -753,13 +747,20 @@
   "اسيسست نواف": 1796753002,
   "راكان الغمدي": 1796752982,
   "الغمدي": 1796752982,
-  "نيكولاس بيبي": 1796752935
+  "نيكولاس بيبي": 1796752935,
+  "جيفايرو ريد": 1796753993,
+  "جيفايرو": 1796753993,
+  "بيتر كريستيانسن": 1796753747,
+  "كريستيانسن": 1796753747,
+  "هنريك بيوردا": 1796753747,
+  "هنريك": 1796753747,
+  "كريستفور اسكيلدسن": 1796753676,
+  "كريستفور": 1796753676,
+  "اسيا للنخبه": 1796753667,
+  "الجوله السادسه": 1796753667,
+  "عمرو عبد": 1796753667
  },
  "match_glossary": {
-  "Romano Florian Musolini": 1796572616.5588756,
-  "Visayo Bashiro": 1796572616.5588756,
-  "Franck Kessie": 1796572616.5588756,
-  "Amar Dedić": 1796572924.664164,
   "Aurélien Tchouaméni": 1796577876.7354758,
   "Wagner Penna": 1796573827.4356687,
   "Ruhr Derby": 1796574411.2269597,
@@ -955,14 +956,13 @@
   "Christopher Aaskildsen": 1796753270.9976315,
   "Gerard Remino": 1796753262.7214422,
   "Rakan Al-Ghamdi": 1796752983.228935,
-  "Nicolas Bibi": 1796752967.9909482
+  "Nicolas Bibi": 1796752967.9909482,
+  "Jevairo Reed": 1796753993.6909895,
+  "Peter Christiansen": 1796753769.9652488,
+  "Henrik Bjørdal": 1796753769.9652488,
+  "Kristoffer Askildsen": 1796753699.2769234
  },
  "parent_en": {
-  "394603": "Incredible 5-5 draw  • The match ended in an unbelievable 5-5 draw.",
-  "394604": "9 minutes of added time",
-  "394605": "Thrilling ten-goal stalemate at the Metropolitano  • Atlético Madrid 1-0 Real Betis, 6th minute. • Atlético Madrid 2-0 Real Betis, 31st minu",
-  "394606": "At least two goals expected",
-  "394607": "VAR review criticizes Álex Baena decision  • Álex Baena should have been sent off in the 60th minute after pulling the ear of Real Betis pla",
   "394608": "Late Real Betis goal against Atlético Madrid  • Sixth goal: Real Betis against Atlético Madrid [5-6]",
   "394609": "Pure madness  • Madness.",
   "394610": "Seismic",
@@ -1157,39 +1157,14 @@
   "394828": "Ayoze Pérez double  ⚽ Ayoze Pérez scored twice.",
   "394829": "Villarreal double gives 2-0 win over Sabah  ⚽ Ayoze Pérez scored in the 12th minute, assisted by Gerard Remino.",
   "394830": "Feyenoord lead 1-0  ⚽ Feyenoord scored their first goal to take a 1-0 lead.",
-  "394831": "Christopher Aaskildsen"
+  "394831": "Christopher Aaskildsen",
+  "394834": "Viking take early lead against Feyenoord  • Kristoffer Askildsen scored the opening goal for Viking in the 13th minute, making it 1-0.",
+  "394837": "Viking double their lead against Feyenoord  • Peter Christiansen scored the 19th-minute second goal for Viking against Feyenoord, assisted b",
+  "394838": "Viking's second goal  • Full build-up to Viking's second goal.",
+  "394839": "Feyenoord lead Viking 2-1  ⚽ Feyenoord scored their first goal to take a 2-1 lead over Viking.",
+  "394840": "Jevairo Reed"
  },
  "sent_recent": {
-  "394603": {
-   "msg_id": 18011,
-   "is_media": true,
-   "src_hash": "e8f7545daaff",
-   "body_hash": "3662b6e3b05c"
-  },
-  "394604": {
-   "msg_id": 18012,
-   "is_media": false,
-   "src_hash": "d17ff135f644",
-   "body_hash": "a36d0e83177a"
-  },
-  "394605": {
-   "msg_id": 18013,
-   "is_media": true,
-   "src_hash": "9b0d4e21784b",
-   "body_hash": "40eba1936586"
-  },
-  "394606": {
-   "msg_id": 18014,
-   "is_media": false,
-   "src_hash": "1bd875c9d6fd",
-   "body_hash": "794c781ad653"
-  },
-  "394607": {
-   "msg_id": 18015,
-   "is_media": true,
-   "src_hash": "3a794c094a9b",
-   "body_hash": "b59a7cf77ea7"
-  },
   "394608": {
    "msg_id": 18016,
    "is_media": false,
@@ -2359,6 +2334,36 @@
    "is_media": false,
    "src_hash": "4b2cc706c040",
    "body_hash": "883e539d735c"
+  },
+  "394834": {
+   "msg_id": 18235,
+   "is_media": true,
+   "src_hash": "996cb861dad5",
+   "body_hash": "1687c1d8acd1"
+  },
+  "394837": {
+   "msg_id": 18236,
+   "is_media": true,
+   "src_hash": "5276d6b0b6ce",
+   "body_hash": "64cbe844d97c"
+  },
+  "394838": {
+   "msg_id": 18237,
+   "is_media": true,
+   "src_hash": "ecd52378ae2d",
+   "body_hash": "c6d479aa7a50"
+  },
+  "394839": {
+   "msg_id": 18238,
+   "is_media": false,
+   "src_hash": "a3e39bae8d8d",
+   "body_hash": "148e17b91127"
+  },
+  "394840": {
+   "msg_id": 18239,
+   "is_media": false,
+   "src_hash": "19a3c6dc8050",
+   "body_hash": "b25b35595d05"
   }
  },
  "daily_clubs": {
