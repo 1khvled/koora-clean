@@ -1,8 +1,6 @@
 {
- "offside": 394785,
+ "offside": 394786,
  "seen": [
-  "89bfe550f941",
-  "3c0b9d76f80c",
   "179dae3180be",
   "7d3b906be094",
   "b7e5ce923537",
@@ -300,13 +298,14 @@
   "1ff37782eef2",
   "c6219ee34c2a",
   "2c86205d8670",
-  "d2f01f7c13be"
+  "d2f01f7c13be",
+  "11b2b2f5cd3a",
+  "f17e714be386"
  ],
  "seo_msg": 18173,
  "last_promo": 1796688983.125546,
  "post_retry": {},
  "msgmap": {
-  "394560": 17966,
   "394561": 17967,
   "394562": 17968,
   "394563": 17969,
@@ -505,7 +504,8 @@
   "394781": 18184,
   "394782": 18185,
   "394784": 18186,
-  "394785": 18187
+  "394785": 18187,
+  "394786": 18189
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796688983.125546,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينسي ابدا": 1796653309,
-  "حول تذبذب": 1796653302,
-  "مستوي لاعبي": 1796653302,
-  "اسبوع لاخر": 1796653302,
-  "حتي بالنسبه": 1796653302,
-  "لنا كلاعبين": 1796653302,
   "المحبط بعض": 1796653302,
   "الاحتجاجات الاضافيه": 1796653738,
   "سنلتزم بخطتنا": 1796653738,
@@ -753,7 +747,13 @@
   "الاهداف": 1796698909,
   "يعادل": 1796698909,
   "يتجاوز": 1796698909,
-  "فريقا": 1796698909
+  "فريقا": 1796698909,
+  "يعلن تجديد": 1796724701,
+  "عقد لاعبه": 1796724701,
+  "حتي يونيو": 1796724701,
+  "ورسميا": 1796724701,
+  "تجديد": 1796724701,
+  "لاعبه": 1796724701
  },
  "match_glossary": {
   "Romano Floriani Mussolini": 1796569886.246561,
@@ -818,7 +818,7 @@
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
   "Christian Kabasele": 1796583109.4687276,
-  "Declan Rice": 1796581588.0254176,
+  "Declan Rice": 1796724706.4365122,
   "Tottenham Stadium": 1796579271.5610178,
   "Williams Barnet": 1796579193.5077465,
   "Viktor Gyökeres": 1796580441.9885292,
@@ -958,7 +958,6 @@
   "Lionel Messi": 1796691106.7941146
  },
  "parent_en": {
-  "394559": "Abde Ezzalzouli assist  • Nelson Deossa provided the assist.",
   "394560": "Real Betis level the score against Atlético Madrid  • ⚽️ Abde Ezzalzouli scored, assisted by Nelson Deossa in the 46th minute to make it 2-2",
   "394561": "Third goal for Atlético Madrid against Real Betis  • Atlético Madrid scored their 3rd goal against Real Betis, making the score 3-2.",
   "394562": "Cucho Hernández",
@@ -1157,15 +1156,10 @@
   "394781": "Lionel Messi on his future plans  • Lionel Messi admitted that at this stage of his career he has to take things year by year and rediscover",
   "394782": "Lionel Messi: \"The second half of the year was extremely difficult for me due to personal circumstances. I could not focus 100% on football,",
   "394784": "Lionel Messi opens up on personal struggles  • Lionel Messi admits he fell short of his best form physically and technically. • Frequent tri",
-  "394785": "Raphinha outscores Europe's top leagues  • Raphinha has scored more league goals this season than 61 of the 96 teams across Europe's top fiv"
+  "394785": "Raphinha outscores Europe's top leagues  • Raphinha has scored more league goals this season than 61 of the 96 teams across Europe's top fiv",
+  "394786": "Declan Rice signs new Arsenal contract  • Declan Rice has officially signed a contract extension with Arsenal running until June 2031."
  },
  "sent_recent": {
-  "394560": {
-   "msg_id": 17966,
-   "is_media": true,
-   "src_hash": "29f59a727f0b",
-   "body_hash": "e87015623f79"
-  },
   "394561": {
    "msg_id": 17967,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c6219ee34c2a",
    "body_hash": "2c86205d8670"
+  },
+  "394786": {
+   "msg_id": 18189,
+   "is_media": true,
+   "src_hash": "11b2b2f5cd3a",
+   "body_hash": "f17e714be386"
   }
  },
  "daily_clubs": {
