@@ -1,23 +1,6 @@
 {
- "offside": 394928,
+ "offside": 394940,
  "seen": [
-  "a72c38b8cbdb",
-  "e0f591f7a9f4",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "779ab7a47115",
-  "dbe6c5059ba0",
-  "ee7b49637e37",
-  "c3d57fe9d238",
-  "6548959d79b4",
-  "9d5cc6708bfc",
-  "76675f09ec9d",
-  "804560ab2f18",
-  "229f4f2a9888",
-  "97e1f8a70f1c",
-  "a6105579be27",
-  "b29975f3f90d",
-  "s:f54d4cf6274d",
   "08b260e466fa",
   "6a4004f63c3c",
   "6809208ab692",
@@ -300,22 +283,29 @@
   "d90d92ebd332",
   "de1991d69961",
   "5877db511604",
-  "5ac01766b175"
+  "5ac01766b175",
+  "d7a2028d00a6",
+  "141074804249",
+  "598601d668fa",
+  "0401609e6102",
+  "bed9746439aa",
+  "0f0d8fa96571",
+  "7ffd42743470",
+  "405d87dd79c4",
+  "da2306d3fb05",
+  "9bcc985bb70c",
+  "0d63e8151699",
+  "ec37adf4c8bb",
+  "5b7374859a6f",
+  "b140d3a4c2a0",
+  "09f7c188b7d6",
+  "1c8e77a2df19",
+  "52fd8259b8e7"
  ],
  "seo_msg": 18328,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394695": 18109,
-  "394696": 18110,
-  "394697": 18111,
-  "394698": 18112,
-  "394699": 18113,
-  "394700": 18114,
-  "394701": 18115,
-  "394702": 18116,
-  "394703": 18117,
-  "394704": 18118,
   "394705": 18119,
   "394706": 18120,
   "394708": 18123,
@@ -505,7 +495,17 @@
   "394925": 18324,
   "394926": 18325,
   "394927": 18326,
-  "394928": 18327
+  "394928": 18327,
+  "394929": 18330,
+  "394930": 18331,
+  "394931": 18332,
+  "394932": 18333,
+  "394933": 18334,
+  "394935": 18335,
+  "394936": 18336,
+  "394937": 18337,
+  "394939": 18338,
+  "394940": 18339
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,61 +513,52 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 37,
    "fail": 21
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 43
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 27,
-   "fail": 25
+   "fail": 26
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 17,
+   "ok": 18,
    "fail": 41
   }
  },
  "unknown_ar_names": {
-  "فاينورد": 1796759343,
-  "صباح باكو": 1796759935,
-  "النصرر": 1796752673,
-  "الغراافه": 1796752673,
-  "عمرو سراج": 1796750264,
-  "النصر": 1796753198,
-  "الغرافه": 1796753198,
-  "علي عمرو": 1796750214,
-  "عبد الفتاح": 1796750214,
   "الفتاح": 1796750214,
   "تشكيله الاهلي": 1796750593,
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796760997,
+  "الاهلي": 1796761402,
   "ايوب العلوي": 1796754286,
   "العلوي": 1796751688,
   "التعادل": 1796759202,
@@ -617,21 +608,21 @@
   "هنريك": 1796753747,
   "كريستفور اسكيلدسن": 1796753676,
   "كريستفور": 1796753676,
-  "اسيا للنخبه": 1796756829,
-  "الجوله السادسه": 1796760238,
+  "اسيا للنخبه": 1796761337,
+  "الجوله السادسه": 1796761337,
   "عمرو عبد": 1796754286,
   "فيلجكو سيميتش": 1796754607,
   "فيلجكو": 1796754607,
   "سيميتش": 1796754607,
   "ايفان ليبينيتشا": 1796754607,
-  "ايفان": 1796754607,
+  "ايفان": 1796761402,
   "ليبينيتشا": 1796754607,
   "جيرينو شاكين": 1796754547,
   "جيرينو": 1796754547,
-  "شباب الاهلي": 1796760997,
-  "ادوارد سبيرتسيان": 1796756829,
+  "شباب الاهلي": 1796761402,
+  "ادوارد سبيرتسيان": 1796761337,
   "ادوارد": 1796755070,
-  "ايفان توني": 1796760151,
+  "ايفان توني": 1796761402,
   "سبيرتسيان": 1796755060,
   "عبد الله": 1796755007,
   "الرسميه لمواجهه": 1796755605,
@@ -697,8 +688,8 @@
   "لوتشيانو فالينتي": 1796758931,
   "لوتشيانو": 1796758931,
   "فالينتي": 1796758931,
-  "نهايه المباراه": 1796759935,
-  "دوري ابطال": 1796760238,
+  "نهايه المباراه": 1796761337,
+  "دوري ابطال": 1796761337,
   "الرابع كامل": 1796759710,
   "الرابع": 1796759710,
   "جيورج ميكوتادزي": 1796759676,
@@ -753,13 +744,18 @@
   "ييصوب": 1796760741,
   "وتصدي": 1796760741,
   "الكسندر بافلوفيتش": 1796760713,
-  "الكسندر": 1796760713
+  "الكسندر": 1796760713,
+  "هويلوند": 1796761510,
+  "راسموس هويلوند": 1796761510,
+  "راسموس": 1796761510,
+  "بعيده": 1796761449,
+  "سافونوف يتصدي": 1796761354,
+  "سافونوف": 1796761354,
+  "يتصدي": 1796761354,
+  "ييسد فوق": 1796761347,
+  "المرممي": 1796761347
  },
  "match_glossary": {
-  "Jérémie Boga": 1796583109.4687276,
-  "San Siro": 1796586691.569463,
-  "Liga Matchday": 1796587620.9011087,
-  "Riyadh Air Metropolitano": 1796587620.9011087,
   "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
@@ -911,7 +907,7 @@
   "Al-Gharrafa": 1796754288.3862133,
   "Ayoub Al-Alawi": 1796754288.3862133,
   "Amr Abdul Fatah": 1796754288.3862133,
-  "Ahli Dubai": 1796760997.8878376,
+  "Ahli Dubai": 1796761427.9167736,
   "Edward Spertsyan": 1796755092.6838896,
   "Edouard Spertsyan": 1796755061.3352334,
   "Ayoub Perez": 1796755057.957497,
@@ -925,13 +921,13 @@
   "Shabab Al-Ahli": 1796755029.1748338,
   "Bayern Munich": 1796760991.8573158,
   "Slavia Prague": 1796760736.3679032,
-  "Aston Villa": 1796755997.22015,
+  "Aston Villa": 1796761329.1765974,
   "Paris Saint-Germain": 1796755997.22015,
   "AEK Athens": 1796755990.0123653,
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
-  "Eduard Spertsyan": 1796756838.843043,
-  "Ivan Toney": 1796760184.5660148,
+  "Eduard Spertsyan": 1796761340.9565532,
+  "Ivan Toney": 1796761427.9167736,
   "Steff Solveit": 1796757170.6621501,
   "Gianni Stensnes": 1796759622.873253,
   "Zlatko Tripic": 1796760107.138283,
@@ -950,22 +946,18 @@
   "Zlatko Tripić": 1796759622.873253,
   "Gjivai Zechiël": 1796759622.873253,
   "Junior Almeida": 1796759611.537039,
-  "Firas Al-Buraikan": 1796760184.5660148,
+  "Firas Al-Buraikan": 1796761340.9565532,
   "Erling Haaland's": 1796760139.2410789,
   "Hiroki Ito": 1796760736.3679032,
   "Fermín López": 1796760412.8373697,
   "Hiroki Ito's": 1796760736.3679032,
-  "Alexander Pavlovic": 1796760736.3679032
+  "Alexander Pavlovic": 1796760736.3679032,
+  "Klopp Brouj": 1796761544.7089665,
+  "Rasmuss Højlund": 1796761544.7089665,
+  "Noa Lang": 1796761544.7089665,
+  "Mohammed Abdulrahman": 1796761340.9565532
  },
  "parent_en": {
-  "394693": "Al-Qadsiah lead Al-Shamal 1-0  ⚽ Julián Quiñones scored, assisted by Mateo Retegui.",
-  "394694": "Al-Qadsiah take early lead against Al-Shamal • Julián Quiñones scored the first goal for Al-Qadsiah, assisted by Mateo Retegui, in the 16th ",
-  "394695": "Al-Qadsiah opening goal",
-  "394696": "Al-Wasl lead Al-Ittihad 1-0  ⚽ Adrielson scored, assisted by Nicolás Giménez.",
-  "394697": "Al-Wasl take 1-0 lead over Al-Ittihad  ⚽ Adreilson scored a 30th‑minute goal, assisted by Nicolás Giménez.",
-  "394698": "Al-Wasl's first goal in full.",
-  "394699": "Al-Wasl lead Al-Ittihad 2-0  ⚽ Mehdi Taremi scored Al-Wasl's second goal, assisted by Siaka Sidibé.",
-  "394700": "Al-Wasl double gives 2-0 win over Al-Ittihad  ⚽ Mehdi Taremi scored a second goal for Al-Wasl in the 40th minute, assisted by Siaka Sidibé.",
   "394701": "Al-Wasl's second goal in full.",
   "394702": "Al-Wasl 2-0 Al-Ittihad at halftime  • ⚽ Adrilson scored, assisted by Nicolas Giménez. • ⚽ Mehdi Taremi scored, assisted by Siaka Sidibé. • 🟡",
   "394703": "Al-Qadsiah 2-0 Al-Shamal  ⚽ Mateo Retegui scored Al-Qadsiah's second goal, assisted by Julián Quiñones.",
@@ -1157,69 +1149,17 @@
   "394925": "Raphinha corner cleared by Gvardiol  • Raphinha took the set-piece, but Gvardiol cleared it away.",
   "394926": "Gordon nearly scores",
   "394927": "Bayern Munich opening goal  • Bayern Munich scored their first goal.",
-  "394928": "Al Ahli fourth goal against Shabab Al Ahli Dubai [4-0]  • Al Ahli scored their fourth goal against Shabab Al Ahli Dubai to make it 4-0."
+  "394928": "Al Ahli fourth goal against Shabab Al Ahli Dubai [4-0]  • Al Ahli scored their fourth goal against Shabab Al Ahli Dubai to make it 4-0.",
+  "394930": "Aston Villa miss the target  • Aston Villa send an effort wide.",
+  "394931": "Ahli cruise to 4-0 victory over Shabab Al Ahli  • Eduard Spertsyan scored, assisted by Ivan Toney. • Galeno scored, assisted by Mohammed Abd",
+  "394932": "Raphinha misses the target  • Raphinha fired his shot over the bar.",
+  "394933": "Safonov makes crucial save  • Safonov pulls off a save",
+  "394935": "Ahli Dubai concede fourth goal against Al Ahli  • 90+4' | Ivan Toney scored a penalty to make it 4-0 for Al Ahli against Ahli Dubai.",
+  "394936": "Napoli take the lead against Klopp  • Napoli scored their first goal against Klopp [1-0]. • Højlund scored.",
+  "394937": "Raphinha effort wide  • Raphinha missed the target with a long-range shot.",
+  "394940": "Napoli 1-0 Klopp Brouj  ⚽️ Rasmuss Højlund scored Napoli's first goal in the 10th minute. 🎯 Noa Lang assisted."
  },
  "sent_recent": {
-  "394695": {
-   "msg_id": 18109,
-   "is_media": true,
-   "src_hash": "82920320b313",
-   "body_hash": "005182a238b9"
-  },
-  "394696": {
-   "msg_id": 18110,
-   "is_media": false,
-   "src_hash": "c1d2edd6308d",
-   "body_hash": "6d711dce2d31"
-  },
-  "394697": {
-   "msg_id": 18111,
-   "is_media": true,
-   "src_hash": "49cdf4720180",
-   "body_hash": "61a1989f4f78"
-  },
-  "394698": {
-   "msg_id": 18112,
-   "is_media": true,
-   "src_hash": "32a9f3d9006b",
-   "body_hash": "ca7b967187e7"
-  },
-  "394699": {
-   "msg_id": 18113,
-   "is_media": false,
-   "src_hash": "d26bb1f1abcf",
-   "body_hash": "83d0d185146b"
-  },
-  "394700": {
-   "msg_id": 18114,
-   "is_media": true,
-   "src_hash": "097703a4b668",
-   "body_hash": "6b79946aa341"
-  },
-  "394701": {
-   "msg_id": 18115,
-   "is_media": true,
-   "src_hash": "d58d8e8df18d",
-   "body_hash": "81856f923167"
-  },
-  "394702": {
-   "msg_id": 18116,
-   "is_media": false,
-   "src_hash": "132b5c1cdca1",
-   "body_hash": "bcd13131fcda"
-  },
-  "394703": {
-   "msg_id": 18117,
-   "is_media": false,
-   "src_hash": "2c67505c4b5d",
-   "body_hash": "d4092c5844a8"
-  },
-  "394704": {
-   "msg_id": 18118,
-   "is_media": true,
-   "src_hash": "b969b3766bbf",
-   "body_hash": "fdbf97122341"
-  },
   "394705": {
    "msg_id": 18119,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "5877db511604",
    "body_hash": "5ac01766b175"
+  },
+  "394929": {
+   "msg_id": 18330,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394930": {
+   "msg_id": 18331,
+   "is_media": true,
+   "src_hash": "141074804249",
+   "body_hash": "598601d668fa"
+  },
+  "394931": {
+   "msg_id": 18332,
+   "is_media": true,
+   "src_hash": "0401609e6102",
+   "body_hash": "bed9746439aa"
+  },
+  "394932": {
+   "msg_id": 18333,
+   "is_media": false,
+   "src_hash": "0f0d8fa96571",
+   "body_hash": "7ffd42743470"
+  },
+  "394933": {
+   "msg_id": 18334,
+   "is_media": true,
+   "src_hash": "405d87dd79c4",
+   "body_hash": "da2306d3fb05"
+  },
+  "394935": {
+   "msg_id": 18335,
+   "is_media": true,
+   "src_hash": "9bcc985bb70c",
+   "body_hash": "0d63e8151699"
+  },
+  "394936": {
+   "msg_id": 18336,
+   "is_media": false,
+   "src_hash": "ec37adf4c8bb",
+   "body_hash": "5b7374859a6f"
+  },
+  "394937": {
+   "msg_id": 18337,
+   "is_media": true,
+   "src_hash": "b140d3a4c2a0",
+   "body_hash": "09f7c188b7d6"
+  },
+  "394939": {
+   "msg_id": 18338,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394940": {
+   "msg_id": 18339,
+   "is_media": true,
+   "src_hash": "1c8e77a2df19",
+   "body_hash": "52fd8259b8e7"
   }
  },
  "daily_clubs": {
