@@ -1,8 +1,6 @@
 {
- "offside": 394793,
+ "offside": 394794,
  "seen": [
-  "818d306f9c01",
-  "e24d589be62a",
   "3e2989c47a93",
   "05268af6f72a",
   "02a96e14d351",
@@ -300,13 +298,14 @@
   "2281060f50c0",
   "989c2dcc0916",
   "0c4bfb32a539",
-  "bcf0221d0702"
+  "bcf0221d0702",
+  "52603a6eff80",
+  "ac11dc2cb31e"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394568": 17974,
   "394569": 17977,
   "394570": 17978,
   "394571": 17979,
@@ -505,7 +504,8 @@
   "394790": 18196,
   "394791": 18197,
   "394792": 18198,
-  "394793": 18199
+  "394793": 18199,
+  "394794": 18200
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجماهير": 1796654227,
-  "عندما": 1796654227,
-  "الرسميه لمواجهه": 1796654499,
-  "الشمال القطري": 1796654499,
-  "لمواجهه": 1796738213,
-  "يراقب": 1796654893,
   "وكيفن": 1796654893,
   "تشكيله الفريقين": 1796666594,
   "تشكيله": 1796666594,
@@ -753,7 +747,13 @@
   "تجده احد": 1796738792,
   "افضل المدربين": 1796738792,
   "تاريخ كره": 1796738792,
-  "لقد حقق": 1796738792
+  "لقد حقق": 1796738792,
+  "رفض التعليق": 1796739092,
+  "اسيله تخص": 1796739092,
+  "قبل مواجهه": 1796739092,
+  "التعليق": 1796739092,
+  "اسيله": 1796739092,
+  "مواجهه": 1796739092
  },
  "match_glossary": {
   "The Tyneside Derby": 1796569127.2785316,
@@ -868,7 +868,7 @@
   "Mark Bubela": 1796594835.643136,
   "Diego Simeone": 1796597534.8048155,
   "Kylian Mbappé's": 1796597200.3701575,
-  "Vinícius Júnior": 1796597794.7375453,
+  "Vinícius Júnior": 1796739095.5361555,
   "Dean Brennan": 1796637088.8543336,
   "Manchester United": 1796650021.898272,
   "Mike Keegan": 1796644603.6550758,
@@ -884,7 +884,7 @@
   "Alejandro Balde": 1796647381.9913862,
   "Fabrizio Romano": 1796650021.898272,
   "The Glazer": 1796650021.898272,
-  "Real Madrid": 1796738216.911713,
+  "Real Madrid": 1796739095.5361555,
   "Ibrahima Konaté": 1796650327.2183542,
   "Enzo Maresca": 1796681853.11721,
   "Marc Guéhi": 1796653310.6788332,
@@ -955,10 +955,9 @@
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
-  "Mikel Arteta": 1796738795.6654515
+  "Mikel Arteta": 1796739095.5361555
  },
  "parent_en": {
-  "394567": "Pablo Fornals double assist  • Pablo Fornals provided two assists.",
   "394568": "Real Betis extend lead against Atlético Madrid  • Nelson Deossa scored the fourth goal for Real Betis against Atlético Madrid in the 55th mi",
   "394569": "Milan open the scoring against Parma  • Ardon Jashari scored the first goal for Milan against Parma to make it 1-0.",
   "394570": "Atlético Madrid trail Real Betis  • Atlético Madrid scored their third goal against Real Betis to make it 3-4",
@@ -1157,15 +1156,10 @@
   "394790": "Ezri Konsa looks ahead to Real Madrid clash  • Ezri Konsa said these are the games you want to play in and believes their past results again",
   "394791": "Ezri Konsa praises Jude Bellingham and Declan Rice  • Ezri Konsa stated that Jude Bellingham is one of the best midfielders in the world, if",
   "394792": "Real Madrid squad named for Arsenal clash  • Real Madrid announced their squad to face Arsenal.",
-  "394793": "Mikel Arteta praises José Mourinho  • Mikel Arteta described José Mourinho as one of the greatest managers in football history and praised h"
+  "394793": "Mikel Arteta praises José Mourinho  • Mikel Arteta described José Mourinho as one of the greatest managers in football history and praised h",
+  "394794": "Mikel Arteta declines Vinícius Júnior comments  • Mikel Arteta refused to answer any questions about Vinícius Júnior ahead of the Real Madri"
  },
  "sent_recent": {
-  "394568": {
-   "msg_id": 17974,
-   "is_media": true,
-   "src_hash": "75a1bff219d8",
-   "body_hash": "21464d78af67"
-  },
   "394569": {
    "msg_id": 17977,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "0c4bfb32a539",
    "body_hash": "bcf0221d0702"
+  },
+  "394794": {
+   "msg_id": 18200,
+   "is_media": true,
+   "src_hash": "52603a6eff80",
+   "body_hash": "ac11dc2cb31e"
   }
  },
  "daily_clubs": {
