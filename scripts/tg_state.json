@@ -1,12 +1,6 @@
 {
- "offside": 394869,
+ "offside": 394872,
  "seen": [
-  "c1d2edd6308d",
-  "6d711dce2d31",
-  "49cdf4720180",
-  "61a1989f4f78",
-  "32a9f3d9006b",
-  "ca7b967187e7",
   "d26bb1f1abcf",
   "83d0d185146b",
   "097703a4b668",
@@ -300,15 +294,18 @@
   "f5ee16a2781c",
   "f83b639c64e6",
   "cbe432bbfc94",
-  "2d3f885f6b7e"
+  "2d3f885f6b7e",
+  "8e26e350dc3a",
+  "793fb850bbb7",
+  "58ea7cf69d06",
+  "f5d865fb7287",
+  "8dc7be7193c7",
+  "a53f6a0672c9"
  ],
  "seo_msg": 18268,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394639": 18047,
-  "394640": 18050,
-  "394641": 18051,
   "394643": 18054,
   "394644": 18055,
   "394645": 18056,
@@ -505,7 +502,10 @@
   "394865": 18267,
   "394866": 18270,
   "394867": 18271,
-  "394869": 18272
+  "394869": 18272,
+  "394870": 18273,
+  "394871": 18274,
+  "394872": 18275
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,49 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 35,
-   "fail": 18
+   "fail": 19
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 33,
-   "fail": 27
+   "ok": 29,
+   "fail": 24
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
-   "fail": 46
+   "ok": 12,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 16,
+   "ok": 17,
    "fail": 37
   }
  },
  "unknown_ar_names": {
-  "الرابعع": 1796670082,
-  "فيرمينييو": 1796670082,
-  "نتايج سحب": 1796670447,
   "قرعه الدور": 1796670447,
   "تقام مباريات": 1796670447,
   "الدور الثالث": 1796670447,
@@ -667,7 +664,7 @@
   "الاهلي": 1796755070,
   "ايوب العلوي": 1796754286,
   "العلوي": 1796751688,
-  "التعادل": 1796751688,
+  "التعادل": 1796757147,
   "محمد مبروكي": 1796752005,
   "ليسي ارينا": 1796752005,
   "علي التنفييذ": 1796752000,
@@ -753,10 +750,12 @@
   "كانت احد": 1796756242,
   "لقد عملنا": 1796756242,
   "بقوه للحد": 1796756242,
-  "قوتهم فيها": 1796756242
+  "قوتهم فيها": 1796756242,
+  "ستيف سولفيت": 1796757147,
+  "سولفيت": 1796757147,
+  "التعادل صباح": 1796757128
  },
  "match_glossary": {
-  "Zlatan Ibrahimović": 1796578334.5390146,
   "Luis Suárez": 1796578334.5390146,
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
@@ -955,12 +954,10 @@
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796756838.843043,
-  "Ivan Toney": 1796756838.843043
+  "Ivan Toney": 1796756838.843043,
+  "Steff Solveit": 1796757170.6621501
  },
  "parent_en": {
-  "394639": "Florentino Pérez backs José Mourinho  • Florentino Pérez has no intention of sacking José Mourinho.",
-  "394640": "Diego Simeone on defensive struggles  • Diego Simeone admitted his side made numerous mistakes, lacked organization throughout the match, an",
-  "394641": "Real Madrid open to Vinícius Júnior sale  • Real Madrid are ready to sell Vinícius Júnior in the January transfer window if a €130 million o",
   "394643": "Dean Brennan eyes Manchester United cup tie  • Dean Brennan, the Barnet manager, said everyone would want to face Manchester United given th",
   "394644": "Saudi consortium explores Manchester United takeover  • Mike Keegan reports that a Saudi consortium is exploring a bid to buy Manchester Uni",
   "394645": "Saudi consortium mulls Manchester United bid  • Mike Keegan reports that the Saudi alliance includes private and fund investors rather than ",
@@ -1157,27 +1154,12 @@
   "394865": "Bayern Munich vs Slavia Prague lineups confirmed",
   "394866": "Official lineups announced [Roma x Sporting CP]",
   "394867": "Marc Cucurella on Arsenal's set-piece threat  • Marc Cucurella admitted that Arsenal's set-pieces were a key factor in their Premier League ",
-  "394869": "Al Ahli lead Shabab Al Ahli at half-time  • Eduard Spertsyan scored, assisted by Ivan Toney, as Al Ahli lead Shabab Al Ahli 1-0 at half-time"
+  "394869": "Al Ahli lead Shabab Al Ahli at half-time  • Eduard Spertsyan scored, assisted by Ivan Toney, as Al Ahli lead Shabab Al Ahli 1-0 at half-time",
+  "394870": "Sabah 2-2 Villarreal",
+  "394871": "Steff Solveit",
+  "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2."
  },
  "sent_recent": {
-  "394639": {
-   "msg_id": 18047,
-   "is_media": true,
-   "src_hash": "d0a11c235385",
-   "body_hash": "8c3dae2aea52"
-  },
-  "394640": {
-   "msg_id": 18050,
-   "is_media": true,
-   "src_hash": "fca6cf5cdb53",
-   "body_hash": "883b32d7bed3"
-  },
-  "394641": {
-   "msg_id": 18051,
-   "is_media": true,
-   "src_hash": "b2f3da340362",
-   "body_hash": "987008040ef6"
-  },
   "394643": {
    "msg_id": 18054,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "cbe432bbfc94",
    "body_hash": "2d3f885f6b7e"
+  },
+  "394870": {
+   "msg_id": 18273,
+   "is_media": false,
+   "src_hash": "8e26e350dc3a",
+   "body_hash": "793fb850bbb7"
+  },
+  "394871": {
+   "msg_id": 18274,
+   "is_media": false,
+   "src_hash": "58ea7cf69d06",
+   "body_hash": "f5d865fb7287"
+  },
+  "394872": {
+   "msg_id": 18275,
+   "is_media": true,
+   "src_hash": "8dc7be7193c7",
+   "body_hash": "a53f6a0672c9"
   }
  },
  "daily_clubs": {
