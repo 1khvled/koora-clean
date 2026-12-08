@@ -1,26 +1,6 @@
 {
- "offside": 394821,
+ "offside": 394831,
  "seen": [
-  "b4eeb8150b20",
-  "41d922edf649",
-  "dec7d5fa2bda",
-  "16ce4503ae6e",
-  "98f86dc7c5ab",
-  "13d30cb16f80",
-  "e1087659faf3",
-  "6914816e3abc",
-  "ca3a9d4c6790",
-  "b674747e16c0",
-  "3f0a801d9c37",
-  "e0645ce48c29",
-  "d9f7e42518f2",
-  "5238ee719651",
-  "cf5025c3ebf2",
-  "8ba24ec42bb6",
-  "82043536c92b",
-  "c7b7d3271cd2",
-  "ac1b32cf577c",
-  "317f44249526",
   "3c4ce2868b57",
   "36eaa5a83e23",
   "1563234c2f70",
@@ -300,22 +280,32 @@
   "d78aaec527a6",
   "978bcc885ed7",
   "4d0ef250a740",
-  "3c6e962cdf3f"
+  "3c6e962cdf3f",
+  "d98e66e379cd",
+  "38ad9467926e",
+  "967ff7dae409",
+  "14258fc9ba20",
+  "9d38c54a839d",
+  "2ec7d14ddf5b",
+  "6a11265ba72e",
+  "35fd0dbdd631",
+  "2e5f18ef429c",
+  "5fe94d1c8c12",
+  "a62b28c1eca0",
+  "bfdd1403cc27",
+  "c681492e96b0",
+  "6a582c363142",
+  "2b6de627d8b4",
+  "dc305c66a355",
+  "3c6684317d49",
+  "c75a161b3aec",
+  "4b2cc706c040",
+  "883e539d735c"
  ],
  "seo_msg": 18216,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394592": 18001,
-  "394593": 18002,
-  "394594": 18003,
-  "394596": 18004,
-  "394597": 18005,
-  "394598": 18006,
-  "394599": 18007,
-  "394600": 18008,
-  "394601": 18009,
-  "394602": 18010,
   "394603": 18011,
   "394604": 18012,
   "394605": 18013,
@@ -505,7 +495,17 @@
   "394818": 18221,
   "394819": 18222,
   "394820": 18223,
-  "394821": 18224
+  "394821": 18224,
+  "394822": 18225,
+  "394823": 18226,
+  "394824": 18227,
+  "394825": 18228,
+  "394826": 18229,
+  "394827": 18230,
+  "394828": 18231,
+  "394829": 18232,
+  "394830": 18233,
+  "394831": 18234
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,61 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 16
+   "fail": 19
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 43
+   "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
-   "fail": 46
+   "ok": 11,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
-   "fail": 32
+   "ok": 28,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 45
+   "fail": 39
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 11,
+   "ok": 12,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "اسيست نيكولاس": 1796661196,
-  "ادريلسون": 1796661518,
-  "نيكولاس": 1796664071,
-  "مهدي طارمي": 1796666209,
-  "طارمي": 1796662026,
-  "سياكا سيديبي": 1796666209,
-  "سياكا": 1796662026,
-  "اسيست سياكا": 1796662010,
-  "اسيست حوليان": 1796662624,
-  "ريتيغي": 1796664406,
-  "نهايه": 1796748707,
-  "نيوكلاس": 1796664064,
-  "الاعاده": 1796663825,
-  "ستيفن بيرغوين": 1796663794,
-  "جورج الينيخينا": 1796664727,
   "ستيفن": 1796663794,
   "بيرغوين": 1796663794,
   "اليكس كويادو": 1796664494,
@@ -713,14 +698,14 @@
   "نتايجنا السابقه": 1796737588,
   "كانت جيده": 1796737588,
   "بدايه المباراه": 1796745701,
-  "فايكينغ": 1796747824,
+  "فايكينغ": 1796753266,
   "فاينورد": 1796747824,
   "صباح باكو": 1796752005,
   "النصرر": 1796752673,
   "الغراافه": 1796752673,
   "عمرو سراج": 1796750264,
-  "النصر": 1796752592,
-  "الغرافه": 1796752592,
+  "النصر": 1796753198,
+  "الغرافه": 1796753198,
   "علي عمرو": 1796750214,
   "عبد الفتاح": 1796750214,
   "الفتاح": 1796750214,
@@ -745,21 +730,32 @@
   "مباشره": 1796751992,
   "للغرافه": 1796751992,
   "اسيسست انجيلو": 1796752350,
-  "اسيسست": 1796752350,
+  "اسيسست": 1796753002,
   "انجيلو": 1796752592,
   "جواو فيليكس": 1796752592,
   "فيليكس": 1796752592,
   "جول \r\n\r\nالثالث": 1796752673,
-  "ايوزي بيريز": 1796752670,
-  "ايوزي": 1796752670,
-  "بيريز": 1796752670,
-  "انجيلو غابرييل": 1796752592
+  "ايوزي بيريز": 1796753236,
+  "ايوزي": 1796753236,
+  "بيريز": 1796753236,
+  "انجيلو غابرييل": 1796752592,
+  "كريستوفر اسكيلدسن": 1796753270,
+  "كريستوفر": 1796753270,
+  "اسكيلدسن": 1796753270,
+  "جيرارد ريمينو": 1796753236,
+  "جيرارد": 1796753236,
+  "ريمينو": 1796753236,
+  "ثناييه": 1796753231,
+  "راكان": 1796753198,
+  "راكان الغامدي": 1796753198,
+  "نواف بوشل": 1796753198,
+  "الغامدي": 1796753198,
+  "اسيسست نواف": 1796753002,
+  "راكان الغمدي": 1796752982,
+  "الغمدي": 1796752982,
+  "نيكولاس بيبي": 1796752935
  },
  "match_glossary": {
-  "Shea Charles": 1796572596.9804487,
-  "Kenny Tete": 1796572596.9804487,
-  "Sami Khedira": 1796572341.9618773,
-  "Alfonso Pedraza": 1796572283.0666738,
   "Romano Florian Musolini": 1796572616.5588756,
   "Visayo Bashiro": 1796572616.5588756,
   "Franck Kessie": 1796572616.5588756,
@@ -942,32 +938,26 @@
   "Jude Bellingham": 1796737596.7157595,
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
-  "Sabah Baku": 1796752007.2329946,
+  "Sabah Baku": 1796753192.7790306,
   "Al-Nassr": 1796752674.7682595,
   "Al-Gharafa": 1796752674.7682595,
   "Amr Saraj": 1796750301.2280414,
   "Amr Abdel Fattah": 1796750218.1883757,
   "Al-Ahli Saudi": 1796750598.1147826,
   "Ayub Al-Alawi": 1796751718.811712,
-  "Nawfal Bachi": 1796752007.2329946,
+  "Nawfal Bachi": 1796753228.3418446,
   "Lyse Arena": 1796752007.2329946,
   "Mohamed Mabrouki": 1796752007.2329946,
   "Yacine Brahimi": 1796752001.1767528,
   "João Félix": 1796752630.7114012,
-  "Ayoze Pérez": 1796752670.7842155,
-  "Angelo Gabriel": 1796752630.7114012
+  "Ayoze Pérez": 1796753262.7214422,
+  "Angelo Gabriel": 1796752630.7114012,
+  "Christopher Aaskildsen": 1796753270.9976315,
+  "Gerard Remino": 1796753262.7214422,
+  "Rakan Al-Ghamdi": 1796752983.228935,
+  "Nicolas Bibi": 1796752967.9909482
  },
  "parent_en": {
-  "394591": "Fifth goal for Atlético Madrid against Real Betis  • Fifth goal for Atlético Madrid against Real Betis [5-4]",
-  "394592": "Grimaldo",
-  "394593": "Remontada",
-  "394594": "Match of the season.",
-  "394596": "Atlético Madrid edge Real Betis in nine-goal thriller  • Alejandro Grimaldo scored a penalty in the 81st minute for Atlético Madrid, making ",
-  "394598": "Real Betis and Atlético Madrid share ten goals  • Fifth goal for Real Betis against Atlético Madrid to make it 5-5",
-  "394599": "Parrot",
-  "394600": "Ceballos assist",
-  "394601": "A derby-like game intensity",
-  "394602": "Late Real Betis equalizer makes it 5-5 against Atlético Madrid  • ⚽️ Troy Parrott scored in the 86th minute to make it 5-5 for Real Betis ag",
   "394603": "Incredible 5-5 draw  • The match ended in an unbelievable 5-5 draw.",
   "394604": "9 minutes of added time",
   "394605": "Thrilling ten-goal stalemate at the Metropolitano  • Atlético Madrid 1-0 Real Betis, 6th minute. • Atlético Madrid 2-0 Real Betis, 31st minu",
@@ -1157,69 +1147,19 @@
   "394818": "Al-Nassr take the lead against Al-Gharafa  • João Félix scored the second goal for Al-Nassr against Al-Gharafa in the 89th minute, assisted ",
   "394819": "Villarreal strike first against Sabah  • Villarreal lead Sabah [1-0] with the first goal.",
   "394820": "Ayoze Pérez",
-  "394821": "Al-Nassr 1-3 Al-Gharafa  ⚽ Al-Nassr scored their third goal against Al-Gharafa."
+  "394821": "Al-Nassr 1-3 Al-Gharafa  ⚽ Al-Nassr scored their third goal against Al-Gharafa.",
+  "394822": "Ayoze Pérez goal gives Villarreal 1-0 win over Sabah  ⚽ Ayoze Pérez scored a 10th‑minute goal, assisted by Nicolas Bibi.",
+  "394823": "Rakan Al-Ghamdi  • Rakan Al-Ghamdi.",
+  "394824": "Nawfal Bachi  • Nawfal Bachi.",
+  "394825": "Villarreal's first goal in full",
+  "394826": "Villarreal 2-0 Sabah Baku  ⚽ Villarreal scored their second goal against Sabah Baku to make it 2-0.",
+  "394827": "Al‑Nassr 3-1 Al‑Gharafa  ⚽ Rakan Al‑Ghamdi scored at 90+6, assisted by Nawfal Bachi.",
+  "394828": "Ayoze Pérez double  ⚽ Ayoze Pérez scored twice.",
+  "394829": "Villarreal double gives 2-0 win over Sabah  ⚽ Ayoze Pérez scored in the 12th minute, assisted by Gerard Remino.",
+  "394830": "Feyenoord lead 1-0  ⚽ Feyenoord scored their first goal to take a 1-0 lead.",
+  "394831": "Christopher Aaskildsen"
  },
  "sent_recent": {
-  "394592": {
-   "msg_id": 18001,
-   "is_media": false,
-   "src_hash": "7d5569a3a2aa",
-   "body_hash": "d6ba5329c98f"
-  },
-  "394593": {
-   "msg_id": 18002,
-   "is_media": false,
-   "src_hash": "85f26d489d96",
-   "body_hash": "7e9e9f82f36b"
-  },
-  "394594": {
-   "msg_id": 18003,
-   "is_media": true,
-   "src_hash": "9d977f6c73a1",
-   "body_hash": "62b8ed11ca5c"
-  },
-  "394596": {
-   "msg_id": 18004,
-   "is_media": true,
-   "src_hash": "639b8da16f31",
-   "body_hash": "bd59ff9a47cd"
-  },
-  "394597": {
-   "msg_id": 18005,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394598": {
-   "msg_id": 18006,
-   "is_media": false,
-   "src_hash": "14cf361c0f92",
-   "body_hash": "6c739a52a19d"
-  },
-  "394599": {
-   "msg_id": 18007,
-   "is_media": false,
-   "src_hash": "s:f189f744ef93",
-   "body_hash": "s:ab9a418f928e"
-  },
-  "394600": {
-   "msg_id": 18008,
-   "is_media": false,
-   "src_hash": "14c50309b4e7",
-   "body_hash": "f72dd10d2931"
-  },
-  "394601": {
-   "msg_id": 18009,
-   "is_media": false,
-   "src_hash": "6a2f010f22d9",
-   "body_hash": "3a215563180f"
-  },
-  "394602": {
-   "msg_id": 18010,
-   "is_media": true,
-   "src_hash": "0c28c870c455",
-   "body_hash": "469b324cf4af"
-  },
   "394603": {
    "msg_id": 18011,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "4d0ef250a740",
    "body_hash": "3c6e962cdf3f"
+  },
+  "394822": {
+   "msg_id": 18225,
+   "is_media": true,
+   "src_hash": "d98e66e379cd",
+   "body_hash": "38ad9467926e"
+  },
+  "394823": {
+   "msg_id": 18226,
+   "is_media": false,
+   "src_hash": "967ff7dae409",
+   "body_hash": "14258fc9ba20"
+  },
+  "394824": {
+   "msg_id": 18227,
+   "is_media": false,
+   "src_hash": "9d38c54a839d",
+   "body_hash": "2ec7d14ddf5b"
+  },
+  "394825": {
+   "msg_id": 18228,
+   "is_media": true,
+   "src_hash": "6a11265ba72e",
+   "body_hash": "35fd0dbdd631"
+  },
+  "394826": {
+   "msg_id": 18229,
+   "is_media": false,
+   "src_hash": "2e5f18ef429c",
+   "body_hash": "5fe94d1c8c12"
+  },
+  "394827": {
+   "msg_id": 18230,
+   "is_media": true,
+   "src_hash": "a62b28c1eca0",
+   "body_hash": "bfdd1403cc27"
+  },
+  "394828": {
+   "msg_id": 18231,
+   "is_media": false,
+   "src_hash": "c681492e96b0",
+   "body_hash": "6a582c363142"
+  },
+  "394829": {
+   "msg_id": 18232,
+   "is_media": true,
+   "src_hash": "2b6de627d8b4",
+   "body_hash": "dc305c66a355"
+  },
+  "394830": {
+   "msg_id": 18233,
+   "is_media": false,
+   "src_hash": "3c6684317d49",
+   "body_hash": "c75a161b3aec"
+  },
+  "394831": {
+   "msg_id": 18234,
+   "is_media": false,
+   "src_hash": "4b2cc706c040",
+   "body_hash": "883e539d735c"
   }
  },
  "daily_clubs": {
