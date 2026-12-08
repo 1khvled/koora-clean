@@ -1,26 +1,6 @@
 {
- "offside": 394892,
+ "offside": 394902,
  "seen": [
-  "0a38bc99aa84",
-  "35e08e733fe7",
-  "d273e94ce746",
-  "168ba06a90d9",
-  "36548ac2ac63",
-  "294ab8a21b63",
-  "8b9156e847d4",
-  "aea34fe58ffb",
-  "23fd0a81001b",
-  "728d0ac90721",
-  "216e3f38bdc7",
-  "e930c1f97a5b",
-  "80438ef85e8d",
-  "425ca8e281ad",
-  "432b34631e81",
-  "438a2b235953",
-  "5f2a1803ef5a",
-  "48bd0c67125c",
-  "e82c97dd483d",
-  "c96784eddca7",
   "6db9f6c889d9",
   "e177f5118c53",
   "10da6596f032",
@@ -300,22 +280,32 @@
   "a6412b5a4648",
   "6a523847d500",
   "716d62663573",
-  "c11619c3250e"
+  "c11619c3250e",
+  "b01739e53c84",
+  "89eeb2684264",
+  "ef022c98a869",
+  "c25f2d62a332",
+  "4c2091a1c471",
+  "556a69bd824b",
+  "ac3be53b7993",
+  "840738488b25",
+  "5ff6f92ae415",
+  "5dd0212f8ce8",
+  "41d5c9864af3",
+  "1bbb92f196fe",
+  "05a26b44c56e",
+  "6614e7d19a08",
+  "db8947e1067f",
+  "aea399b2c634",
+  "a79137a16166",
+  "eacd7e0565a0",
+  "57b80be48264",
+  "8cb13aee6909"
  ],
  "seo_msg": 18295,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394662": 18076,
-  "394663": 18077,
-  "394664": 18078,
-  "394665": 18079,
-  "394666": 18080,
-  "394667": 18081,
-  "394668": 18082,
-  "394669": 18083,
-  "394670": 18084,
-  "394671": 18085,
   "394672": 18086,
   "394673": 18087,
   "394674": 18088,
@@ -505,7 +495,17 @@
   "394889": 18291,
   "394890": 18292,
   "394891": 18293,
-  "394892": 18294
+  "394892": 18294,
+  "394893": 18297,
+  "394894": 18298,
+  "394895": 18299,
+  "394896": 18300,
+  "394897": 18301,
+  "394898": 18302,
+  "394899": 18303,
+  "394900": 18304,
+  "394901": 18305,
+  "394902": 18306
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -517,55 +517,43 @@
    "fail": 24
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 11,
-   "fail": 47
+   "ok": 12,
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 39
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 31,
-   "fail": 27
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 39
+   "fail": 40
   }
  },
  "unknown_ar_names": {
-  "الارقام مدرجاته": 1796688152,
-  "اكثر مدرجات": 1796688152,
-  "ربع حضور": 1796688152,
-  "لجمهور الاتحاد": 1796688152,
-  "بهذاك الشكل": 1796688409,
-  "وصل الي": 1796688409,
-  "هذه المرحله": 1796690844,
-  "الاداره اللي": 1796688409,
-  "تصلح يجي": 1796688409,
-  "ابدا العام": 1796690844,
-  "واعد نفسي": 1796690844,
-  "افكر عاما": 1796690844,
   "بعد عام": 1796690844,
   "وان احاول": 1796690844,
   "الوصول الي": 1796691105,
@@ -611,8 +599,8 @@
   "كانت جيده": 1796737588,
   "بدايه المباراه": 1796755007,
   "فايكينغ": 1796759202,
-  "فاينورد": 1796759202,
-  "صباح باكو": 1796755057,
+  "فاينورد": 1796759343,
+  "صباح باكو": 1796759935,
   "النصرر": 1796752673,
   "الغراافه": 1796752673,
   "عمرو سراج": 1796750264,
@@ -624,7 +612,7 @@
   "تشكيله الاهلي": 1796750593,
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796759260,
+  "الاهلي": 1796759631,
   "ايوب العلوي": 1796754286,
   "العلوي": 1796751688,
   "التعادل": 1796759202,
@@ -647,11 +635,11 @@
   "جواو فيليكس": 1796752592,
   "فيليكس": 1796752592,
   "جول \r\n\r\nالثالث": 1796752673,
-  "ايوزي بيريز": 1796755057,
+  "ايوزي بيريز": 1796759935,
   "ايوزي": 1796753236,
   "بيريز": 1796753236,
   "انجيلو غابرييل": 1796752592,
-  "كريستوفر اسكيلدسن": 1796755052,
+  "كريستوفر اسكيلدسن": 1796759621,
   "كريستوفر": 1796753270,
   "اسكيلدسن": 1796753676,
   "جيرارد ريمينو": 1796753236,
@@ -665,17 +653,17 @@
   "اسيسست نواف": 1796753002,
   "راكان الغمدي": 1796752982,
   "الغمدي": 1796752982,
-  "نيكولاس بيبي": 1796755057,
+  "نيكولاس بيبي": 1796759935,
   "جيفايرو ريد": 1796755052,
   "جيفايرو": 1796754547,
-  "بيتر كريستيانسن": 1796755052,
+  "بيتر كريستيانسن": 1796759621,
   "كريستيانسن": 1796754325,
-  "هنريك بيوردا": 1796755052,
+  "هنريك بيوردا": 1796759621,
   "هنريك": 1796753747,
   "كريستفور اسكيلدسن": 1796753676,
   "كريستفور": 1796753676,
   "اسيا للنخبه": 1796756829,
-  "الجوله السادسه": 1796756829,
+  "الجوله السادسه": 1796759935,
   "عمرو عبد": 1796754286,
   "فيلجكو سيميتش": 1796754607,
   "فيلجكو": 1796754607,
@@ -734,7 +722,7 @@
   "باب غاي": 1796758039,
   "اسيست ميكوتادزي": 1796758039,
   "اسيست": 1796758039,
-  "ميكوتادزي": 1796758039,
+  "ميكوتادزي": 1796759676,
   "ويندرسون غالينو": 1796759260,
   "محمد عبد": 1796759260,
   "ويندرسون": 1796759260,
@@ -753,15 +741,21 @@
   "روميرو": 1796758963,
   "لوتشيانو فالينتي": 1796758931,
   "لوتشيانو": 1796758931,
-  "فالينتي": 1796758931
+  "فالينتي": 1796758931,
+  "نهايه المباراه": 1796759935,
+  "دوري ابطال": 1796759935,
+  "الرابع كامل": 1796759710,
+  "الرابع": 1796759710,
+  "جيورج ميكوتادزي": 1796759676,
+  "جيورج": 1796759676,
+  "اعاده": 1796759631,
+  "جونيور الميدا": 1796759611,
+  "لاعب صباح": 1796759611,
+  "جونيور": 1796759611,
+  "الميدا": 1796759611,
+  "الراابع": 1796759563
  },
  "match_glossary": {
-  "Gabriel Magalhães": 1796581588.0254176,
-  "Red Castle": 1796580481.04064,
-  "The Gunners' Draw": 1796580474.3983254,
-  "Brilliant Kinsky": 1796580397.4160504,
-  "Bruno Guimarães": 1796580954.7457905,
-  "Nick Woltemade": 1796583109.4687276,
   "Francisco Conceição": 1796583109.4687276,
   "White Hart Lane": 1796580880.9956744,
   "Archie Gray": 1796581314.0269048,
@@ -905,16 +899,16 @@
   "Mohamed Mabrouki": 1796752007.2329946,
   "Yacine Brahimi": 1796752001.1767528,
   "João Félix": 1796754288.3862133,
-  "Ayoze Pérez": 1796753262.7214422,
+  "Ayoze Pérez": 1796759936.5458198,
   "Angelo Gabriel": 1796752630.7114012,
   "Christopher Aaskildsen": 1796753270.9976315,
   "Gerard Remino": 1796753262.7214422,
   "Rakan Al-Ghamdi": 1796752983.228935,
   "Nicolas Bibi": 1796752967.9909482,
   "Jevairo Reed": 1796753993.6909895,
-  "Peter Christiansen": 1796755053.852903,
-  "Henrik Bjørdal": 1796753769.9652488,
-  "Kristoffer Askildsen": 1796753699.2769234,
+  "Peter Christiansen": 1796759622.873253,
+  "Henrik Bjørdal": 1796759622.873253,
+  "Kristoffer Askildsen": 1796759622.873253,
   "Veljko Simić": 1796754634.21843,
   "Ivan Lepenica": 1796754634.21843,
   "Filip Jovic": 1796754592.1138818,
@@ -928,7 +922,7 @@
   "Edouard Spertsyan": 1796755061.3352334,
   "Ayoub Perez": 1796755057.957497,
   "Nicolas Pepe": 1796755057.957497,
-  "Gerard Moreno": 1796755057.957497,
+  "Gerard Moreno": 1796759936.5458198,
   "Viljko Simic": 1796755057.957497,
   "Ivan Ljubicic": 1796755057.957497,
   "Christopher Askildsen": 1796755053.852903,
@@ -945,29 +939,25 @@
   "Eduard Spertsyan": 1796756838.843043,
   "Ivan Toney": 1796756838.843043,
   "Steff Solveit": 1796757170.6621501,
-  "Gianni Stensnes": 1796758151.5243506,
+  "Gianni Stensnes": 1796759622.873253,
   "Zlatko Tripic": 1796758151.5243506,
-  "Pape Gueye": 1796758089.2646022,
-  "Georges Mikautadze": 1796758089.2646022,
+  "Pape Gueye": 1796759936.5458198,
+  "Georges Mikautadze": 1796759936.5458198,
   "Winderzon Galino": 1796759292.2304804,
   "Mohamed Abdelrahman": 1796759292.2304804,
   "Gaoussou Diarra": 1796759232.2278328,
   "Late Feyenoord": 1796759232.2278328,
   "Full Feyenoord": 1796759166.4904318,
-  "Carlos Romero": 1796758964.3609438,
-  "Luciano Valenti": 1796758960.4083483
+  "Carlos Romero": 1796759936.5458198,
+  "Luciano Valenti": 1796758960.4083483,
+  "Nicolas Pépé": 1796759936.5458198,
+  "Full Villarreal": 1796759926.808899,
+  "George Mikautadze": 1796759699.596456,
+  "Zlatko Tripić": 1796759622.873253,
+  "Gjivai Zechiël": 1796759622.873253,
+  "Junior Almeida": 1796759611.537039
  },
  "parent_en": {
-  "394662": "Hansi Flick on the 8-point gap in La Liga  • Flick admitted he was surprised, joking he thought it was an 8-point gap in the Champions Leagu",
-  "394663": "Hansi Flick dismisses Mourinho's video tech comments  • Hansi Flick says he knows what the video tech comments mean but will not discuss oth",
-  "394664": "Hansi Flick heaps praise on Haaland and Raphinha  • Hansi Flick gave an emphatic yes when asked if Erling Haaland suits any team, if he coul",
-  "394665": "Hansi Flick praises Gavi's quality and passion  • Hansi Flick described Gavi as a top-class player who needs to regain his rhythm and get mi",
-  "394666": "Manchester United takeover interest grows  • Fabrizio Romano reports that moves have already begun regarding a potential Manchester United t",
-  "394667": "Mbappé injury doubt for London trip  • Kylian Mbappé has informed Real Madrid of his desire to travel to London, with his involvement agains",
-  "394668": "Ibrahima Konaté returns to training for Real Madrid  • Ibrahima Konaté has returned to Real Madrid training and is gearing up to be fit for ",
-  "394669": "Enzo Maresca on joining the club  • Enzo Maresca stated that he decided to join the club from day one because he has great trust in the lead",
-  "394670": "Enzo Maresca addresses Manchester City signings  • Enzo Maresca noted that they not only signed players, but also sold players.",
-  "394671": "Enzo Maresca previews Barcelona clash  • Enzo Maresca described facing Barcelona as a major test and called them one of Europe's top teams.",
   "394672": "Enzo Maresca reacts to Manchester City verdict • Enzo Maresca stated he was unaware that Manchester City had received their verdict on 20 Ju",
   "394673": "Enzo Maresca addresses Barcelona interest in Erling Haaland  • Enzo Maresca stated that every club owner and fan in the world would want Erl",
   "394674": "Enzo Maresca addresses Manchester City charges talk  • Enzo Maresca revealed that Manchester City's charges were never discussed before he t",
@@ -1157,69 +1147,19 @@
   "394889": "Late stoppage-time heartbreak  • They scored in the final minute of stoppage time.",
   "394890": "Gaoussou Diarra",
   "394891": "Late Feyenoord equalizer  • ⚽️ Gaoussou Diarra scored in the 90+4th minute to make it 3-3 for Feyenoord against Viking.",
-  "394892": "Al Ahli double gives 2-0 win over Al Shabab Al Ahli  ⚽️ Winderzon Galino scored in the 61st minute, assisted by Mohamed Abdelrahman."
+  "394892": "Al Ahli double gives 2-0 win over Al Shabab Al Ahli  ⚽️ Winderzon Galino scored in the 61st minute, assisted by Mohamed Abdelrahman.",
+  "394893": "Feyenoord goal footage",
+  "394894": "Goal ruled out  • The goal has been disallowed.",
+  "394895": "Villarreal fourth goal against Sabah  • Villarreal scored their fourth goal against Sabah, making it 4-2",
+  "394896": "George Mikautadze",
+  "394897": "Junior Almeida sent off  • Junior Almeida was sent off for Sabah.",
+  "394898": "Viking edge Feyenoord in Champions League thriller  • Viking 3-2 Feyenoord • Kristoffer Askildsen scored for Viking. • Peter Christiansen sc",
+  "394899": "Goal replay for Al Ahly",
+  "394900": "Villarreal seal 4-2 win against Sabah  • ⚽️ Fourth goal for Villarreal against Sabah in the 90+5th minute to make it 4-2, scored by George M",
+  "394901": "Full Villarreal fourth goal replay",
+  "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored"
  },
  "sent_recent": {
-  "394662": {
-   "msg_id": 18076,
-   "is_media": true,
-   "src_hash": "0dd76348d843",
-   "body_hash": "5ca8743d287c"
-  },
-  "394663": {
-   "msg_id": 18077,
-   "is_media": true,
-   "src_hash": "17e0aa7b8c99",
-   "body_hash": "0211aea9810d"
-  },
-  "394664": {
-   "msg_id": 18078,
-   "is_media": true,
-   "src_hash": "e7f36a614728",
-   "body_hash": "4ed45bac5e78"
-  },
-  "394665": {
-   "msg_id": 18079,
-   "is_media": true,
-   "src_hash": "bf2df5409c11",
-   "body_hash": "017790085b8d"
-  },
-  "394666": {
-   "msg_id": 18080,
-   "is_media": true,
-   "src_hash": "da8874e5af62",
-   "body_hash": "27fe23386059"
-  },
-  "394667": {
-   "msg_id": 18081,
-   "is_media": true,
-   "src_hash": "eb90e77110bd",
-   "body_hash": "f96279a140e9"
-  },
-  "394668": {
-   "msg_id": 18082,
-   "is_media": true,
-   "src_hash": "a4c13a45ddee",
-   "body_hash": "e8696f35c74e"
-  },
-  "394669": {
-   "msg_id": 18083,
-   "is_media": true,
-   "src_hash": "45d82ae0cd70",
-   "body_hash": "ab2cbc641ec1"
-  },
-  "394670": {
-   "msg_id": 18084,
-   "is_media": true,
-   "src_hash": "1e68f67a17ef",
-   "body_hash": "19d3dbd1680c"
-  },
-  "394671": {
-   "msg_id": 18085,
-   "is_media": true,
-   "src_hash": "a3e51995d3b7",
-   "body_hash": "b419a79ed7ec"
-  },
   "394672": {
    "msg_id": 18086,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "716d62663573",
    "body_hash": "c11619c3250e"
+  },
+  "394893": {
+   "msg_id": 18297,
+   "is_media": true,
+   "src_hash": "b01739e53c84",
+   "body_hash": "89eeb2684264"
+  },
+  "394894": {
+   "msg_id": 18298,
+   "is_media": false,
+   "src_hash": "ef022c98a869",
+   "body_hash": "c25f2d62a332"
+  },
+  "394895": {
+   "msg_id": 18299,
+   "is_media": false,
+   "src_hash": "4c2091a1c471",
+   "body_hash": "556a69bd824b"
+  },
+  "394896": {
+   "msg_id": 18300,
+   "is_media": false,
+   "src_hash": "ac3be53b7993",
+   "body_hash": "840738488b25"
+  },
+  "394897": {
+   "msg_id": 18301,
+   "is_media": false,
+   "src_hash": "5ff6f92ae415",
+   "body_hash": "5dd0212f8ce8"
+  },
+  "394898": {
+   "msg_id": 18302,
+   "is_media": true,
+   "src_hash": "41d5c9864af3",
+   "body_hash": "1bbb92f196fe"
+  },
+  "394899": {
+   "msg_id": 18303,
+   "is_media": true,
+   "src_hash": "05a26b44c56e",
+   "body_hash": "6614e7d19a08"
+  },
+  "394900": {
+   "msg_id": 18304,
+   "is_media": true,
+   "src_hash": "db8947e1067f",
+   "body_hash": "aea399b2c634"
+  },
+  "394901": {
+   "msg_id": 18305,
+   "is_media": true,
+   "src_hash": "a79137a16166",
+   "body_hash": "eacd7e0565a0"
+  },
+  "394902": {
+   "msg_id": 18306,
+   "is_media": true,
+   "src_hash": "57b80be48264",
+   "body_hash": "8cb13aee6909"
   }
  },
  "daily_clubs": {
