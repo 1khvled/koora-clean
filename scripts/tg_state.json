@@ -1,8 +1,6 @@
 {
- "offside": 395171,
+ "offside": 395172,
  "seen": [
-  "9c3c15901429",
-  "9ff75defdefb",
   "35c5389c076e",
   "5a3c0be423c4",
   "68b7c4582587",
@@ -300,13 +298,14 @@
   "1b4e6da38b8c",
   "564870b72365",
   "837d9c7ee46a",
-  "d99e31949a7b"
+  "d99e31949a7b",
+  "1449c3126377",
+  "560a7d3171fd"
  ],
  "seo_msg": 18482,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394870": 18273,
   "394871": 18274,
   "394872": 18275,
   "394873": 18276,
@@ -505,7 +504,8 @@
   "395168": 18487,
   "395169": 18488,
   "395170": 18489,
-  "395171": 18490
+  "395171": 18490,
+  "395172": 18491
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كانت اسيست": 1796764754,
-  "اسيست": 1796764754,
-  "كادد التعادل": 1796764744,
-  "دووكوو وغارسييا": 1796764744,
-  "وغارسييا": 1796764744,
   "اسيسست بافلوفييتش": 1796764740,
   "اسيسست": 1796766085,
   "بافلوفييتش": 1796764740,
@@ -746,17 +741,21 @@
   "الهداف التاريخي": 1796769124,
   "السابق للنادي": 1796769124,
   "مباراه علي": 1796769384,
-  "ارضه امام": 1796769384,
+  "ارضه امام": 1796769986,
   "الانديه الانجليزيه": 1796769384,
   "المسابقات الاوروبيه": 1796769384,
   "وتعرض لهزيمتين": 1796769384,
   "كلتاهما امام": 1796769384,
   "لويس سواريز": 1796769710,
   "اللاعبين": 1796769710,
-  "تسجيلا": 1796769710
+  "تسجيلا": 1796769710,
+  "للمره الاولي": 1796769986,
+  "زيارات متتاليه": 1796769986,
+  "حقق الفوز": 1796769986,
+  "مباريات خارج": 1796769986,
+  "الفرق الانجليزيه": 1796769986
  },
  "match_glossary": {
-  "Prince Mohammed": 1796659324.462615,
   "Julián Quiñones": 1796666616.4290512,
   "Mateo Retegui": 1796666616.4290512,
   "Nicolás Giménez": 1796666214.4420278,
@@ -797,7 +796,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796769131.936254,
+  "Manchester City": 1796769991.1649067,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -854,8 +853,8 @@
   "Shabab Al-Ahli": 1796755029.1748338,
   "Bayern Munich": 1796768500.600313,
   "Slavia Prague": 1796768500.600313,
-  "Aston Villa": 1796767467.3982773,
-  "Paris Saint-Germain": 1796768412.2615988,
+  "Aston Villa": 1796769991.1649067,
+  "Paris Saint-Germain": 1796769991.1649067,
   "AEK Athens": 1796768307.055402,
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
@@ -936,7 +935,7 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796769715.2128675,
+  "UEFA Champions League": 1796769991.1649067,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
@@ -955,10 +954,10 @@
   "Sergio Agüero": 1796769131.936254,
   "UEFA Cup": 1796769389.735969,
   "Luis Suárez": 1796769715.2128675,
-  "Robert Lewandowski": 1796769715.2128675
+  "Robert Lewandowski": 1796769715.2128675,
+  "Paris Saint-Germain's": 1796769991.1649067
  },
  "parent_en": {
-  "394859": "Official lineups: AEK Athens vs Galatasaray",
   "394862": "Aston Villa x Paris Saint-Germain: Official lineups",
   "394864": "Official lineups: Manchester United vs RB Leipzig",
   "394865": "Bayern Munich vs Slavia Prague lineups confirmed",
@@ -1157,15 +1156,10 @@
   "395168": "Europe's top scorers this season  • Raphinha leads the way with 26 goals across the top five European leagues and the UEFA Champions League.",
   "395169": "Erling Haaland makes Champions League history for Manchester City  • Erling Haaland reached 40 Champions League goals in just 44 matches to ",
   "395170": "Barcelona's impressive home record against English clubs  • Barcelona have suffered only two home defeats against English clubs in European ",
-  "395171": "Barcelona's all-time top scorers in the UEFA Champions League  • Lionel Messi: 120 goals. • Luis Suárez: 25 goals. • Raphinha: 24 goals. • R"
+  "395171": "Barcelona's all-time top scorers in the UEFA Champions League  • Lionel Messi: 120 goals. • Luis Suárez: 25 goals. • Raphinha: 24 goals. • R",
+  "395172": "Paris Saint-Germain's winning streak in England ends  • Paris Saint-Germain drew with Aston Villa, ending their run of 4 consecutive away wi"
  },
  "sent_recent": {
-  "394870": {
-   "msg_id": 18273,
-   "is_media": false,
-   "src_hash": "8e26e350dc3a",
-   "body_hash": "793fb850bbb7"
-  },
   "394871": {
    "msg_id": 18274,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "837d9c7ee46a",
    "body_hash": "d99e31949a7b"
+  },
+  "395172": {
+   "msg_id": 18491,
+   "is_media": true,
+   "src_hash": "1449c3126377",
+   "body_hash": "560a7d3171fd"
   }
  },
  "daily_clubs": {
