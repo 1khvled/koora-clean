@@ -1,8 +1,6 @@
 {
- "offside": 394809,
+ "offside": 394810,
  "seen": [
-  "7174506db255",
-  "9e285b49eb19",
   "d0a11c235385",
   "8c3dae2aea52",
   "fca6cf5cdb53",
@@ -300,13 +298,14 @@
   "50448e94f1e8",
   "e27e658ef54e",
   "425bea2d3ef2",
-  "8851ab957a71"
+  "8851ab957a71",
+  "7bcbe3b7c6c6",
+  "697510f35c1e"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394580": 17987,
   "394581": 17988,
   "394582": 17989,
   "394583": 17990,
@@ -505,7 +504,8 @@
   "394805": 18207,
   "394807": 18208,
   "394808": 18209,
-  "394809": 18210
+  "394809": 18210,
+  "394810": 18211
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الفريقين": 1796747824,
   "الرسميه": 1796750593,
   "الوصل": 1796664727,
   "الاتحاد": 1796664727,
@@ -743,8 +742,8 @@
   "النصرر": 1796751409,
   "الغراافه": 1796751409,
   "عمرو سراج": 1796750264,
-  "النصر": 1796750264,
-  "الغرافه": 1796750264,
+  "النصر": 1796751688,
+  "الغرافه": 1796751688,
   "علي عمرو": 1796750214,
   "عبد الفتاح": 1796750214,
   "الفتاح": 1796750214,
@@ -752,11 +751,11 @@
   "لمواجهه شباب": 1796750593,
   "الاهلي الاماراتي": 1796750593,
   "الاهلي": 1796750593,
-  "ايوب العلوي": 1796751420,
-  "العلوي": 1796751420
+  "ايوب العلوي": 1796751688,
+  "العلوي": 1796751688,
+  "التعادل": 1796751688
  },
  "match_glossary": {
-  "Fisayo Dele-Bashiru": 1796571675.8879528,
   "Mohamed Salah": 1796578605.2212718,
   "San Mamés": 1796574732.3922775,
   "Maximilian Beier": 1796574411.2269597,
@@ -951,14 +950,14 @@
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796747816.6310496,
-  "Al-Nassr": 1796751412.1764967,
-  "Al-Gharafa": 1796751412.1764967,
+  "Al-Nassr": 1796751718.811712,
+  "Al-Gharafa": 1796751718.811712,
   "Amr Saraj": 1796750301.2280414,
   "Amr Abdel Fattah": 1796750218.1883757,
-  "Al-Ahli Saudi": 1796750598.1147826
+  "Al-Ahli Saudi": 1796750598.1147826,
+  "Ayub Al-Alawi": 1796751718.811712
  },
  "parent_en": {
-  "394579": "Giovanni Fabbian red card and goal  • Giovanni Fabbian was sent off and also scored.",
   "394580": "AC Milan 1-0 Parma full-time  • Ardon Jashari scored for AC Milan. • Giovanni Fabbian scored a goal and was sent off.",
   "394581": "Penalty for Atlético Madrid",
   "394582": "Late Marseille winner against Nice  • Pierre-Emile Højbjerg scored in the 90+4th minute to give Marseille a 1-0 lead against Nice.",
@@ -1157,15 +1156,10 @@
   "394805": "Al-Nassr 1-0 Al-Gharafa  ⚽ Amr Saraj scored an own goal for Al-Nassr in the 50th minute.",
   "394807": "Al-Ahli Saudi starting lineup announced",
   "394808": "Al-Gharafa 1-1 Al-Nassr  ⚽ Al-Gharafa scored their first goal to level the match at 1-1.",
-  "394809": "Ayoub El Kaabi  • Ayoub El Kaabi."
+  "394809": "Ayoub El Kaabi  • Ayoub El Kaabi.",
+  "394810": "Al-Gharafa equalize against Al-Nassr  ⚽ Ayub Al-Alawi scored the 72nd-minute goal for Al-Gharafa to make it 1-1."
  },
  "sent_recent": {
-  "394580": {
-   "msg_id": 17987,
-   "is_media": true,
-   "src_hash": "4cfd45193770",
-   "body_hash": "b1fea186f9fb"
-  },
   "394581": {
    "msg_id": 17988,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "425bea2d3ef2",
    "body_hash": "8851ab957a71"
+  },
+  "394810": {
+   "msg_id": 18211,
+   "is_media": true,
+   "src_hash": "7bcbe3b7c6c6",
+   "body_hash": "697510f35c1e"
   }
  },
  "daily_clubs": {
