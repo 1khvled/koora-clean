@@ -1,12 +1,6 @@
 {
- "offside": 394914,
+ "offside": 394918,
  "seen": [
-  "562e5d313397",
-  "d7a2028d00a6",
-  "e181c9a6cf54",
-  "8e7f1ffa7e89",
-  "3cea13200519",
-  "2ad31bf3152d",
   "a680c65bcc9e",
   "2f9e60e694b3",
   "87cafdcbccb7",
@@ -300,16 +294,18 @@
   "a230add9762e",
   "83412f086950",
   "d87ffc28993c",
-  "599170c20a50"
+  "599170c20a50",
+  "6de7f744069c",
+  "ee977445df8f",
+  "613ed3bbf4f9",
+  "26e6857fc3e3",
+  "750568c22846",
+  "a01aa4b6cde7"
  ],
  "seo_msg": 18295,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394680": 18094,
-  "394681": 18095,
-  "394682": 18098,
-  "394683": 18099,
   "394684": 18100,
   "394685": 18101,
   "394686": 18102,
@@ -505,7 +501,11 @@
   "394907": 18311,
   "394908": 18312,
   "394910": 18313,
-  "394912": 18314
+  "394912": 18314,
+  "394915": 18315,
+  "394916": 18316,
+  "394917": 18317,
+  "394918": 18318
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 23
+   "ok": 32,
+   "fail": 19
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فلورينتينو بيريز": 1796727386,
-  "يتعرض لتمزق": 1796727386,
-  "وتر اخيل": 1796727386,
-  "واجري عمليه": 1796727386,
-  "جراحيه ناجحه": 1796727386,
-  "فلورينتينو": 1796727386,
-  "المستدعاه لمواجهه": 1796732818,
-  "المستدعاه": 1796732818,
   "افضل لاعب": 1796735496,
   "الممتاز": 1796735496,
   "كونسا": 1796737595,
@@ -665,8 +657,8 @@
   "الطبي": 1796755585,
   "تشكيله الفريقين": 1796756229,
   "الفريقين": 1796756229,
-  "سلافيا براغ": 1796756005,
-  "سلافيا": 1796756005,
+  "سلافيا براغ": 1796760428,
+  "سلافيا": 1796760428,
   "ايك اثينا": 1796755988,
   "اثينا": 1796755988,
   "للمباراتين": 1796755983,
@@ -753,11 +745,17 @@
   "رجل المباراه": 1796760106,
   "المباراه": 1796760106,
   "زلاتكو": 1796760106,
-  "تريبيتش": 1796760106
+  "تريبيتش": 1796760106,
+  "هيروكي ايتو": 1796760428,
+  "هيروكي": 1796760428,
+  "عررضييهه انزوو": 1796760416,
+  "عررضييهه": 1796760416,
+  "انزوو": 1796760416,
+  "يبعددها": 1796760416,
+  "يقطع الكره": 1796760403,
+  "الكره": 1796760403
  },
  "match_glossary": {
-  "Archie Gray": 1796581314.0269048,
-  "Williams Barnett": 1796581305.437393,
   "Mohamed Aboutrika": 1796582231.5293977,
   "Karim Alajbegović": 1796583109.4687276,
   "Jérémie Boga": 1796583109.4687276,
@@ -927,8 +925,8 @@
   "Henrik Bjørda": 1796755053.852903,
   "Jerino Schakkin": 1796755053.852903,
   "Shabab Al-Ahli": 1796755029.1748338,
-  "Bayern Munich": 1796756007.229775,
-  "Slavia Prague": 1796756007.229775,
+  "Bayern Munich": 1796760428.6651855,
+  "Slavia Prague": 1796760428.6651855,
   "Aston Villa": 1796755997.22015,
   "Paris Saint-Germain": 1796755997.22015,
   "AEK Athens": 1796755990.0123653,
@@ -955,12 +953,11 @@
   "Gjivai Zechiël": 1796759622.873253,
   "Junior Almeida": 1796759611.537039,
   "Firas Al-Buraikan": 1796760184.5660148,
-  "Erling Haaland's": 1796760139.2410789
+  "Erling Haaland's": 1796760139.2410789,
+  "Hiroki Ito": 1796760428.6651855,
+  "Fermín López": 1796760412.8373697
  },
  "parent_en": {
-  "394679": "Pochettino on injury updates  • Mauricio Pochettino said Harry Maguire was doing indoor training and needs assessment tomorrow, Kobbie Maino",
-  "394680": "Guéhi: I would have preferred Lamine Yamal to play tomorrow",
-  "394681": "Pochettino addresses extra protests  • Mauricio Pochettino says they will stick to their plan, hope everything goes smoothly, and remain in ",
   "394682": "Pochettino on analysts: \"Stop inventing stories\"  • Pochettino criticized analysts for fabricating events to gain followers, calling the pra",
   "394683": "Pochettino on fans: \"When they protest, we must accept the criticism\"  • Pochettino said the team must understand they are not winning when ",
   "394684": "Al-Qadsiah line-up against Al-Shamal",
@@ -1157,33 +1154,12 @@
   "394906": "Al Ahli extend lead over Shabab Al Ahli Dubai  • Firas Al-Buraikan scored the third goal for Al Ahli against Shabab Al Ahli Dubai [3-0].",
   "394907": "Enzo Maresca eyes Haaland's pace against Barcelona's high line  • Enzo Maresca confirmed that exploiting Erling Haaland's speed against the ",
   "394908": "Pedri and Lamine Yamal return to training",
-  "394910": "Al Ahli take a 3-0 lead over Shabab Al Ahli  ⚽ Firas Al-Buraikan scored the third goal for Al Ahli in the 75th minute, assisted by Ivan Tone"
+  "394910": "Al Ahli take a 3-0 lead over Shabab Al Ahli  ⚽ Firas Al-Buraikan scored the third goal for Al Ahli in the 75th minute, assisted by Ivan Tone",
+  "394916": "Fermín López wins the ball back from Doku",
+  "394917": "Enzo cross cleared by Cubarsí",
+  "394918": "Bayern Munich lead Slavia Prague  • Hiroki Ito scored the first goal for Bayern Munich against Slavia Prague to make it 1-0"
  },
  "sent_recent": {
-  "394680": {
-   "msg_id": 18094,
-   "is_media": true,
-   "src_hash": "5b7954104243",
-   "body_hash": "bde7a2ccc5e7"
-  },
-  "394681": {
-   "msg_id": 18095,
-   "is_media": true,
-   "src_hash": "12064bc5a576",
-   "body_hash": "f9b47c08b2ab"
-  },
-  "394682": {
-   "msg_id": 18098,
-   "is_media": true,
-   "src_hash": "8cea84797433",
-   "body_hash": "b3a9bef1553b"
-  },
-  "394683": {
-   "msg_id": 18099,
-   "is_media": true,
-   "src_hash": "5cab2dcaf0f7",
-   "body_hash": "84c2421ef804"
-  },
   "394684": {
    "msg_id": 18100,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "394915": {
+   "msg_id": 18315,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "394916": {
+   "msg_id": 18316,
+   "is_media": false,
+   "src_hash": "6de7f744069c",
+   "body_hash": "ee977445df8f"
+  },
+  "394917": {
+   "msg_id": 18317,
+   "is_media": false,
+   "src_hash": "613ed3bbf4f9",
+   "body_hash": "26e6857fc3e3"
+  },
+  "394918": {
+   "msg_id": 18318,
+   "is_media": false,
+   "src_hash": "750568c22846",
+   "body_hash": "a01aa4b6cde7"
   }
  },
  "daily_clubs": {
