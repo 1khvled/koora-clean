@@ -1,26 +1,6 @@
 {
- "offside": 394965,
+ "offside": 394985,
  "seen": [
-  "39536a819500",
-  "8d239efbf02f",
-  "8b65e4d5cfed",
-  "43b8b92d7a3a",
-  "1362f00de2f6",
-  "57fa3416611a",
-  "1ff37782eef2",
-  "c6219ee34c2a",
-  "2c86205d8670",
-  "d2f01f7c13be",
-  "11b2b2f5cd3a",
-  "f17e714be386",
-  "c159e3d0b49d",
-  "0d00a8c90cd1",
-  "4e3e5d75e456",
-  "f886596655f2",
-  "67866887bdfa",
-  "1b3b7c1c6986",
-  "20399a978e3f",
-  "c6ca8dc428c6",
   "5e76102ae225",
   "126f1119da2a",
   "2281060f50c0",
@@ -300,22 +280,32 @@
   "42a680d68d5c",
   "1d47fb60efd1",
   "aa3227564aa5",
-  "81595fa02dfb"
+  "81595fa02dfb",
+  "8817898e2986",
+  "207107ccb155",
+  "1effcc6089af",
+  "d9faf00a6eb0",
+  "500fb30a9587",
+  "40f6bdf2cdac",
+  "fbc9d2553ba1",
+  "73ade4557a61",
+  "38dc9c88363a",
+  "c86669422f41",
+  "b80cc21c076e",
+  "150340643db6",
+  "s:ea6f9aa39701",
+  "bb8d8d21abdb",
+  "s:5b51c20a9525",
+  "4060ea9f380a",
+  "469864eb5c13",
+  "e7bb6d20762e",
+  "54e671470f70",
+  "def69a72800f"
  ],
  "seo_msg": 18350,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394719": 18131,
-  "394720": 18132,
-  "394721": 18133,
-  "394722": 18134,
-  "394724": 18135,
-  "394725": 18136,
-  "394727": 18137,
-  "394728": 18138,
-  "394730": 18139,
-  "394732": 18140,
   "394733": 18141,
   "394734": 18142,
   "394736": 18145,
@@ -505,7 +495,17 @@
   "394962": 18346,
   "394963": 18347,
   "394964": 18348,
-  "394965": 18349
+  "394965": 18349,
+  "394975": 18352,
+  "394976": 18353,
+  "394977": 18354,
+  "394978": 18355,
+  "394979": 18356,
+  "394980": 18357,
+  "394981": 18358,
+  "394982": 18359,
+  "394984": 18360,
+  "394985": 18361
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -518,63 +518,42 @@
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 38
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 46
+   "ok": 11,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 27,
-   "fail": 26
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 13,
-   "fail": 46
+   "ok": 11,
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 5,
-   "fail": 50
+   "ok": 6,
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
-   "fail": 41
+   "ok": 16,
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "انجيلو غابرييل": 1796752592,
-  "كريستوفر اسكيلدسن": 1796759621,
-  "كريستوفر": 1796753270,
-  "اسكيلدسن": 1796753676,
-  "جيرارد ريمينو": 1796753236,
-  "جيرارد": 1796753236,
-  "ريمينو": 1796753236,
-  "ثناييه": 1796753231,
-  "راكان": 1796753198,
-  "راكان الغامدي": 1796753198,
-  "نواف بوشل": 1796753198,
-  "الغامدي": 1796753198,
-  "اسيسست نواف": 1796753002,
-  "راكان الغمدي": 1796752982,
-  "الغمدي": 1796752982,
-  "نيكولاس بيبي": 1796759935,
-  "جيفايرو ريد": 1796755052,
-  "جيفايرو": 1796754547,
-  "بيتر كريستيانسن": 1796759621,
-  "كريستيانسن": 1796754325,
-  "هنريك بيوردا": 1796759621,
   "هنريك": 1796753747,
   "كريستفور اسكيلدسن": 1796753676,
   "كريستفور": 1796753676,
@@ -648,7 +627,7 @@
   "الدقيقه الاخيره": 1796759180,
   "الوقت بدل": 1796759180,
   "الضايع يسجلون": 1796759180,
-  "الدقيقه": 1796759180,
+  "الدقيقه": 1796762188,
   "الاخيره": 1796759180,
   "الوقت": 1796759180,
   "جول \r\n\r\nالتعادل": 1796759173,
@@ -752,8 +731,29 @@
   "وخووان": 1796761890,
   "يتصصددي": 1796761890,
   "عررضييهه دووكوو": 1796761869,
-  "دووكوو": 1796761869,
-  "يبعدد": 1796761869
+  "دووكوو": 1796762250,
+  "يبعدد": 1796761869,
+  "الكتلان بالاول": 1796762348,
+  "الكتلان": 1796762348,
+  "بالاول": 1796762348,
+  "لووبيزز": 1796762325,
+  "ممجهودد خييالي": 1796762266,
+  "ممجهودد": 1796762266,
+  "خييالي": 1796762266,
+  "ادديمي": 1796762266,
+  "الهجممهه": 1796762266,
+  "تسدديدده بعييده": 1796762257,
+  "تسدديدده": 1796762257,
+  "بعييده": 1796762257,
+  "ييقططع الططرييق": 1796762250,
+  "اممام دووكوو": 1796762250,
+  "ييقططع": 1796762250,
+  "الططرييق": 1796762250,
+  "اممام": 1796762250,
+  "رراسييهه خطييره": 1796762206,
+  "رراسييهه": 1796762206,
+  "خطييره": 1796762206,
+  "وتصددي": 1796762206
  },
  "match_glossary": {
   "Carlo Ancelotti": 1796587600.405387,
@@ -863,7 +863,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796755607.5579643,
+  "Manchester City": 1796762353.6781025,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -958,16 +958,6 @@
   "Luka Jović": 1796761992.9577687
  },
  "parent_en": {
-  "394714": "Al-Ittihad score first goal against Al-Wasl  • ⚽️ Steven Bergwijn scored in the 47th minute for Al-Ittihad against Al-Wasl, assisted by Geor",
-  "394715": "Replay",
-  "394716": "Al-Wasl 4-1 Al-Ittihad  ⚽ Al-Wasl scored their fourth goal against Al-Ittihad. ⚽ Giménez scored a penalty for Newcastle.",
-  "394717": "Al-Wasl 4-1 Al-Ittihad  ⚽ Nicolas Giménez scored a penalty in the 55th minute.",
-  "394719": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Mateo Retegui scored Al-Qadsiah's third goal in the 46th minute.",
-  "394720": "Al-Qadsiah 3-1 Al-Shamal  ⚽ D49' | first goal for Al-Shamal against Al-Qadsiah. [3-1] • D49' | goal by D49' for Al-Shamal, assisted by Tiago",
-  "394721": "Al-Shamal 3-2 Al-Qadsiah  ⚽ Alex Cuadado scored Al-Shamal's second goal, assisted by Riyad Mahrez.",
-  "394722": "Alex Cuadado's second strike puts Al-Shamal 3-2 up on Al-Qadsiah  ⚽ Alex Cuadado scored in the 60th minute, assisted by Riyad Mahrez.",
-  "394724": "Al-Ittihad 4-2 Al-Wasl  ⚽ Al-Ittihad scored their second goal against Al-Wasl to make it 4-2.",
-  "394725": "Al-Ittihad double the lead with second goal  ⚽ George Elinihena scored the second goal for Al-Ittihad in the 66th minute, making it 4-2.",
   "394727": "Al-Wasl 4-2 Al-Ittihad  ⚽ Adrielsson scored, assisted by Nicolás Giménez. ⚽ Mehdi Taremi scored, assisted by Seydou Sylla. ⚽ Nicolás Giménez",
   "394728": "Official lineups: Al-Hilal vs Al-Ain",
   "394730": "Official lineups confirmed for Al-Sadd against Al-Quwa Al-Jawiya",
@@ -1157,69 +1147,19 @@
   "394962": "Raphinha shot saved by Donnarumma  • Raphinha took a shot, but Donnarumma kept it out.",
   "394963": "First goal AEK Athens against Galatasaray [1-0]  ⚽ Luka Jović scored the first goal for AEK Athens.",
   "394964": "Fermín takes a routine shot at Donnarumma  • Fermín hit an easy shot straight at Donnarumma.",
-  "394965": "Barcelona free-kick"
+  "394965": "Barcelona free-kick",
+  "394975": "Goalless stalemate at the half-hour mark  • Barcelona 0 - 0 Manchester City at the 30th minute.",
+  "394976": "Dangerous header and save  • Rodri had a dangerous header saved by Donnarumma.",
+  "394977": "Rodri makes it look easy",
+  "394978": "Rodri defensive intervention stops Doku  • Rodri cuts off the path in front of Doku.",
+  "394979": "Olmo fires from distance  • Olmo unleashed a very long-range shot.",
+  "394980": "Incredible run by Adeyemi  • Adeyemi produced a brilliant piece of play in the build-up.",
+  "394981": "Joul  ⚽ Joul scored a goal",
+  "394982": "Lupizolam",
+  "394984": "Both sides open the scoring",
+  "394985": "Barcelona lead against Manchester City"
  },
  "sent_recent": {
-  "394719": {
-   "msg_id": 18131,
-   "is_media": true,
-   "src_hash": "bfd15dd86fc3",
-   "body_hash": "6661c15de7af"
-  },
-  "394720": {
-   "msg_id": 18132,
-   "is_media": true,
-   "src_hash": "7d316a877be3",
-   "body_hash": "2c0fc83108f0"
-  },
-  "394721": {
-   "msg_id": 18133,
-   "is_media": false,
-   "src_hash": "c480a30f0344",
-   "body_hash": "eec2bdf32479"
-  },
-  "394722": {
-   "msg_id": 18134,
-   "is_media": true,
-   "src_hash": "0a38bc99aa84",
-   "body_hash": "35e08e733fe7"
-  },
-  "394724": {
-   "msg_id": 18135,
-   "is_media": false,
-   "src_hash": "fe9a0aae85ea",
-   "body_hash": "216e3f38bdc7"
-  },
-  "394725": {
-   "msg_id": 18136,
-   "is_media": true,
-   "src_hash": "aea34fe58ffb",
-   "body_hash": "23fd0a81001b"
-  },
-  "394727": {
-   "msg_id": 18137,
-   "is_media": true,
-   "src_hash": "e930c1f97a5b",
-   "body_hash": "80438ef85e8d"
-  },
-  "394728": {
-   "msg_id": 18138,
-   "is_media": true,
-   "src_hash": "425ca8e281ad",
-   "body_hash": "432b34631e81"
-  },
-  "394730": {
-   "msg_id": 18139,
-   "is_media": true,
-   "src_hash": "438a2b235953",
-   "body_hash": "5f2a1803ef5a"
-  },
-  "394732": {
-   "msg_id": 18140,
-   "is_media": true,
-   "src_hash": "48bd0c67125c",
-   "body_hash": "e82c97dd483d"
-  },
   "394733": {
    "msg_id": 18141,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "aa3227564aa5",
    "body_hash": "81595fa02dfb"
+  },
+  "394975": {
+   "msg_id": 18352,
+   "is_media": false,
+   "src_hash": "8817898e2986",
+   "body_hash": "207107ccb155"
+  },
+  "394976": {
+   "msg_id": 18353,
+   "is_media": false,
+   "src_hash": "1effcc6089af",
+   "body_hash": "d9faf00a6eb0"
+  },
+  "394977": {
+   "msg_id": 18354,
+   "is_media": true,
+   "src_hash": "500fb30a9587",
+   "body_hash": "40f6bdf2cdac"
+  },
+  "394978": {
+   "msg_id": 18355,
+   "is_media": false,
+   "src_hash": "fbc9d2553ba1",
+   "body_hash": "73ade4557a61"
+  },
+  "394979": {
+   "msg_id": 18356,
+   "is_media": false,
+   "src_hash": "38dc9c88363a",
+   "body_hash": "c86669422f41"
+  },
+  "394980": {
+   "msg_id": 18357,
+   "is_media": false,
+   "src_hash": "b80cc21c076e",
+   "body_hash": "150340643db6"
+  },
+  "394981": {
+   "msg_id": 18358,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "bb8d8d21abdb"
+  },
+  "394982": {
+   "msg_id": 18359,
+   "is_media": false,
+   "src_hash": "s:5b51c20a9525",
+   "body_hash": "4060ea9f380a"
+  },
+  "394984": {
+   "msg_id": 18360,
+   "is_media": false,
+   "src_hash": "469864eb5c13",
+   "body_hash": "e7bb6d20762e"
+  },
+  "394985": {
+   "msg_id": 18361,
+   "is_media": false,
+   "src_hash": "54e671470f70",
+   "body_hash": "def69a72800f"
   }
  },
  "daily_clubs": {
