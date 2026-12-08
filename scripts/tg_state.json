@@ -1,10 +1,6 @@
 {
- "offside": 394798,
+ "offside": 394800,
  "seen": [
-  "02a96e14d351",
-  "1f79930b9ce1",
-  "96304acd6b5a",
-  "92bbc2dc7638",
   "c166bbaedffe",
   "0208ead9cdcc",
   "f6ebfaf90660",
@@ -300,14 +296,16 @@
   "52603a6eff80",
   "ac11dc2cb31e",
   "238d232e9524",
-  "5a612568f133"
+  "5a612568f133",
+  "abafe8b13b0f",
+  "a24ce4f1b993",
+  "eae85bfec33e",
+  "12b9c2281c86"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394570": 17978,
-  "394571": 17979,
   "394572": 17980,
   "394573": 17981,
   "394574": 17982,
@@ -505,7 +503,9 @@
   "394792": 18198,
   "394793": 18199,
   "394794": 18200,
-  "394798": 18201
+  "394798": 18201,
+  "394799": 18202,
+  "394800": 18203
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 15
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
    "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
+   "ok": 13,
    "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -555,10 +555,10 @@
  },
  "unknown_ar_names": {
   "وكيفن": 1796654893,
-  "تشكيله الفريقين": 1796666594,
-  "تشكيله": 1796666594,
-  "الفريقين": 1796666594,
-  "الرسميه": 1796666594,
+  "تشكيله الفريقين": 1796747824,
+  "تشكيله": 1796747824,
+  "الفريقين": 1796747824,
+  "الرسميه": 1796747824,
   "الوصل": 1796664727,
   "الاتحاد": 1796664727,
   "المرشحون لجايزه": 1796658119,
@@ -739,10 +739,12 @@
   "تريد خوضها": 1796737588,
   "نتايجنا السابقه": 1796737588,
   "كانت جيده": 1796737588,
-  "بدايه المباراه": 1796745701
+  "بدايه المباراه": 1796745701,
+  "فايكينغ": 1796747824,
+  "فاينورد": 1796747824,
+  "صباح باكو": 1796747813
  },
  "match_glossary": {
-  "Al-Bddyal": 1796569123.597603,
   "Serhou Guirassy's": 1796569114.9427235,
   "Serhou Guirassy": 1796574411.2269597,
   "Maximilian Pierre": 1796569114.9427235,
@@ -941,11 +943,10 @@
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
   "Mikel Arteta": 1796739095.5361555,
-  "Jassim Stadium": 1796745707.2152898
+  "Jassim Stadium": 1796745707.2152898,
+  "Sabah Baku": 1796747816.6310496
  },
  "parent_en": {
-  "394569": "Milan open the scoring against Parma  • Ardon Jashari scored the first goal for Milan against Parma to make it 1-0.",
-  "394570": "Atlético Madrid trail Real Betis  • Atlético Madrid scored their third goal against Real Betis to make it 3-4",
   "394571": "Álex Baena",
   "394572": "Assist from Giuliano Simeone",
   "394573": "Atlético Madrid edge ahead in seven-goal thriller  • ⚽️ Alex Baena scored the third goal for Atlético Madrid in the 64th minute, assisted by",
@@ -1143,21 +1144,11 @@
   "394792": "Real Madrid squad named for Arsenal clash  • Real Madrid announced their squad to face Arsenal.",
   "394793": "Mikel Arteta praises José Mourinho  • Mikel Arteta described José Mourinho as one of the greatest managers in football history and praised h",
   "394794": "Mikel Arteta declines Vinícius Júnior comments  • Mikel Arteta refused to answer any questions about Vinícius Júnior ahead of the Real Madri",
-  "394798": "Match start: AFC Champions League Elite - Matchday 6  • Al Gharafa vs Al Nassr • beIN SPORTS 3 is broadcasting the match. • Hassan Al Aidaro"
+  "394798": "Match start: AFC Champions League Elite - Matchday 6  • Al Gharafa vs Al Nassr • beIN SPORTS 3 is broadcasting the match. • Hassan Al Aidaro",
+  "394799": "Official lineups announced for Villarreal x Sabah Baku",
+  "394800": "Confirmed starting XIs for Viking and Feyenoord  • Viking and Feyenoord announced their starting line-ups."
  },
  "sent_recent": {
-  "394570": {
-   "msg_id": 17978,
-   "is_media": false,
-   "src_hash": "36d4db54aa4f",
-   "body_hash": "3d039f275a2f"
-  },
-  "394571": {
-   "msg_id": 17979,
-   "is_media": false,
-   "src_hash": "9e869ee4fa62",
-   "body_hash": "93447719d986"
-  },
   "394572": {
    "msg_id": 17980,
    "is_media": false,
@@ -2345,6 +2336,18 @@
    "is_media": true,
    "src_hash": "238d232e9524",
    "body_hash": "5a612568f133"
+  },
+  "394799": {
+   "msg_id": 18202,
+   "is_media": true,
+   "src_hash": "abafe8b13b0f",
+   "body_hash": "a24ce4f1b993"
+  },
+  "394800": {
+   "msg_id": 18203,
+   "is_media": true,
+   "src_hash": "eae85bfec33e",
+   "body_hash": "12b9c2281c86"
   }
  },
  "daily_clubs": {
