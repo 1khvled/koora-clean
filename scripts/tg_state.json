@@ -1,12 +1,6 @@
 {
- "offside": 394814,
+ "offside": 394817,
  "seen": [
-  "196e2cad7449",
-  "031a5eccd813",
-  "ac17eb9db114",
-  "88a6e4078fd8",
-  "bd89cedaf0ed",
-  "60c114a9cfa5",
   "702697e70b56",
   "19db58a8be5e",
   "962209639b2a",
@@ -300,15 +294,18 @@
   "6a291c2fea0c",
   "062425663cca",
   "s:487ba01fc987",
-  "467ba1f8c393"
+  "467ba1f8c393",
+  "53b9f98f12e9",
+  "d72ce256c953",
+  "1bd5d96fc3aa",
+  "d7090a43232a",
+  "287e20eac9f6",
+  "c2c057cddc25"
  ],
  "seo_msg": 18216,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394585": 17992,
-  "394586": 17993,
-  "394587": 17994,
   "394588": 17995,
   "394589": 17996,
   "394590": 17997,
@@ -505,7 +502,10 @@
   "394811": 18212,
   "394812": 18213,
   "394813": 18214,
-  "394814": 18215
+  "394814": 18215,
+  "394815": 18218,
+  "394816": 18219,
+  "394817": 18220
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 14
+   "ok": 39,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 29
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 42
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 51
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 10,
-   "fail": 46
+   "ok": 11,
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 35
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "احمد البلوشي": 1796659322,
-  "جوليان كينيونيس": 1796666614,
-  "الشمال": 1796664494,
-  "جوليان": 1796662630,
-  "كينيونيس": 1796660515,
   "ماتيو ريتيغي": 1796666614,
   "ماتيو": 1796664406,
   "اسيست ماتيو": 1796660503,
@@ -726,8 +721,8 @@
   "فايكينغ": 1796747824,
   "فاينورد": 1796747824,
   "صباح باكو": 1796752005,
-  "النصرر": 1796751409,
-  "الغراافه": 1796751409,
+  "النصرر": 1796752303,
+  "الغراافه": 1796752303,
   "عمرو سراج": 1796750264,
   "النصر": 1796751688,
   "الغرافه": 1796751688,
@@ -753,10 +748,14 @@
   "للغرافه داخل": 1796751992,
   "منطقه جزااء": 1796751992,
   "مباشره": 1796751992,
-  "للغرافه": 1796751992
+  "للغرافه": 1796751992,
+  "اسيسست انجيلو": 1796752350,
+  "اسيسست": 1796752350,
+  "انجيلو": 1796752350,
+  "جواو فيليكس": 1796752342,
+  "فيليكس": 1796752342
  },
  "match_glossary": {
-  "Unai Simón": 1796577482.963352,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
   "Shea Charles": 1796572596.9804487,
@@ -946,8 +945,8 @@
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796752007.2329946,
-  "Al-Nassr": 1796751996.3066938,
-  "Al-Gharafa": 1796751996.3066938,
+  "Al-Nassr": 1796752307.4968698,
+  "Al-Gharafa": 1796752307.4968698,
   "Amr Saraj": 1796750301.2280414,
   "Amr Abdel Fattah": 1796750218.1883757,
   "Al-Ahli Saudi": 1796750598.1147826,
@@ -955,12 +954,10 @@
   "Nawfal Bachi": 1796752007.2329946,
   "Lyse Arena": 1796752007.2329946,
   "Mohamed Mabrouki": 1796752007.2329946,
-  "Yacine Brahimi": 1796752001.1767528
+  "Yacine Brahimi": 1796752001.1767528,
+  "João Félix": 1796752351.4329922
  },
  "parent_en": {
-  "394584": "Grimaldo misses a chance",
-  "394585": "Grimaldo misses a chance  • Grimaldo missed a chance for Late Marseille",
-  "394586": "Referee may review the decision",
   "394587": "Scores level already",
   "394588": "What a match  • What a game",
   "394589": "Penalty awarded to Atlético Madrid  • Penalty awarded to Atlético Madrid.",
@@ -1157,27 +1154,12 @@
   "394811": "Al-Gharafa indirect free-kick inside the Al-Nassr box",
   "394812": "Yacine Brahimi steps up to take the free-kick",
   "394813": "Champions League matches kick off  • Villarreal face Sabah Baku at Estadio de la Ceramica on beIN SPORTS 4, with commentary by Nawfal Bachi.",
-  "394814": "It's far away."
+  "394814": "It's far away.",
+  "394815": "Al-Nassr pull one back against Al-Gharafa  • Al-Nassr scored their second goal against Al-Gharafa, making the score 1-2.",
+  "394816": "João Félix",
+  "394817": "Angelo assist  • Angelo provided the assist for João Félix."
  },
  "sent_recent": {
-  "394585": {
-   "msg_id": 17992,
-   "is_media": false,
-   "src_hash": "a94170e7b6a3",
-   "body_hash": "449a3195a403"
-  },
-  "394586": {
-   "msg_id": 17993,
-   "is_media": false,
-   "src_hash": "180a23de3252",
-   "body_hash": "62938921e6e9"
-  },
-  "394587": {
-   "msg_id": 17994,
-   "is_media": false,
-   "src_hash": "6a94cc352413",
-   "body_hash": "d03f1862af37"
-  },
   "394588": {
    "msg_id": 17995,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "s:487ba01fc987",
    "body_hash": "467ba1f8c393"
+  },
+  "394815": {
+   "msg_id": 18218,
+   "is_media": false,
+   "src_hash": "53b9f98f12e9",
+   "body_hash": "d72ce256c953"
+  },
+  "394816": {
+   "msg_id": 18219,
+   "is_media": false,
+   "src_hash": "1bd5d96fc3aa",
+   "body_hash": "d7090a43232a"
+  },
+  "394817": {
+   "msg_id": 18220,
+   "is_media": false,
+   "src_hash": "287e20eac9f6",
+   "body_hash": "c2c057cddc25"
   }
  },
  "daily_clubs": {
