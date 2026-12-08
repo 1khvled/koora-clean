@@ -1,10 +1,6 @@
 {
- "offside": 394789,
+ "offside": 394791,
  "seen": [
-  "7c2a3a1cfc34",
-  "6976e0407fb7",
-  "6e5e777b0e19",
-  "e6315a07560b",
   "cc35c6f053b5",
   "33ef435ff069",
   "2e94cb68d1a5",
@@ -300,14 +296,16 @@
   "4e3e5d75e456",
   "f886596655f2",
   "67866887bdfa",
-  "1b3b7c1c6986"
+  "1b3b7c1c6986",
+  "20399a978e3f",
+  "c6ca8dc428c6",
+  "5e76102ae225",
+  "126f1119da2a"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394564": 17970,
-  "394565": 17971,
   "394566": 17972,
   "394567": 17973,
   "394568": 17974,
@@ -505,7 +503,9 @@
   "394786": 18189,
   "394787": 18190,
   "394788": 18192,
-  "394789": 18193
+  "394789": 18193,
+  "394790": 18196,
+  "394791": 18197
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يودي بعض": 1796653717,
-  "التدريبات داخل": 1796653717,
-  "ونحتاج الي": 1796653717,
-  "تقييم حالته": 1796653717,
-  "كان مريضا": 1796653717,
-  "اختلاق امور": 1796653906,
-  "بعض الاحيان": 1796653906,
-  "لمجرد انكم": 1796653906,
-  "تريدون زياده": 1796653906,
   "عدد المتابعين": 1796653906,
   "جذب الجمهور": 1796653906,
   "عندما يحتجون": 1796654227,
@@ -703,7 +694,7 @@
   "لاعبي العيين": 1796682523,
   "اعتراضات": 1796682523,
   "كبييره": 1796682523,
-  "لاعبي": 1796682523,
+  "لاعبي": 1796737595,
   "الاعلامي وليد": 1796688409,
   "الاتحاد بلغه": 1796688152,
   "الارقام مدرجاته": 1796688152,
@@ -753,11 +744,18 @@
   "قايمه": 1796732818,
   "المستدعاه": 1796732818,
   "افضل لاعب": 1796735496,
-  "الممتاز": 1796735496
+  "الممتاز": 1796735496,
+  "ازري كونسا": 1796737595,
+  "كونسا": 1796737595,
+  "احد افضل": 1796737595,
+  "يكن الافضل": 1796737595,
+  "الي جانب": 1796737595,
+  "المباريات التي": 1796737588,
+  "تريد خوضها": 1796737588,
+  "نتايجنا السابقه": 1796737588,
+  "كانت جيده": 1796737588
  },
  "match_glossary": {
-  "Trai Hume": 1796572924.664164,
-  "Ammar Dedic": 1796569621.8006406,
   "Tyneside Derby": 1796569127.2785316,
   "The Tyneside Derby": 1796569127.2785316,
   "Al-Bddyal": 1796569123.597603,
@@ -816,7 +814,7 @@
   "Robert Lewandowski": 1796578334.5390146,
   "Trent Alexander-Arnold": 1796578328.6153848,
   "Christian Kabasele": 1796583109.4687276,
-  "Declan Rice": 1796724706.4365122,
+  "Declan Rice": 1796737596.7157595,
   "Tottenham Stadium": 1796579271.5610178,
   "Williams Barnet": 1796579193.5077465,
   "Viktor Gyökeres": 1796580441.9885292,
@@ -887,7 +885,7 @@
   "Alejandro Balde": 1796647381.9913862,
   "Fabrizio Romano": 1796650021.898272,
   "The Glazer": 1796650021.898272,
-  "Real Madrid": 1796667412.2216077,
+  "Real Madrid": 1796737591.356072,
   "Ibrahima Konaté": 1796650327.2183542,
   "Enzo Maresca": 1796681853.11721,
   "Marc Guéhi": 1796653310.6788332,
@@ -955,11 +953,11 @@
   "Roshn League": 1796688155.1874897,
   "Lionel Messi": 1796691106.7941146,
   "The Barcelona": 1796732822.8986797,
-  "Moisés Caicedo": 1796735500.1401792
+  "Moisés Caicedo": 1796735500.1401792,
+  "Ezri Konsa": 1796737596.7157595,
+  "Jude Bellingham": 1796737596.7157595
  },
  "parent_en": {
-  "394563": "Pablo Fornals assist  • Pablo Fornals provided an assist.",
-  "394564": "Cucho Hernández nets third for Betis to edge Atlético 3-2  ⚽ Cucho Hernández scored the third goal for Real Betis at 51', assisted by Pablo ",
   "394565": "Fourth goal for Real Betis  • Fourth goal for Real Betis against Atlético Madrid [2-4]",
   "394566": "Thunderbolt from Nelson Deossa  • Nelson Deossa unleashed a thunderous strike.",
   "394567": "Pablo Fornals double assist  • Pablo Fornals provided two assists.",
@@ -1157,21 +1155,11 @@
   "394786": "Declan Rice signs new Arsenal contract  • Declan Rice has officially signed a contract extension with Arsenal running until June 2031.",
   "394787": "Florentino Pérez undergoes surgery  • Florentino Pérez suffered an Achilles tendon rupture and underwent successful surgery.",
   "394788": "Barcelona squad announced for Manchester City clash  • The Barcelona squad has been named for the upcoming match against Manchester City.",
-  "394789": "Moisés Caicedo takes Premier League player of the round  • Moisés Caicedo was named the best player in round 14 of the Premier League."
+  "394789": "Moisés Caicedo takes Premier League player of the round  • Moisés Caicedo was named the best player in round 14 of the Premier League.",
+  "394790": "Ezri Konsa looks ahead to Real Madrid clash  • Ezri Konsa said these are the games you want to play in and believes their past results again",
+  "394791": "Ezri Konsa praises Jude Bellingham and Declan Rice  • Ezri Konsa stated that Jude Bellingham is one of the best midfielders in the world, if"
  },
  "sent_recent": {
-  "394564": {
-   "msg_id": 17970,
-   "is_media": true,
-   "src_hash": "466dc2e81c47",
-   "body_hash": "f7f7ba12f8da"
-  },
-  "394565": {
-   "msg_id": 17971,
-   "is_media": false,
-   "src_hash": "d63fedcb82fc",
-   "body_hash": "63fde2cdb59a"
-  },
   "394566": {
    "msg_id": 17972,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "67866887bdfa",
    "body_hash": "1b3b7c1c6986"
+  },
+  "394790": {
+   "msg_id": 18196,
+   "is_media": true,
+   "src_hash": "20399a978e3f",
+   "body_hash": "c6ca8dc428c6"
+  },
+  "394791": {
+   "msg_id": 18197,
+   "is_media": true,
+   "src_hash": "5e76102ae225",
+   "body_hash": "126f1119da2a"
   }
  },
  "daily_clubs": {
