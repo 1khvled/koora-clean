@@ -1,8 +1,6 @@
 {
- "offside": 394779,
+ "offside": 394780,
  "seen": [
-  "7645661b73e1",
-  "752b85a76b2f",
   "216657488929",
   "c987940426d8",
   "2867c83e61a1",
@@ -300,13 +298,14 @@
   "39480de01779",
   "a3d5ff2e46e1",
   "0e31d06a263f",
-  "2c929f3ce816"
+  "2c929f3ce816",
+  "af775b508a11",
+  "39536a819500"
  ],
  "seo_msg": 18173,
  "last_promo": 1796645514.421583,
  "post_retry": {},
  "msgmap": {
-  "394555": 17961,
   "394556": 17962,
   "394557": 17963,
   "394558": 17964,
@@ -505,7 +504,8 @@
   "394773": 18178,
   "394775": 18179,
   "394776": 18180,
-  "394779": 18181
+  "394779": 18181,
+  "394780": 18182
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796645514.421583,
@@ -514,15 +514,15 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 12,
+   "ok": 13,
    "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 46
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اللاعبين فحسب": 1796651490,
-  "عما اذا": 1796652517,
-  "كان يعلم": 1796651789,
-  "يوليو": 1796651789,
-  "اذا سالت": 1796652091,
   "مالك ناد": 1796652091,
   "فسيخبرك بانه": 1796652091,
   "انضمام ايرلينغ": 1796652091,
@@ -748,12 +743,17 @@
   "اعتراضات": 1796682523,
   "كبييره": 1796682523,
   "لاعبي": 1796682523,
-  "الاعلامي وليد": 1796688152,
+  "الاعلامي وليد": 1796688409,
   "الاتحاد بلغه": 1796688152,
   "الارقام مدرجاته": 1796688152,
   "اكثر مدرجات": 1796688152,
   "ربع حضور": 1796688152,
-  "لجمهور الاتحاد": 1796688152
+  "لجمهور الاتحاد": 1796688152,
+  "بهذاك الشكل": 1796688409,
+  "وصل الي": 1796688409,
+  "هذه المرحله": 1796688409,
+  "الاداره اللي": 1796688409,
+  "تصلح يجي": 1796688409
  },
  "match_glossary": {
   "Raoul Bellanova": 1796569886.246561,
@@ -905,7 +905,7 @@
   "Kevin Shadi": 1796654896.3274844,
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796666214.4420278,
-  "Al-Ittihad": 1796688155.1874897,
+  "Al-Ittihad": 1796688412.0324278,
   "AFC Champions League": 1796682583.5925727,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
@@ -954,11 +954,10 @@
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
-  "Walid Al-Farraj": 1796688155.1874897,
+  "Walid Al-Farraj": 1796688412.0324278,
   "Roshn League": 1796688155.1874897
  },
  "parent_en": {
-  "394554": "Goal ruled out for offside  • Goal ruled out for offside.",
   "394555": "Disallowed Atlético Madrid goal",
   "394556": "Atlético Madrid lead Real Betis at half-time  • Atlético Madrid 2-1 Real Betis in La Liga • Marc Bobel scored, assisted by Lee Kang-in • Giu",
   "394557": "Second half underway",
@@ -1157,15 +1156,10 @@
   "394773": "Heavy protests from Al-Ain players",
   "394775": "Al-Ain  ⚽️ but counts",
   "394776": "Al-Hilal edge Al-Ain in AFC Champions League Elite  • Al-Hilal 1-0 Al-Ain. ⚽ Ollie Watkins scored for Al-Hilal.",
-  "394779": "Walid Al-Farraj highlights Al-Ittihad impact  • Walid Al-Farraj stated that Al-Ittihad boast the most influential stands in the league, acco"
+  "394779": "Walid Al-Farraj highlights Al-Ittihad impact  • Walid Al-Farraj stated that Al-Ittihad boast the most influential stands in the league, acco",
+  "394780": "Walid Al-Farraj demands urgent changes at Al-Ittihad  • Walid Al-Farraj questioned the club's decline between 2025 and 2026, insisting that "
  },
  "sent_recent": {
-  "394555": {
-   "msg_id": 17961,
-   "is_media": true,
-   "src_hash": "ed45b1dcead2",
-   "body_hash": "389a83c1c337"
-  },
   "394556": {
    "msg_id": 17962,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "0e31d06a263f",
    "body_hash": "2c929f3ce816"
+  },
+  "394780": {
+   "msg_id": 18182,
+   "is_media": true,
+   "src_hash": "af775b508a11",
+   "body_hash": "39536a819500"
   }
  },
  "daily_clubs": {
