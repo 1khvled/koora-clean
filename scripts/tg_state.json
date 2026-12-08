@@ -1,8 +1,6 @@
 {
- "offside": 395170,
+ "offside": 395171,
  "seen": [
-  "b3a4e5b5ebd8",
-  "e4250621a82f",
   "9c3c15901429",
   "9ff75defdefb",
   "35c5389c076e",
@@ -300,13 +298,14 @@
   "4c091a607be4",
   "9111659a5ec8",
   "1b4e6da38b8c",
-  "564870b72365"
+  "564870b72365",
+  "837d9c7ee46a",
+  "d99e31949a7b"
  ],
  "seo_msg": 18482,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394869": 18272,
   "394870": 18273,
   "394871": 18274,
   "394872": 18275,
@@ -505,7 +504,8 @@
   "395167": 18486,
   "395168": 18487,
   "395169": 18488,
-  "395170": 18489
+  "395170": 18489,
+  "395171": 18490
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
+   "ok": 19,
    "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الثالث": 1796763698,
-  "لينارت كارل": 1796764758,
-  "لينارت": 1796764758,
   "كانت اسيست": 1796764754,
   "اسيست": 1796764754,
   "كادد التعادل": 1796764744,
@@ -725,15 +722,15 @@
   "القياسيه دون": 1796768498,
   "هزيمه علي": 1796768498,
   "دور المجموعات": 1796768498,
-  "بدوري ابطال": 1796768805,
+  "بدوري ابطال": 1796769710,
   "عليك الركض": 1796768491,
   "كثيرا والا": 1796768491,
   "سيضغط عليك": 1796768491,
   "الركض": 1796768491,
   "كثيرا": 1796768491,
   "سيضغط": 1796768491,
-  "اكثر اللاعبين": 1796768815,
-  "تسجيلا للاهداف": 1796768815,
+  "اكثر اللاعبين": 1796769710,
+  "تسجيلا للاهداف": 1796769710,
   "الدوريات الاوروبيه": 1796768815,
   "الخمسه الكبري": 1796768815,
   "ودوري ابطال": 1796768815,
@@ -753,11 +750,12 @@
   "الانديه الانجليزيه": 1796769384,
   "المسابقات الاوروبيه": 1796769384,
   "وتعرض لهزيمتين": 1796769384,
-  "كلتاهما امام": 1796769384
+  "كلتاهما امام": 1796769384,
+  "لويس سواريز": 1796769710,
+  "اللاعبين": 1796769710,
+  "تسجيلا": 1796769710
  },
  "match_glossary": {
-  "Elite Round": 1796659324.462615,
-  "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
   "Julián Quiñones": 1796666616.4290512,
   "Mateo Retegui": 1796666616.4290512,
@@ -805,7 +803,7 @@
   "Ollie Watkins": 1796682583.5925727,
   "Walid Al-Farraj": 1796688412.0324278,
   "Roshn League": 1796688155.1874897,
-  "Lionel Messi": 1796691106.7941146,
+  "Lionel Messi": 1796769715.2128675,
   "The Barcelona": 1796732822.8986797,
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
@@ -938,7 +936,7 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796769389.735969,
+  "UEFA Champions League": 1796769715.2128675,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
@@ -955,10 +953,11 @@
   "Jupp Heynckes": 1796768811.4209056,
   "Manchester City's": 1796769131.936254,
   "Sergio Agüero": 1796769131.936254,
-  "UEFA Cup": 1796769389.735969
+  "UEFA Cup": 1796769389.735969,
+  "Luis Suárez": 1796769715.2128675,
+  "Robert Lewandowski": 1796769715.2128675
  },
  "parent_en": {
-  "394858": "Second half underway in both matches  • The second half has started in both games.",
   "394859": "Official lineups: AEK Athens vs Galatasaray",
   "394862": "Aston Villa x Paris Saint-Germain: Official lineups",
   "394864": "Official lineups: Manchester United vs RB Leipzig",
@@ -1157,15 +1156,10 @@
   "395167": "Hansi Flick sets new Champions League win record  • Hansi Flick claimed 37 wins in his first 50 UEFA Champions League matches, breaking the ",
   "395168": "Europe's top scorers this season  • Raphinha leads the way with 26 goals across the top five European leagues and the UEFA Champions League.",
   "395169": "Erling Haaland makes Champions League history for Manchester City  • Erling Haaland reached 40 Champions League goals in just 44 matches to ",
-  "395170": "Barcelona's impressive home record against English clubs  • Barcelona have suffered only two home defeats against English clubs in European "
+  "395170": "Barcelona's impressive home record against English clubs  • Barcelona have suffered only two home defeats against English clubs in European ",
+  "395171": "Barcelona's all-time top scorers in the UEFA Champions League  • Lionel Messi: 120 goals. • Luis Suárez: 25 goals. • Raphinha: 24 goals. • R"
  },
  "sent_recent": {
-  "394869": {
-   "msg_id": 18272,
-   "is_media": true,
-   "src_hash": "cbe432bbfc94",
-   "body_hash": "2d3f885f6b7e"
-  },
   "394870": {
    "msg_id": 18273,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "1b4e6da38b8c",
    "body_hash": "564870b72365"
+  },
+  "395171": {
+   "msg_id": 18490,
+   "is_media": true,
+   "src_hash": "837d9c7ee46a",
+   "body_hash": "d99e31949a7b"
   }
  },
  "daily_clubs": {
