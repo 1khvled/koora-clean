@@ -1,24 +1,6 @@
 {
- "offside": 395049,
+ "offside": 395060,
  "seen": [
-  "a3e39bae8d8d",
-  "148e17b91127",
-  "19a3c6dc8050",
-  "b25b35595d05",
-  "4eba0418ec54",
-  "63256d2858e9",
-  "64a460ccc6cd",
-  "105f05b9be11",
-  "41ca0f2de8de",
-  "9d589736bf54",
-  "2a467408c87d",
-  "32087d55b0af",
-  "fb9d5abd0dac",
-  "0188354b79ef",
-  "eb0f06c955d0",
-  "59426c9b24b1",
-  "6ddd224a4087",
-  "045782e106d3",
   "76f6981c4022",
   "f5410d8a7a08",
   "324b62fc751b",
@@ -300,22 +282,30 @@
   "7e2d4b0a8cc5",
   "24bd46e92df0",
   "89cd24746a9d",
-  "8c76b35824ee"
+  "8c76b35824ee",
+  "b0e35ef5f461",
+  "568e0fffbb6c",
+  "95c9cf5a254b",
+  "287a069b58ef",
+  "0f6118fafd48",
+  "d4b23ceea848",
+  "d2ba34645dee",
+  "8d73f20eef20",
+  "0048b268d893",
+  "cd1df4f354f0",
+  "57ae64df05e5",
+  "d996ca7d0c9c",
+  "c376bb774ab6",
+  "0301bb9113f6",
+  "02dcc63a4c01",
+  "e9a4d3e0f557",
+  "619b7c8f0df0",
+  "ce2627fe5b2a"
  ],
- "seo_msg": 18394,
+ "seo_msg": 18416,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394784": 18186,
-  "394785": 18187,
-  "394786": 18189,
-  "394787": 18190,
-  "394788": 18192,
-  "394789": 18193,
-  "394790": 18196,
-  "394791": 18197,
-  "394792": 18198,
-  "394793": 18199,
   "394794": 18200,
   "394798": 18201,
   "394799": 18202,
@@ -505,7 +495,17 @@
   "395046": 18402,
   "395047": 18403,
   "395048": 18404,
-  "395049": 18405
+  "395049": 18405,
+  "395050": 18406,
+  "395051": 18407,
+  "395052": 18408,
+  "395053": 18409,
+  "395054": 18410,
+  "395056": 18411,
+  "395057": 18412,
+  "395058": 18413,
+  "395059": 18414,
+  "395060": 18415
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 16
+   "ok": 43,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
+   "ok": 17,
    "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,34 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بدايه المباريات": 1796760238,
-  "عامر الخوذيري": 1796762640,
-  "سبوتيفاي كامب": 1796760238,
-  "احمد البلوشي": 1796760238,
-  "فراس البريكان": 1796760151,
-  "البريكان": 1796760151,
-  "حضور الغايبان": 1796760143,
-  "الغايبان": 1796760143,
-  "امكانيه استغلال": 1796760137,
-  "هذه احدي": 1796760137,
-  "الاسلحه التي": 1796760137,
-  "سنحاول استخدامها": 1796760137,
-  "امكانيه": 1796760137,
-  "استغلال": 1796760137,
-  "الثثالثث الاهلي": 1796760118,
-  "الثثالثث": 1796760118,
-  "نكون محظوظين": 1796760111,
-  "مثل المره": 1796760111,
-  "عندما واجهنا": 1796760111,
-  "وحققنا الفوز": 1796760111,
-  "اتمني": 1796760111,
-  "رجل المباراه": 1796760106,
-  "المباراه": 1796760106,
-  "زلاتكو": 1796760106,
-  "تريبيتش": 1796760106,
-  "هيروكي ايتو": 1796760713,
-  "هيروكي": 1796760713,
-  "عررضييهه انزوو": 1796760416,
   "عررضييهه": 1796763414,
   "انزوو": 1796761890,
   "يبعددها": 1796762473,
@@ -590,7 +562,7 @@
   "الررابع الاهلي": 1796760997,
   "الررابع": 1796760997,
   "ميونيخ": 1796764740,
-  "بالكامل": 1796764103,
+  "بالكامل": 1796765033,
   "يينفذذ": 1796761977,
   "ركنيه": 1796760752,
   "للبارسسا": 1796760748,
@@ -602,7 +574,7 @@
   "هويلوند": 1796761510,
   "راسموس هويلوند": 1796761510,
   "راسموس": 1796761510,
-  "بعيده": 1796761449,
+  "بعيده": 1796764961,
   "سافونوف يتصدي": 1796761354,
   "سافونوف": 1796761354,
   "يتصدي": 1796761354,
@@ -643,7 +615,7 @@
   "بالاول": 1796762348,
   "لووبيزز": 1796762325,
   "ممجهودد خييالي": 1796762266,
-  "ممجهودد": 1796762266,
+  "ممجهودد": 1796764956,
   "خييالي": 1796762266,
   "ادديمي": 1796762266,
   "الهجممهه": 1796762266,
@@ -752,12 +724,38 @@
   "تصصوويبه": 1796764677,
   "ررافاا": 1796764677,
   "خطييره بججانب": 1796764670,
-  "بججانب": 1796764670,
-  "قبل قليل": 1796764632
+  "بججانب": 1796764956,
+  "قبل قليل": 1796764632,
+  "الدقيقه": 1796765206,
+  "يسسدد ضضعيفهه": 1796765008,
+  "يسسدد": 1796765008,
+  "ضضعيفهه": 1796765008,
+  "وتغططييه": 1796765008,
+  "الددفاعع": 1796765008,
+  "جاكسون": 1796764985,
+  "اديميي ضاعتت": 1796764984,
+  "اديميي": 1796764984,
+  "ضاعتت": 1796764984,
+  "اديمي": 1796764961,
+  "بعيده اديمي": 1796764961,
+  "ممجهودد ججبارر": 1796764956,
+  "وييهددرها بججانب": 1796764956,
+  "ججبارر": 1796764956,
+  "وييهددرها": 1796764956,
+  "اديمي فرصصهه": 1796764947,
+  "فرصصهه": 1796764947,
+  "باريش": 1796764917,
+  "ايك اثينا": 1796764917,
+  "باريش البير": 1796764917,
+  "دافينسون سانشيز": 1796764917,
+  "اثينا": 1796764917,
+  "البير": 1796764917,
+  "ايك اثيينا": 1796764894,
+  "باريش يلماز": 1796764894,
+  "اثيينا": 1796764894,
+  "يلماز": 1796764894
  },
  "match_glossary": {
-  "Alex Baena": 1796592722.568353,
-  "Ardon Jashari": 1796593288.3707395,
   "Giovanni Fabbian": 1796593288.3707395,
   "Late Marseille": 1796593647.2691677,
   "Pierre-Emile Højbjerg": 1796593613.506374,
@@ -844,7 +842,7 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796763729.25613,
+  "Manchester City": 1796765207.2071395,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
@@ -903,7 +901,7 @@
   "Slavia Prague": 1796764783.0618784,
   "Aston Villa": 1796763351.2799692,
   "Paris Saint-Germain": 1796762607.6921701,
-  "AEK Athens": 1796761992.9577687,
+  "AEK Athens": 1796764938.1956778,
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796761340.9565532,
@@ -955,18 +953,11 @@
   "Slavia Prague's": 1796763825.7588034,
   "Aleksandar Pavlović": 1796764783.0618784,
   "Lennart Karl": 1796764783.0618784,
-  "Mathys Tel": 1796764741.4097598
+  "Mathys Tel": 1796764741.4097598,
+  "Barış Yılmaz": 1796764938.1956778,
+  "Davinson Sánchez": 1796764938.1956778
  },
  "parent_en": {
-  "394776": "Al-Hilal edge Al-Ain in AFC Champions League Elite  • Al-Hilal 1-0 Al-Ain. ⚽ Ollie Watkins scored for Al-Hilal.",
-  "394779": "Walid Al-Farraj highlights Al-Ittihad impact  • Walid Al-Farraj stated that Al-Ittihad boast the most influential stands in the league, acco",
-  "394780": "Walid Al-Farraj demands urgent changes at Al-Ittihad  • Walid Al-Farraj questioned the club's decline between 2025 and 2026, insisting that ",
-  "394781": "Lionel Messi on his future plans  • Lionel Messi admitted that at this stage of his career he has to take things year by year and rediscover",
-  "394782": "Lionel Messi: \"The second half of the year was extremely difficult for me due to personal circumstances. I could not focus 100% on football,",
-  "394784": "Lionel Messi opens up on personal struggles  • Lionel Messi admits he fell short of his best form physically and technically. • Frequent tri",
-  "394785": "Raphinha outscores Europe's top leagues  • Raphinha has scored more league goals this season than 61 of the 96 teams across Europe's top fiv",
-  "394786": "Declan Rice signs new Arsenal contract  • Declan Rice has officially signed a contract extension with Arsenal running until June 2031.",
-  "394787": "Florentino Pérez undergoes surgery  • Florentino Pérez suffered an Achilles tendon rupture and underwent successful surgery.",
   "394788": "Barcelona squad announced for Manchester City clash  • The Barcelona squad has been named for the upcoming match against Manchester City.",
   "394789": "Moisés Caicedo takes Premier League player of the round  • Moisés Caicedo was named the best player in round 14 of the Premier League.",
   "394790": "Ezri Konsa looks ahead to Real Madrid clash  • Ezri Konsa said these are the games you want to play in and believes their past results again",
@@ -1157,69 +1148,18 @@
   "395046": "Doku nearly equalizes but García denies him  • Doku came close to scoring an equalizer, but García pulled off a crucial save.",
   "395047": "Haaland assist  • The assist was provided by Haaland.",
   "395048": "Bayern Munich extend lead against Slavia Prague  • ⚽️ Lennart Karl scored the second goal for Bayern Munich in the 49th minute, assisted by ",
-  "395049": "Easy for Doku"
+  "395049": "Easy for Doku",
+  "395050": "Galatasaray take 2-1 lead against AEK Athens  • Barış Yılmaz scored the second goal for Galatasaray against AEK Athens to make it 2-1.",
+  "395051": "Galatasaray take 2-1 lead against AEK Athens  • 49th minute: Barış Yılmaz scored Galatasaray's second goal, assisted by Davinson Sánchez [2-",
+  "395052": "Adeyemi missed chance",
+  "395053": "Brilliant effort wasted wide  • Great individual work ended with a shot just wide of the post.",
+  "395054": "Adeyemi shot goes wide",
+  "395056": "Jackson missed the second goal",
+  "395057": "Weak shot blocked by the defense  • A weak shot was attempted and easily covered by the defense.",
+  "395059": "Galatasaray score their second goal  • The build-up and finish for Galatasaray's second goal.",
+  "395060": "Barcelona lead Manchester City at the hour mark  • Barcelona 1 - 0 Manchester City in the 60th minute."
  },
  "sent_recent": {
-  "394784": {
-   "msg_id": 18186,
-   "is_media": true,
-   "src_hash": "57fa3416611a",
-   "body_hash": "1ff37782eef2"
-  },
-  "394785": {
-   "msg_id": 18187,
-   "is_media": true,
-   "src_hash": "c6219ee34c2a",
-   "body_hash": "2c86205d8670"
-  },
-  "394786": {
-   "msg_id": 18189,
-   "is_media": true,
-   "src_hash": "11b2b2f5cd3a",
-   "body_hash": "f17e714be386"
-  },
-  "394787": {
-   "msg_id": 18190,
-   "is_media": true,
-   "src_hash": "c159e3d0b49d",
-   "body_hash": "0d00a8c90cd1"
-  },
-  "394788": {
-   "msg_id": 18192,
-   "is_media": true,
-   "src_hash": "4e3e5d75e456",
-   "body_hash": "f886596655f2"
-  },
-  "394789": {
-   "msg_id": 18193,
-   "is_media": true,
-   "src_hash": "67866887bdfa",
-   "body_hash": "1b3b7c1c6986"
-  },
-  "394790": {
-   "msg_id": 18196,
-   "is_media": true,
-   "src_hash": "20399a978e3f",
-   "body_hash": "c6ca8dc428c6"
-  },
-  "394791": {
-   "msg_id": 18197,
-   "is_media": true,
-   "src_hash": "5e76102ae225",
-   "body_hash": "126f1119da2a"
-  },
-  "394792": {
-   "msg_id": 18198,
-   "is_media": true,
-   "src_hash": "2281060f50c0",
-   "body_hash": "989c2dcc0916"
-  },
-  "394793": {
-   "msg_id": 18199,
-   "is_media": true,
-   "src_hash": "0c4bfb32a539",
-   "body_hash": "bcf0221d0702"
-  },
   "394794": {
    "msg_id": 18200,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "89cd24746a9d",
    "body_hash": "8c76b35824ee"
+  },
+  "395050": {
+   "msg_id": 18406,
+   "is_media": false,
+   "src_hash": "b0e35ef5f461",
+   "body_hash": "568e0fffbb6c"
+  },
+  "395051": {
+   "msg_id": 18407,
+   "is_media": true,
+   "src_hash": "95c9cf5a254b",
+   "body_hash": "287a069b58ef"
+  },
+  "395052": {
+   "msg_id": 18408,
+   "is_media": false,
+   "src_hash": "0f6118fafd48",
+   "body_hash": "d4b23ceea848"
+  },
+  "395053": {
+   "msg_id": 18409,
+   "is_media": false,
+   "src_hash": "d2ba34645dee",
+   "body_hash": "8d73f20eef20"
+  },
+  "395054": {
+   "msg_id": 18410,
+   "is_media": true,
+   "src_hash": "0048b268d893",
+   "body_hash": "cd1df4f354f0"
+  },
+  "395056": {
+   "msg_id": 18411,
+   "is_media": true,
+   "src_hash": "57ae64df05e5",
+   "body_hash": "d996ca7d0c9c"
+  },
+  "395057": {
+   "msg_id": 18412,
+   "is_media": false,
+   "src_hash": "c376bb774ab6",
+   "body_hash": "0301bb9113f6"
+  },
+  "395058": {
+   "msg_id": 18413,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395059": {
+   "msg_id": 18414,
+   "is_media": true,
+   "src_hash": "02dcc63a4c01",
+   "body_hash": "e9a4d3e0f557"
+  },
+  "395060": {
+   "msg_id": 18415,
+   "is_media": false,
+   "src_hash": "619b7c8f0df0",
+   "body_hash": "ce2627fe5b2a"
   }
  },
  "daily_clubs": {
