@@ -1,18 +1,6 @@
 {
- "offside": 394856,
+ "offside": 394865,
  "seen": [
-  "8ac8186b953e",
-  "0a00c6821098",
-  "aff9955f2324",
-  "202df643874c",
-  "18dcfb781db6",
-  "901d1919837e",
-  "bd2947b4fd2c",
-  "44fcb39080d6",
-  "e95dffbb35ce",
-  "883139773ee5",
-  "49f278232b3f",
-  "9faa96a7c49b",
   "e9a1665e22ae",
   "a7303456e405",
   "fd22b9767740",
@@ -300,18 +288,24 @@
   "2ea4b9ed60ab",
   "cb75f1f74aa9",
   "c1aad9acb6d0",
-  "d111133a5cab"
+  "d111133a5cab",
+  "eb37c9f751bd",
+  "7c2a4b8a0db8",
+  "8d0928a623cf",
+  "79fa5554dea9",
+  "795f636e24e4",
+  "9720b5d2a41f",
+  "6cfc5a936164",
+  "90e1e43e2eeb",
+  "537829160249",
+  "8633400b37eb",
+  "de21f41e5638",
+  "09b9c30fda6f"
  ],
- "seo_msg": 18240,
+ "seo_msg": 18268,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394630": 18038,
-  "394631": 18039,
-  "394632": 18040,
-  "394633": 18041,
-  "394634": 18042,
-  "394635": 18043,
   "394636": 18044,
   "394637": 18045,
   "394638": 18046,
@@ -505,7 +499,13 @@
   "394853": 18258,
   "394854": 18259,
   "394855": 18260,
-  "394856": 18261
+  "394856": 18261,
+  "394857": 18262,
+  "394858": 18263,
+  "394859": 18264,
+  "394862": 18265,
+  "394864": 18266,
+  "394865": 18267
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 18
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 46
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
+   "ok": 33,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعاده": 1796682469,
-  "محمد جواد": 1796669195,
-  "الثالث السد": 1796669570,
-  "اكرمم عفيف": 1796669570,
-  "الثالث": 1796755028,
-  "اكرم عفيف": 1796669800,
-  "روبرتو فيرمينو": 1796670097,
-  "روبرتو": 1796670097,
   "الخامس": 1796670157,
   "الرابع": 1796670156,
   "باولو اوتافيو": 1796670130,
@@ -599,7 +591,7 @@
   "هبوطه الي": 1796681851,
   "درجه ادني": 1796681851,
   "تيليغراف": 1796681851,
-  "بدايه": 1796745701,
+  "بدايه": 1796755983,
   "المباراه": 1796682580,
   "لكنه يحسب": 1796682556,
   "اعتراضات كبييره": 1796682523,
@@ -746,22 +738,24 @@
   "سبيرتسيان": 1796755060,
   "عبد الله": 1796755007,
   "الرسميه لمواجهه": 1796755605,
-  "تشكيله": 1796755605,
-  "الرسميه": 1796755605,
+  "تشكيله": 1796756005,
+  "الرسميه": 1796756005,
   "لمواجهه": 1796755605,
   "هذا يعود": 1796755585,
   "الطاقم الطبي": 1796755585,
   "سيبدا": 1796755585,
   "الطاقم": 1796755585,
-  "الطبي": 1796755585
+  "الطبي": 1796755585,
+  "تشكيله الفريقين": 1796756005,
+  "الفريقين": 1796756005,
+  "سلافيا براغ": 1796756005,
+  "سلافيا": 1796756005,
+  "ايك اثينا": 1796755988,
+  "اثينا": 1796755988,
+  "للمباراتين": 1796755983,
+  "بالتتابع": 1796755983
  },
  "match_glossary": {
-  "Iñaki Williams": 1796576801.7964904,
-  "Brilliant Raya": 1796577135.080874,
-  "Carlos Espí": 1796577929.9542823,
-  "North London": 1796581909.2048984,
-  "Mohammed Kudus": 1796581588.0254176,
-  "Andrew Robertson": 1796581588.0254176,
   "Arda Güler": 1796577882.8074915,
   "Brilliant Mohammed Kudus": 1796577870.4220626,
   "Cristiano Ronaldo": 1796578334.5390146,
@@ -827,7 +821,7 @@
   "Kylian Mbappé's": 1796755592.727285,
   "Vinícius Júnior": 1796739095.5361555,
   "Dean Brennan": 1796637088.8543336,
-  "Manchester United": 1796650021.898272,
+  "Manchester United": 1796756002.260227,
   "Mike Keegan": 1796644603.6550758,
   "Public Investment Fund": 1796644603.6550758,
   "The Qataris": 1796644603.6550758,
@@ -955,15 +949,15 @@
   "Christopher Askildsen": 1796755053.852903,
   "Henrik Bjørda": 1796755053.852903,
   "Jerino Schakkin": 1796755053.852903,
-  "Shabab Al-Ahli": 1796755029.1748338
+  "Shabab Al-Ahli": 1796755029.1748338,
+  "Bayern Munich": 1796756007.229775,
+  "Slavia Prague": 1796756007.229775,
+  "Aston Villa": 1796755997.22015,
+  "Paris Saint-Germain": 1796755997.22015,
+  "AEK Athens": 1796755990.0123653,
+  "Klopp Bruges": 1796755979.896888
  },
  "parent_en": {
-  "394630": "José Mourinho on the La Liga title race  • José Mourinho suggested the title race might have been over before it even started.",
-  "394631": "José Mourinho vows title fight until the end  • José Mourinho confirmed the team will keep fighting for the La Liga title until it is mathem",
-  "394632": "José Mourinho questions referee after match  • José Mourinho claimed the referee may have been instructed not to book Berenguer before he co",
-  "394633": "José Mourinho slams refereeing after red card decision  • José Mourinho described the decision to send off Tchouaméni as very naive. • He cl",
-  "394634": "José Mourinho speaks out on truth and peace  • José Mourinho stated that some people prefer to live in a false and corrupt peace, while he p",
-  "394635": "Abde Ezzalzouli reacts to historic six-goal haul  • Abde Ezzalzouli: \"I feel euphoric and exhausted, I can't even think right now, but what ",
   "394636": "José Mourinho slams lack of respect for Real Madrid  • José Mourinho claimed there is no respect for Real Madrid in the country and describe",
   "394637": "Mourinho uncertain on Mbappé fitness  • José Mourinho stated that Kylian Mbappé's appearance against Arsenal depends on his physical conditi",
   "394638": "Real Madrid spends time with ten players, outpacing Barcelona's 11 over four years  • José Mourinho calls it unbelievable.",
@@ -1157,45 +1151,15 @@
   "394853": "Al Ahli 1-0 Al Ahli Dubai  ⚽ Edward Spertsyan scored the first goal in the 17th minute for Al Ahli against Al Ahli Dubai.",
   "394854": "José Mourinho speaks ahead of tomorrow  • José Mourinho said Kylian Mbappé's starting status depends on him and the medical staff, while ref",
   "394855": "Barcelona starting lineup announced  • Barcelona released their official starting lineup to face Manchester City.",
-  "394856": "Manchester City starting lineup announced  • Manchester City announced their official starting lineup to face Barcelona."
+  "394856": "Manchester City starting lineup announced  • Manchester City announced their official starting lineup to face Barcelona.",
+  "394857": "Napoli vs Klopp Bruges lineups confirmed",
+  "394858": "Second half underway in both matches  • The second half has started in both games.",
+  "394859": "Official lineups: AEK Athens vs Galatasaray",
+  "394862": "Aston Villa x Paris Saint-Germain: Official lineups",
+  "394864": "Official lineups: Manchester United vs RB Leipzig",
+  "394865": "Bayern Munich vs Slavia Prague lineups confirmed"
  },
  "sent_recent": {
-  "394630": {
-   "msg_id": 18038,
-   "is_media": true,
-   "src_hash": "92bbc2dc7638",
-   "body_hash": "c166bbaedffe"
-  },
-  "394631": {
-   "msg_id": 18039,
-   "is_media": true,
-   "src_hash": "0208ead9cdcc",
-   "body_hash": "f6ebfaf90660"
-  },
-  "394632": {
-   "msg_id": 18040,
-   "is_media": true,
-   "src_hash": "1c37ae0c87a9",
-   "body_hash": "7b809b26feda"
-  },
-  "394633": {
-   "msg_id": 18041,
-   "is_media": true,
-   "src_hash": "510e88e1a359",
-   "body_hash": "79979c9fde22"
-  },
-  "394634": {
-   "msg_id": 18042,
-   "is_media": true,
-   "src_hash": "36000692955a",
-   "body_hash": "237742f8f5d5"
-  },
-  "394635": {
-   "msg_id": 18043,
-   "is_media": true,
-   "src_hash": "3a7fc44e16a1",
-   "body_hash": "735adc4ba776"
-  },
   "394636": {
    "msg_id": 18044,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "c1aad9acb6d0",
    "body_hash": "d111133a5cab"
+  },
+  "394857": {
+   "msg_id": 18262,
+   "is_media": true,
+   "src_hash": "eb37c9f751bd",
+   "body_hash": "7c2a4b8a0db8"
+  },
+  "394858": {
+   "msg_id": 18263,
+   "is_media": false,
+   "src_hash": "8d0928a623cf",
+   "body_hash": "79fa5554dea9"
+  },
+  "394859": {
+   "msg_id": 18264,
+   "is_media": true,
+   "src_hash": "795f636e24e4",
+   "body_hash": "9720b5d2a41f"
+  },
+  "394862": {
+   "msg_id": 18265,
+   "is_media": true,
+   "src_hash": "6cfc5a936164",
+   "body_hash": "90e1e43e2eeb"
+  },
+  "394864": {
+   "msg_id": 18266,
+   "is_media": true,
+   "src_hash": "537829160249",
+   "body_hash": "8633400b37eb"
+  },
+  "394865": {
+   "msg_id": 18267,
+   "is_media": true,
+   "src_hash": "de21f41e5638",
+   "body_hash": "09b9c30fda6f"
   }
  },
  "daily_clubs": {
