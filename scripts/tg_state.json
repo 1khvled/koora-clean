@@ -1,10 +1,6 @@
 {
- "offside": 394872,
+ "offside": 394874,
  "seen": [
-  "d26bb1f1abcf",
-  "83d0d185146b",
-  "097703a4b668",
-  "6b79946aa341",
   "d58d8e8df18d",
   "81856f923167",
   "132b5c1cdca1",
@@ -300,14 +296,16 @@
   "58ea7cf69d06",
   "f5d865fb7287",
   "8dc7be7193c7",
-  "a53f6a0672c9"
+  "a53f6a0672c9",
+  "6f522e486fe9",
+  "9293c4ad1347",
+  "2739fae87f73",
+  "6796fec38d7b"
  ],
  "seo_msg": 18268,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394643": 18054,
-  "394644": 18055,
   "394645": 18056,
   "394646": 18057,
   "394647": 18058,
@@ -505,7 +503,9 @@
   "394869": 18272,
   "394870": 18273,
   "394871": 18274,
-  "394872": 18275
+  "394872": 18275,
+  "394873": 18276,
+  "394874": 18277
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 35,
-   "fail": 19
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 29,
+   "ok": 31,
    "fail": 24
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قرعه الدور": 1796670447,
   "تقام مباريات": 1796670447,
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
@@ -753,7 +752,8 @@
   "قوتهم فيها": 1796756242,
   "ستيف سولفيت": 1796757147,
   "سولفيت": 1796757147,
-  "التعادل صباح": 1796757128
+  "التعادل صباح": 1796757128,
+  "الثالثث": 1796757655
  },
  "match_glossary": {
   "Luis Suárez": 1796578334.5390146,
@@ -958,8 +958,6 @@
   "Steff Solveit": 1796757170.6621501
  },
  "parent_en": {
-  "394643": "Dean Brennan eyes Manchester United cup tie  • Dean Brennan, the Barnet manager, said everyone would want to face Manchester United given th",
-  "394644": "Saudi consortium explores Manchester United takeover  • Mike Keegan reports that a Saudi consortium is exploring a bid to buy Manchester Uni",
   "394645": "Saudi consortium mulls Manchester United bid  • Mike Keegan reports that the Saudi alliance includes private and fund investors rather than ",
   "394646": "Glazers set massive asking price for Manchester United  • Ben Jacobs reports that the Glazer family could demand $8 billion to sell Manchest",
   "394647": "Leny Yoro ruled out for weeks  • Leny Yoro will miss several weeks due to injury, according to Nathan Salt of the Daily Mail.",
@@ -1157,21 +1155,11 @@
   "394869": "Al Ahli lead Shabab Al Ahli at half-time  • Eduard Spertsyan scored, assisted by Ivan Toney, as Al Ahli lead Shabab Al Ahli 1-0 at half-time",
   "394870": "Sabah 2-2 Villarreal",
   "394871": "Steff Solveit",
-  "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2."
+  "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2.",
+  "394873": "Kamal's second goal of the morning",
+  "394874": "Villarreal 3-2  ⚽ Villarreal scored their third goal to lead 3-2."
  },
  "sent_recent": {
-  "394643": {
-   "msg_id": 18054,
-   "is_media": true,
-   "src_hash": "196e2cad7449",
-   "body_hash": "031a5eccd813"
-  },
-  "394644": {
-   "msg_id": 18055,
-   "is_media": true,
-   "src_hash": "ac17eb9db114",
-   "body_hash": "88a6e4078fd8"
-  },
   "394645": {
    "msg_id": 18056,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "8dc7be7193c7",
    "body_hash": "a53f6a0672c9"
+  },
+  "394873": {
+   "msg_id": 18276,
+   "is_media": true,
+   "src_hash": "6f522e486fe9",
+   "body_hash": "9293c4ad1347"
+  },
+  "394874": {
+   "msg_id": 18277,
+   "is_media": false,
+   "src_hash": "2739fae87f73",
+   "body_hash": "6796fec38d7b"
   }
  },
  "daily_clubs": {
