@@ -1,14 +1,6 @@
 {
- "offside": 394810,
+ "offside": 394814,
  "seen": [
-  "d0a11c235385",
-  "8c3dae2aea52",
-  "fca6cf5cdb53",
-  "883b32d7bed3",
-  "b2f3da340362",
-  "987008040ef6",
-  "26f32dbb128d",
-  "8ffd746d09df",
   "196e2cad7449",
   "031a5eccd813",
   "ac17eb9db114",
@@ -300,16 +292,20 @@
   "425bea2d3ef2",
   "8851ab957a71",
   "7bcbe3b7c6c6",
-  "697510f35c1e"
+  "697510f35c1e",
+  "825818e0f40a",
+  "73efbfce52ec",
+  "df895afc99e5",
+  "69d695cd52c9",
+  "6a291c2fea0c",
+  "062425663cca",
+  "s:487ba01fc987",
+  "467ba1f8c393"
  ],
- "seo_msg": 18194,
+ "seo_msg": 18216,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394581": 17988,
-  "394582": 17989,
-  "394583": 17990,
-  "394584": 17991,
   "394585": 17992,
   "394586": 17993,
   "394587": 17994,
@@ -505,7 +501,11 @@
   "394807": 18208,
   "394808": 18209,
   "394809": 18210,
-  "394810": 18211
+  "394810": 18211,
+  "394811": 18212,
+  "394812": 18213,
+  "394813": 18214,
+  "394814": 18215
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,60 +513,47 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 16
+   "ok": 38,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 28
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "الرسميه": 1796750593,
-  "الوصل": 1796664727,
-  "الاتحاد": 1796664727,
-  "المرشحون لجايزه": 1796658119,
-  "لاعب الجوله": 1796658119,
-  "الرابعه عشر": 1796658119,
-  "المرشحون": 1796658119,
-  "لجايزه": 1796658119,
-  "الجوله": 1796735496,
-  "بدايه المباراتين": 1796667704,
-  "اسيا للنخبه": 1796748707,
-  "الجوله السادسه": 1796748707,
-  "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796666614,
   "الشمال": 1796664494,
@@ -648,7 +635,7 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796748707,
+  "دوري ابطال": 1796752005,
   "ابطال": 1796748707,
   "للنخبه": 1796748707,
   "الهلاال": 1796682038,
@@ -738,7 +725,7 @@
   "بدايه المباراه": 1796745701,
   "فايكينغ": 1796747824,
   "فاينورد": 1796747824,
-  "صباح باكو": 1796747813,
+  "صباح باكو": 1796752005,
   "النصرر": 1796751409,
   "الغراافه": 1796751409,
   "عمرو سراج": 1796750264,
@@ -753,13 +740,22 @@
   "الاهلي": 1796750593,
   "ايوب العلوي": 1796751688,
   "العلوي": 1796751688,
-  "التعادل": 1796751688
+  "التعادل": 1796751688,
+  "محمد مبروكي": 1796752005,
+  "ليسي ارينا": 1796752005,
+  "علي التنفييذ": 1796752000,
+  "ياسين براهيمي": 1796752000,
+  "التنفييذ": 1796752000,
+  "ياسين": 1796752000,
+  "براهيمي": 1796752000,
+  "ركله حره": 1796751992,
+  "غير مباشره": 1796751992,
+  "للغرافه داخل": 1796751992,
+  "منطقه جزااء": 1796751992,
+  "مباشره": 1796751992,
+  "للغرافه": 1796751992
  },
  "match_glossary": {
-  "Mohamed Salah": 1796578605.2212718,
-  "San Mamés": 1796574732.3922775,
-  "Maximilian Beier": 1796574411.2269597,
-  "Tottenham Hotspur": 1796582347.4821415,
   "Unai Simón": 1796577482.963352,
   "Kiernan Dewsbury-Hall": 1796572596.9804487,
   "Nico Williams": 1796572171.1975434,
@@ -949,19 +945,19 @@
   "Jude Bellingham": 1796737596.7157595,
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
-  "Sabah Baku": 1796747816.6310496,
-  "Al-Nassr": 1796751718.811712,
-  "Al-Gharafa": 1796751718.811712,
+  "Sabah Baku": 1796752007.2329946,
+  "Al-Nassr": 1796751996.3066938,
+  "Al-Gharafa": 1796751996.3066938,
   "Amr Saraj": 1796750301.2280414,
   "Amr Abdel Fattah": 1796750218.1883757,
   "Al-Ahli Saudi": 1796750598.1147826,
-  "Ayub Al-Alawi": 1796751718.811712
+  "Ayub Al-Alawi": 1796751718.811712,
+  "Nawfal Bachi": 1796752007.2329946,
+  "Lyse Arena": 1796752007.2329946,
+  "Mohamed Mabrouki": 1796752007.2329946,
+  "Yacine Brahimi": 1796752001.1767528
  },
  "parent_en": {
-  "394580": "AC Milan 1-0 Parma full-time  • Ardon Jashari scored for AC Milan. • Giovanni Fabbian scored a goal and was sent off.",
-  "394581": "Penalty for Atlético Madrid",
-  "394582": "Late Marseille winner against Nice  • Pierre-Emile Højbjerg scored in the 90+4th minute to give Marseille a 1-0 lead against Nice.",
-  "394583": "Jonathan David wins the ball  • Jonathan David won possession.",
   "394584": "Grimaldo misses a chance",
   "394585": "Grimaldo misses a chance  • Grimaldo missed a chance for Late Marseille",
   "394586": "Referee may review the decision",
@@ -1157,33 +1153,13 @@
   "394807": "Al-Ahli Saudi starting lineup announced",
   "394808": "Al-Gharafa 1-1 Al-Nassr  ⚽ Al-Gharafa scored their first goal to level the match at 1-1.",
   "394809": "Ayoub El Kaabi  • Ayoub El Kaabi.",
-  "394810": "Al-Gharafa equalize against Al-Nassr  ⚽ Ayub Al-Alawi scored the 72nd-minute goal for Al-Gharafa to make it 1-1."
+  "394810": "Al-Gharafa equalize against Al-Nassr  ⚽ Ayub Al-Alawi scored the 72nd-minute goal for Al-Gharafa to make it 1-1.",
+  "394811": "Al-Gharafa indirect free-kick inside the Al-Nassr box",
+  "394812": "Yacine Brahimi steps up to take the free-kick",
+  "394813": "Champions League matches kick off  • Villarreal face Sabah Baku at Estadio de la Ceramica on beIN SPORTS 4, with commentary by Nawfal Bachi.",
+  "394814": "It's far away."
  },
  "sent_recent": {
-  "394581": {
-   "msg_id": 17988,
-   "is_media": false,
-   "src_hash": "657f007fb863",
-   "body_hash": "f7449b5549d5"
-  },
-  "394582": {
-   "msg_id": 17989,
-   "is_media": true,
-   "src_hash": "c772a7285cc0",
-   "body_hash": "e97c6b8c3118"
-  },
-  "394583": {
-   "msg_id": 17990,
-   "is_media": false,
-   "src_hash": "56ae47628aad",
-   "body_hash": "334374f59783"
-  },
-  "394584": {
-   "msg_id": 17991,
-   "is_media": false,
-   "src_hash": "0533d5261f0e",
-   "body_hash": "17e0e93b0381"
-  },
   "394585": {
    "msg_id": 17992,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "7bcbe3b7c6c6",
    "body_hash": "697510f35c1e"
+  },
+  "394811": {
+   "msg_id": 18212,
+   "is_media": false,
+   "src_hash": "825818e0f40a",
+   "body_hash": "73efbfce52ec"
+  },
+  "394812": {
+   "msg_id": 18213,
+   "is_media": false,
+   "src_hash": "df895afc99e5",
+   "body_hash": "69d695cd52c9"
+  },
+  "394813": {
+   "msg_id": 18214,
+   "is_media": true,
+   "src_hash": "6a291c2fea0c",
+   "body_hash": "062425663cca"
+  },
+  "394814": {
+   "msg_id": 18215,
+   "is_media": false,
+   "src_hash": "s:487ba01fc987",
+   "body_hash": "467ba1f8c393"
   }
  },
  "daily_clubs": {
