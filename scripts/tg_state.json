@@ -1,20 +1,6 @@
 {
- "offside": 394874,
+ "offside": 394882,
  "seen": [
-  "d58d8e8df18d",
-  "81856f923167",
-  "132b5c1cdca1",
-  "bcd13131fcda",
-  "2c67505c4b5d",
-  "d4092c5844a8",
-  "b969b3766bbf",
-  "fdbf97122341",
-  "c7e6b4e6b7fe",
-  "3949ceb0e510",
-  "00b17c97feca",
-  "4d67774c4d71",
-  "a3526702c9ae",
-  "6ed563a2cce6",
   "e045a68d572f",
   "e897b93fba2a",
   "ff162d10546f",
@@ -300,19 +286,26 @@
   "6f522e486fe9",
   "9293c4ad1347",
   "2739fae87f73",
-  "6796fec38d7b"
+  "6796fec38d7b",
+  "2ac031cd0a9e",
+  "ec946c7f10eb",
+  "78694cf3c336",
+  "29009412fd23",
+  "92a40b2896a2",
+  "bb0fae9188b3",
+  "bccbc7277d53",
+  "5244130c1a41",
+  "c0c67d946b61",
+  "7cde1dd34e04",
+  "58933bdead4b",
+  "cd69bcea8c13",
+  "a5bcd6612eaf",
+  "69e8ec9259f9"
  ],
  "seo_msg": 18268,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394645": 18056,
-  "394646": 18057,
-  "394647": 18058,
-  "394648": 18059,
-  "394649": 18060,
-  "394650": 18061,
-  "394651": 18063,
   "394652": 18064,
   "394653": 18065,
   "394654": 18066,
@@ -505,7 +498,14 @@
   "394871": 18274,
   "394872": 18275,
   "394873": 18276,
-  "394874": 18277
+  "394874": 18277,
+  "394875": 18278,
+  "394876": 18279,
+  "394877": 18280,
+  "394878": 18281,
+  "394880": 18282,
+  "394881": 18283,
+  "394882": 18284
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 20
+   "ok": 37,
+   "fail": 23
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 10,
-   "fail": 43
+   "ok": 11,
+   "fail": 44
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
+   "ok": 14,
    "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تقام مباريات": 1796670447,
-  "الدور الثالث": 1796670447,
-  "عطله نهايه": 1796670447,
-  "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796756829,
-  "ابطال": 1796748707,
-  "للنخبه": 1796748707,
-  "الهلاال": 1796682038,
-  "العيين": 1796682523,
-  "لكن يلغي": 1796682028,
-  "القووه الجوويه": 1796682016,
-  "القووه": 1796682016,
-  "الجوويه": 1796682016,
-  "السابع السدد": 1796682016,
-  "السابع": 1796682016,
-  "السادس": 1796681922,
-  "السد السادس": 1796681922,
   "كلاودينيو": 1796681882,
   "السادس السدد": 1796681870,
   "شكوك حول": 1796681857,
@@ -646,8 +629,8 @@
   "نتايجنا السابقه": 1796737588,
   "كانت جيده": 1796737588,
   "بدايه المباراه": 1796755007,
-  "فايكينغ": 1796754547,
-  "فاينورد": 1796754547,
+  "فايكينغ": 1796758112,
+  "فاينورد": 1796758112,
   "صباح باكو": 1796755057,
   "النصرر": 1796752673,
   "الغراافه": 1796752673,
@@ -753,13 +736,26 @@
   "ستيف سولفيت": 1796757147,
   "سولفيت": 1796757147,
   "التعادل صباح": 1796757128,
-  "الثالثث": 1796757655
+  "الثالثث": 1796757655,
+  "الثالث": 1796758428,
+  "الثالث كامل": 1796758428,
+  "فايكينج": 1796758428,
+  "الثالث كاملا": 1796758155,
+  "كاملا": 1796758155,
+  "جياني ستينسنس": 1796758112,
+  "جياني": 1796758112,
+  "ستينسنس": 1796758112,
+  "زلاتكو تريبيتش": 1796758112,
+  "الثالث فايكينغ": 1796758094,
+  "باب غايي": 1796758049,
+  "جورج ميكاوتادزي": 1796758049,
+  "ميكاوتادزي": 1796758049,
+  "باب غاي": 1796758039,
+  "اسيست ميكوتادزي": 1796758039,
+  "اسيست": 1796758039,
+  "ميكوتادزي": 1796758039
  },
  "match_glossary": {
-  "Luis Suárez": 1796578334.5390146,
-  "Robert Lewandowski": 1796578334.5390146,
-  "Trent Alexander-Arnold": 1796578328.6153848,
-  "Christian Kabasele": 1796583109.4687276,
   "Declan Rice": 1796737596.7157595,
   "Tottenham Stadium": 1796579271.5610178,
   "Williams Barnet": 1796579193.5077465,
@@ -955,16 +951,13 @@
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796756838.843043,
   "Ivan Toney": 1796756838.843043,
-  "Steff Solveit": 1796757170.6621501
+  "Steff Solveit": 1796757170.6621501,
+  "Gianni Stensnes": 1796758151.5243506,
+  "Zlatko Tripic": 1796758151.5243506,
+  "Pape Gueye": 1796758089.2646022,
+  "Georges Mikautadze": 1796758089.2646022
  },
  "parent_en": {
-  "394645": "Saudi consortium mulls Manchester United bid  • Mike Keegan reports that the Saudi alliance includes private and fund investors rather than ",
-  "394646": "Glazers set massive asking price for Manchester United  • Ben Jacobs reports that the Glazer family could demand $8 billion to sell Manchest",
-  "394647": "Leny Yoro ruled out for weeks  • Leny Yoro will miss several weeks due to injury, according to Nathan Salt of the Daily Mail.",
-  "394648": "Marcus Rashford returns to training  • Marcus Rashford has returned to full group training with Manchester United.",
-  "394649": "Rodri highlights defensive progress  • Rodri noted that the team has improved significantly in defense, becoming much more solid and allowin",
-  "394650": "Rodri responds to Mourinho  • Rodri stated that he respects all managers' opinions, but the team stays focused on themselves rather than out",
-  "394651": "Rodri rules out La Liga race being over  • Rodri insisted that the title race is far from over with the season still in December. • The midf",
   "394652": "Rodri praises Flick's squad management  • Rodri praised Flick as an exceptional manager for his handling of player minutes and squad managem",
   "394653": "Rodri: Focus on own work  • Rodri said they have enough work to focus on themselves rather than getting distracted by other clubs.",
   "394654": "Rodri: \"I'm like a father to Lamine Yamal, annoying him all day with my instructions.\"",
@@ -1157,51 +1150,16 @@
   "394871": "Steff Solveit",
   "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2.",
   "394873": "Kamal's second goal of the morning",
-  "394874": "Villarreal 3-2  ⚽ Villarreal scored their third goal to lead 3-2."
+  "394874": "Villarreal 3-2  ⚽ Villarreal scored their third goal to lead 3-2.",
+  "394875": "Pape Gueye goal  ⚽ Pape Gueye scored, assisted by Georges Mikautadze.",
+  "394876": "Villarreal extend lead against Sabah  • Pape Gueye scored the third goal for Villarreal in the 71st minute, assisted by Georges Mikautadze, ",
+  "394877": "Viking extend lead over Feyenoord  • Third goal for Viking against Feyenoord [3-1].",
+  "394878": "Gianni Stensnes",
+  "394880": "Viking 3-1 Feyenoord  • Viking scored their third goal against Feyenoord in the 77th minute. ⚽️ Gianni Stensnes scored, assisted by Zlatko T",
+  "394881": "Villarreal's third goal is complete",
+  "394882": "Viking third goal replay  • Full replay of the third Viking goal."
  },
  "sent_recent": {
-  "394645": {
-   "msg_id": 18056,
-   "is_media": true,
-   "src_hash": "bd89cedaf0ed",
-   "body_hash": "60c114a9cfa5"
-  },
-  "394646": {
-   "msg_id": 18057,
-   "is_media": true,
-   "src_hash": "702697e70b56",
-   "body_hash": "19db58a8be5e"
-  },
-  "394647": {
-   "msg_id": 18058,
-   "is_media": true,
-   "src_hash": "962209639b2a",
-   "body_hash": "a6b62fd5f9a6"
-  },
-  "394648": {
-   "msg_id": 18059,
-   "is_media": true,
-   "src_hash": "98dbdccc38cb",
-   "body_hash": "8d7ab8ee72ad"
-  },
-  "394649": {
-   "msg_id": 18060,
-   "is_media": true,
-   "src_hash": "d5efbf077e6e",
-   "body_hash": "aa454c62df46"
-  },
-  "394650": {
-   "msg_id": 18061,
-   "is_media": true,
-   "src_hash": "b4eeb8150b20",
-   "body_hash": "41d922edf649"
-  },
-  "394651": {
-   "msg_id": 18063,
-   "is_media": true,
-   "src_hash": "dec7d5fa2bda",
-   "body_hash": "16ce4503ae6e"
-  },
   "394652": {
    "msg_id": 18064,
    "is_media": true,
@@ -2359,6 +2317,48 @@
    "is_media": false,
    "src_hash": "2739fae87f73",
    "body_hash": "6796fec38d7b"
+  },
+  "394875": {
+   "msg_id": 18278,
+   "is_media": false,
+   "src_hash": "2ac031cd0a9e",
+   "body_hash": "ec946c7f10eb"
+  },
+  "394876": {
+   "msg_id": 18279,
+   "is_media": true,
+   "src_hash": "78694cf3c336",
+   "body_hash": "29009412fd23"
+  },
+  "394877": {
+   "msg_id": 18280,
+   "is_media": false,
+   "src_hash": "92a40b2896a2",
+   "body_hash": "bb0fae9188b3"
+  },
+  "394878": {
+   "msg_id": 18281,
+   "is_media": false,
+   "src_hash": "bccbc7277d53",
+   "body_hash": "5244130c1a41"
+  },
+  "394880": {
+   "msg_id": 18282,
+   "is_media": true,
+   "src_hash": "c0c67d946b61",
+   "body_hash": "7cde1dd34e04"
+  },
+  "394881": {
+   "msg_id": 18283,
+   "is_media": true,
+   "src_hash": "58933bdead4b",
+   "body_hash": "cd69bcea8c13"
+  },
+  "394882": {
+   "msg_id": 18284,
+   "is_media": true,
+   "src_hash": "a5bcd6612eaf",
+   "body_hash": "69e8ec9259f9"
   }
  },
  "daily_clubs": {
