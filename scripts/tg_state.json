@@ -1,10 +1,6 @@
 {
- "offside": 394803,
+ "offside": 394806,
  "seen": [
-  "510e88e1a359",
-  "79979c9fde22",
-  "36000692955a",
-  "237742f8f5d5",
   "3a7fc44e16a1",
   "735adc4ba776",
   "7ccf9e4473cd",
@@ -300,14 +296,16 @@
   "ef041cfd772c",
   "b7badc16bd4d",
   "fa1e5c2d237d",
-  "d28271230e56"
+  "d28271230e56",
+  "8771c1e4ebc5",
+  "6af6315e360c",
+  "46b39c0b3705",
+  "c6dcd4dc7f71"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394574": 17982,
-  "394576": 17983,
   "394577": 17984,
   "394578": 17985,
   "394579": 17986,
@@ -505,7 +503,9 @@
   "394799": 18202,
   "394800": 18203,
   "394801": 18204,
-  "394803": 18205
+  "394803": 18205,
+  "394804": 18206,
+  "394805": 18207
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 14
+   "ok": 40,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 11,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 27
   },
   "groq:openai/gpt-oss-20b": {
@@ -744,11 +744,15 @@
   "فاينورد": 1796747824,
   "صباح باكو": 1796747813,
   "النصرر": 1796749899,
-  "الغراافه": 1796749899
+  "الغراافه": 1796749899,
+  "عمرو سراج": 1796750264,
+  "النصر": 1796750264,
+  "الغرافه": 1796750264,
+  "علي عمرو": 1796750214,
+  "عبد الفتاح": 1796750214,
+  "الفتاح": 1796750214
  },
  "match_glossary": {
-  "Maximilian Pierre": 1796569114.9427235,
-  "Terrad Dedic": 1796569075.9440618,
   "Mattia Zaccagni": 1796572616.5588756,
   "Fisayo Dele-Bashiru": 1796571675.8879528,
   "Mohamed Salah": 1796578605.2212718,
@@ -945,12 +949,12 @@
   "Mikel Arteta": 1796739095.5361555,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796747816.6310496,
-  "Al-Nassr": 1796749903.5361497,
-  "Al-Gharafa": 1796749903.5361497
+  "Al-Nassr": 1796750301.2280414,
+  "Al-Gharafa": 1796750301.2280414,
+  "Amr Saraj": 1796750301.2280414,
+  "Amr Abdel Fattah": 1796750218.1883757
  },
  "parent_en": {
-  "394573": "Atlético Madrid edge ahead in seven-goal thriller  • ⚽️ Alex Baena scored the third goal for Atlético Madrid in the 64th minute, assisted by",
-  "394574": "Fourth goal for Atlético Madrid against Real Betis  • Fourth Atlético Madrid goal against Real Betis [4-4]",
   "394576": "La Liga Madness",
   "394577": "Julián Álvarez assist",
   "394578": "Atlético Madrid level against Real Betis  • 67th minute: Jonathan David scores to make it 4-4 for Atlético Madrid, assisted by Julián Álvare",
@@ -1148,21 +1152,11 @@
   "394799": "Official lineups announced for Villarreal x Sabah Baku",
   "394800": "Confirmed starting XIs for Viking and Feyenoord  • Viking and Feyenoord announced their starting line-ups.",
   "394801": "Al Gharafa 0-0 Al Nassr at halftime  • No goals in the first half of the AFC Champions League Elite match.",
-  "394803": "Al-Nassr concede opening goal against Al-Gharafa  • Al-Nassr trail Al-Gharafa 0-1 after conceding the first goal."
+  "394803": "Al-Nassr concede opening goal against Al-Gharafa  • Al-Nassr trail Al-Gharafa 0-1 after conceding the first goal.",
+  "394804": "Own goal conceded by Amr Abdel Fattah Surag  • Amr Abdel Fattah Surag scored an own goal.",
+  "394805": "Al-Nassr 1-0 Al-Gharafa  ⚽ Amr Saraj scored an own goal for Al-Nassr in the 50th minute."
  },
  "sent_recent": {
-  "394574": {
-   "msg_id": 17982,
-   "is_media": false,
-   "src_hash": "bda6ffe0e203",
-   "body_hash": "37cb35b06fdf"
-  },
-  "394576": {
-   "msg_id": 17983,
-   "is_media": false,
-   "src_hash": "a9591fe67b5a",
-   "body_hash": "d802ce87bdb6"
-  },
   "394577": {
    "msg_id": 17984,
    "is_media": false,
@@ -2350,6 +2344,18 @@
    "is_media": false,
    "src_hash": "fa1e5c2d237d",
    "body_hash": "d28271230e56"
+  },
+  "394804": {
+   "msg_id": 18206,
+   "is_media": false,
+   "src_hash": "8771c1e4ebc5",
+   "body_hash": "6af6315e360c"
+  },
+  "394805": {
+   "msg_id": 18207,
+   "is_media": true,
+   "src_hash": "46b39c0b3705",
+   "body_hash": "c6dcd4dc7f71"
   }
  },
  "daily_clubs": {
