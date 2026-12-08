@@ -1,8 +1,6 @@
 {
- "offside": 394787,
+ "offside": 394788,
  "seen": [
-  "b7e5ce923537",
-  "bc4881a6587e",
   "4cd5ecfc9ce3",
   "4c80d840f041",
   "7c2a3a1cfc34",
@@ -300,13 +298,14 @@
   "11b2b2f5cd3a",
   "f17e714be386",
   "c159e3d0b49d",
-  "0d00a8c90cd1"
+  "0d00a8c90cd1",
+  "4e3e5d75e456",
+  "f886596655f2"
  ],
  "seo_msg": 18173,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394562": 17968,
   "394563": 17969,
   "394564": 17970,
   "394565": 17971,
@@ -505,7 +504,8 @@
   "394784": 18186,
   "394785": 18187,
   "394786": 18189,
-  "394787": 18190
+  "394787": 18190,
+  "394788": 18192
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,10 +514,10 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 38,
-   "fail": 13
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 13,
+   "ok": 14,
    "fail": 45
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لخوض المباراه": 1796653738,
-  "كنت افضل": 1796653724,
-  "مباراه الغد": 1796653724,
   "مباراه": 1796653724,
   "ماغواير كان": 1796653717,
   "يودي بعض": 1796653717,
@@ -578,7 +575,7 @@
   "عندما": 1796654227,
   "الرسميه لمواجهه": 1796654499,
   "الشمال القطري": 1796654499,
-  "لمواجهه": 1796654499,
+  "لمواجهه": 1796732818,
   "يراقب": 1796654893,
   "وكيفن": 1796654893,
   "تشكيله الفريقين": 1796666594,
@@ -753,10 +750,12 @@
   "وتر اخيل": 1796727386,
   "واجري عمليه": 1796727386,
   "جراحيه ناجحه": 1796727386,
-  "فلورينتينو": 1796727386
+  "فلورينتينو": 1796727386,
+  "المستدعاه لمواجهه": 1796732818,
+  "قايمه": 1796732818,
+  "المستدعاه": 1796732818
  },
  "match_glossary": {
-  "Romano Floriani Mussolini": 1796569886.246561,
   "Borussia Dortmund": 1796582347.4821415,
   "Trai Hume": 1796572924.664164,
   "Ammar Dedic": 1796569621.8006406,
@@ -949,16 +948,16 @@
   "Yousuf Abdur-Razzaq": 1796670440.2927935,
   "Mohammed Camara": 1796670440.2927935,
   "Rayan Cherki": 1796681860.0105648,
-  "Manchester City": 1796681853.11721,
+  "Manchester City": 1796732822.8986797,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
   "Ollie Watkins": 1796682583.5925727,
   "Walid Al-Farraj": 1796688412.0324278,
   "Roshn League": 1796688155.1874897,
-  "Lionel Messi": 1796691106.7941146
+  "Lionel Messi": 1796691106.7941146,
+  "The Barcelona": 1796732822.8986797
  },
  "parent_en": {
-  "394561": "Third goal for Atlético Madrid against Real Betis  • Atlético Madrid scored their 3rd goal against Real Betis, making the score 3-2.",
   "394562": "Cucho Hernández",
   "394563": "Pablo Fornals assist  • Pablo Fornals provided an assist.",
   "394564": "Cucho Hernández nets third for Betis to edge Atlético 3-2  ⚽ Cucho Hernández scored the third goal for Real Betis at 51', assisted by Pablo ",
@@ -1157,15 +1156,10 @@
   "394784": "Lionel Messi opens up on personal struggles  • Lionel Messi admits he fell short of his best form physically and technically. • Frequent tri",
   "394785": "Raphinha outscores Europe's top leagues  • Raphinha has scored more league goals this season than 61 of the 96 teams across Europe's top fiv",
   "394786": "Declan Rice signs new Arsenal contract  • Declan Rice has officially signed a contract extension with Arsenal running until June 2031.",
-  "394787": "Florentino Pérez undergoes surgery  • Florentino Pérez suffered an Achilles tendon rupture and underwent successful surgery."
+  "394787": "Florentino Pérez undergoes surgery  • Florentino Pérez suffered an Achilles tendon rupture and underwent successful surgery.",
+  "394788": "Barcelona squad announced for Manchester City clash  • The Barcelona squad has been named for the upcoming match against Manchester City."
  },
  "sent_recent": {
-  "394562": {
-   "msg_id": 17968,
-   "is_media": false,
-   "src_hash": "265558c193dd",
-   "body_hash": "13f8b5fe77c8"
-  },
   "394563": {
    "msg_id": 17969,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c159e3d0b49d",
    "body_hash": "0d00a8c90cd1"
+  },
+  "394788": {
+   "msg_id": 18192,
+   "is_media": true,
+   "src_hash": "4e3e5d75e456",
+   "body_hash": "f886596655f2"
   }
  },
  "daily_clubs": {
