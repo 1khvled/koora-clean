@@ -1,8 +1,6 @@
 {
- "offside": 394795,
+ "offside": 394798,
  "seen": [
-  "3e2989c47a93",
-  "05268af6f72a",
   "02a96e14d351",
   "1f79930b9ce1",
   "96304acd6b5a",
@@ -300,13 +298,14 @@
   "0c4bfb32a539",
   "bcf0221d0702",
   "52603a6eff80",
-  "ac11dc2cb31e"
+  "ac11dc2cb31e",
+  "238d232e9524",
+  "5a612568f133"
  ],
  "seo_msg": 18194,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394569": 17977,
   "394570": 17978,
   "394571": 17979,
   "394572": 17980,
@@ -505,7 +504,8 @@
   "394791": 18197,
   "394792": 18198,
   "394793": 18199,
-  "394794": 18200
+  "394794": 18200,
+  "394798": 18201
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -514,14 +514,14 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 45
+   "fail": 46
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
+   "ok": 12,
    "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -568,8 +568,8 @@
   "لجايزه": 1796658119,
   "الجوله": 1796735496,
   "بدايه المباراتين": 1796667704,
-  "اسيا للنخبه": 1796682580,
-  "الجوله السادسه": 1796682580,
+  "اسيا للنخبه": 1796745701,
+  "الجوله السادسه": 1796745701,
   "علي سعيد": 1796659322,
   "احمد البلوشي": 1796659322,
   "جوليان كينيونيس": 1796666614,
@@ -620,7 +620,7 @@
   "يتوقع": 1796667408,
   "جاهزيه": 1796667408,
   "للمشاركه": 1796667408,
-  "حسن العيدروس": 1796667704,
+  "حسن العيدروس": 1796745701,
   "المملكه ارينا": 1796667704,
   "الجويه": 1796681882,
   "محمد كامارا": 1796668280,
@@ -652,7 +652,7 @@
   "الدور الثالث": 1796670447,
   "عطله نهايه": 1796670447,
   "الاسبوع الموافق": 1796670447,
-  "دوري ابطال": 1796682580,
+  "دوري ابطال": 1796745701,
   "ابطال": 1796670443,
   "للنخبه": 1796670443,
   "الهلاال": 1796682038,
@@ -675,7 +675,7 @@
   "هبوطه الي": 1796681851,
   "درجه ادني": 1796681851,
   "تيليغراف": 1796681851,
-  "بدايه": 1796681843,
+  "بدايه": 1796745701,
   "المباراه": 1796682580,
   "لكنه يحسب": 1796682556,
   "اعتراضات كبييره": 1796682523,
@@ -738,10 +738,10 @@
   "المباريات التي": 1796737588,
   "تريد خوضها": 1796737588,
   "نتايجنا السابقه": 1796737588,
-  "كانت جيده": 1796737588
+  "كانت جيده": 1796737588,
+  "بدايه المباراه": 1796745701
  },
  "match_glossary": {
-  "The Tyneside Derby": 1796569127.2785316,
   "Al-Bddyal": 1796569123.597603,
   "Serhou Guirassy's": 1796569114.9427235,
   "Serhou Guirassy": 1796574411.2269597,
@@ -885,7 +885,7 @@
   "Gustavo Fariola": 1796654896.3274844,
   "Al-Wasl": 1796666214.4420278,
   "Al-Ittihad": 1796688412.0324278,
-  "AFC Champions League": 1796682583.5925727,
+  "AFC Champions League": 1796745707.2152898,
   "Elite Round": 1796659324.462615,
   "Ali Saeed Al-Kaabi": 1796659324.462615,
   "Prince Mohammed": 1796659324.462615,
@@ -940,10 +940,10 @@
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
-  "Mikel Arteta": 1796739095.5361555
+  "Mikel Arteta": 1796739095.5361555,
+  "Jassim Stadium": 1796745707.2152898
  },
  "parent_en": {
-  "394568": "Real Betis extend lead against Atlético Madrid  • Nelson Deossa scored the fourth goal for Real Betis against Atlético Madrid in the 55th mi",
   "394569": "Milan open the scoring against Parma  • Ardon Jashari scored the first goal for Milan against Parma to make it 1-0.",
   "394570": "Atlético Madrid trail Real Betis  • Atlético Madrid scored their third goal against Real Betis to make it 3-4",
   "394571": "Álex Baena",
@@ -1142,15 +1142,10 @@
   "394791": "Ezri Konsa praises Jude Bellingham and Declan Rice  • Ezri Konsa stated that Jude Bellingham is one of the best midfielders in the world, if",
   "394792": "Real Madrid squad named for Arsenal clash  • Real Madrid announced their squad to face Arsenal.",
   "394793": "Mikel Arteta praises José Mourinho  • Mikel Arteta described José Mourinho as one of the greatest managers in football history and praised h",
-  "394794": "Mikel Arteta declines Vinícius Júnior comments  • Mikel Arteta refused to answer any questions about Vinícius Júnior ahead of the Real Madri"
+  "394794": "Mikel Arteta declines Vinícius Júnior comments  • Mikel Arteta refused to answer any questions about Vinícius Júnior ahead of the Real Madri",
+  "394798": "Match start: AFC Champions League Elite - Matchday 6  • Al Gharafa vs Al Nassr • beIN SPORTS 3 is broadcasting the match. • Hassan Al Aidaro"
  },
  "sent_recent": {
-  "394569": {
-   "msg_id": 17977,
-   "is_media": false,
-   "src_hash": "767e0ab6a410",
-   "body_hash": "640037820100"
-  },
   "394570": {
    "msg_id": 17978,
    "is_media": false,
@@ -2344,6 +2339,12 @@
    "is_media": true,
    "src_hash": "52603a6eff80",
    "body_hash": "ac11dc2cb31e"
+  },
+  "394798": {
+   "msg_id": 18201,
+   "is_media": true,
+   "src_hash": "238d232e9524",
+   "body_hash": "5a612568f133"
   }
  },
  "daily_clubs": {
