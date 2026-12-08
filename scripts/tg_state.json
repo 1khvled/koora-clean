@@ -1,26 +1,6 @@
 {
- "offside": 394940,
+ "offside": 394965,
  "seen": [
-  "08b260e466fa",
-  "6a4004f63c3c",
-  "6809208ab692",
-  "s:ca16e267167d",
-  "s:6c5116703e89",
-  "ec8ea5e6d438",
-  "4e9161c9575e",
-  "ac75dde77b8d",
-  "a4e741ef1105",
-  "042c91650c06",
-  "068a470916f7",
-  "5ee5aba3ab62",
-  "51eba4c8631d",
-  "3f6d54189cef",
-  "06bde87f1191",
-  "39480de01779",
-  "a3d5ff2e46e1",
-  "0e31d06a263f",
-  "2c929f3ce816",
-  "af775b508a11",
   "39536a819500",
   "8d239efbf02f",
   "8b65e4d5cfed",
@@ -300,22 +280,32 @@
   "b140d3a4c2a0",
   "09f7c188b7d6",
   "1c8e77a2df19",
-  "52fd8259b8e7"
+  "52fd8259b8e7",
+  "c830db3f0bae",
+  "357f7b411f3e",
+  "73aa307ec7c2",
+  "6e7190a5cf86",
+  "fde0464f273a",
+  "64d2c5461e62",
+  "bdcacd4ff187",
+  "494fbea38ce7",
+  "ea8122ebe2d6",
+  "de05b3e101eb",
+  "cae4d6f6a4a8",
+  "893713cef730",
+  "265abd4cd9e0",
+  "473a44b62a41",
+  "b4d5ccdd85ea",
+  "97d7849f0949",
+  "42a680d68d5c",
+  "1d47fb60efd1",
+  "aa3227564aa5",
+  "81595fa02dfb"
  ],
- "seo_msg": 18328,
+ "seo_msg": 18350,
  "last_promo": 1796732183.685029,
  "post_retry": {},
  "msgmap": {
-  "394705": 18119,
-  "394706": 18120,
-  "394708": 18123,
-  "394710": 18124,
-  "394711": 18125,
-  "394713": 18126,
-  "394714": 18127,
-  "394715": 18128,
-  "394716": 18129,
-  "394717": 18130,
   "394719": 18131,
   "394720": 18132,
   "394721": 18133,
@@ -505,7 +495,17 @@
   "394936": 18336,
   "394937": 18337,
   "394939": 18338,
-  "394940": 18339
+  "394940": 18339,
+  "394956": 18340,
+  "394957": 18341,
+  "394958": 18342,
+  "394959": 18343,
+  "394960": 18344,
+  "394961": 18345,
+  "394962": 18346,
+  "394963": 18347,
+  "394964": 18348,
+  "394965": 18349
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796732183.685029,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261208",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 21
+   "ok": 40,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 14,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
+   "ok": 14,
    "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,36 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الفتاح": 1796750214,
-  "تشكيله الاهلي": 1796750593,
-  "لمواجهه شباب": 1796750593,
-  "الاهلي الاماراتي": 1796750593,
-  "الاهلي": 1796761402,
-  "ايوب العلوي": 1796754286,
-  "العلوي": 1796751688,
-  "التعادل": 1796759202,
-  "محمد مبروكي": 1796752005,
-  "ليسي ارينا": 1796752005,
-  "علي التنفييذ": 1796752000,
-  "ياسين براهيمي": 1796752000,
-  "التنفييذ": 1796752000,
-  "ياسين": 1796752000,
-  "براهيمي": 1796752000,
-  "ركله حره": 1796751992,
-  "غير مباشره": 1796751992,
-  "للغرافه داخل": 1796751992,
-  "منطقه جزااء": 1796751992,
-  "مباشره": 1796751992,
-  "للغرافه": 1796751992,
-  "اسيسست انجيلو": 1796752350,
-  "اسيسست": 1796753002,
-  "انجيلو": 1796752592,
-  "جواو فيليكس": 1796752592,
-  "فيليكس": 1796752592,
-  "جول \r\n\r\nالثالث": 1796752673,
-  "ايوزي بيريز": 1796759935,
-  "ايوزي": 1796753236,
-  "بيريز": 1796753236,
   "انجيلو غابرييل": 1796752592,
   "كريستوفر اسكيلدسن": 1796759621,
   "كريستوفر": 1796753270,
@@ -639,7 +609,7 @@
   "سلافيا براغ": 1796760713,
   "سلافيا": 1796760713,
   "ايك اثينا": 1796755988,
-  "اثينا": 1796755988,
+  "اثينا": 1796761992,
   "للمباراتين": 1796755983,
   "بالتتابع": 1796755983,
   "مارك كوكوريلا": 1796756242,
@@ -728,8 +698,8 @@
   "هيروكي ايتو": 1796760713,
   "هيروكي": 1796760713,
   "عررضييهه انزوو": 1796760416,
-  "عررضييهه": 1796760416,
-  "انزوو": 1796760416,
+  "عررضييهه": 1796761869,
+  "انزوو": 1796761890,
   "يبعددها": 1796760757,
   "يقطع الكره": 1796760403,
   "الكره": 1796760403,
@@ -737,7 +707,7 @@
   "الررابع": 1796760997,
   "ميونيخ": 1796760792,
   "بالكامل": 1796760792,
-  "يينفذذ": 1796760757,
+  "يينفذذ": 1796761977,
   "ركنيه": 1796760752,
   "للبارسسا": 1796760748,
   "ييصوب وتصدي": 1796760741,
@@ -753,10 +723,39 @@
   "سافونوف": 1796761354,
   "يتصدي": 1796761354,
   "ييسد فوق": 1796761347,
-  "المرممي": 1796761347
+  "المرممي": 1796761347,
+  "فاول جانبي": 1796762005,
+  "جانبي": 1796762005,
+  "ييسدد": 1796761997,
+  "ييسدد سسهلهه": 1796761997,
+  "سسهلهه": 1796761997,
+  "لوكا يوفيتش": 1796761992,
+  "يوفيتش": 1796761992,
+  "يبعدها": 1796761977,
+  "ييسدد وتصصطدم": 1796761965,
+  "باييووب وتذذهب": 1796761965,
+  "وتصصطدم": 1796761965,
+  "باييووب": 1796761965,
+  "وتذذهب": 1796761965,
+  "ييممنع مرتدده": 1796761954,
+  "ييممنع": 1796761954,
+  "مرتدده": 1796761954,
+  "نددياي": 1796761954,
+  "غارسيا يتعملق": 1796761911,
+  "غارسيا": 1796761911,
+  "يتعملق": 1796761911,
+  "بالقايمم واررتطممت": 1796761895,
+  "بالقايمم": 1796761895,
+  "واررتطممت": 1796761895,
+  "بغاررسييا": 1796761895,
+  "انزوو وخووان": 1796761890,
+  "وخووان": 1796761890,
+  "يتصصددي": 1796761890,
+  "عررضييهه دووكوو": 1796761869,
+  "دووكوو": 1796761869,
+  "يبعدد": 1796761869
  },
  "match_glossary": {
-  "Ahmad Al-Balushi": 1796587620.9011087,
   "Carlo Ancelotti": 1796587600.405387,
   "Kang-in Lee": 1796588277.416642,
   "José Mourinho": 1796755592.727285,
@@ -923,7 +922,7 @@
   "Slavia Prague": 1796760736.3679032,
   "Aston Villa": 1796761329.1765974,
   "Paris Saint-Germain": 1796755997.22015,
-  "AEK Athens": 1796755990.0123653,
+  "AEK Athens": 1796761992.9577687,
   "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796761340.9565532,
@@ -955,19 +954,10 @@
   "Klopp Brouj": 1796761544.7089665,
   "Rasmuss Højlund": 1796761544.7089665,
   "Noa Lang": 1796761544.7089665,
-  "Mohammed Abdulrahman": 1796761340.9565532
+  "Mohammed Abdulrahman": 1796761340.9565532,
+  "Luka Jović": 1796761992.9577687
  },
  "parent_en": {
-  "394701": "Al-Wasl's second goal in full.",
-  "394702": "Al-Wasl 2-0 Al-Ittihad at halftime  • ⚽ Adrilson scored, assisted by Nicolas Giménez. • ⚽ Mehdi Taremi scored, assisted by Siaka Sidibé. • 🟡",
-  "394703": "Al-Qadsiah 2-0 Al-Shamal  ⚽ Mateo Retegui scored Al-Qadsiah's second goal, assisted by Julián Quiñones.",
-  "394704": "Al-Qadsiah double secures 2-0 win over Al-Shamal  ⚽ Mateo Retegui scored the second goal in the 48+2' minute, assisted by Julián Quiñones.",
-  "394705": "Al-Qadsiah lead at halftime  ⚽ Al-Qadsiah 2-0 Al-Shamal • Julián Quiñones scored, assisted by Mateo Retegui. • Mateo Retegui scored, assiste",
-  "394706": "Al-Qadsiah's second goal in full.",
-  "394708": "Al-Ittihad score against Al-Wasl  • First goal for Al-Ittihad against Al-Wasl [2-1]",
-  "394710": "Al-Wasl 3-01 Al-Ittihad  ⚽️ Julián Quiñones scored the third goal for Al-Wasl.",
-  "394711": "Al-Qadsiah extend lead to 3-0 against Al-Shamal  ⚽ Al-Qadsiah scored their third goal to make it 3-0 against Al-Shamal.",
-  "394713": "Al-Shamal goal against Al-Qadsiah  • First goal for Al-Shamal against Al-Qadsiah [3-1]",
   "394714": "Al-Ittihad score first goal against Al-Wasl  • ⚽️ Steven Bergwijn scored in the 47th minute for Al-Ittihad against Al-Wasl, assisted by Geor",
   "394715": "Replay",
   "394716": "Al-Wasl 4-1 Al-Ittihad  ⚽ Al-Wasl scored their fourth goal against Al-Ittihad. ⚽ Giménez scored a penalty for Newcastle.",
@@ -1157,69 +1147,19 @@
   "394935": "Ahli Dubai concede fourth goal against Al Ahli  • 90+4' | Ivan Toney scored a penalty to make it 4-0 for Al Ahli against Ahli Dubai.",
   "394936": "Napoli take the lead against Klopp  • Napoli scored their first goal against Klopp [1-0]. • Højlund scored.",
   "394937": "Raphinha effort wide  • Raphinha missed the target with a long-range shot.",
-  "394940": "Napoli 1-0 Klopp Brouj  ⚽️ Rasmuss Højlund scored Napoli's first goal in the 10th minute. 🎯 Noa Lang assisted."
+  "394940": "Napoli 1-0 Klopp Brouj  ⚽️ Rasmuss Højlund scored Napoli's first goal in the 10th minute. 🎯 Noa Lang assisted.",
+  "394956": "Doku cross cleared by Koundé",
+  "394957": "Enzo and Juan come close as shots are saved  • Enzo and Juan threatened with efforts that were kept out.",
+  "394958": "Shot hits the post and rebounds off García  • A shot struck the upright and rebounded off García.",
+  "394959": "Heroic display from Garcia",
+  "394960": "Koundé stops Ndiaye counter",
+  "394961": "Fermín shot deflected for a corner  • Fermín took a shot that deflected off Eyoub and went out for a corner.",
+  "394962": "Raphinha shot saved by Donnarumma  • Raphinha took a shot, but Donnarumma kept it out.",
+  "394963": "First goal AEK Athens against Galatasaray [1-0]  ⚽ Luka Jović scored the first goal for AEK Athens.",
+  "394964": "Fermín takes a routine shot at Donnarumma  • Fermín hit an easy shot straight at Donnarumma.",
+  "394965": "Barcelona free-kick"
  },
  "sent_recent": {
-  "394705": {
-   "msg_id": 18119,
-   "is_media": true,
-   "src_hash": "c7e6b4e6b7fe",
-   "body_hash": "3949ceb0e510"
-  },
-  "394706": {
-   "msg_id": 18120,
-   "is_media": true,
-   "src_hash": "00b17c97feca",
-   "body_hash": "4d67774c4d71"
-  },
-  "394708": {
-   "msg_id": 18123,
-   "is_media": false,
-   "src_hash": "9488bc0db894",
-   "body_hash": "36548ac2ac63"
-  },
-  "394710": {
-   "msg_id": 18124,
-   "is_media": false,
-   "src_hash": "e86668a46534",
-   "body_hash": "294ab8a21b63"
-  },
-  "394711": {
-   "msg_id": 18125,
-   "is_media": false,
-   "src_hash": "5680772e4553",
-   "body_hash": "8b9156e847d4"
-  },
-  "394713": {
-   "msg_id": 18126,
-   "is_media": false,
-   "src_hash": "82ead658c6b4",
-   "body_hash": "728d0ac90721"
-  },
-  "394714": {
-   "msg_id": 18127,
-   "is_media": true,
-   "src_hash": "878d22f3be87",
-   "body_hash": "89331c1d0593"
-  },
-  "394715": {
-   "msg_id": 18128,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "394716": {
-   "msg_id": 18129,
-   "is_media": false,
-   "src_hash": "0e6848ce6ac1",
-   "body_hash": "be3900fcafed"
-  },
-  "394717": {
-   "msg_id": 18130,
-   "is_media": true,
-   "src_hash": "4e8873269e7c",
-   "body_hash": "b2f768530a8f"
-  },
   "394719": {
    "msg_id": 18131,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "1c8e77a2df19",
    "body_hash": "52fd8259b8e7"
+  },
+  "394956": {
+   "msg_id": 18340,
+   "is_media": false,
+   "src_hash": "c830db3f0bae",
+   "body_hash": "357f7b411f3e"
+  },
+  "394957": {
+   "msg_id": 18341,
+   "is_media": false,
+   "src_hash": "73aa307ec7c2",
+   "body_hash": "6e7190a5cf86"
+  },
+  "394958": {
+   "msg_id": 18342,
+   "is_media": false,
+   "src_hash": "fde0464f273a",
+   "body_hash": "64d2c5461e62"
+  },
+  "394959": {
+   "msg_id": 18343,
+   "is_media": true,
+   "src_hash": "bdcacd4ff187",
+   "body_hash": "494fbea38ce7"
+  },
+  "394960": {
+   "msg_id": 18344,
+   "is_media": false,
+   "src_hash": "ea8122ebe2d6",
+   "body_hash": "de05b3e101eb"
+  },
+  "394961": {
+   "msg_id": 18345,
+   "is_media": false,
+   "src_hash": "cae4d6f6a4a8",
+   "body_hash": "893713cef730"
+  },
+  "394962": {
+   "msg_id": 18346,
+   "is_media": false,
+   "src_hash": "265abd4cd9e0",
+   "body_hash": "473a44b62a41"
+  },
+  "394963": {
+   "msg_id": 18347,
+   "is_media": false,
+   "src_hash": "b4d5ccdd85ea",
+   "body_hash": "97d7849f0949"
+  },
+  "394964": {
+   "msg_id": 18348,
+   "is_media": false,
+   "src_hash": "42a680d68d5c",
+   "body_hash": "1d47fb60efd1"
+  },
+  "394965": {
+   "msg_id": 18349,
+   "is_media": false,
+   "src_hash": "aa3227564aa5",
+   "body_hash": "81595fa02dfb"
   }
  },
  "daily_clubs": {
