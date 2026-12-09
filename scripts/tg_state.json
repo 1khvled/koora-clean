@@ -1,10 +1,6 @@
 {
- "offside": 395184,
+ "offside": 395186,
  "seen": [
-  "1c8e77a2df19",
-  "52fd8259b8e7",
-  "c830db3f0bae",
-  "357f7b411f3e",
   "73aa307ec7c2",
   "6e7190a5cf86",
   "fde0464f273a",
@@ -300,14 +296,16 @@
   "21cfa30a7aea",
   "f8d8d702bfea",
   "ed0be667c1a1",
-  "d7c6ef914177"
+  "d7c6ef914177",
+  "3a1d64ee2058",
+  "0f4a9e0fc862",
+  "de30239d269e",
+  "feae44ce9076"
  ],
  "seo_msg": 18503,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394882": 18284,
-  "394883": 18285,
   "394884": 18286,
   "394885": 18287,
   "394886": 18288,
@@ -505,7 +503,9 @@
   "395181": 18501,
   "395182": 18502,
   "395183": 18505,
-  "395184": 18506
+  "395184": 18506,
+  "395185": 18507,
+  "395186": 18508
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 9
+   "ok": 47,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 21,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 39
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الرابع": 1796770307,
-  "وغييهي يبعددها": 1796765651,
-  "وغييهي": 1796765651,
-  "ادديمي عررضييهه": 1796765646,
-  "ويهددرها": 1796765646,
-  "خطيره": 1796765611,
-  "ششرقيي تععتليي": 1796765567,
-  "ششرقيي": 1796765567,
-  "تععتليي": 1796765567,
-  "العاررضضهه": 1796765567,
   "بعيده ندياي": 1796765531,
   "خروج نونيس": 1796765527,
   "دخول ريكو": 1796765527,
@@ -610,7 +600,7 @@
   "باتشو": 1796766736,
   "سهله ريان": 1796766694,
   "نهايه المباراه": 1796768196,
-  "دوري ابطال": 1796821922,
+  "دوري ابطال": 1796838421,
   "برايان غرودا": 1796768214,
   "ايدن هيفن": 1796767410,
   "يضيع انفراد": 1796767410,
@@ -753,12 +743,19 @@
   "الفريقين": 1796834273,
   "الرسميه": 1796834273,
   "سلوفان براتيسلافا": 1796834273,
-  "شاختار دونيتسك": 1796834273
+  "شاختار دونيتسك": 1796838421,
+  "بدايه المباراتين": 1796838421,
+  "الجوله السادسه": 1796838421,
+  "علي محمد": 1796838421,
+  "الملعب الوطني": 1796838421,
+  "علي مقاعد": 1796838395,
+  "البدلاء امام": 1796838395,
+  "هذا القرار": 1796838395,
+  "سيعتمد علي": 1796838395,
+  "جاهزا للمشاركه": 1796838395,
+  "فقد يبدا": 1796838395
  },
  "match_glossary": {
-  "Alex Cuadado's": 1796664526.0665903,
-  "Tiago Silva": 1796664483.4086957,
-  "George Elinihena": 1796664756.6638122,
   "Al-Hilal": 1796682583.5925727,
   "Al-Ain": 1796682583.5925727,
   "Seydou Sylla": 1796666214.4420278,
@@ -806,7 +803,7 @@
   "Amr Abdel Fattah": 1796750218.1883757,
   "Al-Ahli Saudi": 1796750598.1147826,
   "Ayub Al-Alawi": 1796751718.811712,
-  "Nawfal Bachi": 1796753228.3418446,
+  "Nawfal Bachi": 1796838426.1174903,
   "Lyse Arena": 1796752007.2329946,
   "Mohamed Mabrouki": 1796752007.2329946,
   "Yacine Brahimi": 1796752001.1767528,
@@ -915,7 +912,7 @@
   "Willian Pacho": 1796767467.3982773,
   "Johann Zamambi": 1796767467.3982773,
   "Manchester United": 1796824012.4534016,
-  "Champions League Matchday": 1796767458.8740861,
+  "Champions League Matchday": 1796838426.1174903,
   "Riddles Paco": 1796767458.8740861,
   "Bryan Gruda": 1796767458.8740861,
   "Aiden Heaven": 1796767449.1225045,
@@ -950,16 +947,17 @@
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
   "Real Madrid": 1796819500.0237038,
-  "José Mourinho": 1796819500.0237038,
+  "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
-  "Real Betis": 1796834269.1387248,
-  "Slovan Bratislava": 1796834274.8156042,
-  "Shakhtar Donetsk": 1796834274.8156042
+  "Real Betis": 1796838426.1174903,
+  "Slovan Bratislava": 1796838426.1174903,
+  "Shakhtar Donetsk": 1796838426.1174903,
+  "Vinícius Júnior": 1796838403.4965603,
+  "Kylian Mbappé's": 1796838403.4965603,
+  "Ali Muhammad Ali": 1796838426.1174903
  },
  "parent_en": {
-  "394874": "Villarreal 3-2  ⚽ Villarreal scored their third goal to lead 3-2.",
-  "394875": "Pape Gueye goal  ⚽ Pape Gueye scored, assisted by Georges Mikautadze.",
   "394876": "Villarreal extend lead against Sabah  • Pape Gueye scored the third goal for Villarreal in the 71st minute, assisted by Georges Mikautadze, ",
   "394877": "Viking extend lead over Feyenoord  • Third goal for Viking against Feyenoord [3-1].",
   "394878": "Gianni Stensnes",
@@ -1157,21 +1155,11 @@
   "395181": "Mikel Arteta reflects on Champions League final defeat  • Mikel Arteta admitted that losing the Champions League final on penalties left a d",
   "395182": "Manchester United track Jean-Philippe Mateta",
   "395183": "Official lineups for Real Betis vs Como  • The starting XIs have been confirmed for the match between Real Betis and Como.",
-  "395184": "Slovan Bratislava and Shakhtar Donetsk starting lineups"
+  "395184": "Slovan Bratislava and Shakhtar Donetsk starting lineups",
+  "395185": "José Mourinho plans to bench Vinícius Júnior against Arsenal  • The decision depends on Kylian Mbappé's fitness, and Vinícius could start if",
+  "395186": "Champions League Matchday 6 Kickoff  • Real Betis vs Como: beIN SPORTS 4, Ali Muhammad Ali, La Cartuja. • Slovan Bratislava vs Shakhtar Done"
  },
  "sent_recent": {
-  "394882": {
-   "msg_id": 18284,
-   "is_media": true,
-   "src_hash": "a5bcd6612eaf",
-   "body_hash": "69e8ec9259f9"
-  },
-  "394883": {
-   "msg_id": 18285,
-   "is_media": false,
-   "src_hash": "0c33b2066273",
-   "body_hash": "0a03795d81f5"
-  },
   "394884": {
    "msg_id": 18286,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "332841300374",
    "body_hash": "d7c6ef914177"
+  },
+  "395185": {
+   "msg_id": 18507,
+   "is_media": true,
+   "src_hash": "3a1d64ee2058",
+   "body_hash": "0f4a9e0fc862"
+  },
+  "395186": {
+   "msg_id": 18508,
+   "is_media": false,
+   "src_hash": "de30239d269e",
+   "body_hash": "feae44ce9076"
   }
  },
  "daily_clubs": {
