@@ -1,12 +1,6 @@
 {
- "offside": 395528,
+ "offside": 395531,
  "seen": [
-  "5ed82ed85a8b",
-  "769c9325ebb6",
-  "afcdeb388140",
-  "e9204eaff2ff",
-  "a41eba57b33a",
-  "e08b8444eecb",
   "6b0056af36cc",
   "941081f3dd21",
   "e510e1881318",
@@ -300,15 +294,18 @@
   "75f8446fc72f",
   "5fe0c6c7e410",
   "a78e8595a336",
-  "a42d29207375"
+  "a42d29207375",
+  "4cfc484a7dce",
+  "8af7f42fa99c",
+  "0efd30979fb7",
+  "8ea2e2751d35",
+  "01d1ac8670db",
+  "d0f8b2f965ce"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395246": 18565,
-  "395248": 18566,
-  "395249": 18567,
   "395250": 18568,
   "395251": 18569,
   "395252": 18570,
@@ -505,7 +502,10 @@
   "395525": 18779,
   "395526": 18780,
   "395527": 18781,
-  "395528": 18782
+  "395528": 18782,
+  "395529": 18785,
+  "395530": 18786,
+  "395531": 18787
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
-   "fail": 7
+   "ok": 46,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لفرصه كيليان": 1796853796,
-  "لفرصه": 1796853796,
-  "كيليان": 1796854894,
-  "ضاع الهاتريك": 1796853783,
-  "رجل المباراه": 1796854610,
-  "ارماندو اوبيسبو": 1796854422,
-  "ارماندو": 1796854422,
-  "اوبيسبو": 1796854422,
-  "تقسو علي": 1796854347,
-  "الوصيف والمتصدر": 1796854347,
-  "ظرف يوم": 1796854347,
-  "انديه": 1796854347,
-  "الوصيف": 1796854347,
-  "والمتصدر": 1796854347,
-  "ماكسيميليان بيير": 1796854333,
-  "فابيو سيلفا": 1796854333,
-  "دوري ابطال": 1796857016,
   "الجوله السادسه": 1796854333,
   "نهايه": 1796854333,
   "ماكسيميليان": 1796854298,
@@ -753,7 +736,24 @@
   "لانني": 1796857011,
   "سادافع دايما": 1796857003,
   "سادافع": 1796857003,
-  "دايما": 1796857003
+  "دايما": 1796857003,
+  "فريق انجليزي": 1796857307,
+  "الفوز خلال": 1796857307,
+  "جوله كامله": 1796857307,
+  "مرحله المجموعات": 1796857307,
+  "وذلك للمره": 1796857307,
+  "يوجد سوي": 1796857302,
+  "لاعب واحد": 1796857302,
+  "العالم قادر": 1796857302,
+  "علي فعل": 1796857302,
+  "العالم": 1796857302,
+  "الثالث": 1796857302,
+  "اريد التقليل": 1796857293,
+  "واهنيهم علي": 1796857293,
+  "لكنني اعتقد": 1796857293,
+  "اننا ساهمنا": 1796857293,
+  "بشكل كبير": 1796857293,
+  "تحقيقهم لهذا": 1796857293
  },
  "match_glossary": {
   "Georges Mikautadze": 1796759936.5458198,
@@ -851,7 +851,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796857018.5673952,
+  "Real Madrid": 1796857298.8483315,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -906,7 +906,7 @@
   "Didi Mamarco": 1796849512.6728225,
   "Myles Lewis-Skelly": 1796853856.8405635,
   "Viktor Gyökeres": 1796857018.5673952,
-  "Mikel Arteta": 1796854901.4675968,
+  "Mikel Arteta": 1796857303.8431349,
   "Cristiano Ronaldo": 1796850140.8066878,
   "Jude Bellingham": 1796856699.921022,
   "Dean Huijsen": 1796850130.5147264,
@@ -958,9 +958,6 @@
   "Arsène Wenger's": 1796856708.4497116
  },
  "parent_en": {
-  "395237": "Mbappé",
-  "395238": "First goal for Madrid",
-  "395239": "Kylian finds the net  • Kylian scores.",
   "395240": "Kylian makes his presence felt at the Emirates  • Kylian leaves his mark with a strong display at the Emirates.",
   "395241": "He celebrates with the knee-slide celebration",
   "395242": "2nd minute advance  • The striker moves forward in the 2nd minute.",
@@ -1157,27 +1154,12 @@
   "395525": "José Mourinho confirms Vinícius selection  • José Mourinho stated that Vinícius will play in the upcoming match against Osasuna.",
   "395526": "José Mourinho backs Vinícius Júnior",
   "395527": "José Mourinho explains Vinícius decision  • José Mourinho explains that he kept Vinícius on the bench because he wanted to avoid making chan",
-  "395528": "Viktor Gyökeres shines in the Champions League for Arsenal  • Viktor Gyökeres has contributed 11 goals in 19 Champions League appearances fo"
+  "395528": "Viktor Gyökeres shines in the Champions League for Arsenal  • Viktor Gyökeres has contributed 11 goals in 19 Champions League appearances fo",
+  "395529": "Mikel Arteta reacts to defeat against Real Madrid  • Mikel Arteta admitted that while Real Madrid deserved their win and he congratulated th",
+  "395530": "Mikel Arteta heaps praise on Mbappé  • Mikel Arteta stated that perhaps only one player in the world could pull off what Mbappé did for the ",
+  "395531": "English clubs suffer historic winless Champions League round  • No English team managed a win across a full matchday in the Champions League"
  },
  "sent_recent": {
-  "395246": {
-   "msg_id": 18565,
-   "is_media": false,
-   "src_hash": "dc481613a7f6",
-   "body_hash": "15cef1ad2e64"
-  },
-  "395248": {
-   "msg_id": 18566,
-   "is_media": false,
-   "src_hash": "05c9b17ae2f6",
-   "body_hash": "c4bada2312d0"
-  },
-  "395249": {
-   "msg_id": 18567,
-   "is_media": false,
-   "src_hash": "2c391aa1ad14",
-   "body_hash": "8fbb67db91cf"
-  },
   "395250": {
    "msg_id": 18568,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "a78e8595a336",
    "body_hash": "a42d29207375"
+  },
+  "395529": {
+   "msg_id": 18785,
+   "is_media": true,
+   "src_hash": "4cfc484a7dce",
+   "body_hash": "8af7f42fa99c"
+  },
+  "395530": {
+   "msg_id": 18786,
+   "is_media": true,
+   "src_hash": "0efd30979fb7",
+   "body_hash": "8ea2e2751d35"
+  },
+  "395531": {
+   "msg_id": 18787,
+   "is_media": true,
+   "src_hash": "01d1ac8670db",
+   "body_hash": "d0f8b2f965ce"
   }
  },
  "daily_clubs": {
