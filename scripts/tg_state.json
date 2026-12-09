@@ -1,10 +1,6 @@
 {
- "offside": 395207,
+ "offside": 395209,
  "seen": [
-  "bd8fad7f75f0",
-  "0cb7e24d5d77",
-  "e1a0bf87de0d",
-  "196e85d55a62",
   "5c0c0e749ad3",
   "e8646798b95c",
   "150529c981f0",
@@ -300,14 +296,16 @@
   "a12ef311e617",
   "7dee2f5fb607",
   "ab630dc644bd",
-  "959c2efaa669"
+  "959c2efaa669",
+  "f5b6b3e85292",
+  "213f516778c8",
+  "004fef1697ca",
+  "2faf446796e3"
  ],
  "seo_msg": 18524,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394904": 18308,
-  "394905": 18309,
   "394906": 18310,
   "394907": 18311,
   "394908": 18312,
@@ -505,7 +503,9 @@
   "395204": 18527,
   "395205": 18528,
   "395206": 18529,
-  "395207": 18530
+  "395207": 18530,
+  "395208": 18531,
+  "395209": 18532
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 13
+   "ok": 45,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
+   "ok": 15,
    "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعاده فرصه": 1796767675,
-  "يونايتد بالعارضه": 1796766796,
-  "اعاده": 1796768347,
-  "يونايتد": 1796766796,
   "باريس سان": 1796766769,
   "ويليان باتشو": 1796767465,
   "جرمان": 1796766769,
@@ -721,7 +717,7 @@
   "نهايه": 1796841219,
   "ابطال": 1796841219,
   "اوروبا": 1796841219,
-  "شاختار دونيتسك": 1796842932,
+  "شاختار دونيتسك": 1796843240,
   "الجوله": 1796841210,
   "لمواجهه": 1796842418,
   "التشكيله الرسميه": 1796842418,
@@ -744,20 +740,22 @@
   "الرسم التكتيكي": 1796842591,
   "الرسم": 1796842591,
   "التكتيكي": 1796842591,
-  "شاختار": 1796842932,
-  "سلوفان براتيسلافا": 1796842932,
-  "مارلون غوميز": 1796842932,
+  "شاختار": 1796843240,
+  "سلوفان براتيسلافا": 1796843240,
+  "مارلون غوميز": 1796843240,
   "يهور نازارينا": 1796842932,
-  "دونيتسك": 1796842932,
-  "سلوفان براتسيلافا": 1796842894,
+  "دونيتسك": 1796843240,
+  "سلوفان براتسيلافا": 1796843230,
   "اسيست نازارينا": 1796842894,
-  "سلوفان": 1796842894,
+  "سلوفان": 1796843230,
   "براتسيلافا": 1796842894,
-  "مارلون": 1796842894
+  "مارلون": 1796842894,
+  "لوكا ميريليس": 1796843240,
+  "الثالث شاختار": 1796843230,
+  "اسيست مارلون": 1796843230,
+  "الثالث": 1796843230
  },
  "match_glossary": {
-  "Hassan Al-Eidaroos": 1796667706.7050202,
-  "Mohamed Camara": 1796682465.6668324,
   "Hashem Ali": 1796682465.6668324,
   "Mohammed Kamara": 1796668131.4980335,
   "Yousef Abdulreszak": 1796668123.6878927,
@@ -942,8 +940,8 @@
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796841216.0688648,
-  "Slovan Bratislava": 1796842961.212918,
-  "Shakhtar Donetsk": 1796842961.212918,
+  "Slovan Bratislava": 1796843262.1778245,
+  "Shakhtar Donetsk": 1796843262.1778245,
   "Vinícius Júnior": 1796838403.4965603,
   "Kylian Mbappé's": 1796838403.4965603,
   "Ali Muhammad Ali": 1796838426.1174903,
@@ -954,12 +952,12 @@
   "Borussia Dortmund": 1796842349.0803232,
   "Inter Milan": 1796842349.0803232,
   "Rodrygo Riquelme": 1796842604.6169837,
-  "Marlon Gomez": 1796842961.212918,
-  "Yahor Nazaryna": 1796842961.212918
+  "Marlon Gomez": 1796843262.1778245,
+  "Yahor Nazaryna": 1796842961.212918,
+  "Luka Mirlis": 1796843262.1778245,
+  "Mirlind Emini": 1796843235.3180313
  },
  "parent_en": {
-  "394897": "Junior Almeida sent off  • Junior Almeida was sent off for Sabah.",
-  "394898": "Viking edge Feyenoord in Champions League thriller  • Viking 3-2 Feyenoord • Kristoffer Askildsen scored for Viking. • Peter Christiansen sc",
   "394899": "Goal replay for Al Ahly",
   "394900": "Villarreal seal 4-2 win against Sabah  • ⚽️ Fourth goal for Villarreal against Sabah in the 90+5th minute to make it 4-2, scored by George M",
   "394901": "Full Villarreal fourth goal replay",
@@ -1157,21 +1155,11 @@
   "395204": "Antony forced off through injury  • Antony was forced off with an injury and replaced by Rodrygo Riquelme.",
   "395205": "Real Madrid official starting lineup",
   "395206": "Shakhtar trail Slovan Bratislava 2nd goal  • Marlon scored Shakhtar's second goal against Slovan Bratislava, assisted by Nazaryna, making th",
-  "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55')."
+  "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55').",
+  "395208": "Shakhtar 3-0 Slovan Bratislava  ⚽️ Shakhtar scored their third goal against Slovan Bratislava [3-0]. ⚽️ Mirlind Emini scored, assisted by Ma",
+  "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl"
  },
  "sent_recent": {
-  "394904": {
-   "msg_id": 18308,
-   "is_media": false,
-   "src_hash": "b1d4cae45c62",
-   "body_hash": "05bc11ce3435"
-  },
-  "394905": {
-   "msg_id": 18309,
-   "is_media": true,
-   "src_hash": "511d3fea6cac",
-   "body_hash": "cd879027cfa6"
-  },
   "394906": {
    "msg_id": 18310,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "ab630dc644bd",
    "body_hash": "959c2efaa669"
+  },
+  "395208": {
+   "msg_id": 18531,
+   "is_media": false,
+   "src_hash": "f5b6b3e85292",
+   "body_hash": "213f516778c8"
+  },
+  "395209": {
+   "msg_id": 18532,
+   "is_media": true,
+   "src_hash": "004fef1697ca",
+   "body_hash": "2faf446796e3"
   }
  },
  "daily_clubs": {
