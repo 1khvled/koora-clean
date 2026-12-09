@@ -1,20 +1,6 @@
 {
- "offside": 395490,
+ "offside": 395498,
  "seen": [
-  "2259008b5a1c",
-  "3b3f135d5a02",
-  "6a7adf86ccd4",
-  "5f106e640731",
-  "7a50efd3e3e7",
-  "8a28b250700d",
-  "f827633c425f",
-  "9750ea517521",
-  "736a870e0097",
-  "00925b158582",
-  "72d3aa5c2984",
-  "db8702b83b1a",
-  "573a005a1f8e",
-  "c902d9a3ca3a",
   "bd8651164b54",
   "79b34e2ea810",
   "7c5bba39a89c",
@@ -300,19 +286,26 @@
   "942618c4c1fb",
   "c406139a0dfe",
   "2312472bdf15",
-  "629681edb837"
+  "629681edb837",
+  "58d0a5f2a480",
+  "b22ad8ac1a9f",
+  "35ea45f14b9a",
+  "0c1940f2eb34",
+  "4415739d6838",
+  "66d2d8b308ec",
+  "0ae41317bba2",
+  "7ceb88af9ed0",
+  "6c9dc7c92e4c",
+  "91c965b41210",
+  "f5df0b5e0c53",
+  "493836b4d616",
+  "2852115a80a7",
+  "7333534ce907"
  ],
  "seo_msg": 18733,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395204": 18527,
-  "395205": 18528,
-  "395206": 18529,
-  "395207": 18530,
-  "395208": 18531,
-  "395209": 18532,
-  "395210": 18533,
   "395211": 18534,
   "395212": 18535,
   "395213": 18536,
@@ -505,7 +498,14 @@
   "395487": 18741,
   "395488": 18742,
   "395489": 18743,
-  "395490": 18744
+  "395490": 18744,
+  "395491": 18745,
+  "395492": 18746,
+  "395493": 18747,
+  "395494": 18748,
+  "395495": 18749,
+  "395497": 18750,
+  "395498": 18751
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 47,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,28 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مباراه علي": 1796850361,
-  "احدي البطولات": 1796850361,
-  "الاوروبيه الكبري": 1796850361,
-  "الرابع كاملا": 1796850145,
-  "كاملا": 1796850145,
-  "يصبح ثاني": 1796850139,
-  "لاعب يسجل": 1796850139,
-  "مباريات متتاليه": 1796850139,
-  "بعد الاسطوره": 1796850139,
-  "مباريات": 1796850139,
-  "هاوسن": 1796850091,
-  "ضاع الثالث": 1796850774,
-  "الثالث": 1796853907,
-  "يوريين": 1796850774,
-  "فرصه محققه": 1796850769,
-  "الشبكه الجانبيه": 1796850769,
-  "محققه": 1796850769,
-  "سددها": 1796850769,
-  "الشبكه": 1796850769,
-  "الجانبيه": 1796850769,
-  "تسديده بعيده": 1796851061,
-  "تسديده": 1796852915,
   "بعيده": 1796851061,
   "طمع فيها": 1796850733,
   "كان يريد": 1796850733,
@@ -698,11 +676,11 @@
   "الكره": 1796852883,
   "نهايه المباراه": 1796854333,
   "سوريبا دياون": 1796853511,
-  "المباراه": 1796854432,
+  "المباراه": 1796854610,
   "انذار دومفريس": 1796853478,
   "انذار": 1796853478,
   "دومفريس": 1796853478,
-  "فلوريان توفان": 1796853464,
+  "فلوريان توفان": 1796854596,
   "فلوريان سوتوكا": 1796853464,
   "بورخا ساينز": 1796853434,
   "بورخا": 1796853434,
@@ -732,7 +710,7 @@
   "لفرصه": 1796853796,
   "كيليان": 1796853796,
   "ضاع الهاتريك": 1796853783,
-  "رجل المباراه": 1796854432,
+  "رجل المباراه": 1796854610,
   "ارماندو اوبيسبو": 1796854422,
   "ارماندو": 1796854422,
   "اوبيسبو": 1796854422,
@@ -753,11 +731,31 @@
   "اسيسست فابيوو": 1796854289,
   "فابيوو": 1796854289,
   "سييلفا": 1796854289,
-  "الددقييققهه": 1796854278
+  "الددقييققهه": 1796854278,
+  "ضغطنا اكثر": 1796854655,
+  "اعتقد اننا": 1796854655,
+  "كنا نملك": 1796854655,
+  "الطاقه لتسجيل": 1796854655,
+  "فيديريكو": 1796854655,
+  "ضغطنا": 1796854655,
+  "تاريخه علي": 1796854644,
+  "بورتو يحقق": 1796854644,
+  "اخيرا اول": 1796854644,
+  "انتصار رسمي": 1796854644,
+  "مواجهات اوروبيه": 1796854644,
+  "سابقه دون": 1796854644,
+  "خيالي": 1796854632,
+  "يحقق اخيرا": 1796854619,
+  "اول انتصار": 1796854619,
+  "اخيرا": 1796854619,
+  "انتصار": 1796854619,
+  "تاريخه": 1796854619,
+  "ميسون": 1796854610,
+  "فلوريان": 1796854596,
+  "توفان": 1796854596,
+  "بيبي رجل": 1796854579
  },
  "match_glossary": {
-  "Bayern Munich": 1796770914.8680975,
-  "Slavia Prague": 1796768500.600313,
   "Aston Villa": 1796769991.1649067,
   "Paris Saint-Germain": 1796769991.1649067,
   "AEK Athens": 1796768307.055402,
@@ -834,7 +832,7 @@
   "Riddles Paco": 1796767458.8740861,
   "Bryan Gruda": 1796767458.8740861,
   "Aiden Heaven": 1796767449.1225045,
-  "Erling Haaland": 1796769131.936254,
+  "Erling Haaland": 1796854634.0844505,
   "Barış Alper Yılmaz": 1796767929.5563493,
   "Zini Salvador": 1796768336.979929,
   "Rasmus Hoelund": 1796767739.2557805,
@@ -850,7 +848,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796854402.5321393,
+  "Kylian Mbappé": 1796854634.0844505,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -864,7 +862,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796853856.8405635,
+  "Real Madrid": 1796854621.7514272,
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -872,7 +870,7 @@
   "Slovan Bratislava": 1796843262.1778245,
   "Shakhtar Donetsk": 1796845006.6610887,
   "Vinícius Júnior": 1796838403.4965603,
-  "Kylian Mbappé's": 1796838403.4965603,
+  "Kylian Mbappé's": 1796854634.0844505,
   "Ali Muhammad Ali": 1796838426.1174903,
   "Alisson Santana": 1796845006.6610887,
   "Pedro Henrique": 1796845006.6610887,
@@ -906,7 +904,7 @@
   "Ayase Ueda": 1796854432.844529,
   "Suriiba Diaun": 1796847728.05179,
   "Alex Baena": 1796847998.451663,
-  "Florian Thauvin": 1796853466.538716,
+  "Florian Thauvin": 1796854596.6091468,
   "Florian Sotoca": 1796853466.538716,
   "Alejandro Grimaldo": 1796853899.3493428,
   "Franjo Ivanović": 1796853466.538716,
@@ -941,7 +939,7 @@
   "Serhou Guirassy": 1796854335.312416,
   "Christoph Lang": 1796853474.8658588,
   "Mattéo Guendouzi": 1796853474.8658588,
-  "Mason Greenwood": 1796853474.8658588,
+  "Mason Greenwood": 1796854611.3558593,
   "Archie Brown": 1796853474.8658588,
   "Andrija Bulatović": 1796853466.538716,
   "Massadio Haïdara": 1796853466.538716,
@@ -955,16 +953,11 @@
   "Armando Obispo": 1796854423.063125,
   "Felix Nmecha": 1796854418.734686,
   "Fabio Silva": 1796854335.312416,
-  "Max Beier": 1796854335.312416
+  "Max Beier": 1796854335.312416,
+  "Federico Valverde": 1796854656.1632886,
+  "Historic Porto": 1796854646.0143676
  },
  "parent_en": {
-  "395193": "Arsenal starting XI confirmed for Real Madrid clash  • Arsenal have announced their official lineup to face Real Madrid.",
-  "395194": "Second half gets underway  • The second half has kicked off in both matches.",
-  "395195": "Stuttgart vs Lille official lineup",
-  "395196": "Arsenal and Real Madrid official line-ups",
-  "395197": "Inter and Borussia Dortmund starting lineups  • Confirmed starting lineups for the match between Borussia Dortmund and Inter Milan.",
-  "395198": "Official line-up announced for the LASK against Fenerbahçe clash",
-  "395199": "Official lineups for Lens vs Bodø/Glimt.",
   "395200": "Liverpool face Porto in official lineup",
   "395201": "Official lineup confirmed for PSV vs Atlético Madrid",
   "395203": "Real Madrid tactical lineup",
@@ -1157,51 +1150,16 @@
   "395487": "Kylian Mbappé man of the match",
   "395488": "Felix Nmecha named man of the match",
   "395489": "Armando Obispo takes man of the match",
-  "395490": "Ayase Ueda wins man of the match"
+  "395490": "Ayase Ueda wins man of the match",
+  "395491": "Pepe wins man of the match",
+  "395492": "Florian Thauvin named man of the match",
+  "395493": "Mason Greenwood man of the match",
+  "395494": "Real Madrid secure historic first win over Arsenal  • Real Madrid finally picked up their first-ever competitive victory against Arsenal.",
+  "395495": "Erling Haaland praises Kylian Mbappé stunner  • Erling Haaland described Kylian Mbappé's goal as fantastic.",
+  "395497": "Historic Porto win at Liverpool  • Porto secured their first-ever competitive win against Liverpool after 10 previous European meetings with",
+  "395498": "Federico Valverde speaks after the match  • Federico Valverde said that with a bit more pressure, the team had the energy to score another g"
  },
  "sent_recent": {
-  "395204": {
-   "msg_id": 18527,
-   "is_media": false,
-   "src_hash": "10da257c0a05",
-   "body_hash": "2e34523d71a2"
-  },
-  "395205": {
-   "msg_id": 18528,
-   "is_media": true,
-   "src_hash": "d224fdec4a98",
-   "body_hash": "780445f329c2"
-  },
-  "395206": {
-   "msg_id": 18529,
-   "is_media": false,
-   "src_hash": "a12ef311e617",
-   "body_hash": "7dee2f5fb607"
-  },
-  "395207": {
-   "msg_id": 18530,
-   "is_media": true,
-   "src_hash": "ab630dc644bd",
-   "body_hash": "959c2efaa669"
-  },
-  "395208": {
-   "msg_id": 18531,
-   "is_media": false,
-   "src_hash": "f5b6b3e85292",
-   "body_hash": "213f516778c8"
-  },
-  "395209": {
-   "msg_id": 18532,
-   "is_media": true,
-   "src_hash": "004fef1697ca",
-   "body_hash": "2faf446796e3"
-  },
-  "395210": {
-   "msg_id": 18533,
-   "is_media": true,
-   "src_hash": "3222955c2fae",
-   "body_hash": "1cbcdf2eb2bb"
-  },
   "395211": {
    "msg_id": 18534,
    "is_media": true,
@@ -2359,6 +2317,48 @@
    "is_media": false,
    "src_hash": "2312472bdf15",
    "body_hash": "629681edb837"
+  },
+  "395491": {
+   "msg_id": 18745,
+   "is_media": false,
+   "src_hash": "58d0a5f2a480",
+   "body_hash": "b22ad8ac1a9f"
+  },
+  "395492": {
+   "msg_id": 18746,
+   "is_media": false,
+   "src_hash": "35ea45f14b9a",
+   "body_hash": "0c1940f2eb34"
+  },
+  "395493": {
+   "msg_id": 18747,
+   "is_media": false,
+   "src_hash": "4415739d6838",
+   "body_hash": "66d2d8b308ec"
+  },
+  "395494": {
+   "msg_id": 18748,
+   "is_media": true,
+   "src_hash": "0ae41317bba2",
+   "body_hash": "7ceb88af9ed0"
+  },
+  "395495": {
+   "msg_id": 18749,
+   "is_media": true,
+   "src_hash": "6c9dc7c92e4c",
+   "body_hash": "91c965b41210"
+  },
+  "395497": {
+   "msg_id": 18750,
+   "is_media": true,
+   "src_hash": "f5df0b5e0c53",
+   "body_hash": "493836b4d616"
+  },
+  "395498": {
+   "msg_id": 18751,
+   "is_media": true,
+   "src_hash": "2852115a80a7",
+   "body_hash": "7333534ce907"
   }
  },
  "daily_clubs": {
