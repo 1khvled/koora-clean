@@ -1,12 +1,6 @@
 {
- "offside": 395517,
+ "offside": 395520,
  "seen": [
-  "89b6512b1b59",
-  "8d16256085f7",
-  "776af8ba33bd",
-  "fb8173893381",
-  "11b50e47d963",
-  "e034b45de4e0",
   "e86eb8896d8c",
   "5380d69c1c3a",
   "0637e01f9d27",
@@ -300,15 +294,18 @@
   "4ab2bc420a67",
   "5d175b9042a1",
   "ad5facf21cdb",
-  "22a4efc8b960"
+  "22a4efc8b960",
+  "114e5cc9b68a",
+  "279e0d0f440b",
+  "4541d57eb505",
+  "53383a5be844",
+  "cfde0e9b5301",
+  "bb0c7f0d5747"
  ],
  "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395235": 18554,
-  "395236": 18555,
-  "395237": 18556,
   "395238": 18557,
   "395239": 18558,
   "395240": 18559,
@@ -505,7 +502,10 @@
   "395514": 18768,
   "395515": 18769,
   "395516": 18770,
-  "395517": 18771
+  "395517": 18771,
+  "395518": 18772,
+  "395519": 18773,
+  "395520": 18774
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 51,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,24 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الراابع": 1796852261,
-  "توفاان": 1796852261,
-  "ديوماندي فعل": 1796852174,
-  "اخطا بالتمرير": 1796852174,
-  "بالتمرير": 1796852174,
-  "ديوماندي رايع": 1796853140,
-  "الواجبات الدفاعيه": 1796853140,
-  "الواجبات": 1796853140,
-  "الدفاعيه": 1796853140,
-  "لاسك لينتس": 1796853004,
-  "كريستوف لانغ": 1796853473,
-  "لينتس": 1796853004,
-  "كريستوف": 1796853004,
-  "بيبي البرازيلي": 1796852951,
-  "البرازيلي": 1796852951,
-  "برونو غيماريش": 1796852915,
-  "تسديده كارثيه": 1796852915,
-  "كارثيه": 1796852915,
   "اللعب يتوقف": 1796852883,
   "بسبب اصطدام": 1796852883,
   "اللعب": 1796852883,
@@ -753,11 +735,27 @@
   "واخبرني بكل": 1796856103,
   "كنت اريد": 1796856103,
   "سماعه بشان": 1796856103,
-  "المركز الذي": 1796856103
+  "المركز الذي": 1796856103,
+  "يواصل يرفع": 1796856416,
+  "عدد انتصاراته": 1796856416,
+  "معادلا رقمه": 1796856416,
+  "كاكثر الفرق": 1796856416,
+  "التي حقق": 1796856416,
+  "الانتصارات امامها": 1796856416,
+  "يعود الفضل": 1796856411,
+  "هذا الانتصار": 1796856411,
+  "الفضل الكامل": 1796856411,
+  "يعود الي": 1796856411,
+  "حققوا هذا": 1796856411,
+  "اما عندما": 1796856411,
+  "كونسا سريع": 1796856402,
+  "وليس بطييا": 1796856402,
+  "علي الاطلاق": 1796856402,
+  "اللوم يقع": 1796856402,
+  "جعله يبدو": 1796856402,
+  "كونسا": 1796856402
  },
  "match_glossary": {
-  "Gianni Stensnes": 1796759622.873253,
-  "Zlatko Tripic": 1796760107.138283,
   "Pape Gueye": 1796760098.6972246,
   "Georges Mikautadze": 1796759936.5458198,
   "Winderzon Galino": 1796759292.2304804,
@@ -840,7 +838,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796855820.3239365,
+  "Kylian Mbappé": 1796856407.4688287,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -855,7 +853,7 @@
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
   "Real Madrid": 1796855835.9902906,
-  "José Mourinho": 1796856114.1581123,
+  "José Mourinho": 1796856418.7480843,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -955,12 +953,11 @@
   "Los Blancos": 1796855835.9902906,
   "Declan Rice's": 1796855829.5014796,
   "Athletic Club": 1796856114.1581123,
-  "José Mourinho's": 1796856109.7613525
+  "José Mourinho's": 1796856109.7613525,
+  "West Ham United": 1796856418.7480843,
+  "Tottenham Hotspur": 1796856418.7480843
  },
  "parent_en": {
-  "395219": "⚽️🔥",
-  "395222": "Thierry Henry speaks on Real Madrid  • Thierry Henry admitted it is frustrating that avoiding defeat against Real Madrid never wins you a tr",
-  "395223": "Declan Rice previews epic clash  • Declan Rice hailed Jude Bellingham's exceptional form for Real Madrid since the World Cup.",
   "395224": "⚽️🔥",
   "395227": "Mikel Arteta's unbeaten Champions League record against Spanish sides  • Mikel Arteta has managed 9 games against Spanish clubs in the Champ",
   "395228": "🤩⚡️",
@@ -1157,27 +1154,12 @@
   "395514": "Jude Bellingham on free-kick revenge  • Jude Bellingham revealed he spent the entire week watching Declan Rice's free-kicks against them fro",
   "395515": "Real Madrid seal Champions League last-16 spot  • Real Madrid secured a top-five league phase finish with a perfect record from their openin",
   "395516": "Jude Bellingham praises José Mourinho's tactical plan  • Jude Bellingham revealed he has a great relationship with José Mourinho and spoke w",
-  "395517": "José Mourinho proud of his players  • José Mourinho praised his team for bouncing back after defeat and winning 10 straight matches. • He hi"
+  "395517": "José Mourinho proud of his players  • José Mourinho praised his team for bouncing back after defeat and winning 10 straight matches. • He hi",
+  "395518": "José Mourinho defends Konsa pace  • José Mourinho stated that Konsa is extremely fast and not slow at all. • José Mourinho blamed Kylian Mba",
+  "395519": "José Mourinho deflects praise after win  • José Mourinho rejected any credit for the victory, insisting the players deserve all the praise. ",
+  "395520": "José Mourinho extends Arsenal winning record  • José Mourinho secured his 13th career win against Arsenal, matching his personal best record"
  },
  "sent_recent": {
-  "395235": {
-   "msg_id": 18554,
-   "is_media": true,
-   "src_hash": "fd9f66dfa628",
-   "body_hash": "827509ee648e"
-  },
-  "395236": {
-   "msg_id": 18555,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "bb8d8d21abdb"
-  },
-  "395237": {
-   "msg_id": 18556,
-   "is_media": false,
-   "src_hash": "s:82bd1b18b5f8",
-   "body_hash": "s:0333f657fd03"
-  },
   "395238": {
    "msg_id": 18557,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "ad5facf21cdb",
    "body_hash": "22a4efc8b960"
+  },
+  "395518": {
+   "msg_id": 18772,
+   "is_media": true,
+   "src_hash": "114e5cc9b68a",
+   "body_hash": "279e0d0f440b"
+  },
+  "395519": {
+   "msg_id": 18773,
+   "is_media": true,
+   "src_hash": "4541d57eb505",
+   "body_hash": "53383a5be844"
+  },
+  "395520": {
+   "msg_id": 18774,
+   "is_media": true,
+   "src_hash": "cfde0e9b5301",
+   "body_hash": "bb0c7f0d5747"
   }
  },
  "daily_clubs": {
