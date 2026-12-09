@@ -1,8 +1,6 @@
 {
- "offside": 395543,
+ "offside": 395544,
  "seen": [
-  "da052dbe89c5",
-  "27212e829e44",
   "cb4786c8d537",
   "530c765ae0bc",
   "a53fe1d26d12",
@@ -300,13 +298,14 @@
   "99e004aca29a",
   "3738a87f583e",
   "9d4d4bd36408",
-  "acfced846aa7"
+  "acfced846aa7",
+  "822f600b7db8",
+  "02944e193e24"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395261": 18581,
   "395263": 18582,
   "395265": 18583,
   "395266": 18584,
@@ -505,7 +504,8 @@
   "395539": 18795,
   "395540": 18796,
   "395541": 18797,
-  "395543": 18798
+  "395543": 18798,
+  "395544": 18799
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينهي سلسلتين": 1796855611,
-  "الارقام القياسيه": 1796855611,
-  "مباراه متتاليه": 1796855611,
-  "دون هزيمه": 1796855611,
-  "ثالث اطول": 1796855611,
   "اجد امرا": 1796855579,
   "سلبيا واحدا": 1796855579,
   "لاعبي فريقي": 1796855579,
@@ -743,7 +738,7 @@
   "كان بحوزه": 1796859096,
   "كاكثر لاعب": 1796859096,
   "تسجيلا للاهداف": 1796859096,
-  "دوري ابطال": 1796859688,
+  "دوري ابطال": 1796859985,
   "ترتيب دوري": 1796859404,
   "ابطال اوروبا": 1796859404,
   "بعد نهايه": 1796859404,
@@ -753,10 +748,14 @@
   "الاهداف المرشحه": 1796859688,
   "الاهداف": 1796859688,
   "المرشحه": 1796859688,
-  "اوروبا": 1796859688
+  "اوروبا": 1796859688,
+  "المرشحون لجايزه": 1796859985,
+  "لاعب الاسبوع": 1796859985,
+  "المرشحون": 1796859985,
+  "لجايزه": 1796859985,
+  "الاسبوع": 1796859985
  },
  "match_glossary": {
-  "Luciano Valenti": 1796758960.4083483,
   "Nicolas Pépé": 1796759936.5458198,
   "Full Villarreal": 1796759926.808899,
   "George Mikautadze": 1796759699.596456,
@@ -955,10 +954,10 @@
   "Aurélien Tchouaméni's": 1796857894.4278505,
   "Athletic Bilbao": 1796857894.4278505,
   "Lionel Messi Champions": 1796859101.931647,
-  "Lionel Messi's": 1796859101.931647
+  "Lionel Messi's": 1796859101.931647,
+  "Champions League Player": 1796859989.1968305
  },
  "parent_en": {
-  "395252": "Goal replay for Mbappé  • Replay of the goal scored by Mbappé.",
   "395253": "Camavinga assist  • Camavinga provided an assist.",
   "395254": "4 minutes. Two-nil to Merengue.",
   "395255": "Yan Diomandi's second strike puts Real Madrid 2-0 up against Arsenal  ⚽ Yan Diomandi scored in the 4th minute, assisted by Eduardo Camavinga",
@@ -1157,15 +1156,10 @@
   "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
   "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
   "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League",
-  "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees."
+  "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees.",
+  "395544": "Champions League Player of the Week nominees announced"
  },
  "sent_recent": {
-  "395261": {
-   "msg_id": 18581,
-   "is_media": true,
-   "src_hash": "9f0013d7e3a2",
-   "body_hash": "b731c98886a3"
-  },
   "395263": {
    "msg_id": 18582,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9d4d4bd36408",
    "body_hash": "acfced846aa7"
+  },
+  "395544": {
+   "msg_id": 18799,
+   "is_media": true,
+   "src_hash": "822f600b7db8",
+   "body_hash": "02944e193e24"
   }
  },
  "daily_clubs": {
