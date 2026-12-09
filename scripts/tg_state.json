@@ -1,12 +1,6 @@
 {
- "offside": 395212,
+ "offside": 395215,
  "seen": [
-  "36aff5ef300f",
-  "d0a4f4a7ad19",
-  "7158fd3e98bc",
-  "3ad7fd11c8cd",
-  "06d80e2c0774",
-  "32291856aab5",
   "977fa523ba48",
   "7d5a40ee5406",
   "02a96e14d351",
@@ -300,15 +294,18 @@
   "9c4873d39f0f",
   "f3e5e2e7da80",
   "f96b5c358703",
-  "74b040631d9b"
+  "74b040631d9b",
+  "dd5b331806bc",
+  "25b573f3f1fe",
+  "780bc5b1346e",
+  "fcdec4939de6",
+  "0cdccba4bdb8",
+  "0d5bc6e71236"
  ],
  "seo_msg": 18524,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394910": 18313,
-  "394912": 18314,
-  "394915": 18315,
   "394916": 18316,
   "394917": 18317,
   "394918": 18318,
@@ -505,7 +502,10 @@
   "395209": 18532,
   "395210": 18533,
   "395211": 18534,
-  "395212": 18535
+  "395212": 18535,
+  "395213": 18536,
+  "395214": 18537,
+  "395215": 18538
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 12
+   "ok": 41,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 20,
-   "fail": 38
+   "ok": 21,
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يضيع انفراد": 1796767410,
-  "انفراد": 1796767410,
-  "المباراه": 1796842027,
-  "اخرر فرصصهه": 1796767389,
-  "للسسييتي": 1796767389,
-  "قبلها تسسلل": 1796767383,
-  "قبلها": 1796767383,
-  "تسسلل": 1796767383,
-  "ييسد وتذذهب": 1796767375,
   "وتذذهب": 1796767375,
   "ركنييهه": 1796767375,
   "بالقايم": 1796767338,
@@ -700,10 +691,10 @@
   "سيعتمد علي": 1796838395,
   "جاهزا للمشاركه": 1796838395,
   "فقد يبدا": 1796838395,
-  "دوري ابطال": 1796844989,
-  "الجوله السادسه": 1796844989,
-  "نهايه": 1796841219,
-  "ابطال": 1796841219,
+  "دوري ابطال": 1796845325,
+  "الجوله السادسه": 1796845325,
+  "نهايه": 1796845325,
+  "ابطال": 1796845325,
   "اوروبا": 1796841219,
   "شاختار دونيتسك": 1796844989,
   "الجوله": 1796841210,
@@ -753,7 +744,16 @@
   "يايا توريه": 1796845018,
   "ليالي الابطال": 1796845018,
   "توران": 1796845018,
-  "ينتصر": 1796845018
+  "ينتصر": 1796845018,
+  "نهايه المباراه": 1796845325,
+  "بعد مراجعه": 1796845305,
+  "تقنيه الفيديو": 1796845305,
+  "بالبطاقه الصفراء": 1796845305,
+  "مراجعه": 1796845305,
+  "تقنيه": 1796845305,
+  "الفيديو": 1796845305,
+  "بيرنال لاعب": 1796845294,
+  "بيرنال": 1796845294
  },
  "match_glossary": {
   "Hashim Ali": 1796668123.6878927,
@@ -936,7 +936,7 @@
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
-  "Real Betis": 1796841216.0688648,
+  "Real Betis": 1796845326.7169008,
   "Slovan Bratislava": 1796843262.1778245,
   "Shakhtar Donetsk": 1796845006.6610887,
   "Vinícius Júnior": 1796838403.4965603,
@@ -958,9 +958,6 @@
   "Yaya Toure": 1796845018.8569803
  },
  "parent_en": {
-  "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored",
-  "394903": "Pape Gueye named man of the match",
-  "394904": "Zlatko Tripic named man of the match",
   "394905": "Enzo Maresca eyes repeat of famous Barcelona win  • Enzo Maresca hopes his Chelsea side can repeat their previous 3-0 Champions League win a",
   "394906": "Al Ahli extend lead over Shabab Al Ahli Dubai  • Firas Al-Buraikan scored the third goal for Al Ahli against Shabab Al Ahli Dubai [3-0].",
   "394907": "Enzo Maresca eyes Haaland's pace against Barcelona's high line  • Enzo Maresca confirmed that exploiting Erling Haaland's speed against the ",
@@ -1157,27 +1154,12 @@
   "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl",
   "395210": "Mbappé pauses warm-up to chat with Thierry Henry  • Mbappé briefly halted his warm-up to speak with Thierry Henry at the stadium.",
   "395211": "Shakhtar Donetsk cruise to victory in Champions League  • Shakhtar Donetsk beat Bratislava 3-0 in the Champions League. ⚽ Alisson Santana sc",
-  "395212": "Arda Turan comes out on top against Yaya Toure in Champions League action  • Arda Turan defeated Yaya Toure in a Champions League match."
+  "395212": "Arda Turan comes out on top against Yaya Toure in Champions League action  • Arda Turan defeated Yaya Toure in a Champions League match.",
+  "395213": "Bernal sent off for Real Betis",
+  "395214": "VAR review results in yellow card",
+  "395215": "Real Betis 0-0 Como  • Real Betis and Como drew 0-0 in the Champions League."
  },
  "sent_recent": {
-  "394910": {
-   "msg_id": 18313,
-   "is_media": true,
-   "src_hash": "d87ffc28993c",
-   "body_hash": "599170c20a50"
-  },
-  "394912": {
-   "msg_id": 18314,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394915": {
-   "msg_id": 18315,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "394916": {
    "msg_id": 18316,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "f96b5c358703",
    "body_hash": "74b040631d9b"
+  },
+  "395213": {
+   "msg_id": 18536,
+   "is_media": false,
+   "src_hash": "dd5b331806bc",
+   "body_hash": "25b573f3f1fe"
+  },
+  "395214": {
+   "msg_id": 18537,
+   "is_media": false,
+   "src_hash": "780bc5b1346e",
+   "body_hash": "fcdec4939de6"
+  },
+  "395215": {
+   "msg_id": 18538,
+   "is_media": true,
+   "src_hash": "0cdccba4bdb8",
+   "body_hash": "0d5bc6e71236"
   }
  },
  "daily_clubs": {
