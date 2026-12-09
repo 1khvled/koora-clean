@@ -1,8 +1,6 @@
 {
- "offside": 395179,
+ "offside": 395180,
  "seen": [
-  "0401609e6102",
-  "bed9746439aa",
   "0f0d8fa96571",
   "7ffd42743470",
   "405d87dd79c4",
@@ -300,13 +298,14 @@
   "8715956302b3",
   "2a3f678d0008",
   "ad19c520dea3",
-  "d7a2028d00a6"
+  "d7a2028d00a6",
+  "4c3a972f18b4",
+  "599d55d648ad"
  ],
  "seo_msg": 18482,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394876": 18279,
   "394877": 18280,
   "394878": 18281,
   "394880": 18282,
@@ -505,7 +504,8 @@
   "395175": 18493,
   "395176": 18494,
   "395177": 18495,
-  "395179": 18498
+  "395179": 18498,
+  "395180": 18500
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ممجهودد ججبارر": 1796764956,
-  "وييهددرها بججانب": 1796764956,
-  "ججبارر": 1796764956,
-  "وييهددرها": 1796764956,
-  "اديمي فرصصهه": 1796764947,
-  "فرصصهه": 1796767389,
   "باريش": 1796764917,
   "ايك اثينا": 1796768219,
   "باريش البير": 1796764917,
@@ -753,12 +747,15 @@
   "كريستيان": 1796817996,
   "ايريكسن": 1796817996,
   "يعتزل": 1796817996,
-  "القدم": 1796817996
+  "القدم": 1796817996,
+  "اعاد صناعه": 1796819494,
+  "هويه للفريق": 1796819494,
+  "صداره دوري": 1796819494,
+  "مواجهه": 1796819494,
+  "اعتقد": 1796819494,
+  "صناعه": 1796819494
  },
  "match_glossary": {
-  "Mehdi Taremi": 1796666214.4420278,
-  "Siaka Sidibé": 1796662621.51863,
-  "Nicolas Giménez": 1796664089.9735527,
   "Steven Bergwijn": 1796663822.1625276,
   "George Ilenikhena": 1796663822.1625276,
   "Alex Cuadado": 1796664526.0665903,
@@ -804,7 +801,7 @@
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
-  "Mikel Arteta": 1796739095.5361555,
+  "Mikel Arteta": 1796819500.0237038,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796755057.957497,
   "Al-Nassr": 1796754288.3862133,
@@ -955,10 +952,12 @@
   "Paris Saint-Germain's": 1796769991.1649067,
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
-  "Christian Eriksen": 1796818002.3479514
+  "Christian Eriksen": 1796818002.3479514,
+  "Real Madrid": 1796819500.0237038,
+  "José Mourinho": 1796819500.0237038,
+  "Real Madrid's": 1796819500.0237038
  },
  "parent_en": {
-  "394869": "Al Ahli lead Shabab Al Ahli at half-time  • Eduard Spertsyan scored, assisted by Ivan Toney, as Al Ahli lead Shabab Al Ahli 1-0 at half-time",
   "394870": "Sabah 2-2 Villarreal",
   "394871": "Steff Solveit",
   "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2.",
@@ -1157,15 +1156,10 @@
   "395175": "Manchester United defensive struggles continue  • Manchester United have conceded in their last 17 games across all competitions, their long",
   "395176": "Raphinha hits historic Barcelona milestone • Raphinha becomes the first Barcelona player to score 26 goals or more across all competitions i",
   "395177": "Bayern Munich suffer historic Champions League defeat  • Bayern Munich have lost a home Champions League match against a team from outside t",
-  "395179": "Christian Eriksen announces retirement  • Christian Eriksen has retired from football."
+  "395179": "Christian Eriksen announces retirement  • Christian Eriksen has retired from football.",
+  "395180": "Arteta praises Real Madrid under Mourinho  • Mikel Arteta believes José Mourinho has rebuilt Real Madrid's identity and put them top of the "
  },
  "sent_recent": {
-  "394876": {
-   "msg_id": 18279,
-   "is_media": true,
-   "src_hash": "78694cf3c336",
-   "body_hash": "29009412fd23"
-  },
   "394877": {
    "msg_id": 18280,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "2a3f678d0008",
    "body_hash": "ad19c520dea3"
+  },
+  "395180": {
+   "msg_id": 18500,
+   "is_media": true,
+   "src_hash": "4c3a972f18b4",
+   "body_hash": "599d55d648ad"
   }
  },
  "daily_clubs": {
