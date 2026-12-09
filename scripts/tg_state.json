@@ -1,10 +1,6 @@
 {
- "offside": 395515,
+ "offside": 395517,
  "seen": [
-  "e8f73e0b928d",
-  "fc60ca1397cc",
-  "cee15bc8721c",
-  "3d74399c8664",
   "89b6512b1b59",
   "8d16256085f7",
   "776af8ba33bd",
@@ -300,14 +296,16 @@
   "da68e9ae3423",
   "2d21c2c5e822",
   "5952639d404f",
-  "5bc78883b165"
+  "5bc78883b165",
+  "4ab2bc420a67",
+  "5d175b9042a1",
+  "ad5facf21cdb",
+  "22a4efc8b960"
  ],
  "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395233": 18552,
-  "395234": 18553,
   "395235": 18554,
   "395236": 18555,
   "395237": 18556,
@@ -505,7 +503,9 @@
   "395512": 18766,
   "395513": 18767,
   "395514": 18768,
-  "395515": 18769
+  "395515": 18769,
+  "395516": 18770,
+  "395517": 18771
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 48,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فرصه خطيره": 1796852409,
-  "خطيره": 1796852409,
-  "كاد الخامس": 1796852403,
-  "جود بعد": 1796852403,
-  "خروج بالكره": 1796852403,
-  "ولا اروع": 1796852403,
-  "بالكره": 1796852403,
-  "انت عالمي": 1796852393,
-  "عالمي": 1796852393,
-  "ماتيو اودول": 1796852349,
-  "الراابع لانس": 1796852261,
-  "اسيسست اودوول": 1796852261,
   "الراابع": 1796852261,
   "توفاان": 1796852261,
   "ديوماندي فعل": 1796852174,
@@ -753,11 +741,21 @@
   "كانت مباراتي": 1796855806,
   "وبفضلهم تمكنا": 1796855806,
   "تحقيق الفوز": 1796855806,
-  "لاعبي": 1796855806
+  "لاعبي": 1796855806,
+  "انتصارات متتاليه": 1796856113,
+  "جديد بعد": 1796856113,
+  "صمد بعشره": 1796856113,
+  "لاعبين امام": 1796856113,
+  "اتلتيك بيلباو": 1796856113,
+  "حقق العلامه": 1796856113,
+  "جيده للغايه": 1796856103,
+  "تحدثت معه": 1796856103,
+  "واخبرني بكل": 1796856103,
+  "كنت اريد": 1796856103,
+  "سماعه بشان": 1796856103,
+  "المركز الذي": 1796856103
  },
  "match_glossary": {
-  "Ivan Toney": 1796761427.9167736,
-  "Steff Solveit": 1796757170.6621501,
   "Gianni Stensnes": 1796759622.873253,
   "Zlatko Tripic": 1796760107.138283,
   "Pape Gueye": 1796760098.6972246,
@@ -857,7 +855,7 @@
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
   "Real Madrid": 1796855835.9902906,
-  "José Mourinho": 1796855814.8184829,
+  "José Mourinho": 1796856114.1581123,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -913,7 +911,7 @@
   "Viktor Gyökeres": 1796849980.6502643,
   "Mikel Arteta": 1796854901.4675968,
   "Cristiano Ronaldo": 1796850140.8066878,
-  "Jude Bellingham": 1796855829.5014796,
+  "Jude Bellingham": 1796856109.7613525,
   "Dean Huijsen": 1796850130.5147264,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
@@ -955,11 +953,11 @@
   "Manchester City": 1796855612.4564655,
   "Bernardo Silva": 1796855555.483494,
   "Los Blancos": 1796855835.9902906,
-  "Declan Rice's": 1796855829.5014796
+  "Declan Rice's": 1796855829.5014796,
+  "Athletic Club": 1796856114.1581123,
+  "José Mourinho's": 1796856109.7613525
  },
  "parent_en": {
-  "395217": "Marlon Gomez named man of the match",
-  "395218": "Nico Paz stars as man of the match  • Nico Paz earned man-of-the-match honors with a brilliant display.",
   "395219": "⚽️🔥",
   "395222": "Thierry Henry speaks on Real Madrid  • Thierry Henry admitted it is frustrating that avoiding defeat against Real Madrid never wins you a tr",
   "395223": "Declan Rice previews epic clash  • Declan Rice hailed Jude Bellingham's exceptional form for Real Madrid since the World Cup.",
@@ -1157,21 +1155,11 @@
   "395512": "José Mourinho reaches milestone win with Real Madrid  • José Mourinho thanked his players after securing a win in his 200th match in charge ",
   "395513": "Real Madrid heaps praise on Kylian Mbappé  • Real Madrid joked that Kylian Mbappé might get a speeding ticket from traffic police for exceed",
   "395514": "Jude Bellingham on free-kick revenge  • Jude Bellingham revealed he spent the entire week watching Declan Rice's free-kicks against them fro",
-  "395515": "Real Madrid seal Champions League last-16 spot  • Real Madrid secured a top-five league phase finish with a perfect record from their openin"
+  "395515": "Real Madrid seal Champions League last-16 spot  • Real Madrid secured a top-five league phase finish with a perfect record from their openin",
+  "395516": "Jude Bellingham praises José Mourinho's tactical plan  • Jude Bellingham revealed he has a great relationship with José Mourinho and spoke w",
+  "395517": "José Mourinho proud of his players  • José Mourinho praised his team for bouncing back after defeat and winning 10 straight matches. • He hi"
  },
  "sent_recent": {
-  "395233": {
-   "msg_id": 18552,
-   "is_media": false,
-   "src_hash": "7e31cd0e66fa",
-   "body_hash": "c5f4773e79dc"
-  },
-  "395234": {
-   "msg_id": 18553,
-   "is_media": true,
-   "src_hash": "2dbc006a6621",
-   "body_hash": "adf2b05ac323"
-  },
   "395235": {
    "msg_id": 18554,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "5952639d404f",
    "body_hash": "5bc78883b165"
+  },
+  "395516": {
+   "msg_id": 18770,
+   "is_media": true,
+   "src_hash": "4ab2bc420a67",
+   "body_hash": "5d175b9042a1"
+  },
+  "395517": {
+   "msg_id": 18771,
+   "is_media": true,
+   "src_hash": "ad5facf21cdb",
+   "body_hash": "22a4efc8b960"
   }
  },
  "daily_clubs": {
