@@ -1,26 +1,6 @@
 {
- "offside": 395245,
+ "offside": 395256,
  "seen": [
-  "d4322f839389",
-  "da7fc4809a67",
-  "9fb48e321b8a",
-  "000b74e963d8",
-  "f57008280f1c",
-  "c32a476faa55",
-  "52ab220c1ced",
-  "60f801577179",
-  "0ece0f8ee56f",
-  "ece2acdcb6d1",
-  "05ea21d12dba",
-  "b7556fa1b150",
-  "1e417ca80419",
-  "8a1816b0c74e",
-  "a469d3f15872",
-  "6b4a7e49debc",
-  "7e2d4b0a8cc5",
-  "24bd46e92df0",
-  "89cd24746a9d",
-  "8c76b35824ee",
   "b0e35ef5f461",
   "568e0fffbb6c",
   "95c9cf5a254b",
@@ -300,22 +280,32 @@
   "b6a04868cd06",
   "7a033982641c",
   "24c856955e7c",
-  "2436713fda15"
+  "2436713fda15",
+  "dc481613a7f6",
+  "15cef1ad2e64",
+  "05c9b17ae2f6",
+  "c4bada2312d0",
+  "2c391aa1ad14",
+  "8fbb67db91cf",
+  "a5523272de3c",
+  "b6f5ff674f2f",
+  "19087c5fa3fd",
+  "2259008b5a1c",
+  "3b3f135d5a02",
+  "6a7adf86ccd4",
+  "5f106e640731",
+  "7a50efd3e3e7",
+  "8a28b250700d",
+  "f827633c425f",
+  "9750ea517521",
+  "736a870e0097",
+  "00925b158582",
+  "72d3aa5c2984"
  ],
- "seo_msg": 18546,
+ "seo_msg": 18575,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394958": 18342,
-  "394959": 18343,
-  "394960": 18344,
-  "394961": 18345,
-  "394962": 18346,
-  "394963": 18347,
-  "394964": 18348,
-  "394965": 18349,
-  "394975": 18352,
-  "394976": 18353,
   "394977": 18354,
   "394978": 18355,
   "394979": 18356,
@@ -505,7 +495,17 @@
   "395242": 18561,
   "395243": 18562,
   "395244": 18563,
-  "395245": 18564
+  "395245": 18564,
+  "395246": 18565,
+  "395248": 18566,
+  "395249": 18567,
+  "395250": 18568,
+  "395251": 18569,
+  "395252": 18570,
+  "395253": 18571,
+  "395254": 18572,
+  "395255": 18573,
+  "395256": 18574
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,65 +513,47 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 12
+   "ok": 39,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 37
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 39
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 33
+   "ok": 20,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 10,
-   "fail": 42
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 8,
-   "fail": 49
+   "ok": 7,
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 21,
-   "fail": 36
+   "ok": 23,
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "ودوري ابطال": 1796768815,
-  "اوروبا هذا": 1796768815,
-  "متجاوزا الرقم": 1796768805,
-  "القياسي السابق": 1796768805,
-  "ويوب هاينكس": 1796768805,
-  "هانسي": 1796768805,
-  "انتصارا": 1796768805,
-  "يصبح اول": 1796770896,
-  "وذلك خلال": 1796769124,
-  "مباراه فقط": 1796769124,
-  "الهداف التاريخي": 1796769124,
-  "السابق للنادي": 1796769124,
-  "مباراه علي": 1796769384,
-  "ارضه امام": 1796769986,
-  "الانديه الانجليزيه": 1796769384,
-  "المسابقات الاوروبيه": 1796769384,
-  "وتعرض لهزيمتين": 1796769384,
-  "كلتاهما امام": 1796769384,
   "لويس سواريز": 1796769710,
   "اللاعبين": 1796846485,
   "تسجيلا": 1796769710,
@@ -728,8 +710,8 @@
   "الي ارضيه": 1796846485,
   "ارضيه": 1796846485,
   "الامارات": 1796846849,
-  "ديوماندي": 1796846924,
-  "يان ديوماندي": 1796846924,
+  "ديوماندي": 1796847275,
+  "يان ديوماندي": 1796847275,
   "ايااس يودا": 1796846899,
   "اسيسست سورييب": 1796846899,
   "ايااس": 1796846899,
@@ -737,10 +719,10 @@
   "سورييب": 1796846899,
   "دياونيي": 1796846899,
   "اسيست ديوماندي": 1796846886,
-  "اسيست": 1796846886,
+  "اسيست": 1796847237,
   "الدقيقه الثانيه": 1796846883,
   "المرينغي يتقدم": 1796846883,
-  "الدقيقه": 1796846883,
+  "الدقيقه": 1796847083,
   "الثانيه": 1796846883,
   "المرينغي": 1796846883,
   "يتقدم": 1796846883,
@@ -753,13 +735,27 @@
   "حضوره": 1796846849,
   "الكيليان يسجل": 1796846832,
   "الكيليان": 1796846832,
-  "مدريد": 1796846823
+  "مدريد": 1796846823,
+  "الصداره الان": 1796847310,
+  "الصداره": 1796847310,
+  "دقايق اثنين": 1796847252,
+  "صفر للميرينغي": 1796847252,
+  "دقايق": 1796847252,
+  "اثنين": 1796847252,
+  "للميرينغي": 1796847252,
+  "اعاده": 1796847164,
+  "مساحات وشوارع": 1796847154,
+  "مساحات": 1796847154,
+  "وشوارع": 1796847154,
+  "للريال": 1796847144,
+  "انفجار مدريدي": 1796847140,
+  "انفجار": 1796847140,
+  "مدريدي": 1796847140,
+  "يفتتح التسجيل": 1796847083,
+  "يفتتح": 1796847083,
+  "التسجيل": 1796847083
  },
  "match_glossary": {
-  "Third Round Draw": 1796670448.7602646,
-  "Yousuf Abdur-Razzaq": 1796670440.2927935,
-  "Mohammed Camara": 1796670440.2927935,
-  "Rayan Cherki": 1796681860.0105648,
   "Manchester City": 1796770314.1928115,
   "Enzo Maresca's": 1796681853.11721,
   "Youssef Abdelrazag": 1796682465.6668324,
@@ -909,7 +905,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796846938.7781618,
+  "Kylian Mbappé": 1796847094.420476,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -923,7 +919,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796846938.7781618,
+  "Real Madrid": 1796847311.0869148,
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -954,20 +950,14 @@
   "Issam Chaouali": 1796846521.56529,
   "Hassan Al-Idaroos": 1796846521.56529,
   "Rio Ngumoha": 1796846511.2947743,
-  "Ayass Youda": 1796846900.2751982,
-  "Souriheb Diawney": 1796846900.2751982
+  "Ayass Youda": 1796847141.2395327,
+  "Souriheb Diawney": 1796847141.2395327,
+  "Yan Diomandi's": 1796847305.3620667,
+  "Yan Diomandi": 1796847305.3620667,
+  "Eduardo Camavinga": 1796847305.3620667,
+  "Coventry City": 1796847117.5384333
  },
  "parent_en": {
-  "394937": "Raphinha effort wide  • Raphinha missed the target with a long-range shot.",
-  "394940": "Napoli 1-0 Klopp Brouj  ⚽️ Rasmuss Højlund scored Napoli's first goal in the 10th minute. 🎯 Noa Lang assisted.",
-  "394956": "Doku cross cleared by Koundé",
-  "394957": "Enzo and Juan come close as shots are saved  • Enzo and Juan threatened with efforts that were kept out.",
-  "394958": "Shot hits the post and rebounds off García  • A shot struck the upright and rebounded off García.",
-  "394959": "Heroic display from Garcia",
-  "394960": "Koundé stops Ndiaye counter",
-  "394961": "Fermín shot deflected for a corner  • Fermín took a shot that deflected off Eyoub and went out for a corner.",
-  "394962": "Raphinha shot saved by Donnarumma  • Raphinha took a shot, but Donnarumma kept it out.",
-  "394963": "First goal AEK Athens against Galatasaray [1-0]  ⚽ Luka Jović scored the first goal for AEK Athens.",
   "394964": "Fermín takes a routine shot at Donnarumma  • Fermín hit an easy shot straight at Donnarumma.",
   "394965": "Barcelona free-kick",
   "394975": "Goalless stalemate at the half-hour mark  • Barcelona 0 - 0 Manchester City at the 30th minute.",
@@ -1157,69 +1147,19 @@
   "395242": "2nd minute advance  • The striker moves forward in the 2nd minute.",
   "395243": "Diomande assist • Diomande provided an assist.",
   "395244": "Stuttgart lead Lille  • Ayass Youda scored the first goal for Stuttgart against Lille, assisted by Souriheb Diawney [0-1]",
-  "395245": "Real Madrid 1-0 Arsenal  ⚽ Kylian Mbappé scored the opening goal for Real Madrid in the 2nd minute."
+  "395245": "Real Madrid 1-0 Arsenal  ⚽ Kylian Mbappé scored the opening goal for Real Madrid in the 2nd minute.",
+  "395246": "Kylian Mbappé fires Real Madrid ahead against Arsenal  • Kylian Mbappé opened the scoring in the 3rd minute to put Real Madrid 1-0 up agains",
+  "395248": "Djomandhi  ⚽ Djomandhi scored for Coventry City.",
+  "395249": "Madrid explosion  • Ayass Youda and Souriheb Diawney caused a Madrid explosion",
+  "395250": "Real Madrid score their second goal",
+  "395251": "Massive gaps and space in the Arsenal defense",
+  "395252": "Goal replay for Mbappé  • Replay of the goal scored by Mbappé.",
+  "395253": "Camavinga assist  • Camavinga provided an assist.",
+  "395254": "4 minutes. Two-nil to Merengue.",
+  "395255": "Yan Diomandi's second strike puts Real Madrid 2-0 up against Arsenal  ⚽ Yan Diomandi scored in the 4th minute, assisted by Eduardo Camavinga",
+  "395256": "Real Madrid top the table  • Real Madrid move to the summit of the standings."
  },
  "sent_recent": {
-  "394958": {
-   "msg_id": 18342,
-   "is_media": false,
-   "src_hash": "fde0464f273a",
-   "body_hash": "64d2c5461e62"
-  },
-  "394959": {
-   "msg_id": 18343,
-   "is_media": true,
-   "src_hash": "bdcacd4ff187",
-   "body_hash": "494fbea38ce7"
-  },
-  "394960": {
-   "msg_id": 18344,
-   "is_media": false,
-   "src_hash": "ea8122ebe2d6",
-   "body_hash": "de05b3e101eb"
-  },
-  "394961": {
-   "msg_id": 18345,
-   "is_media": false,
-   "src_hash": "cae4d6f6a4a8",
-   "body_hash": "893713cef730"
-  },
-  "394962": {
-   "msg_id": 18346,
-   "is_media": false,
-   "src_hash": "265abd4cd9e0",
-   "body_hash": "473a44b62a41"
-  },
-  "394963": {
-   "msg_id": 18347,
-   "is_media": false,
-   "src_hash": "b4d5ccdd85ea",
-   "body_hash": "97d7849f0949"
-  },
-  "394964": {
-   "msg_id": 18348,
-   "is_media": false,
-   "src_hash": "42a680d68d5c",
-   "body_hash": "1d47fb60efd1"
-  },
-  "394965": {
-   "msg_id": 18349,
-   "is_media": false,
-   "src_hash": "aa3227564aa5",
-   "body_hash": "81595fa02dfb"
-  },
-  "394975": {
-   "msg_id": 18352,
-   "is_media": false,
-   "src_hash": "8817898e2986",
-   "body_hash": "207107ccb155"
-  },
-  "394976": {
-   "msg_id": 18353,
-   "is_media": false,
-   "src_hash": "1effcc6089af",
-   "body_hash": "d9faf00a6eb0"
-  },
   "394977": {
    "msg_id": 18354,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "24c856955e7c",
    "body_hash": "2436713fda15"
+  },
+  "395246": {
+   "msg_id": 18565,
+   "is_media": false,
+   "src_hash": "dc481613a7f6",
+   "body_hash": "15cef1ad2e64"
+  },
+  "395248": {
+   "msg_id": 18566,
+   "is_media": false,
+   "src_hash": "05c9b17ae2f6",
+   "body_hash": "c4bada2312d0"
+  },
+  "395249": {
+   "msg_id": 18567,
+   "is_media": false,
+   "src_hash": "2c391aa1ad14",
+   "body_hash": "8fbb67db91cf"
+  },
+  "395250": {
+   "msg_id": 18568,
+   "is_media": false,
+   "src_hash": "a5523272de3c",
+   "body_hash": "b6f5ff674f2f"
+  },
+  "395251": {
+   "msg_id": 18569,
+   "is_media": false,
+   "src_hash": "19087c5fa3fd",
+   "body_hash": "2259008b5a1c"
+  },
+  "395252": {
+   "msg_id": 18570,
+   "is_media": true,
+   "src_hash": "3b3f135d5a02",
+   "body_hash": "6a7adf86ccd4"
+  },
+  "395253": {
+   "msg_id": 18571,
+   "is_media": false,
+   "src_hash": "5f106e640731",
+   "body_hash": "7a50efd3e3e7"
+  },
+  "395254": {
+   "msg_id": 18572,
+   "is_media": false,
+   "src_hash": "8a28b250700d",
+   "body_hash": "f827633c425f"
+  },
+  "395255": {
+   "msg_id": 18573,
+   "is_media": true,
+   "src_hash": "9750ea517521",
+   "body_hash": "736a870e0097"
+  },
+  "395256": {
+   "msg_id": 18574,
+   "is_media": false,
+   "src_hash": "00925b158582",
+   "body_hash": "72d3aa5c2984"
   }
  },
  "daily_clubs": {
