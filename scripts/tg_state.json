@@ -1,10 +1,6 @@
 {
- "offside": 395205,
+ "offside": 395207,
  "seen": [
-  "54e671470f70",
-  "def69a72800f",
-  "ba5ee3a9f445",
-  "9bfdbc020d28",
   "bd8fad7f75f0",
   "0cb7e24d5d77",
   "e1a0bf87de0d",
@@ -300,14 +296,16 @@
   "10da257c0a05",
   "2e34523d71a2",
   "d224fdec4a98",
-  "780445f329c2"
+  "780445f329c2",
+  "a12ef311e617",
+  "7dee2f5fb607",
+  "ab630dc644bd",
+  "959c2efaa669"
  ],
  "seo_msg": 18524,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394902": 18306,
-  "394903": 18307,
   "394904": 18308,
   "394905": 18309,
   "394906": 18310,
@@ -505,7 +503,9 @@
   "395201": 18523,
   "395203": 18526,
   "395204": 18527,
-  "395205": 18528
+  "395205": 18528,
+  "395206": 18529,
+  "395207": 18530
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 12
+   "ok": 44,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 1,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 47
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ييضضاعف": 1796766089,
-  "النتييججهه": 1796766089,
-  "الثاانيي": 1796766068,
-  "بالكامل": 1796766837,
-  "ضاعع التعاددل": 1796766832,
-  "التعاددل": 1796766832,
-  "اووراييلي": 1796766832,
-  "لنهايه مباراه": 1796766829,
-  "لنهايه": 1796766829,
-  "بالعارضه": 1796766796,
   "اعاده فرصه": 1796767675,
   "يونايتد بالعارضه": 1796766796,
   "اعاده": 1796768347,
@@ -731,7 +721,7 @@
   "نهايه": 1796841219,
   "ابطال": 1796841219,
   "اوروبا": 1796841219,
-  "شاختار دونيتسك": 1796841219,
+  "شاختار دونيتسك": 1796842932,
   "الجوله": 1796841210,
   "لمواجهه": 1796842418,
   "التشكيله الرسميه": 1796842418,
@@ -753,11 +743,19 @@
   "ريكيلمي": 1796842604,
   "الرسم التكتيكي": 1796842591,
   "الرسم": 1796842591,
-  "التكتيكي": 1796842591
+  "التكتيكي": 1796842591,
+  "شاختار": 1796842932,
+  "سلوفان براتيسلافا": 1796842932,
+  "مارلون غوميز": 1796842932,
+  "يهور نازارينا": 1796842932,
+  "دونيتسك": 1796842932,
+  "سلوفان براتسيلافا": 1796842894,
+  "اسيست نازارينا": 1796842894,
+  "سلوفان": 1796842894,
+  "براتسيلافا": 1796842894,
+  "مارلون": 1796842894
  },
  "match_glossary": {
-  "Al-Quwa Al-Jawiya": 1796682465.6668324,
-  "Kingdom Arena": 1796667706.7050202,
   "Hassan Al-Eidaroos": 1796667706.7050202,
   "Mohamed Camara": 1796682465.6668324,
   "Hashem Ali": 1796682465.6668324,
@@ -944,8 +942,8 @@
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796841216.0688648,
-  "Slovan Bratislava": 1796841219.9833841,
-  "Shakhtar Donetsk": 1796841219.9833841,
+  "Slovan Bratislava": 1796842961.212918,
+  "Shakhtar Donetsk": 1796842961.212918,
   "Vinícius Júnior": 1796838403.4965603,
   "Kylian Mbappé's": 1796838403.4965603,
   "Ali Muhammad Ali": 1796838426.1174903,
@@ -955,11 +953,11 @@
   "Atlético Madrid": 1796842419.9240634,
   "Borussia Dortmund": 1796842349.0803232,
   "Inter Milan": 1796842349.0803232,
-  "Rodrygo Riquelme": 1796842604.6169837
+  "Rodrygo Riquelme": 1796842604.6169837,
+  "Marlon Gomez": 1796842961.212918,
+  "Yahor Nazaryna": 1796842961.212918
  },
  "parent_en": {
-  "394895": "Villarreal fourth goal against Sabah  • Villarreal scored their fourth goal against Sabah, making it 4-2",
-  "394896": "George Mikautadze",
   "394897": "Junior Almeida sent off  • Junior Almeida was sent off for Sabah.",
   "394898": "Viking edge Feyenoord in Champions League thriller  • Viking 3-2 Feyenoord • Kristoffer Askildsen scored for Viking. • Peter Christiansen sc",
   "394899": "Goal replay for Al Ahly",
@@ -1157,21 +1155,11 @@
   "395201": "Official lineup confirmed for PSV vs Atlético Madrid",
   "395203": "Real Madrid tactical lineup",
   "395204": "Antony forced off through injury  • Antony was forced off with an injury and replaced by Rodrygo Riquelme.",
-  "395205": "Real Madrid official starting lineup"
+  "395205": "Real Madrid official starting lineup",
+  "395206": "Shakhtar trail Slovan Bratislava 2nd goal  • Marlon scored Shakhtar's second goal against Slovan Bratislava, assisted by Nazaryna, making th",
+  "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55')."
  },
  "sent_recent": {
-  "394902": {
-   "msg_id": 18306,
-   "is_media": true,
-   "src_hash": "57b80be48264",
-   "body_hash": "8cb13aee6909"
-  },
-  "394903": {
-   "msg_id": 18307,
-   "is_media": false,
-   "src_hash": "c0ad36f1f4d9",
-   "body_hash": "e3ba56481fe9"
-  },
   "394904": {
    "msg_id": 18308,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "d224fdec4a98",
    "body_hash": "780445f329c2"
+  },
+  "395206": {
+   "msg_id": 18529,
+   "is_media": false,
+   "src_hash": "a12ef311e617",
+   "body_hash": "7dee2f5fb607"
+  },
+  "395207": {
+   "msg_id": 18530,
+   "is_media": true,
+   "src_hash": "ab630dc644bd",
+   "body_hash": "959c2efaa669"
   }
  },
  "daily_clubs": {
