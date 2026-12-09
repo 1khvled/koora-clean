@@ -1,24 +1,6 @@
 {
- "offside": 395421,
+ "offside": 395442,
  "seen": [
-  "d2832feaa1fb",
-  "e129280a03b7",
-  "6ba66c9e2ad1",
-  "10da257c0a05",
-  "2e34523d71a2",
-  "d224fdec4a98",
-  "780445f329c2",
-  "a12ef311e617",
-  "7dee2f5fb607",
-  "ab630dc644bd",
-  "959c2efaa669",
-  "f5b6b3e85292",
-  "213f516778c8",
-  "004fef1697ca",
-  "2faf446796e3",
-  "3222955c2fae",
-  "1cbcdf2eb2bb",
-  "9c4873d39f0f",
   "f3e5e2e7da80",
   "f96b5c358703",
   "74b040631d9b",
@@ -300,22 +282,30 @@
   "efcf24550372",
   "effde958ba88",
   "bece9eb9d614",
-  "79ee4f649d23"
+  "79ee4f649d23",
+  "3a77146488f3",
+  "7e97ec672afe",
+  "8a8f0117b86a",
+  "d6462f5ae063",
+  "4272fb0a327a",
+  "8df009213922",
+  "f82e9787b584",
+  "702774bf0527",
+  "65369175d337",
+  "fbd150f405e6",
+  "73a2a7c7b86e",
+  "d013bf4b05c5",
+  "d10705c58730",
+  "4e107e0e3f07",
+  "ed0194015eee",
+  "79beb36e79ad",
+  "e600bedf1973",
+  "eb08ffd94514"
  ],
- "seo_msg": 18689,
+ "seo_msg": 18711,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395159": 18478,
-  "395160": 18479,
-  "395162": 18480,
-  "395163": 18481,
-  "395164": 18484,
-  "395166": 18485,
-  "395167": 18486,
-  "395168": 18487,
-  "395169": 18488,
-  "395170": 18489,
   "395171": 18490,
   "395172": 18491,
   "395174": 18492,
@@ -505,7 +495,17 @@
   "395418": 18697,
   "395419": 18698,
   "395420": 18699,
-  "395421": 18700
+  "395421": 18700,
+  "395433": 18701,
+  "395434": 18702,
+  "395435": 18703,
+  "395436": 18704,
+  "395437": 18705,
+  "395438": 18706,
+  "395439": 18707,
+  "395440": 18708,
+  "395441": 18709,
+  "395442": 18710
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -514,65 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 47,
-   "fail": 8
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 50
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 17,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 20,
-   "fail": 38
+   "fail": 39
   }
  },
  "unknown_ar_names": {
-  "ماتيو": 1796849044,
-  "قندوزي": 1796849044,
-  "لااسك": 1796851140,
-  "غوندووزيي": 1796848739,
-  "انذار لويس": 1796848724,
-  "انذار": 1796851444,
-  "سكيلي": 1796850708,
-  "الي مهب": 1796848717,
-  "كونسا اذهب": 1796848717,
-  "مثلما ذهب": 1796848717,
-  "مثلما": 1796848717,
-  "يعزز التقدم": 1796848668,
-  "التقدم": 1796848668,
-  "للضيوف": 1796848668,
-  "فلوريان توفان": 1796852349,
-  "فلوريان سوتوكا": 1796849560,
-  "غليمت": 1796852349,
-  "فلوريان": 1796852349,
-  "توفان": 1796852349,
   "اتليتكو مدريد": 1796849926,
   "اليخاندرو غريمالدو": 1796849926,
   "اليخاندرو": 1796848401,
@@ -652,7 +633,7 @@
   "الشبكه": 1796850769,
   "الجانبيه": 1796850769,
   "تسديده بعيده": 1796851061,
-  "تسديده": 1796851061,
+  "تسديده": 1796852915,
   "بعيده": 1796851061,
   "طمع فيها": 1796850733,
   "كان يريد": 1796850733,
@@ -666,7 +647,7 @@
   "خلال مبارياته": 1796850717,
   "لويس سكيلي": 1796850708,
   "تبديلان": 1796850708,
-  "غيماريش": 1796851444,
+  "غيماريش": 1796852915,
   "ساليبا": 1796850708,
   "الابطال بالتتابع": 1796850687,
   "بدايه": 1796850687,
@@ -676,7 +657,7 @@
   "يرفضها": 1796851152,
   "ضاع الخامس": 1796851144,
   "الخامس": 1796852403,
-  "ديوماندي": 1796852174,
+  "ديوماندي": 1796853140,
   "اسيسست ليوبتشيتشش": 1796851140,
   "ادينيراان": 1796851140,
   "اسيسست": 1796851436,
@@ -695,23 +676,23 @@
   "ذهبت بعيده": 1796851043,
   "باركولا": 1796851463,
   "برادلي باركولا": 1796851463,
-  "بورتو": 1796851463,
+  "بورتو": 1796853045,
   "برادلي": 1796851463,
   "قام بشد": 1796851459,
   "وحرمه": 1796851459,
   "انذار برونو": 1796851444,
-  "برونو": 1796851444,
+  "برونو": 1796852915,
   "الثاالث لانس": 1796851440,
   "اسيسست توفاان": 1796851440,
   "الثاالث": 1796851440,
   "بولااتوفيتش": 1796851440,
   "اسيسست باركولا": 1796851436,
-  "بورتوو": 1796851432,
+  "بورتوو": 1796852903,
   "بالقايم ديوماندي": 1796851379,
   "بالقايم": 1796851379,
   "صامويل ادينيران": 1796851345,
   "روبرت ليوبتشيتش": 1796851345,
-  "التعادل": 1796852229,
+  "التعادل": 1796853004,
   "صامويل": 1796851345,
   "هرب بين": 1796851321,
   "وساليبا ببراعه": 1796851321,
@@ -725,7 +706,7 @@
   "وميرينو": 1796851914,
   "قادمان": 1796851914,
   "رايع امام": 1796851855,
-  "اعاده": 1796852456,
+  "اعاده": 1796853045,
   "تزوليس ماذا": 1796851653,
   "تزوليس": 1796851653,
   "اهدرر": 1796851653,
@@ -753,10 +734,28 @@
   "توفاان": 1796852261,
   "ديوماندي فعل": 1796852174,
   "اخطا بالتمرير": 1796852174,
-  "بالتمرير": 1796852174
+  "بالتمرير": 1796852174,
+  "ديوماندي رايع": 1796853140,
+  "الواجبات الدفاعيه": 1796853140,
+  "الواجبات": 1796853140,
+  "الدفاعيه": 1796853140,
+  "لاسك لينتس": 1796853004,
+  "كريستوف لانغ": 1796853004,
+  "لينتس": 1796853004,
+  "كريستوف": 1796853004,
+  "بيبي البرازيلي": 1796852951,
+  "البرازيلي": 1796852951,
+  "برونو غيماريش": 1796852915,
+  "تسديده كارثيه": 1796852915,
+  "كارثيه": 1796852915,
+  "اللعب يتوقف": 1796852883,
+  "بسبب اصطدام": 1796852883,
+  "اللعب": 1796852883,
+  "يتوقف": 1796852883,
+  "اصطدام": 1796852883,
+  "الكره": 1796852883
  },
  "match_glossary": {
-  "Javairo Dilrosun": 1796755053.852903,
   "Geronimo Shakkin": 1796754581.484598,
   "Al-Gharrafa": 1796754288.3862133,
   "Ayoub Al-Alawi": 1796754288.3862133,
@@ -927,7 +926,7 @@
   "Florian Sotoca": 1796849560.633466,
   "Alejandro Grimaldo": 1796849929.2844343,
   "Franjo Ivanović": 1796849560.633466,
-  "LASK Linz": 1796851440.8093522,
+  "LASK Linz": 1796853040.0619373,
   "Matteo Guendouzi": 1796849521.24144,
   "Federico Dimarco": 1796849935.7016525,
   "Lautaro Martínez": 1796849935.7016525,
@@ -942,7 +941,7 @@
   "Dean Huijsen": 1796850130.5147264,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
-  "Bruno Guimarães": 1796851444.7163417,
+  "Bruno Guimarães": 1796852916.5446112,
   "William Saliba": 1796850709.3027391,
   "Eberechi Eze": 1796851057.780284,
   "Florian Wirtz": 1796851851.4003649,
@@ -955,18 +954,10 @@
   "Andrea Bulatović": 1796851633.7504065,
   "Brilliant Cucurella": 1796852518.2529042,
   "Matthieu Udol": 1796852387.4672208,
-  "Serhou Guirassy": 1796852257.5123985
+  "Serhou Guirassy": 1796852257.5123985,
+  "Christoph Lang": 1796853040.0619373
  },
  "parent_en": {
-  "395151": "Dani Olmo named man of the match",
-  "395152": "Red cards shown in AEK Athens and Galatasaray clash  • Rota of AEK Athens and Barış Alper Yılmaz of Galatasaray were sent off.",
-  "395153": "Six-goal thriller ends all square in Champions League  • AEK Athens drew 3-3 with Galatasaray in the Champions League. ⚽ Luka Jović scored f",
-  "395154": "Brajan Gruda wins man of the match",
-  "395155": "Clash before the final whistle in AEK Athens and Galatasaray match  • A fierce scuffle broke out just before the end of the match between AE",
-  "395156": "David Jurásek wins man of the match",
-  "395157": "John McGinn named man of the match",
-  "395158": "Benoît Badiashile is man of the match",
-  "395159": "Mario Hermoso named man of the match",
   "395160": "Zini Salvador claims man of the match",
   "395162": "Replay of Lazaros Rota pushing Okan Buruk",
   "395163": "Paris Saint-Germain unbeaten in UEFA Champions League run  • Paris Saint-Germain are unbeaten in their last 16 UEFA Champions League matches",
@@ -1157,69 +1148,18 @@
   "395418": "Jude nearly adds a fifth with brilliant run  • Jude almost scored a fifth after a stunning run carrying the ball out.",
   "395419": "Dangerous chance for Jude Bellingham",
   "395420": "Lens fourth goal replay",
-  "395421": "Brilliant Cucurella performance  • Cucurella was outstanding."
+  "395421": "Brilliant Cucurella performance  • Cucurella was outstanding.",
+  "395433": "Play stopped after Cucurella takes a blow to the face",
+  "395434": "Porto equalize against Liverpool  • First goal Porto against Liverpool [1-1]",
+  "395435": "Bruno Guimarães disasterclass shot",
+  "395436": "Brazilian acai berry",
+  "395437": "Porto level against Liverpool  ⚽️ Pepe scored the 80th-minute equalising goal for Porto against Liverpool, making it 1-1.",
+  "395439": "Fenerbahçe concede second against LASK to level 2-2  • Lang scored to make it 2-2 for LASK against Fenerbahçe",
+  "395440": "LASK Linz equalize late against Fenerbahçe  • ⚽️ Christoph Lang scored the 83rd-minute equalizer for LASK Linz against Fenerbahçe to make it",
+  "395441": "Goal replay for Porto",
+  "395442": "Diomande excels defensively  • Diomande puts in a brilliant defensive shift."
  },
  "sent_recent": {
-  "395159": {
-   "msg_id": 18478,
-   "is_media": false,
-   "src_hash": "c3cf6fbc3fd4",
-   "body_hash": "e59ea6d81bc0"
-  },
-  "395160": {
-   "msg_id": 18479,
-   "is_media": false,
-   "src_hash": "3f2507a39abe",
-   "body_hash": "ad46a989ed8c"
-  },
-  "395162": {
-   "msg_id": 18480,
-   "is_media": true,
-   "src_hash": "a5cdfdef5d59",
-   "body_hash": "27eb0b227f6f"
-  },
-  "395163": {
-   "msg_id": 18481,
-   "is_media": true,
-   "src_hash": "426066045e93",
-   "body_hash": "9111659a5ec8"
-  },
-  "395164": {
-   "msg_id": 18484,
-   "is_media": true,
-   "src_hash": "43988448c780",
-   "body_hash": "1ab42066f0ee"
-  },
-  "395166": {
-   "msg_id": 18485,
-   "is_media": true,
-   "src_hash": "2f39e8f881dd",
-   "body_hash": "226b8f21902e"
-  },
-  "395167": {
-   "msg_id": 18486,
-   "is_media": true,
-   "src_hash": "8b2021eea759",
-   "body_hash": "2c7bb62cbd76"
-  },
-  "395168": {
-   "msg_id": 18487,
-   "is_media": true,
-   "src_hash": "1e0211989bcf",
-   "body_hash": "fa2726fdcbe2"
-  },
-  "395169": {
-   "msg_id": 18488,
-   "is_media": true,
-   "src_hash": "f8d2468c6f0e",
-   "body_hash": "8c9dd72212b6"
-  },
-  "395170": {
-   "msg_id": 18489,
-   "is_media": true,
-   "src_hash": "1b4e6da38b8c",
-   "body_hash": "564870b72365"
-  },
   "395171": {
    "msg_id": 18490,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "bece9eb9d614",
    "body_hash": "79ee4f649d23"
+  },
+  "395433": {
+   "msg_id": 18701,
+   "is_media": false,
+   "src_hash": "3a77146488f3",
+   "body_hash": "7e97ec672afe"
+  },
+  "395434": {
+   "msg_id": 18702,
+   "is_media": false,
+   "src_hash": "8a8f0117b86a",
+   "body_hash": "d6462f5ae063"
+  },
+  "395435": {
+   "msg_id": 18703,
+   "is_media": false,
+   "src_hash": "4272fb0a327a",
+   "body_hash": "8df009213922"
+  },
+  "395436": {
+   "msg_id": 18704,
+   "is_media": false,
+   "src_hash": "f82e9787b584",
+   "body_hash": "702774bf0527"
+  },
+  "395437": {
+   "msg_id": 18705,
+   "is_media": true,
+   "src_hash": "65369175d337",
+   "body_hash": "fbd150f405e6"
+  },
+  "395438": {
+   "msg_id": 18706,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395439": {
+   "msg_id": 18707,
+   "is_media": false,
+   "src_hash": "73a2a7c7b86e",
+   "body_hash": "d013bf4b05c5"
+  },
+  "395440": {
+   "msg_id": 18708,
+   "is_media": true,
+   "src_hash": "d10705c58730",
+   "body_hash": "4e107e0e3f07"
+  },
+  "395441": {
+   "msg_id": 18709,
+   "is_media": true,
+   "src_hash": "ed0194015eee",
+   "body_hash": "79beb36e79ad"
+  },
+  "395442": {
+   "msg_id": 18710,
+   "is_media": false,
+   "src_hash": "e600bedf1973",
+   "body_hash": "eb08ffd94514"
   }
  },
  "daily_clubs": {
