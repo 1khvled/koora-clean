@@ -1,8 +1,6 @@
 {
- "offside": 395209,
+ "offside": 395210,
  "seen": [
-  "5c0c0e749ad3",
-  "e8646798b95c",
   "150529c981f0",
   "c535bd3d1cac",
   "3849f0f649ae",
@@ -300,13 +298,14 @@
   "f5b6b3e85292",
   "213f516778c8",
   "004fef1697ca",
-  "2faf446796e3"
+  "2faf446796e3",
+  "3222955c2fae",
+  "1cbcdf2eb2bb"
  ],
  "seo_msg": 18524,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394906": 18310,
   "394907": 18311,
   "394908": 18312,
   "394910": 18313,
@@ -505,7 +504,8 @@
   "395206": 18529,
   "395207": 18530,
   "395208": 18531,
-  "395209": 18532
+  "395209": 18532,
+  "395210": 18533
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "باريس سان": 1796766769,
-  "ويليان باتشو": 1796767465,
-  "جرمان": 1796766769,
-  "ويليان": 1796766769,
-  "جول \r\n\r\nالتعادل": 1796766736,
-  "باريس\r\n\r\nباتشو": 1796766736,
   "اسيسست فيتينيا": 1796766736,
   "باتشو": 1796766736,
   "سهله ريان": 1796766694,
@@ -753,10 +747,15 @@
   "لوكا ميريليس": 1796843240,
   "الثالث شاختار": 1796843230,
   "اسيست مارلون": 1796843230,
-  "الثالث": 1796843230
+  "الثالث": 1796843230,
+  "اوقف عمليات": 1796844686,
+  "الاحماء لفتره": 1796844686,
+  "وجيزه للتحدث": 1796844686,
+  "تيري هنري": 1796844686,
+  "عمليات": 1796844686,
+  "الاحماء": 1796844686
  },
  "match_glossary": {
-  "Hashem Ali": 1796682465.6668324,
   "Mohammed Kamara": 1796668131.4980335,
   "Yousef Abdulreszak": 1796668123.6878927,
   "Hashim Ali": 1796668123.6878927,
@@ -955,10 +954,10 @@
   "Marlon Gomez": 1796843262.1778245,
   "Yahor Nazaryna": 1796842961.212918,
   "Luka Mirlis": 1796843262.1778245,
-  "Mirlind Emini": 1796843235.3180313
+  "Mirlind Emini": 1796843235.3180313,
+  "Thierry Henry": 1796844698.675982
  },
  "parent_en": {
-  "394899": "Goal replay for Al Ahly",
   "394900": "Villarreal seal 4-2 win against Sabah  • ⚽️ Fourth goal for Villarreal against Sabah in the 90+5th minute to make it 4-2, scored by George M",
   "394901": "Full Villarreal fourth goal replay",
   "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored",
@@ -1157,15 +1156,10 @@
   "395206": "Shakhtar trail Slovan Bratislava 2nd goal  • Marlon scored Shakhtar's second goal against Slovan Bratislava, assisted by Nazaryna, making th",
   "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55').",
   "395208": "Shakhtar 3-0 Slovan Bratislava  ⚽️ Shakhtar scored their third goal against Slovan Bratislava [3-0]. ⚽️ Mirlind Emini scored, assisted by Ma",
-  "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl"
+  "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl",
+  "395210": "Mbappé pauses warm-up to chat with Thierry Henry  • Mbappé briefly halted his warm-up to speak with Thierry Henry at the stadium."
  },
  "sent_recent": {
-  "394906": {
-   "msg_id": 18310,
-   "is_media": false,
-   "src_hash": "5c7504b5c76e",
-   "body_hash": "1ccb90231942"
-  },
   "394907": {
    "msg_id": 18311,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "004fef1697ca",
    "body_hash": "2faf446796e3"
+  },
+  "395210": {
+   "msg_id": 18533,
+   "is_media": true,
+   "src_hash": "3222955c2fae",
+   "body_hash": "1cbcdf2eb2bb"
   }
  },
  "daily_clubs": {
