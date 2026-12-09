@@ -1,20 +1,6 @@
 {
- "offside": 395504,
+ "offside": 395511,
  "seen": [
-  "5138a3e8a150",
-  "9cc4950d46f9",
-  "2b6c98f68ccd",
-  "3607a5ea27ba",
-  "9010ea711d04",
-  "89164826caa3",
-  "3def2526073e",
-  "b43edf909c58",
-  "43c73b5083ee",
-  "19d9c897cd36",
-  "34e5c8cace89",
-  "db8d5833a8a9",
-  "720c60c2a568",
-  "34c8c6ef719c",
   "90c2417d954d",
   "e227de64fd9c",
   "38d89b3c9cd6",
@@ -300,19 +286,26 @@
   "8a80104c4a89",
   "d09ffec0d5a7",
   "e86503bc6606",
-  "7cfd454928bb"
+  "7cfd454928bb",
+  "efec26905f99",
+  "dd4d884bd1f4",
+  "20b4296d9304",
+  "ca16d2a5e054",
+  "9e1b52d381f3",
+  "aa0eca295548",
+  "0a818f981ea3",
+  "20197acc1dac",
+  "c00c7709741d",
+  "575d0879f299",
+  "abd75fd0eff3",
+  "5aecc40a27de",
+  "e729574f85ce",
+  "de0ce2397b87"
  ],
  "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395216": 18539,
-  "395217": 18540,
-  "395218": 18541,
-  "395219": 18542,
-  "395222": 18543,
-  "395223": 18544,
-  "395224": 18545,
   "395227": 18548,
   "395228": 18549,
   "395230": 18550,
@@ -505,7 +498,14 @@
   "395500": 18753,
   "395501": 18754,
   "395502": 18755,
-  "395504": 18756
+  "395504": 18756,
+  "395505": 18759,
+  "395506": 18760,
+  "395507": 18761,
+  "395508": 18762,
+  "395509": 18763,
+  "395510": 18764,
+  "395511": 18765
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 10
+   "ok": 42,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 18,
+   "ok": 19,
    "fail": 40
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,45 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ديوماندي": 1796853140,
-  "اسيسست ليوبتشيتشش": 1796851140,
-  "ادينيراان": 1796851140,
-  "اسيسست": 1796854289,
-  "ليوبتشيتشش": 1796851140,
-  "مادويكي": 1796851112,
-  "يبعد عرضيه": 1796851112,
-  "امام مادويكي": 1796851112,
-  "يبعدد الثالث": 1796851108,
-  "ببراعه امام": 1796851108,
-  "يبعدد": 1796851108,
-  "ببراعه": 1796851321,
-  "يجري عمليات": 1796851057,
-  "عمليات": 1796851057,
-  "الاحماء": 1796851057,
-  "مادويكي يسد": 1796851043,
-  "ذهبت بعيده": 1796851043,
-  "باركولا": 1796851463,
-  "برادلي باركولا": 1796851463,
-  "بورتو": 1796853434,
-  "برادلي": 1796851463,
-  "قام بشد": 1796851459,
-  "وحرمه": 1796851459,
-  "انذار برونو": 1796851444,
-  "برونو": 1796852915,
-  "الثاالث لانس": 1796851440,
-  "اسيسست توفاان": 1796851440,
-  "الثاالث": 1796851440,
-  "بولااتوفيتش": 1796851440,
-  "اسيسست باركولا": 1796851436,
-  "بورتوو": 1796852903,
-  "بالقايم ديوماندي": 1796851379,
-  "بالقايم": 1796853830,
-  "صامويل ادينيران": 1796853473,
-  "روبرت ليوبتشيتش": 1796853473,
-  "التعادل": 1796853004,
-  "صامويل": 1796851345,
-  "هرب بين": 1796851321,
-  "وساليبا ببراعه": 1796851321,
   "كبيره ديوماندي": 1796851321,
   "وساليبا": 1796851321,
   "كبيره": 1796851321,
@@ -699,7 +660,7 @@
   "والمتصدر": 1796854347,
   "ماكسيميليان بيير": 1796854333,
   "فابيو سيلفا": 1796854333,
-  "دوري ابطال": 1796854900,
+  "دوري ابطال": 1796855611,
   "الجوله السادسه": 1796854333,
   "نهايه": 1796854333,
   "ماكسيميليان": 1796854298,
@@ -753,12 +714,48 @@
   "ينتصر امام": 1796855203,
   "وصيف البريميرليغ": 1796855203,
   "وصيف الليغا": 1796855203,
-  "متصدر البريميرليغ": 1796855203
+  "متصدر البريميرليغ": 1796855203,
+  "قله التبديلات": 1796855616,
+  "الا اذا": 1796855616,
+  "اضطررت لذلك": 1796855616,
+  "بسبب مشكلات": 1796855616,
+  "اللاعبون الذين": 1796855616,
+  "الملعب فهموا": 1796855616,
+  "ينهي سلسلتين": 1796855611,
+  "الارقام القياسيه": 1796855611,
+  "مباراه متتاليه": 1796855611,
+  "دون هزيمه": 1796855611,
+  "ثالث اطول": 1796855611,
+  "اجد امرا": 1796855579,
+  "سلبيا واحدا": 1796855579,
+  "لاعبي فريقي": 1796855579,
+  "لقد ردوا": 1796855579,
+  "علي ارض": 1796855579,
+  "سلبيا": 1796855579,
+  "كنا نعلم": 1796855568,
+  "سيضغط بقوه": 1796855568,
+  "الامام ويراقب": 1796855568,
+  "لاعبينا رجلا": 1796855568,
+  "نكن نتوقع": 1796855568,
+  "هذه المساحات": 1796855568,
+  "كلمه واحده": 1796855564,
+  "لقد قلت": 1796855564,
+  "ولجميع اللاعبين": 1796855564,
+  "غرفه الملابس": 1796855564,
+  "لاعبونا يمتلكون": 1796855564,
+  "جوده كبيره": 1796855564,
+  "يشير الي": 1796855553,
+  "بعدد القاب": 1796855553,
+  "البريميرليغ التي": 1796855553,
+  "جماهير": 1796855553,
+  "القاب": 1796855553,
+  "البريميرليغ": 1796855553,
+  "اخر مره": 1796855546,
+  "استقبل فيها": 1796855546,
+  "كانت امام": 1796855546,
+  "حينها كان": 1796855546
  },
  "match_glossary": {
-  "Paris Saint-Germain": 1796769991.1649067,
-  "AEK Athens": 1796768307.055402,
-  "Klopp Bruges": 1796755979.896888,
   "Marc Cucurella": 1796756244.544499,
   "Eduard Spertsyan": 1796761340.9565532,
   "Ivan Toney": 1796761427.9167736,
@@ -826,7 +823,7 @@
   "Facing Manchester City": 1796766077.6212287,
   "Willian Pacho": 1796767467.3982773,
   "Johann Zamambi": 1796767467.3982773,
-  "Manchester United": 1796824012.4534016,
+  "Manchester United": 1796855612.4564655,
   "Champions League Matchday": 1796841216.0688648,
   "Riddles Paco": 1796767458.8740861,
   "Bryan Gruda": 1796767458.8740861,
@@ -861,8 +858,8 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796855222.7479634,
-  "José Mourinho": 1796855222.7479634,
+  "Real Madrid": 1796855612.4564655,
+  "José Mourinho": 1796855617.169932,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -955,16 +952,12 @@
   "Max Beier": 1796854335.312416,
   "Federico Valverde": 1796854656.1632886,
   "Historic Porto": 1796854646.0143676,
-  "Aurélien Tchouaméni": 1796854895.8353658
+  "Aurélien Tchouaméni": 1796854895.8353658,
+  "Arsenal Champions League": 1796855612.4564655,
+  "Manchester City": 1796855612.4564655,
+  "Bernardo Silva": 1796855555.483494
  },
  "parent_en": {
-  "395206": "Shakhtar trail Slovan Bratislava 2nd goal  • Marlon scored Shakhtar's second goal against Slovan Bratislava, assisted by Nazaryna, making th",
-  "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55').",
-  "395208": "Shakhtar 3-0 Slovan Bratislava  ⚽️ Shakhtar scored their third goal against Slovan Bratislava [3-0]. ⚽️ Mirlind Emini scored, assisted by Ma",
-  "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl",
-  "395210": "Mbappé pauses warm-up to chat with Thierry Henry  • Mbappé briefly halted his warm-up to speak with Thierry Henry at the stadium.",
-  "395211": "Shakhtar Donetsk cruise to victory in Champions League  • Shakhtar Donetsk beat Bratislava 3-0 in the Champions League. ⚽ Alisson Santana sc",
-  "395212": "Arda Turan comes out on top against Yaya Toure in Champions League action  • Arda Turan defeated Yaya Toure in a Champions League match.",
   "395213": "Bernal sent off for Real Betis",
   "395214": "VAR review results in yellow card",
   "395215": "Real Betis 0-0 Como  • Real Betis and Como drew 0-0 in the Champions League.",
@@ -1157,51 +1150,16 @@
   "395500": "Aurélien Tchouaméni praises Kylian Mbappé  • Aurélien Tchouaméni said that Kylian Mbappé's level no longer surprises them and he is unstoppa",
   "395501": "Arteta suffers first Champions League defeat against Spanish opposition  • Mikel Arteta suffered his first Champions League defeat against a",
   "395502": "La Liga leaders defeat Premier League runners-up",
-  "395504": "José Mourinho reaches 200th Real Madrid win"
+  "395504": "José Mourinho reaches 200th Real Madrid win",
+  "395505": "Arsenal's first-half nightmare against Chelsea  • Arsenal conceded 4 goals in the first half against Chelsea for the first time since 2014. ",
+  "395506": "Bernardo Silva taunts Arsenal fans  • Bernardo Silva signals his Premier League titles to the Arsenal fans.",
+  "395507": "José Mourinho declines to comment on Mbappé  • José Mourinho had no comment on Mbappé's performance and praised his players' immense quality",
+  "395508": "José Mourinho on Arsenal tactics  • José Mourinho noted that Arsenal pressed high and man-marked tightly, but admitted they did not expect s",
+  "395509": "José Mourinho praises player response • José Mourinho stated he could not find a single negative thing to say about his players after their ",
+  "395510": "Real Madrid ends two Arsenal Champions League records  • Arsenal's 20-match unbeaten run (14 wins, 6 draws), the third-longest in competitio",
+  "395511": "José Mourinho explains lack of substitutions  • José Mourinho explained that he chose not to make substitutions unless forced by physical is"
  },
  "sent_recent": {
-  "395216": {
-   "msg_id": 18539,
-   "is_media": true,
-   "src_hash": "1d7d25e4525a",
-   "body_hash": "32ab53d2e488"
-  },
-  "395217": {
-   "msg_id": 18540,
-   "is_media": false,
-   "src_hash": "8c8956b25866",
-   "body_hash": "ae0595d290f0"
-  },
-  "395218": {
-   "msg_id": 18541,
-   "is_media": false,
-   "src_hash": "705e7e7cc08c",
-   "body_hash": "95552e7780c1"
-  },
-  "395219": {
-   "msg_id": 18542,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395222": {
-   "msg_id": 18543,
-   "is_media": false,
-   "src_hash": "079a71240afc",
-   "body_hash": "cd836a12881e"
-  },
-  "395223": {
-   "msg_id": 18544,
-   "is_media": true,
-   "src_hash": "08f1e5d2d88b",
-   "body_hash": "066a35e9b6fe"
-  },
-  "395224": {
-   "msg_id": 18545,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395227": {
    "msg_id": 18548,
    "is_media": true,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "e86503bc6606",
    "body_hash": "7cfd454928bb"
+  },
+  "395505": {
+   "msg_id": 18759,
+   "is_media": true,
+   "src_hash": "efec26905f99",
+   "body_hash": "dd4d884bd1f4"
+  },
+  "395506": {
+   "msg_id": 18760,
+   "is_media": true,
+   "src_hash": "20b4296d9304",
+   "body_hash": "ca16d2a5e054"
+  },
+  "395507": {
+   "msg_id": 18761,
+   "is_media": true,
+   "src_hash": "9e1b52d381f3",
+   "body_hash": "aa0eca295548"
+  },
+  "395508": {
+   "msg_id": 18762,
+   "is_media": true,
+   "src_hash": "0a818f981ea3",
+   "body_hash": "20197acc1dac"
+  },
+  "395509": {
+   "msg_id": 18763,
+   "is_media": true,
+   "src_hash": "c00c7709741d",
+   "body_hash": "575d0879f299"
+  },
+  "395510": {
+   "msg_id": 18764,
+   "is_media": true,
+   "src_hash": "abd75fd0eff3",
+   "body_hash": "5aecc40a27de"
+  },
+  "395511": {
+   "msg_id": 18765,
+   "is_media": true,
+   "src_hash": "e729574f85ce",
+   "body_hash": "de0ce2397b87"
   }
  },
  "daily_clubs": {
