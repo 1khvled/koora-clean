@@ -1,20 +1,6 @@
 {
- "offside": 395256,
+ "offside": 395268,
  "seen": [
-  "b0e35ef5f461",
-  "568e0fffbb6c",
-  "95c9cf5a254b",
-  "287a069b58ef",
-  "0f6118fafd48",
-  "d4b23ceea848",
-  "d2ba34645dee",
-  "8d73f20eef20",
-  "0048b268d893",
-  "cd1df4f354f0",
-  "57ae64df05e5",
-  "d996ca7d0c9c",
-  "c376bb774ab6",
-  "0301bb9113f6",
   "02dcc63a4c01",
   "e9a4d3e0f557",
   "619b7c8f0df0",
@@ -300,22 +286,26 @@
   "9750ea517521",
   "736a870e0097",
   "00925b158582",
-  "72d3aa5c2984"
+  "72d3aa5c2984",
+  "db8702b83b1a",
+  "573a005a1f8e",
+  "c902d9a3ca3a",
+  "bd8651164b54",
+  "79b34e2ea810",
+  "7c5bba39a89c",
+  "9f0013d7e3a2",
+  "b731c98886a3",
+  "3846fb59dc2a",
+  "56bd191bbbbd",
+  "5f863e19dd7c",
+  "76cf005de1f7",
+  "01aac818b535",
+  "5138a3e8a150"
  ],
  "seo_msg": 18575,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394977": 18354,
-  "394978": 18355,
-  "394979": 18356,
-  "394980": 18357,
-  "394981": 18358,
-  "394982": 18359,
-  "394984": 18360,
-  "394985": 18361,
-  "394990": 18362,
-  "394991": 18363,
   "394992": 18364,
   "394993": 18365,
   "394994": 18366,
@@ -505,7 +495,17 @@
   "395253": 18571,
   "395254": 18572,
   "395255": 18573,
-  "395256": 18574
+  "395256": 18574,
+  "395257": 18577,
+  "395258": 18578,
+  "395259": 18579,
+  "395260": 18580,
+  "395261": 18581,
+  "395263": 18582,
+  "395265": 18583,
+  "395266": 18584,
+  "395267": 18585,
+  "395268": 18586
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,73 +513,47 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 13
+   "ok": 43,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 41
+   "ok": 15,
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 43
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 2,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 31
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 10,
-   "fail": 46
+   "ok": 11,
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 44
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 23,
-   "fail": 37
+   "ok": 20,
+   "fail": 31
   }
  },
  "unknown_ar_names": {
-  "لويس سواريز": 1796769710,
-  "اللاعبين": 1796846485,
-  "تسجيلا": 1796769710,
-  "للمره الاولي": 1796769986,
-  "زيارات متتاليه": 1796769986,
-  "حقق الفوز": 1796769986,
-  "مباريات خارج": 1796769986,
-  "الفرق الانجليزيه": 1796769986,
-  "استقبل اهدافا": 1796770318,
-  "بجميع المسابقات": 1796770318,
-  "وهي اطول": 1796770318,
-  "دون الحفاظ": 1796770318,
-  "علي نظافه": 1796770318,
-  "شباكه منذ": 1796770318,
-  "يحقق انتصاره": 1796770307,
-  "اصل اربع": 1796770307,
-  "مواجهات امام": 1796770307,
-  "انتصاره": 1796770307,
-  "اول هزيمه": 1796770912,
-  "علي ارضه": 1796770912,
-  "امام فريق": 1796770912,
-  "خارج الدوريات": 1796770912,
-  "الاوروبيه الخمسه": 1796770912,
-  "لاعب يسجل": 1796770896,
-  "جميع المسابقات": 1796846509,
-  "خلال اول": 1796770896,
   "موسم منذ": 1796770896,
   "المسابقات": 1796770896,
   "كريستيان ايريكسن": 1796817996,
@@ -653,7 +627,7 @@
   "لوكا ميريليس": 1796843240,
   "الثالث شاختار": 1796843230,
   "اسيست مارلون": 1796843230,
-  "الثالث": 1796843230,
+  "الثالث": 1796847735,
   "اوقف عمليات": 1796844686,
   "الاحماء لفتره": 1796844686,
   "وجيزه للتحدث": 1796844686,
@@ -710,8 +684,8 @@
   "الي ارضيه": 1796846485,
   "ارضيه": 1796846485,
   "الامارات": 1796846849,
-  "ديوماندي": 1796847275,
-  "يان ديوماندي": 1796847275,
+  "ديوماندي": 1796847770,
+  "يان ديوماندي": 1796847377,
   "ايااس يودا": 1796846899,
   "اسيسست سورييب": 1796846899,
   "ايااس": 1796846899,
@@ -722,7 +696,7 @@
   "اسيست": 1796847237,
   "الدقيقه الثانيه": 1796846883,
   "المرينغي يتقدم": 1796846883,
-  "الدقيقه": 1796847083,
+  "الدقيقه": 1796847377,
   "الثانيه": 1796846883,
   "المرينغي": 1796846883,
   "يتقدم": 1796846883,
@@ -753,13 +727,35 @@
   "مدريدي": 1796847140,
   "يفتتح التسجيل": 1796847083,
   "يفتتح": 1796847083,
-  "التسجيل": 1796847083
+  "التسجيل": 1796847083,
+  "ابعاد كونسا": 1796847793,
+  "ابعاد": 1796847793,
+  "كونسا": 1796847793,
+  "عرضيه ديوماندي": 1796847770,
+  "يبعدها كوونسا": 1796847770,
+  "عرضيه": 1796847770,
+  "يبعدها": 1796847770,
+  "كوونسا": 1796847770,
+  "يضييع الثالث": 1796847735,
+  "طالت منه": 1796847735,
+  "الشباك الجانبييه": 1796847735,
+  "يضييع": 1796847735,
+  "وعرضييه": 1796847735,
+  "سوريبا دياون": 1796847690,
+  "سوريبا": 1796847690,
+  "دياون": 1796847690,
+  "يحقق اسرع": 1796847665,
+  "تقدم بفارق": 1796847665,
+  "هدفين يحققه": 1796847665,
+  "فريق زاير": 1796847665,
+  "تاريخ دوري": 1796847665,
+  "ابطال اوروبا": 1796847665,
+  "بالكامل": 1796847392,
+  "يضاعف النتيجه": 1796847377,
+  "يضاعف": 1796847377,
+  "النتيجه": 1796847377
  },
  "match_glossary": {
-  "Manchester City": 1796770314.1928115,
-  "Enzo Maresca's": 1796681853.11721,
-  "Youssef Abdelrazag": 1796682465.6668324,
-  "Ollie Watkins": 1796682583.5925727,
   "Walid Al-Farraj": 1796688412.0324278,
   "Roshn League": 1796688155.1874897,
   "Lionel Messi": 1796770902.7748644,
@@ -919,7 +915,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796847311.0869148,
+  "Real Madrid": 1796847667.2438378,
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -953,18 +949,15 @@
   "Ayass Youda": 1796847141.2395327,
   "Souriheb Diawney": 1796847141.2395327,
   "Yan Diomandi's": 1796847305.3620667,
-  "Yan Diomandi": 1796847305.3620667,
+  "Yan Diomandi": 1796847653.9867415,
   "Eduardo Camavinga": 1796847305.3620667,
-  "Coventry City": 1796847117.5384333
+  "Coventry City": 1796847117.5384333,
+  "Ibehind Konsa": 1796847830.9017174,
+  "Ayase Ueda's": 1796847728.05179,
+  "Ayase Ueda": 1796847728.05179,
+  "Suriiba Diaun": 1796847728.05179
  },
  "parent_en": {
-  "394964": "Fermín takes a routine shot at Donnarumma  • Fermín hit an easy shot straight at Donnarumma.",
-  "394965": "Barcelona free-kick",
-  "394975": "Goalless stalemate at the half-hour mark  • Barcelona 0 - 0 Manchester City at the 30th minute.",
-  "394976": "Dangerous header and save  • Rodri had a dangerous header saved by Donnarumma.",
-  "394977": "Rodri makes it look easy",
-  "394978": "Rodri defensive intervention stops Doku  • Rodri cuts off the path in front of Doku.",
-  "394979": "Olmo fires from distance  • Olmo unleashed a very long-range shot.",
   "394980": "Incredible run by Adeyemi  • Adeyemi produced a brilliant piece of play in the build-up.",
   "394981": "Joul  ⚽ Joul scored a goal",
   "394982": "Lupizolam",
@@ -1157,69 +1150,16 @@
   "395253": "Camavinga assist  • Camavinga provided an assist.",
   "395254": "4 minutes. Two-nil to Merengue.",
   "395255": "Yan Diomandi's second strike puts Real Madrid 2-0 up against Arsenal  ⚽ Yan Diomandi scored in the 4th minute, assisted by Eduardo Camavinga",
-  "395256": "Real Madrid top the table  • Real Madrid move to the summit of the standings."
+  "395256": "Real Madrid top the table  • Real Madrid move to the summit of the standings.",
+  "395257": "Real Madrid double their lead against Arsenal  • ⚽️ Yan Diomandi scored the second goal for Real Madrid against Arsenal in the 6th minute, m",
+  "395258": "Brilliant goal by Yan Diomandi  • Yan Diomandi scored a brilliant individual goal.",
+  "395260": "Real Madrid sets Champions League record  • Real Madrid secured the fastest two-goal lead by an away team in Champions League history in jus",
+  "395261": "Ayase Ueda's early strike gives Lille a 1-0 lead over Stuttgart  ⚽ Ayase Ueda scored a 3rd‑minute goal for Lille, assisted by Suriiba Diaun.",
+  "395263": "Mbappé misses a golden chance for the third  • Mbappé sent a cross into the side netting after overhitting his touch.",
+  "395266": "Diomandi cross cleared by Konsa  • Diomandi delivered a cross towards Mbappé, but Konsa cleared the danger.",
+  "395267": "Ibehind Konsa"
  },
  "sent_recent": {
-  "394977": {
-   "msg_id": 18354,
-   "is_media": true,
-   "src_hash": "500fb30a9587",
-   "body_hash": "40f6bdf2cdac"
-  },
-  "394978": {
-   "msg_id": 18355,
-   "is_media": false,
-   "src_hash": "fbc9d2553ba1",
-   "body_hash": "73ade4557a61"
-  },
-  "394979": {
-   "msg_id": 18356,
-   "is_media": false,
-   "src_hash": "38dc9c88363a",
-   "body_hash": "c86669422f41"
-  },
-  "394980": {
-   "msg_id": 18357,
-   "is_media": false,
-   "src_hash": "b80cc21c076e",
-   "body_hash": "150340643db6"
-  },
-  "394981": {
-   "msg_id": 18358,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "bb8d8d21abdb"
-  },
-  "394982": {
-   "msg_id": 18359,
-   "is_media": false,
-   "src_hash": "s:5b51c20a9525",
-   "body_hash": "4060ea9f380a"
-  },
-  "394984": {
-   "msg_id": 18360,
-   "is_media": false,
-   "src_hash": "469864eb5c13",
-   "body_hash": "e7bb6d20762e"
-  },
-  "394985": {
-   "msg_id": 18361,
-   "is_media": false,
-   "src_hash": "54e671470f70",
-   "body_hash": "def69a72800f"
-  },
-  "394990": {
-   "msg_id": 18362,
-   "is_media": false,
-   "src_hash": "ba5ee3a9f445",
-   "body_hash": "9bfdbc020d28"
-  },
-  "394991": {
-   "msg_id": 18363,
-   "is_media": false,
-   "src_hash": "bd8fad7f75f0",
-   "body_hash": "0cb7e24d5d77"
-  },
   "394992": {
    "msg_id": 18364,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "00925b158582",
    "body_hash": "72d3aa5c2984"
+  },
+  "395257": {
+   "msg_id": 18577,
+   "is_media": false,
+   "src_hash": "db8702b83b1a",
+   "body_hash": "573a005a1f8e"
+  },
+  "395258": {
+   "msg_id": 18578,
+   "is_media": true,
+   "src_hash": "c902d9a3ca3a",
+   "body_hash": "bd8651164b54"
+  },
+  "395259": {
+   "msg_id": 18579,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395260": {
+   "msg_id": 18580,
+   "is_media": true,
+   "src_hash": "79b34e2ea810",
+   "body_hash": "7c5bba39a89c"
+  },
+  "395261": {
+   "msg_id": 18581,
+   "is_media": true,
+   "src_hash": "9f0013d7e3a2",
+   "body_hash": "b731c98886a3"
+  },
+  "395263": {
+   "msg_id": 18582,
+   "is_media": false,
+   "src_hash": "3846fb59dc2a",
+   "body_hash": "56bd191bbbbd"
+  },
+  "395265": {
+   "msg_id": 18583,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395266": {
+   "msg_id": 18584,
+   "is_media": false,
+   "src_hash": "5f863e19dd7c",
+   "body_hash": "76cf005de1f7"
+  },
+  "395267": {
+   "msg_id": 18585,
+   "is_media": true,
+   "src_hash": "01aac818b535",
+   "body_hash": "5138a3e8a150"
+  },
+  "395268": {
+   "msg_id": 18586,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
