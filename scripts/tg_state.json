@@ -1,8 +1,6 @@
 {
- "offside": 395538,
+ "offside": 395539,
  "seen": [
-  "6b4dde80e3c4",
-  "12b16fcbff8e",
   "8bc0130c6879",
   "de49f6daad9f",
   "0eec65c51942",
@@ -300,13 +298,14 @@
   "f95bfd08e5c3",
   "8126c3458d5b",
   "d4ebfa68a612",
-  "adc987c5a154"
+  "adc987c5a154",
+  "f3eaee611aa5",
+  "4109b92af0b0"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395257": 18577,
   "395258": 18578,
   "395259": 18579,
   "395260": 18580,
@@ -505,7 +504,8 @@
   "395535": 18791,
   "395536": 18792,
   "395537": 18793,
-  "395538": 18794
+  "395538": 18794,
+  "395539": 18795
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 54,
+   "ok": 55,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يمكن ايقافه": 1796854894,
-  "مستوي": 1796854894,
-  "يفاجينا": 1796854894,
-  "مباريات رسميه": 1796854886,
-  "تعادلات وهزيمه": 1796854886,
-  "وهي اطول": 1796854886,
   "جميع المسابقات": 1796854886,
   "منذ الفتره": 1796854886,
   "اكتوبر الي": 1796854886,
@@ -753,7 +747,13 @@
   "هذا الامر": 1796858496,
   "انني كنت": 1796858496,
   "ساشعر بخيبه": 1796858496,
-  "امل حتي": 1796858496
+  "امل حتي": 1796858496,
+  "صداره البريميرليغ": 1796858795,
+  "وضمن المراكز": 1796858795,
+  "دوري الابطال": 1796858795,
+  "وانا واثق": 1796858795,
+  "باننا سنواصل": 1796858795,
+  "صداره": 1796858795
  },
  "match_glossary": {
   "Full Feyenoord": 1796759166.4904318,
@@ -958,7 +958,6 @@
   "Athletic Bilbao": 1796857894.4278505
  },
  "parent_en": {
-  "395248": "Djomandhi  ⚽ Djomandhi scored for Coventry City.",
   "395249": "Madrid explosion  • Ayass Youda and Souriheb Diawney caused a Madrid explosion",
   "395250": "Real Madrid score their second goal",
   "395251": "Massive gaps and space in the Arsenal defense",
@@ -1157,15 +1156,10 @@
   "395535": "Andoni Iraola praises standout performers  • Andoni Iraola highlighted another tough weekend match ahead and urged his side to replicate tod",
   "395536": "Andoni Iraola expresses frustration over unfair result  • Andoni Iraola admitted he was very frustrated when the equalizer went in and even ",
   "395537": "Iraola explains van Dijk absence  • Andoni Iraola explained that van Dijk finished the Chelsea match with some pain, had a slightly swollen ",
-  "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res"
+  "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
+  "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a"
  },
  "sent_recent": {
-  "395257": {
-   "msg_id": 18577,
-   "is_media": false,
-   "src_hash": "db8702b83b1a",
-   "body_hash": "573a005a1f8e"
-  },
   "395258": {
    "msg_id": 18578,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d4ebfa68a612",
    "body_hash": "adc987c5a154"
+  },
+  "395539": {
+   "msg_id": 18795,
+   "is_media": true,
+   "src_hash": "f3eaee611aa5",
+   "body_hash": "4109b92af0b0"
   }
  },
  "daily_clubs": {
