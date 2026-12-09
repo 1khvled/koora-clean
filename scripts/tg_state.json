@@ -1,10 +1,6 @@
 {
- "offside": 395224,
+ "offside": 395230,
  "seen": [
-  "c05d3bf9c08a",
-  "6e881c9dc2ba",
-  "d91da02c5764",
-  "e56d449500a0",
   "30003349c0d9",
   "54ef79597ed2",
   "5bc9f066f49b",
@@ -300,15 +296,16 @@
   "079a71240afc",
   "cd836a12881e",
   "08f1e5d2d88b",
-  "066a35e9b6fe"
+  "066a35e9b6fe",
+  "519a9b1cdda6",
+  "c955575a5d68",
+  "46a0eba42771",
+  "9f08ee0b41dc"
  ],
  "seo_msg": 18546,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394924": 18323,
-  "394925": 18324,
-  "394926": 18325,
   "394927": 18326,
   "394928": 18327,
   "394929": 18330,
@@ -505,7 +502,10 @@
   "395219": 18542,
   "395222": 18543,
   "395223": 18544,
-  "395224": 18545
+  "395224": 18545,
+  "395227": 18548,
+  "395228": 18549,
+  "395230": 18550
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 21,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "راسموس هويلوند": 1796767737,
-  "قبل نهايه": 1796767675,
-  "النهايه": 1796767603,
-  "هيروكي ايتو": 1796767586,
-  "الكساندر بافلوفيتش": 1796767586,
-  "يتعرض لاي": 1796768409,
-  "حيث حقق": 1796768409,
   "يتعرض": 1796768409,
   "هزيمه": 1796768409,
   "اعاده لقطه": 1796768347,
@@ -582,7 +575,7 @@
   "يوراسيك": 1796768316,
   "معركه قبل": 1796768219,
   "نهايه مباراه": 1796768219,
-  "معركه": 1796768219,
+  "معركه": 1796846221,
   "برايان": 1796768214,
   "لوكا يوفيتش": 1796768196,
   "ينهي سلسله": 1796768498,
@@ -676,7 +669,7 @@
   "سيعتمد علي": 1796838395,
   "جاهزا للمشاركه": 1796838395,
   "فقد يبدا": 1796838395,
-  "دوري ابطال": 1796845325,
+  "دوري ابطال": 1796846196,
   "الجوله السادسه": 1796845325,
   "نهايه": 1796845325,
   "ابطال": 1796845325,
@@ -753,10 +746,16 @@
   "عدم الخساره": 1796845909,
   "يمنحك لقبا": 1796845909,
   "تلك الهيبه": 1796845909,
-  "عدد القاب": 1796845909
+  "عدد القاب": 1796845909,
+  "سنفوز": 1796846221,
+  "الوسط": 1796846221,
+  "التدريبي امام": 1796846196,
+  "الانديه الاسبانيه": 1796846196,
+  "نسبه انتصارات": 1796846196,
+  "التدريبي": 1796846196,
+  "الانديه": 1796846196
  },
  "match_glossary": {
-  "Abbas Fawzi": 1796669214.4735703,
   "Mohamed Jawad": 1796669214.4735703,
   "Akram Afif": 1796682465.6668324,
   "Roberto Firmino": 1796670121.2180111,
@@ -778,7 +777,7 @@
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
-  "Mikel Arteta": 1796821935.2966356,
+  "Mikel Arteta": 1796846224.568926,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796755057.957497,
   "Al-Nassr": 1796754288.3862133,
@@ -955,12 +954,10 @@
   "Arda Turan": 1796845018.8569803,
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
-  "Jude Bellingham's": 1796845919.706564
+  "Jude Bellingham's": 1796845919.706564,
+  "Mikel Arteta's": 1796846212.2906184
  },
  "parent_en": {
-  "394918": "Bayern Munich lead Slavia Prague  • Hiroki Ito scored the first goal for Bayern Munich against Slavia Prague to make it 1-0",
-  "394919": "Gordon is out  • Gordon has been sent off.",
-  "394920": "Bayern Munich lead Slavia Prague 1-0 after Hiroki Ito's 5th‑minute strike  ⚽ Hiroki Ito scored in the 5th minute, assisted by Alexander Pavl",
   "394921": "Gordon shot saved by Donnarumma",
   "394923": "Barça close to the opener",
   "394924": "Barcelona corner",
@@ -1157,27 +1154,12 @@
   "395219": "⚽️🔥",
   "395222": "Thierry Henry speaks on Real Madrid  • Thierry Henry admitted it is frustrating that avoiding defeat against Real Madrid never wins you a tr",
   "395223": "Declan Rice previews epic clash  • Declan Rice hailed Jude Bellingham's exceptional form for Real Madrid since the World Cup.",
-  "395224": "⚽️🔥"
+  "395224": "⚽️🔥",
+  "395227": "Mikel Arteta's unbeaten Champions League record against Spanish sides  • Mikel Arteta has managed 9 games against Spanish clubs in the Champ",
+  "395228": "🤩⚡️",
+  "395230": "Mikel Arteta confident ahead of midfield battle  • Mikel Arteta said: \"We will win the midfield battle today without a doubt.\""
  },
  "sent_recent": {
-  "394924": {
-   "msg_id": 18323,
-   "is_media": false,
-   "src_hash": "5a3c0be423c4",
-   "body_hash": "68b7c4582587"
-  },
-  "394925": {
-   "msg_id": 18324,
-   "is_media": false,
-   "src_hash": "aefb977b8b8e",
-   "body_hash": "7c8e228f8177"
-  },
-  "394926": {
-   "msg_id": 18325,
-   "is_media": true,
-   "src_hash": "82082d5dcb7b",
-   "body_hash": "7c2a6e569c6b"
-  },
   "394927": {
    "msg_id": 18326,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "395227": {
+   "msg_id": 18548,
+   "is_media": true,
+   "src_hash": "519a9b1cdda6",
+   "body_hash": "c955575a5d68"
+  },
+  "395228": {
+   "msg_id": 18549,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395230": {
+   "msg_id": 18550,
+   "is_media": true,
+   "src_hash": "46a0eba42771",
+   "body_hash": "9f08ee0b41dc"
   }
  },
  "daily_clubs": {
