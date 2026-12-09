@@ -1,8 +1,6 @@
 {
- "offside": 395542,
+ "offside": 395543,
  "seen": [
-  "5f72f441f803",
-  "1fff7cd5fb20",
   "da052dbe89c5",
   "27212e829e44",
   "cb4786c8d537",
@@ -300,13 +298,14 @@
   "ccce3d06e93b",
   "940bacd6cde3",
   "99e004aca29a",
-  "3738a87f583e"
+  "3738a87f583e",
+  "9d4d4bd36408",
+  "acfced846aa7"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395260": 18580,
   "395261": 18581,
   "395263": 18582,
   "395265": 18583,
@@ -505,7 +504,8 @@
   "395538": 18794,
   "395539": 18795,
   "395540": 18796,
-  "395541": 18797
+  "395541": 18797,
+  "395543": 18798
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اضطررت لذلك": 1796855616,
-  "بسبب مشكلات": 1796855616,
-  "اللاعبون الذين": 1796855616,
-  "الملعب فهموا": 1796855616,
   "ينهي سلسلتين": 1796855611,
   "الارقام القياسيه": 1796855611,
   "مباراه متتاليه": 1796855611,
@@ -671,7 +667,7 @@
   "مباراه خاضها": 1796857016,
   "مباراه": 1796857016,
   "خاضها": 1796857016,
-  "ابطال": 1796857016,
+  "ابطال": 1796859688,
   "وبما اننا": 1796857011,
   "كنا متقدمين": 1796857011,
   "فضلت الابقاء": 1796857011,
@@ -747,13 +743,17 @@
   "كان بحوزه": 1796859096,
   "كاكثر لاعب": 1796859096,
   "تسجيلا للاهداف": 1796859096,
-  "دوري ابطال": 1796859096,
+  "دوري ابطال": 1796859688,
   "ترتيب دوري": 1796859404,
   "ابطال اوروبا": 1796859404,
   "بعد نهايه": 1796859404,
   "الجوله السادسه": 1796859404,
   "ضمن التاهل": 1796859404,
-  "الي دور": 1796859404
+  "الي دور": 1796859404,
+  "الاهداف المرشحه": 1796859688,
+  "الاهداف": 1796859688,
+  "المرشحه": 1796859688,
+  "اوروبا": 1796859688
  },
  "match_glossary": {
   "Luciano Valenti": 1796758960.4083483,
@@ -820,7 +820,7 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796859409.9010398,
+  "UEFA Champions League": 1796859692.7841766,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
@@ -958,7 +958,6 @@
   "Lionel Messi's": 1796859101.931647
  },
  "parent_en": {
-  "395251": "Massive gaps and space in the Arsenal defense",
   "395252": "Goal replay for Mbappé  • Replay of the goal scored by Mbappé.",
   "395253": "Camavinga assist  • Camavinga provided an assist.",
   "395254": "4 minutes. Two-nil to Merengue.",
@@ -1157,15 +1156,10 @@
   "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
   "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
   "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
-  "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League"
+  "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League",
+  "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees."
  },
  "sent_recent": {
-  "395260": {
-   "msg_id": 18580,
-   "is_media": true,
-   "src_hash": "79b34e2ea810",
-   "body_hash": "7c5bba39a89c"
-  },
   "395261": {
    "msg_id": 18581,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "99e004aca29a",
    "body_hash": "3738a87f583e"
+  },
+  "395543": {
+   "msg_id": 18798,
+   "is_media": true,
+   "src_hash": "9d4d4bd36408",
+   "body_hash": "acfced846aa7"
   }
  },
  "daily_clubs": {
