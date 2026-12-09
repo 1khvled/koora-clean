@@ -1,8 +1,6 @@
 {
- "offside": 395539,
+ "offside": 395540,
  "seen": [
-  "8bc0130c6879",
-  "de49f6daad9f",
   "0eec65c51942",
   "c25a0b77885b",
   "5f72f441f803",
@@ -300,13 +298,14 @@
   "d4ebfa68a612",
   "adc987c5a154",
   "f3eaee611aa5",
-  "4109b92af0b0"
+  "4109b92af0b0",
+  "ccce3d06e93b",
+  "940bacd6cde3"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395258": 18578,
   "395259": 18579,
   "395260": 18580,
   "395261": 18581,
@@ -505,7 +504,8 @@
   "395536": 18792,
   "395537": 18793,
   "395538": 18794,
-  "395539": 18795
+  "395539": 18795,
+  "395540": 18796
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 55,
-   "fail": 5
+   "ok": 47,
+   "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جميع المسابقات": 1796854886,
-  "منذ الفتره": 1796854886,
-  "اكتوبر الي": 1796854886,
-  "ينتصر": 1796855220,
-  "مباراته": 1796855220,
-  "متصدر الليغا": 1796855203,
   "ينتصر امام": 1796855203,
   "وصيف البريميرليغ": 1796855203,
   "وصيف الليغا": 1796855203,
@@ -753,11 +747,15 @@
   "دوري الابطال": 1796858795,
   "وانا واثق": 1796858795,
   "باننا سنواصل": 1796858795,
-  "صداره": 1796858795
+  "صداره": 1796858795,
+  "يحطم الرقم": 1796859096,
+  "القياسي الذي": 1796859096,
+  "كان بحوزه": 1796859096,
+  "كاكثر لاعب": 1796859096,
+  "تسجيلا للاهداف": 1796859096,
+  "دوري ابطال": 1796859096
  },
  "match_glossary": {
-  "Full Feyenoord": 1796759166.4904318,
-  "Carlos Romero": 1796759936.5458198,
   "Luciano Valenti": 1796758960.4083483,
   "Nicolas Pépé": 1796759936.5458198,
   "Full Villarreal": 1796759926.808899,
@@ -822,7 +820,7 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796853856.8405635,
+  "UEFA Champions League": 1796859101.931647,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
@@ -832,7 +830,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796856407.4688287,
+  "Kylian Mbappé": 1796859101.931647,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -955,10 +953,11 @@
   "Thibaut Courtois": 1796857894.4278505,
   "Kang-in Lee": 1796857894.4278505,
   "Aurélien Tchouaméni's": 1796857894.4278505,
-  "Athletic Bilbao": 1796857894.4278505
+  "Athletic Bilbao": 1796857894.4278505,
+  "Lionel Messi Champions": 1796859101.931647,
+  "Lionel Messi's": 1796859101.931647
  },
  "parent_en": {
-  "395249": "Madrid explosion  • Ayass Youda and Souriheb Diawney caused a Madrid explosion",
   "395250": "Real Madrid score their second goal",
   "395251": "Massive gaps and space in the Arsenal defense",
   "395252": "Goal replay for Mbappé  • Replay of the goal scored by Mbappé.",
@@ -1157,15 +1156,10 @@
   "395536": "Andoni Iraola expresses frustration over unfair result  • Andoni Iraola admitted he was very frustrated when the equalizer went in and even ",
   "395537": "Iraola explains van Dijk absence  • Andoni Iraola explained that van Dijk finished the Chelsea match with some pain, had a slightly swollen ",
   "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
-  "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a"
+  "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
+  "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag"
  },
  "sent_recent": {
-  "395258": {
-   "msg_id": 18578,
-   "is_media": true,
-   "src_hash": "c902d9a3ca3a",
-   "body_hash": "bd8651164b54"
-  },
   "395259": {
    "msg_id": 18579,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f3eaee611aa5",
    "body_hash": "4109b92af0b0"
+  },
+  "395540": {
+   "msg_id": 18796,
+   "is_media": true,
+   "src_hash": "ccce3d06e93b",
+   "body_hash": "940bacd6cde3"
   }
  },
  "daily_clubs": {
