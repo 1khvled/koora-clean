@@ -1,24 +1,6 @@
 {
- "offside": 395442,
+ "offside": 395465,
  "seen": [
-  "f3e5e2e7da80",
-  "f96b5c358703",
-  "74b040631d9b",
-  "dd5b331806bc",
-  "25b573f3f1fe",
-  "780bc5b1346e",
-  "fcdec4939de6",
-  "0cdccba4bdb8",
-  "0d5bc6e71236",
-  "1d7d25e4525a",
-  "32ab53d2e488",
-  "8c8956b25866",
-  "ae0595d290f0",
-  "705e7e7cc08c",
-  "95552e7780c1",
-  "02a96e14d351",
-  "079a71240afc",
-  "cd836a12881e",
   "08f1e5d2d88b",
   "066a35e9b6fe",
   "519a9b1cdda6",
@@ -300,22 +282,30 @@
   "ed0194015eee",
   "79beb36e79ad",
   "e600bedf1973",
-  "eb08ffd94514"
+  "eb08ffd94514",
+  "fb2c6406ea05",
+  "ef21693959ea",
+  "bffc80c8e166",
+  "bbfc81fdf6dc",
+  "cc2d5775272b",
+  "21d4090b966f",
+  "54a52bdeec30",
+  "12c34f981c9a",
+  "0a011d31499e",
+  "1e47a8183e2f",
+  "c4dbc16c590e",
+  "c91f1f2b579c",
+  "efabff03daa0",
+  "357a1667e82d",
+  "69e854b0aa43",
+  "86906ee3815d",
+  "708700dafa5c",
+  "570a05415bc5"
  ],
  "seo_msg": 18711,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395171": 18490,
-  "395172": 18491,
-  "395174": 18492,
-  "395175": 18493,
-  "395176": 18494,
-  "395177": 18495,
-  "395179": 18498,
-  "395180": 18500,
-  "395181": 18501,
-  "395182": 18502,
   "395183": 18505,
   "395184": 18506,
   "395185": 18507,
@@ -505,7 +495,17 @@
   "395439": 18707,
   "395440": 18708,
   "395441": 18709,
-  "395442": 18710
+  "395442": 18710,
+  "395456": 18713,
+  "395457": 18714,
+  "395458": 18715,
+  "395459": 18716,
+  "395460": 18717,
+  "395461": 18718,
+  "395462": 18719,
+  "395463": 18720,
+  "395464": 18721,
+  "395465": 18722
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,76 +513,55 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 7
+   "ok": 44,
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 35
+   "ok": 19,
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
-   "fail": 46
+   "ok": 11,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 51
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 17,
-   "fail": 35
+   "ok": 18,
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 47
+   "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 7,
-   "fail": 53
+   "ok": 5,
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
+   "ok": 21,
    "fail": 39
   }
  },
  "unknown_ar_names": {
-  "اتليتكو مدريد": 1796849926,
-  "اليخاندرو غريمالدو": 1796849926,
-  "اليخاندرو": 1796848401,
-  "اعاده فرصه": 1796850798,
-  "الرابع": 1796852456,
-  "كاد الرابع": 1796849183,
-  "بودو غليمت": 1796852349,
-  "ايفانوفيتش": 1796849139,
-  "فرانيو ايفانوفيتش": 1796849560,
-  "فرانيو": 1796849139,
-  "الرابع ضاع": 1796849132,
-  "علي مدريد": 1796849132,
-  "مرت بجوار": 1796849095,
-  "كاددت": 1796849095,
-  "بجوار": 1796849095,
-  "القايم": 1796851284,
-  "كونسا يمنع": 1796849090,
-  "فرصه الرابع": 1796849090,
-  "اسيسست توفان": 1796849086,
-  "يشير الي": 1796849077,
-  "الشعار": 1796849077,
   "الرابع مدريد": 1796849621,
-  "نهايه": 1796849933,
+  "نهايه": 1796853511,
   "ركنيه اخيره": 1796849573,
   "قبل نهايه": 1796849573,
   "ركنيه": 1796849910,
   "اخيره": 1796849573,
-  "دوري ابطال": 1796850378,
-  "الجوله السادسه": 1796849978,
+  "دوري ابطال": 1796853511,
+  "الجوله السادسه": 1796853511,
   "ابطال": 1796850378,
   "اوروبا": 1796849933,
   "الجوله": 1796849933,
@@ -676,7 +655,7 @@
   "ذهبت بعيده": 1796851043,
   "باركولا": 1796851463,
   "برادلي باركولا": 1796851463,
-  "بورتو": 1796853045,
+  "بورتو": 1796853434,
   "برادلي": 1796851463,
   "قام بشد": 1796851459,
   "وحرمه": 1796851459,
@@ -690,8 +669,8 @@
   "بورتوو": 1796852903,
   "بالقايم ديوماندي": 1796851379,
   "بالقايم": 1796851379,
-  "صامويل ادينيران": 1796851345,
-  "روبرت ليوبتشيتش": 1796851345,
+  "صامويل ادينيران": 1796853473,
+  "روبرت ليوبتشيتش": 1796853473,
   "التعادل": 1796853004,
   "صامويل": 1796851345,
   "هرب بين": 1796851321,
@@ -702,7 +681,7 @@
   "القايم يحرم": 1796851284,
   "الايفوواري": 1796851284,
   "كالافيوري وميرينو": 1796851914,
-  "كالافيوري": 1796851914,
+  "كالافيوري": 1796853411,
   "وميرينو": 1796851914,
   "قادمان": 1796851914,
   "رايع امام": 1796851855,
@@ -740,7 +719,7 @@
   "الواجبات": 1796853140,
   "الدفاعيه": 1796853140,
   "لاسك لينتس": 1796853004,
-  "كريستوف لانغ": 1796853004,
+  "كريستوف لانغ": 1796853473,
   "لينتس": 1796853004,
   "كريستوف": 1796853004,
   "بيبي البرازيلي": 1796852951,
@@ -753,16 +732,30 @@
   "اللعب": 1796852883,
   "يتوقف": 1796852883,
   "اصطدام": 1796852883,
-  "الكره": 1796852883
+  "الكره": 1796852883,
+  "نهايه المباراه": 1796853511,
+  "سوريبا دياون": 1796853511,
+  "المباراه": 1796853511,
+  "انذار دومفريس": 1796853478,
+  "انذار": 1796853478,
+  "دومفريس": 1796853478,
+  "فلوريان توفان": 1796853464,
+  "فلوريان سوتوكا": 1796853464,
+  "بورخا ساينز": 1796853434,
+  "بورخا": 1796853434,
+  "ساينز": 1796853434,
+  "دقايق وقت": 1796853424,
+  "اضافي علي": 1796853424,
+  "دقايق": 1796853424,
+  "اضافي": 1796853424,
+  "تبديل": 1796853420,
+  "متسسلل لكنه": 1796853411,
+  "راووغ كالافيوري": 1796853411,
+  "بمهاره كبيره": 1796853411,
+  "متسسلل": 1796853411,
+  "راووغ": 1796853411
  },
  "match_glossary": {
-  "Geronimo Shakkin": 1796754581.484598,
-  "Al-Gharrafa": 1796754288.3862133,
-  "Ayoub Al-Alawi": 1796754288.3862133,
-  "Amr Abdul Fatah": 1796754288.3862133,
-  "Ahli Dubai": 1796761427.9167736,
-  "Edward Spertsyan": 1796755092.6838896,
-  "Edouard Spertsyan": 1796755061.3352334,
   "Ayoub Perez": 1796755057.957497,
   "Nicolas Pepe": 1796755057.957497,
   "Gerard Moreno": 1796759936.5458198,
@@ -880,7 +873,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796851591.6839595,
+  "Real Madrid": 1796853420.8361313,
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -919,19 +912,19 @@
   "Coventry City": 1796847117.5384333,
   "Ibehind Konsa": 1796847830.9017174,
   "Ayase Ueda's": 1796847728.05179,
-  "Ayase Ueda": 1796849550.1866024,
+  "Ayase Ueda": 1796853513.0754828,
   "Suriiba Diaun": 1796847728.05179,
   "Alex Baena": 1796847998.451663,
-  "Florian Thauvin": 1796852387.4672208,
-  "Florian Sotoca": 1796849560.633466,
+  "Florian Thauvin": 1796853466.538716,
+  "Florian Sotoca": 1796853466.538716,
   "Alejandro Grimaldo": 1796849929.2844343,
-  "Franjo Ivanović": 1796849560.633466,
+  "Franjo Ivanović": 1796853466.538716,
   "LASK Linz": 1796853040.0619373,
   "Matteo Guendouzi": 1796849521.24144,
   "Federico Dimarco": 1796849935.7016525,
   "Lautaro Martínez": 1796849935.7016525,
   "Late Real Madrid": 1796849574.2764173,
-  "Souriba Diaw": 1796849550.1866024,
+  "Souriba Diaw": 1796853513.0754828,
   "Didi Mamarco": 1796849512.6728225,
   "Myles Lewis-Skelly": 1796850709.3027391,
   "Viktor Gyökeres": 1796849980.6502643,
@@ -948,25 +941,23 @@
   "Bradley Barcola": 1796851484.000791,
   "Marin Ljubičić": 1796851440.8093522,
   "Ozan Tufan": 1796851440.8093522,
-  "Samuel Adeniran": 1796851375.3781097,
-  "Robert Ljubičić": 1796851375.3781097,
+  "Samuel Adeniran": 1796853474.8658588,
+  "Robert Ljubičić": 1796853474.8658588,
   "The Ivorian": 1796851296.037965,
   "Andrea Bulatović": 1796851633.7504065,
   "Brilliant Cucurella": 1796852518.2529042,
   "Matthieu Udol": 1796852387.4672208,
   "Serhou Guirassy": 1796852257.5123985,
-  "Christoph Lang": 1796853040.0619373
+  "Christoph Lang": 1796853474.8658588,
+  "Mattéo Guendouzi": 1796853474.8658588,
+  "Mason Greenwood": 1796853474.8658588,
+  "Archie Brown": 1796853474.8658588,
+  "Andrija Bulatović": 1796853466.538716,
+  "Massadio Haïdara": 1796853466.538716,
+  "Borhca Saenz": 1796853455.2900343,
+  "Late Porto": 1796853455.2900343
  },
  "parent_en": {
-  "395160": "Zini Salvador claims man of the match",
-  "395162": "Replay of Lazaros Rota pushing Okan Buruk",
-  "395163": "Paris Saint-Germain unbeaten in UEFA Champions League run  • Paris Saint-Germain are unbeaten in their last 16 UEFA Champions League matches",
-  "395164": "Fermín López warns of Hansi Flick's intense demands  • Fermín López revealed that players must run constantly or face pressure from Flick.",
-  "395166": "Slavia Prague end Bayern Munich home run  • Slavia Prague ended Bayern Munich's 40-game unbeaten home run in the UEFA Champions League group",
-  "395167": "Hansi Flick sets new Champions League win record  • Hansi Flick claimed 37 wins in his first 50 UEFA Champions League matches, breaking the ",
-  "395168": "Europe's top scorers this season  • Raphinha leads the way with 26 goals across the top five European leagues and the UEFA Champions League.",
-  "395169": "Erling Haaland makes Champions League history for Manchester City  • Erling Haaland reached 40 Champions League goals in just 44 matches to ",
-  "395170": "Barcelona's impressive home record against English clubs  • Barcelona have suffered only two home defeats against English clubs in European ",
   "395171": "Barcelona's all-time top scorers in the UEFA Champions League  • Lionel Messi: 120 goals. • Luis Suárez: 25 goals. • Raphinha: 24 goals. • R",
   "395172": "Paris Saint-Germain's winning streak in England ends  • Paris Saint-Germain drew with Aston Villa, ending their run of 4 consecutive away wi",
   "395174": "Barcelona maintain perfect Camp Nou record against Manchester City  • Barcelona secured their fourth win out of four Champions League meetin",
@@ -1157,69 +1148,18 @@
   "395439": "Fenerbahçe concede second against LASK to level 2-2  • Lang scored to make it 2-2 for LASK against Fenerbahçe",
   "395440": "LASK Linz equalize late against Fenerbahçe  • ⚽️ Christoph Lang scored the 83rd-minute equalizer for LASK Linz against Fenerbahçe to make it",
   "395441": "Goal replay for Porto",
-  "395442": "Diomande excels defensively  • Diomande puts in a brilliant defensive shift."
+  "395442": "Diomande excels defensively  • Diomande puts in a brilliant defensive shift.",
+  "395456": "Borhca Saenz  • Borhca Saenz linked with LASK Linz",
+  "395457": "Mbappé dazzles against Arsenal  • Mbappé was flagged offside after brilliantly rounding Calafiori and the Arsenal defence just like he did i",
+  "395459": "Real Madrid substitution  • Trent Alexander-Arnold came on for Güler for Real Madrid.",
+  "395460": "3 minutes added time remaining",
+  "395461": "Late Porto goal puts them ahead against Liverpool  • Borhca Saenz scored the second goal for Porto against Liverpool in the 89th minute, mak",
+  "395462": "Lens cruise to victory in Champions League clash  • Lens 4-0 Bodø/Glimt • Florian Thauvin scored, assisted by Florian Sotoca. • Franjo Ivano",
+  "395463": "LASK and Fenerbahçe draw in Champions League thriller  • LASK 2-2 Fenerbahçe • Samuel Adeniran scored, assisted by Robert Ljubičić. • Christ",
+  "395464": "Yellow card for Dumfries  • Dumfries was booked.",
+  "395465": "Stuttgart 0-1 Lille  ⚽ Ayase Ueda scored, assisted by Souriba Diaw."
  },
  "sent_recent": {
-  "395171": {
-   "msg_id": 18490,
-   "is_media": true,
-   "src_hash": "837d9c7ee46a",
-   "body_hash": "d99e31949a7b"
-  },
-  "395172": {
-   "msg_id": 18491,
-   "is_media": true,
-   "src_hash": "1449c3126377",
-   "body_hash": "560a7d3171fd"
-  },
-  "395174": {
-   "msg_id": 18492,
-   "is_media": true,
-   "src_hash": "dc272a5ed07e",
-   "body_hash": "65d428935b3c"
-  },
-  "395175": {
-   "msg_id": 18493,
-   "is_media": true,
-   "src_hash": "2175025974e8",
-   "body_hash": "44978d1f20c1"
-  },
-  "395176": {
-   "msg_id": 18494,
-   "is_media": true,
-   "src_hash": "11fbe04b66b0",
-   "body_hash": "a720de6764ee"
-  },
-  "395177": {
-   "msg_id": 18495,
-   "is_media": true,
-   "src_hash": "fcafb409cfee",
-   "body_hash": "faed482bcdfe"
-  },
-  "395179": {
-   "msg_id": 18498,
-   "is_media": true,
-   "src_hash": "2a3f678d0008",
-   "body_hash": "ad19c520dea3"
-  },
-  "395180": {
-   "msg_id": 18500,
-   "is_media": true,
-   "src_hash": "4c3a972f18b4",
-   "body_hash": "599d55d648ad"
-  },
-  "395181": {
-   "msg_id": 18501,
-   "is_media": true,
-   "src_hash": "862cf305d5b5",
-   "body_hash": "8bed7f41ace3"
-  },
-  "395182": {
-   "msg_id": 18502,
-   "is_media": true,
-   "src_hash": "3bc1c85ab824",
-   "body_hash": "ba0beb383e68"
-  },
   "395183": {
    "msg_id": 18505,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "e600bedf1973",
    "body_hash": "eb08ffd94514"
+  },
+  "395456": {
+   "msg_id": 18713,
+   "is_media": false,
+   "src_hash": "fb2c6406ea05",
+   "body_hash": "ef21693959ea"
+  },
+  "395457": {
+   "msg_id": 18714,
+   "is_media": false,
+   "src_hash": "bffc80c8e166",
+   "body_hash": "bbfc81fdf6dc"
+  },
+  "395458": {
+   "msg_id": 18715,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395459": {
+   "msg_id": 18716,
+   "is_media": false,
+   "src_hash": "cc2d5775272b",
+   "body_hash": "21d4090b966f"
+  },
+  "395460": {
+   "msg_id": 18717,
+   "is_media": false,
+   "src_hash": "54a52bdeec30",
+   "body_hash": "12c34f981c9a"
+  },
+  "395461": {
+   "msg_id": 18718,
+   "is_media": true,
+   "src_hash": "0a011d31499e",
+   "body_hash": "1e47a8183e2f"
+  },
+  "395462": {
+   "msg_id": 18719,
+   "is_media": true,
+   "src_hash": "c4dbc16c590e",
+   "body_hash": "c91f1f2b579c"
+  },
+  "395463": {
+   "msg_id": 18720,
+   "is_media": true,
+   "src_hash": "efabff03daa0",
+   "body_hash": "357a1667e82d"
+  },
+  "395464": {
+   "msg_id": 18721,
+   "is_media": false,
+   "src_hash": "69e854b0aa43",
+   "body_hash": "86906ee3815d"
+  },
+  "395465": {
+   "msg_id": 18722,
+   "is_media": true,
+   "src_hash": "708700dafa5c",
+   "body_hash": "570a05415bc5"
   }
  },
  "daily_clubs": {
