@@ -1,10 +1,6 @@
 {
- "offside": 395501,
+ "offside": 395504,
  "seen": [
-  "56bd191bbbbd",
-  "5f863e19dd7c",
-  "76cf005de1f7",
-  "01aac818b535",
   "5138a3e8a150",
   "9cc4950d46f9",
   "2b6c98f68ccd",
@@ -300,14 +296,16 @@
   "8fb2aca99e53",
   "326b84d5a7b3",
   "6e26c5df8376",
-  "3dd5b7f2ca78"
+  "3dd5b7f2ca78",
+  "8a80104c4a89",
+  "d09ffec0d5a7",
+  "e86503bc6606",
+  "7cfd454928bb"
  ],
- "seo_msg": 18733,
+ "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395214": 18537,
-  "395215": 18538,
   "395216": 18539,
   "395217": 18540,
   "395218": 18541,
@@ -505,7 +503,9 @@
   "395498": 18751,
   "395499": 18752,
   "395500": 18753,
-  "395501": 18754
+  "395501": 18754,
+  "395502": 18755,
+  "395504": 18756
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 44,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1796850687,
-  "لمباريات": 1796850687,
-  "بالتتابع": 1796850687,
-  "القايم يرفضها": 1796851152,
-  "يرفضها": 1796851152,
-  "ضاع الخامس": 1796851144,
-  "الخامس": 1796852403,
   "ديوماندي": 1796853140,
   "اسيسست ليوبتشيتشش": 1796851140,
   "ادينيراان": 1796851140,
@@ -753,7 +746,14 @@
   "وهي اطول": 1796854886,
   "جميع المسابقات": 1796854886,
   "منذ الفتره": 1796854886,
-  "اكتوبر الي": 1796854886
+  "اكتوبر الي": 1796854886,
+  "ينتصر": 1796855220,
+  "مباراته": 1796855220,
+  "متصدر الليغا": 1796855203,
+  "ينتصر امام": 1796855203,
+  "وصيف البريميرليغ": 1796855203,
+  "وصيف الليغا": 1796855203,
+  "متصدر البريميرليغ": 1796855203
  },
  "match_glossary": {
   "Paris Saint-Germain": 1796769991.1649067,
@@ -861,8 +861,8 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796854621.7514272,
-  "José Mourinho": 1796838403.4965603,
+  "Real Madrid": 1796855222.7479634,
+  "José Mourinho": 1796855222.7479634,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -958,8 +958,6 @@
   "Aurélien Tchouaméni": 1796854895.8353658
  },
  "parent_en": {
-  "395204": "Antony forced off through injury  • Antony was forced off with an injury and replaced by Rodrygo Riquelme.",
-  "395205": "Real Madrid official starting lineup",
   "395206": "Shakhtar trail Slovan Bratislava 2nd goal  • Marlon scored Shakhtar's second goal against Slovan Bratislava, assisted by Nazaryna, making th",
   "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55').",
   "395208": "Shakhtar 3-0 Slovan Bratislava  ⚽️ Shakhtar scored their third goal against Slovan Bratislava [3-0]. ⚽️ Mirlind Emini scored, assisted by Ma",
@@ -1157,21 +1155,11 @@
   "395498": "Federico Valverde speaks after the match  • Federico Valverde said that with a bit more pressure, the team had the energy to score another g",
   "395499": "Arsenal winless run hits 6 games  • Arsenal are on a run of 6 games without a win in all competitions, recording 5 draws and 1 defeat, their",
   "395500": "Aurélien Tchouaméni praises Kylian Mbappé  • Aurélien Tchouaméni said that Kylian Mbappé's level no longer surprises them and he is unstoppa",
-  "395501": "Arteta suffers first Champions League defeat against Spanish opposition  • Mikel Arteta suffered his first Champions League defeat against a"
+  "395501": "Arteta suffers first Champions League defeat against Spanish opposition  • Mikel Arteta suffered his first Champions League defeat against a",
+  "395502": "La Liga leaders defeat Premier League runners-up",
+  "395504": "José Mourinho reaches 200th Real Madrid win"
  },
  "sent_recent": {
-  "395214": {
-   "msg_id": 18537,
-   "is_media": false,
-   "src_hash": "780bc5b1346e",
-   "body_hash": "fcdec4939de6"
-  },
-  "395215": {
-   "msg_id": 18538,
-   "is_media": true,
-   "src_hash": "0cdccba4bdb8",
-   "body_hash": "0d5bc6e71236"
-  },
   "395216": {
    "msg_id": 18539,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "6e26c5df8376",
    "body_hash": "3dd5b7f2ca78"
+  },
+  "395502": {
+   "msg_id": 18755,
+   "is_media": true,
+   "src_hash": "8a80104c4a89",
+   "body_hash": "d09ffec0d5a7"
+  },
+  "395504": {
+   "msg_id": 18756,
+   "is_media": true,
+   "src_hash": "e86503bc6606",
+   "body_hash": "7cfd454928bb"
   }
  },
  "daily_clubs": {
