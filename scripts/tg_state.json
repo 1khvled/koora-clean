@@ -1,8 +1,6 @@
 {
- "offside": 395540,
+ "offside": 395542,
  "seen": [
-  "0eec65c51942",
-  "c25a0b77885b",
   "5f72f441f803",
   "1fff7cd5fb20",
   "da052dbe89c5",
@@ -300,13 +298,14 @@
   "f3eaee611aa5",
   "4109b92af0b0",
   "ccce3d06e93b",
-  "940bacd6cde3"
+  "940bacd6cde3",
+  "99e004aca29a",
+  "3738a87f583e"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395259": 18579,
   "395260": 18580,
   "395261": 18581,
   "395263": 18582,
@@ -505,7 +504,8 @@
   "395537": 18793,
   "395538": 18794,
   "395539": 18795,
-  "395540": 18796
+  "395540": 18796,
+  "395541": 18797
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ينتصر امام": 1796855203,
-  "وصيف البريميرليغ": 1796855203,
-  "وصيف الليغا": 1796855203,
-  "متصدر البريميرليغ": 1796855203,
-  "قله التبديلات": 1796855616,
-  "الا اذا": 1796855616,
   "اضطررت لذلك": 1796855616,
   "بسبب مشكلات": 1796855616,
   "اللاعبون الذين": 1796855616,
@@ -753,7 +747,13 @@
   "كان بحوزه": 1796859096,
   "كاكثر لاعب": 1796859096,
   "تسجيلا للاهداف": 1796859096,
-  "دوري ابطال": 1796859096
+  "دوري ابطال": 1796859096,
+  "ترتيب دوري": 1796859404,
+  "ابطال اوروبا": 1796859404,
+  "بعد نهايه": 1796859404,
+  "الجوله السادسه": 1796859404,
+  "ضمن التاهل": 1796859404,
+  "الي دور": 1796859404
  },
  "match_glossary": {
   "Luciano Valenti": 1796758960.4083483,
@@ -820,7 +820,7 @@
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
-  "UEFA Champions League": 1796859101.931647,
+  "UEFA Champions League": 1796859409.9010398,
   "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
@@ -844,7 +844,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796857298.8483315,
+  "Real Madrid": 1796859409.9010398,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -958,7 +958,6 @@
   "Lionel Messi's": 1796859101.931647
  },
  "parent_en": {
-  "395250": "Real Madrid score their second goal",
   "395251": "Massive gaps and space in the Arsenal defense",
   "395252": "Goal replay for Mbappé  • Replay of the goal scored by Mbappé.",
   "395253": "Camavinga assist  • Camavinga provided an assist.",
@@ -1157,15 +1156,10 @@
   "395537": "Iraola explains van Dijk absence  • Andoni Iraola explained that van Dijk finished the Chelsea match with some pain, had a slightly swollen ",
   "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
   "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
-  "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag"
+  "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
+  "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League"
  },
  "sent_recent": {
-  "395259": {
-   "msg_id": 18579,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395260": {
    "msg_id": 18580,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "ccce3d06e93b",
    "body_hash": "940bacd6cde3"
+  },
+  "395541": {
+   "msg_id": 18797,
+   "is_media": true,
+   "src_hash": "99e004aca29a",
+   "body_hash": "3738a87f583e"
   }
  },
  "daily_clubs": {
