@@ -1,13 +1,6 @@
 {
- "offside": 395532,
+ "offside": 395535,
  "seen": [
-  "e510e1881318",
-  "3e792f912d7f",
-  "s:77de68daecd8",
-  "0c0ea884086c",
-  "035fd14486d6",
-  "a9da0bb477fe",
-  "7f6ea9ef560b",
   "c07200800663",
   "1289a63b58d2",
   "72b52ad31a29",
@@ -300,15 +293,19 @@
   "01d1ac8670db",
   "d0f8b2f965ce",
   "e206e1545fb8",
-  "913c4ee850ef"
+  "913c4ee850ef",
+  "a857008465a6",
+  "5c36955741dd",
+  "4389beb73d0f",
+  "520c8384cd04",
+  "cdf6bb05fc63",
+  "70c6c32f35e7",
+  "937afddd657d"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395251": 18569,
-  "395252": 18570,
-  "395253": 18571,
   "395254": 18572,
   "395255": 18573,
   "395256": 18574,
@@ -505,7 +502,10 @@
   "395529": 18785,
   "395530": 18786,
   "395531": 18787,
-  "395532": 18788
+  "395532": 18788,
+  "395533": 18789,
+  "395534": 18790,
+  "395535": 18791
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 51,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فابيوو": 1796854289,
-  "سييلفا": 1796854289,
-  "الددقييققهه": 1796854278,
-  "ضغطنا اكثر": 1796854655,
-  "اعتقد اننا": 1796854655,
-  "كنا نملك": 1796854655,
-  "الطاقه لتسجيل": 1796854655,
-  "فيديريكو": 1796854655,
-  "ضغطنا": 1796854655,
-  "تاريخه علي": 1796854644,
-  "بورتو يحقق": 1796854644,
-  "اخيرا اول": 1796854644,
-  "انتصار رسمي": 1796854644,
-  "مواجهات اوروبيه": 1796854644,
-  "سابقه دون": 1796854644,
-  "خيالي": 1796854632,
-  "يحقق اخيرا": 1796854619,
   "اول انتصار": 1796854619,
   "اخيرا": 1796854619,
   "انتصار": 1796854619,
@@ -753,14 +736,26 @@
   "وقت للانضمام": 1796857590,
   "تاتي الي": 1796857590,
   "يرد بابتسامه": 1796857590,
-  "ارسنالي": 1796857590
+  "ارسنالي": 1796857590,
+  "اندوني ايراولا": 1796857903,
+  "لدينا مباراه": 1796857903,
+  "اخري صعبه": 1796857903,
+  "نهايه الاسبوع": 1796857903,
+  "وباركولا قدموا": 1796857903,
+  "مباراه رايعه": 1796857903,
+  "المباراه الاخيره": 1796857898,
+  "كنا نستحق": 1796857898,
+  "اعتقد انني": 1796857898,
+  "اشعر بذلك": 1796857898,
+  "لقد سيطرنا": 1796857898,
+  "اهدرنا نقاطا": 1796857890,
+  "صنعنا العديد": 1796857890,
+  "الفرص امام": 1796857890,
+  "وكان يجب": 1796857890,
+  "لكننا انتهينا": 1796857890,
+  "كان يجب": 1796857890
  },
  "match_glossary": {
-  "Georges Mikautadze": 1796759936.5458198,
-  "Winderzon Galino": 1796759292.2304804,
-  "Mohamed Abdelrahman": 1796759292.2304804,
-  "Gaoussou Diarra": 1796759232.2278328,
-  "Late Feyenoord": 1796759232.2278328,
   "Full Feyenoord": 1796759166.4904318,
   "Carlos Romero": 1796759936.5458198,
   "Luciano Valenti": 1796758960.4083483,
@@ -855,7 +850,7 @@
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
-  "Real Betis": 1796845326.7169008,
+  "Real Betis": 1796857894.4278505,
   "Slovan Bratislava": 1796843262.1778245,
   "Shakhtar Donetsk": 1796845006.6610887,
   "Vinícius Júnior": 1796857007.9810424,
@@ -864,7 +859,7 @@
   "Alisson Santana": 1796845006.6610887,
   "Pedro Henrique": 1796845006.6610887,
   "Declan Rice": 1796853856.8405635,
-  "Atlético Madrid": 1796857018.5673952,
+  "Atlético Madrid": 1796857894.4278505,
   "Borussia Dortmund": 1796857018.5673952,
   "Inter Milan": 1796857018.5673952,
   "Rodrygo Riquelme": 1796842604.6169837,
@@ -955,12 +950,14 @@
   "José Mourinho's": 1796856109.7613525,
   "West Ham United": 1796856418.7480843,
   "Tottenham Hotspur": 1796856418.7480843,
-  "Arsène Wenger's": 1796856708.4497116
+  "Arsène Wenger's": 1796856708.4497116,
+  "Andoni Iraola": 1796857904.80598,
+  "Thibaut Courtois": 1796857894.4278505,
+  "Kang-in Lee": 1796857894.4278505,
+  "Aurélien Tchouaméni's": 1796857894.4278505,
+  "Athletic Bilbao": 1796857894.4278505
  },
  "parent_en": {
-  "395241": "He celebrates with the knee-slide celebration",
-  "395242": "2nd minute advance  • The striker moves forward in the 2nd minute.",
-  "395243": "Diomande assist • Diomande provided an assist.",
   "395244": "Stuttgart lead Lille  • Ayass Youda scored the first goal for Stuttgart against Lille, assisted by Souriheb Diawney [0-1]",
   "395245": "Real Madrid 1-0 Arsenal  ⚽ Kylian Mbappé scored the opening goal for Real Madrid in the 2nd minute.",
   "395246": "Kylian Mbappé fires Real Madrid ahead against Arsenal  • Kylian Mbappé opened the scoring in the 3rd minute to put Real Madrid 1-0 up agains",
@@ -1157,27 +1154,12 @@
   "395529": "Mikel Arteta reacts to defeat against Real Madrid  • Mikel Arteta admitted that while Real Madrid deserved their win and he congratulated th",
   "395530": "Mikel Arteta heaps praise on Mbappé  • Mikel Arteta stated that perhaps only one player in the world could pull off what Mbappé did for the ",
   "395531": "English clubs suffer historic winless Champions League round  • No English team managed a win across a full matchday in the Champions League",
-  "395532": "Arsenal fan urges Vinícius to join  • An Arsenal fan told Vinícius it is the best time to join Arsenal, prompting a smile in response."
+  "395532": "Arsenal fan urges Vinícius to join  • An Arsenal fan told Vinícius it is the best time to join Arsenal, prompting a smile in response.",
+  "395533": "Thibaut Courtois hits out at dropped points  • Thibaut Courtois admitted the team dropped cheap points in La Liga. • He stated they created ",
+  "395534": "Andoni Iraola reflects on performance against Chelsea  • Andoni Iraola admitted they deserved to lose their recent match against Chelsea, bu",
+  "395535": "Andoni Iraola praises standout performers  • Andoni Iraola highlighted another tough weekend match ahead and urged his side to replicate tod"
  },
  "sent_recent": {
-  "395251": {
-   "msg_id": 18569,
-   "is_media": false,
-   "src_hash": "19087c5fa3fd",
-   "body_hash": "2259008b5a1c"
-  },
-  "395252": {
-   "msg_id": 18570,
-   "is_media": true,
-   "src_hash": "3b3f135d5a02",
-   "body_hash": "6a7adf86ccd4"
-  },
-  "395253": {
-   "msg_id": 18571,
-   "is_media": false,
-   "src_hash": "5f106e640731",
-   "body_hash": "7a50efd3e3e7"
-  },
   "395254": {
    "msg_id": 18572,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "e206e1545fb8",
    "body_hash": "913c4ee850ef"
+  },
+  "395533": {
+   "msg_id": 18789,
+   "is_media": false,
+   "src_hash": "5c36955741dd",
+   "body_hash": "4389beb73d0f"
+  },
+  "395534": {
+   "msg_id": 18790,
+   "is_media": true,
+   "src_hash": "520c8384cd04",
+   "body_hash": "cdf6bb05fc63"
+  },
+  "395535": {
+   "msg_id": 18791,
+   "is_media": true,
+   "src_hash": "70c6c32f35e7",
+   "body_hash": "937afddd657d"
   }
  },
  "daily_clubs": {
