@@ -1,16 +1,6 @@
 {
- "offside": 395520,
+ "offside": 395525,
  "seen": [
-  "e86eb8896d8c",
-  "5380d69c1c3a",
-  "0637e01f9d27",
-  "847d819f3175",
-  "83de00111777",
-  "ea8d6ba74ba8",
-  "013c2a089ae6",
-  "66dd7da711f2",
-  "22833f299b7c",
-  "caa30ee74364",
   "83fb97c3bfb6",
   "70cc17ea8beb",
   "3edeef0f1570",
@@ -300,17 +290,22 @@
   "4541d57eb505",
   "53383a5be844",
   "cfde0e9b5301",
-  "bb0c7f0d5747"
+  "bb0c7f0d5747",
+  "3807dd51428a",
+  "ea35156c9151",
+  "b6156d21220a",
+  "67775d983aba",
+  "85ec000e5df2",
+  "909fb2695d34",
+  "a28feb72215c",
+  "faed4fb40036",
+  "9b5d03e7de29",
+  "15dca890e437"
  ],
  "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395238": 18557,
-  "395239": 18558,
-  "395240": 18559,
-  "395241": 18560,
-  "395242": 18561,
   "395243": 18562,
   "395244": 18563,
   "395245": 18564,
@@ -505,7 +500,12 @@
   "395517": 18771,
   "395518": 18772,
   "395519": 18773,
-  "395520": 18774
+  "395520": 18774,
+  "395521": 18775,
+  "395522": 18776,
+  "395523": 18777,
+  "395524": 18778,
+  "395525": 18779
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 9
+   "ok": 49,
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -554,30 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اللعب يتوقف": 1796852883,
-  "بسبب اصطدام": 1796852883,
-  "اللعب": 1796852883,
-  "يتوقف": 1796852883,
-  "اصطدام": 1796852883,
-  "الكره": 1796852883,
-  "نهايه المباراه": 1796854333,
-  "سوريبا دياون": 1796853511,
-  "المباراه": 1796854610,
-  "انذار دومفريس": 1796853478,
-  "انذار": 1796853478,
-  "دومفريس": 1796853478,
-  "فلوريان توفان": 1796854596,
-  "فلوريان سوتوكا": 1796853464,
-  "بورخا ساينز": 1796853434,
-  "بورخا": 1796853434,
-  "ساينز": 1796853434,
-  "دقايق وقت": 1796853424,
-  "اضافي علي": 1796853424,
-  "دقايق": 1796853424,
-  "اضافي": 1796853424,
-  "تبديل": 1796853420,
-  "متسسلل لكنه": 1796853411,
-  "راووغ كالافيوري": 1796853411,
   "بمهاره كبيره": 1796853411,
   "متسسلل": 1796853411,
   "راووغ": 1796853411,
@@ -753,10 +729,33 @@
   "علي الاطلاق": 1796856402,
   "اللوم يقع": 1796856402,
   "جعله يبدو": 1796856402,
-  "كونسا": 1796856402
+  "كونسا": 1796856402,
+  "سيلعب المباراه": 1796856716,
+  "سيلعب": 1796856716,
+  "القادمه": 1796856716,
+  "تمثل هذه": 1796856712,
+  "الليله نقطه": 1796856712,
+  "لقد فزنا": 1796856712,
+  "لكن عندما": 1796856712,
+  "يبدو وكاننا": 1796856712,
+  "نقدم اداء": 1796856712,
+  "تذكروا المباراه": 1796856707,
+  "لارسين فينغر": 1796856707,
+  "تذكروا": 1796856707,
+  "لارسين": 1796856707,
+  "فينغر": 1796856707,
+  "انا اختلف": 1796856703,
+  "هذا الراي": 1796856703,
+  "اختلف": 1796856703,
+  "الراي": 1796856703,
+  "بعد عامين": 1796856695,
+  "دون تحقيق": 1796856695,
+  "نريد اعاده": 1796856695,
+  "الي المكانه": 1796856695,
+  "التي يستحقها": 1796856695,
+  "عامين": 1796856695
  },
  "match_glossary": {
-  "Pape Gueye": 1796760098.6972246,
   "Georges Mikautadze": 1796759936.5458198,
   "Winderzon Galino": 1796759292.2304804,
   "Mohamed Abdelrahman": 1796759292.2304804,
@@ -852,8 +851,8 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796855835.9902906,
-  "José Mourinho": 1796856418.7480843,
+  "Real Madrid": 1796856704.2346685,
+  "José Mourinho": 1796856717.223629,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -909,7 +908,7 @@
   "Viktor Gyökeres": 1796849980.6502643,
   "Mikel Arteta": 1796854901.4675968,
   "Cristiano Ronaldo": 1796850140.8066878,
-  "Jude Bellingham": 1796856109.7613525,
+  "Jude Bellingham": 1796856699.921022,
   "Dean Huijsen": 1796850130.5147264,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
@@ -955,14 +954,10 @@
   "Athletic Club": 1796856114.1581123,
   "José Mourinho's": 1796856109.7613525,
   "West Ham United": 1796856418.7480843,
-  "Tottenham Hotspur": 1796856418.7480843
+  "Tottenham Hotspur": 1796856418.7480843,
+  "Arsène Wenger's": 1796856708.4497116
  },
  "parent_en": {
-  "395224": "⚽️🔥",
-  "395227": "Mikel Arteta's unbeaten Champions League record against Spanish sides  • Mikel Arteta has managed 9 games against Spanish clubs in the Champ",
-  "395228": "🤩⚡️",
-  "395230": "Mikel Arteta confident ahead of midfield battle  • Mikel Arteta said: \"We will win the midfield battle today without a doubt.\"",
-  "395233": "Players walk out at Emirates Stadium  • The players take to the pitch at Emirates Stadium.",
   "395234": "Rio Ngumoha reaches milestone for Liverpool  • Rio Ngumoha, aged 18 years and 102 days, becomes the youngest player in Liverpool history to ",
   "395235": "Champions League matchday six kickoff details  • Arsenal face Real Madrid at Emirates Stadium, broadcast on beIN SPORTS 1 with commentary by",
   "395236": "Joul  ⚽ Joul scored a goal",
@@ -1157,39 +1152,14 @@
   "395517": "José Mourinho proud of his players  • José Mourinho praised his team for bouncing back after defeat and winning 10 straight matches. • He hi",
   "395518": "José Mourinho defends Konsa pace  • José Mourinho stated that Konsa is extremely fast and not slow at all. • José Mourinho blamed Kylian Mba",
   "395519": "José Mourinho deflects praise after win  • José Mourinho rejected any credit for the victory, insisting the players deserve all the praise. ",
-  "395520": "José Mourinho extends Arsenal winning record  • José Mourinho secured his 13th career win against Arsenal, matching his personal best record"
+  "395520": "José Mourinho extends Arsenal winning record  • José Mourinho secured his 13th career win against Arsenal, matching his personal best record",
+  "395521": "Jude Bellingham sets sights on silverware  • Jude Bellingham stated that after two trophyeleess years, they want to return Real Madrid to th",
+  "395522": "José Mourinho defends Vinícius  • José Mourinho rejected the claim that Real Madrid are better off without Vinícius.",
+  "395523": "José Mourinho recalls historic Arsenal thrashing  • José Mourinho highlighted his Chelsea side's 6-0 win over Arsenal as Arsène Wenger's 100",
+  "395524": "José Mourinho rejects turning point talk  • José Mourinho questioned the premise, pointing out his side has won 12 of their last 14 matches.",
+  "395525": "José Mourinho confirms Vinícius selection  • José Mourinho stated that Vinícius will play in the upcoming match against Osasuna."
  },
  "sent_recent": {
-  "395238": {
-   "msg_id": 18557,
-   "is_media": false,
-   "src_hash": "ea4c00b0f755",
-   "body_hash": "d8f9aefd1abe"
-  },
-  "395239": {
-   "msg_id": 18558,
-   "is_media": false,
-   "src_hash": "c0a928384974",
-   "body_hash": "7d784ef124ed"
-  },
-  "395240": {
-   "msg_id": 18559,
-   "is_media": false,
-   "src_hash": "909b925a4ceb",
-   "body_hash": "110b038beeb5"
-  },
-  "395241": {
-   "msg_id": 18560,
-   "is_media": false,
-   "src_hash": "103bc66d02ba",
-   "body_hash": "e035fe4ef87b"
-  },
-  "395242": {
-   "msg_id": 18561,
-   "is_media": false,
-   "src_hash": "53643f0fb2e3",
-   "body_hash": "6facf00eb69a"
-  },
   "395243": {
    "msg_id": 18562,
    "is_media": false,
@@ -2357,8 +2327,38 @@
   "395520": {
    "msg_id": 18774,
    "is_media": true,
-   "src_hash": "cfde0e9b5301",
-   "body_hash": "bb0c7f0d5747"
+   "src_hash": "1a1ba39a1be2",
+   "body_hash": "93bea8b45fae"
+  },
+  "395521": {
+   "msg_id": 18775,
+   "is_media": true,
+   "src_hash": "3807dd51428a",
+   "body_hash": "ea35156c9151"
+  },
+  "395522": {
+   "msg_id": 18776,
+   "is_media": true,
+   "src_hash": "b6156d21220a",
+   "body_hash": "67775d983aba"
+  },
+  "395523": {
+   "msg_id": 18777,
+   "is_media": true,
+   "src_hash": "85ec000e5df2",
+   "body_hash": "909fb2695d34"
+  },
+  "395524": {
+   "msg_id": 18778,
+   "is_media": true,
+   "src_hash": "a28feb72215c",
+   "body_hash": "faed4fb40036"
+  },
+  "395525": {
+   "msg_id": 18779,
+   "is_media": true,
+   "src_hash": "9b5d03e7de29",
+   "body_hash": "15dca890e437"
   }
  },
  "daily_clubs": {
