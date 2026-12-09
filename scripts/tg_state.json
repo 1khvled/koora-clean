@@ -1,24 +1,6 @@
 {
- "offside": 395383,
+ "offside": 395395,
  "seen": [
-  "2175025974e8",
-  "44978d1f20c1",
-  "11fbe04b66b0",
-  "a720de6764ee",
-  "fcafb409cfee",
-  "faed482bcdfe",
-  "8c9dd72212b6",
-  "26f32dbb128d",
-  "8715956302b3",
-  "2a3f678d0008",
-  "ad19c520dea3",
-  "d7a2028d00a6",
-  "4c3a972f18b4",
-  "599d55d648ad",
-  "862cf305d5b5",
-  "8bed7f41ace3",
-  "3bc1c85ab824",
-  "ba0beb383e68",
   "3e8cb1db5fa0",
   "a507972f4d85",
   "21cfa30a7aea",
@@ -300,21 +282,30 @@
   "f719a21b7bb2",
   "5a203df0459d",
   "78f4406ffd6a",
-  "07d386581041"
+  "07d386581041",
+  "b82a21156fe3",
+  "44a1977f6145",
+  "da475e20419f",
+  "e41afe4226d3",
+  "b21444348cda",
+  "ca3d9d453bd5",
+  "65489e62b65e",
+  "84433a02082c",
+  "ee4c27ffdcd6",
+  "333e38f4e164",
+  "6f8ec49de2f7",
+  "c5a5bb735f81",
+  "bd9abcf84e6e",
+  "dfc04b3bf401",
+  "a6eed6cf10b9",
+  "91885e99a269",
+  "b9be2ec9318b",
+  "8b4c29794a66"
  ],
  "seo_msg": 18668,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395128": 18447,
-  "395129": 18448,
-  "395130": 18449,
-  "395133": 18450,
-  "395134": 18451,
-  "395135": 18452,
-  "395136": 18453,
-  "395137": 18454,
-  "395138": 18455,
   "395139": 18456,
   "395140": 18457,
   "395141": 18458,
@@ -505,7 +496,16 @@
   "395380": 18664,
   "395381": 18665,
   "395382": 18666,
-  "395383": 18667
+  "395383": 18667,
+  "395384": 18670,
+  "395386": 18671,
+  "395387": 18672,
+  "395388": 18673,
+  "395391": 18674,
+  "395392": 18675,
+  "395393": 18676,
+  "395394": 18677,
+  "395395": 18678
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,81 +513,54 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 21,
-   "fail": 37
+   "ok": 17,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
-   "fail": 43
+   "ok": 13,
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 2,
-   "fail": 58
+   "ok": 1,
+   "fail": 50
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 38
+   "ok": 17,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 44
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 50
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 48
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 20,
-   "fail": 36
+   "fail": 38
   }
  },
  "unknown_ar_names": {
-  "مدريدي": 1796847140,
-  "يفتتح التسجيل": 1796847083,
-  "يفتتح": 1796847083,
-  "التسجيل": 1796848796,
-  "ابعاد كونسا": 1796847793,
-  "ابعاد": 1796847793,
-  "كونسا": 1796850708,
-  "عرضيه ديوماندي": 1796847770,
-  "يبعدها كوونسا": 1796847770,
-  "عرضيه": 1796851112,
-  "يبعدها": 1796847770,
-  "كوونسا": 1796847770,
-  "يضييع الثالث": 1796847735,
-  "طالت منه": 1796847735,
-  "الشباك الجانبييه": 1796847735,
-  "يضييع": 1796847735,
-  "وعرضييه": 1796847735,
-  "سوريبا دياون": 1796849549,
-  "سوريبا": 1796847690,
-  "دياون": 1796847690,
-  "يحقق اسرع": 1796847665,
-  "تقدم بفارق": 1796847665,
-  "هدفين يحققه": 1796847665,
-  "فريق زاير": 1796847665,
-  "تاريخ دوري": 1796847665,
-  "ابطال اوروبا": 1796847665,
-  "بالكامل": 1796848447,
   "يضاعف النتيجه": 1796847377,
   "يضاعف": 1796847377,
   "النتيجه": 1796847377,
   "اتليتكو": 1796848989,
   "مرتده قاتله": 1796848073,
   "ينهيها كيليان": 1796848073,
-  "مرتده": 1796848073,
+  "مرتده": 1796851459,
   "قاتله": 1796848073,
   "كتيبه": 1796848073,
   "ينهيها": 1796848073,
@@ -612,15 +585,15 @@
   "دوري الابطال": 1796848796,
   "المباريات": 1796848796,
   "الابطال": 1796850687,
-  "لاسك لينتس": 1796849044,
+  "لاسك لينتس": 1796851345,
   "ماتيو قندوزي": 1796849519,
-  "لينتس": 1796849044,
+  "لينتس": 1796851345,
   "ماتيو": 1796849044,
   "قندوزي": 1796849044,
   "لااسك": 1796851140,
   "غوندووزيي": 1796848739,
   "انذار لويس": 1796848724,
-  "انذار": 1796848724,
+  "انذار": 1796851444,
   "سكيلي": 1796850708,
   "الي مهب": 1796848717,
   "كونسا اذهب": 1796848717,
@@ -631,8 +604,8 @@
   "للضيوف": 1796848668,
   "فلوريان توفان": 1796849560,
   "فلوريان سوتوكا": 1796849560,
-  "غليمت": 1796849139,
-  "فلوريان": 1796848636,
+  "غليمت": 1796851440,
+  "فلوريان": 1796851436,
   "توفان": 1796849086,
   "اتليتكو مدريد": 1796849926,
   "اليخاندرو غريمالدو": 1796849926,
@@ -640,7 +613,7 @@
   "اعاده فرصه": 1796850798,
   "الرابع": 1796850145,
   "كاد الرابع": 1796849183,
-  "بودو غليمت": 1796849560,
+  "بودو غليمت": 1796851440,
   "ايفانوفيتش": 1796849139,
   "فرانيو ايفانوفيتش": 1796849560,
   "فرانيو": 1796849139,
@@ -649,7 +622,7 @@
   "مرت بجوار": 1796849095,
   "كاددت": 1796849095,
   "بجوار": 1796849095,
-  "القايم": 1796851152,
+  "القايم": 1796851284,
   "كونسا يمنع": 1796849090,
   "فرصه الرابع": 1796849090,
   "اسيسست توفان": 1796849086,
@@ -727,7 +700,7 @@
   "خلال مبارياته": 1796850717,
   "لويس سكيلي": 1796850708,
   "تبديلان": 1796850708,
-  "غيماريش": 1796850708,
+  "غيماريش": 1796851444,
   "ساليبا": 1796850708,
   "الابطال بالتتابع": 1796850687,
   "بدايه": 1796850687,
@@ -737,10 +710,10 @@
   "يرفضها": 1796851152,
   "ضاع الخامس": 1796851144,
   "الخامس": 1796851144,
-  "ديوماندي": 1796851144,
+  "ديوماندي": 1796851379,
   "اسيسست ليوبتشيتشش": 1796851140,
   "ادينيراان": 1796851140,
-  "اسيسست": 1796851140,
+  "اسيسست": 1796851436,
   "ليوبتشيتشش": 1796851140,
   "مادويكي": 1796851112,
   "يبعد عرضيه": 1796851112,
@@ -748,21 +721,41 @@
   "يبعدد الثالث": 1796851108,
   "ببراعه امام": 1796851108,
   "يبعدد": 1796851108,
-  "ببراعه": 1796851108,
+  "ببراعه": 1796851321,
   "يجري عمليات": 1796851057,
   "عمليات": 1796851057,
   "الاحماء": 1796851057,
   "مادويكي يسد": 1796851043,
-  "ذهبت بعيده": 1796851043
+  "ذهبت بعيده": 1796851043,
+  "باركولا": 1796851463,
+  "برادلي باركولا": 1796851463,
+  "بورتو": 1796851463,
+  "برادلي": 1796851463,
+  "قام بشد": 1796851459,
+  "وحرمه": 1796851459,
+  "انذار برونو": 1796851444,
+  "برونو": 1796851444,
+  "الثاالث لانس": 1796851440,
+  "اسيسست توفاان": 1796851440,
+  "الثاالث": 1796851440,
+  "بولااتوفيتش": 1796851440,
+  "اسيسست باركولا": 1796851436,
+  "بورتوو": 1796851432,
+  "بالقايم ديوماندي": 1796851379,
+  "بالقايم": 1796851379,
+  "صامويل ادينيران": 1796851345,
+  "روبرت ليوبتشيتش": 1796851345,
+  "التعادل": 1796851345,
+  "صامويل": 1796851345,
+  "هرب بين": 1796851321,
+  "وساليبا ببراعه": 1796851321,
+  "كبيره ديوماندي": 1796851321,
+  "وساليبا": 1796851321,
+  "كبيره": 1796851321,
+  "القايم يحرم": 1796851284,
+  "الايفوواري": 1796851284
  },
  "match_glossary": {
-  "Christopher Aaskildsen": 1796753270.9976315,
-  "Gerard Remino": 1796753262.7214422,
-  "Rakan Al-Ghamdi": 1796752983.228935,
-  "Nicolas Bibi": 1796752967.9909482,
-  "Jevairo Reed": 1796753993.6909895,
-  "Peter Christiansen": 1796759622.873253,
-  "Henrik Bjørdal": 1796759622.873253,
   "Kristoffer Askildsen": 1796759622.873253,
   "Veljko Simić": 1796754634.21843,
   "Ivan Lepenica": 1796754634.21843,
@@ -917,7 +910,7 @@
   "Arda Turan": 1796845018.8569803,
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
-  "Jude Bellingham's": 1796845919.706564,
+  "Jude Bellingham's": 1796851459.5792072,
   "Mikel Arteta's": 1796846212.2906184,
   "Emirates Stadium": 1796849133.1700342,
   "Issam Chaouali": 1796846521.56529,
@@ -938,7 +931,7 @@
   "Florian Sotoca": 1796849560.633466,
   "Alejandro Grimaldo": 1796849929.2844343,
   "Franjo Ivanović": 1796849560.633466,
-  "LASK Linz": 1796849073.392807,
+  "LASK Linz": 1796851440.8093522,
   "Matteo Guendouzi": 1796849521.24144,
   "Federico Dimarco": 1796849935.7016525,
   "Lautaro Martínez": 1796849935.7016525,
@@ -953,20 +946,18 @@
   "Dean Huijsen": 1796850130.5147264,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
-  "Bruno Guimarães": 1796850709.3027391,
+  "Bruno Guimarães": 1796851444.7163417,
   "William Saliba": 1796850709.3027391,
-  "Eberechi Eze": 1796851057.780284
+  "Eberechi Eze": 1796851057.780284,
+  "Florian Wirtz": 1796851484.000791,
+  "Bradley Barcola": 1796851484.000791,
+  "Marin Ljubičić": 1796851440.8093522,
+  "Ozan Tufan": 1796851440.8093522,
+  "Samuel Adeniran": 1796851375.3781097,
+  "Robert Ljubičić": 1796851375.3781097,
+  "The Ivorian": 1796851296.037965
  },
  "parent_en": {
-  "395121": "Ryan scores easily  • Ryan scored easily",
-  "395122": "Dani Olmo replaced by Gavi in the 88th minute",
-  "395123": "Paris equalize  ⚽️ Willian Pacho scored, assisted by Vitinha.",
-  "395124": "Manchester United hit the crossbar • Manchester United hit the crossbar.",
-  "395125": "Paris Saint-Germain level against Aston Villa  • Willian Pacho scored in the 88th minute to make it 1-1 against Aston Villa, assisted by Vit",
-  "395126": "Replay of Manchester United chance hitting the crossbar",
-  "395127": "3 added minutes in Barcelona and Manchester City match",
-  "395128": "O'Reilly misses chance",
-  "395129": "Paris Saint-Germain opening goal",
   "395130": "Manchester City chance",
   "395133": "Missed chance to equalize  • Wasted the chance to get the equalizer.",
   "395134": "Manchester City hit the woodwork",
@@ -1157,63 +1148,18 @@
   "395380": "Cucurella clears cross away from Madueke",
   "395381": "LASK level against Fenerbahçe  • First goal for LASK against Fenerbahçe [1-1]. ⚽ Adeniran scored, assisted by Ljubičić.",
   "395382": "Diomandé misses the fifth chance",
-  "395383": "Post denied by the woodwork"
+  "395383": "Post denied by the woodwork",
+  "395384": "Post denied by the woodwork  • The Ivorian was denied by the woodwork.",
+  "395386": "58' | Equalizer for LASK Linz against Fenerbahçe. [1-1]  ⚽️ Samuel Adeniran. 🎯 Robert Ljubičić.",
+  "395387": "Diomande hits the woodwork  • Diomande struck the post.",
+  "395388": "Liverpool take the lead against Porto  • Liverpool scored the first goal to lead Porto 1-0.",
+  "395391": "Florian scores with an assist from Barcola  • Florian scored, assisted by Barcola.",
+  "395392": "Third goal for LASK Linz against Bodø/Glimt making it 3-0  • Marin Ljubičić scored, assisted by Ozan Tufan",
+  "395393": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
+  "395394": "He pulled Jude Bellingham's shirt to stop a counter-attack",
+  "395395": "Florian Wirtz breaks deadlock for Liverpool  • Florian Wirtz scored the opening goal for Liverpool in the 60th minute, assisted by Bradley B"
  },
  "sent_recent": {
-  "395128": {
-   "msg_id": 18447,
-   "is_media": false,
-   "src_hash": "3de22dddd516",
-   "body_hash": "52fbbf6ad393"
-  },
-  "395129": {
-   "msg_id": 18448,
-   "is_media": true,
-   "src_hash": "23169a045eb3",
-   "body_hash": "18c3e207df7b"
-  },
-  "395130": {
-   "msg_id": 18449,
-   "is_media": true,
-   "src_hash": "eedb0a705e66",
-   "body_hash": "48054e8b616f"
-  },
-  "395133": {
-   "msg_id": 18450,
-   "is_media": false,
-   "src_hash": "69b14f20bab3",
-   "body_hash": "8471066c3542"
-  },
-  "395134": {
-   "msg_id": 18451,
-   "is_media": true,
-   "src_hash": "df4197b856d3",
-   "body_hash": "5329eb86a4b0"
-  },
-  "395135": {
-   "msg_id": 18452,
-   "is_media": false,
-   "src_hash": "168f55b02697",
-   "body_hash": "f7153b1a3486"
-  },
-  "395136": {
-   "msg_id": 18453,
-   "is_media": false,
-   "src_hash": "3bdaa7c070b6",
-   "body_hash": "5bb2f0a92181"
-  },
-  "395137": {
-   "msg_id": 18454,
-   "is_media": false,
-   "src_hash": "04392637f52f",
-   "body_hash": "4a6e25617c23"
-  },
-  "395138": {
-   "msg_id": 18455,
-   "is_media": false,
-   "src_hash": "s:8d224500c942",
-   "body_hash": "1e9e676ac86d"
-  },
   "395139": {
    "msg_id": 18456,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": false,
    "src_hash": "78f4406ffd6a",
    "body_hash": "07d386581041"
+  },
+  "395384": {
+   "msg_id": 18670,
+   "is_media": false,
+   "src_hash": "b82a21156fe3",
+   "body_hash": "44a1977f6145"
+  },
+  "395386": {
+   "msg_id": 18671,
+   "is_media": true,
+   "src_hash": "da475e20419f",
+   "body_hash": "e41afe4226d3"
+  },
+  "395387": {
+   "msg_id": 18672,
+   "is_media": true,
+   "src_hash": "b21444348cda",
+   "body_hash": "ca3d9d453bd5"
+  },
+  "395388": {
+   "msg_id": 18673,
+   "is_media": false,
+   "src_hash": "65489e62b65e",
+   "body_hash": "84433a02082c"
+  },
+  "395391": {
+   "msg_id": 18674,
+   "is_media": false,
+   "src_hash": "ee4c27ffdcd6",
+   "body_hash": "333e38f4e164"
+  },
+  "395392": {
+   "msg_id": 18675,
+   "is_media": false,
+   "src_hash": "6f8ec49de2f7",
+   "body_hash": "c5a5bb735f81"
+  },
+  "395393": {
+   "msg_id": 18676,
+   "is_media": false,
+   "src_hash": "bd9abcf84e6e",
+   "body_hash": "dfc04b3bf401"
+  },
+  "395394": {
+   "msg_id": 18677,
+   "is_media": false,
+   "src_hash": "a6eed6cf10b9",
+   "body_hash": "91885e99a269"
+  },
+  "395395": {
+   "msg_id": 18678,
+   "is_media": true,
+   "src_hash": "b9be2ec9318b",
+   "body_hash": "8b4c29794a66"
   }
  },
  "daily_clubs": {
