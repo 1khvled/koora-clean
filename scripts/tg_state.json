@@ -1,8 +1,6 @@
 {
- "offside": 395180,
+ "offside": 395181,
  "seen": [
-  "0f0d8fa96571",
-  "7ffd42743470",
   "405d87dd79c4",
   "da2306d3fb05",
   "9bcc985bb70c",
@@ -300,13 +298,14 @@
   "ad19c520dea3",
   "d7a2028d00a6",
   "4c3a972f18b4",
-  "599d55d648ad"
+  "599d55d648ad",
+  "862cf305d5b5",
+  "8bed7f41ace3"
  ],
  "seo_msg": 18482,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394877": 18280,
   "394878": 18281,
   "394880": 18282,
   "394881": 18283,
@@ -505,7 +504,8 @@
   "395176": 18494,
   "395177": 18495,
   "395179": 18498,
-  "395180": 18500
+  "395180": 18500,
+  "395181": 18501
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "باريش": 1796764917,
-  "ايك اثينا": 1796768219,
-  "باريش البير": 1796764917,
-  "دافينسون سانشيز": 1796764917,
-  "اثينا": 1796767928,
   "البير": 1796764917,
   "ايك اثيينا": 1796764894,
   "باريش يلماز": 1796764894,
@@ -623,7 +618,7 @@
   "باتشو": 1796766736,
   "سهله ريان": 1796766694,
   "نهايه المباراه": 1796768196,
-  "دوري ابطال": 1796770912,
+  "دوري ابطال": 1796821922,
   "برايان غرودا": 1796768214,
   "ايدن هيفن": 1796767410,
   "يضيع انفراد": 1796767410,
@@ -753,7 +748,12 @@
   "صداره دوري": 1796819494,
   "مواجهه": 1796819494,
   "اعتقد": 1796819494,
-  "صناعه": 1796819494
+  "صناعه": 1796819494,
+  "خساره نهايي": 1796821922,
+  "اوروبا بركلات": 1796821922,
+  "الترجيح تركت": 1796821922,
+  "بداخلي الما": 1796821922,
+  "يزول الا": 1796821922
  },
  "match_glossary": {
   "Steven Bergwijn": 1796663822.1625276,
@@ -801,7 +801,7 @@
   "Moisés Caicedo": 1796735500.1401792,
   "Ezri Konsa": 1796737596.7157595,
   "Jude Bellingham": 1796737596.7157595,
-  "Mikel Arteta": 1796819500.0237038,
+  "Mikel Arteta": 1796821935.2966356,
   "Jassim Stadium": 1796745707.2152898,
   "Sabah Baku": 1796755057.957497,
   "Al-Nassr": 1796754288.3862133,
@@ -958,7 +958,6 @@
   "Real Madrid's": 1796819500.0237038
  },
  "parent_en": {
-  "394870": "Sabah 2-2 Villarreal",
   "394871": "Steff Solveit",
   "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2.",
   "394873": "Kamal's second goal of the morning",
@@ -1157,15 +1156,10 @@
   "395176": "Raphinha hits historic Barcelona milestone • Raphinha becomes the first Barcelona player to score 26 goals or more across all competitions i",
   "395177": "Bayern Munich suffer historic Champions League defeat  • Bayern Munich have lost a home Champions League match against a team from outside t",
   "395179": "Christian Eriksen announces retirement  • Christian Eriksen has retired from football.",
-  "395180": "Arteta praises Real Madrid under Mourinho  • Mikel Arteta believes José Mourinho has rebuilt Real Madrid's identity and put them top of the "
+  "395180": "Arteta praises Real Madrid under Mourinho  • Mikel Arteta believes José Mourinho has rebuilt Real Madrid's identity and put them top of the ",
+  "395181": "Mikel Arteta reflects on Champions League final defeat  • Mikel Arteta admitted that losing the Champions League final on penalties left a d"
  },
  "sent_recent": {
-  "394877": {
-   "msg_id": 18280,
-   "is_media": false,
-   "src_hash": "92a40b2896a2",
-   "body_hash": "bb0fae9188b3"
-  },
   "394878": {
    "msg_id": 18281,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "4c3a972f18b4",
    "body_hash": "599d55d648ad"
+  },
+  "395181": {
+   "msg_id": 18501,
+   "is_media": true,
+   "src_hash": "862cf305d5b5",
+   "body_hash": "8bed7f41ace3"
   }
  },
  "daily_clubs": {
