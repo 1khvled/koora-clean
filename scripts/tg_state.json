@@ -1,8 +1,6 @@
 {
- "offside": 395181,
+ "offside": 395182,
  "seen": [
-  "405d87dd79c4",
-  "da2306d3fb05",
   "9bcc985bb70c",
   "0d63e8151699",
   "ec37adf4c8bb",
@@ -300,13 +298,14 @@
   "4c3a972f18b4",
   "599d55d648ad",
   "862cf305d5b5",
-  "8bed7f41ace3"
+  "8bed7f41ace3",
+  "3bc1c85ab824",
+  "ba0beb383e68"
  ],
  "seo_msg": 18482,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394878": 18281,
   "394880": 18282,
   "394881": 18283,
   "394882": 18284,
@@ -505,7 +504,8 @@
   "395177": 18495,
   "395179": 18498,
   "395180": 18500,
-  "395181": 18501
+  "395181": 18501,
+  "395182": 18502
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 20,
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البير": 1796764917,
-  "ايك اثيينا": 1796764894,
   "باريش يلماز": 1796764894,
   "اثيينا": 1796764894,
   "يلماز": 1796764894,
@@ -753,10 +751,11 @@
   "اوروبا بركلات": 1796821922,
   "الترجيح تركت": 1796821922,
   "بداخلي الما": 1796821922,
-  "يزول الا": 1796821922
+  "يزول الا": 1796821922,
+  "سولي توكز": 1796823999,
+  "يراقب": 1796823999
  },
  "match_glossary": {
-  "Steven Bergwijn": 1796663822.1625276,
   "George Ilenikhena": 1796663822.1625276,
   "Alex Cuadado": 1796664526.0665903,
   "Riyad Mahrez": 1796664526.0665903,
@@ -918,7 +917,7 @@
   "Facing Manchester City": 1796766077.6212287,
   "Willian Pacho": 1796767467.3982773,
   "Johann Zamambi": 1796767467.3982773,
-  "Manchester United": 1796770320.519863,
+  "Manchester United": 1796824012.4534016,
   "Champions League Matchday": 1796767458.8740861,
   "Riddles Paco": 1796767458.8740861,
   "Bryan Gruda": 1796767458.8740861,
@@ -955,10 +954,10 @@
   "Christian Eriksen": 1796818002.3479514,
   "Real Madrid": 1796819500.0237038,
   "José Mourinho": 1796819500.0237038,
-  "Real Madrid's": 1796819500.0237038
+  "Real Madrid's": 1796819500.0237038,
+  "Jean-Philippe Mateta": 1796824012.4534016
  },
  "parent_en": {
-  "394871": "Steff Solveit",
   "394872": "Steff Solveit equalizer levels it at 2-2  ⚽ Steff Solveit scored the equalizer against Villarreal in the 65th minute to make it 2-2.",
   "394873": "Kamal's second goal of the morning",
   "394874": "Villarreal 3-2  ⚽ Villarreal scored their third goal to lead 3-2.",
@@ -1157,15 +1156,10 @@
   "395177": "Bayern Munich suffer historic Champions League defeat  • Bayern Munich have lost a home Champions League match against a team from outside t",
   "395179": "Christian Eriksen announces retirement  • Christian Eriksen has retired from football.",
   "395180": "Arteta praises Real Madrid under Mourinho  • Mikel Arteta believes José Mourinho has rebuilt Real Madrid's identity and put them top of the ",
-  "395181": "Mikel Arteta reflects on Champions League final defeat  • Mikel Arteta admitted that losing the Champions League final on penalties left a d"
+  "395181": "Mikel Arteta reflects on Champions League final defeat  • Mikel Arteta admitted that losing the Champions League final on penalties left a d",
+  "395182": "Manchester United track Jean-Philippe Mateta"
  },
  "sent_recent": {
-  "394878": {
-   "msg_id": 18281,
-   "is_media": false,
-   "src_hash": "bccbc7277d53",
-   "body_hash": "5244130c1a41"
-  },
   "394880": {
    "msg_id": 18282,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "862cf305d5b5",
    "body_hash": "8bed7f41ace3"
+  },
+  "395182": {
+   "msg_id": 18502,
+   "is_media": true,
+   "src_hash": "3bc1c85ab824",
+   "body_hash": "ba0beb383e68"
   }
  },
  "daily_clubs": {
