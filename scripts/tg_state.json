@@ -1,14 +1,6 @@
 {
- "offside": 395511,
+ "offside": 395515,
  "seen": [
-  "90c2417d954d",
-  "e227de64fd9c",
-  "38d89b3c9cd6",
-  "5f6d3c28b9e4",
-  "740a7595ec21",
-  "aa45b82ff5aa",
-  "e91b141feb33",
-  "c02ac7cc058a",
   "e8f73e0b928d",
   "fc60ca1397cc",
   "cee15bc8721c",
@@ -300,16 +292,20 @@
   "abd75fd0eff3",
   "5aecc40a27de",
   "e729574f85ce",
-  "de0ce2397b87"
+  "de0ce2397b87",
+  "b1fc3c175e18",
+  "04b1a0177bda",
+  "f8050a406a5b",
+  "ce2cda3a05db",
+  "da68e9ae3423",
+  "2d21c2c5e822",
+  "5952639d404f",
+  "5bc78883b165"
  ],
  "seo_msg": 18757,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395227": 18548,
-  "395228": 18549,
-  "395230": 18550,
-  "395231": 18551,
   "395233": 18552,
   "395234": 18553,
   "395235": 18554,
@@ -505,7 +501,11 @@
   "395508": 18762,
   "395509": 18763,
   "395510": 18764,
-  "395511": 18765
+  "395511": 18765,
+  "395512": 18766,
+  "395513": 18767,
+  "395514": 18768,
+  "395515": 18769
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 46,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,28 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كبيره ديوماندي": 1796851321,
-  "وساليبا": 1796851321,
-  "كبيره": 1796851321,
-  "القايم يحرم": 1796853907,
-  "الايفوواري": 1796851284,
-  "كالافيوري وميرينو": 1796851914,
-  "كالافيوري": 1796853411,
-  "وميرينو": 1796851914,
-  "قادمان": 1796851914,
-  "رايع امام": 1796851855,
-  "اعاده": 1796854351,
-  "تزوليس ماذا": 1796851653,
-  "تزوليس": 1796851653,
-  "اهدرر": 1796851653,
-  "تدخل خرافي": 1796851641,
-  "خرافي": 1796853796,
-  "بروسيا": 1796851637,
-  "اندريا بولاتوفيتش": 1796851600,
-  "اندريا": 1796851600,
-  "بولاتوفيتش": 1796851600,
-  "الدقيقه": 1796851580,
-  "لانس الرابع": 1796852456,
   "فرصه خطيره": 1796852409,
   "خطيره": 1796852409,
   "كاد الخامس": 1796852403,
@@ -660,7 +638,7 @@
   "والمتصدر": 1796854347,
   "ماكسيميليان بيير": 1796854333,
   "فابيو سيلفا": 1796854333,
-  "دوري ابطال": 1796855611,
+  "دوري ابطال": 1796855833,
   "الجوله السادسه": 1796854333,
   "نهايه": 1796854333,
   "ماكسيميليان": 1796854298,
@@ -696,7 +674,7 @@
   "اوروبا امام": 1796854900,
   "فريق اسباني": 1796854900,
   "منذ توليه": 1796854900,
-  "بعدما حقق": 1796854900,
+  "بعدما حقق": 1796855833,
   "مستوي كيليان": 1796854894,
   "يعد يفاجينا": 1796854894,
   "يمكن ايقافه": 1796854894,
@@ -753,11 +731,31 @@
   "اخر مره": 1796855546,
   "استقبل فيها": 1796855546,
   "كانت امام": 1796855546,
-  "حينها كان": 1796855546
+  "حينها كان": 1796855546,
+  "يضمن تاهله": 1796855833,
+  "ضمن انهاء": 1796855833,
+  "ضمن اول": 1796855833,
+  "خمسه مراكز": 1796855833,
+  "قضيت الاسبوع": 1796855828,
+  "باكمله اشاهد": 1796855828,
+  "الركلات الحره": 1796855828,
+  "التي سجلها": 1796855828,
+  "كنا عازمين": 1796855828,
+  "بكل تاكيد": 1796855828,
+  "تصله مخالفه": 1796855818,
+  "المديريه العامه": 1796855818,
+  "للمرور بسبب": 1796855818,
+  "تجاوز السرعه": 1796855818,
+  "يتغزل": 1796855818,
+  "المحتمل": 1796855818,
+  "اشكر لاعبي": 1796855806,
+  "لان هذه": 1796855806,
+  "كانت مباراتي": 1796855806,
+  "وبفضلهم تمكنا": 1796855806,
+  "تحقيق الفوز": 1796855806,
+  "لاعبي": 1796855806
  },
  "match_glossary": {
-  "Marc Cucurella": 1796756244.544499,
-  "Eduard Spertsyan": 1796761340.9565532,
   "Ivan Toney": 1796761427.9167736,
   "Steff Solveit": 1796757170.6621501,
   "Gianni Stensnes": 1796759622.873253,
@@ -844,7 +842,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796854895.8353658,
+  "Kylian Mbappé": 1796855820.3239365,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -858,8 +856,8 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796855612.4564655,
-  "José Mourinho": 1796855617.169932,
+  "Real Madrid": 1796855835.9902906,
+  "José Mourinho": 1796855814.8184829,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796845326.7169008,
@@ -915,7 +913,7 @@
   "Viktor Gyökeres": 1796849980.6502643,
   "Mikel Arteta": 1796854901.4675968,
   "Cristiano Ronaldo": 1796850140.8066878,
-  "Jude Bellingham": 1796852447.8471355,
+  "Jude Bellingham": 1796855829.5014796,
   "Dean Huijsen": 1796850130.5147264,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
@@ -955,13 +953,11 @@
   "Aurélien Tchouaméni": 1796854895.8353658,
   "Arsenal Champions League": 1796855612.4564655,
   "Manchester City": 1796855612.4564655,
-  "Bernardo Silva": 1796855555.483494
+  "Bernardo Silva": 1796855555.483494,
+  "Los Blancos": 1796855835.9902906,
+  "Declan Rice's": 1796855829.5014796
  },
  "parent_en": {
-  "395213": "Bernal sent off for Real Betis",
-  "395214": "VAR review results in yellow card",
-  "395215": "Real Betis 0-0 Como  • Real Betis and Como drew 0-0 in the Champions League.",
-  "395216": "Bernal challenge on Nico Paz",
   "395217": "Marlon Gomez named man of the match",
   "395218": "Nico Paz stars as man of the match  • Nico Paz earned man-of-the-match honors with a brilliant display.",
   "395219": "⚽️🔥",
@@ -1157,33 +1153,13 @@
   "395508": "José Mourinho on Arsenal tactics  • José Mourinho noted that Arsenal pressed high and man-marked tightly, but admitted they did not expect s",
   "395509": "José Mourinho praises player response • José Mourinho stated he could not find a single negative thing to say about his players after their ",
   "395510": "Real Madrid ends two Arsenal Champions League records  • Arsenal's 20-match unbeaten run (14 wins, 6 draws), the third-longest in competitio",
-  "395511": "José Mourinho explains lack of substitutions  • José Mourinho explained that he chose not to make substitutions unless forced by physical is"
+  "395511": "José Mourinho explains lack of substitutions  • José Mourinho explained that he chose not to make substitutions unless forced by physical is",
+  "395512": "José Mourinho reaches milestone win with Real Madrid  • José Mourinho thanked his players after securing a win in his 200th match in charge ",
+  "395513": "Real Madrid heaps praise on Kylian Mbappé  • Real Madrid joked that Kylian Mbappé might get a speeding ticket from traffic police for exceed",
+  "395514": "Jude Bellingham on free-kick revenge  • Jude Bellingham revealed he spent the entire week watching Declan Rice's free-kicks against them fro",
+  "395515": "Real Madrid seal Champions League last-16 spot  • Real Madrid secured a top-five league phase finish with a perfect record from their openin"
  },
  "sent_recent": {
-  "395227": {
-   "msg_id": 18548,
-   "is_media": true,
-   "src_hash": "519a9b1cdda6",
-   "body_hash": "c955575a5d68"
-  },
-  "395228": {
-   "msg_id": 18549,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395230": {
-   "msg_id": 18550,
-   "is_media": true,
-   "src_hash": "46a0eba42771",
-   "body_hash": "9f08ee0b41dc"
-  },
-  "395231": {
-   "msg_id": 18551,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395233": {
    "msg_id": 18552,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "e729574f85ce",
    "body_hash": "de0ce2397b87"
+  },
+  "395512": {
+   "msg_id": 18766,
+   "is_media": true,
+   "src_hash": "b1fc3c175e18",
+   "body_hash": "04b1a0177bda"
+  },
+  "395513": {
+   "msg_id": 18767,
+   "is_media": true,
+   "src_hash": "f8050a406a5b",
+   "body_hash": "ce2cda3a05db"
+  },
+  "395514": {
+   "msg_id": 18768,
+   "is_media": true,
+   "src_hash": "da68e9ae3423",
+   "body_hash": "2d21c2c5e822"
+  },
+  "395515": {
+   "msg_id": 18769,
+   "is_media": true,
+   "src_hash": "5952639d404f",
+   "body_hash": "5bc78883b165"
   }
  },
  "daily_clubs": {
