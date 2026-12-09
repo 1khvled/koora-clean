@@ -1,10 +1,6 @@
 {
- "offside": 395210,
+ "offside": 395212,
  "seen": [
-  "150529c981f0",
-  "c535bd3d1cac",
-  "3849f0f649ae",
-  "e05d103720a0",
   "36aff5ef300f",
   "d0a4f4a7ad19",
   "7158fd3e98bc",
@@ -300,14 +296,16 @@
   "004fef1697ca",
   "2faf446796e3",
   "3222955c2fae",
-  "1cbcdf2eb2bb"
+  "1cbcdf2eb2bb",
+  "9c4873d39f0f",
+  "f3e5e2e7da80",
+  "f96b5c358703",
+  "74b040631d9b"
  ],
  "seo_msg": 18524,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394907": 18311,
-  "394908": 18312,
   "394910": 18313,
   "394912": 18314,
   "394915": 18315,
@@ -505,7 +503,9 @@
   "395207": 18530,
   "395208": 18531,
   "395209": 18532,
-  "395210": 18533
+  "395210": 18533,
+  "395211": 18534,
+  "395212": 18535
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 40,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
+   "ok": 20,
    "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست فيتينيا": 1796766736,
-  "باتشو": 1796766736,
-  "سهله ريان": 1796766694,
-  "نهايه المباراه": 1796768196,
-  "برايان غرودا": 1796768214,
-  "ايدن هيفن": 1796767410,
   "يضيع انفراد": 1796767410,
   "انفراد": 1796767410,
   "المباراه": 1796842027,
@@ -706,12 +700,12 @@
   "سيعتمد علي": 1796838395,
   "جاهزا للمشاركه": 1796838395,
   "فقد يبدا": 1796838395,
-  "دوري ابطال": 1796841219,
-  "الجوله السادسه": 1796841219,
+  "دوري ابطال": 1796844989,
+  "الجوله السادسه": 1796844989,
   "نهايه": 1796841219,
   "ابطال": 1796841219,
   "اوروبا": 1796841219,
-  "شاختار دونيتسك": 1796843240,
+  "شاختار دونيتسك": 1796844989,
   "الجوله": 1796841210,
   "لمواجهه": 1796842418,
   "التشكيله الرسميه": 1796842418,
@@ -736,8 +730,8 @@
   "التكتيكي": 1796842591,
   "شاختار": 1796843240,
   "سلوفان براتيسلافا": 1796843240,
-  "مارلون غوميز": 1796843240,
-  "يهور نازارينا": 1796842932,
+  "مارلون غوميز": 1796844989,
+  "يهور نازارينا": 1796844989,
   "دونيتسك": 1796843240,
   "سلوفان براتسيلافا": 1796843230,
   "اسيست نازارينا": 1796842894,
@@ -753,11 +747,15 @@
   "وجيزه للتحدث": 1796844686,
   "تيري هنري": 1796844686,
   "عمليات": 1796844686,
-  "الاحماء": 1796844686
+  "الاحماء": 1796844686,
+  "اردا توران": 1796845018,
+  "ينتصر علي": 1796845018,
+  "يايا توريه": 1796845018,
+  "ليالي الابطال": 1796845018,
+  "توران": 1796845018,
+  "ينتصر": 1796845018
  },
  "match_glossary": {
-  "Mohammed Kamara": 1796668131.4980335,
-  "Yousef Abdulreszak": 1796668123.6878927,
   "Hashim Ali": 1796668123.6878927,
   "Yousef Abdulrahman": 1796668092.8000185,
   "Abbas Fawzi": 1796669214.4735703,
@@ -940,26 +938,26 @@
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796841216.0688648,
   "Slovan Bratislava": 1796843262.1778245,
-  "Shakhtar Donetsk": 1796843262.1778245,
+  "Shakhtar Donetsk": 1796845006.6610887,
   "Vinícius Júnior": 1796838403.4965603,
   "Kylian Mbappé's": 1796838403.4965603,
   "Ali Muhammad Ali": 1796838426.1174903,
-  "Alisson Santana": 1796841219.9833841,
-  "Pedro Henrique": 1796841219.9833841,
+  "Alisson Santana": 1796845006.6610887,
+  "Pedro Henrique": 1796845006.6610887,
   "Declan Rice": 1796842038.9099298,
   "Atlético Madrid": 1796842419.9240634,
   "Borussia Dortmund": 1796842349.0803232,
   "Inter Milan": 1796842349.0803232,
   "Rodrygo Riquelme": 1796842604.6169837,
-  "Marlon Gomez": 1796843262.1778245,
-  "Yahor Nazaryna": 1796842961.212918,
-  "Luka Mirlis": 1796843262.1778245,
+  "Marlon Gomez": 1796845006.6610887,
+  "Yahor Nazaryna": 1796845006.6610887,
+  "Luka Mirlis": 1796845006.6610887,
   "Mirlind Emini": 1796843235.3180313,
-  "Thierry Henry": 1796844698.675982
+  "Thierry Henry": 1796844698.675982,
+  "Arda Turan": 1796845018.8569803,
+  "Yaya Toure": 1796845018.8569803
  },
  "parent_en": {
-  "394900": "Villarreal seal 4-2 win against Sabah  • ⚽️ Fourth goal for Villarreal against Sabah in the 90+5th minute to make it 4-2, scored by George M",
-  "394901": "Full Villarreal fourth goal replay",
   "394902": "Villarreal secure victory over Qarabag FK  • Villarreal 4-2 Qarabag FK. ⚽ Ayoze Pérez scored, assisted by Nicolas Pépé. ⚽ Ayoze Pérez scored",
   "394903": "Pape Gueye named man of the match",
   "394904": "Zlatko Tripic named man of the match",
@@ -1157,21 +1155,11 @@
   "395207": "Shakhtar Donetsk 2-0 Slovan Bratislava  ⚽ Marlon Gomez scored, assisted by Yahor Nazaryna (55').",
   "395208": "Shakhtar 3-0 Slovan Bratislava  ⚽️ Shakhtar scored their third goal against Slovan Bratislava [3-0]. ⚽️ Mirlind Emini scored, assisted by Ma",
   "395209": "Shakhtar Donetsk extend lead against Slovan Bratislava  • Shakhtar Donetsk scored their third goal in the 59th minute to lead Slovan Bratisl",
-  "395210": "Mbappé pauses warm-up to chat with Thierry Henry  • Mbappé briefly halted his warm-up to speak with Thierry Henry at the stadium."
+  "395210": "Mbappé pauses warm-up to chat with Thierry Henry  • Mbappé briefly halted his warm-up to speak with Thierry Henry at the stadium.",
+  "395211": "Shakhtar Donetsk cruise to victory in Champions League  • Shakhtar Donetsk beat Bratislava 3-0 in the Champions League. ⚽ Alisson Santana sc",
+  "395212": "Arda Turan comes out on top against Yaya Toure in Champions League action  • Arda Turan defeated Yaya Toure in a Champions League match."
  },
  "sent_recent": {
-  "394907": {
-   "msg_id": 18311,
-   "is_media": true,
-   "src_hash": "7bb6f6242a59",
-   "body_hash": "d17f5b2904d7"
-  },
-  "394908": {
-   "msg_id": 18312,
-   "is_media": true,
-   "src_hash": "a230add9762e",
-   "body_hash": "83412f086950"
-  },
   "394910": {
    "msg_id": 18313,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "3222955c2fae",
    "body_hash": "1cbcdf2eb2bb"
+  },
+  "395211": {
+   "msg_id": 18534,
+   "is_media": true,
+   "src_hash": "9c4873d39f0f",
+   "body_hash": "f3e5e2e7da80"
+  },
+  "395212": {
+   "msg_id": 18535,
+   "is_media": false,
+   "src_hash": "f96b5c358703",
+   "body_hash": "74b040631d9b"
   }
  },
  "daily_clubs": {
