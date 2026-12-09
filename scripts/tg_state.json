@@ -1,12 +1,6 @@
 {
- "offside": 395230,
+ "offside": 395235,
  "seen": [
-  "30003349c0d9",
-  "54ef79597ed2",
-  "5bc9f066f49b",
-  "e70eb053346d",
-  "fb66d9296d74",
-  "96d881e477c4",
   "32c0c8133182",
   "c5834cfa24ae",
   "61ed5fe6da90",
@@ -300,16 +294,18 @@
   "519a9b1cdda6",
   "c955575a5d68",
   "46a0eba42771",
-  "9f08ee0b41dc"
+  "9f08ee0b41dc",
+  "7e31cd0e66fa",
+  "c5f4773e79dc",
+  "2dbc006a6621",
+  "adf2b05ac323",
+  "fd9f66dfa628",
+  "827509ee648e"
  ],
  "seo_msg": 18546,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "394927": 18326,
-  "394928": 18327,
-  "394929": 18330,
-  "394930": 18331,
   "394931": 18332,
   "394932": 18333,
   "394933": 18334,
@@ -505,7 +501,11 @@
   "395224": 18545,
   "395227": 18548,
   "395228": 18549,
-  "395230": 18550
+  "395230": 18550,
+  "395231": 18551,
+  "395233": 18552,
+  "395234": 18553,
+  "395235": 18554
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 43,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,19 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتعرض": 1796768409,
-  "هزيمه": 1796768409,
-  "اعاده لقطه": 1796768347,
-  "دفع لازاروس": 1796768347,
-  "روتا لاوكان": 1796768347,
-  "لازاروس": 1796768347,
-  "لاوكان": 1796768347,
-  "زيني سيلفادور": 1796768336,
-  "سيلفادور": 1796768336,
-  "ماريو هيرموسو": 1796768331,
-  "ماريو": 1796768331,
-  "هيرموسو": 1796768331,
-  "بينوت بادياشيل": 1796768327,
   "بينوت": 1796768327,
   "بادياشيل": 1796768327,
   "جون ماكغين": 1796768322,
@@ -612,7 +599,7 @@
   "وتعرض لهزيمتين": 1796769384,
   "كلتاهما امام": 1796769384,
   "لويس سواريز": 1796769710,
-  "اللاعبين": 1796769710,
+  "اللاعبين": 1796846485,
   "تسجيلا": 1796769710,
   "للمره الاولي": 1796769986,
   "زيارات متتاليه": 1796769986,
@@ -635,7 +622,7 @@
   "خارج الدوريات": 1796770912,
   "الاوروبيه الخمسه": 1796770912,
   "لاعب يسجل": 1796770896,
-  "جميع المسابقات": 1796770896,
+  "جميع المسابقات": 1796846509,
   "خلال اول": 1796770896,
   "موسم منذ": 1796770896,
   "المسابقات": 1796770896,
@@ -669,8 +656,8 @@
   "سيعتمد علي": 1796838395,
   "جاهزا للمشاركه": 1796838395,
   "فقد يبدا": 1796838395,
-  "دوري ابطال": 1796846196,
-  "الجوله السادسه": 1796845325,
+  "دوري ابطال": 1796846520,
+  "الجوله السادسه": 1796846520,
   "نهايه": 1796845325,
   "ابطال": 1796845325,
   "اوروبا": 1796841219,
@@ -753,13 +740,22 @@
   "الانديه الاسبانيه": 1796846196,
   "نسبه انتصارات": 1796846196,
   "التدريبي": 1796846196,
-  "الانديه": 1796846196
+  "الانديه": 1796846196,
+  "بدايه المباريات": 1796846520,
+  "حسن العيدروس": 1796846520,
+  "خليل البلوشي": 1796846520,
+  "سيغنال ايدونا": 1796846520,
+  "ريو نغوموها": 1796846509,
+  "اصغر لاعب": 1796846509,
+  "نغوموها": 1796846509,
+  "تاريخ": 1796846509,
+  "يشارك": 1796846509,
+  "دخول اللاعبين": 1796846485,
+  "الي ارضيه": 1796846485,
+  "ارضيه": 1796846485,
+  "الامارات": 1796846485
  },
  "match_glossary": {
-  "Mohamed Jawad": 1796669214.4735703,
-  "Akram Afif": 1796682465.6668324,
-  "Roberto Firmino": 1796670121.2180111,
-  "Yousuf Abdulrazzaq": 1796670153.0604131,
   "Paulo Otávio": 1796670153.0604131,
   "Mostafa Meshaal": 1796670121.2180111,
   "Third Round Draw": 1796670448.7602646,
@@ -929,7 +925,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796845919.706564,
+  "Real Madrid": 1796846521.56529,
   "José Mourinho": 1796838403.4965603,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -943,8 +939,8 @@
   "Pedro Henrique": 1796845006.6610887,
   "Declan Rice": 1796845919.706564,
   "Atlético Madrid": 1796842419.9240634,
-  "Borussia Dortmund": 1796842349.0803232,
-  "Inter Milan": 1796842349.0803232,
+  "Borussia Dortmund": 1796846521.56529,
+  "Inter Milan": 1796846521.56529,
   "Rodrygo Riquelme": 1796842604.6169837,
   "Marlon Gomez": 1796845655.2550118,
   "Yahor Nazaryna": 1796845006.6610887,
@@ -955,12 +951,13 @@
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
   "Jude Bellingham's": 1796845919.706564,
-  "Mikel Arteta's": 1796846212.2906184
+  "Mikel Arteta's": 1796846212.2906184,
+  "Emirates Stadium": 1796846521.56529,
+  "Issam Chaouali": 1796846521.56529,
+  "Hassan Al-Idaroos": 1796846521.56529,
+  "Rio Ngumoha": 1796846511.2947743
  },
  "parent_en": {
-  "394921": "Gordon shot saved by Donnarumma",
-  "394923": "Barça close to the opener",
-  "394924": "Barcelona corner",
   "394925": "Raphinha corner cleared by Gvardiol  • Raphinha took the set-piece, but Gvardiol cleared it away.",
   "394926": "Gordon nearly scores",
   "394927": "Bayern Munich opening goal  • Bayern Munich scored their first goal.",
@@ -1157,33 +1154,12 @@
   "395224": "⚽️🔥",
   "395227": "Mikel Arteta's unbeaten Champions League record against Spanish sides  • Mikel Arteta has managed 9 games against Spanish clubs in the Champ",
   "395228": "🤩⚡️",
-  "395230": "Mikel Arteta confident ahead of midfield battle  • Mikel Arteta said: \"We will win the midfield battle today without a doubt.\""
+  "395230": "Mikel Arteta confident ahead of midfield battle  • Mikel Arteta said: \"We will win the midfield battle today without a doubt.\"",
+  "395233": "Players walk out at Emirates Stadium  • The players take to the pitch at Emirates Stadium.",
+  "395234": "Rio Ngumoha reaches milestone for Liverpool  • Rio Ngumoha, aged 18 years and 102 days, becomes the youngest player in Liverpool history to ",
+  "395235": "Champions League matchday six kickoff details  • Arsenal face Real Madrid at Emirates Stadium, broadcast on beIN SPORTS 1 with commentary by"
  },
  "sent_recent": {
-  "394927": {
-   "msg_id": 18326,
-   "is_media": true,
-   "src_hash": "d90d92ebd332",
-   "body_hash": "de1991d69961"
-  },
-  "394928": {
-   "msg_id": 18327,
-   "is_media": false,
-   "src_hash": "5877db511604",
-   "body_hash": "5ac01766b175"
-  },
-  "394929": {
-   "msg_id": 18330,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "394930": {
-   "msg_id": 18331,
-   "is_media": true,
-   "src_hash": "141074804249",
-   "body_hash": "598601d668fa"
-  },
   "394931": {
    "msg_id": 18332,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "46a0eba42771",
    "body_hash": "9f08ee0b41dc"
+  },
+  "395231": {
+   "msg_id": 18551,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395233": {
+   "msg_id": 18552,
+   "is_media": false,
+   "src_hash": "7e31cd0e66fa",
+   "body_hash": "c5f4773e79dc"
+  },
+  "395234": {
+   "msg_id": 18553,
+   "is_media": true,
+   "src_hash": "2dbc006a6621",
+   "body_hash": "adf2b05ac323"
+  },
+  "395235": {
+   "msg_id": 18554,
+   "is_media": true,
+   "src_hash": "fd9f66dfa628",
+   "body_hash": "827509ee648e"
   }
  },
  "daily_clubs": {
