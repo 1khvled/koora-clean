@@ -1,18 +1,6 @@
 {
- "offside": 395607,
+ "offside": 395613,
  "seen": [
-  "7e97ec672afe",
-  "8a8f0117b86a",
-  "d6462f5ae063",
-  "4272fb0a327a",
-  "8df009213922",
-  "f82e9787b584",
-  "702774bf0527",
-  "65369175d337",
-  "fbd150f405e6",
-  "73a2a7c7b86e",
-  "d013bf4b05c5",
-  "d10705c58730",
   "4e107e0e3f07",
   "ed0194015eee",
   "79beb36e79ad",
@@ -300,18 +288,24 @@
   "4615881e3d72",
   "ce40b0775e71",
   "00252cef6f5a",
-  "b13cabe2b5aa"
+  "b13cabe2b5aa",
+  "7eccbada18ea",
+  "4ae7848af21e",
+  "1c5aac551a1e",
+  "2955f81a11fc",
+  "8269d776b849",
+  "982237bcbef8",
+  "c6544ac14faa",
+  "b6337e97ef07",
+  "1b83554ac18b",
+  "a85fe3738a2b",
+  "43cf425159af",
+  "31358dd6fc0a"
  ],
  "seo_msg": 18851,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395360": 18644,
-  "395361": 18645,
-  "395362": 18646,
-  "395363": 18647,
-  "395364": 18648,
-  "395365": 18649,
   "395366": 18650,
   "395367": 18651,
   "395368": 18652,
@@ -505,7 +499,13 @@
   "395604": 18861,
   "395605": 18862,
   "395606": 18863,
-  "395607": 18864
+  "395607": 18864,
+  "395608": 18865,
+  "395609": 18866,
+  "395610": 18867,
+  "395611": 18868,
+  "395612": 18869,
+  "395613": 18870
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 13
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
@@ -554,19 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ذلك بفريقي": 1796862078,
-  "كره القدم": 1796862078,
-  "احيانا تدخل": 1796862078,
-  "التسديدات الشباك": 1796862078,
-  "نتوقع منه": 1796862433,
-  "لدرجه اننا": 1796862433,
-  "ننسي احيانا": 1796862433,
-  "ننظر الي": 1796862433,
-  "الطريقه التي": 1796862433,
-  "الامارات ونست": 1796863884,
-  "دين هاوسن": 1796863884,
-  "حافله": 1796863884,
-  "غادرت": 1796863884,
   "الامارات": 1796863884,
   "هاوسن": 1796863884,
   "يعلن تجديد": 1796899894,
@@ -638,16 +625,16 @@
   "يعود القايد": 1796918562,
   "تشكيله الاسبوع": 1796918804,
   "ورسميا": 1796918804,
-  "تشكيله": 1796920642,
-  "تشكيله الفريقين": 1796920642,
-  "الفريقين": 1796920642,
-  "الرسميه": 1796920642,
+  "تشكيله": 1796928726,
+  "تشكيله الفريقين": 1796928726,
+  "الفريقين": 1796928726,
+  "الرسميه": 1796928726,
   "جاغيلونيا بياليستوك": 1796920642,
   "جاغيلونيا": 1796920642,
   "سيلتا فيغو": 1796927835,
   "اولمبيك": 1796926908,
   "طرابزون سبور": 1796927848,
-  "طرابزون": 1796927812,
+  "طرابزون": 1796928743,
   "بيرس مورغان": 1796922510,
   "كطفل مدلل": 1796922510,
   "مورغان": 1796922510,
@@ -743,7 +730,7 @@
   "نهايه": 1796928206,
   "بول اونواتشو": 1796927848,
   "الموتمر": 1796927848,
-  "الاوروبي": 1796928206,
+  "الاوروبي": 1796928738,
   "الجوله": 1796928206,
   "نيكولاس غونزاليس": 1796927843,
   "السادسه": 1796927843,
@@ -753,11 +740,22 @@
   "كاجيتان شميت": 1796928221,
   "كاجيتان": 1796928221,
   "الجوله السادسه": 1796928206,
-  "كاييتان شميت": 1796928206
+  "كاييتان شميت": 1796928206,
+  "بين شوطي": 1796928743,
+  "مباراه طرابزون": 1796928743,
+  "سبور ويابلونيتس": 1796928743,
+  "مباراه": 1796928743,
+  "ويابلونيتس": 1796928743,
+  "والموتمر بالتتابع": 1796928738,
+  "بدايه": 1796928738,
+  "لمباريات": 1796928738,
+  "والموتمر": 1796928738,
+  "بالتتابع": 1796928738,
+  "فيكتوريا بلزن": 1796928717,
+  "فيكتوريا": 1796928717,
+  "بشكتاش": 1796928686
  },
  "match_glossary": {
-  "Bryan Gruda": 1796767458.8740861,
-  "Aiden Heaven": 1796767449.1225045,
   "Erling Haaland": 1796854634.0844505,
   "Barış Alper Yılmaz": 1796767929.5563493,
   "Zini Salvador": 1796768336.979929,
@@ -931,7 +929,7 @@
   "Toni Kroos": 1796924814.9226804,
   "Kuluu Muwany": 1796925117.5345328,
   "Chif Ekhator": 1796925111.2652142,
-  "Conference League": 1796925107.734833,
+  "Conference League": 1796928739.1195796,
   "The Europa Conference": 1796925107.734833,
   "League Round": 1796925107.734833,
   "Papara Park": 1796925107.734833,
@@ -952,18 +950,14 @@
   "Randal Kolo Muani": 1796927845.3831127,
   "Jeff Ekhator": 1796927845.3831127,
   "Kacper Szymanski": 1796928214.305883,
-  "Mohamed Salah": 1796927851.8716483,
+  "Mohamed Salah": 1796928743.8374689,
   "Jagiellonia Bialystok's": 1796928243.608931,
   "Kajetan Schmid": 1796928243.608931,
-  "Ousmane Sow": 1796928214.305883
+  "Ousmane Sow": 1796928214.305883,
+  "Viktoria Plzeň": 1796928718.738498,
+  "Bayer Leverkusen": 1796928693.1054935
  },
  "parent_en": {
-  "395355": "Half-time in the Champions League  • Inter Milan lead Borussia Dortmund 1-0 at the break ⚽ Federico Dimarco scored, assisted by Lautaro Mart",
-  "395356": "🚨🇪🇺| End of the first half [UEFA Champions League - Matchday 6]:  • [⚽️] Arsenal 2–4 Real Madrid [⚽️]  🤩⚽️ Martin Ødegaard A️ Myles Lewis-Sk",
-  "395358": "Real Madrid extend lead over Arsenal  • 4th goal for Real Madrid against Arsenal [4-2] in the 45+3rd minute. ⚽ Jude Bellingham scored, assis",
-  "395359": "Kylian Mbappé equals Real Madrid scoring record  • Kylian Mbappé has become the second Real Madrid player to score in 8 consecutive UEFA Cha",
-  "395360": "Full fourth goal for Real Madrid",
-  "395361": "Unwanted defensive record for Arsenal  • Arsenal conceded 4 goals in the first half of a home match in a major European competition for the ",
   "395362": "💀💀💀💀",
   "395363": "Kylian Mbappé hits milestone numbers in Europe  • Kylian Mbappé has scored 30 goals in 31 UEFA Champions League appearances for Real Madrid.",
   "395364": "Second half underway in the Champions League matches • The second half has kicked off across the Champions League fixtures.",
@@ -1157,45 +1151,15 @@
   "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
   "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace.",
   "395606": "Jagiellonia Bialystok lead Crystal Palace 2-1 at the break  ⚽ Ousmane Sow scored, assisted by Kamil Jóźwiak. ⚽ Kacper Szymanski scored a pen",
-  "395607": "Jagiellonia Bialystok's second goal puts them 2-1 up at Crystal Palace  ⚽ Kajetan Schmid scored a penalty in the 45+5'."
+  "395607": "Jagiellonia Bialystok's second goal puts them 2-1 up at Crystal Palace  ⚽ Kajetan Schmid scored a penalty in the 45+5'.",
+  "395608": "Confirmed line-ups for Bayer Leverkusen against Beşiktaş  • Confirmed starting XIs for the match between Bayer Leverkusen and Beşiktaş.",
+  "395609": "Milan and Sunderland starting XIs",
+  "395610": "Official lineups announced for Bournemouth against Viktoria Plzeň",
+  "395611": "Confirmed starting lineups for Brighton and Monaco  • Brighton and Monaco announced their starting XIs.",
+  "395612": "Second half underway in European matches  • The second half has kicked off across the Europa League and Conference League fixtures.",
+  "395613": "Mohamed Salah substituted at half-time  • Mohamed Salah was substituted at half-time in the match between Trabzonspor and Jablonec."
  },
  "sent_recent": {
-  "395360": {
-   "msg_id": 18644,
-   "is_media": true,
-   "src_hash": "0dec985908c5",
-   "body_hash": "09f0b6c73594"
-  },
-  "395361": {
-   "msg_id": 18645,
-   "is_media": true,
-   "src_hash": "931df60f48ea",
-   "body_hash": "eb0aa053f154"
-  },
-  "395362": {
-   "msg_id": 18646,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395363": {
-   "msg_id": 18647,
-   "is_media": true,
-   "src_hash": "08cc8e479f5c",
-   "body_hash": "1fda574c65a6"
-  },
-  "395364": {
-   "msg_id": 18648,
-   "is_media": false,
-   "src_hash": "55eb696ea56a",
-   "body_hash": "e0bfb8721c73"
-  },
-  "395365": {
-   "msg_id": 18649,
-   "is_media": false,
-   "src_hash": "85fbad08339f",
-   "body_hash": "670ebd2ae2fd"
-  },
   "395366": {
    "msg_id": 18650,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "00252cef6f5a",
    "body_hash": "b13cabe2b5aa"
+  },
+  "395608": {
+   "msg_id": 18865,
+   "is_media": true,
+   "src_hash": "7eccbada18ea",
+   "body_hash": "4ae7848af21e"
+  },
+  "395609": {
+   "msg_id": 18866,
+   "is_media": true,
+   "src_hash": "1c5aac551a1e",
+   "body_hash": "2955f81a11fc"
+  },
+  "395610": {
+   "msg_id": 18867,
+   "is_media": true,
+   "src_hash": "8269d776b849",
+   "body_hash": "982237bcbef8"
+  },
+  "395611": {
+   "msg_id": 18868,
+   "is_media": true,
+   "src_hash": "c6544ac14faa",
+   "body_hash": "b6337e97ef07"
+  },
+  "395612": {
+   "msg_id": 18869,
+   "is_media": false,
+   "src_hash": "1b83554ac18b",
+   "body_hash": "a85fe3738a2b"
+  },
+  "395613": {
+   "msg_id": 18870,
+   "is_media": false,
+   "src_hash": "43cf425159af",
+   "body_hash": "31358dd6fc0a"
   }
  },
  "daily_clubs": {
