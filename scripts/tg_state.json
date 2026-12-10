@@ -1,12 +1,6 @@
 {
- "offside": 395579,
+ "offside": 395582,
  "seen": [
-  "ca3d9d453bd5",
-  "65489e62b65e",
-  "84433a02082c",
-  "ee4c27ffdcd6",
-  "333e38f4e164",
-  "6f8ec49de2f7",
   "c5a5bb735f81",
   "bd9abcf84e6e",
   "dfc04b3bf401",
@@ -300,15 +294,18 @@
   "c6c21da2af32",
   "8f554f758ffb",
   "acff8276652c",
-  "14ff587dba1a"
+  "14ff587dba1a",
+  "7e61aada1725",
+  "0f3482843463",
+  "e4f571d4f224",
+  "f5f9262391eb",
+  "071b41215d8b",
+  "0829ffe40748"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395313": 18614,
-  "395314": 18615,
-  "395315": 18616,
   "395316": 18617,
   "395335": 18620,
   "395337": 18621,
@@ -505,7 +502,10 @@
   "395576": 18833,
   "395577": 18834,
   "395578": 18835,
-  "395579": 18836
+  "395579": 18836,
+  "395580": 18837,
+  "395581": 18838,
+  "395582": 18839
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 51,
    "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هذا افضل": 1796857590,
-  "وقت للانضمام": 1796857590,
-  "تاتي الي": 1796857590,
-  "يرد بابتسامه": 1796857590,
-  "ارسنالي": 1796857590,
   "اندوني ايراولا": 1796858496,
   "لدينا مباراه": 1796857903,
   "اخري صعبه": 1796857903,
@@ -753,10 +748,14 @@
   "بدايه المباريات": 1796925091,
   "حسن العيدروس": 1796925091,
   "معلق انجليزي": 1796925091,
-  "رابد جوليستي": 1796925091
+  "رابد جوليستي": 1796925091,
+  "نيكو غونزاليس": 1796925515,
+  "غونزاليس": 1796925515,
+  "نيكولااس جونزاليس": 1796925506,
+  "نيكولااس": 1796925506,
+  "جونزاليس": 1796925506
  },
  "match_glossary": {
-  "Marc Bernal": 1796765882.9420857,
   "Oscar Kubiak": 1796765607.6891708,
   "David Jurasek": 1796765607.6891708,
   "Rico Lewis": 1796765527.7273386,
@@ -955,12 +954,10 @@
   "Mohamed Al-Mabrouki": 1796925107.734833,
   "Europa League Round": 1796925099.3426769,
   "Hassan Al-Aidrous": 1796925099.3426769,
-  "Rapid Arena": 1796925099.3426769
+  "Rapid Arena": 1796925099.3426769,
+  "Nicolás González": 1796925537.723002
  },
  "parent_en": {
-  "395309": "Kylian Mbappé points to the badge",
-  "395310": "Lens double their lead against Bodø/Glimt  • Second goal for Lens against Bodø/Glimt [2-0] ⚽ Ivanović scored, assisted by Tufan.",
-  "395311": "Konsa denies Güler a fourth goal",
   "395312": "Jude Bellingham close call  • Jude Bellingham went close as his effort drifted just past the post.",
   "395313": "The fourth was lost to Madrid at the Emirates Stadium.",
   "395314": "Lens double lead against Bodø/Glimt  • Franjo Ivanović scored the second goal for Lens against Bodø/Glimt in the 34th minute, making it 2-0,",
@@ -1157,27 +1154,12 @@
   "395576": "Europa League Round 6 Kick-Offs  • Olympique Marseille vs Celta Vigo: beIN SPORTS 2, Hassan Al-Aidrous, Velodrome. • *** vs Juventus: beIN S",
   "395577": "Trabzonspor vs Jablonec kicks off in the Conference League  • The Europa Conference League Round 5 match between Trabzonspor and Jablonec is",
   "395578": "Juventus 0-1 ***  ⚽ Chif Ekhator scored the first goal for ***.",
-  "395579": "Kuluu Muwany founded"
+  "395579": "Kuluu Muwany founded",
+  "395580": "Juventus opening goal  • Juventus scored their first goal.",
+  "395581": "Juventus score their second  • Nicolás González scored the second goal for Juventus, making it 0-2.",
+  "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0."
  },
  "sent_recent": {
-  "395313": {
-   "msg_id": 18614,
-   "is_media": false,
-   "src_hash": "a6719254d942",
-   "body_hash": "a95f1f051b82"
-  },
-  "395314": {
-   "msg_id": 18615,
-   "is_media": true,
-   "src_hash": "5ed82ed85a8b",
-   "body_hash": "769c9325ebb6"
-  },
-  "395315": {
-   "msg_id": 18616,
-   "is_media": true,
-   "src_hash": "afcdeb388140",
-   "body_hash": "e9204eaff2ff"
-  },
   "395316": {
    "msg_id": 18617,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "acff8276652c",
    "body_hash": "14ff587dba1a"
+  },
+  "395580": {
+   "msg_id": 18837,
+   "is_media": true,
+   "src_hash": "7e61aada1725",
+   "body_hash": "0f3482843463"
+  },
+  "395581": {
+   "msg_id": 18838,
+   "is_media": false,
+   "src_hash": "e4f571d4f224",
+   "body_hash": "f5f9262391eb"
+  },
+  "395582": {
+   "msg_id": 18839,
+   "is_media": true,
+   "src_hash": "071b41215d8b",
+   "body_hash": "0829ffe40748"
   }
  },
  "daily_clubs": {
