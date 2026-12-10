@@ -1,8 +1,6 @@
 {
- "offside": 395723,
+ "offside": 395724,
  "seen": [
-  "240b68d3158c",
-  "f353c11991e6",
   "3db0798cc9cb",
   "7210e5c69dbb",
   "c7ac98015fb3",
@@ -300,13 +298,14 @@
   "cdb6cd4c4389",
   "af9c7bb9690b",
   "2c4b70f90ee6",
-  "10e0872cefde"
+  "10e0872cefde",
+  "18c604674a3b",
+  "6c01dc087186"
  ],
  "seo_msg": 18967,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395504": 18756,
   "395505": 18759,
   "395506": 18760,
   "395507": 18761,
@@ -505,7 +504,8 @@
   "395717": 18975,
   "395718": 18976,
   "395719": 18977,
-  "395721": 18978
+  "395721": 18978,
+  "395724": 18979
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,52 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 25,
-   "fail": 28
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 6,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 36
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "الفارييز": 1796930211,
-  "نكيتيااه": 1796930202,
-  "ايغور بايشاو": 1796931826,
-  "ايغور": 1796930611,
-  "سيلتاا فيغوو": 1796930589,
-  "ايغوور بايشااو": 1796930589,
   "ايغوور": 1796930589,
   "اعاده": 1796940700,
   "لتصبح النتيجه": 1796931376,
@@ -753,14 +747,15 @@
   "الاوروبي": 1796943393,
   "دوري الموتمر": 1796943385,
   "الاوروبي عقب": 1796943385,
-  "ختام منافسات": 1796943385
+  "ختام منافسات": 1796943385,
+  "الانديه الاسبانيه": 1796944022,
+  "الثمانيه المشاركه": 1796944022,
+  "اوروبيا تنهي": 1796944022,
+  "اسبوعها دون": 1796944022,
+  "للمره الثالثه": 1796944022,
+  "تاريخيا بعد": 1796944022
  },
  "match_glossary": {
-  "Hassan Al-Idaroos": 1796846521.56529,
-  "Rio Ngumoha": 1796846511.2947743,
-  "Ayass Youda": 1796847141.2395327,
-  "Souriheb Diawney": 1796847141.2395327,
-  "Yan Diomandi's": 1796847305.3620667,
   "Yan Diomandi": 1796847653.9867415,
   "Eduardo Camavinga": 1796847305.3620667,
   "Coventry City": 1796853831.4189634,
@@ -823,7 +818,7 @@
   "Historic Porto": 1796854646.0143676,
   "Aurélien Tchouaméni": 1796854895.8353658,
   "Arsenal Champions League": 1796855612.4564655,
-  "Manchester City": 1796855612.4564655,
+  "Manchester City": 1796944027.1809068,
   "Bernardo Silva": 1796855555.483494,
   "Los Blancos": 1796855835.9902906,
   "Declan Rice's": 1796855829.5014796,
@@ -955,10 +950,14 @@
   "Yann Diomandé": 1796941908.4771445,
   "André Onana": 1796942196.4765832,
   "UEFA Europa League": 1796943395.170436,
-  "UEFA Europa Conference": 1796943389.6923456
+  "UEFA Europa Conference": 1796943389.6923456,
+  "Atlético Madrid": 1796944027.1809068,
+  "Real Betis": 1796944027.1809068,
+  "Real Madrid": 1796944027.1809068,
+  "Real Sociedad": 1796944027.1809068,
+  "Inter Klopp Descaldez": 1796944027.1809068
  },
  "parent_en": {
-  "395502": "La Liga leaders defeat Premier League runners-up",
   "395504": "José Mourinho reaches 200th Real Madrid win",
   "395505": "Arsenal's first-half nightmare against Chelsea  • Arsenal conceded 4 goals in the first half against Chelsea for the first time since 2014. ",
   "395506": "Bernardo Silva taunts Arsenal fans  • Bernardo Silva signals his Premier League titles to the Arsenal fans.",
@@ -1157,15 +1156,10 @@
   "395717": "Éli Junior Kroupi among top U20 scorers in Europe's big five leagues  • Since his Bournemouth debut in August 2025, Éli Junior Kroupi ranks ",
   "395718": "André Onana shines in recent run  • André Onana has conceded just 1 goal, kept 5 clean sheets, and made 22 saves across his last 6 matches i",
   "395719": "UEFA Europa Conference League standings  • UEFA Europa Conference League results and standings following the conclusion of matchday 5.",
-  "395721": "Europa League standings after matchday six  • UEFA Europa League results and table following the conclusion of matchday six."
+  "395721": "Europa League standings after matchday six  • UEFA Europa League results and table following the conclusion of matchday six.",
+  "395724": "🚨🚨⚽️ – The eight Spanish clubs competing in European competitions end their week unbeaten, with 5 wins and 3 draws, for the third time in hi"
  },
  "sent_recent": {
-  "395504": {
-   "msg_id": 18756,
-   "is_media": true,
-   "src_hash": "e86503bc6606",
-   "body_hash": "7cfd454928bb"
-  },
   "395505": {
    "msg_id": 18759,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "af9c7bb9690b",
    "body_hash": "2c4b70f90ee6"
+  },
+  "395724": {
+   "msg_id": 18979,
+   "is_media": true,
+   "src_hash": "18c604674a3b",
+   "body_hash": "6c01dc087186"
   }
  },
  "daily_clubs": {
