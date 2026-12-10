@@ -1,8 +1,6 @@
 {
- "offside": 395561,
+ "offside": 395562,
  "seen": [
-  "0b64792e0e4f",
-  "aebd1a9fd797",
   "5d34a86d9cf1",
   "6fd99ae545ad",
   "a384c0ee9efa",
@@ -300,13 +298,14 @@
   "0be044ff60d3",
   "5c26c5bef8fb",
   "7c43969e52b1",
-  "b0ad9439c3b8"
+  "b0ad9439c3b8",
+  "240b68d3158c",
+  "f353c11991e6"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395298": 18599,
   "395299": 18600,
   "395300": 18601,
   "395301": 18602,
@@ -505,7 +504,8 @@
   "395558": 18816,
   "395559": 18817,
   "395560": 18818,
-  "395561": 18819
+  "395561": 18819,
+  "395562": 18820
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 49,
-   "fail": 3
+   "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,15 +526,15 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 7,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جعله يبدو": 1796856402,
-  "كونسا": 1796856402,
-  "سيلعب المباراه": 1796856716,
-  "سيلعب": 1796856716,
-  "القادمه": 1796856716,
-  "تمثل هذه": 1796856712,
   "الليله نقطه": 1796856712,
   "لقد فزنا": 1796856712,
   "لكن عندما": 1796856712,
@@ -753,12 +747,15 @@
   "يريد تجديد": 1796916087,
   "عقد هانسي": 1796916087,
   "حتي عام": 1796916087,
-  "الفريدو": 1796916087
+  "الفريدو": 1796916087,
+  "سيتم تكريم": 1796918562,
+  "تياغو سيلفا": 1796918562,
+  "يوم السبت": 1796918562,
+  "والان وبدعوه": 1796918562,
+  "الرييس ناصر": 1796918562,
+  "يعود القايد": 1796918562
  },
  "match_glossary": {
-  "Hiroki Ito's": 1796760736.3679032,
-  "Alexander Pavlovic": 1796760736.3679032,
-  "Klopp Brouj": 1796767739.2557805,
   "Rasmuss Højlund": 1796761544.7089665,
   "Noa Lang": 1796767739.2557805,
   "Mohammed Abdulrahman": 1796761340.9565532,
@@ -955,10 +952,12 @@
   "Fernando Polo": 1796910147.098442,
   "Al-Nassr": 1796910714.263337,
   "Joshua Kimmich's": 1796910724.8616,
-  "Joan Laporta": 1796916094.5144038
+  "Joan Laporta": 1796916094.5144038,
+  "Thiago Silva": 1796918571.4236362,
+  "Paris Saint-Germain": 1796918571.4236362,
+  "Nasser Al-Khelaifi": 1796918571.4236362
  },
  "parent_en": {
-  "395292": "Third: Madrid",
   "395293": "PSV take the lead against Atlético Madrid  • First goal PSV against Atlético Madrid [0-1] • Grimaldo scored a penalty.",
   "395295": "Mourinho's side hit on a lethal counter to finish with Kylian Mbappé in the net",
   "395296": "Real Madrid extend lead against Arsenal  • Kylian Mbappé scored the third goal for Real Madrid against Arsenal in the 19th minute, assisted ",
@@ -1157,15 +1156,10 @@
   "395558": "Bayern Munich appeal rejected  • Joshua Kimmich's red card appeal was rejected by Bayern Munich, leaving him suspended for three league matc",
   "395559": "Joan Laporta statement on Champions League  • Joan Laporta said: \"God willing, Barcelona will win the Champions League.\"",
   "395560": "Kylian Mbappé wins Champions League Player of the Week",
-  "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031."
+  "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031.",
+  "395562": "Thiago Silva to be honoured at Paris Saint-Germain vs Paris FC  • The former captain returns to the Parc des Princes on Saturday by invitati"
  },
  "sent_recent": {
-  "395298": {
-   "msg_id": 18599,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395299": {
    "msg_id": 18600,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7c43969e52b1",
    "body_hash": "b0ad9439c3b8"
+  },
+  "395562": {
+   "msg_id": 18820,
+   "is_media": true,
+   "src_hash": "240b68d3158c",
+   "body_hash": "f353c11991e6"
   }
  },
  "daily_clubs": {
