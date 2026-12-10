@@ -1,11 +1,6 @@
 {
- "offside": 395626,
+ "offside": 395628,
  "seen": [
-  "224cb82468a4",
-  "d7c6c994c0de",
-  "bdc78d764c6a",
-  "5621a3d7431a",
-  "bce453cf7495",
   "96efc455054d",
   "ae0c569a4e9a",
   "387bf0fde777",
@@ -300,14 +295,17 @@
   "e43233d48dac",
   "e69b08259d11",
   "4e84889f431c",
-  "0785c3212714"
+  "0785c3212714",
+  "02a96e14d351",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd",
+  "5a299e4cf437",
+  "1af5b0c66e55"
  ],
  "seo_msg": 18874,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395378": 18662,
-  "395379": 18663,
   "395380": 18664,
   "395381": 18665,
   "395382": 18666,
@@ -505,7 +503,9 @@
   "395623": 18881,
   "395624": 18882,
   "395625": 18883,
-  "395626": 18884
+  "395626": 18884,
+  "395627": 18885,
+  "395628": 18886
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مشاهده": 1796908418,
-  "مباريات": 1796908418,
-  "عندما يجلس": 1796908412,
-  "فينيسوس جونيور": 1796908412,
-  "علي دكه": 1796908412,
   "بينما يفوز": 1796908412,
   "عندما يبدا": 1796908412,
   "البرازيلي اساسيا": 1796908412,
@@ -639,7 +634,7 @@
   "توني كروس": 1796924808,
   "اسيسست كولوو": 1796925116,
   "اسيسست": 1796929303,
-  "كولوو": 1796925116,
+  "كولوو": 1796930827,
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
   "بدايه المباراه": 1796925102,
@@ -753,7 +748,12 @@
   "سيلتاا فيغوو": 1796930589,
   "ايغوور بايشااو": 1796930589,
   "ايغوور": 1796930589,
-  "اعاده": 1796930535
+  "اعاده": 1796930535,
+  "جول \r\n\r\nالخامس": 1796930827,
+  "كولوو مواني": 1796930827,
+  "الخامس": 1796930827,
+  "مواني": 1796930827,
+  "الاعاده": 1796930785
  },
  "match_glossary": {
   "Aleksandar Pavlovic": 1796767591.9320724,
@@ -942,7 +942,7 @@
   "Paul Onuachu": 1796927851.8716483,
   "Kolo Muani": 1796926963.6104004,
   "Borja Iglesias": 1796927840.1818333,
-  "Randal Kolo Muani": 1796927845.3831127,
+  "Randal Kolo Muani": 1796930828.2853885,
   "Jeff Ekhator": 1796929363.8780515,
   "Kacper Szymanski": 1796928214.305883,
   "Mohamed Salah": 1796928743.8374689,
@@ -958,8 +958,6 @@
   "Igor Paixão": 1796930638.815059
  },
  "parent_en": {
-  "395375": "Madueke's shot flies wide  • Madueke fired an effort that went way off target.",
-  "395376": "Eberechi Eze warming up  • Eberechi Eze is going through his pre-match warm-up.",
   "395377": "Long-range shot by Madueke",
   "395378": "Mourinho & Arteta.",
   "395379": "Cucurella denies third goal with brilliant block  • Cucurella brilliantly cleared away the third goal to deny Madueke.",
@@ -1157,21 +1155,11 @@
   "395623": "Celta Vigo goal replay",
   "395624": "Penalty for Olympique Marseille",
   "395625": "Olympique Marseille level with Celta Vigo  • Igor Paixão scored a penalty for the first goal of Olympique Marseille against Celta Vigo [1-1]",
-  "395626": "Olympique Marseille level against Celta Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille in the 74th minute to make it 1-1."
+  "395626": "Olympique Marseille level against Celta Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille in the 74th minute to make it 1-1.",
+  "395627": "Replay",
+  "395628": "Juventus secure 5-0 win  • Randal Kolo Muani scored the 5th goal for Juventus to make it 5-0."
  },
  "sent_recent": {
-  "395378": {
-   "msg_id": 18662,
-   "is_media": true,
-   "src_hash": "c5fff74f1f79",
-   "body_hash": "471977486bb5"
-  },
-  "395379": {
-   "msg_id": 18663,
-   "is_media": false,
-   "src_hash": "8641b012513b",
-   "body_hash": "78202a496f67"
-  },
   "395380": {
    "msg_id": 18664,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "4e84889f431c",
    "body_hash": "0785c3212714"
+  },
+  "395627": {
+   "msg_id": 18885,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
+  },
+  "395628": {
+   "msg_id": 18886,
+   "is_media": false,
+   "src_hash": "5a299e4cf437",
+   "body_hash": "1af5b0c66e55"
   }
  },
  "daily_clubs": {
