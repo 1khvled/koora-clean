@@ -1,14 +1,6 @@
 {
- "offside": 395575,
+ "offside": 395579,
  "seen": [
-  "5a203df0459d",
-  "78f4406ffd6a",
-  "07d386581041",
-  "b82a21156fe3",
-  "44a1977f6145",
-  "da475e20419f",
-  "e41afe4226d3",
-  "b21444348cda",
   "ca3d9d453bd5",
   "65489e62b65e",
   "84433a02082c",
@@ -300,16 +292,20 @@
   "a67a4b80eb98",
   "7dc8edfeede7",
   "00922e29a4b9",
-  "88004b1425dc"
+  "88004b1425dc",
+  "ab11d0f907dd",
+  "a81dbf651bd7",
+  "95621f2eff4a",
+  "1268a8dcceca",
+  "c6c21da2af32",
+  "8f554f758ffb",
+  "acff8276652c",
+  "14ff587dba1a"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395309": 18610,
-  "395310": 18611,
-  "395311": 18612,
-  "395312": 18613,
   "395313": 18614,
   "395314": 18615,
   "395315": 18616,
@@ -505,7 +501,11 @@
   "395570": 18829,
   "395572": 18830,
   "395574": 18831,
-  "395575": 18832
+  "395575": 18832,
+  "395576": 18833,
+  "395577": 18834,
+  "395578": 18835,
+  "395579": 18836
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 48,
-   "fail": 6
+   "fail": 7
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 42
+   "ok": 15,
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 34
+   "ok": 24,
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 7,
+   "ok": 8,
    "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وذلك للمره": 1796857307,
-  "يوجد سوي": 1796857302,
-  "لاعب واحد": 1796857302,
-  "العالم قادر": 1796857302,
-  "علي فعل": 1796857302,
-  "العالم": 1796857302,
-  "الثالث": 1796857302,
-  "اريد التقليل": 1796857293,
-  "واهنيهم علي": 1796857293,
-  "لكنني اعتقد": 1796857293,
-  "اننا ساهمنا": 1796857293,
-  "بشكل كبير": 1796857293,
-  "تحقيقهم لهذا": 1796857293,
-  "مشجع ارسنالي": 1796857590,
   "هذا افضل": 1796857590,
   "وقت للانضمام": 1796857590,
   "تاتي الي": 1796857590,
@@ -620,7 +606,7 @@
   "ترتيب دوري": 1796859404,
   "ابطال اوروبا": 1796911305,
   "بعد نهايه": 1796859404,
-  "الجوله السادسه": 1796859404,
+  "الجوله السادسه": 1796925091,
   "ضمن التاهل": 1796859404,
   "الي دور": 1796859404,
   "الاهداف المرشحه": 1796859688,
@@ -724,9 +710,9 @@
   "الرسميه": 1796920642,
   "جاغيلونيا بياليستوك": 1796920642,
   "جاغيلونيا": 1796920642,
-  "سيلتا فيغو": 1796920635,
+  "سيلتا فيغو": 1796925091,
   "اولمبيك": 1796920635,
-  "طرابزون سبور": 1796920587,
+  "طرابزون سبور": 1796925102,
   "طرابزون": 1796920587,
   "بيرس مورغان": 1796922510,
   "كطفل مدلل": 1796922510,
@@ -753,19 +739,23 @@
   "عبر التاريخ": 1796924808,
   "جون ماكغين": 1796924808,
   "اندريس انيستا": 1796924808,
-  "توني كروس": 1796924808
+  "توني كروس": 1796924808,
+  "اسيسست كولوو": 1796925116,
+  "اسيسست": 1796925116,
+  "كولوو": 1796925116,
+  "موااني": 1796925116,
+  "ايخاتور": 1796925110,
+  "بدايه المباراه": 1796925102,
+  "دوري الموتمر": 1796925102,
+  "الجوله الخامسه": 1796925102,
+  "محمد المبروكي": 1796925102,
+  "بابارا بارك": 1796925102,
+  "بدايه المباريات": 1796925091,
+  "حسن العيدروس": 1796925091,
+  "معلق انجليزي": 1796925091,
+  "رابد جوليستي": 1796925091
  },
  "match_glossary": {
-  "Oscar Dorley": 1796763504.8182864,
-  "David Jurásek": 1796768317.6450508,
-  "Full Barcelona": 1796763070.1688447,
-  "Michal Sadílek": 1796763825.7588034,
-  "Slavia Prague's": 1796763825.7588034,
-  "Aleksandar Pavlović": 1796764783.0618784,
-  "Lennart Karl": 1796767591.9320724,
-  "Mathys Tel": 1796764741.4097598,
-  "Barış Yılmaz": 1796764938.1956778,
-  "Davinson Sánchez": 1796764938.1956778,
   "Marc Bernal": 1796765882.9420857,
   "Oscar Kubiak": 1796765607.6891708,
   "David Jurasek": 1796765607.6891708,
@@ -941,10 +931,10 @@
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
-  "Jagiellonia Bialystok": 1796920643.5809944,
+  "Jagiellonia Bialystok": 1796925099.3426769,
   "Crystal Palace": 1796920643.5809944,
-  "Olympique Marseille": 1796920637.5436246,
-  "Celta Vigo": 1796920637.5436246,
+  "Olympique Marseille": 1796925099.3426769,
+  "Celta Vigo": 1796925099.3426769,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -955,13 +945,19 @@
   "Harvey Barnes": 1796924814.9226804,
   "Lionel Messi": 1796924814.9226804,
   "Andrés Iniesta": 1796924814.9226804,
-  "Toni Kroos": 1796924814.9226804
+  "Toni Kroos": 1796924814.9226804,
+  "Kuluu Muwany": 1796925117.5345328,
+  "Chif Ekhator": 1796925111.2652142,
+  "Conference League": 1796925107.734833,
+  "The Europa Conference": 1796925107.734833,
+  "League Round": 1796925107.734833,
+  "Papara Park": 1796925107.734833,
+  "Mohamed Al-Mabrouki": 1796925107.734833,
+  "Europa League Round": 1796925099.3426769,
+  "Hassan Al-Aidrous": 1796925099.3426769,
+  "Rapid Arena": 1796925099.3426769
  },
  "parent_en": {
-  "395306": "Fenerbahçe take the lead against LASK  • First goal Fenerbahçe against LASK [1-0] • Gündoğdu scored.",
-  "395308": "Kylian Mbappé continues scoring run in the Champions League  • Kylian Mbappé has scored in every single Champions League match this season, ",
-  "395303": "Atlético Madrid goal replay  • Goal replay.",
-  "395307": "Fenerbahçe take the lead against LASK Linz  • Matteo Guendouzi scored the 1st goal for Fenerbahçe against LASK Linz in the 26th minute, maki",
   "395309": "Kylian Mbappé points to the badge",
   "395310": "Lens double their lead against Bodø/Glimt  • Second goal for Lens against Bodø/Glimt [2-0] ⚽ Ivanović scored, assisted by Tufan.",
   "395311": "Konsa denies Güler a fourth goal",
@@ -1157,33 +1153,13 @@
   "395570": "Piers Morgan: \"Palmer looks like a spoiled child.\"",
   "395572": "Emmanuel Emegha on the Ballon d'Or  • Emmanuel Emegha said he never told himself he wanted to win the Ballon d'Or, but knows it is possible ",
   "395574": "Fabrizio Romano confirms Roberto Martínez as Qatar manager",
-  "395575": "Harvey Barnes' all-time best player by nationality  • Argentina: Lionel Messi • Scotland: John McGinn • Spain: Andrés Iniesta • Netherlands:"
+  "395575": "Harvey Barnes' all-time best player by nationality  • Argentina: Lionel Messi • Scotland: John McGinn • Spain: Andrés Iniesta • Netherlands:",
+  "395576": "Europa League Round 6 Kick-Offs  • Olympique Marseille vs Celta Vigo: beIN SPORTS 2, Hassan Al-Aidrous, Velodrome. • *** vs Juventus: beIN S",
+  "395577": "Trabzonspor vs Jablonec kicks off in the Conference League  • The Europa Conference League Round 5 match between Trabzonspor and Jablonec is",
+  "395578": "Juventus 0-1 ***  ⚽ Chif Ekhator scored the first goal for ***.",
+  "395579": "Kuluu Muwany founded"
  },
  "sent_recent": {
-  "395309": {
-   "msg_id": 18610,
-   "is_media": true,
-   "src_hash": "66dd7da711f2",
-   "body_hash": "22833f299b7c"
-  },
-  "395310": {
-   "msg_id": 18611,
-   "is_media": false,
-   "src_hash": "caa30ee74364",
-   "body_hash": "83fb97c3bfb6"
-  },
-  "395311": {
-   "msg_id": 18612,
-   "is_media": false,
-   "src_hash": "70cc17ea8beb",
-   "body_hash": "3edeef0f1570"
-  },
-  "395312": {
-   "msg_id": 18613,
-   "is_media": false,
-   "src_hash": "43c45e45133d",
-   "body_hash": "36e5236e29a2"
-  },
   "395313": {
    "msg_id": 18614,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "00922e29a4b9",
    "body_hash": "88004b1425dc"
+  },
+  "395576": {
+   "msg_id": 18833,
+   "is_media": true,
+   "src_hash": "ab11d0f907dd",
+   "body_hash": "a81dbf651bd7"
+  },
+  "395577": {
+   "msg_id": 18834,
+   "is_media": true,
+   "src_hash": "95621f2eff4a",
+   "body_hash": "1268a8dcceca"
+  },
+  "395578": {
+   "msg_id": 18835,
+   "is_media": false,
+   "src_hash": "c6c21da2af32",
+   "body_hash": "8f554f758ffb"
+  },
+  "395579": {
+   "msg_id": 18836,
+   "is_media": false,
+   "src_hash": "acff8276652c",
+   "body_hash": "14ff587dba1a"
   }
  },
  "daily_clubs": {
