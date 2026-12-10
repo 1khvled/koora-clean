@@ -1,16 +1,6 @@
 {
- "offside": 395593,
+ "offside": 395599,
  "seen": [
-  "1ac8144ffd31",
-  "024d0502b5a1",
-  "956a59c5328e",
-  "bc5ac0a4051f",
-  "b6e0a243ac13",
-  "65172af0fb28",
-  "9d6beaf079ec",
-  "663b831b50da",
-  "0bd4b173168c",
-  "60e53dc128ff",
   "42d1b85a6e5c",
   "901e4dc5375a",
   "f5a84a93cba4",
@@ -300,17 +290,22 @@
   "3d90dca2451c",
   "5eb8026ee959",
   "49cd86721e86",
-  "209724d285c4"
+  "209724d285c4",
+  "1cc24960d092",
+  "f43ffeee36c7",
+  "a1c8e90dda19",
+  "9186b384ff9b",
+  "ffba14c759ca",
+  "eca4e823be91",
+  "1f27f2ac712c",
+  "d6613c723fd1",
+  "d4c92ceb5d5d",
+  "466258a9eeb3"
  ],
  "seo_msg": 18851,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395347": 18630,
-  "395348": 18631,
-  "395349": 18632,
-  "395350": 18633,
-  "395351": 18634,
   "395352": 18635,
   "395353": 18636,
   "395354": 18637,
@@ -505,7 +500,12 @@
   "395590": 18847,
   "395591": 18848,
   "395592": 18849,
-  "395593": 18850
+  "395593": 18850,
+  "395594": 18853,
+  "395596": 18854,
+  "395597": 18855,
+  "395598": 18856,
+  "395599": 18857
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,55 +513,47 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 12
+   "ok": 42,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 10,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 44
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 21,
-   "fail": 35
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "يحطم الرقم": 1796859096,
-  "القياسي الذي": 1796859096,
-  "كان بحوزه": 1796859096,
-  "كاكثر لاعب": 1796859096,
-  "تسجيلا للاهداف": 1796859096,
-  "دوري ابطال": 1796918804,
-  "ترتيب دوري": 1796859404,
-  "ابطال اوروبا": 1796911305,
   "بعد نهايه": 1796859404,
   "الجوله السادسه": 1796925091,
   "ضمن التاهل": 1796859404,
@@ -643,10 +635,10 @@
   "كريستيانو": 1796910708,
   "تدريبات": 1796910708,
   "النصر": 1796910708,
-  "خوان لابورتا": 1796916087,
+  "خوان لابورتا": 1796927471,
   "شاء الله": 1796911305,
   "يفوز بدوري": 1796911305,
-  "لابورتا": 1796911305,
+  "لابورتا": 1796927471,
   "بدوري": 1796911305,
   "الفريدو مارتينيز": 1796916087,
   "يريد تجديد": 1796916087,
@@ -698,7 +690,7 @@
   "اندريس انيستا": 1796924808,
   "توني كروس": 1796924808,
   "اسيسست كولوو": 1796925116,
-  "اسيسست": 1796926963,
+  "اسيسست": 1796927288,
   "كولوو": 1796925116,
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
@@ -753,11 +745,17 @@
   "لسيلتا": 1796926908,
   "الحكمم يرااجع": 1796926899,
   "الحكمم": 1796926899,
-  "يرااجع": 1796926899
+  "يرااجع": 1796926899,
+  "فتره الانتقالات": 1796927471,
+  "نتعاقد": 1796927471,
+  "مدافع": 1796927471,
+  "الانتقالات": 1796927471,
+  "اعادات": 1796927393,
+  "سيلتا الضايعه": 1796927302,
+  "سيلتا": 1796927302,
+  "الضايعه": 1796927302
  },
  "match_glossary": {
-  "Joshua Kimmich": 1796766118.9915576,
-  "Facing Manchester City": 1796766077.6212287,
   "Willian Pacho": 1796767467.3982773,
   "Johann Zamambi": 1796767467.3982773,
   "Manchester United": 1796855612.4564655,
@@ -917,14 +915,14 @@
   "Fernando Polo": 1796910147.098442,
   "Al-Nassr": 1796910714.263337,
   "Joshua Kimmich's": 1796910724.8616,
-  "Joan Laporta": 1796916094.5144038,
+  "Joan Laporta": 1796927477.5776703,
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
   "Jagiellonia Bialystok": 1796925099.3426769,
   "Crystal Palace": 1796926349.4006782,
   "Olympique Marseille": 1796925099.3426769,
-  "Celta Vigo": 1796926908.737657,
+  "Celta Vigo": 1796927325.4426348,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -955,14 +953,11 @@
   "Kamil Jóźwiak": 1796926299.9429655,
   "Paul Onuachu": 1796926981.4593909,
   "Kolo Muani": 1796926963.6104004,
-  "Borja Iglesias": 1796926908.737657
+  "Borja Iglesias": 1796926908.737657,
+  "Randal Kolo Muani": 1796927390.1662352,
+  "Jeff Ekhator": 1796927390.1662352
  },
  "parent_en": {
-  "395342": "Goalless stalemate at the break in Champions League  • Liverpool 0-0 Porto at half-time in the sixth round of the Champions League.",
-  "395343": "Late Real Madrid corner",
-  "395344": "Inter Milan lead Borussia Dortmund  • Federico Dimarco scored the 44th-minute opening goal for Inter Milan, assisted by Lautaro Martínez, ma",
-  "395346": "Fourth: Madrid",
-  "395347": "Four goals in the UAE  • Four goals scored in the UAE.",
   "395348": "Bellingham",
   "395349": "Arteta under fire  • What a disaster, Arteta.",
   "395350": "Englishman strikes on English soil",
@@ -1157,39 +1152,14 @@
   "395590": "Referee goes to the VAR monitor",
   "395591": "VAR check cancelled.",
   "395592": "Juventus extend lead over ***  • Third goal for Juventus against *** [0-3]. ⚽ Kolo Muani scored, assisted by Ikhator.",
-  "395593": "Trabzonspor take the lead  • Paul Onuachu scored the first goal for Trabzonspor against Jablonec [1-0]."
+  "395593": "Trabzonspor take the lead  • Paul Onuachu scored the first goal for Trabzonspor against Jablonec [1-0].",
+  "395594": "Salah assist  • Salah provided an assist",
+  "395596": "Celta Vigo missed penalty",
+  "395597": "32' | A third goal for Juventus. [3-0]  ⚽️ Randal Kolo Muani. 🎯 Jeff Ekhator.",
+  "395598": "Goal replays",
+  "395599": "Joan Laporta rules out January defensive signing  • Joan Laporta confirmed that no defenders will be signed in the winter transfer window."
  },
  "sent_recent": {
-  "395347": {
-   "msg_id": 18630,
-   "is_media": false,
-   "src_hash": "0eec65c51942",
-   "body_hash": "c25a0b77885b"
-  },
-  "395348": {
-   "msg_id": 18631,
-   "is_media": false,
-   "src_hash": "5f72f441f803",
-   "body_hash": "1fff7cd5fb20"
-  },
-  "395349": {
-   "msg_id": 18632,
-   "is_media": false,
-   "src_hash": "da052dbe89c5",
-   "body_hash": "27212e829e44"
-  },
-  "395350": {
-   "msg_id": 18633,
-   "is_media": false,
-   "src_hash": "cb4786c8d537",
-   "body_hash": "530c765ae0bc"
-  },
-  "395351": {
-   "msg_id": 18634,
-   "is_media": false,
-   "src_hash": "a53fe1d26d12",
-   "body_hash": "1fc686538de5"
-  },
   "395352": {
    "msg_id": 18635,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "49cd86721e86",
    "body_hash": "209724d285c4"
+  },
+  "395594": {
+   "msg_id": 18853,
+   "is_media": false,
+   "src_hash": "1cc24960d092",
+   "body_hash": "f43ffeee36c7"
+  },
+  "395596": {
+   "msg_id": 18854,
+   "is_media": true,
+   "src_hash": "a1c8e90dda19",
+   "body_hash": "9186b384ff9b"
+  },
+  "395597": {
+   "msg_id": 18855,
+   "is_media": true,
+   "src_hash": "ffba14c759ca",
+   "body_hash": "eca4e823be91"
+  },
+  "395598": {
+   "msg_id": 18856,
+   "is_media": true,
+   "src_hash": "1f27f2ac712c",
+   "body_hash": "d6613c723fd1"
+  },
+  "395599": {
+   "msg_id": 18857,
+   "is_media": true,
+   "src_hash": "d4c92ceb5d5d",
+   "body_hash": "466258a9eeb3"
   }
  },
  "daily_clubs": {
