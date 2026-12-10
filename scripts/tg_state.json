@@ -1,16 +1,6 @@
 {
- "offside": 395599,
+ "offside": 395605,
  "seen": [
-  "42d1b85a6e5c",
-  "901e4dc5375a",
-  "f5a84a93cba4",
-  "f6fe64eb513c",
-  "cab733b50c6f",
-  "6ce7a66475a9",
-  "66b811fd0891",
-  "8db1adf166af",
-  "6d5afc73e909",
-  "efcf24550372",
   "effde958ba88",
   "bece9eb9d614",
   "79ee4f649d23",
@@ -300,17 +290,22 @@
   "1f27f2ac712c",
   "d6613c723fd1",
   "d4c92ceb5d5d",
-  "466258a9eeb3"
+  "466258a9eeb3",
+  "f9aedd4ac075",
+  "35483d4be59e",
+  "8cfa198a95a8",
+  "443fc2fe1757",
+  "32b07001b3c8",
+  "5395955dad7e",
+  "52c8824de502",
+  "d361d44c0b89",
+  "ee8b32c832c9",
+  "7d0b6c44e16a"
  ],
  "seo_msg": 18851,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395352": 18635,
-  "395353": 18636,
-  "395354": 18637,
-  "395355": 18638,
-  "395356": 18639,
   "395358": 18642,
   "395359": 18643,
   "395360": 18644,
@@ -505,7 +500,12 @@
   "395596": 18854,
   "395597": 18855,
   "395598": 18856,
-  "395599": 18857
+  "395599": 18857,
+  "395600": 18858,
+  "395602": 18859,
+  "395603": 18860,
+  "395604": 18861,
+  "395605": 18862
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 34
+   "ok": 24,
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 10,
+   "ok": 11,
    "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد نهايه": 1796859404,
-  "الجوله السادسه": 1796925091,
-  "ضمن التاهل": 1796859404,
-  "الي دور": 1796859404,
-  "الاهداف المرشحه": 1796859688,
-  "الاهداف": 1796859688,
-  "المرشحه": 1796859688,
-  "اوروبا": 1796911607,
-  "المرشحون لجايزه": 1796859985,
-  "لاعب الاسبوع": 1796911607,
-  "المرشحون": 1796859985,
   "لجايزه": 1796859985,
   "الاسبوع": 1796918804,
   "تيري هنري": 1796924808,
@@ -659,10 +648,10 @@
   "الرسميه": 1796920642,
   "جاغيلونيا بياليستوك": 1796920642,
   "جاغيلونيا": 1796920642,
-  "سيلتا فيغو": 1796925091,
+  "سيلتا فيغو": 1796927835,
   "اولمبيك": 1796926908,
-  "طرابزون سبور": 1796925102,
-  "طرابزون": 1796920587,
+  "طرابزون سبور": 1796927848,
+  "طرابزون": 1796927812,
   "بيرس مورغان": 1796922510,
   "كطفل مدلل": 1796922510,
   "مورغان": 1796922510,
@@ -695,8 +684,8 @@
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
   "بدايه المباراه": 1796925102,
-  "دوري الموتمر": 1796925102,
-  "الجوله الخامسه": 1796925102,
+  "دوري الموتمر": 1796927848,
+  "الجوله الخامسه": 1796927848,
   "محمد المبروكي": 1796925102,
   "بابارا بارك": 1796925102,
   "بدايه المباريات": 1796925091,
@@ -715,16 +704,16 @@
   "جاغيلونياا بياليستووك": 1796925988,
   "سترااند لارسنن": 1796925988,
   "اسيسست كوينتن": 1796925988,
-  "كريستاال": 1796926294,
-  "بالااس": 1796925988,
-  "جاغيلونياا": 1796926294,
+  "كريستاال": 1796927856,
+  "بالااس": 1796927856,
+  "جاغيلونياا": 1796927856,
   "كاميل جوزفياك": 1796926324,
   "التعادل": 1796926324,
   "عثمان": 1796926324,
-  "كريستاال بالااس": 1796926294,
+  "كريستاال بالااس": 1796927856,
   "عثماان سوو": 1796926294,
   "اسيسست كامل": 1796926294,
-  "بياليستووك": 1796926294,
+  "بياليستووك": 1796927856,
   "طراابزوون": 1796926614,
   "طراابزون سبوور": 1796926980,
   "بول اونوتشوو": 1796926980,
@@ -753,11 +742,20 @@
   "اعادات": 1796927393,
   "سيلتا الضايعه": 1796927302,
   "سيلتا": 1796927302,
-  "الضايعه": 1796927302
+  "الضايعه": 1796927302,
+  "يتاان سيزمتت": 1796927856,
+  "نهايه": 1796927848,
+  "بول اونواتشو": 1796927848,
+  "الموتمر": 1796927848,
+  "الاوروبي": 1796927843,
+  "الجوله": 1796927843,
+  "نيكولاس غونزاليس": 1796927843,
+  "السادسه": 1796927843,
+  "بورخا ايغليسياس": 1796927835,
+  "يابلونيتس": 1796927812,
+  "اونواتشو": 1796927812
  },
  "match_glossary": {
-  "Willian Pacho": 1796767467.3982773,
-  "Johann Zamambi": 1796767467.3982773,
   "Manchester United": 1796855612.4564655,
   "Champions League Matchday": 1796841216.0688648,
   "Riddles Paco": 1796767458.8740861,
@@ -919,10 +917,10 @@
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
-  "Jagiellonia Bialystok": 1796925099.3426769,
-  "Crystal Palace": 1796926349.4006782,
-  "Olympique Marseille": 1796925099.3426769,
-  "Celta Vigo": 1796927325.4426348,
+  "Jagiellonia Bialystok": 1796927856.5515687,
+  "Crystal Palace": 1796927856.5515687,
+  "Olympique Marseille": 1796927840.1818333,
+  "Celta Vigo": 1796927840.1818333,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -944,25 +942,22 @@
   "Europa League Round": 1796925099.3426769,
   "Hassan Al-Aidrous": 1796925099.3426769,
   "Rapid Arena": 1796925099.3426769,
-  "Nicolás González": 1796925537.723002,
+  "Nicolás González": 1796927845.3831127,
   "Jagiellonia Białystok": 1796926349.4006782,
   "Quinten Timber": 1796926030.5277007,
   "Jørgen Strand Larsen": 1796926030.5277007,
   "Strand Larsen": 1796925992.6406927,
   "Ousmane Camara": 1796926349.4006782,
   "Kamil Jóźwiak": 1796926299.9429655,
-  "Paul Onuachu": 1796926981.4593909,
+  "Paul Onuachu": 1796927851.8716483,
   "Kolo Muani": 1796926963.6104004,
-  "Borja Iglesias": 1796926908.737657,
-  "Randal Kolo Muani": 1796927390.1662352,
-  "Jeff Ekhator": 1796927390.1662352
+  "Borja Iglesias": 1796927840.1818333,
+  "Randal Kolo Muani": 1796927845.3831127,
+  "Jeff Ekhator": 1796927845.3831127,
+  "Kacper Szymanski": 1796927856.5515687,
+  "Mohamed Salah": 1796927851.8716483
  },
  "parent_en": {
-  "395348": "Bellingham",
-  "395349": "Arteta under fire  • What a disaster, Arteta.",
-  "395350": "Englishman strikes on English soil",
-  "395351": "Arteta questioned over midfield battle  • Questions raised over Mikel Arteta and his midfield strategy.",
-  "395352": "Goal replay for Inter",
   "395353": "Güler corner causes Gunners defensive chaos as Jude scores the fourth  • Jude scored the fourth goal following a Güler corner and defensive ",
   "395354": "Half-time in the Champions League  • PSV 0-1 Atlético Madrid • Alejandro Grimaldo scored a penalty.",
   "395355": "Half-time in the Champions League  • Inter Milan lead Borussia Dortmund 1-0 at the break ⚽ Federico Dimarco scored, assisted by Lautaro Mart",
@@ -1157,39 +1152,14 @@
   "395596": "Celta Vigo missed penalty",
   "395597": "32' | A third goal for Juventus. [3-0]  ⚽️ Randal Kolo Muani. 🎯 Jeff Ekhator.",
   "395598": "Goal replays",
-  "395599": "Joan Laporta rules out January defensive signing  • Joan Laporta confirmed that no defenders will be signed in the winter transfer window."
+  "395599": "Joan Laporta rules out January defensive signing  • Joan Laporta confirmed that no defenders will be signed in the winter transfer window.",
+  "395600": "Trabzonspor 1-0 Yabalonites  ⚽ Paul Onuachu scored a 34th‑minute goal, assisted by Mohamed Salah.",
+  "395602": "Half-time: Olympique Marseille 0-0 Celta Vigo  • Borja Iglesias missed a chance.",
+  "395603": "Juventus 3-0 at half-time  ⚽ Jeff Ekhator scored, assisted by Randal Kolo Muani. ⚽ Nicolás González scored. ⚽ Randal Kolo Muani scored, assi",
+  "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
+  "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace."
  },
  "sent_recent": {
-  "395352": {
-   "msg_id": 18635,
-   "is_media": true,
-   "src_hash": "6ccb543c10a6",
-   "body_hash": "7d3258b78423"
-  },
-  "395353": {
-   "msg_id": 18636,
-   "is_media": false,
-   "src_hash": "9cbb83cda5b3",
-   "body_hash": "77320e6c2af9"
-  },
-  "395354": {
-   "msg_id": 18637,
-   "is_media": true,
-   "src_hash": "42c098a2e347",
-   "body_hash": "55d74c5a9181"
-  },
-  "395355": {
-   "msg_id": 18638,
-   "is_media": true,
-   "src_hash": "aa150bed729d",
-   "body_hash": "3ec792211c63"
-  },
-  "395356": {
-   "msg_id": 18639,
-   "is_media": true,
-   "src_hash": "77c20e12bce0",
-   "body_hash": "c80de7ed0e95"
-  },
   "395358": {
    "msg_id": 18642,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "d4c92ceb5d5d",
    "body_hash": "466258a9eeb3"
+  },
+  "395600": {
+   "msg_id": 18858,
+   "is_media": true,
+   "src_hash": "f9aedd4ac075",
+   "body_hash": "35483d4be59e"
+  },
+  "395602": {
+   "msg_id": 18859,
+   "is_media": true,
+   "src_hash": "8cfa198a95a8",
+   "body_hash": "443fc2fe1757"
+  },
+  "395603": {
+   "msg_id": 18860,
+   "is_media": true,
+   "src_hash": "32b07001b3c8",
+   "body_hash": "5395955dad7e"
+  },
+  "395604": {
+   "msg_id": 18861,
+   "is_media": true,
+   "src_hash": "52c8824de502",
+   "body_hash": "d361d44c0b89"
+  },
+  "395605": {
+   "msg_id": 18862,
+   "is_media": false,
+   "src_hash": "ee8b32c832c9",
+   "body_hash": "7d0b6c44e16a"
   }
  },
  "daily_clubs": {
