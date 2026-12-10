@@ -1,9 +1,6 @@
 {
- "offside": 395677,
+ "offside": 395678,
  "seen": [
-  "909fb2695d34",
-  "a28feb72215c",
-  "faed4fb40036",
   "9b5d03e7de29",
   "15dca890e437",
   "93bea8b45fae",
@@ -300,13 +297,15 @@
   "fcc84cb29c03",
   "6d42a853699d",
   "1ea02ec593cb",
-  "4a6ea3aa9841"
+  "4a6ea3aa9841",
+  "71ba509655e2",
+  "9d0f9bb0139e",
+  "4386f759c412"
  ],
  "seo_msg": 18922,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395459": 18716,
   "395460": 18717,
   "395461": 18718,
   "395462": 18719,
@@ -505,7 +504,8 @@
   "395674": 18933,
   "395675": 18934,
   "395676": 18935,
-  "395677": 18936
+  "395677": 18936,
+  "395678": 18937
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,10 +514,10 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
+   "ok": 20,
    "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لافضل لاعب": 1796924808,
-  "عبر التاريخ": 1796924808,
   "جون ماكغين": 1796924808,
   "اندريس انيستا": 1796924808,
   "توني كروس": 1796924808,
@@ -623,7 +621,7 @@
   "سيلتا": 1796930611,
   "الضايعه": 1796927302,
   "يتاان سيزمتت": 1796927856,
-  "نهايه": 1796935985,
+  "نهايه": 1796936216,
   "بول اونواتشو": 1796931846,
   "الموتمر": 1796927848,
   "الاوروبي": 1796935976,
@@ -635,7 +633,7 @@
   "اونواتشو": 1796927812,
   "كاجيتان شميت": 1796928221,
   "كاجيتان": 1796928221,
-  "الجوله السادسه": 1796935976,
+  "الجوله السادسه": 1796936216,
   "كاييتان شميت": 1796931892,
   "بين شوطي": 1796928743,
   "مباراه طرابزون": 1796928743,
@@ -705,7 +703,7 @@
   "وستبدا المباراه": 1796933508,
   "تمام الساعه": 1796933508,
   "غونزالو راموس": 1796934125,
-  "اردون ياشاري": 1796935298,
+  "اردون ياشاري": 1796936216,
   "غونزالو": 1796934125,
   "راموس": 1796934125,
   "اردون": 1796935298,
@@ -753,7 +751,9 @@
   "اسنانه للكسر": 1796935964,
   "تعرضت": 1796935964,
   "اسنانه": 1796935964,
-  "للكسر": 1796935964
+  "للكسر": 1796935964,
+  "غونسالو راموس": 1796936216,
+  "فرانشيسكو كامارادا": 1796936216
  },
  "match_glossary": {
   "Paris Saint-Germain's": 1796769991.1649067,
@@ -943,22 +943,21 @@
   "Ibrahim Osman": 1796935988.6938746,
   "Georginio Rutter": 1796935988.6938746,
   "The Bayer Leverkusen": 1796933514.6208138,
-  "Gonçalo Ramos": 1796934172.0700183,
+  "Gonçalo Ramos": 1796936221.660524,
   "Early Milan": 1796933996.6399698,
-  "Ardon Jashari": 1796935328.683249,
+  "Ardon Jashari": 1796936221.660524,
   "Brilliant Brighton": 1796933878.6356888,
   "Hove Albion": 1796933830.9127066,
   "Kristoffer Kapong": 1796935978.422292,
   "Ali Mohamed": 1796934109.9242318,
   "Afonso Moreira": 1796935055.792936,
   "Patrik Chic": 1796935055.792936,
-  "Francesco Camarda": 1796935668.5785036,
+  "Francesco Camarda": 1796936221.660524,
   "Amine Adli": 1796935978.422292,
-  "Omari Hutchinson": 1796935668.5785036,
+  "Omari Hutchinson": 1796936221.660524,
   "UEFA Conference League": 1796935988.6938746
  },
  "parent_en": {
-  "395459": "Real Madrid substitution  • Trent Alexander-Arnold came on for Güler for Real Madrid.",
   "395460": "3 minutes added time remaining",
   "395461": "Late Porto goal puts them ahead against Liverpool  • Borhca Saenz scored the second goal for Porto against Liverpool in the 89th minute, mak",
   "395462": "Lens cruise to victory in Champions League clash  • Lens 4-0 Bodø/Glimt • Florian Thauvin scored, assisted by Florian Sotoca. • Franjo Ivano",
@@ -1157,15 +1156,10 @@
   "395674": "Bournemouth goal replay",
   "395675": "Amine Adli injury update  • Amine Adli chipped a tooth while scoring.",
   "395676": "Bournemouth lead Viktoria Plzeň at the break  • Eli Junior Kroupi scored for Bournemouth, assisted by David Brooks. • Amine Adli scored the ",
-  "395677": "Brighton lead Monaco at the break  • ⚽️ Ibrahim Osman scored, assisted by Georginio Rutter to put Brighton 1-0 up against Monaco in the UEFA"
+  "395677": "Brighton lead Monaco at the break  • ⚽️ Ibrahim Osman scored, assisted by Georginio Rutter to put Brighton 1-0 up against Monaco in the UEFA",
+  "395678": "AC Milan lead Sunderland 3-0 at half-time in the Europa League  • Gonçalo Ramos scored, assisted by Ardon Jashari. • Ardon Jashari scored. •"
  },
  "sent_recent": {
-  "395459": {
-   "msg_id": 18716,
-   "is_media": false,
-   "src_hash": "cc2d5775272b",
-   "body_hash": "21d4090b966f"
-  },
   "395460": {
    "msg_id": 18717,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "1ea02ec593cb",
    "body_hash": "4a6ea3aa9841"
+  },
+  "395678": {
+   "msg_id": 18937,
+   "is_media": true,
+   "src_hash": "9d0f9bb0139e",
+   "body_hash": "4386f759c412"
   }
  },
  "daily_clubs": {
