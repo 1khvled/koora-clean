@@ -1,8 +1,6 @@
 {
- "offside": 395562,
+ "offside": 395564,
  "seen": [
-  "5d34a86d9cf1",
-  "6fd99ae545ad",
   "a384c0ee9efa",
   "284a95fe16b5",
   "cbed5bfc2e48",
@@ -300,13 +298,14 @@
   "7c43969e52b1",
   "b0ad9439c3b8",
   "240b68d3158c",
-  "f353c11991e6"
+  "f353c11991e6",
+  "3db0798cc9cb",
+  "7210e5c69dbb"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395299": 18600,
   "395300": 18601,
   "395301": 18602,
   "395302": 18603,
@@ -505,7 +504,8 @@
   "395559": 18817,
   "395560": 18818,
   "395561": 18819,
-  "395562": 18820
+  "395562": 18820,
+  "395564": 18821
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الليله نقطه": 1796856712,
-  "لقد فزنا": 1796856712,
-  "لكن عندما": 1796856712,
   "يبدو وكاننا": 1796856712,
   "نقدم اداء": 1796856712,
   "تذكروا المباراه": 1796856707,
@@ -578,7 +575,7 @@
   "مباراه خاضها": 1796857016,
   "مباراه": 1796857016,
   "خاضها": 1796857016,
-  "ابطال": 1796911607,
+  "ابطال": 1796918804,
   "وبما اننا": 1796857011,
   "كنا متقدمين": 1796857011,
   "فضلت الابقاء": 1796857011,
@@ -654,7 +651,7 @@
   "كان بحوزه": 1796859096,
   "كاكثر لاعب": 1796859096,
   "تسجيلا للاهداف": 1796859096,
-  "دوري ابطال": 1796911607,
+  "دوري ابطال": 1796918804,
   "ترتيب دوري": 1796859404,
   "ابطال اوروبا": 1796911305,
   "بعد نهايه": 1796859404,
@@ -669,7 +666,7 @@
   "لاعب الاسبوع": 1796911607,
   "المرشحون": 1796859985,
   "لجايزه": 1796859985,
-  "الاسبوع": 1796911607,
+  "الاسبوع": 1796918804,
   "تيري هنري": 1796862433,
   "لماذا فعلت": 1796862078,
   "ذلك بفريقي": 1796862078,
@@ -753,7 +750,10 @@
   "يوم السبت": 1796918562,
   "والان وبدعوه": 1796918562,
   "الرييس ناصر": 1796918562,
-  "يعود القايد": 1796918562
+  "يعود القايد": 1796918562,
+  "تشكيله الاسبوع": 1796918804,
+  "ورسميا": 1796918804,
+  "تشكيله": 1796918804
  },
  "match_glossary": {
   "Rasmuss Højlund": 1796761544.7089665,
@@ -958,7 +958,6 @@
   "Nasser Al-Khelaifi": 1796918571.4236362
  },
  "parent_en": {
-  "395293": "PSV take the lead against Atlético Madrid  • First goal PSV against Atlético Madrid [0-1] • Grimaldo scored a penalty.",
   "395295": "Mourinho's side hit on a lethal counter to finish with Kylian Mbappé in the net",
   "395296": "Real Madrid extend lead against Arsenal  • Kylian Mbappé scored the third goal for Real Madrid against Arsenal in the 19th minute, assisted ",
   "395297": "Atlético Madrid penalty",
@@ -1157,15 +1156,10 @@
   "395559": "Joan Laporta statement on Champions League  • Joan Laporta said: \"God willing, Barcelona will win the Champions League.\"",
   "395560": "Kylian Mbappé wins Champions League Player of the Week",
   "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031.",
-  "395562": "Thiago Silva to be honoured at Paris Saint-Germain vs Paris FC  • The former captain returns to the Parc des Princes on Saturday by invitati"
+  "395562": "Thiago Silva to be honoured at Paris Saint-Germain vs Paris FC  • The former captain returns to the Parc des Princes on Saturday by invitati",
+  "395564": "Champions League team of the week announced"
  },
  "sent_recent": {
-  "395299": {
-   "msg_id": 18600,
-   "is_media": true,
-   "src_hash": "aa45b82ff5aa",
-   "body_hash": "e91b141feb33"
-  },
   "395300": {
    "msg_id": 18601,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "240b68d3158c",
    "body_hash": "f353c11991e6"
+  },
+  "395564": {
+   "msg_id": 18821,
+   "is_media": true,
+   "src_hash": "3db0798cc9cb",
+   "body_hash": "7210e5c69dbb"
   }
  },
  "daily_clubs": {
