@@ -1,12 +1,6 @@
 {
- "offside": 395684,
+ "offside": 395687,
  "seen": [
-  "8af7f42fa99c",
-  "0efd30979fb7",
-  "8ea2e2751d35",
-  "01d1ac8670db",
-  "d0f8b2f965ce",
-  "e206e1545fb8",
   "913c4ee850ef",
   "a857008465a6",
   "5c36955741dd",
@@ -300,15 +294,18 @@
   "adf060b5bcd4",
   "04e03ab15cfd",
   "df6041165686",
-  "d0a279bcb7c8"
+  "d0a279bcb7c8",
+  "d3e34d76b79d",
+  "0d846d5b4ac1",
+  "6e9a73a36913",
+  "78f792407426",
+  "707b86b30212",
+  "30fd5d5751f1"
  ],
  "seo_msg": 18943,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395465": 18722,
-  "395469": 18723,
-  "395470": 18724,
   "395471": 18725,
   "395472": 18726,
   "395473": 18727,
@@ -505,7 +502,10 @@
   "395680": 18939,
   "395682": 18940,
   "395683": 18941,
-  "395684": 18942
+  "395684": 18942,
+  "395685": 18945,
+  "395686": 18946,
+  "395687": 18947
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 16
+   "ok": 38,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 21,
+   "ok": 22,
    "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بابارا بارك": 1796925102,
-  "بدايه المباريات": 1796925091,
-  "حسن العيدروس": 1796925091,
-  "معلق انجليزي": 1796925091,
-  "رابد جوليستي": 1796925091,
-  "نيكو غونزاليس": 1796925515,
-  "غونزاليس": 1796925515,
-  "نيكولااس جونزاليس": 1796925506,
-  "نيكولااس": 1796925506,
-  "جونزاليس": 1796925506,
   "ياغيلونيا بياويستوك": 1796931892,
   "ياغيلونيا": 1796930231,
   "بياويستوك": 1796930231,
@@ -661,7 +651,7 @@
   "سيلتاا فيغوو": 1796930589,
   "ايغوور بايشااو": 1796930589,
   "ايغوور": 1796930589,
-  "اعاده": 1796936957,
+  "اعاده": 1796937461,
   "لتصبح النتيجه": 1796931376,
   "يستقبل": 1796931376,
   "الاوول": 1796931376,
@@ -676,7 +666,7 @@
   "ايلي جونيور": 1796935976,
   "جونيور": 1796933533,
   "بروكس": 1796933533,
-  "اسيسست": 1796934995,
+  "اسيسست": 1796937407,
   "ابرااهيم عثماان": 1796933523,
   "اسيسست جورجينيوو": 1796933523,
   "ابرااهيم": 1796933523,
@@ -753,11 +743,19 @@
   "نادي رين": 1796936918,
   "الركراكي": 1796936918,
   "مدربا": 1796936918,
-  "افونسو مويرا": 1796936907
+  "افونسو مويرا": 1796936907,
+  "ياسين العياري": 1796937420,
+  "باسكال غروس": 1796937420,
+  "ياسين": 1796937420,
+  "العياري": 1796937420,
+  "باسكال": 1796937420,
+  "ياسيين العيااري": 1796937407,
+  "اسيسست غرووس": 1796937407,
+  "ياسيين": 1796937407,
+  "العيااري": 1796937407,
+  "غرووس": 1796937407
  },
  "match_glossary": {
-  "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796908414.6008892,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796930267.069774,
@@ -944,7 +942,7 @@
   "Early Milan": 1796933996.6399698,
   "Ardon Jashari": 1796936221.660524,
   "Brilliant Brighton": 1796933878.6356888,
-  "Hove Albion": 1796933830.9127066,
+  "Hove Albion": 1796937456.8077354,
   "Kristoffer Kapong": 1796935978.422292,
   "Ali Mohamed": 1796934109.9242318,
   "Afonso Moreira": 1796936913.9351408,
@@ -955,12 +953,11 @@
   "UEFA Conference League": 1796935988.6938746,
   "Filip Prebsl": 1796936952.4492521,
   "Walid Regragui": 1796936921.1420608,
-  "Patrik Schick": 1796936913.9351408
+  "Patrik Schick": 1796936913.9351408,
+  "Yassine Ayari": 1796937456.8077354,
+  "Pascal Gross": 1796937456.8077354
  },
  "parent_en": {
-  "395465": "Stuttgart 0-1 Lille  ⚽ Ayase Ueda scored, assisted by Souriba Diaw.",
-  "395469": "Mbappé misses out on hat-trick  • Mbappé missed the chance to complete his hat-trick.",
-  "395470": "Incredible Raya save denies Kylian  • Raya pulled off an incredible save to keep out Kylian's chance.",
   "395471": "Djoman hits the post  • Doman struck the post for Coventry City.",
   "395472": "🚨🇪🇺| End of the match [UEFA Champions League - Matchday 6]:  • [⚽️] Arsenal 2–4 Real Madrid [⚽️]  🤩⚽️ Martin Ødegaard A️ Myles Lewis-Skelly.",
   "395473": "David Raya denies Kylian Mbappé hat-trick",
@@ -1157,27 +1154,12 @@
   "395680": "Walid Regragui appointed Rennes manager  • Fabrizio Romano confirms Walid Regragui is the new manager of French club Rennes with a HERE WE G",
   "395682": "Bournemouth pegged back by Viktoria Plzeň  • Bournemouth concede their second goal against Viktoria Plzeň, bringing the scoreline to 2-2. • ",
   "395683": "Viktoria Plzeň pull level against Bournemouth  • 46th-minute equalizer for Viktoria Plzeň against Bournemouth [2-2] ⚽ Filip Prebsl scored.",
-  "395684": "Goal replay: Viktoria Plzeň second goal"
+  "395684": "Goal replay: Viktoria Plzeň second goal",
+  "395685": "Brighton double their lead against Monaco  • Yassine Ayari scored the second goal for Brighton, assisted by Gross [2-0].",
+  "395686": "Brighton & Hove Albion double their lead against Monaco  • 54th minute: Second goal for Brighton & Hove Albion against Monaco [2-0] ⚽ Yassin",
+  "395687": "Brighton second goal replay"
  },
  "sent_recent": {
-  "395465": {
-   "msg_id": 18722,
-   "is_media": true,
-   "src_hash": "708700dafa5c",
-   "body_hash": "570a05415bc5"
-  },
-  "395469": {
-   "msg_id": 18723,
-   "is_media": false,
-   "src_hash": "c682c3e74312",
-   "body_hash": "224cb82468a4"
-  },
-  "395470": {
-   "msg_id": 18724,
-   "is_media": false,
-   "src_hash": "d7c6c994c0de",
-   "body_hash": "bdc78d764c6a"
-  },
   "395471": {
    "msg_id": 18725,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "df6041165686",
    "body_hash": "d0a279bcb7c8"
+  },
+  "395685": {
+   "msg_id": 18945,
+   "is_media": false,
+   "src_hash": "d3e34d76b79d",
+   "body_hash": "0d846d5b4ac1"
+  },
+  "395686": {
+   "msg_id": 18946,
+   "is_media": true,
+   "src_hash": "6e9a73a36913",
+   "body_hash": "78f792407426"
+  },
+  "395687": {
+   "msg_id": 18947,
+   "is_media": true,
+   "src_hash": "707b86b30212",
+   "body_hash": "30fd5d5751f1"
   }
  },
  "daily_clubs": {
