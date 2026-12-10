@@ -1,18 +1,6 @@
 {
- "offside": 395587,
+ "offside": 395593,
  "seen": [
-  "ab0707fcccd1",
-  "f4c1cfcf19c7",
-  "08ac08168d8b",
-  "dc70d4b8da10",
-  "439079cbcf5b",
-  "43d43ad57776",
-  "b8896dc688eb",
-  "bfb8c81899ae",
-  "9932f20d4665",
-  "1abdb4ffcc2a",
-  "264adee4d527",
-  "a3a8710e6902",
   "1ac8144ffd31",
   "024d0502b5a1",
   "956a59c5328e",
@@ -300,18 +288,24 @@
   "6f9886a55002",
   "d7a2028d00a6",
   "c3926a29fd9c",
-  "a35ec2add81b"
+  "a35ec2add81b",
+  "b159025aadf6",
+  "4178bdb08350",
+  "2fe4d27158b2",
+  "22528ddb4979",
+  "6575624e4ec7",
+  "cf1e57d90f8f",
+  "s:d3dde2ae2f3c",
+  "df031739622b",
+  "3d90dca2451c",
+  "5eb8026ee959",
+  "49cd86721e86",
+  "209724d285c4"
  ],
- "seo_msg": 18826,
+ "seo_msg": 18851,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395340": 18624,
-  "395341": 18625,
-  "395342": 18626,
-  "395343": 18627,
-  "395344": 18628,
-  "395346": 18629,
   "395347": 18630,
   "395348": 18631,
   "395349": 18632,
@@ -505,7 +499,13 @@
   "395584": 18841,
   "395585": 18842,
   "395586": 18843,
-  "395587": 18844
+  "395587": 18844,
+  "395588": 18845,
+  "395589": 18846,
+  "395590": 18847,
+  "395591": 18848,
+  "395592": 18849,
+  "395593": 18850
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,67 +513,47 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 9
+   "ok": 47,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 39
+   "ok": 18,
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 7,
+   "ok": 8,
    "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 21,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "انهي مباراه": 1796858250,
-  "وهو يعاني": 1796858250,
-  "بعض الالم": 1796858250,
-  "وقررنا الا": 1796858250,
-  "كنت محبط": 1796858239,
-  "جدا عندما": 1796858239,
-  "عدلوا النتيجه": 1796858239,
-  "ومحبط اكثر": 1796858239,
-  "عندما سجلوا": 1796858239,
-  "الصعب تقبل": 1796858496,
-  "هذا الامر": 1796858496,
-  "انني كنت": 1796858496,
-  "ساشعر بخيبه": 1796858496,
-  "امل حتي": 1796858496,
-  "صداره البريميرليغ": 1796858795,
-  "وضمن المراكز": 1796858795,
-  "دوري الابطال": 1796858795,
-  "وانا واثق": 1796858795,
-  "باننا سنواصل": 1796858795,
-  "صداره": 1796858795,
   "يحطم الرقم": 1796859096,
   "القياسي الذي": 1796859096,
   "كان بحوزه": 1796859096,
@@ -688,7 +668,7 @@
   "جاغيلونيا بياليستوك": 1796920642,
   "جاغيلونيا": 1796920642,
   "سيلتا فيغو": 1796925091,
-  "اولمبيك": 1796920635,
+  "اولمبيك": 1796926908,
   "طرابزون سبور": 1796925102,
   "طرابزون": 1796920587,
   "بيرس مورغان": 1796922510,
@@ -718,9 +698,9 @@
   "اندريس انيستا": 1796924808,
   "توني كروس": 1796924808,
   "اسيسست كولوو": 1796925116,
-  "اسيسست": 1796925116,
+  "اسيسست": 1796926963,
   "كولوو": 1796925116,
-  "موااني": 1796925116,
+  "موااني": 1796926963,
   "ايخاتور": 1796925110,
   "بدايه المباراه": 1796925102,
   "دوري الموتمر": 1796925102,
@@ -753,12 +733,29 @@
   "عثماان سوو": 1796926294,
   "اسيسست كامل": 1796926294,
   "بياليستووك": 1796926294,
-  "طراابزوون": 1796926614
+  "طراابزوون": 1796926614,
+  "طراابزون سبوور": 1796926980,
+  "بول اونوتشوو": 1796926980,
+  "طراابزون": 1796926980,
+  "سبوور": 1796926980,
+  "يابلونييتس": 1796926980,
+  "اونوتشوو": 1796926980,
+  "جول \r\n\r\nالثالث": 1796926963,
+  "كولو موااني": 1796926963,
+  "اسيسست ايخاتوور": 1796926963,
+  "الثالث": 1796926963,
+  "يلغيها": 1796926952,
+  "يعوود": 1796926922,
+  "بورخا اغليسياس": 1796926908,
+  "يضيع ضربه": 1796926908,
+  "بورخا": 1796926908,
+  "اغليسياس": 1796926908,
+  "لسيلتا": 1796926908,
+  "الحكمم يرااجع": 1796926899,
+  "الحكمم": 1796926899,
+  "يرااجع": 1796926899
  },
  "match_glossary": {
-  "Emmanuel Ayawsi": 1796766158.6851737,
-  "Dani Olmo": 1796767920.0358167,
-  "Michael Olise": 1796767591.9320724,
   "Joshua Kimmich": 1796766118.9915576,
   "Facing Manchester City": 1796766077.6212287,
   "Willian Pacho": 1796767467.3982773,
@@ -927,7 +924,7 @@
   "Jagiellonia Bialystok": 1796925099.3426769,
   "Crystal Palace": 1796926349.4006782,
   "Olympique Marseille": 1796925099.3426769,
-  "Celta Vigo": 1796925099.3426769,
+  "Celta Vigo": 1796926908.737657,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -955,15 +952,12 @@
   "Jørgen Strand Larsen": 1796926030.5277007,
   "Strand Larsen": 1796925992.6406927,
   "Ousmane Camara": 1796926349.4006782,
-  "Kamil Jóźwiak": 1796926299.9429655
+  "Kamil Jóźwiak": 1796926299.9429655,
+  "Paul Onuachu": 1796926981.4593909,
+  "Kolo Muani": 1796926963.6104004,
+  "Borja Iglesias": 1796926908.737657
  },
  "parent_en": {
-  "395335": "First goal for Inter against Brescia  • Inter scored the first goal against Brescia.",
-  "395337": "Didi Mamarco  • Didi Mamarco.",
-  "395338": "+3 ⚽️⚽️",
-  "395339": "Half-time lead for Fenerbahçe in Europe  • LASK 0-1 Fenerbahçe at the break in the Champions League sixth round. ⚽ Matteo Guendouzi scored f",
-  "395340": "Stuttgart 0-1 Lille at half-time  ⚽ Ayase Ueda scored, assisted by Souriba Diaw.",
-  "395341": "Lens take 2-0 lead against Bodø/Glimt at half-time  • Florian Thauvin opened the scoring for Lens, assisted by Florian Sotoca. • Franjo Ivan",
   "395342": "Goalless stalemate at the break in Champions League  • Liverpool 0-0 Porto at half-time in the sixth round of the Champions League.",
   "395343": "Late Real Madrid corner",
   "395344": "Inter Milan lead Borussia Dortmund  • Federico Dimarco scored the 44th-minute opening goal for Inter Milan, assisted by Lautaro Martínez, ma",
@@ -1157,45 +1151,15 @@
   "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber.",
   "395585": "Jagiellonia Białystok level against Crystal Palace  ⚽ Ousmane Camara scored the first goal for Jagiellonia Białystok, assisted by Kamil Jóźw",
   "395586": "Jagiellonia Białystok 1-1 Crystal Palace  ⚽ Ousmane Camara equalised for Jagiellonia Białystok in the 22nd minute.",
-  "395587": "Trabzonspor penalty"
+  "395587": "Trabzonspor penalty",
+  "395588": "Referee reviews incident",
+  "395589": "Borja Iglesias misses penalty for Celta Vigo  • Borja Iglesias missed a penalty for Celta Vigo against Olympique de Marseille.",
+  "395590": "Referee goes to the VAR monitor",
+  "395591": "VAR check cancelled.",
+  "395592": "Juventus extend lead over ***  • Third goal for Juventus against *** [0-3]. ⚽ Kolo Muani scored, assisted by Ikhator.",
+  "395593": "Trabzonspor take the lead  • Paul Onuachu scored the first goal for Trabzonspor against Jablonec [1-0]."
  },
  "sent_recent": {
-  "395340": {
-   "msg_id": 18624,
-   "is_media": false,
-   "src_hash": "a9da0bb477fe",
-   "body_hash": "7f6ea9ef560b"
-  },
-  "395341": {
-   "msg_id": 18625,
-   "is_media": false,
-   "src_hash": "c07200800663",
-   "body_hash": "1289a63b58d2"
-  },
-  "395342": {
-   "msg_id": 18626,
-   "is_media": false,
-   "src_hash": "72b52ad31a29",
-   "body_hash": "0671d28cd473"
-  },
-  "395343": {
-   "msg_id": 18627,
-   "is_media": false,
-   "src_hash": "6c3f258d992e",
-   "body_hash": "f169d0a9cc80"
-  },
-  "395344": {
-   "msg_id": 18628,
-   "is_media": true,
-   "src_hash": "6b4dde80e3c4",
-   "body_hash": "12b16fcbff8e"
-  },
-  "395346": {
-   "msg_id": 18629,
-   "is_media": false,
-   "src_hash": "8bc0130c6879",
-   "body_hash": "de49f6daad9f"
-  },
   "395347": {
    "msg_id": 18630,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "c3926a29fd9c",
    "body_hash": "a35ec2add81b"
+  },
+  "395588": {
+   "msg_id": 18845,
+   "is_media": false,
+   "src_hash": "b159025aadf6",
+   "body_hash": "4178bdb08350"
+  },
+  "395589": {
+   "msg_id": 18846,
+   "is_media": false,
+   "src_hash": "2fe4d27158b2",
+   "body_hash": "22528ddb4979"
+  },
+  "395590": {
+   "msg_id": 18847,
+   "is_media": false,
+   "src_hash": "6575624e4ec7",
+   "body_hash": "cf1e57d90f8f"
+  },
+  "395591": {
+   "msg_id": 18848,
+   "is_media": false,
+   "src_hash": "s:d3dde2ae2f3c",
+   "body_hash": "df031739622b"
+  },
+  "395592": {
+   "msg_id": 18849,
+   "is_media": false,
+   "src_hash": "3d90dca2451c",
+   "body_hash": "5eb8026ee959"
+  },
+  "395593": {
+   "msg_id": 18850,
+   "is_media": false,
+   "src_hash": "49cd86721e86",
+   "body_hash": "209724d285c4"
   }
  },
  "daily_clubs": {
