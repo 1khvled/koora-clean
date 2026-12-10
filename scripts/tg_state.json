@@ -1,8 +1,6 @@
 {
- "offside": 395574,
+ "offside": 395575,
  "seen": [
-  "644324cca535",
-  "f719a21b7bb2",
   "5a203df0459d",
   "78f4406ffd6a",
   "07d386581041",
@@ -300,13 +298,14 @@
   "d3c29e06aaec",
   "cc76d52c2160",
   "a67a4b80eb98",
-  "7dc8edfeede7"
+  "7dc8edfeede7",
+  "00922e29a4b9",
+  "88004b1425dc"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395307": 18609,
   "395309": 18610,
   "395310": 18611,
   "395311": 18612,
@@ -505,7 +504,8 @@
   "395569": 18828,
   "395570": 18829,
   "395572": 18830,
-  "395574": 18831
+  "395574": 18831,
+  "395575": 18832
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 48,
-   "fail": 5
+   "fail": 6
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
-  },
-  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
    "fail": 59
   },
+  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+   "ok": 0,
+   "fail": 51
+  },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 21,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دايما": 1796857003,
-  "فريق انجليزي": 1796857307,
-  "الفوز خلال": 1796857307,
-  "جوله كامله": 1796857307,
-  "مرحله المجموعات": 1796857307,
   "وذلك للمره": 1796857307,
   "يوجد سوي": 1796857302,
   "لاعب واحد": 1796857302,
@@ -637,7 +632,7 @@
   "المرشحون": 1796859985,
   "لجايزه": 1796859985,
   "الاسبوع": 1796918804,
-  "تيري هنري": 1796862433,
+  "تيري هنري": 1796924808,
   "لماذا فعلت": 1796862078,
   "ذلك بفريقي": 1796862078,
   "كره القدم": 1796862078,
@@ -753,13 +748,14 @@
   "روبيرتو": 1796923593,
   "مارتينيز": 1796923593,
   "مدربا": 1796923593,
-  "للمنتخب": 1796923593
+  "للمنتخب": 1796923593,
+  "لافضل لاعب": 1796924808,
+  "عبر التاريخ": 1796924808,
+  "جون ماكغين": 1796924808,
+  "اندريس انيستا": 1796924808,
+  "توني كروس": 1796924808
  },
  "match_glossary": {
-  "Johan Manzambi": 1796762607.6921701,
-  "Old Trafford": 1796762493.5583513,
-  "Souhaiba Ndiaye": 1796763471.1256986,
-  "Carlos Forbs": 1796767739.2557805,
   "Oscar Dorley": 1796763504.8182864,
   "David Jurásek": 1796768317.6450508,
   "Full Barcelona": 1796763070.1688447,
@@ -800,7 +796,7 @@
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
   "Benoît Badiashile": 1796768327.9747403,
-  "John McGinn": 1796768322.8875601,
+  "John McGinn": 1796924814.9226804,
   "Lucas Torreira": 1796768202.954153,
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
@@ -840,7 +836,7 @@
   "Yahor Nazaryna": 1796845006.6610887,
   "Luka Mirlis": 1796845006.6610887,
   "Mirlind Emini": 1796843235.3180313,
-  "Thierry Henry": 1796862439.248442,
+  "Thierry Henry": 1796924814.9226804,
   "Arda Turan": 1796845018.8569803,
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
@@ -955,10 +951,13 @@
   "Paul Joyce": 1796922494.0051463,
   "Emmanuel Emegha": 1796923421.890699,
   "Fabrizio Romano": 1796923601.84818,
-  "Roberto Martínez": 1796923601.84818
+  "Roberto Martínez": 1796923601.84818,
+  "Harvey Barnes": 1796924814.9226804,
+  "Lionel Messi": 1796924814.9226804,
+  "Andrés Iniesta": 1796924814.9226804,
+  "Toni Kroos": 1796924814.9226804
  },
  "parent_en": {
-  "395305": "Lewis-Skelly booked  • Lewis-Skelly received a yellow card.",
   "395306": "Fenerbahçe take the lead against LASK  • First goal Fenerbahçe against LASK [1-0] • Gündoğdu scored.",
   "395308": "Kylian Mbappé continues scoring run in the Champions League  • Kylian Mbappé has scored in every single Champions League match this season, ",
   "395303": "Atlético Madrid goal replay  • Goal replay.",
@@ -1157,15 +1156,10 @@
   "395569": "Everton midfielder Christian Nørgaard undergoes Achilles surgery  • Christian Nørgaard has undergone surgery for an Achilles tendon injury. ",
   "395570": "Piers Morgan: \"Palmer looks like a spoiled child.\"",
   "395572": "Emmanuel Emegha on the Ballon d'Or  • Emmanuel Emegha said he never told himself he wanted to win the Ballon d'Or, but knows it is possible ",
-  "395574": "Fabrizio Romano confirms Roberto Martínez as Qatar manager"
+  "395574": "Fabrizio Romano confirms Roberto Martínez as Qatar manager",
+  "395575": "Harvey Barnes' all-time best player by nationality  • Argentina: Lionel Messi • Scotland: John McGinn • Spain: Andrés Iniesta • Netherlands:"
  },
  "sent_recent": {
-  "395307": {
-   "msg_id": 18609,
-   "is_media": true,
-   "src_hash": "ea8d6ba74ba8",
-   "body_hash": "013c2a089ae6"
-  },
   "395309": {
    "msg_id": 18610,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a67a4b80eb98",
    "body_hash": "7dc8edfeede7"
+  },
+  "395575": {
+   "msg_id": 18832,
+   "is_media": true,
+   "src_hash": "00922e29a4b9",
+   "body_hash": "88004b1425dc"
   }
  },
  "daily_clubs": {
