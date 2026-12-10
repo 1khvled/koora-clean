@@ -1,12 +1,6 @@
 {
- "offside": 395551,
+ "offside": 395554,
  "seen": [
-  "47bdcb02dfa7",
-  "05d7f40a2fc4",
-  "f8cea65a307e",
-  "0dec985908c5",
-  "09f0b6c73594",
-  "931df60f48ea",
   "eb0aa053f154",
   "08cc8e479f5c",
   "1fda574c65a6",
@@ -300,15 +294,18 @@
   "e0bf64469590",
   "4ad0162c61c5",
   "5beb708d8155",
-  "c225b4505291"
+  "c225b4505291",
+  "07303595f49c",
+  "de69540071e3",
+  "80c2ece3d6ac",
+  "91b812fba4d9",
+  "58e2e40abe0c",
+  "8d7c1b868fae"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395289": 18588,
-  "395290": 18589,
-  "395291": 18590,
   "395292": 18591,
   "395293": 18592,
   "395294": 18593,
@@ -505,7 +502,10 @@
   "395548": 18803,
   "395549": 18807,
   "395550": 18808,
-  "395551": 18809
+  "395551": 18809,
+  "395552": 18811,
+  "395553": 18812,
+  "395554": 18813
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 50,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التي سجلها": 1796855828,
-  "كنا عازمين": 1796855828,
-  "بكل تاكيد": 1796855828,
-  "تصله مخالفه": 1796855818,
-  "المديريه العامه": 1796855818,
-  "للمرور بسبب": 1796855818,
-  "تجاوز السرعه": 1796855818,
-  "يتغزل": 1796855818,
-  "المحتمل": 1796855818,
-  "اشكر لاعبي": 1796855806,
-  "لان هذه": 1796855806,
-  "كانت مباراتي": 1796855806,
-  "وبفضلهم تمكنا": 1796855806,
-  "تحقيق الفوز": 1796855806,
-  "لاعبي": 1796855806,
   "انتصارات متتاليه": 1796856113,
   "جديد بعد": 1796856113,
   "صمد بعشره": 1796856113,
@@ -753,10 +738,24 @@
   "مركز قلب": 1796904406,
   "الدفاع بدايه": 1796904406,
   "شهر يناير": 1796904406,
-  "ليكون خيارا": 1796904406
+  "ليكون خيارا": 1796904406,
+  "بول سكولز": 1796908418,
+  "مشاهده مباريات": 1796908418,
+  "الناس": 1796908418,
+  "سكولز": 1796908418,
+  "مشاهده": 1796908418,
+  "مباريات": 1796908418,
+  "عندما يجلس": 1796908412,
+  "فينيسوس جونيور": 1796908412,
+  "علي دكه": 1796908412,
+  "بينما يفوز": 1796908412,
+  "عندما يبدا": 1796908412,
+  "البرازيلي اساسيا": 1796908412,
+  "لاعب شهر": 1796908402,
+  "نوفمبر": 1796908402,
+  "الكالتشيو": 1796908402
  },
  "match_glossary": {
-  "Zlatko Tripić": 1796759622.873253,
   "Gjivai Zechiël": 1796759622.873253,
   "Junior Almeida": 1796759611.537039,
   "Firas Al-Buraikan": 1796761340.9565532,
@@ -827,7 +826,7 @@
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
   "Kylian Mbappé": 1796862439.248442,
-  "Donyell Malen": 1796768818.0782425,
+  "Donyell Malen": 1796908408.6601257,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
   "Jupp Heynckes": 1796768811.4209056,
@@ -840,14 +839,14 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796863889.8686838,
+  "Real Madrid": 1796908414.6008892,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
   "Real Betis": 1796857894.4278505,
   "Slovan Bratislava": 1796843262.1778245,
   "Shakhtar Donetsk": 1796845006.6610887,
-  "Vinícius Júnior": 1796857007.9810424,
+  "Vinícius Júnior": 1796908414.6008892,
   "Kylian Mbappé's": 1796854895.8353658,
   "Ali Muhammad Ali": 1796838426.1174903,
   "Alisson Santana": 1796845006.6610887,
@@ -955,12 +954,10 @@
   "Champions League Player": 1796859989.1968305,
   "Aston Villa": 1796899900.9136586,
   "Unai Emery": 1796899900.9136586,
-  "Bayern Munich": 1796904113.5895157
+  "Bayern Munich": 1796904113.5895157,
+  "Paul Scholes": 1796908423.0452783
  },
  "parent_en": {
-  "395260": "Real Madrid sets Champions League record  • Real Madrid secured the fastest two-goal lead by an away team in Champions League history in jus",
-  "395261": "Ayase Ueda's early strike gives Lille a 1-0 lead over Stuttgart  ⚽ Ayase Ueda scored a 3rd‑minute goal for Lille, assisted by Suriiba Diaun.",
-  "395263": "Mbappé misses a golden chance for the third  • Mbappé sent a cross into the side netting after overhitting his touch.",
   "395266": "Diomandi cross cleared by Konsa  • Diomandi delivered a cross towards Mbappé, but Konsa cleared the danger.",
   "395267": "Ibehind Konsa",
   "395286": "Penalty awarded to Atlético Madrid  • Atlético Madrid win a penalty after the goalkeeper fouls Alex Baena.",
@@ -1157,27 +1154,12 @@
   "395548": "Real Madrid bus leaves Dean Huijsen behind at Emirates Stadium",
   "395549": "Aston Villa tie down Unai Emery to long-term deal  • Aston Villa have officially announced that Spanish manager Unai Emery has signed a cont",
   "395550": "Dressing room tension at Bayern Munich  • Friction has emerged between Olise and several Bayern Munich teammates over his reactions to other",
-  "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr"
+  "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr",
+  "395552": "Donyell Malen claims Serie A Player of the Month award",
+  "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
+  "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games"
  },
  "sent_recent": {
-  "395289": {
-   "msg_id": 18588,
-   "is_media": false,
-   "src_hash": "3607a5ea27ba",
-   "body_hash": "9010ea711d04"
-  },
-  "395290": {
-   "msg_id": 18589,
-   "is_media": false,
-   "src_hash": "89164826caa3",
-   "body_hash": "3def2526073e"
-  },
-  "395291": {
-   "msg_id": 18590,
-   "is_media": false,
-   "src_hash": "b43edf909c58",
-   "body_hash": "43c73b5083ee"
-  },
   "395292": {
    "msg_id": 18591,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "5beb708d8155",
    "body_hash": "c225b4505291"
+  },
+  "395552": {
+   "msg_id": 18811,
+   "is_media": true,
+   "src_hash": "07303595f49c",
+   "body_hash": "de69540071e3"
+  },
+  "395553": {
+   "msg_id": 18812,
+   "is_media": true,
+   "src_hash": "80c2ece3d6ac",
+   "body_hash": "91b812fba4d9"
+  },
+  "395554": {
+   "msg_id": 18813,
+   "is_media": true,
+   "src_hash": "58e2e40abe0c",
+   "body_hash": "8d7c1b868fae"
   }
  },
  "daily_clubs": {
