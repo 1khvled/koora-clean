@@ -1,10 +1,6 @@
 {
- "offside": 395582,
+ "offside": 395584,
  "seen": [
-  "c5a5bb735f81",
-  "bd9abcf84e6e",
-  "dfc04b3bf401",
-  "a6eed6cf10b9",
   "91885e99a269",
   "b9be2ec9318b",
   "8b4c29794a66",
@@ -300,14 +296,16 @@
   "e4f571d4f224",
   "f5f9262391eb",
   "071b41215d8b",
-  "0829ffe40748"
+  "0829ffe40748",
+  "bf6ea5a496e3",
+  "0ca040ca91c6",
+  "7398fc925b0d",
+  "3a314e3e5db7"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395316": 18617,
-  "395335": 18620,
   "395337": 18621,
   "395338": 18622,
   "395339": 18623,
@@ -505,7 +503,9 @@
   "395579": 18836,
   "395580": 18837,
   "395581": 18838,
-  "395582": 18839
+  "395582": 18839,
+  "395583": 18840,
+  "395584": 18841
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 7
+   "ok": 52,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 8,
+   "ok": 9,
    "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اندوني ايراولا": 1796858496,
-  "لدينا مباراه": 1796857903,
-  "اخري صعبه": 1796857903,
-  "نهايه الاسبوع": 1796857903,
-  "وباركولا قدموا": 1796857903,
-  "مباراه رايعه": 1796857903,
-  "المباراه الاخيره": 1796857898,
-  "كنا نستحق": 1796857898,
-  "اعتقد انني": 1796857898,
-  "اشعر بذلك": 1796857898,
   "لقد سيطرنا": 1796857898,
   "اهدرنا نقاطا": 1796857890,
   "صنعنا العديد": 1796857890,
@@ -753,13 +743,19 @@
   "غونزاليس": 1796925515,
   "نيكولااس جونزاليس": 1796925506,
   "نيكولااس": 1796925506,
-  "جونزاليس": 1796925506
+  "جونزاليس": 1796925506,
+  "ياغيلونيا بياويستوك": 1796926011,
+  "ياغيلونيا": 1796926011,
+  "بياويستوك": 1796926011,
+  "كوينتن": 1796926011,
+  "جاغيلونياا بياليستووك": 1796925988,
+  "سترااند لارسنن": 1796925988,
+  "اسيسست كوينتن": 1796925988,
+  "كريستاال": 1796925988,
+  "بالااس": 1796925988,
+  "جاغيلونياا": 1796925988
  },
  "match_glossary": {
-  "Oscar Kubiak": 1796765607.6891708,
-  "David Jurasek": 1796765607.6891708,
-  "Rico Lewis": 1796765527.7273386,
-  "Ridle Baku": 1796765523.406133,
   "Brajan Gruda": 1796768214.8310456,
   "Mubarak Suleiman": 1796766158.6851737,
   "Emmanuel Ayawsi": 1796766158.6851737,
@@ -931,7 +927,7 @@
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
   "Jagiellonia Bialystok": 1796925099.3426769,
-  "Crystal Palace": 1796920643.5809944,
+  "Crystal Palace": 1796926030.5277007,
   "Olympique Marseille": 1796925099.3426769,
   "Celta Vigo": 1796925099.3426769,
   "Piers Morgan": 1796922511.922292,
@@ -955,11 +951,13 @@
   "Europa League Round": 1796925099.3426769,
   "Hassan Al-Aidrous": 1796925099.3426769,
   "Rapid Arena": 1796925099.3426769,
-  "Nicolás González": 1796925537.723002
+  "Nicolás González": 1796925537.723002,
+  "Jagiellonia Białystok": 1796926030.5277007,
+  "Quinten Timber": 1796926030.5277007,
+  "Jørgen Strand Larsen": 1796926030.5277007,
+  "Strand Larsen": 1796925992.6406927
  },
  "parent_en": {
-  "395312": "Jude Bellingham close call  • Jude Bellingham went close as his effort drifted just past the post.",
-  "395313": "The fourth was lost to Madrid at the Emirates Stadium.",
   "395314": "Lens double lead against Bodø/Glimt  • Franjo Ivanović scored the second goal for Lens against Bodø/Glimt in the 34th minute, making it 2-0,",
   "395315": "Bellingham close to scoring the 4th  • Bellingham nearly scored the 4th goal.",
   "395316": "Jude Bellingham chance replay",
@@ -1157,21 +1155,11 @@
   "395579": "Kuluu Muwany founded",
   "395580": "Juventus opening goal  • Juventus scored their first goal.",
   "395581": "Juventus score their second  • Nicolás González scored the second goal for Juventus, making it 0-2.",
-  "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0."
+  "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0.",
+  "395583": "Crystal Palace trail Jagiellonia Białystok  • Jagiellonia Białystok scored their first goal against Crystal Palace to make it 0-1, scored by",
+  "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber."
  },
  "sent_recent": {
-  "395316": {
-   "msg_id": 18617,
-   "is_media": true,
-   "src_hash": "a41eba57b33a",
-   "body_hash": "e08b8444eecb"
-  },
-  "395335": {
-   "msg_id": 18620,
-   "is_media": false,
-   "src_hash": "6b0056af36cc",
-   "body_hash": "941081f3dd21"
-  },
   "395337": {
    "msg_id": 18621,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "071b41215d8b",
    "body_hash": "0829ffe40748"
+  },
+  "395583": {
+   "msg_id": 18840,
+   "is_media": false,
+   "src_hash": "bf6ea5a496e3",
+   "body_hash": "0ca040ca91c6"
+  },
+  "395584": {
+   "msg_id": 18841,
+   "is_media": true,
+   "src_hash": "7398fc925b0d",
+   "body_hash": "3a314e3e5db7"
   }
  },
  "daily_clubs": {
