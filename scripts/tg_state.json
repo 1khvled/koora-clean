@@ -1,8 +1,6 @@
 {
- "offside": 395554,
+ "offside": 395555,
  "seen": [
-  "eb0aa053f154",
-  "08cc8e479f5c",
   "1fda574c65a6",
   "55eb696ea56a",
   "e0bfb8721c73",
@@ -300,13 +298,14 @@
   "80c2ece3d6ac",
   "91b812fba4d9",
   "58e2e40abe0c",
-  "8d7c1b868fae"
+  "8d7c1b868fae",
+  "40ca37162e2e",
+  "108aef94f0ee"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395292": 18591,
   "395293": 18592,
   "395294": 18593,
   "395295": 18594,
@@ -505,7 +504,8 @@
   "395551": 18809,
   "395552": 18811,
   "395553": 18812,
-  "395554": 18813
+  "395554": 18813,
+  "395555": 18814
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
+   "ok": 51,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انتصارات متتاليه": 1796856113,
-  "جديد بعد": 1796856113,
-  "صمد بعشره": 1796856113,
-  "لاعبين امام": 1796856113,
-  "اتلتيك بيلباو": 1796856113,
-  "حقق العلامه": 1796856113,
   "جيده للغايه": 1796856103,
   "تحدثت معه": 1796856103,
   "واخبرني بكل": 1796856103,
@@ -753,12 +747,15 @@
   "البرازيلي اساسيا": 1796908412,
   "لاعب شهر": 1796908402,
   "نوفمبر": 1796908402,
-  "الكالتشيو": 1796908402
+  "الكالتشيو": 1796908402,
+  "اليساندرو باستوني": 1796910137,
+  "نيكو شلوتيربيك": 1796910137,
+  "يقنعا هانسي": 1796910137,
+  "حتي هذه": 1796910137,
+  "فيرناندو بولو": 1796910137,
+  "اليساندرو": 1796910137
  },
  "match_glossary": {
-  "Gjivai Zechiël": 1796759622.873253,
-  "Junior Almeida": 1796759611.537039,
-  "Firas Al-Buraikan": 1796761340.9565532,
   "Erling Haaland's": 1796760139.2410789,
   "Hiroki Ito": 1796767591.9320724,
   "Fermín López": 1796768495.3833861,
@@ -827,7 +824,7 @@
   "Hansi Flick's": 1796768495.3833861,
   "Kylian Mbappé": 1796862439.248442,
   "Donyell Malen": 1796908408.6601257,
-  "Hansi Flick": 1796768811.4209056,
+  "Hansi Flick": 1796910147.098442,
   "Thomas Tuchel": 1796768811.4209056,
   "Jupp Heynckes": 1796768811.4209056,
   "Manchester City's": 1796769131.936254,
@@ -955,10 +952,12 @@
   "Aston Villa": 1796899900.9136586,
   "Unai Emery": 1796899900.9136586,
   "Bayern Munich": 1796904113.5895157,
-  "Paul Scholes": 1796908423.0452783
+  "Paul Scholes": 1796908423.0452783,
+  "Alessandro Bastoni": 1796910147.098442,
+  "Nico Schlotterbeck": 1796910147.098442,
+  "Fernando Polo": 1796910147.098442
  },
  "parent_en": {
-  "395266": "Diomandi cross cleared by Konsa  • Diomandi delivered a cross towards Mbappé, but Konsa cleared the danger.",
   "395267": "Ibehind Konsa",
   "395286": "Penalty awarded to Atlético Madrid  • Atlético Madrid win a penalty after the goalkeeper fouls Alex Baena.",
   "395289": "Kylian strikes again  • Kylian scores once more.",
@@ -1157,15 +1156,10 @@
   "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr",
   "395552": "Donyell Malen claims Serie A Player of the Month award",
   "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
-  "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games"
+  "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games",
+  "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer"
  },
  "sent_recent": {
-  "395292": {
-   "msg_id": 18591,
-   "is_media": false,
-   "src_hash": "19d9c897cd36",
-   "body_hash": "34e5c8cace89"
-  },
   "395293": {
    "msg_id": 18592,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "58e2e40abe0c",
    "body_hash": "8d7c1b868fae"
+  },
+  "395555": {
+   "msg_id": 18814,
+   "is_media": true,
+   "src_hash": "40ca37162e2e",
+   "body_hash": "108aef94f0ee"
   }
  },
  "daily_clubs": {
