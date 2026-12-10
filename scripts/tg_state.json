@@ -1,8 +1,6 @@
 {
- "offside": 395544,
+ "offside": 395545,
  "seen": [
-  "cb4786c8d537",
-  "530c765ae0bc",
   "a53fe1d26d12",
   "1fc686538de5",
   "6ccb543c10a6",
@@ -300,13 +298,14 @@
   "9d4d4bd36408",
   "acfced846aa7",
   "822f600b7db8",
-  "02944e193e24"
+  "02944e193e24",
+  "2c502e64e94f",
+  "c7f52e3bfaba"
  ],
  "seo_msg": 18783,
  "last_promo": 1796818884.992944,
  "post_retry": {},
  "msgmap": {
-  "395263": 18582,
   "395265": 18583,
   "395266": 18584,
   "395267": 18585,
@@ -505,7 +504,8 @@
   "395540": 18796,
   "395541": 18797,
   "395543": 18798,
-  "395544": 18799
+  "395544": 18799,
+  "395545": 18800
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796818884.992944,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
+   "ok": 51,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اجد امرا": 1796855579,
-  "سلبيا واحدا": 1796855579,
-  "لاعبي فريقي": 1796855579,
-  "لقد ردوا": 1796855579,
-  "علي ارض": 1796855579,
-  "سلبيا": 1796855579,
   "كنا نعلم": 1796855568,
   "سيضغط بقوه": 1796855568,
   "الامام ويراقب": 1796855568,
@@ -753,7 +747,13 @@
   "لاعب الاسبوع": 1796859985,
   "المرشحون": 1796859985,
   "لجايزه": 1796859985,
-  "الاسبوع": 1796859985
+  "الاسبوع": 1796859985,
+  "تيري هنري": 1796862078,
+  "لماذا فعلت": 1796862078,
+  "ذلك بفريقي": 1796862078,
+  "كره القدم": 1796862078,
+  "احيانا تدخل": 1796862078,
+  "التسديدات الشباك": 1796862078
  },
  "match_glossary": {
   "Nicolas Pépé": 1796759936.5458198,
@@ -829,7 +829,7 @@
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796768495.3833861,
-  "Kylian Mbappé": 1796859101.931647,
+  "Kylian Mbappé": 1796862082.4612107,
   "Donyell Malen": 1796768818.0782425,
   "Hansi Flick": 1796768811.4209056,
   "Thomas Tuchel": 1796768811.4209056,
@@ -843,7 +843,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796859409.9010398,
+  "Real Madrid": 1796862082.4612107,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -864,7 +864,7 @@
   "Yahor Nazaryna": 1796845006.6610887,
   "Luka Mirlis": 1796845006.6610887,
   "Mirlind Emini": 1796843235.3180313,
-  "Thierry Henry": 1796845910.501074,
+  "Thierry Henry": 1796862082.4612107,
   "Arda Turan": 1796845018.8569803,
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
@@ -958,7 +958,6 @@
   "Champions League Player": 1796859989.1968305
  },
  "parent_en": {
-  "395253": "Camavinga assist  • Camavinga provided an assist.",
   "395254": "4 minutes. Two-nil to Merengue.",
   "395255": "Yan Diomandi's second strike puts Real Madrid 2-0 up against Arsenal  ⚽ Yan Diomandi scored in the 4th minute, assisted by Eduardo Camavinga",
   "395256": "Real Madrid top the table  • Real Madrid move to the summit of the standings.",
@@ -1157,15 +1156,10 @@
   "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
   "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League",
   "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees.",
-  "395544": "Champions League Player of the Week nominees announced"
+  "395544": "Champions League Player of the Week nominees announced",
+  "395545": "Thierry Henry questions Kylian Mbappé over Real Madrid display  • Kylian Mbappé said that sometimes shots go in and sometimes they fly into "
  },
  "sent_recent": {
-  "395263": {
-   "msg_id": 18582,
-   "is_media": false,
-   "src_hash": "3846fb59dc2a",
-   "body_hash": "56bd191bbbbd"
-  },
   "395265": {
    "msg_id": 18583,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "822f600b7db8",
    "body_hash": "02944e193e24"
+  },
+  "395545": {
+   "msg_id": 18800,
+   "is_media": true,
+   "src_hash": "2c502e64e94f",
+   "body_hash": "c7f52e3bfaba"
   }
  },
  "daily_clubs": {
