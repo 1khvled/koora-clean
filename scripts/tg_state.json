@@ -1,17 +1,6 @@
 {
- "offside": 395646,
+ "offside": 395651,
  "seen": [
-  "58d0a5f2a480",
-  "b22ad8ac1a9f",
-  "35ea45f14b9a",
-  "0c1940f2eb34",
-  "4415739d6838",
-  "66d2d8b308ec",
-  "0ae41317bba2",
-  "7ceb88af9ed0",
-  "6c9dc7c92e4c",
-  "91c965b41210",
-  "f5df0b5e0c53",
   "493836b4d616",
   "2852115a80a7",
   "7333534ce907",
@@ -300,17 +289,23 @@
   "393ca07ae69d",
   "00f9c8c322fc",
   "889a144364d4",
-  "31a16db44b0b"
+  "31a16db44b0b",
+  "de26f907b8a0",
+  "b5bba00845c9",
+  "463ab2af943e",
+  "3f40aaf5ff48",
+  "67cf16a3405a",
+  "9c4c525e4c29",
+  "6eae7e07a945",
+  "21a266cfdfd3",
+  "1d303588bab4",
+  "a88377cef90a",
+  "efdcac269b3d"
  ],
  "seo_msg": 18899,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395400": 18683,
-  "395401": 18684,
-  "395402": 18685,
-  "395403": 18686,
-  "395404": 18687,
   "395405": 18688,
   "395412": 18691,
   "395413": 18692,
@@ -505,7 +500,12 @@
   "395643": 18902,
   "395644": 18903,
   "395645": 18904,
-  "395646": 18905
+  "395646": 18905,
+  "395647": 18906,
+  "395648": 18907,
+  "395649": 18908,
+  "395650": 18909,
+  "395651": 18910
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 12
+   "ok": 42,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 34
+   "ok": 19,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تدريبات": 1796910708,
-  "النصر": 1796910708,
-  "خوان لابورتا": 1796927471,
-  "شاء الله": 1796911305,
-  "يفوز بدوري": 1796911305,
-  "لابورتا": 1796927471,
-  "بدوري": 1796911305,
-  "الفريدو مارتينيز": 1796916087,
-  "يريد تجديد": 1796916087,
-  "عقد هانسي": 1796916087,
-  "حتي عام": 1796916087,
-  "الفريدو": 1796916087,
-  "سيتم تكريم": 1796918562,
-  "تياغو سيلفا": 1796918562,
-  "يوم السبت": 1796918562,
   "والان وبدعوه": 1796918562,
   "الرييس ناصر": 1796918562,
   "يعود القايد": 1796918562,
@@ -638,7 +623,7 @@
   "جاغيلونياا": 1796930202,
   "كاميل جوزفياك": 1796926324,
   "التعادل": 1796930611,
-  "عثمان": 1796926324,
+  "عثمان": 1796933802,
   "كريستاال بالااس": 1796927856,
   "عثماان سوو": 1796926294,
   "اسيسست كامل": 1796926294,
@@ -723,7 +708,7 @@
   "سيلتاا فيغوو": 1796930589,
   "ايغوور بايشااو": 1796930589,
   "ايغوور": 1796930589,
-  "اعاده": 1796930535,
+  "اعاده": 1796933898,
   "لتصبح النتيجه": 1796931376,
   "يستقبل": 1796931376,
   "الاوول": 1796931376,
@@ -738,7 +723,7 @@
   "ايلي جونيور": 1796933533,
   "جونيور": 1796933533,
   "بروكس": 1796933533,
-  "اسيسست": 1796933523,
+  "اسيسست": 1796933967,
   "ابرااهيم عثماان": 1796933523,
   "اسيسست جورجينيوو": 1796933523,
   "ابرااهيم": 1796933523,
@@ -753,14 +738,24 @@
   "وصول احد": 1796933508,
   "الفريقين متاخرا": 1796933508,
   "وستبدا المباراه": 1796933508,
-  "تمام الساعه": 1796933508
+  "تمام الساعه": 1796933508,
+  "غونزالو راموس": 1796933971,
+  "اردون ياشاري": 1796933971,
+  "غونزالو": 1796933971,
+  "راموس": 1796933971,
+  "اردون": 1796933971,
+  "ياشاري": 1796933971,
+  "غوونزاالو رامووس": 1796933967,
+  "غوونزاالو": 1796933967,
+  "رامووس": 1796933967,
+  "اشااري": 1796933967,
+  "الرايع": 1796933839,
+  "ابراهيم عثمان": 1796933802,
+  "جورجينيو روتر": 1796933802,
+  "ابراهيم": 1796933802,
+  "جورجينيو": 1796933802
  },
  "match_glossary": {
-  "Aleksandr Patrakov": 1796768202.954153,
-  "Bayern Munich's": 1796768500.600313,
-  "Hansi Flick's": 1796916094.5144038,
-  "Kylian Mbappé": 1796911612.7089298,
-  "Donyell Malen": 1796908408.6601257,
   "Hansi Flick": 1796910147.098442,
   "Thomas Tuchel": 1796768811.4209056,
   "Jupp Heynckes": 1796768811.4209056,
@@ -953,16 +948,16 @@
   "San Siro": 1796933215.2961497,
   "Eli Junior Kroupi": 1796933565.8946526,
   "David Brooks": 1796933565.8946526,
-  "Ibrahim Osman": 1796933524.4718075,
-  "Georginio Rutter": 1796933524.4718075,
-  "The Bayer Leverkusen": 1796933514.6208138
+  "Ibrahim Osman": 1796933830.9127066,
+  "Georginio Rutter": 1796933830.9127066,
+  "The Bayer Leverkusen": 1796933514.6208138,
+  "Gonçalo Ramos": 1796933996.6399698,
+  "Early Milan": 1796933996.6399698,
+  "Ardon Jashari": 1796933996.6399698,
+  "Brilliant Brighton": 1796933878.6356888,
+  "Hove Albion": 1796933830.9127066
  },
  "parent_en": {
-  "395398": "Lens extend lead against Bodø/Glimt  • ⚽️ Andrea Bulatović scored the third goal for Lens in the 61st minute, assisted by Florian Thauvin [3",
-  "395399": "Penalty awarded to Borussia Dortmund  • Penalty awarded to Borussia Dortmund against Inter Milan.",
-  "395400": "Brilliant challenge by Rice on Mbappé  • Rice made a fantastic challenge to stop Mbappé.",
-  "395401": "Tzolis misses a big chance  • Tzolis missed a clear chance.",
-  "395402": "Goal replay of Florian Wirtz  • Goal replay of Florian Wirtz.",
   "395403": "Declan Rice shines against Kylian Mbappé",
   "395404": "Penalty to Borussia Dortmund",
   "395405": "Calafiori and Merino on their way  • Calafiori and Merino are arriving.",
@@ -1157,39 +1152,14 @@
   "395643": "Bayer Leverkusen vs Beşiktaş delayed  • The Bayer Leverkusen against Beşiktaş kickoff was delayed because one of the teams arrived late. • T",
   "395644": "Bournemouth take the lead against Viktoria Plzeň  • Bournemouth scored their first goal through Croupy, assisted by Brooks [1-0]",
   "395645": "Brighton take the lead against Monaco  ⚽ Ibrahim Osman scored the first goal for Brighton against Monaco, assisted by Georginio Rutter [1-0]",
-  "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by"
+  "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by",
+  "395647": "Brighton & Hove Albion take early lead against Monaco  • Ibrahim Osman scored the opening goal for Brighton & Hove Albion in the 6th minute,",
+  "395648": "Brilliant Brighton goal replay",
+  "395649": "Goal replay for Bournemouth",
+  "395650": "Milan take the lead against Sunderland  • Gonçalo Ramos scored the first goal for Milan, assisted by Jashari [1-0].",
+  "395651": "Early Milan opener against Sunderland  • Gonçalo Ramos scored the opening goal for Milan in the 12th minute, assisted by Ardon Jashari, maki"
  },
  "sent_recent": {
-  "395400": {
-   "msg_id": 18683,
-   "is_media": false,
-   "src_hash": "dc70d4b8da10",
-   "body_hash": "439079cbcf5b"
-  },
-  "395401": {
-   "msg_id": 18684,
-   "is_media": false,
-   "src_hash": "43d43ad57776",
-   "body_hash": "b8896dc688eb"
-  },
-  "395402": {
-   "msg_id": 18685,
-   "is_media": true,
-   "src_hash": "bfb8c81899ae",
-   "body_hash": "9932f20d4665"
-  },
-  "395403": {
-   "msg_id": 18686,
-   "is_media": true,
-   "src_hash": "1abdb4ffcc2a",
-   "body_hash": "264adee4d527"
-  },
-  "395404": {
-   "msg_id": 18687,
-   "is_media": true,
-   "src_hash": "a3a8710e6902",
-   "body_hash": "1ac8144ffd31"
-  },
   "395405": {
    "msg_id": 18688,
    "is_media": false,
@@ -2333,8 +2303,8 @@
   "395642": {
    "msg_id": 18901,
    "is_media": false,
-   "src_hash": "f408fa3bd904",
-   "body_hash": "de26f907b8a0"
+   "src_hash": "c9e1ed307b00",
+   "body_hash": "93e76a970add"
   },
   "395643": {
    "msg_id": 18902,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "889a144364d4",
    "body_hash": "31a16db44b0b"
+  },
+  "395647": {
+   "msg_id": 18906,
+   "is_media": true,
+   "src_hash": "b5bba00845c9",
+   "body_hash": "463ab2af943e"
+  },
+  "395648": {
+   "msg_id": 18907,
+   "is_media": true,
+   "src_hash": "3f40aaf5ff48",
+   "body_hash": "67cf16a3405a"
+  },
+  "395649": {
+   "msg_id": 18908,
+   "is_media": true,
+   "src_hash": "9c4c525e4c29",
+   "body_hash": "6eae7e07a945"
+  },
+  "395650": {
+   "msg_id": 18909,
+   "is_media": false,
+   "src_hash": "21a266cfdfd3",
+   "body_hash": "1d303588bab4"
+  },
+  "395651": {
+   "msg_id": 18910,
+   "is_media": true,
+   "src_hash": "a88377cef90a",
+   "body_hash": "efdcac269b3d"
   }
  },
  "daily_clubs": {
