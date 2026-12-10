@@ -1,16 +1,6 @@
 {
- "offside": 395621,
+ "offside": 395626,
  "seen": [
-  "c4dbc16c590e",
-  "c91f1f2b579c",
-  "efabff03daa0",
-  "357a1667e82d",
-  "69e854b0aa43",
-  "86906ee3815d",
-  "708700dafa5c",
-  "570a05415bc5",
-  "02a96e14d351",
-  "c682c3e74312",
   "224cb82468a4",
   "d7c6c994c0de",
   "bdc78d764c6a",
@@ -300,17 +290,22 @@
   "4fc4f958ad55",
   "2216671c4907",
   "eced473d1cab",
-  "f2f4ec1125b1"
+  "f2f4ec1125b1",
+  "257b2cf5f0d1",
+  "c302888760c4",
+  "240f42b509cf",
+  "038c1484adc8",
+  "5ac5eb8d9597",
+  "43fda5fb244c",
+  "e43233d48dac",
+  "e69b08259d11",
+  "4e84889f431c",
+  "0785c3212714"
  ],
  "seo_msg": 18874,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395373": 18657,
-  "395374": 18658,
-  "395375": 18659,
-  "395376": 18660,
-  "395377": 18661,
   "395378": 18662,
   "395379": 18663,
   "395380": 18664,
@@ -505,7 +500,12 @@
   "395618": 18876,
   "395619": 18877,
   "395620": 18878,
-  "395621": 18879
+  "395621": 18879,
+  "395622": 18880,
+  "395623": 18881,
+  "395624": 18882,
+  "395625": 18883,
+  "395626": 18884
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 40,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
+   "ok": 17,
    "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "شهر يناير": 1796904406,
-  "ليكون خيارا": 1796904406,
-  "بول سكولز": 1796908418,
-  "مشاهده مباريات": 1796908418,
-  "الناس": 1796908418,
-  "سكولز": 1796908418,
   "مشاهده": 1796908418,
   "مباريات": 1796908418,
   "عندما يجلس": 1796908412,
@@ -613,8 +607,8 @@
   "الرسميه": 1796928726,
   "جاغيلونيا بياليستوك": 1796920642,
   "جاغيلونيا": 1796920642,
-  "سيلتا فيغو": 1796930276,
-  "اولمبيك": 1796930276,
+  "سيلتا فيغو": 1796930611,
+  "اولمبيك": 1796930611,
   "طرابزون سبور": 1796927848,
   "طرابزون": 1796928743,
   "بيرس مورغان": 1796922510,
@@ -673,7 +667,7 @@
   "بالااس": 1796930202,
   "جاغيلونياا": 1796930202,
   "كاميل جوزفياك": 1796926324,
-  "التعادل": 1796930231,
+  "التعادل": 1796930611,
   "عثمان": 1796926324,
   "كريستاال بالااس": 1796927856,
   "عثماان سوو": 1796926294,
@@ -706,7 +700,7 @@
   "الانتقالات": 1796927471,
   "اعادات": 1796927393,
   "سيلتا الضايعه": 1796927302,
-  "سيلتا": 1796930276,
+  "سيلتا": 1796930611,
   "الضايعه": 1796927302,
   "يتاان سيزمتت": 1796927856,
   "نهايه": 1796928206,
@@ -749,14 +743,19 @@
   "نكيتياه": 1796930231,
   "هوغو الفارييز": 1796930211,
   "اسيسست باابلو": 1796930211,
-  "سيلتاا": 1796930211,
-  "فيغوو": 1796930211,
-  "اولمبييك": 1796930211,
+  "سيلتاا": 1796930589,
+  "فيغوو": 1796930589,
+  "اولمبييك": 1796930589,
   "الفارييز": 1796930211,
-  "نكيتيااه": 1796930202
+  "نكيتيااه": 1796930202,
+  "ايغور بايشاو": 1796930611,
+  "ايغور": 1796930611,
+  "سيلتاا فيغوو": 1796930589,
+  "ايغوور بايشااو": 1796930589,
+  "ايغوور": 1796930589,
+  "اعاده": 1796930535
  },
  "match_glossary": {
-  "Late Manchester United": 1796767713.8221285,
   "Aleksandar Pavlovic": 1796767591.9320724,
   "UEFA Champions League": 1796859692.7841766,
   "Lazaros Rota": 1796768399.8356063,
@@ -909,9 +908,9 @@
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
   "Jagiellonia Bialystok": 1796930267.069774,
-  "Crystal Palace": 1796930267.069774,
-  "Olympique Marseille": 1796930310.744181,
-  "Celta Vigo": 1796930310.744181,
+  "Crystal Palace": 1796930531.3051887,
+  "Olympique Marseille": 1796930638.815059,
+  "Celta Vigo": 1796930638.815059,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -955,14 +954,10 @@
   "Fourth Juventus": 1796929117.8782861,
   "Zaki Shilayk": 1796929363.8780515,
   "Pablo Durán": 1796930310.744181,
-  "Eddie Nketiah": 1796930267.069774
+  "Eddie Nketiah": 1796930267.069774,
+  "Igor Paixão": 1796930638.815059
  },
  "parent_en": {
-  "395369": "Kylian long-range effort",
-  "395370": "Timber missed a third chance",
-  "395371": "Courtois misses big chance  • Courtois missed a clear-cut chance, firing his shot into the side netting.",
-  "395372": "Arsenal miss chance for third  • Jurriën Timber missed a chance for Arsenal's third goal.",
-  "395373": "Timber chance replay",
   "395375": "Madueke's shot flies wide  • Madueke fired an effort that went way off target.",
   "395376": "Eberechi Eze warming up  • Eberechi Eze is going through his pre-match warm-up.",
   "395377": "Long-range shot by Madueke",
@@ -1157,39 +1152,14 @@
   "395618": "Crystal Palace draw level against Jagiellonia Bialystok  ⚽️ Eddie Nketiah scored, assisted by Jean-Philippe Mateta [2-2]",
   "395619": "First goal Celta Vigo against Olympique Marseille [0-1]  ⚽️ Hugo Álvarez scored, assisted by Pablo Durán.",
   "395620": "Crystal Palace level at 2-2 against Jagiellonia Bialystok  ⚽ Eddie Nketiah scored the equalizer in the 64th minute, assisted by Jean-Philipp",
-  "395621": "Celta Vigo take the lead against Olympique Marseille  • Hugo Álvarez scored the opening goal in the 70th minute for Celta Vigo against Olymp"
+  "395621": "Celta Vigo take the lead against Olympique Marseille  • Hugo Álvarez scored the opening goal in the 70th minute for Celta Vigo against Olymp",
+  "395622": "Crystal Palace goal replay",
+  "395623": "Celta Vigo goal replay",
+  "395624": "Penalty for Olympique Marseille",
+  "395625": "Olympique Marseille level with Celta Vigo  • Igor Paixão scored a penalty for the first goal of Olympique Marseille against Celta Vigo [1-1]",
+  "395626": "Olympique Marseille level against Celta Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille in the 74th minute to make it 1-1."
  },
  "sent_recent": {
-  "395373": {
-   "msg_id": 18657,
-   "is_media": true,
-   "src_hash": "50165601af61",
-   "body_hash": "920a8b387a04"
-  },
-  "395374": {
-   "msg_id": 18658,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395375": {
-   "msg_id": 18659,
-   "is_media": false,
-   "src_hash": "ad98c990e1a0",
-   "body_hash": "7ec83f6ecb27"
-  },
-  "395376": {
-   "msg_id": 18660,
-   "is_media": false,
-   "src_hash": "76aa7948993f",
-   "body_hash": "30b1cbba8bc8"
-  },
-  "395377": {
-   "msg_id": 18661,
-   "is_media": true,
-   "src_hash": "df4c23a7b66a",
-   "body_hash": "0dca7cdc11af"
-  },
   "395378": {
    "msg_id": 18662,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "eced473d1cab",
    "body_hash": "f2f4ec1125b1"
+  },
+  "395622": {
+   "msg_id": 18880,
+   "is_media": true,
+   "src_hash": "257b2cf5f0d1",
+   "body_hash": "c302888760c4"
+  },
+  "395623": {
+   "msg_id": 18881,
+   "is_media": true,
+   "src_hash": "240f42b509cf",
+   "body_hash": "038c1484adc8"
+  },
+  "395624": {
+   "msg_id": 18882,
+   "is_media": false,
+   "src_hash": "5ac5eb8d9597",
+   "body_hash": "43fda5fb244c"
+  },
+  "395625": {
+   "msg_id": 18883,
+   "is_media": false,
+   "src_hash": "e43233d48dac",
+   "body_hash": "e69b08259d11"
+  },
+  "395626": {
+   "msg_id": 18884,
+   "is_media": true,
+   "src_hash": "4e84889f431c",
+   "body_hash": "0785c3212714"
   }
  },
  "daily_clubs": {
