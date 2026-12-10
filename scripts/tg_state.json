@@ -1,9 +1,6 @@
 {
- "offside": 395586,
+ "offside": 395587,
  "seen": [
-  "c22d8a5b5577",
-  "1a9e8e1cbcaa",
-  "c92a4e85dd07",
   "ab0707fcccd1",
   "f4c1cfcf19c7",
   "08ac08168d8b",
@@ -300,13 +297,15 @@
   "badee26cd6f7",
   "2f5adaa8ccb8",
   "8034191b00b3",
-  "6f9886a55002"
+  "6f9886a55002",
+  "d7a2028d00a6",
+  "c3926a29fd9c",
+  "a35ec2add81b"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395339": 18623,
   "395340": 18624,
   "395341": 18625,
   "395342": 18626,
@@ -505,7 +504,8 @@
   "395583": 18840,
   "395584": 18841,
   "395585": 18842,
-  "395586": 18843
+  "395586": 18843,
+  "395587": 18844
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 8
+   "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 20,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 9,
+   "ok": 10,
    "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لماذا كان": 1796858250,
   "انهي مباراه": 1796858250,
   "وهو يعاني": 1796858250,
   "بعض الالم": 1796858250,
@@ -753,7 +752,8 @@
   "كريستاال بالااس": 1796926294,
   "عثماان سوو": 1796926294,
   "اسيسست كامل": 1796926294,
-  "بياليستووك": 1796926294
+  "بياليستووك": 1796926294,
+  "طراابزوون": 1796926614
  },
  "match_glossary": {
   "Emmanuel Ayawsi": 1796766158.6851737,
@@ -958,7 +958,6 @@
   "Kamil Jóźwiak": 1796926299.9429655
  },
  "parent_en": {
-  "395316": "Jude Bellingham chance replay",
   "395335": "First goal for Inter against Brescia  • Inter scored the first goal against Brescia.",
   "395337": "Didi Mamarco  • Didi Mamarco.",
   "395338": "+3 ⚽️⚽️",
@@ -1157,15 +1156,10 @@
   "395583": "Crystal Palace trail Jagiellonia Białystok  • Jagiellonia Białystok scored their first goal against Crystal Palace to make it 0-1, scored by",
   "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber.",
   "395585": "Jagiellonia Białystok level against Crystal Palace  ⚽ Ousmane Camara scored the first goal for Jagiellonia Białystok, assisted by Kamil Jóźw",
-  "395586": "Jagiellonia Białystok 1-1 Crystal Palace  ⚽ Ousmane Camara equalised for Jagiellonia Białystok in the 22nd minute."
+  "395586": "Jagiellonia Białystok 1-1 Crystal Palace  ⚽ Ousmane Camara equalised for Jagiellonia Białystok in the 22nd minute.",
+  "395587": "Trabzonspor penalty"
  },
  "sent_recent": {
-  "395339": {
-   "msg_id": 18623,
-   "is_media": true,
-   "src_hash": "0c0ea884086c",
-   "body_hash": "035fd14486d6"
-  },
   "395340": {
    "msg_id": 18624,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "8034191b00b3",
    "body_hash": "6f9886a55002"
+  },
+  "395587": {
+   "msg_id": 18844,
+   "is_media": false,
+   "src_hash": "c3926a29fd9c",
+   "body_hash": "a35ec2add81b"
   }
  },
  "daily_clubs": {
