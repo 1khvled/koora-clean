@@ -1,10 +1,6 @@
 {
- "offside": 395555,
+ "offside": 395558,
  "seen": [
-  "1fda574c65a6",
-  "55eb696ea56a",
-  "e0bfb8721c73",
-  "85fbad08339f",
   "670ebd2ae2fd",
   "c8c18ba1df63",
   "39b2fa3870b1",
@@ -300,14 +296,16 @@
   "58e2e40abe0c",
   "8d7c1b868fae",
   "40ca37162e2e",
-  "108aef94f0ee"
+  "108aef94f0ee",
+  "f01b57c91414",
+  "1f2e576a45b0",
+  "b2c959ee8462",
+  "a51911eed490"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395293": 18592,
-  "395294": 18593,
   "395295": 18594,
   "395296": 18595,
   "395297": 18596,
@@ -505,7 +503,9 @@
   "395552": 18811,
   "395553": 18812,
   "395554": 18813,
-  "395555": 18814
+  "395555": 18814,
+  "395557": 18815,
+  "395558": 18816
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
+   "ok": 54,
    "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جيده للغايه": 1796856103,
-  "تحدثت معه": 1796856103,
-  "واخبرني بكل": 1796856103,
-  "كنت اريد": 1796856103,
-  "سماعه بشان": 1796856103,
-  "المركز الذي": 1796856103,
-  "يواصل يرفع": 1796856416,
-  "عدد انتصاراته": 1796856416,
-  "معادلا رقمه": 1796856416,
-  "كاكثر الفرق": 1796856416,
-  "التي حقق": 1796856416,
-  "الانتصارات امامها": 1796856416,
   "يعود الفضل": 1796856411,
   "هذا الانتصار": 1796856411,
   "الفضل الكامل": 1796856411,
@@ -753,11 +741,21 @@
   "يقنعا هانسي": 1796910137,
   "حتي هذه": 1796910137,
   "فيرناندو بولو": 1796910137,
-  "اليساندرو": 1796910137
+  "اليساندرو": 1796910137,
+  "رفض طلب": 1796910719,
+  "جوشوا كيميتش": 1796910719,
+  "وسيبقي موقوفا": 1796910719,
+  "لثلاثه مباريات": 1796910719,
+  "استيناف": 1796910719,
+  "جوشوا": 1796910719,
+  "الاسطوره كريستيانو": 1796910708,
+  "تدريبات النصر": 1796910708,
+  "الاسطوره": 1796910708,
+  "كريستيانو": 1796910708,
+  "تدريبات": 1796910708,
+  "النصر": 1796910708
  },
  "match_glossary": {
-  "Erling Haaland's": 1796760139.2410789,
-  "Hiroki Ito": 1796767591.9320724,
   "Fermín López": 1796768495.3833861,
   "Hiroki Ito's": 1796760736.3679032,
   "Alexander Pavlovic": 1796760736.3679032,
@@ -892,7 +890,7 @@
   "Myles Lewis-Skelly": 1796853856.8405635,
   "Viktor Gyökeres": 1796857018.5673952,
   "Mikel Arteta": 1796857303.8431349,
-  "Cristiano Ronaldo": 1796850140.8066878,
+  "Cristiano Ronaldo": 1796910714.263337,
   "Jude Bellingham": 1796856699.921022,
   "Dean Huijsen": 1796863889.8686838,
   "Jurriën Timber": 1796850794.7057257,
@@ -951,15 +949,15 @@
   "Champions League Player": 1796859989.1968305,
   "Aston Villa": 1796899900.9136586,
   "Unai Emery": 1796899900.9136586,
-  "Bayern Munich": 1796904113.5895157,
+  "Bayern Munich": 1796910724.8616,
   "Paul Scholes": 1796908423.0452783,
   "Alessandro Bastoni": 1796910147.098442,
   "Nico Schlotterbeck": 1796910147.098442,
-  "Fernando Polo": 1796910147.098442
+  "Fernando Polo": 1796910147.098442,
+  "Al-Nassr": 1796910714.263337,
+  "Joshua Kimmich's": 1796910724.8616
  },
  "parent_en": {
-  "395267": "Ibehind Konsa",
-  "395286": "Penalty awarded to Atlético Madrid  • Atlético Madrid win a penalty after the goalkeeper fouls Alex Baena.",
   "395289": "Kylian strikes again  • Kylian scores once more.",
   "395290": "The big-game player steps up again",
   "395291": "Konsa struggles against Kylian Mbappé",
@@ -1157,21 +1155,11 @@
   "395552": "Donyell Malen claims Serie A Player of the Month award",
   "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
   "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games",
-  "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer"
+  "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer",
+  "395557": "Al-Nassr legend Cristiano Ronaldo in training",
+  "395558": "Bayern Munich appeal rejected  • Joshua Kimmich's red card appeal was rejected by Bayern Munich, leaving him suspended for three league matc"
  },
  "sent_recent": {
-  "395293": {
-   "msg_id": 18592,
-   "is_media": false,
-   "src_hash": "db8d5833a8a9",
-   "body_hash": "720c60c2a568"
-  },
-  "395294": {
-   "msg_id": 18593,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395295": {
    "msg_id": 18594,
    "is_media": false,
@@ -2357,8 +2345,20 @@
   "395555": {
    "msg_id": 18814,
    "is_media": true,
-   "src_hash": "40ca37162e2e",
-   "body_hash": "108aef94f0ee"
+   "src_hash": "734446daccd0",
+   "body_hash": "8b6227db70b4"
+  },
+  "395557": {
+   "msg_id": 18815,
+   "is_media": true,
+   "src_hash": "f01b57c91414",
+   "body_hash": "1f2e576a45b0"
+  },
+  "395558": {
+   "msg_id": 18816,
+   "is_media": true,
+   "src_hash": "b2c959ee8462",
+   "body_hash": "a51911eed490"
   }
  },
  "daily_clubs": {
