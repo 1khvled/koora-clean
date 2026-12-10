@@ -1,10 +1,6 @@
 {
- "offside": 395703,
+ "offside": 395705,
  "seen": [
-  "42f804d4de08",
-  "26f32dbb128d",
-  "e64ec6ca4304",
-  "f81474df7fa6",
   "e80557917d77",
   "f05621521027",
   "135c057ef2cd",
@@ -300,14 +296,16 @@
   "688bb749a7ac",
   "ca36998370bc",
   "98eed62818e7",
-  "847a5f86514d"
+  "847a5f86514d",
+  "b2f50a3dd156",
+  "9bfa80875e44",
+  "3561e7dc27bc",
+  "8f55abbd5a0e"
  ],
  "seo_msg": 18943,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395487": 18741,
-  "395488": 18742,
   "395489": 18743,
   "395490": 18744,
   "395491": 18745,
@@ -505,7 +503,9 @@
   "395699": 18958,
   "395700": 18959,
   "395701": 18960,
-  "395703": 18961
+  "395703": 18961,
+  "395704": 18962,
+  "395705": 18963
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 12
+   "ok": 45,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 23,
+   "ok": 24,
    "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فتره الانتقالات": 1796927471,
-  "نتعاقد": 1796927471,
   "مدافع": 1796927471,
   "الانتقالات": 1796927471,
   "اعادات": 1796927393,
@@ -575,7 +573,7 @@
   "اونواتشو": 1796927812,
   "كاجيتان شميت": 1796928221,
   "كاجيتان": 1796928221,
-  "الجوله السادسه": 1796936907,
+  "الجوله السادسه": 1796939810,
   "كاييتان شميت": 1796931892,
   "بين شوطي": 1796928743,
   "مباراه طرابزون": 1796928743,
@@ -619,7 +617,7 @@
   "الاوول": 1796931376,
   "لتصبح": 1796931376,
   "النتيجه": 1796931376,
-  "نهايه المباراه": 1796931892,
+  "نهايه المباراه": 1796939810,
   "فابينيو": 1796931854,
   "المباراه": 1796934109,
   "حفيظ الدراجي": 1796933210,
@@ -645,7 +643,7 @@
   "وستبدا المباراه": 1796933508,
   "تمام الساعه": 1796933508,
   "غونزالو راموس": 1796934125,
-  "اردون ياشاري": 1796936216,
+  "اردون ياشاري": 1796939810,
   "غونزالو": 1796934125,
   "راموس": 1796934125,
   "اردون": 1796935298,
@@ -655,8 +653,8 @@
   "رامووس": 1796933967,
   "اشااري": 1796933967,
   "الرايع": 1796933839,
-  "ابراهيم عثمان": 1796935985,
-  "جورجينيو روتر": 1796935985,
+  "ابراهيم عثمان": 1796939797,
+  "جورجينيو روتر": 1796939797,
   "ابراهيم": 1796933802,
   "جورجينيو": 1796933802,
   "كريستوف كابونغو": 1796935976,
@@ -686,7 +684,7 @@
   "اميين عدليي": 1796935630,
   "اميين": 1796935630,
   "عدليي": 1796935630,
-  "دوري الموتمرات": 1796935985,
+  "دوري الموتمرات": 1796939797,
   "الموتمرات": 1796935985,
   "فيكتوريا بيلزن": 1796935976,
   "تعرضت احدي": 1796935964,
@@ -694,8 +692,8 @@
   "تعرضت": 1796935964,
   "اسنانه": 1796935964,
   "للكسر": 1796935964,
-  "غونسالو راموس": 1796936216,
-  "فرانشيسكو كامارادا": 1796936216,
+  "غونسالو راموس": 1796939810,
+  "فرانشيسكو كامارادا": 1796939810,
   "فيليب": 1796936930,
   "فيليب بربسل": 1796936930,
   "بربسل": 1796936930,
@@ -753,11 +751,11 @@
   "اعاده هدفي": 1796938890,
   "يضيع الهاتريك": 1796939198,
   "وهدف محقق": 1796939198,
-  "الهاتريك": 1796939198
+  "الهاتريك": 1796939198,
+  "الجوله الخامسه": 1796939797,
+  "ياسين عياري": 1796939797
  },
  "match_glossary": {
-  "Alisson Santana": 1796845006.6610887,
-  "Pedro Henrique": 1796845006.6610887,
   "Declan Rice": 1796853856.8405635,
   "Atlético Madrid": 1796857894.4278505,
   "Borussia Dortmund": 1796857018.5673952,
@@ -926,21 +924,21 @@
   "San Siro": 1796933215.2961497,
   "Eli Junior Kroupi": 1796935978.422292,
   "David Brooks": 1796935978.422292,
-  "Ibrahim Osman": 1796935988.6938746,
-  "Georginio Rutter": 1796935988.6938746,
+  "Ibrahim Osman": 1796939801.3481688,
+  "Georginio Rutter": 1796939801.3481688,
   "The Bayer Leverkusen": 1796933514.6208138,
-  "Gonçalo Ramos": 1796936221.660524,
+  "Gonçalo Ramos": 1796939811.7000632,
   "Early Milan": 1796933996.6399698,
-  "Ardon Jashari": 1796936221.660524,
+  "Ardon Jashari": 1796939811.7000632,
   "Brilliant Brighton": 1796933878.6356888,
   "Hove Albion": 1796938653.0188234,
   "Kristoffer Kapong": 1796935978.422292,
   "Ali Mohamed": 1796934109.9242318,
   "Afonso Moreira": 1796936913.9351408,
   "Patrik Chic": 1796935055.792936,
-  "Francesco Camarda": 1796936221.660524,
+  "Francesco Camarda": 1796939811.7000632,
   "Amine Adli": 1796935978.422292,
-  "Omari Hutchinson": 1796936221.660524,
+  "Omari Hutchinson": 1796939811.7000632,
   "UEFA Conference League": 1796935988.6938746,
   "Filip Prebsl": 1796936952.4492521,
   "Walid Regragui": 1796936921.1420608,
@@ -954,12 +952,12 @@
   "Christian Kofane": 1796938464.5999982,
   "Nathan Tella": 1796938464.5999982,
   "Matěj Vydra": 1796938336.7956228,
-  "Edan Diop": 1796939223.2511437,
-  "Denis Zakaria": 1796938653.0188234
+  "Edan Diop": 1796939801.3481688,
+  "Denis Zakaria": 1796939801.3481688,
+  "Yasin Ayari": 1796939801.3481688,
+  "Pascal Groß": 1796939801.3481688
  },
  "parent_en": {
-  "395486": "Goal replay",
-  "395487": "Kylian Mbappé man of the match",
   "395488": "Felix Nmecha named man of the match",
   "395489": "Armando Obispo takes man of the match",
   "395490": "Ayase Ueda wins man of the match",
@@ -1157,21 +1155,11 @@
   "395699": "Monaco pull level against Brighton  ⚽️ Edan Diop scored, assisted by Denis Zakaria [2-2]",
   "395700": "Monaco equalize against Brighton & Hove Albion  • Edan Diop scored in the 75th minute to make it 2-2 for Monaco against Brighton & Hove Albi",
   "395701": "Monaco goals replay",
-  "395703": "Edan Diop misses hat-trick chance  • Edan Diop missed out on a hat-trick after squandering a clear-cut chance."
+  "395703": "Edan Diop misses hat-trick chance  • Edan Diop missed out on a hat-trick after squandering a clear-cut chance.",
+  "395704": "Brighton draw 2-2 with Monaco  • Ibrahim Osman scored for Brighton, assisted by Georginio Rutter. • Yasin Ayari scored for Brighton, assiste",
+  "395705": "Milan cruise to victory over Sunderland in Europa League  • Milan 3-0 Sunderland • Gonçalo Ramos scored, assisted by Ardon Jashari. • Ardon "
  },
  "sent_recent": {
-  "395487": {
-   "msg_id": 18741,
-   "is_media": false,
-   "src_hash": "46b661b8d777",
-   "body_hash": "8260d940cad6"
-  },
-  "395488": {
-   "msg_id": 18742,
-   "is_media": false,
-   "src_hash": "cadd253243c5",
-   "body_hash": "1fa0f39fb50b"
-  },
   "395489": {
    "msg_id": 18743,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "98eed62818e7",
    "body_hash": "847a5f86514d"
+  },
+  "395704": {
+   "msg_id": 18962,
+   "is_media": false,
+   "src_hash": "b2f50a3dd156",
+   "body_hash": "9bfa80875e44"
+  },
+  "395705": {
+   "msg_id": 18963,
+   "is_media": false,
+   "src_hash": "3561e7dc27bc",
+   "body_hash": "8f55abbd5a0e"
   }
  },
  "daily_clubs": {
