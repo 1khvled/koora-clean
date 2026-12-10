@@ -1,8 +1,6 @@
 {
- "offside": 395550,
+ "offside": 395551,
  "seen": [
-  "c80de7ed0e95",
-  "c8ba7db880b9",
   "47bdcb02dfa7",
   "05d7f40a2fc4",
   "f8cea65a307e",
@@ -300,13 +298,14 @@
   "135c057ef2cd",
   "79e22b3defbb",
   "e0bf64469590",
-  "4ad0162c61c5"
+  "4ad0162c61c5",
+  "5beb708d8155",
+  "c225b4505291"
  ],
  "seo_msg": 18804,
  "last_promo": 1796862441.478281,
  "post_retry": {},
  "msgmap": {
-  "395286": 18587,
   "395289": 18588,
   "395290": 18589,
   "395291": 18590,
@@ -505,7 +504,8 @@
   "395547": 18801,
   "395548": 18803,
   "395549": 18807,
-  "395550": 18808
+  "395550": 18808,
+  "395551": 18809
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796862441.478281,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 55,
-   "fail": 5
+   "ok": 47,
+   "fail": 4
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ضمن انهاء": 1796855833,
-  "ضمن اول": 1796855833,
-  "خمسه مراكز": 1796855833,
-  "قضيت الاسبوع": 1796855828,
-  "باكمله اشاهد": 1796855828,
-  "الركلات الحره": 1796855828,
   "التي سجلها": 1796855828,
   "كنا عازمين": 1796855828,
   "بكل تاكيد": 1796855828,
@@ -753,7 +747,13 @@
   "بسبب ردود": 1796904108,
   "افعاله علي": 1796904108,
   "اخطاء اللاعبين": 1796904108,
-  "عده مشادات": 1796904108
+  "عده مشادات": 1796904108,
+  "يمتلك الجهاز": 1796904406,
+  "ثقه كامله": 1796904406,
+  "مركز قلب": 1796904406,
+  "الدفاع بدايه": 1796904406,
+  "شهر يناير": 1796904406,
+  "ليكون خيارا": 1796904406
  },
  "match_glossary": {
   "Zlatko Tripić": 1796759622.873253,
@@ -958,7 +958,6 @@
   "Bayern Munich": 1796904113.5895157
  },
  "parent_en": {
-  "395258": "Brilliant goal by Yan Diomandi  • Yan Diomandi scored a brilliant individual goal.",
   "395260": "Real Madrid sets Champions League record  • Real Madrid secured the fastest two-goal lead by an away team in Champions League history in jus",
   "395261": "Ayase Ueda's early strike gives Lille a 1-0 lead over Stuttgart  ⚽ Ayase Ueda scored a 3rd‑minute goal for Lille, assisted by Suriiba Diaun.",
   "395263": "Mbappé misses a golden chance for the third  • Mbappé sent a cross into the side netting after overhitting his touch.",
@@ -1157,15 +1156,10 @@
   "395547": "Thierry Henry and Kylian Mbappé on expectations  🎤 Thierry Henry: \"We expect so much from Mbappé, including myself, that we sometimes forget",
   "395548": "Real Madrid bus leaves Dean Huijsen behind at Emirates Stadium",
   "395549": "Aston Villa tie down Unai Emery to long-term deal  • Aston Villa have officially announced that Spanish manager Unai Emery has signed a cont",
-  "395550": "Dressing room tension at Bayern Munich  • Friction has emerged between Olise and several Bayern Munich teammates over his reactions to other"
+  "395550": "Dressing room tension at Bayern Munich  • Friction has emerged between Olise and several Bayern Munich teammates over his reactions to other",
+  "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr"
  },
  "sent_recent": {
-  "395286": {
-   "msg_id": 18587,
-   "is_media": false,
-   "src_hash": "9cc4950d46f9",
-   "body_hash": "2b6c98f68ccd"
-  },
   "395289": {
    "msg_id": 18588,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "e0bf64469590",
    "body_hash": "4ad0162c61c5"
+  },
+  "395551": {
+   "msg_id": 18809,
+   "is_media": true,
+   "src_hash": "5beb708d8155",
+   "body_hash": "c225b4505291"
   }
  },
  "daily_clubs": {
