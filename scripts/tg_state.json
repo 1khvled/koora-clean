@@ -1,12 +1,6 @@
 {
- "offside": 395628,
+ "offside": 395632,
  "seen": [
-  "96efc455054d",
-  "ae0c569a4e9a",
-  "387bf0fde777",
-  "6da11c1bed38",
-  "b2d5f4ffa065",
-  "837ae0c5d115",
   "9518ea30a314",
   "16d688768436",
   "6fca140411d6",
@@ -300,15 +294,18 @@
   "s:aaa3d5e34bd2",
   "s:341d953e69dd",
   "5a299e4cf437",
-  "1af5b0c66e55"
+  "1af5b0c66e55",
+  "d47220d09787",
+  "e99a0d3d08ee",
+  "51f1b16b1417",
+  "b4e6d0eeec0b",
+  "eefde5671d77",
+  "aa104541eb20"
  ],
  "seo_msg": 18874,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395380": 18664,
-  "395381": 18665,
-  "395382": 18666,
   "395383": 18667,
   "395384": 18670,
   "395386": 18671,
@@ -505,7 +502,10 @@
   "395625": 18883,
   "395626": 18884,
   "395627": 18885,
-  "395628": 18886
+  "395628": 18886,
+  "395629": 18887,
+  "395630": 18888,
+  "395632": 18889
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 44,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بينما يفوز": 1796908412,
-  "عندما يبدا": 1796908412,
-  "البرازيلي اساسيا": 1796908412,
-  "لاعب شهر": 1796908402,
-  "نوفمبر": 1796908402,
-  "الكالتشيو": 1796908402,
-  "اليساندرو باستوني": 1796910137,
   "نيكو شلوتيربيك": 1796910137,
   "يقنعا هانسي": 1796910137,
   "حتي هذه": 1796910137,
@@ -633,7 +626,7 @@
   "اندريس انيستا": 1796924808,
   "توني كروس": 1796924808,
   "اسيسست كولوو": 1796925116,
-  "اسيسست": 1796929303,
+  "اسيسست": 1796931089,
   "كولوو": 1796930827,
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
@@ -753,7 +746,14 @@
   "كولوو مواني": 1796930827,
   "الخامس": 1796930827,
   "مواني": 1796930827,
-  "الاعاده": 1796930785
+  "الاعاده": 1796930785,
+  "سوبر هاتريك": 1796931139,
+  "هذه المباراه": 1796931139,
+  "هاتريك": 1796931139,
+  "مساهمات": 1796931139,
+  "المباراه": 1796931139,
+  "اسيسست ايخااتوور": 1796931089,
+  "ايخااتوور": 1796931089
  },
  "match_glossary": {
   "Aleksandar Pavlovic": 1796767591.9320724,
@@ -942,8 +942,8 @@
   "Paul Onuachu": 1796927851.8716483,
   "Kolo Muani": 1796926963.6104004,
   "Borja Iglesias": 1796927840.1818333,
-  "Randal Kolo Muani": 1796930828.2853885,
-  "Jeff Ekhator": 1796929363.8780515,
+  "Randal Kolo Muani": 1796931129.0400283,
+  "Jeff Ekhator": 1796931143.0244498,
   "Kacper Szymanski": 1796928214.305883,
   "Mohamed Salah": 1796928743.8374689,
   "Jagiellonia Bialystok's": 1796928243.608931,
@@ -958,9 +958,6 @@
   "Igor Paixão": 1796930638.815059
  },
  "parent_en": {
-  "395377": "Long-range shot by Madueke",
-  "395378": "Mourinho & Arteta.",
-  "395379": "Cucurella denies third goal with brilliant block  • Cucurella brilliantly cleared away the third goal to deny Madueke.",
   "395380": "Cucurella clears cross away from Madueke",
   "395381": "LASK level against Fenerbahçe  • First goal for LASK against Fenerbahçe [1-1]. ⚽ Adeniran scored, assisted by Ljubičić.",
   "395382": "Diomandé misses the fifth chance",
@@ -1157,27 +1154,12 @@
   "395625": "Olympique Marseille level with Celta Vigo  • Igor Paixão scored a penalty for the first goal of Olympique Marseille against Celta Vigo [1-1]",
   "395626": "Olympique Marseille level against Celta Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille in the 74th minute to make it 1-1.",
   "395627": "Replay",
-  "395628": "Juventus secure 5-0 win  • Randal Kolo Muani scored the 5th goal for Juventus to make it 5-0."
+  "395628": "Juventus secure 5-0 win  • Randal Kolo Muani scored the 5th goal for Juventus to make it 5-0.",
+  "395629": "Jeff Ekhator assist  • Jeff Ekhator provided an assist.",
+  "395630": "Juventus extend lead  • Randal Kolo Muani scored the fifth goal for Juventus in the 80th minute, assisted by Jeff Ekhator, making it 5-0",
+  "395632": "Jeff Ekhator bags four goal contributions"
  },
  "sent_recent": {
-  "395380": {
-   "msg_id": 18664,
-   "is_media": true,
-   "src_hash": "1e641194795b",
-   "body_hash": "bac64f826259"
-  },
-  "395381": {
-   "msg_id": 18665,
-   "is_media": false,
-   "src_hash": "39e5e32ac935",
-   "body_hash": "644324cca535"
-  },
-  "395382": {
-   "msg_id": 18666,
-   "is_media": false,
-   "src_hash": "f719a21b7bb2",
-   "body_hash": "5a203df0459d"
-  },
   "395383": {
    "msg_id": 18667,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "5a299e4cf437",
    "body_hash": "1af5b0c66e55"
+  },
+  "395629": {
+   "msg_id": 18887,
+   "is_media": false,
+   "src_hash": "d47220d09787",
+   "body_hash": "e99a0d3d08ee"
+  },
+  "395630": {
+   "msg_id": 18888,
+   "is_media": true,
+   "src_hash": "51f1b16b1417",
+   "body_hash": "b4e6d0eeec0b"
+  },
+  "395632": {
+   "msg_id": 18889,
+   "is_media": true,
+   "src_hash": "eefde5671d77",
+   "body_hash": "aa104541eb20"
   }
  },
  "daily_clubs": {
