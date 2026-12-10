@@ -1,10 +1,6 @@
 {
- "offside": 395584,
+ "offside": 395586,
  "seen": [
-  "91885e99a269",
-  "b9be2ec9318b",
-  "8b4c29794a66",
-  "d7a2028d00a6",
   "c22d8a5b5577",
   "1a9e8e1cbcaa",
   "c92a4e85dd07",
@@ -300,14 +296,16 @@
   "bf6ea5a496e3",
   "0ca040ca91c6",
   "7398fc925b0d",
-  "3a314e3e5db7"
+  "3a314e3e5db7",
+  "badee26cd6f7",
+  "2f5adaa8ccb8",
+  "8034191b00b3",
+  "6f9886a55002"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395337": 18621,
-  "395338": 18622,
   "395339": 18623,
   "395340": 18624,
   "395341": 18625,
@@ -505,7 +503,9 @@
   "395581": 18838,
   "395582": 18839,
   "395583": 18840,
-  "395584": 18841
+  "395584": 18841,
+  "395585": 18842,
+  "395586": 18843
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 52,
+   "ok": 44,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 15,
-   "fail": 37
+   "ok": 16,
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 9,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 7,
    "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 20,
+   "ok": 21,
    "fail": 34
   }
  },
  "unknown_ar_names": {
-  "لقد سيطرنا": 1796857898,
-  "اهدرنا نقاطا": 1796857890,
-  "صنعنا العديد": 1796857890,
-  "الفرص امام": 1796857890,
-  "وكان يجب": 1796857890,
-  "لكننا انتهينا": 1796857890,
-  "كان يجب": 1796857890,
   "لماذا كان": 1796858250,
   "انهي مباراه": 1796858250,
   "وهو يعاني": 1796858250,
@@ -744,20 +737,25 @@
   "نيكولااس جونزاليس": 1796925506,
   "نيكولااس": 1796925506,
   "جونزاليس": 1796925506,
-  "ياغيلونيا بياويستوك": 1796926011,
-  "ياغيلونيا": 1796926011,
-  "بياويستوك": 1796926011,
+  "ياغيلونيا بياويستوك": 1796926324,
+  "ياغيلونيا": 1796926324,
+  "بياويستوك": 1796926324,
   "كوينتن": 1796926011,
   "جاغيلونياا بياليستووك": 1796925988,
   "سترااند لارسنن": 1796925988,
   "اسيسست كوينتن": 1796925988,
-  "كريستاال": 1796925988,
+  "كريستاال": 1796926294,
   "بالااس": 1796925988,
-  "جاغيلونياا": 1796925988
+  "جاغيلونياا": 1796926294,
+  "كاميل جوزفياك": 1796926324,
+  "التعادل": 1796926324,
+  "عثمان": 1796926324,
+  "كريستاال بالااس": 1796926294,
+  "عثماان سوو": 1796926294,
+  "اسيسست كامل": 1796926294,
+  "بياليستووك": 1796926294
  },
  "match_glossary": {
-  "Brajan Gruda": 1796768214.8310456,
-  "Mubarak Suleiman": 1796766158.6851737,
   "Emmanuel Ayawsi": 1796766158.6851737,
   "Dani Olmo": 1796767920.0358167,
   "Michael Olise": 1796767591.9320724,
@@ -927,7 +925,7 @@
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
   "Jagiellonia Bialystok": 1796925099.3426769,
-  "Crystal Palace": 1796926030.5277007,
+  "Crystal Palace": 1796926349.4006782,
   "Olympique Marseille": 1796925099.3426769,
   "Celta Vigo": 1796925099.3426769,
   "Piers Morgan": 1796922511.922292,
@@ -952,14 +950,14 @@
   "Hassan Al-Aidrous": 1796925099.3426769,
   "Rapid Arena": 1796925099.3426769,
   "Nicolás González": 1796925537.723002,
-  "Jagiellonia Białystok": 1796926030.5277007,
+  "Jagiellonia Białystok": 1796926349.4006782,
   "Quinten Timber": 1796926030.5277007,
   "Jørgen Strand Larsen": 1796926030.5277007,
-  "Strand Larsen": 1796925992.6406927
+  "Strand Larsen": 1796925992.6406927,
+  "Ousmane Camara": 1796926349.4006782,
+  "Kamil Jóźwiak": 1796926299.9429655
  },
  "parent_en": {
-  "395314": "Lens double lead against Bodø/Glimt  • Franjo Ivanović scored the second goal for Lens against Bodø/Glimt in the 34th minute, making it 2-0,",
-  "395315": "Bellingham close to scoring the 4th  • Bellingham nearly scored the 4th goal.",
   "395316": "Jude Bellingham chance replay",
   "395335": "First goal for Inter against Brescia  • Inter scored the first goal against Brescia.",
   "395337": "Didi Mamarco  • Didi Mamarco.",
@@ -1157,21 +1155,11 @@
   "395581": "Juventus score their second  • Nicolás González scored the second goal for Juventus, making it 0-2.",
   "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0.",
   "395583": "Crystal Palace trail Jagiellonia Białystok  • Jagiellonia Białystok scored their first goal against Crystal Palace to make it 0-1, scored by",
-  "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber."
+  "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber.",
+  "395585": "Jagiellonia Białystok level against Crystal Palace  ⚽ Ousmane Camara scored the first goal for Jagiellonia Białystok, assisted by Kamil Jóźw",
+  "395586": "Jagiellonia Białystok 1-1 Crystal Palace  ⚽ Ousmane Camara equalised for Jagiellonia Białystok in the 22nd minute."
  },
  "sent_recent": {
-  "395337": {
-   "msg_id": 18621,
-   "is_media": false,
-   "src_hash": "e510e1881318",
-   "body_hash": "3e792f912d7f"
-  },
-  "395338": {
-   "msg_id": 18622,
-   "is_media": false,
-   "src_hash": "s:77de68daecd8",
-   "body_hash": "s:77de68daecd8"
-  },
   "395339": {
    "msg_id": 18623,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "7398fc925b0d",
    "body_hash": "3a314e3e5db7"
+  },
+  "395585": {
+   "msg_id": 18842,
+   "is_media": false,
+   "src_hash": "badee26cd6f7",
+   "body_hash": "2f5adaa8ccb8"
+  },
+  "395586": {
+   "msg_id": 18843,
+   "is_media": true,
+   "src_hash": "8034191b00b3",
+   "body_hash": "6f9886a55002"
   }
  },
  "daily_clubs": {
