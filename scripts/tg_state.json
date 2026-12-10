@@ -1,16 +1,6 @@
 {
- "offside": 395664,
+ "offside": 395669,
  "seen": [
-  "abd75fd0eff3",
-  "5aecc40a27de",
-  "e729574f85ce",
-  "de0ce2397b87",
-  "b1fc3c175e18",
-  "04b1a0177bda",
-  "f8050a406a5b",
-  "ce2cda3a05db",
-  "da68e9ae3423",
-  "2d21c2c5e822",
   "5952639d404f",
   "5bc78883b165",
   "4ab2bc420a67",
@@ -300,17 +290,22 @@
   "19d8b8db910d",
   "8e7ed9df7e04",
   "e2fed209d466",
-  "ecb40f887ddb"
+  "ecb40f887ddb",
+  "a207cdec1aa0",
+  "b0a1b5967b36",
+  "94b885d4f46f",
+  "0d790fba50cc",
+  "bab61cbe1712",
+  "877c9b97f484",
+  "59677649e0a5",
+  "b785601ecb3a",
+  "9619137b9645",
+  "857790c0e444"
  ],
  "seo_msg": 18922,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395433": 18701,
-  "395434": 18702,
-  "395435": 18703,
-  "395436": 18704,
-  "395437": 18705,
   "395438": 18706,
   "395439": 18707,
   "395440": 18708,
@@ -505,7 +500,12 @@
   "395661": 18918,
   "395662": 18919,
   "395663": 18920,
-  "395664": 18921
+  "395664": 18921,
+  "395665": 18924,
+  "395666": 18925,
+  "395667": 18926,
+  "395668": 18927,
+  "395669": 18928
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 18
+   "ok": 38,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 22,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خضع لاعب": 1796922485,
-  "كريستيان نورغارد": 1796922485,
-  "لعمليه جراحيه": 1796922485,
-  "بسبب اصابه": 1796922485,
-  "وتر اخيل": 1796922485,
   "مضطرا للغياب": 1796922485,
   "ايمانويل ايميغا": 1796923411,
   "اقل لنفسي": 1796923411,
@@ -621,7 +616,7 @@
   "جول \r\n\r\nالثالث": 1796926963,
   "كولو موااني": 1796926963,
   "اسيسست ايخاتوور": 1796926963,
-  "الثالث": 1796926963,
+  "الثالث": 1796935332,
   "يلغيها": 1796926952,
   "يعوود": 1796926922,
   "بورخا اغليسياس": 1796926908,
@@ -691,7 +686,7 @@
   "سيلتاا فيغوو": 1796930589,
   "ايغوور بايشااو": 1796930589,
   "ايغوور": 1796930589,
-  "اعاده": 1796935059,
+  "اعاده": 1796935342,
   "لتصبح النتيجه": 1796931376,
   "يستقبل": 1796931376,
   "الاوول": 1796931376,
@@ -723,11 +718,11 @@
   "وستبدا المباراه": 1796933508,
   "تمام الساعه": 1796933508,
   "غونزالو راموس": 1796934125,
-  "اردون ياشاري": 1796933971,
+  "اردون ياشاري": 1796935298,
   "غونزالو": 1796934125,
   "راموس": 1796934125,
-  "اردون": 1796933971,
-  "ياشاري": 1796933971,
+  "اردون": 1796935298,
+  "ياشاري": 1796935298,
   "غوونزاالو رامووس": 1796933967,
   "غوونزاالو": 1796933967,
   "رامووس": 1796933967,
@@ -753,10 +748,14 @@
   "باتريك تشيك": 1796935030,
   "باتريك": 1796935030,
   "اسيسست باترييك": 1796934995,
-  "بشكتااش": 1796934995
+  "بشكتااش": 1796934995,
+  "كاماردا": 1796935337,
+  "كاماردا يسجل": 1796935337,
+  "اول اهدافه": 1796935337,
+  "اهدافه": 1796935337,
+  "جول\r\n\r\nالثالث": 1796935332
  },
  "match_glossary": {
-  "Sergio Agüero": 1796769131.936254,
   "UEFA Cup": 1796769389.735969,
   "Luis Suárez": 1796769715.2128675,
   "Robert Lewandowski": 1796769715.2128675,
@@ -949,20 +948,16 @@
   "The Bayer Leverkusen": 1796933514.6208138,
   "Gonçalo Ramos": 1796934172.0700183,
   "Early Milan": 1796933996.6399698,
-  "Ardon Jashari": 1796933996.6399698,
+  "Ardon Jashari": 1796935328.683249,
   "Brilliant Brighton": 1796933878.6356888,
   "Hove Albion": 1796933830.9127066,
   "Kristoffer Kapong": 1796934519.0157576,
   "Ali Mohamed": 1796934109.9242318,
   "Afonso Moreira": 1796935055.792936,
-  "Patrik Chic": 1796935055.792936
+  "Patrik Chic": 1796935055.792936,
+  "Francesco Camarda": 1796935338.0092678
  },
  "parent_en": {
-  "395420": "Lens fourth goal replay",
-  "395421": "Brilliant Cucurella performance  • Cucurella was outstanding.",
-  "395433": "Play stopped after Cucurella takes a blow to the face",
-  "395434": "Porto equalize against Liverpool  • First goal Porto against Liverpool [1-1]",
-  "395435": "Bruno Guimarães disasterclass shot",
   "395436": "Brazilian acai berry",
   "395437": "Porto level against Liverpool  ⚽️ Pepe scored the 80th-minute equalising goal for Porto against Liverpool, making it 1-1.",
   "395439": "Fenerbahçe concede second against LASK to level 2-2  • Lang scored to make it 2-2 for LASK against Fenerbahçe",
@@ -1157,39 +1152,14 @@
   "395661": "Goal replay for Viktoria Plzeň  • Goal replay for Viktoria Plzeň.",
   "395662": "Bayer Leverkusen lead Besiktas with the first goal  ⚽️ Afonso Moreira scored, assisted by Patrik Chic to make it 1-0 for Bayer Leverkusen.",
   "395663": "Afonso Moreira nets first for Bayer Leverkusen vs Beşiktaş  ⚽ Afonso Moreira scored the opener in the 18th minute, assisted by Patrik Chic (",
-  "395664": "Goal replay for Bayer Leverkusen"
+  "395664": "Goal replay for Bayer Leverkusen",
+  "395665": "Milan double their lead against Sunderland  • Ardon Jashari scored the second goal for Milan against Sunderland, making it 2-0",
+  "395666": "Second goal for AC Milan against Sunderland  • Ardon Jashari scored the second goal for AC Milan against Sunderland in the 34th minute, maki",
+  "395667": "Milan extend lead against Sunderland  • Francesco Camarda scored the 3rd goal for Milan against Sunderland, making it 3-0.",
+  "395668": "Francesco Camarda scores first goal  • Francesco Camarda scored his first goal.",
+  "395669": "Goal replay for Milan"
  },
  "sent_recent": {
-  "395433": {
-   "msg_id": 18701,
-   "is_media": false,
-   "src_hash": "3a77146488f3",
-   "body_hash": "7e97ec672afe"
-  },
-  "395434": {
-   "msg_id": 18702,
-   "is_media": false,
-   "src_hash": "8a8f0117b86a",
-   "body_hash": "d6462f5ae063"
-  },
-  "395435": {
-   "msg_id": 18703,
-   "is_media": false,
-   "src_hash": "4272fb0a327a",
-   "body_hash": "8df009213922"
-  },
-  "395436": {
-   "msg_id": 18704,
-   "is_media": false,
-   "src_hash": "f82e9787b584",
-   "body_hash": "702774bf0527"
-  },
-  "395437": {
-   "msg_id": 18705,
-   "is_media": true,
-   "src_hash": "65369175d337",
-   "body_hash": "fbd150f405e6"
-  },
   "395438": {
    "msg_id": 18706,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "e2fed209d466",
    "body_hash": "ecb40f887ddb"
+  },
+  "395665": {
+   "msg_id": 18924,
+   "is_media": false,
+   "src_hash": "a207cdec1aa0",
+   "body_hash": "b0a1b5967b36"
+  },
+  "395666": {
+   "msg_id": 18925,
+   "is_media": true,
+   "src_hash": "94b885d4f46f",
+   "body_hash": "0d790fba50cc"
+  },
+  "395667": {
+   "msg_id": 18926,
+   "is_media": false,
+   "src_hash": "bab61cbe1712",
+   "body_hash": "877c9b97f484"
+  },
+  "395668": {
+   "msg_id": 18927,
+   "is_media": false,
+   "src_hash": "59677649e0a5",
+   "body_hash": "b785601ecb3a"
+  },
+  "395669": {
+   "msg_id": 18928,
+   "is_media": true,
+   "src_hash": "9619137b9645",
+   "body_hash": "857790c0e444"
   }
  },
  "daily_clubs": {
