@@ -1,8 +1,6 @@
 {
- "offside": 395641,
+ "offside": 395642,
  "seen": [
-  "a680c65bcc9e",
-  "2f9e60e694b3",
   "46b661b8d777",
   "8260d940cad6",
   "cadd253243c5",
@@ -300,13 +298,14 @@
   "7d9ddf3eecd3",
   "162dad20c6d3",
   "e0093e0fa22c",
-  "15ea71ea71b6"
+  "15ea71ea71b6",
+  "29a5cbd34f08",
+  "04d425122251"
  ],
  "seo_msg": 18899,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395395": 18678,
   "395396": 18679,
   "395397": 18680,
   "395398": 18681,
@@ -505,7 +504,8 @@
   "395638": 18895,
   "395639": 18896,
   "395640": 18897,
-  "395641": 18898
+  "395641": 18898,
+  "395642": 18901
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 13
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 20,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -627,7 +627,7 @@
   "اسيسست كولوو": 1796925116,
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
-  "بدايه المباراه": 1796925102,
+  "بدايه المباراه": 1796933210,
   "دوري الموتمر": 1796931846,
   "الجوله الخامسه": 1796931846,
   "محمد المبروكي": 1796925102,
@@ -700,7 +700,7 @@
   "اونواتشو": 1796927812,
   "كاجيتان شميت": 1796928221,
   "كاجيتان": 1796928221,
-  "الجوله السادسه": 1796931892,
+  "الجوله السادسه": 1796933210,
   "كاييتان شميت": 1796931892,
   "بين شوطي": 1796928743,
   "مباراه طرابزون": 1796928743,
@@ -708,7 +708,7 @@
   "مباراه": 1796928743,
   "ويابلونيتس": 1796928743,
   "والموتمر بالتتابع": 1796928738,
-  "بدايه": 1796928738,
+  "بدايه": 1796933210,
   "لمباريات": 1796928738,
   "والموتمر": 1796928738,
   "بالتتابع": 1796928738,
@@ -746,10 +746,11 @@
   "النتيجه": 1796931376,
   "نهايه المباراه": 1796931892,
   "فابينيو": 1796931854,
-  "المباراه": 1796931840
+  "المباراه": 1796933210,
+  "حفيظ الدراجي": 1796933210,
+  "سان سيرو": 1796933210
  },
  "match_glossary": {
-  "Lazaros Rota": 1796768399.8356063,
   "Okan Buruk": 1796768399.8356063,
   "Mario Hermoso": 1796768332.486505,
   "Benoît Badiashile": 1796768327.9747403,
@@ -920,7 +921,7 @@
   "League Round": 1796925107.734833,
   "Papara Park": 1796925107.734833,
   "Mohamed Al-Mabrouki": 1796925107.734833,
-  "Europa League Round": 1796925099.3426769,
+  "Europa League Round": 1796933215.2961497,
   "Hassan Al-Aidrous": 1796925099.3426769,
   "Rapid Arena": 1796925099.3426769,
   "Nicolás González": 1796931842.6987271,
@@ -948,10 +949,10 @@
   "Eddie Nketiah": 1796930267.069774,
   "Igor Paixão": 1796931831.697847,
   "Fifth Juventus": 1796931381.217019,
-  "Kajetan Szmyt": 1796931894.914037
+  "Kajetan Szmyt": 1796931894.914037,
+  "San Siro": 1796933215.2961497
  },
  "parent_en": {
-  "395392": "Third goal for LASK Linz against Bodø/Glimt making it 3-0  • Marin Ljubičić scored, assisted by Ozan Tufan",
   "395393": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
   "395394": "He pulled Jude Bellingham's shirt to stop a counter-attack",
   "395395": "Florian Wirtz breaks deadlock for Liverpool  • Florian Wirtz scored the opening goal for Liverpool in the 60th minute, assisted by Bradley B",
@@ -1150,15 +1151,10 @@
   "395638": "Juventus cruise to 5-1 victory in Europa League  • Jeff Ekhator scored, assisted by Randal Kolo Muani. • Nicolás González scored for Juventu",
   "395639": "Trabzonspor secure 2-0 win over Jablonec  • Paul Onuachu scored, assisted by Mohamed Salah. ⚽️ Fabinho scored a penalty.",
   "395640": "Trabzonspor double lead against Jablonec  ⚽️ Fabinho scored a penalty in the 90+1st minute for Trabzonspor to make it 2-0.",
-  "395641": "Jagiellonia Białystok and Crystal Palace draw in Europa League thriller  • Jagiellonia Białystok 2-2 Crystal Palace. • Ousmane Camara scored"
+  "395641": "Jagiellonia Białystok and Crystal Palace draw in Europa League thriller  • Jagiellonia Białystok 2-2 Crystal Palace. • Ousmane Camara scored",
+  "395642": "Europa League Round 6: Milan vs Sunderland kicks off • The match is broadcast on beIN SPORTS 1 with commentary by Hafidh El Dragi at San Sir"
  },
  "sent_recent": {
-  "395395": {
-   "msg_id": 18678,
-   "is_media": true,
-   "src_hash": "b9be2ec9318b",
-   "body_hash": "8b4c29794a66"
-  },
   "395396": {
    "msg_id": 18679,
    "is_media": false,
@@ -2352,6 +2348,12 @@
    "is_media": true,
    "src_hash": "e0093e0fa22c",
    "body_hash": "15ea71ea71b6"
+  },
+  "395642": {
+   "msg_id": 18901,
+   "is_media": false,
+   "src_hash": "29a5cbd34f08",
+   "body_hash": "04d425122251"
   }
  },
  "daily_clubs": {
