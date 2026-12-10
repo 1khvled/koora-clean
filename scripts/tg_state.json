@@ -1,8 +1,6 @@
 {
- "offside": 395547,
+ "offside": 395548,
  "seen": [
-  "7d3258b78423",
-  "9cbb83cda5b3",
   "77320e6c2af9",
   "42c098a2e347",
   "55d74c5a9181",
@@ -300,13 +298,14 @@
   "c7f52e3bfaba",
   "aba481ff2fa7",
   "42f804d4de08",
-  "26f32dbb128d"
+  "26f32dbb128d",
+  "e64ec6ca4304",
+  "f81474df7fa6"
  ],
  "seo_msg": 18783,
  "last_promo": 1796862441.478281,
  "post_retry": {},
  "msgmap": {
-  "395266": 18584,
   "395267": 18585,
   "395268": 18586,
   "395286": 18587,
@@ -505,7 +504,8 @@
   "395543": 18798,
   "395544": 18799,
   "395545": 18800,
-  "395547": 18801
+  "395547": 18801,
+  "395548": 18803
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796862441.478281,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261209",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
+   "ok": 52,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هذه المساحات": 1796855568,
-  "كلمه واحده": 1796855564,
-  "لقد قلت": 1796855564,
-  "ولجميع اللاعبين": 1796855564,
-  "غرفه الملابس": 1796855564,
-  "لاعبونا يمتلكون": 1796855564,
   "جوده كبيره": 1796855564,
   "يشير الي": 1796855553,
   "بعدد القاب": 1796855553,
@@ -753,7 +747,13 @@
   "لدرجه اننا": 1796862433,
   "ننسي احيانا": 1796862433,
   "ننظر الي": 1796862433,
-  "الطريقه التي": 1796862433
+  "الطريقه التي": 1796862433,
+  "الامارات ونست": 1796863884,
+  "دين هاوسن": 1796863884,
+  "حافله": 1796863884,
+  "غادرت": 1796863884,
+  "الامارات": 1796863884,
+  "هاوسن": 1796863884
  },
  "match_glossary": {
   "Nicolas Pépé": 1796759936.5458198,
@@ -843,7 +843,7 @@
   "Camp Nou": 1796770314.1928115,
   "IFK Göteborg": 1796770914.8680975,
   "Christian Eriksen": 1796818002.3479514,
-  "Real Madrid": 1796862082.4612107,
+  "Real Madrid": 1796863889.8686838,
   "José Mourinho": 1796857012.8526883,
   "Real Madrid's": 1796819500.0237038,
   "Jean-Philippe Mateta": 1796824012.4534016,
@@ -870,7 +870,7 @@
   "Nico Paz": 1796845668.9157326,
   "Jude Bellingham's": 1796851459.5792072,
   "Mikel Arteta's": 1796846212.2906184,
-  "Emirates Stadium": 1796849133.1700342,
+  "Emirates Stadium": 1796863889.8686838,
   "Issam Chaouali": 1796846521.56529,
   "Hassan Al-Idaroos": 1796846521.56529,
   "Rio Ngumoha": 1796846511.2947743,
@@ -901,7 +901,7 @@
   "Mikel Arteta": 1796857303.8431349,
   "Cristiano Ronaldo": 1796850140.8066878,
   "Jude Bellingham": 1796856699.921022,
-  "Dean Huijsen": 1796850130.5147264,
+  "Dean Huijsen": 1796863889.8686838,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
   "Bruno Guimarães": 1796852916.5446112,
@@ -958,7 +958,6 @@
   "Champions League Player": 1796859989.1968305
  },
  "parent_en": {
-  "395255": "Yan Diomandi's second strike puts Real Madrid 2-0 up against Arsenal  ⚽ Yan Diomandi scored in the 4th minute, assisted by Eduardo Camavinga",
   "395256": "Real Madrid top the table  • Real Madrid move to the summit of the standings.",
   "395257": "Real Madrid double their lead against Arsenal  • ⚽️ Yan Diomandi scored the second goal for Real Madrid against Arsenal in the 6th minute, m",
   "395258": "Brilliant goal by Yan Diomandi  • Yan Diomandi scored a brilliant individual goal.",
@@ -1157,15 +1156,10 @@
   "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees.",
   "395544": "Champions League Player of the Week nominees announced",
   "395545": "Thierry Henry questions Kylian Mbappé over Real Madrid display  • Kylian Mbappé said that sometimes shots go in and sometimes they fly into ",
-  "395547": "Thierry Henry and Kylian Mbappé on expectations  🎤 Thierry Henry: \"We expect so much from Mbappé, including myself, that we sometimes forget"
+  "395547": "Thierry Henry and Kylian Mbappé on expectations  🎤 Thierry Henry: \"We expect so much from Mbappé, including myself, that we sometimes forget",
+  "395548": "Real Madrid bus leaves Dean Huijsen behind at Emirates Stadium"
  },
  "sent_recent": {
-  "395266": {
-   "msg_id": 18584,
-   "is_media": false,
-   "src_hash": "5f863e19dd7c",
-   "body_hash": "76cf005de1f7"
-  },
   "395267": {
    "msg_id": 18585,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "aba481ff2fa7",
    "body_hash": "42f804d4de08"
+  },
+  "395548": {
+   "msg_id": 18803,
+   "is_media": true,
+   "src_hash": "e64ec6ca4304",
+   "body_hash": "f81474df7fa6"
   }
  },
  "daily_clubs": {
