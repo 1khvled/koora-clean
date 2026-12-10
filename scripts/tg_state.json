@@ -1,8 +1,6 @@
 {
- "offside": 395560,
+ "offside": 395561,
  "seen": [
-  "f706d0c4934d",
-  "0fe35735f447",
   "0b64792e0e4f",
   "aebd1a9fd797",
   "5d34a86d9cf1",
@@ -300,13 +298,14 @@
   "9a72e3039cc2",
   "a1efa04b2253",
   "0be044ff60d3",
-  "5c26c5bef8fb"
+  "5c26c5bef8fb",
+  "7c43969e52b1",
+  "b0ad9439c3b8"
  ],
  "seo_msg": 18804,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395297": 18596,
   "395298": 18599,
   "395299": 18600,
   "395300": 18601,
@@ -505,7 +504,8 @@
   "395557": 18815,
   "395558": 18816,
   "395559": 18817,
-  "395560": 18818
+  "395560": 18818,
+  "395561": 18819
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 3
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اما عندما": 1796856411,
-  "كونسا سريع": 1796856402,
-  "وليس بطييا": 1796856402,
-  "علي الاطلاق": 1796856402,
-  "اللوم يقع": 1796856402,
   "جعله يبدو": 1796856402,
   "كونسا": 1796856402,
   "سيلعب المباراه": 1796856716,
@@ -749,11 +744,16 @@
   "كريستيانو": 1796910708,
   "تدريبات": 1796910708,
   "النصر": 1796910708,
-  "خوان لابورتا": 1796911305,
+  "خوان لابورتا": 1796916087,
   "شاء الله": 1796911305,
   "يفوز بدوري": 1796911305,
   "لابورتا": 1796911305,
-  "بدوري": 1796911305
+  "بدوري": 1796911305,
+  "الفريدو مارتينيز": 1796916087,
+  "يريد تجديد": 1796916087,
+  "عقد هانسي": 1796916087,
+  "حتي عام": 1796916087,
+  "الفريدو": 1796916087
  },
  "match_glossary": {
   "Hiroki Ito's": 1796760736.3679032,
@@ -818,7 +818,7 @@
   "Lucas Torreira": 1796768202.954153,
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
-  "Hansi Flick's": 1796768495.3833861,
+  "Hansi Flick's": 1796916094.5144038,
   "Kylian Mbappé": 1796911612.7089298,
   "Donyell Malen": 1796908408.6601257,
   "Hansi Flick": 1796910147.098442,
@@ -955,10 +955,9 @@
   "Fernando Polo": 1796910147.098442,
   "Al-Nassr": 1796910714.263337,
   "Joshua Kimmich's": 1796910724.8616,
-  "Joan Laporta": 1796911312.8769703
+  "Joan Laporta": 1796916094.5144038
  },
  "parent_en": {
-  "395291": "Konsa struggles against Kylian Mbappé",
   "395292": "Third: Madrid",
   "395293": "PSV take the lead against Atlético Madrid  • First goal PSV against Atlético Madrid [0-1] • Grimaldo scored a penalty.",
   "395295": "Mourinho's side hit on a lethal counter to finish with Kylian Mbappé in the net",
@@ -1157,15 +1156,10 @@
   "395557": "Al-Nassr legend Cristiano Ronaldo in training",
   "395558": "Bayern Munich appeal rejected  • Joshua Kimmich's red card appeal was rejected by Bayern Munich, leaving him suspended for three league matc",
   "395559": "Joan Laporta statement on Champions League  • Joan Laporta said: \"God willing, Barcelona will win the Champions League.\"",
-  "395560": "Kylian Mbappé wins Champions League Player of the Week"
+  "395560": "Kylian Mbappé wins Champions League Player of the Week",
+  "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031."
  },
  "sent_recent": {
-  "395297": {
-   "msg_id": 18596,
-   "is_media": true,
-   "src_hash": "5f6d3c28b9e4",
-   "body_hash": "740a7595ec21"
-  },
   "395298": {
    "msg_id": 18599,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "0be044ff60d3",
    "body_hash": "5c26c5bef8fb"
+  },
+  "395561": {
+   "msg_id": 18819,
+   "is_media": true,
+   "src_hash": "7c43969e52b1",
+   "body_hash": "b0ad9439c3b8"
   }
  },
  "daily_clubs": {
