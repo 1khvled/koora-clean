@@ -1,10 +1,6 @@
 {
- "offside": 395605,
+ "offside": 395607,
  "seen": [
-  "effde958ba88",
-  "bece9eb9d614",
-  "79ee4f649d23",
-  "3a77146488f3",
   "7e97ec672afe",
   "8a8f0117b86a",
   "d6462f5ae063",
@@ -300,14 +296,16 @@
   "52c8824de502",
   "d361d44c0b89",
   "ee8b32c832c9",
-  "7d0b6c44e16a"
+  "7d0b6c44e16a",
+  "4615881e3d72",
+  "ce40b0775e71",
+  "00252cef6f5a",
+  "b13cabe2b5aa"
  ],
  "seo_msg": 18851,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395358": 18642,
-  "395359": 18643,
   "395360": 18644,
   "395361": 18645,
   "395362": 18646,
@@ -505,7 +503,9 @@
   "395602": 18859,
   "395603": 18860,
   "395604": 18861,
-  "395605": 18862
+  "395605": 18862,
+  "395606": 18863,
+  "395607": 18864
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,34 +514,34 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 12
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 42
+   "ok": 15,
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 35
+   "ok": 21,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 5,
+   "ok": 6,
    "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لجايزه": 1796859985,
-  "الاسبوع": 1796918804,
-  "تيري هنري": 1796924808,
-  "لماذا فعلت": 1796862078,
   "ذلك بفريقي": 1796862078,
   "كره القدم": 1796862078,
   "احيانا تدخل": 1796862078,
@@ -697,9 +693,9 @@
   "نيكولااس جونزاليس": 1796925506,
   "نيكولااس": 1796925506,
   "جونزاليس": 1796925506,
-  "ياغيلونيا بياويستوك": 1796926324,
-  "ياغيلونيا": 1796926324,
-  "بياويستوك": 1796926324,
+  "ياغيلونيا بياويستوك": 1796928221,
+  "ياغيلونيا": 1796928221,
+  "بياويستوك": 1796928221,
   "كوينتن": 1796926011,
   "جاغيلونياا بياليستووك": 1796925988,
   "سترااند لارسنن": 1796925988,
@@ -744,21 +740,22 @@
   "سيلتا": 1796927302,
   "الضايعه": 1796927302,
   "يتاان سيزمتت": 1796927856,
-  "نهايه": 1796927848,
+  "نهايه": 1796928206,
   "بول اونواتشو": 1796927848,
   "الموتمر": 1796927848,
-  "الاوروبي": 1796927843,
-  "الجوله": 1796927843,
+  "الاوروبي": 1796928206,
+  "الجوله": 1796928206,
   "نيكولاس غونزاليس": 1796927843,
   "السادسه": 1796927843,
   "بورخا ايغليسياس": 1796927835,
   "يابلونيتس": 1796927812,
-  "اونواتشو": 1796927812
+  "اونواتشو": 1796927812,
+  "كاجيتان شميت": 1796928221,
+  "كاجيتان": 1796928221,
+  "الجوله السادسه": 1796928206,
+  "كاييتان شميت": 1796928206
  },
  "match_glossary": {
-  "Manchester United": 1796855612.4564655,
-  "Champions League Matchday": 1796841216.0688648,
-  "Riddles Paco": 1796767458.8740861,
   "Bryan Gruda": 1796767458.8740861,
   "Aiden Heaven": 1796767449.1225045,
   "Erling Haaland": 1796854634.0844505,
@@ -917,8 +914,8 @@
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1796918571.4236362,
   "Nasser Al-Khelaifi": 1796918571.4236362,
-  "Jagiellonia Bialystok": 1796927856.5515687,
-  "Crystal Palace": 1796927856.5515687,
+  "Jagiellonia Bialystok": 1796928214.305883,
+  "Crystal Palace": 1796928243.608931,
   "Olympique Marseille": 1796927840.1818333,
   "Celta Vigo": 1796927840.1818333,
   "Piers Morgan": 1796922511.922292,
@@ -945,21 +942,22 @@
   "Nicolás González": 1796927845.3831127,
   "Jagiellonia Białystok": 1796926349.4006782,
   "Quinten Timber": 1796926030.5277007,
-  "Jørgen Strand Larsen": 1796926030.5277007,
+  "Jørgen Strand Larsen": 1796928214.305883,
   "Strand Larsen": 1796925992.6406927,
   "Ousmane Camara": 1796926349.4006782,
-  "Kamil Jóźwiak": 1796926299.9429655,
+  "Kamil Jóźwiak": 1796928214.305883,
   "Paul Onuachu": 1796927851.8716483,
   "Kolo Muani": 1796926963.6104004,
   "Borja Iglesias": 1796927840.1818333,
   "Randal Kolo Muani": 1796927845.3831127,
   "Jeff Ekhator": 1796927845.3831127,
-  "Kacper Szymanski": 1796927856.5515687,
-  "Mohamed Salah": 1796927851.8716483
+  "Kacper Szymanski": 1796928214.305883,
+  "Mohamed Salah": 1796927851.8716483,
+  "Jagiellonia Bialystok's": 1796928243.608931,
+  "Kajetan Schmid": 1796928243.608931,
+  "Ousmane Sow": 1796928214.305883
  },
  "parent_en": {
-  "395353": "Güler corner causes Gunners defensive chaos as Jude scores the fourth  • Jude scored the fourth goal following a Güler corner and defensive ",
-  "395354": "Half-time in the Champions League  • PSV 0-1 Atlético Madrid • Alejandro Grimaldo scored a penalty.",
   "395355": "Half-time in the Champions League  • Inter Milan lead Borussia Dortmund 1-0 at the break ⚽ Federico Dimarco scored, assisted by Lautaro Mart",
   "395356": "🚨🇪🇺| End of the first half [UEFA Champions League - Matchday 6]:  • [⚽️] Arsenal 2–4 Real Madrid [⚽️]  🤩⚽️ Martin Ødegaard A️ Myles Lewis-Sk",
   "395358": "Real Madrid extend lead over Arsenal  • 4th goal for Real Madrid against Arsenal [4-2] in the 45+3rd minute. ⚽ Jude Bellingham scored, assis",
@@ -1157,21 +1155,11 @@
   "395602": "Half-time: Olympique Marseille 0-0 Celta Vigo  • Borja Iglesias missed a chance.",
   "395603": "Juventus 3-0 at half-time  ⚽ Jeff Ekhator scored, assisted by Randal Kolo Muani. ⚽ Nicolás González scored. ⚽ Randal Kolo Muani scored, assi",
   "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
-  "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace."
+  "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace.",
+  "395606": "Jagiellonia Bialystok lead Crystal Palace 2-1 at the break  ⚽ Ousmane Sow scored, assisted by Kamil Jóźwiak. ⚽ Kacper Szymanski scored a pen",
+  "395607": "Jagiellonia Bialystok's second goal puts them 2-1 up at Crystal Palace  ⚽ Kajetan Schmid scored a penalty in the 45+5'."
  },
  "sent_recent": {
-  "395358": {
-   "msg_id": 18642,
-   "is_media": true,
-   "src_hash": "c8ba7db880b9",
-   "body_hash": "47bdcb02dfa7"
-  },
-  "395359": {
-   "msg_id": 18643,
-   "is_media": true,
-   "src_hash": "05d7f40a2fc4",
-   "body_hash": "f8cea65a307e"
-  },
   "395360": {
    "msg_id": 18644,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "ee8b32c832c9",
    "body_hash": "7d0b6c44e16a"
+  },
+  "395606": {
+   "msg_id": 18863,
+   "is_media": true,
+   "src_hash": "4615881e3d72",
+   "body_hash": "ce40b0775e71"
+  },
+  "395607": {
+   "msg_id": 18864,
+   "is_media": true,
+   "src_hash": "00252cef6f5a",
+   "body_hash": "b13cabe2b5aa"
   }
  },
  "daily_clubs": {
