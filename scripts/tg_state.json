@@ -1,8 +1,6 @@
 {
- "offside": 395715,
+ "offside": 395716,
  "seen": [
-  "1f2e576a45b0",
-  "b2c959ee8462",
   "a51911eed490",
   "8b6227db70b4",
   "30419d5c8a2d",
@@ -300,13 +298,14 @@
   "4976703e362e",
   "5e27698245e5",
   "7bd8e71e017a",
-  "9ba18ced8deb"
+  "9ba18ced8deb",
+  "4dbd2cc77f76",
+  "25148ec2d579"
  ],
  "seo_msg": 18967,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395498": 18751,
   "395499": 18752,
   "395500": 18753,
   "395501": 18754,
@@ -505,7 +504,8 @@
   "395711": 18970,
   "395713": 18971,
   "395714": 18972,
-  "395715": 18973
+  "395715": 18973,
+  "395716": 18974
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -514,10 +514,10 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "fail": 28
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ويابلونيتس": 1796928743,
-  "والموتمر بالتتابع": 1796928738,
-  "بدايه": 1796937687,
-  "لمباريات": 1796928738,
-  "والموتمر": 1796928738,
-  "بالتتابع": 1796928738,
   "فيكتوريا بلزن": 1796938340,
   "فيكتوريا": 1796938340,
   "بشكتاش": 1796940389,
@@ -753,12 +747,15 @@
   "مختلف المسابقات": 1796941299,
   "لاول مره": 1796941299,
   "منذ ربيع": 1796941299,
-  "الروسونيري يفوز": 1796941299
+  "الروسونيري يفوز": 1796941299,
+  "الرقم القياسي": 1796941625,
+  "باستقباله هدفا": 1796941625,
+  "واحدا فقط": 1796941625,
+  "وهو رقم": 1796941625,
+  "قبل سوي": 1796941625,
+  "دينامو زغرب": 1796941625
  },
  "match_glossary": {
-  "Mirlind Emini": 1796843235.3180313,
-  "Thierry Henry": 1796924814.9226804,
-  "Arda Turan": 1796845018.8569803,
   "Yaya Toure": 1796845018.8569803,
   "Nico Paz": 1796845668.9157326,
   "Jude Bellingham's": 1796851459.5792072,
@@ -905,7 +902,7 @@
   "Kajetan Schmid": 1796928243.608931,
   "Ousmane Sow": 1796928214.305883,
   "Viktoria Plzeň": 1796940134.5468583,
-  "Bayer Leverkusen": 1796940715.0347524,
+  "Bayer Leverkusen": 1796941632.5101922,
   "Fourth Juventus": 1796929117.8782861,
   "Zaki Shilayk": 1796929363.8780515,
   "Pablo Durán": 1796931831.697847,
@@ -955,10 +952,12 @@
   "Bayer Leverkusen's": 1796940407.984258,
   "Christian Kufani": 1796940715.0347524,
   "Rúben Amorim": 1796941305.0002885,
-  "The Rossoneri": 1796941305.0002885
+  "The Rossoneri": 1796941305.0002885,
+  "Dinamo Zagreb": 1796941632.5101922,
+  "Red Bull Salzburg": 1796941632.5101922,
+  "Standard Liège": 1796941632.5101922
  },
  "parent_en": {
-  "395497": "Historic Porto win at Liverpool  • Porto secured their first-ever competitive win against Liverpool after 10 previous European meetings with",
   "395498": "Federico Valverde speaks after the match  • Federico Valverde said that with a bit more pressure, the team had the energy to score another g",
   "395499": "Arsenal winless run hits 6 games  • Arsenal are on a run of 6 games without a win in all competitions, recording 5 draws and 1 defeat, their",
   "395500": "Aurélien Tchouaméni praises Kylian Mbappé  • Aurélien Tchouaméni said that Kylian Mbappé's level no longer surprises them and he is unstoppa",
@@ -1157,15 +1156,10 @@
   "395711": "Bayer Leverkusen seal emphatic win against Beşiktaş  • 90+1': Jarell Quansah scored Bayer Leverkusen's fourth goal, assisted by Aleix García",
   "395713": "Bayer Leverkusen cruise to victory over Beşiktaş  • Bayer Leverkusen 4-0 Beşiktaş • Afonso Moreira scored, assisted by Patrik Schick. • Chri",
   "395714": "Premier League clubs miss out in Europe  • No Premier League side managed to win in European competition this week.",
-  "395715": "Milan extend winning run under Rúben Amorim  • Milan secured six consecutive wins across all competitions for the first time since the sprin"
+  "395715": "Milan extend winning run under Rúben Amorim  • Milan secured six consecutive wins across all competitions for the first time since the sprin",
+  "395716": "Bayer Leverkusen equal Europa League defensive record  • Bayer Leverkusen have conceded just one goal in 6 Europa League matches, matching t"
  },
  "sent_recent": {
-  "395498": {
-   "msg_id": 18751,
-   "is_media": true,
-   "src_hash": "2852115a80a7",
-   "body_hash": "7333534ce907"
-  },
   "395499": {
    "msg_id": 18752,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7bd8e71e017a",
    "body_hash": "9ba18ced8deb"
+  },
+  "395716": {
+   "msg_id": 18974,
+   "is_media": true,
+   "src_hash": "4dbd2cc77f76",
+   "body_hash": "25148ec2d579"
   }
  },
  "daily_clubs": {
