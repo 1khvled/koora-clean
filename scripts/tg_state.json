@@ -1,10 +1,6 @@
 {
- "offside": 395568,
+ "offside": 395570,
  "seen": [
-  "0dca7cdc11af",
-  "c5fff74f1f79",
-  "471977486bb5",
-  "8641b012513b",
   "78202a496f67",
   "1e641194795b",
   "bac64f826259",
@@ -300,14 +296,16 @@
   "420d0b19f756",
   "f533a6006d63",
   "e175cbc208e5",
-  "7d464ddcbccf"
+  "7d464ddcbccf",
+  "cde96cc57b25",
+  "030258013768",
+  "30c2cbabdedd",
+  "91553b9695b9"
  ],
  "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395305": 18605,
-  "395306": 18606,
   "395308": 18607,
   "395303": 18608,
   "395307": 18609,
@@ -505,7 +503,9 @@
   "395565": 18822,
   "395566": 18823,
   "395567": 18824,
-  "395568": 18825
+  "395568": 18825,
+  "395569": 18828,
+  "395570": 18829
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 54,
+   "ok": 46,
    "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,14 +526,14 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 19,
+   "ok": 20,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اختلف": 1796856703,
-  "الراي": 1796856703,
-  "بعد عامين": 1796856695,
-  "دون تحقيق": 1796856695,
-  "نريد اعاده": 1796856695,
-  "الي المكانه": 1796856695,
-  "التي يستحقها": 1796856695,
-  "عامين": 1796856695,
-  "هدفا خلال": 1796857016,
   "مباراه خاضها": 1796857016,
   "مباراه": 1796857016,
   "خاضها": 1796857016,
@@ -753,13 +744,18 @@
   "سيلتا فيغو": 1796920635,
   "اولمبيك": 1796920635,
   "طرابزون سبور": 1796920587,
-  "طرابزون": 1796920587
+  "طرابزون": 1796920587,
+  "بيرس مورغان": 1796922510,
+  "كطفل مدلل": 1796922510,
+  "مورغان": 1796922510,
+  "خضع لاعب": 1796922485,
+  "كريستيان نورغارد": 1796922485,
+  "لعمليه جراحيه": 1796922485,
+  "بسبب اصابه": 1796922485,
+  "وتر اخيل": 1796922485,
+  "مضطرا للغياب": 1796922485
  },
  "match_glossary": {
-  "Klopp's Club Brugge": 1796763405.8775368,
-  "Nicolo Tresoldi": 1796767739.2557805,
-  "Club Brugge": 1796762648.045775,
-  "Amer Al-Khodhairi": 1796762641.3201132,
   "Mason Mount": 1796767458.8740861,
   "Joshua Zirkzee": 1796767458.8740861,
   "Leon Goretzka": 1796767467.3982773,
@@ -955,11 +951,13 @@
   "Jagiellonia Bialystok": 1796920643.5809944,
   "Crystal Palace": 1796920643.5809944,
   "Olympique Marseille": 1796920637.5436246,
-  "Celta Vigo": 1796920637.5436246
+  "Celta Vigo": 1796920637.5436246,
+  "Piers Morgan": 1796922511.922292,
+  "Christian Nørgaard": 1796922494.0051463,
+  "The Everton": 1796922494.0051463,
+  "Paul Joyce": 1796922494.0051463
  },
  "parent_en": {
-  "395300": "Kylian Mbappé goal  • Kylian Mbappé scored.",
-  "395301": "Lens lead Bodø/Glimt  • ⚽️ The opening goal for Lens against Bodø/Glimt came in the 20th minute [1-0], scored by Florian Thauvin, assisted b",
   "395302": "Kylian Mbappé extends Real Madrid lead against Arsenal  • Kylian Mbappé scored in the 22nd minute to make it Arsenal 1-3 Real Madrid.",
   "395304": "Konsa slammed on social media  • Konsa told to leave like Gvardiol.",
   "395305": "Lewis-Skelly booked  • Lewis-Skelly received a yellow card.",
@@ -1157,21 +1155,11 @@
   "395565": "Official line-ups confirmed for Trabzonspor against Jablonec  • Trabzonspor and Jablonec have announced their starting line-ups.",
   "395566": "Official starting lineups announced  • Confirmed starting lineups for Juventus and their opponents.",
   "395567": "Official lineups: Olympique Marseille vs Celta Vigo",
-  "395568": "Official lineups: Jagiellonia Bialystok vs Crystal Palace"
+  "395568": "Official lineups: Jagiellonia Bialystok vs Crystal Palace",
+  "395569": "Everton midfielder Christian Nørgaard undergoes Achilles surgery  • Christian Nørgaard has undergone surgery for an Achilles tendon injury. ",
+  "395570": "Piers Morgan: \"Palmer looks like a spoiled child.\""
  },
  "sent_recent": {
-  "395305": {
-   "msg_id": 18605,
-   "is_media": false,
-   "src_hash": "fb8173893381",
-   "body_hash": "11b50e47d963"
-  },
-  "395306": {
-   "msg_id": 18606,
-   "is_media": false,
-   "src_hash": "e034b45de4e0",
-   "body_hash": "e86eb8896d8c"
-  },
   "395308": {
    "msg_id": 18607,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "3aee53b048eb",
    "body_hash": "7d464ddcbccf"
+  },
+  "395569": {
+   "msg_id": 18828,
+   "is_media": true,
+   "src_hash": "cde96cc57b25",
+   "body_hash": "030258013768"
+  },
+  "395570": {
+   "msg_id": 18829,
+   "is_media": true,
+   "src_hash": "30c2cbabdedd",
+   "body_hash": "91553b9695b9"
   }
  },
  "daily_clubs": {
