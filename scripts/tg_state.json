@@ -1,14 +1,6 @@
 {
- "offside": 395564,
+ "offside": 395568,
  "seen": [
-  "a384c0ee9efa",
-  "284a95fe16b5",
-  "cbed5bfc2e48",
-  "50165601af61",
-  "920a8b387a04",
-  "ad98c990e1a0",
-  "7ec83f6ecb27",
-  "76aa7948993f",
   "30b1cbba8bc8",
   "df4c23a7b66a",
   "0dca7cdc11af",
@@ -300,16 +292,20 @@
   "240b68d3158c",
   "f353c11991e6",
   "3db0798cc9cb",
-  "7210e5c69dbb"
+  "7210e5c69dbb",
+  "c7ac98015fb3",
+  "d9c6cdb42b3c",
+  "3dca4e9c5db9",
+  "c70301978085",
+  "42aeda259404",
+  "e1546cc18ecd",
+  "420d0b19f756",
+  "f533a6006d63"
  ],
- "seo_msg": 18804,
+ "seo_msg": 18826,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395300": 18601,
-  "395301": 18602,
-  "395302": 18603,
-  "395304": 18604,
   "395305": 18605,
   "395306": 18606,
   "395308": 18607,
@@ -505,7 +501,11 @@
   "395560": 18818,
   "395561": 18819,
   "395562": 18820,
-  "395564": 18821
+  "395564": 18821,
+  "395565": 18822,
+  "395566": 18823,
+  "395567": 18824,
+  "395568": 18825
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 4
+   "ok": 52,
+   "fail": 5
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,14 +526,14 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 17,
+   "ok": 19,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يبدو وكاننا": 1796856712,
-  "نقدم اداء": 1796856712,
-  "تذكروا المباراه": 1796856707,
-  "لارسين فينغر": 1796856707,
-  "تذكروا": 1796856707,
-  "لارسين": 1796856707,
-  "فينغر": 1796856707,
-  "انا اختلف": 1796856703,
-  "هذا الراي": 1796856703,
   "اختلف": 1796856703,
   "الراي": 1796856703,
   "بعد عامين": 1796856695,
@@ -753,13 +744,18 @@
   "يعود القايد": 1796918562,
   "تشكيله الاسبوع": 1796918804,
   "ورسميا": 1796918804,
-  "تشكيله": 1796918804
+  "تشكيله": 1796920642,
+  "تشكيله الفريقين": 1796920642,
+  "الفريقين": 1796920642,
+  "الرسميه": 1796920642,
+  "جاغيلونيا بياليستوك": 1796920642,
+  "جاغيلونيا": 1796920642,
+  "سيلتا فيغو": 1796920635,
+  "اولمبيك": 1796920635,
+  "طرابزون سبور": 1796920587,
+  "طرابزون": 1796920587
  },
  "match_glossary": {
-  "Rasmuss Højlund": 1796761544.7089665,
-  "Noa Lang": 1796767739.2557805,
-  "Mohammed Abdulrahman": 1796761340.9565532,
-  "Luka Jović": 1796768202.954153,
   "Klopp's Club Brugge": 1796763405.8775368,
   "Nicolo Tresoldi": 1796767739.2557805,
   "Club Brugge": 1796762648.045775,
@@ -955,13 +951,13 @@
   "Joan Laporta": 1796916094.5144038,
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1796918571.4236362,
-  "Nasser Al-Khelaifi": 1796918571.4236362
+  "Nasser Al-Khelaifi": 1796918571.4236362,
+  "Jagiellonia Bialystok": 1796920643.5809944,
+  "Crystal Palace": 1796920643.5809944,
+  "Olympique Marseille": 1796920637.5436246,
+  "Celta Vigo": 1796920637.5436246
  },
  "parent_en": {
-  "395295": "Mourinho's side hit on a lethal counter to finish with Kylian Mbappé in the net",
-  "395296": "Real Madrid extend lead against Arsenal  • Kylian Mbappé scored the third goal for Real Madrid against Arsenal in the 19th minute, assisted ",
-  "395297": "Atlético Madrid penalty",
-  "395299": "Atlético Madrid take the lead against PSV  • Alejandro Grimaldo scored the opening goal in the 20th minute to put Atlético Madrid 1-0 up aga",
   "395300": "Kylian Mbappé goal  • Kylian Mbappé scored.",
   "395301": "Lens lead Bodø/Glimt  • ⚽️ The opening goal for Lens against Bodø/Glimt came in the 20th minute [1-0], scored by Florian Thauvin, assisted b",
   "395302": "Kylian Mbappé extends Real Madrid lead against Arsenal  • Kylian Mbappé scored in the 22nd minute to make it Arsenal 1-3 Real Madrid.",
@@ -1157,33 +1153,13 @@
   "395560": "Kylian Mbappé wins Champions League Player of the Week",
   "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031.",
   "395562": "Thiago Silva to be honoured at Paris Saint-Germain vs Paris FC  • The former captain returns to the Parc des Princes on Saturday by invitati",
-  "395564": "Champions League team of the week announced"
+  "395564": "Champions League team of the week announced",
+  "395565": "Official line-ups confirmed for Trabzonspor against Jablonec  • Trabzonspor and Jablonec have announced their starting line-ups.",
+  "395566": "Official starting lineups announced  • Confirmed starting lineups for Juventus and their opponents.",
+  "395567": "Official lineups: Olympique Marseille vs Celta Vigo",
+  "395568": "Official lineups: Jagiellonia Bialystok vs Crystal Palace"
  },
  "sent_recent": {
-  "395300": {
-   "msg_id": 18601,
-   "is_media": true,
-   "src_hash": "c02ac7cc058a",
-   "body_hash": "e8f73e0b928d"
-  },
-  "395301": {
-   "msg_id": 18602,
-   "is_media": true,
-   "src_hash": "fc60ca1397cc",
-   "body_hash": "cee15bc8721c"
-  },
-  "395302": {
-   "msg_id": 18603,
-   "is_media": false,
-   "src_hash": "3d74399c8664",
-   "body_hash": "89b6512b1b59"
-  },
-  "395304": {
-   "msg_id": 18604,
-   "is_media": true,
-   "src_hash": "8d16256085f7",
-   "body_hash": "776af8ba33bd"
-  },
   "395305": {
    "msg_id": 18605,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "3db0798cc9cb",
    "body_hash": "7210e5c69dbb"
+  },
+  "395565": {
+   "msg_id": 18822,
+   "is_media": true,
+   "src_hash": "c7ac98015fb3",
+   "body_hash": "d9c6cdb42b3c"
+  },
+  "395566": {
+   "msg_id": 18823,
+   "is_media": true,
+   "src_hash": "3dca4e9c5db9",
+   "body_hash": "c70301978085"
+  },
+  "395567": {
+   "msg_id": 18824,
+   "is_media": true,
+   "src_hash": "42aeda259404",
+   "body_hash": "e1546cc18ecd"
+  },
+  "395568": {
+   "msg_id": 18825,
+   "is_media": true,
+   "src_hash": "420d0b19f756",
+   "body_hash": "f533a6006d63"
   }
  },
  "daily_clubs": {
