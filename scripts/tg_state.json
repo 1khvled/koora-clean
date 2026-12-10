@@ -1,11 +1,6 @@
 {
- "offside": 395614,
+ "offside": 395616,
  "seen": [
-  "79beb36e79ad",
-  "e600bedf1973",
-  "eb08ffd94514",
-  "fb2c6406ea05",
-  "ef21693959ea",
   "bffc80c8e166",
   "bbfc81fdf6dc",
   "cc2d5775272b",
@@ -300,14 +295,17 @@
   "43cf425159af",
   "31358dd6fc0a",
   "8f4f9f028741",
-  "41126cd56a0a"
+  "41126cd56a0a",
+  "4adbef9cf4b7",
+  "970fe1438a08",
+  "34c6d93b7c7c",
+  "b285d816a6be",
+  "1274b8b9e408"
  ],
- "seo_msg": 18851,
+ "seo_msg": 18874,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395367": 18651,
-  "395368": 18652,
   "395369": 18653,
   "395370": 18654,
   "395371": 18655,
@@ -505,7 +503,9 @@
   "395611": 18868,
   "395612": 18869,
   "395613": 18870,
-  "395614": 18871
+  "395614": 18871,
+  "395615": 18872,
+  "395616": 18873
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 11
+   "ok": 43,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 21,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عقد مدربه": 1796899894,
-  "ايميري حتي": 1796899894,
-  "تجديد": 1796899894,
-  "مدربه": 1796899894,
   "اوناي": 1796899894,
   "يوجد توترات": 1796904108,
   "وبعض لاعبي": 1796904108,
@@ -659,7 +655,7 @@
   "اندريس انيستا": 1796924808,
   "توني كروس": 1796924808,
   "اسيسست كولوو": 1796925116,
-  "اسيسست": 1796927288,
+  "اسيسست": 1796929303,
   "كولوو": 1796925116,
   "موااني": 1796926963,
   "ايخاتور": 1796925110,
@@ -753,10 +749,13 @@
   "بشكتاش": 1796928686,
   "جول \r\n\r\nالراابع": 1796929109,
   "الراابع": 1796929109,
-  "ايخاتوور": 1796929109
+  "ايخاتوور": 1796929109,
+  "زكي شيليك": 1796929338,
+  "شيليك": 1796929338,
+  "اسيسست زكيي": 1796929303,
+  "تشيلييك": 1796929303
  },
  "match_glossary": {
-  "Barış Alper Yılmaz": 1796767929.5563493,
   "Zini Salvador": 1796768336.979929,
   "Rasmus Hoelund": 1796767739.2557805,
   "Late Manchester United": 1796767713.8221285,
@@ -947,7 +946,7 @@
   "Kolo Muani": 1796926963.6104004,
   "Borja Iglesias": 1796927840.1818333,
   "Randal Kolo Muani": 1796927845.3831127,
-  "Jeff Ekhator": 1796927845.3831127,
+  "Jeff Ekhator": 1796929363.8780515,
   "Kacper Szymanski": 1796928214.305883,
   "Mohamed Salah": 1796928743.8374689,
   "Jagiellonia Bialystok's": 1796928243.608931,
@@ -955,11 +954,10 @@
   "Ousmane Sow": 1796928214.305883,
   "Viktoria Plzeň": 1796928718.738498,
   "Bayer Leverkusen": 1796928693.1054935,
-  "Fourth Juventus": 1796929117.8782861
+  "Fourth Juventus": 1796929117.8782861,
+  "Zaki Shilayk": 1796929363.8780515
  },
  "parent_en": {
-  "395363": "Kylian Mbappé hits milestone numbers in Europe  • Kylian Mbappé has scored 30 goals in 31 UEFA Champions League appearances for Real Madrid.",
-  "395364": "Second half underway in the Champions League matches • The second half has kicked off across the Champions League fixtures.",
   "395365": "Double substitution for Arsenal  • Bruno Guimarães and William Saliba enter the pitch, replacing Myles Lewis-Skelly and Ezri Konsa.",
   "395366": "Ezri Konsa struggles against Real Madrid  • Ezri Konsa was dribbled past 3 times in the first half against Real Madrid, matching his total f",
   "395367": "Mbappé long-range shot off target • Mbappé fired a long-range shot into the stands.",
@@ -1157,21 +1155,11 @@
   "395611": "Confirmed starting lineups for Brighton and Monaco  • Brighton and Monaco announced their starting XIs.",
   "395612": "Second half underway in European matches  • The second half has kicked off across the Europa League and Conference League fixtures.",
   "395613": "Mohamed Salah substituted at half-time  • Mohamed Salah was substituted at half-time in the match between Trabzonspor and Jablonec.",
-  "395614": "Fourth Juventus goal  • Fourth goal for Juventus against *** [0-4], scored by Echeverri"
+  "395614": "Fourth Juventus goal  • Fourth goal for Juventus against *** [0-4], scored by Echeverri",
+  "395615": "Zeki Çelik assist",
+  "395616": "Jeff Ekhator nets fourth for Juventus  ⚽ Jeff Ekhator scored a 53rd‑minute goal for Juventus, assisted by Zaki Shilayk, making it 4-0."
  },
  "sent_recent": {
-  "395367": {
-   "msg_id": 18651,
-   "is_media": false,
-   "src_hash": "aa8224d21781",
-   "body_hash": "c2ae80590621"
-  },
-  "395368": {
-   "msg_id": 18652,
-   "is_media": false,
-   "src_hash": "1f7383ef83ed",
-   "body_hash": "f706d0c4934d"
-  },
   "395369": {
    "msg_id": 18653,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "8f4f9f028741",
    "body_hash": "41126cd56a0a"
+  },
+  "395615": {
+   "msg_id": 18872,
+   "is_media": false,
+   "src_hash": "970fe1438a08",
+   "body_hash": "34c6d93b7c7c"
+  },
+  "395616": {
+   "msg_id": 18873,
+   "is_media": true,
+   "src_hash": "b285d816a6be",
+   "body_hash": "1274b8b9e408"
   }
  },
  "daily_clubs": {
