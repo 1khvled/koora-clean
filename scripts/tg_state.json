@@ -1,8 +1,6 @@
 {
- "offside": 395701,
+ "offside": 395703,
  "seen": [
-  "c7f52e3bfaba",
-  "aba481ff2fa7",
   "42f804d4de08",
   "26f32dbb128d",
   "e64ec6ca4304",
@@ -300,13 +298,14 @@
   "b1d16dd2f52d",
   "183e712bf9ff",
   "688bb749a7ac",
-  "ca36998370bc"
+  "ca36998370bc",
+  "98eed62818e7",
+  "847a5f86514d"
  ],
  "seo_msg": 18943,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395486": 18740,
   "395487": 18741,
   "395488": 18742,
   "395489": 18743,
@@ -505,7 +504,8 @@
   "395698": 18957,
   "395699": 18958,
   "395700": 18959,
-  "395701": 18960
+  "395701": 18960,
+  "395703": 18961
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الحكمم يرااجع": 1796926899,
-  "الحكمم": 1796926899,
-  "يرااجع": 1796926899,
   "فتره الانتقالات": 1796927471,
   "نتعاقد": 1796927471,
   "مدافع": 1796927471,
@@ -741,8 +738,8 @@
   "ماتي فيدرا": 1796938302,
   "توبياش": 1796938302,
   "باليتشاك": 1796938302,
-  "ايدان": 1796938629,
-  "ايدان ديوب": 1796938629,
+  "ايدان": 1796939198,
+  "ايدان ديوب": 1796939198,
   "دينيس زكريا": 1796938629,
   "التعادل": 1796938629,
   "دينيس": 1796938629,
@@ -753,7 +750,10 @@
   "دينييس": 1796938623,
   "فاندرسون": 1796938595,
   "اندرسوون": 1796938588,
-  "اعاده هدفي": 1796938890
+  "اعاده هدفي": 1796938890,
+  "يضيع الهاتريك": 1796939198,
+  "وهدف محقق": 1796939198,
+  "الهاتريك": 1796939198
  },
  "match_glossary": {
   "Alisson Santana": 1796845006.6610887,
@@ -954,11 +954,10 @@
   "Christian Kofane": 1796938464.5999982,
   "Nathan Tella": 1796938464.5999982,
   "Matěj Vydra": 1796938336.7956228,
-  "Edan Diop": 1796938653.0188234,
+  "Edan Diop": 1796939223.2511437,
   "Denis Zakaria": 1796938653.0188234
  },
  "parent_en": {
-  "395484": "Spain dominates English clubs in quick succession  • Spain ruthlessly swept aside both the English league leaders and runners-up within the ",
   "395486": "Goal replay",
   "395487": "Kylian Mbappé man of the match",
   "395488": "Felix Nmecha named man of the match",
@@ -1157,15 +1156,10 @@
   "395698": "Monaco pull one back against Brighton & Hove Albion  • ⚽️ Edan Diop scored the first goal for Monaco in the 73rd minute, assisted by Vanders",
   "395699": "Monaco pull level against Brighton  ⚽️ Edan Diop scored, assisted by Denis Zakaria [2-2]",
   "395700": "Monaco equalize against Brighton & Hove Albion  • Edan Diop scored in the 75th minute to make it 2-2 for Monaco against Brighton & Hove Albi",
-  "395701": "Monaco goals replay"
+  "395701": "Monaco goals replay",
+  "395703": "Edan Diop misses hat-trick chance  • Edan Diop missed out on a hat-trick after squandering a clear-cut chance."
  },
  "sent_recent": {
-  "395486": {
-   "msg_id": 18740,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
   "395487": {
    "msg_id": 18741,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "688bb749a7ac",
    "body_hash": "ca36998370bc"
+  },
+  "395703": {
+   "msg_id": 18961,
+   "is_media": true,
+   "src_hash": "98eed62818e7",
+   "body_hash": "847a5f86514d"
   }
  },
  "daily_clubs": {
