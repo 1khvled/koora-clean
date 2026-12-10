@@ -1,14 +1,6 @@
 {
- "offside": 395642,
+ "offside": 395646,
  "seen": [
-  "46b661b8d777",
-  "8260d940cad6",
-  "cadd253243c5",
-  "1fa0f39fb50b",
-  "942618c4c1fb",
-  "c406139a0dfe",
-  "2312472bdf15",
-  "629681edb837",
   "58d0a5f2a480",
   "b22ad8ac1a9f",
   "35ea45f14b9a",
@@ -300,16 +292,20 @@
   "e0093e0fa22c",
   "15ea71ea71b6",
   "29a5cbd34f08",
-  "04d425122251"
+  "04d425122251",
+  "dc94a6fe6d26",
+  "8e434afea17f",
+  "f7e35be7ea5e",
+  "fef8d2350e10",
+  "393ca07ae69d",
+  "00f9c8c322fc",
+  "889a144364d4",
+  "31a16db44b0b"
  ],
  "seo_msg": 18899,
  "last_promo": 1796905884.837015,
  "post_retry": {},
  "msgmap": {
-  "395396": 18679,
-  "395397": 18680,
-  "395398": 18681,
-  "395399": 18682,
   "395400": 18683,
   "395401": 18684,
   "395402": 18685,
@@ -505,7 +501,11 @@
   "395639": 18896,
   "395640": 18897,
   "395641": 18898,
-  "395642": 18901
+  "395642": 18901,
+  "395643": 18902,
+  "395644": 18903,
+  "395645": 18904,
+  "395646": 18905
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796905884.837015,
@@ -513,12 +513,12 @@
  "last_daily_photo_date": "20261210",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 14
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 20,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
@@ -554,21 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نيكو شلوتيربيك": 1796910137,
-  "يقنعا هانسي": 1796910137,
-  "حتي هذه": 1796910137,
-  "فيرناندو بولو": 1796910137,
-  "اليساندرو": 1796910137,
-  "رفض طلب": 1796910719,
-  "جوشوا كيميتش": 1796910719,
-  "وسيبقي موقوفا": 1796910719,
-  "لثلاثه مباريات": 1796910719,
-  "استيناف": 1796910719,
-  "جوشوا": 1796910719,
-  "الاسطوره كريستيانو": 1796910708,
-  "تدريبات النصر": 1796910708,
-  "الاسطوره": 1796910708,
-  "كريستيانو": 1796910708,
   "تدريبات": 1796910708,
   "النصر": 1796910708,
   "خوان لابورتا": 1796927471,
@@ -712,8 +697,8 @@
   "لمباريات": 1796928738,
   "والموتمر": 1796928738,
   "بالتتابع": 1796928738,
-  "فيكتوريا بلزن": 1796928717,
-  "فيكتوريا": 1796928717,
+  "فيكتوريا بلزن": 1796933533,
+  "فيكتوريا": 1796933533,
   "بشكتاش": 1796928686,
   "جول \r\n\r\nالراابع": 1796929109,
   "الراابع": 1796929109,
@@ -748,14 +733,29 @@
   "فابينيو": 1796931854,
   "المباراه": 1796933210,
   "حفيظ الدراجي": 1796933210,
-  "سان سيرو": 1796933210
+  "سان سيرو": 1796933210,
+  "كروبي": 1796933533,
+  "ايلي جونيور": 1796933533,
+  "جونيور": 1796933533,
+  "بروكس": 1796933533,
+  "اسيسست": 1796933523,
+  "ابرااهيم عثماان": 1796933523,
+  "اسيسست جورجينيوو": 1796933523,
+  "ابرااهيم": 1796933523,
+  "عثماان": 1796933523,
+  "جورجينيوو": 1796933523,
+  "فيكتورياا بلزن": 1796933518,
+  "اسيسست برووكس": 1796933518,
+  "فيكتورياا": 1796933518,
+  "برووكس": 1796933518,
+  "تاجيل انطلاق": 1796933508,
+  "بشكتاش بسبب": 1796933508,
+  "وصول احد": 1796933508,
+  "الفريقين متاخرا": 1796933508,
+  "وستبدا المباراه": 1796933508,
+  "تمام الساعه": 1796933508
  },
  "match_glossary": {
-  "Okan Buruk": 1796768399.8356063,
-  "Mario Hermoso": 1796768332.486505,
-  "Benoît Badiashile": 1796768327.9747403,
-  "John McGinn": 1796924814.9226804,
-  "Lucas Torreira": 1796768202.954153,
   "Aleksandr Patrakov": 1796768202.954153,
   "Bayern Munich's": 1796768500.600313,
   "Hansi Flick's": 1796916094.5144038,
@@ -941,8 +941,8 @@
   "Jagiellonia Bialystok's": 1796928243.608931,
   "Kajetan Schmid": 1796928243.608931,
   "Ousmane Sow": 1796928214.305883,
-  "Viktoria Plzeň": 1796928718.738498,
-  "Bayer Leverkusen": 1796928693.1054935,
+  "Viktoria Plzeň": 1796933565.8946526,
+  "Bayer Leverkusen": 1796933514.6208138,
   "Fourth Juventus": 1796929117.8782861,
   "Zaki Shilayk": 1796929363.8780515,
   "Pablo Durán": 1796931831.697847,
@@ -950,13 +950,14 @@
   "Igor Paixão": 1796931831.697847,
   "Fifth Juventus": 1796931381.217019,
   "Kajetan Szmyt": 1796931894.914037,
-  "San Siro": 1796933215.2961497
+  "San Siro": 1796933215.2961497,
+  "Eli Junior Kroupi": 1796933565.8946526,
+  "David Brooks": 1796933565.8946526,
+  "Ibrahim Osman": 1796933524.4718075,
+  "Georginio Rutter": 1796933524.4718075,
+  "The Bayer Leverkusen": 1796933514.6208138
  },
  "parent_en": {
-  "395393": "Bruno Guimarães booked  • Bruno Guimarães received a yellow card.",
-  "395394": "He pulled Jude Bellingham's shirt to stop a counter-attack",
-  "395395": "Florian Wirtz breaks deadlock for Liverpool  • Florian Wirtz scored the opening goal for Liverpool in the 60th minute, assisted by Bradley B",
-  "395396": "Arsenal 2-4 Real Madrid goal alert  • Arsenal scored in the 60th minute against Real Madrid, making the score 2-4.",
   "395398": "Lens extend lead against Bodø/Glimt  • ⚽️ Andrea Bulatović scored the third goal for Lens in the 61st minute, assisted by Florian Thauvin [3",
   "395399": "Penalty awarded to Borussia Dortmund  • Penalty awarded to Borussia Dortmund against Inter Milan.",
   "395400": "Brilliant challenge by Rice on Mbappé  • Rice made a fantastic challenge to stop Mbappé.",
@@ -1152,33 +1153,13 @@
   "395639": "Trabzonspor secure 2-0 win over Jablonec  • Paul Onuachu scored, assisted by Mohamed Salah. ⚽️ Fabinho scored a penalty.",
   "395640": "Trabzonspor double lead against Jablonec  ⚽️ Fabinho scored a penalty in the 90+1st minute for Trabzonspor to make it 2-0.",
   "395641": "Jagiellonia Białystok and Crystal Palace draw in Europa League thriller  • Jagiellonia Białystok 2-2 Crystal Palace. • Ousmane Camara scored",
-  "395642": "Europa League Round 6: Milan vs Sunderland kicks off • The match is broadcast on beIN SPORTS 1 with commentary by Hafidh El Dragi at San Sir"
+  "395642": "Europa League Round 6: Milan vs Sunderland kicks off • The match is broadcast on beIN SPORTS 1 with commentary by Hafidh El Dragi at San Sir",
+  "395643": "Bayer Leverkusen vs Beşiktaş delayed  • The Bayer Leverkusen against Beşiktaş kickoff was delayed because one of the teams arrived late. • T",
+  "395644": "Bournemouth take the lead against Viktoria Plzeň  • Bournemouth scored their first goal through Croupy, assisted by Brooks [1-0]",
+  "395645": "Brighton take the lead against Monaco  ⚽ Ibrahim Osman scored the first goal for Brighton against Monaco, assisted by Georginio Rutter [1-0]",
+  "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by"
  },
  "sent_recent": {
-  "395396": {
-   "msg_id": 18679,
-   "is_media": false,
-   "src_hash": "c22d8a5b5577",
-   "body_hash": "1a9e8e1cbcaa"
-  },
-  "395397": {
-   "msg_id": 18680,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395398": {
-   "msg_id": 18681,
-   "is_media": true,
-   "src_hash": "c92a4e85dd07",
-   "body_hash": "ab0707fcccd1"
-  },
-  "395399": {
-   "msg_id": 18682,
-   "is_media": false,
-   "src_hash": "f4c1cfcf19c7",
-   "body_hash": "08ac08168d8b"
-  },
   "395400": {
    "msg_id": 18683,
    "is_media": false,
@@ -2352,8 +2333,32 @@
   "395642": {
    "msg_id": 18901,
    "is_media": false,
-   "src_hash": "29a5cbd34f08",
-   "body_hash": "04d425122251"
+   "src_hash": "f408fa3bd904",
+   "body_hash": "de26f907b8a0"
+  },
+  "395643": {
+   "msg_id": 18902,
+   "is_media": false,
+   "src_hash": "dc94a6fe6d26",
+   "body_hash": "8e434afea17f"
+  },
+  "395644": {
+   "msg_id": 18903,
+   "is_media": false,
+   "src_hash": "f7e35be7ea5e",
+   "body_hash": "fef8d2350e10"
+  },
+  "395645": {
+   "msg_id": 18904,
+   "is_media": false,
+   "src_hash": "393ca07ae69d",
+   "body_hash": "00f9c8c322fc"
+  },
+  "395646": {
+   "msg_id": 18905,
+   "is_media": true,
+   "src_hash": "889a144364d4",
+   "body_hash": "31a16db44b0b"
   }
  },
  "daily_clubs": {
