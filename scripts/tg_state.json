@@ -1,8 +1,6 @@
 {
- "offside": 395767,
+ "offside": 395768,
  "seen": [
-  "35483d4be59e",
-  "8cfa198a95a8",
   "443fc2fe1757",
   "32b07001b3c8",
   "5395955dad7e",
@@ -300,13 +298,14 @@
   "555c252c430a",
   "ff28a047d305",
   "d70c492d1fb0",
-  "fb13d3ef9340"
+  "fb13d3ef9340",
+  "9b3a8b871183",
+  "ae0f1461c646"
  ],
  "seo_msg": 19011,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395539": 18795,
   "395540": 18796,
   "395541": 18797,
   "395543": 18798,
@@ -505,7 +504,8 @@
   "395764": 19017,
   "395765": 19018,
   "395766": 19019,
-  "395767": 19020
+  "395767": 19020,
+  "395768": 19021
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 11
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 32
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
+   "ok": 22,
    "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "باليتشاك": 1796938302,
-  "ايدان": 1796939198,
   "ايدان ديوب": 1796939198,
   "دينيس زكريا": 1796938629,
   "التعادل": 1796992300,
@@ -571,7 +569,7 @@
   "يضيع الهاتريك": 1796939198,
   "وهدف محقق": 1796939198,
   "الهاتريك": 1796939198,
-  "الجوله الخامسه": 1796996525,
+  "الجوله الخامسه": 1797001045,
   "ياسين عياري": 1796939797,
   "فيليب بريبسل": 1796940133,
   "غاريل كوانساه": 1796940389,
@@ -697,9 +695,9 @@
   "قليل امام": 1796988709,
   "الجديد": 1796988709,
   "استاد": 1796988709,
-  "بدايه المباراه": 1796989327,
+  "بدايه المباراه": 1797001045,
   "جعفر الصليح": 1796989327,
-  "بدايه": 1796990197,
+  "بدايه": 1797001045,
   "المباراه": 1796989327,
   "الجوله": 1796996525,
   "دانييل فاركيه": 1796989891,
@@ -742,7 +740,7 @@
   "محمد القحطاني": 1796996515,
   "الثثانيي": 1796995892,
   "القحطاني": 1796996198,
-  "عبد الله": 1796996515,
+  "عبد الله": 1797001045,
   "معلقو مباريات": 1796996525,
   "الجوله السادسه": 1796996187,
   "معلقو": 1796996525,
@@ -753,12 +751,11 @@
   "تشكيله الهلال": 1796996901,
   "الهلال": 1796996901,
   "يان ديوماندي": 1796998897,
-  "ديوماندي": 1796998897
+  "ديوماندي": 1796998897,
+  "منصه ثمانيه": 1797001045,
+  "سليمان الشريف": 1797001045
  },
  "match_glossary": {
-  "Robert Ljubičić": 1796853474.8658588,
-  "The Ivorian": 1796851296.037965,
-  "Andrea Bulatović": 1796851633.7504065,
   "Brilliant Cucurella": 1796852518.2529042,
   "Matthieu Udol": 1796852387.4672208,
   "Serhou Guirassy": 1796854335.312416,
@@ -937,7 +934,7 @@
   "Joe Gomez": 1796988388.258533,
   "Ronald Araújo": 1796988388.258533,
   "Aramco Stadium": 1796989331.3203373,
-  "Saudi Roshan League": 1796996522.1048648,
+  "Saudi Roshan League": 1797001049.852363,
   "Jaafar Al-Saleh": 1796989331.3203373,
   "Daniel Farke": 1796989898.197545,
   "Premier League Manager": 1796989898.197545,
@@ -952,13 +949,15 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1796996908.8822846,
-  "Al-Kholood": 1796996908.8822846,
+  "Al-Hilal": 1797001049.852363,
+  "Al-Kholood": 1797001049.852363,
   "Yian Diomande": 1796998903.0058255,
-  "Real Madrid Player": 1796998903.0058255
+  "Real Madrid Player": 1796998903.0058255,
+  "Sulaiman Al-Sharif": 1797001049.852363,
+  "Abdullah Al-Harbi": 1797001049.852363,
+  "Al-Hazm Club Stadium": 1797001049.852363
  },
  "parent_en": {
-  "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
   "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
   "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
   "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League",
@@ -1157,15 +1156,10 @@
   "395764": "Al-Qadsiah edge Al-Fateh in Roshn Saudi League  • Al-Qadsiah beat Al-Fateh 2-1 in round 15 of the Saudi Roshan League • Matteo Retegui score",
   "395765": "Premier League matchday 15 commentators announced",
   "395766": "Al-Hilal starting XI against Al-Kholood  • Al-Hilal announced their official starting lineup to face Al-Kholood.",
-  "395767": "Yian Diomande wins Real Madrid Player of the Month"
+  "395767": "Yian Diomande wins Real Madrid Player of the Month",
+  "395768": "Al-Kholood vs Al-Hilal kicks off  • Saudi Roshan League, Matchday 15. • Broadcast on Thmanyah 2 and the Thmanyah platform. • Commentators: S"
  },
  "sent_recent": {
-  "395539": {
-   "msg_id": 18795,
-   "is_media": true,
-   "src_hash": "f3eaee611aa5",
-   "body_hash": "4109b92af0b0"
-  },
   "395540": {
    "msg_id": 18796,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "d70c492d1fb0",
    "body_hash": "fb13d3ef9340"
+  },
+  "395768": {
+   "msg_id": 19021,
+   "is_media": false,
+   "src_hash": "9b3a8b871183",
+   "body_hash": "ae0f1461c646"
   }
  },
  "daily_clubs": {
