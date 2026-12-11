@@ -1,11 +1,6 @@
 {
- "offside": 395850,
+ "offside": 395853,
  "seen": [
-  "78508b115c87",
-  "55f39f02fb4d",
-  "3e9fef8ba344",
-  "d06ac7dc380b",
-  "4138791ea477",
   "fcc84cb29c03",
   "6d42a853699d",
   "1ea02ec593cb",
@@ -300,14 +295,17 @@
   "c7495740c214",
   "ce41a772cb04",
   "3e8767dffc58",
-  "4757c4afe389"
+  "4757c4afe389",
+  "22e2910fd8a2",
+  "22e56244ef78",
+  "fb78c9754e71",
+  "b684a6346ddc",
+  "db016488bf68"
  ],
- "seo_msg": 19082,
+ "seo_msg": 19103,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395622": 18880,
-  "395623": 18881,
   "395624": 18882,
   "395625": 18883,
   "395626": 18884,
@@ -505,7 +503,9 @@
   "395847": 19097,
   "395848": 19098,
   "395849": 19099,
-  "395850": 19100
+  "395850": 19100,
+  "395851": 19101,
+  "395853": 19102
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 13
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 26,
-   "fail": 34
+   "ok": 23,
+   "fail": 28
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 14,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عليها ثيو": 1797001302,
-  "للهلال": 1797007317,
-  "عليها": 1797001302,
-  "هيرنانديز": 1797001302,
-  "يوافق علي": 1797001766,
   "النادي الهولندي": 1797001766,
   "محادثات مستمره": 1797001766,
   "للتوصل لاتفاق": 1797001766,
@@ -679,11 +674,11 @@
   "دفااع الاهليي": 1797012983,
   "مرواان": 1797012983,
   "نمر الاتي": 1797013086,
-  "الاتي": 1797013086,
+  "الاتي": 1797016314,
   "الشهير": 1797013086,
   "كادت الاتحاد": 1797012991,
   "عاابددي وتصددي": 1797013333,
-  "تسدييده": 1797013333,
+  "تسدييده": 1797016304,
   "عاابددي": 1797013333,
   "وتصددي": 1797013333,
   "ادواارد": 1797013333,
@@ -753,10 +748,14 @@
   "شراحيلي": 1797016002,
   "يستعد للدخول": 1797015990,
   "يستعد": 1797015990,
-  "للدخول": 1797015990
+  "للدخول": 1797015990,
+  "ديوون لوبيي": 1797016304,
+  "ودفااع الاهليي": 1797016304,
+  "ديوون": 1797016304,
+  "لوبيي": 1797016304,
+  "ودفااع": 1797016304
  },
  "match_glossary": {
-  "Unai Emery": 1796899900.9136586,
   "Bayern Munich": 1796980623.8173661,
   "Paul Scholes": 1796908423.0452783,
   "Alessandro Bastoni": 1796910147.098442,
@@ -927,7 +926,7 @@
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
   "Al-Ittihad": 1797016007.5515544,
-  "Al-Ahli": 1797016064.4777324,
+  "Al-Ahli": 1797016309.1704838,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,11 +954,10 @@
   "Ziad Al-Juhani": 1797015386.3498595,
   "Youssef En-Nesyri": 1797016007.5515544,
   "George Ilenikhena": 1797016007.5515544,
-  "Ahmed Sharahili": 1797016002.9026418
+  "Ahmed Sharahili": 1797016002.9026418,
+  "Dion Lopy": 1797016309.1704838
  },
  "parent_en": {
-  "395613": "Mohamed Salah substituted at half-time  • Mohamed Salah was substituted at half-time in the match between Trabzonspor and Jablonec.",
-  "395614": "Fourth Juventus goal  • Fourth goal for Juventus against *** [0-4], scored by Echeverri",
   "395615": "Zeki Çelik assist",
   "395616": "Jeff Ekhator nets fourth for Juventus  ⚽ Jeff Ekhator scored a 53rd‑minute goal for Juventus, assisted by Zaki Shilayk, making it 4-0.",
   "395618": "Crystal Palace draw level against Jagiellonia Bialystok  ⚽️ Eddie Nketiah scored, assisted by Jean-Philippe Mateta [2-2]",
@@ -1157,21 +1155,11 @@
   "395846": "Al-Ittihad substitution at the 69th minute  • Youssef En-Nesyri came on for George Ilenikhena in the 69th minute for Al-Ittihad.",
   "395847": "Al-Ahli miss and Rajković save  • Al-Ahli came close to scoring before Rajković made a crucial save.",
   "395848": "Al-Ahli miss chance for second  • Demiral came close to scoring Al-Ahli's second, but the defense blocked the shot.",
-  "395849": "Derby save"
+  "395849": "Derby save",
+  "395851": "Dion Lopy shot blocked by Al-Ahli defense",
+  "395853": "Penalty appeal requested"
  },
  "sent_recent": {
-  "395622": {
-   "msg_id": 18880,
-   "is_media": true,
-   "src_hash": "257b2cf5f0d1",
-   "body_hash": "c302888760c4"
-  },
-  "395623": {
-   "msg_id": 18881,
-   "is_media": true,
-   "src_hash": "240f42b509cf",
-   "body_hash": "038c1484adc8"
-  },
   "395624": {
    "msg_id": 18882,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "395851": {
+   "msg_id": 19101,
+   "is_media": false,
+   "src_hash": "22e56244ef78",
+   "body_hash": "fb78c9754e71"
+  },
+  "395853": {
+   "msg_id": 19102,
+   "is_media": true,
+   "src_hash": "b684a6346ddc",
+   "body_hash": "db016488bf68"
   }
  },
  "daily_clubs": {
