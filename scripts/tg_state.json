@@ -1,12 +1,6 @@
 {
- "offside": 395810,
+ "offside": 395813,
  "seen": [
-  "162dad20c6d3",
-  "e0093e0fa22c",
-  "15ea71ea71b6",
-  "29a5cbd34f08",
-  "04d425122251",
-  "dc94a6fe6d26",
   "8e434afea17f",
   "f7e35be7ea5e",
   "fef8d2350e10",
@@ -300,15 +294,18 @@
   "5340fad6bab0",
   "a30ae6da6d72",
   "s:aaa3d5e34bd2",
-  "s:341d953e69dd"
+  "s:341d953e69dd",
+  "d27a3db77a8d",
+  "fc6ce98e0627",
+  "39191a7ecf58",
+  "42ba6533cb1b",
+  "7255a3fafd17",
+  "cc23f4369a90"
  ],
  "seo_msg": 19059,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395583": 18840,
-  "395584": 18841,
-  "395585": 18842,
   "395586": 18843,
   "395587": 18844,
   "395588": 18845,
@@ -505,7 +502,10 @@
   "395807": 19057,
   "395808": 19058,
   "395809": 19061,
-  "395810": 19062
+  "395810": 19062,
+  "395811": 19063,
+  "395812": 19064,
+  "395813": 19065
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 13
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 25,
-   "fail": 35
+   "ok": 23,
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 27,
+   "ok": 28,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انزعاجات القدم": 1796980622,
-  "دانيال خان": 1796980622,
-  "المتوقع": 1796980622,
-  "يتطلع بشده": 1796980584,
-  "الصيفيه المقبله": 1796980584,
-  "ويليام لاساندرا": 1796980584,
-  "يتطلع": 1796980584,
-  "للتعاقد": 1796980584,
-  "الباب امام": 1796980901,
-  "رحيل ريان": 1796980901,
-  "ايت نوري": 1796980901,
-  "وسيكون مستعدا": 1796980901,
   "لدراسه العروض": 1796980901,
   "المقدمه لبيعه": 1796980901,
   "تشكيله": 1797007304,
@@ -753,10 +741,21 @@
   "ايفان": 1797011183,
   "للاهلي": 1797010910,
   "الاعاده": 1797011216,
-  "ايفان توني": 1797011183
+  "ايفان توني": 1797011183,
+  "تسديده خطييره": 1797011526,
+  "فاارس عبديي": 1797011526,
+  "لكن تصدي": 1797011526,
+  "تسديده": 1797011526,
+  "خطييره": 1797011526,
+  "فاارس": 1797011526,
+  "الحايطط": 1797011522,
+  "خطا للاتحادد": 1797011501,
+  "منطقه قرييبه": 1797011501,
+  "للاتحادد": 1797011501,
+  "منطقه": 1797011501,
+  "قرييبه": 1797011501
  },
  "match_glossary": {
-  "Bernardo Silva": 1796855555.483494,
   "Los Blancos": 1796855835.9902906,
   "Declan Rice's": 1796855829.5014796,
   "Athletic Club": 1796856114.1581123,
@@ -943,7 +942,7 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797011213.1145296,
+  "Al-Ittihad": 1797011505.8538125,
   "Al-Ahli": 1797011213.1145296,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
@@ -955,12 +954,10 @@
   "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
   "Ivan Toney": 1797011213.1145296,
-  "Early Al-Ahli": 1797011213.1145296
+  "Early Al-Ahli": 1797011213.1145296,
+  "Fares Abdi": 1797011527.5043218
  },
  "parent_en": {
-  "395579": "Kuluu Muwany founded",
-  "395580": "Juventus opening goal  • Juventus scored their first goal.",
-  "395581": "Juventus score their second  • Nicolás González scored the second goal for Juventus, making it 0-2.",
   "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0.",
   "395583": "Crystal Palace trail Jagiellonia Białystok  • Jagiellonia Białystok scored their first goal against Crystal Palace to make it 0-1, scored by",
   "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber.",
@@ -1157,27 +1154,12 @@
   "395807": "Al-Ahli opening goal  • Al-Ahli scored the first goal.",
   "395808": "First goal for Al-Ahli against Al-Ittihad  ⚽️ Ivan Toney scored a penalty for Al-Ahli.",
   "395809": "Early Al-Ahli lead against Al-Ittihad  • ⚽ Ivan Toney scored a penalty in the 10th minute for Al-Ahli, making it 1-0 against Al-Ittihad.",
-  "395810": "Replay"
+  "395810": "Replay",
+  "395811": "Al-Ittihad win a dangerous free-kick",
+  "395812": "The ball hit the wall",
+  "395813": "Mendy denies Fares Abdi  • Fares Abdi unleashed a dangerous shot, but Mendy made the save."
  },
  "sent_recent": {
-  "395583": {
-   "msg_id": 18840,
-   "is_media": false,
-   "src_hash": "bf6ea5a496e3",
-   "body_hash": "0ca040ca91c6"
-  },
-  "395584": {
-   "msg_id": 18841,
-   "is_media": true,
-   "src_hash": "7398fc925b0d",
-   "body_hash": "3a314e3e5db7"
-  },
-  "395585": {
-   "msg_id": 18842,
-   "is_media": false,
-   "src_hash": "badee26cd6f7",
-   "body_hash": "2f5adaa8ccb8"
-  },
   "395586": {
    "msg_id": 18843,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "s:aaa3d5e34bd2",
    "body_hash": "s:341d953e69dd"
+  },
+  "395811": {
+   "msg_id": 19063,
+   "is_media": false,
+   "src_hash": "d27a3db77a8d",
+   "body_hash": "fc6ce98e0627"
+  },
+  "395812": {
+   "msg_id": 19064,
+   "is_media": false,
+   "src_hash": "39191a7ecf58",
+   "body_hash": "42ba6533cb1b"
+  },
+  "395813": {
+   "msg_id": 19065,
+   "is_media": false,
+   "src_hash": "7255a3fafd17",
+   "body_hash": "cc23f4369a90"
   }
  },
  "daily_clubs": {
