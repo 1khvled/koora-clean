@@ -1,14 +1,6 @@
 {
- "offside": 395831,
+ "offside": 395835,
  "seen": [
-  "287db8412a27",
-  "45e7702cb88c",
-  "a7f3be190ee3",
-  "e941c3684406",
-  "d6ae13520892",
-  "076ab4ccc8f3",
-  "8ccb758ddccd",
-  "7f89d1027fe0",
   "19d8b8db910d",
   "8e7ed9df7e04",
   "e2fed209d466",
@@ -300,16 +292,20 @@
   "cc46e79852f3",
   "e5c9172edf95",
   "f8fbe9876588",
-  "62db10ea64f6"
+  "62db10ea64f6",
+  "8feb987ff4d5",
+  "fd51f3ee152a",
+  "5091bb4d5e68",
+  "8ed4f45fc5d9",
+  "ba488e0ad25b",
+  "85cec62f984f",
+  "3e75dbfb1638",
+  "d707b8d4bef3"
  ],
  "seo_msg": 19082,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395604": 18861,
-  "395605": 18862,
-  "395606": 18863,
-  "395607": 18864,
   "395608": 18865,
   "395609": 18866,
   "395610": 18867,
@@ -505,7 +501,11 @@
   "395827": 19078,
   "395829": 19079,
   "395830": 19080,
-  "395831": 19081
+  "395831": 19081,
+  "395832": 19084,
+  "395833": 19085,
+  "395834": 19086,
+  "395835": 19087
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 14
+   "ok": 41,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 32
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 45
+   "ok": 13,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "دانييل": 1796989891,
-  "فاركيه": 1796989891,
-  "الشهر": 1797012557,
-  "بدايه الحصه": 1796990197,
-  "الحصه": 1796990197,
-  "التدريبيه": 1796990197,
-  "تكليف طاقم": 1796990190,
-  "تحكيم محلي": 1796990190,
-  "بقياده خالد": 1796990190,
   "الطريس حكم": 1796990190,
   "الساحه لقياده": 1796990190,
   "ديربي البحر": 1796990190,
@@ -581,7 +572,7 @@
   "يحتسسب": 1796991987,
   "الهددف": 1796991987,
   "عبد العزيز": 1796992370,
-  "نهايه": 1797004010,
+  "نهايه": 1797013647,
   "دييغو غوميز": 1796994979,
   "يفوز بجايزه": 1796994979,
   "البريميرليغ للشهر": 1796994979,
@@ -597,7 +588,7 @@
   "معلقو": 1796996525,
   "مباريات": 1796996525,
   "السادسه": 1796996187,
-  "الخامسه": 1796996525,
+  "الخامسه": 1797013639,
   "نهايه المباراه": 1797008225,
   "تشكيله الهلال": 1796996901,
   "الهلال": 1797007919,
@@ -635,7 +626,7 @@
   "انطوان لويك": 1797003102,
   "انطوان": 1797003102,
   "ايسومبا": 1797003102,
-  "الجوله الخامسه": 1797010296,
+  "الجوله الخامسه": 1797013639,
   "ايكر كورتاخارينا": 1797008225,
   "لويك ايسومبا": 1797008225,
   "التعادل الهلال": 1797006101,
@@ -657,7 +648,7 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797012991,
+  "الاتحاد": 1797013639,
   "الاهلي": 1797011183,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
@@ -700,7 +691,7 @@
   "ايفان": 1797013328,
   "للاهلي": 1797010910,
   "الاعاده": 1797011216,
-  "ايفان توني": 1797013328,
+  "ايفان توني": 1797013639,
   "تسديده خطييره": 1797011526,
   "فاارس عبديي": 1797011526,
   "لكن تصدي": 1797011526,
@@ -753,11 +744,18 @@
   "تصوييبه": 1797013279,
   "مختاار": 1797013279,
   "تصديي": 1797013279,
-  "خراافي": 1797013279
+  "خراافي": 1797013279,
+  "هوغو لوريس": 1797013697,
+  "يعتزل كره": 1797013697,
+  "لوريس": 1797013697,
+  "يعتزل": 1797013697,
+  "القدم": 1797013697,
+  "كادت عوار": 1797013647,
+  "قبل نهايه": 1797013647,
+  "الجوله": 1797013639,
+  "العابددي": 1797013589
  },
  "match_glossary": {
-  "Thibaut Courtois": 1796857894.4278505,
-  "Kang-in Lee": 1796857894.4278505,
   "Aurélien Tchouaméni's": 1796857894.4278505,
   "Athletic Bilbao": 1796857894.4278505,
   "Lionel Messi Champions": 1796859101.931647,
@@ -934,8 +932,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797013324.7345636,
-  "Al-Ahli": 1797012986.9921434,
+  "Al-Ittihad": 1797013643.1740222,
+  "Al-Ahli": 1797013643.1740222,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -945,23 +943,21 @@
   "Al-Inma Stadium": 1797010302.0024037,
   "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
-  "Ivan Toney": 1797013329.0117075,
+  "Ivan Toney": 1797013643.1740222,
   "Early Al-Ahli": 1797011213.1145296,
   "Fares Abdi": 1797011849.934103,
-  "Houssem Aouar": 1797012603.4487665,
+  "Houssem Aouar": 1797013685.9162126,
   "Merih Demiral": 1797013324.7345636,
   "Mohammad Sulaiman Bakour": 1797012565.7719517,
   "Florian Wirtz": 1797012561.242558,
   "Liverpool's Player": 1797012561.242558,
   "Nimr Al-Ati": 1797013088.1704457,
   "Marwan Al-Sahafi": 1797012986.9921434,
-  "Mokhtar Ali": 1797013316.910784
+  "Mokhtar Ali": 1797013316.910784,
+  "Hugo Lloris": 1797013702.1203487,
+  "Al-Abeddi": 1797013627.7968183
  },
  "parent_en": {
-  "395597": "32' | A third goal for Juventus. [3-0]  ⚽️ Randal Kolo Muani. 🎯 Jeff Ekhator.",
-  "395598": "Goal replays",
-  "395599": "Joan Laporta rules out January defensive signing  • Joan Laporta confirmed that no defenders will be signed in the winter transfer window.",
-  "395600": "Trabzonspor 1-0 Yabalonites  ⚽ Paul Onuachu scored a 34th‑minute goal, assisted by Mohamed Salah.",
   "395602": "Half-time: Olympique Marseille 0-0 Celta Vigo  • Borja Iglesias missed a chance.",
   "395603": "Juventus 3-0 at half-time  ⚽ Jeff Ekhator scored, assisted by Randal Kolo Muani. ⚽ Nicolás González scored. ⚽ Randal Kolo Muani scored, assi",
   "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
@@ -1157,33 +1153,13 @@
   "395827": "Mokhtar Ali shot",
   "395829": "Al-Ittihad almost equalized but Demiral's cover • Merih Demiral made a crucial defensive cover to deny Al-Ittihad an equalizer.",
   "395830": "Ivan Toney yellow card  • Ivan Toney was booked for simulation.",
-  "395831": "Abeddi shot saved by Edouard"
+  "395831": "Abeddi shot saved by Edouard",
+  "395832": "Al-Abeddi nearly opens the scoring",
+  "395833": "Half-time: Al-Ittihad 0-1 Al-Ahli  ⚽ Ivan Toney scored a penalty for Al-Ahli.",
+  "395834": "Houssem Aouar came close before the break",
+  "395835": "Hugo Lloris retires from football  • Hugo Lloris has announced his retirement from football."
  },
  "sent_recent": {
-  "395604": {
-   "msg_id": 18861,
-   "is_media": true,
-   "src_hash": "52c8824de502",
-   "body_hash": "d361d44c0b89"
-  },
-  "395605": {
-   "msg_id": 18862,
-   "is_media": false,
-   "src_hash": "ee8b32c832c9",
-   "body_hash": "7d0b6c44e16a"
-  },
-  "395606": {
-   "msg_id": 18863,
-   "is_media": true,
-   "src_hash": "4615881e3d72",
-   "body_hash": "ce40b0775e71"
-  },
-  "395607": {
-   "msg_id": 18864,
-   "is_media": true,
-   "src_hash": "00252cef6f5a",
-   "body_hash": "b13cabe2b5aa"
-  },
   "395608": {
    "msg_id": 18865,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "f8fbe9876588",
    "body_hash": "62db10ea64f6"
+  },
+  "395832": {
+   "msg_id": 19084,
+   "is_media": true,
+   "src_hash": "8feb987ff4d5",
+   "body_hash": "fd51f3ee152a"
+  },
+  "395833": {
+   "msg_id": 19085,
+   "is_media": true,
+   "src_hash": "5091bb4d5e68",
+   "body_hash": "8ed4f45fc5d9"
+  },
+  "395834": {
+   "msg_id": 19086,
+   "is_media": true,
+   "src_hash": "ba488e0ad25b",
+   "body_hash": "85cec62f984f"
+  },
+  "395835": {
+   "msg_id": 19087,
+   "is_media": true,
+   "src_hash": "3e75dbfb1638",
+   "body_hash": "d707b8d4bef3"
   }
  },
  "daily_clubs": {
