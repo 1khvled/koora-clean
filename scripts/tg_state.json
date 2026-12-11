@@ -1,14 +1,6 @@
 {
- "offside": 395786,
+ "offside": 395791,
  "seen": [
-  "a53fc199fba9",
-  "58058db56818",
-  "4fc4f958ad55",
-  "2216671c4907",
-  "eced473d1cab",
-  "f2f4ec1125b1",
-  "257b2cf5f0d1",
-  "c302888760c4",
   "240f42b509cf",
   "038c1484adc8",
   "5ac5eb8d9597",
@@ -300,16 +292,20 @@
   "5260cb2eb5bd",
   "361dcc2f7aa6",
   "eb477660ba34",
-  "b385fc2b875f"
+  "b385fc2b875f",
+  "a6b0a8ae5929",
+  "fe6c9c8faf8b",
+  "b5f742542aab",
+  "6ad58de10ddd",
+  "9252db6fc572",
+  "07c56b8d4271",
+  "7c4eba0041f5",
+  "e9e4a43cbde0"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395558": 18816,
-  "395559": 18817,
-  "395560": 18818,
-  "395561": 18819,
   "395562": 18820,
   "395564": 18821,
   "395565": 18822,
@@ -505,7 +501,11 @@
   "395782": 19035,
   "395783": 19036,
   "395784": 19037,
-  "395786": 19038
+  "395786": 19038,
+  "395787": 19039,
+  "395788": 19040,
+  "395790": 19041,
+  "395791": 19042
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 45,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 23,
-   "fail": 31
+   "ok": 24,
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
+   "ok": 12,
    "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قبل سوي": 1796941625,
-  "دينامو زغرب": 1796941625,
-  "كروبي رابع": 1796941902,
-  "اكثر لاعب": 1796941902,
-  "تسجيلا للاهداف": 1796941902,
-  "بين لاعبي": 1796941902,
-  "الدوريات الخمس": 1796941902,
-  "استقبل هدفا": 1796942191,
-  "وحافظ علي": 1796942191,
-  "نظافه شباكه": 1796942191,
-  "تصديا خلال": 1796942191,
   "مباريات بمختلف": 1796942191,
   "نتايج وترتيب": 1796943393,
   "نتايج": 1796943393,
@@ -618,8 +607,8 @@
   "وسيكون مستعدا": 1796980901,
   "لدراسه العروض": 1796980901,
   "المقدمه لبيعه": 1796980901,
-  "تشكيله": 1796996901,
-  "الرسميه": 1796996901,
+  "تشكيله": 1797007304,
+  "الرسميه": 1797007304,
   "الفتح": 1796996198,
   "لاعب شهر": 1796998897,
   "البريميرليغ بشكل": 1796986905,
@@ -703,14 +692,14 @@
   "الخامسه": 1796996525,
   "نهايه المباراه": 1796996515,
   "تشكيله الهلال": 1796996901,
-  "الهلال": 1797006394,
+  "الهلال": 1797007336,
   "يان ديوماندي": 1796998897,
   "ديوماندي": 1796998897,
   "منصه ثمانيه": 1797001045,
   "سليمان الشريف": 1797001045,
   "للهلال \r\n\r\nتحصل": 1797001302,
   "عليها ثيو": 1797001302,
-  "للهلال": 1797006091,
+  "للهلال": 1797007317,
   "عليها": 1797001302,
   "هيرنانديز": 1797001302,
   "يوافق علي": 1797001766,
@@ -753,12 +742,20 @@
   "لشهر نوفمبر": 1797006723,
   "يحصل علي": 1797006723,
   "الجايزه للمره": 1797006723,
-  "الثانيه هذا": 1797006723
+  "الثانيه هذا": 1797006723,
+  "سلطان": 1797007336,
+  "سلطان مندش": 1797007336,
+  "بصناعه سلطان": 1797007317,
+  "بصناعه": 1797007317,
+  "تشكيله الفريقين": 1797007304,
+  "الفريقين": 1797007304,
+  "الاتحاد": 1797007304,
+  "الاهلي": 1797007304,
+  "لمواجهه ملقا": 1797007294,
+  "قايمه": 1797007294,
+  "لمواجهه": 1797007294
  },
  "match_glossary": {
-  "Max Dowman": 1796853953.798068,
-  "Ricardo Pepi": 1796853899.3493428,
-  "David Raya": 1796853891.2689435,
   "Viktor Gyökeres Assists": 1796853856.8405635,
   "Incredible Raya": 1796853797.0979316,
   "Armando Obispo": 1796854423.063125,
@@ -938,8 +935,8 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797006427.7661448,
-  "Al-Kholood": 1797006427.7661448,
+  "Al-Hilal": 1797007359.4260707,
+  "Al-Kholood": 1797007359.4260707,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -953,15 +950,14 @@
   "Hamed Al-Shanqiti": 1797001717.1568692,
   "Iker Undabarrena": 1797004016.073649,
   "Antoine Leogue Essomba": 1797004016.073649,
-  "Ollie Watkins": 1797006427.7661448,
+  "Ollie Watkins": 1797007359.4260707,
   "Niclas Füllkrug": 1797006728.9609766,
-  "Bundesliga Player": 1797006728.9609766
+  "Bundesliga Player": 1797006728.9609766,
+  "Sultan Mandash": 1797007359.4260707,
+  "Al-Ittihad": 1797007306.880959,
+  "Al-Ahli": 1797007306.880959
  },
  "parent_en": {
-  "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer",
-  "395557": "Al-Nassr legend Cristiano Ronaldo in training",
-  "395558": "Bayern Munich appeal rejected  • Joshua Kimmich's red card appeal was rejected by Bayern Munich, leaving him suspended for three league matc",
-  "395559": "Joan Laporta statement on Champions League  • Joan Laporta said: \"God willing, Barcelona will win the Champions League.\"",
   "395560": "Kylian Mbappé wins Champions League Player of the Week",
   "395561": "Laporta wants new Flick deal until 2031  • Joan Laporta wants to renew Hansi Flick's contract until 2031.",
   "395562": "Thiago Silva to be honoured at Paris Saint-Germain vs Paris FC  • The former captain returns to the Parc des Princes on Saturday by invitati",
@@ -1157,33 +1153,13 @@
   "395782": "Penalty for Al-Hilal against Al-Kholood  • Penalty awarded to Al-Hilal following a handball by Ali Mohamed.",
   "395783": "Al-Hilal and Al-Kholood draw  • Ollie Watkins scored from the penalty spot to make it 1-1 between Al-Hilal and Al-Kholood.",
   "395784": "Ollie Watkins penalty draws Al-Hilal level  • ⚽️ Ollie Watkins scored a 65th-minute penalty for Al-Hilal against Al-Kholood to make it 1-1.",
-  "395786": "Niclas Füllkrug wins Bundesliga Player of the Month • He has claimed the award for the second time this season."
+  "395786": "Niclas Füllkrug wins Bundesliga Player of the Month • He has claimed the award for the second time this season.",
+  "395787": "Barcelona squad announced to face málaga",
+  "395788": "Official lineups announced for the Derby  • Confirmed starting XIs for the match between Al-Ittihad and Al-Ahli.",
+  "395790": "Al-Hilal take the lead against Al-Kholood  • Second goal for Al-Hilal against Al-Kholood [2-1]. ⚽ Ollie Watkins scored, assisted by Sultan M",
+  "395791": "Al-Hilal 2-1 Al-Kholood  • Al-Hilal scored their second goal against Al-Kholood in the 83rd minute. ⚽️ Ollie Watkins scored, assisted by Sul"
  },
  "sent_recent": {
-  "395558": {
-   "msg_id": 18816,
-   "is_media": true,
-   "src_hash": "775578a6f5be",
-   "body_hash": "30419d5c8a2d"
-  },
-  "395559": {
-   "msg_id": 18817,
-   "is_media": true,
-   "src_hash": "9a72e3039cc2",
-   "body_hash": "a1efa04b2253"
-  },
-  "395560": {
-   "msg_id": 18818,
-   "is_media": false,
-   "src_hash": "0be044ff60d3",
-   "body_hash": "5c26c5bef8fb"
-  },
-  "395561": {
-   "msg_id": 18819,
-   "is_media": true,
-   "src_hash": "7c43969e52b1",
-   "body_hash": "b0ad9439c3b8"
-  },
   "395562": {
    "msg_id": 18820,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "361dcc2f7aa6",
    "body_hash": "eb477660ba34"
+  },
+  "395787": {
+   "msg_id": 19039,
+   "is_media": true,
+   "src_hash": "a6b0a8ae5929",
+   "body_hash": "fe6c9c8faf8b"
+  },
+  "395788": {
+   "msg_id": 19040,
+   "is_media": true,
+   "src_hash": "b5f742542aab",
+   "body_hash": "6ad58de10ddd"
+  },
+  "395790": {
+   "msg_id": 19041,
+   "is_media": false,
+   "src_hash": "9252db6fc572",
+   "body_hash": "07c56b8d4271"
+  },
+  "395791": {
+   "msg_id": 19042,
+   "is_media": true,
+   "src_hash": "7c4eba0041f5",
+   "body_hash": "e9e4a43cbde0"
   }
  },
  "daily_clubs": {
