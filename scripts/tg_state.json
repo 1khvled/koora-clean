@@ -1,12 +1,6 @@
 {
- "offside": 395839,
+ "offside": 395843,
  "seen": [
-  "a207cdec1aa0",
-  "b0a1b5967b36",
-  "94b885d4f46f",
-  "0d790fba50cc",
-  "bab61cbe1712",
-  "877c9b97f484",
   "59677649e0a5",
   "b785601ecb3a",
   "9619137b9645",
@@ -300,15 +294,18 @@
   "c8af77dfc0c4",
   "7d48b17c9830",
   "ed2fa619a596",
-  "e59b2632a781"
+  "e59b2632a781",
+  "0f1fa3e92912",
+  "2ab03871ca23",
+  "a1c000001e5c",
+  "f175097dd3d2",
+  "6761464a3d8d",
+  "df3f8aa22468"
  ],
  "seo_msg": 19082,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395611": 18868,
-  "395612": 18869,
-  "395613": 18870,
   "395614": 18871,
   "395615": 18872,
   "395616": 18873,
@@ -505,7 +502,10 @@
   "395835": 19087,
   "395837": 19088,
   "395838": 19089,
-  "395839": 19090
+  "395839": 19090,
+  "395840": 19091,
+  "395842": 19092,
+  "395843": 19093
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 15
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "التععاددل": 1796991687,
-  "باتنا": 1796992300,
-  "مرراجععه": 1796991987,
-  "بعدد مرراجععه": 1796991987,
-  "يحتسسب الهددف": 1796991987,
-  "يحتسسب": 1796991987,
-  "الهددف": 1796991987,
-  "عبد العزيز": 1796992370,
-  "نهايه": 1797013647,
-  "دييغو غوميز": 1796994979,
   "يفوز بجايزه": 1796994979,
   "البريميرليغ للشهر": 1796994979,
   "خلال شهر": 1796994979,
@@ -679,7 +669,7 @@
   "الاتحادد\r\n\r\nايفان": 1797011038,
   "الاتحادد": 1797011038,
   "ايفان": 1797013328,
-  "للاهلي": 1797010910,
+  "للاهلي": 1797015695,
   "الاعاده": 1797011216,
   "ايفان توني": 1797013639,
   "تسديده خطييره": 1797011526,
@@ -704,7 +694,7 @@
   "عووار": 1797012569,
   "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797013328,
+  "انذاار": 1797015691,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -747,13 +737,23 @@
   "ادوارد ميندي": 1797015392,
   "ساقط علي": 1797015392,
   "ادوارد": 1797015392,
-  "ميندي": 1797015392,
+  "ميندي": 1797015684,
   "الارض": 1797015392,
   "فراس البريكان": 1797015383,
   "غونسالفيس\r\nخروج": 1797015383,
   "زياد الجهني": 1797015383,
   "تبديلين": 1797015383,
-  "البريكان": 1797015383
+  "البريكان": 1797015383,
+  "فرصه للاهلي": 1797015695,
+  "تتحول مباشره": 1797015695,
+  "الي فرصه": 1797015695,
+  "تتحول": 1797015695,
+  "مباشره": 1797015695,
+  "بيرغوين": 1797015691,
+  "غونسالفيس": 1797015691,
+  "للاشتباك": 1797015691,
+  "عاد ميندي": 1797015684,
+  "سريعا": 1797015684
  },
  "match_glossary": {
   "Lionel Messi's": 1796859101.931647,
@@ -929,8 +929,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797013643.1740222,
-  "Al-Ahli": 1797015386.3498595,
+  "Al-Ittihad": 1797015721.749345,
+  "Al-Ahli": 1797015721.749345,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -953,14 +953,11 @@
   "Mokhtar Ali": 1797013316.910784,
   "Hugo Lloris": 1797013702.1203487,
   "Al-Abeddi": 1797013627.7968183,
-  "Edouard Mendy": 1797015392.4893894,
+  "Edouard Mendy": 1797015688.090944,
   "Feras Al-Buraikan": 1797015386.3498595,
   "Ziad Al-Juhani": 1797015386.3498595
  },
  "parent_en": {
-  "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
-  "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace.",
-  "395606": "Jagiellonia Bialystok lead Crystal Palace 2-1 at the break  ⚽ Ousmane Sow scored, assisted by Kamil Jóźwiak. ⚽ Kacper Szymanski scored a pen",
   "395607": "Jagiellonia Bialystok's second goal puts them 2-1 up at Crystal Palace  ⚽ Kajetan Schmid scored a penalty in the 45+5'.",
   "395608": "Confirmed line-ups for Bayer Leverkusen against Beşiktaş  • Confirmed starting XIs for the match between Bayer Leverkusen and Beşiktaş.",
   "395609": "Milan and Sunderland starting XIs",
@@ -1157,27 +1154,12 @@
   "395834": "Houssem Aouar came close before the break",
   "395835": "Hugo Lloris retires from football  • Hugo Lloris has announced his retirement from football.",
   "395838": "Al-Ahli double substitution  • Al-Ahli made a double substitution bringing on Feras Al-Buraikan and Goncalves for Trincao and Ziad Al-Juhani",
-  "395839": "Edouard Mendy down on the pitch"
+  "395839": "Edouard Mendy down on the pitch",
+  "395840": "Edouard Mendy quick return  • Edouard Mendy made a swift recovery.",
+  "395842": "Bookings for Bergwijn and Gonçalves  • Yellow cards shown to Bergwijn and Gonçalves for clashing.",
+  "395843": "Al-Ahli chance turns into Al-Ittihad counter-attack"
  },
  "sent_recent": {
-  "395611": {
-   "msg_id": 18868,
-   "is_media": true,
-   "src_hash": "c6544ac14faa",
-   "body_hash": "b6337e97ef07"
-  },
-  "395612": {
-   "msg_id": 18869,
-   "is_media": false,
-   "src_hash": "1b83554ac18b",
-   "body_hash": "a85fe3738a2b"
-  },
-  "395613": {
-   "msg_id": 18870,
-   "is_media": false,
-   "src_hash": "3b0e97fdff08",
-   "body_hash": "4adbef9cf4b7"
-  },
   "395614": {
    "msg_id": 18871,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "ed2fa619a596",
    "body_hash": "e59b2632a781"
+  },
+  "395840": {
+   "msg_id": 19091,
+   "is_media": false,
+   "src_hash": "0f1fa3e92912",
+   "body_hash": "2ab03871ca23"
+  },
+  "395842": {
+   "msg_id": 19092,
+   "is_media": false,
+   "src_hash": "a1c000001e5c",
+   "body_hash": "f175097dd3d2"
+  },
+  "395843": {
+   "msg_id": 19093,
+   "is_media": true,
+   "src_hash": "6761464a3d8d",
+   "body_hash": "df3f8aa22468"
   }
  },
  "daily_clubs": {
