@@ -1,8 +1,6 @@
 {
- "offside": 395783,
+ "offside": 395785,
  "seen": [
-  "970fe1438a08",
-  "34c6d93b7c7c",
   "b285d816a6be",
   "1274b8b9e408",
   "3b60254dd402",
@@ -300,13 +298,14 @@
   "78b2963430d7",
   "d223b6d6d12e",
   "b7d2928fba17",
-  "4bf8acc688ac"
+  "4bf8acc688ac",
+  "2209f4f66ce4",
+  "86808a0c8368"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395555": 18814,
   "395557": 18815,
   "395558": 18816,
   "395559": 18817,
@@ -505,7 +504,8 @@
   "395778": 19031,
   "395779": 19034,
   "395782": 19035,
-  "395783": 19036
+  "395783": 19036,
+  "395784": 19037
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 11
+   "ok": 42,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -709,7 +709,7 @@
   "الخامسه": 1796996525,
   "نهايه المباراه": 1796996515,
   "تشكيله الهلال": 1796996901,
-  "الهلال": 1797006101,
+  "الهلال": 1797006394,
   "يان ديوماندي": 1796998897,
   "ديوماندي": 1796998897,
   "منصه ثمانيه": 1797001045,
@@ -749,7 +749,7 @@
   "لويك ايسومبا": 1797004010,
   "التعادل الهلال": 1797006101,
   "علامه الجزاء": 1797006101,
-  "التعادل": 1797006101,
+  "التعادل": 1797006394,
   "علامه": 1797006101,
   "الجزاء": 1797006101,
   "بعد لمسه": 1797006091,
@@ -940,8 +940,8 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797006101.9257665,
-  "Al-Kholood": 1797006101.9257665,
+  "Al-Hilal": 1797006427.7661448,
+  "Al-Kholood": 1797006427.7661448,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -955,10 +955,9 @@
   "Hamed Al-Shanqiti": 1797001717.1568692,
   "Iker Undabarrena": 1797004016.073649,
   "Antoine Leogue Essomba": 1797004016.073649,
-  "Ollie Watkins": 1797006101.9257665
+  "Ollie Watkins": 1797006427.7661448
  },
  "parent_en": {
-  "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
   "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games",
   "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer",
   "395557": "Al-Nassr legend Cristiano Ronaldo in training",
@@ -1157,15 +1156,10 @@
   "395778": "Medical update from Atlético Madrid  • Atlético Madrid confirmed that Álex Baena sustained a left thigh muscle injury during the Champions L",
   "395779": "Al-Kholood lead Al-Hilal 1-0 at halftime  ⚽ Iker Undabarrena scored, assisted by Antoine Leogue Essomba. • Rúben Neves missed a penalty.",
   "395782": "Penalty for Al-Hilal against Al-Kholood  • Penalty awarded to Al-Hilal following a handball by Ali Mohamed.",
-  "395783": "Al-Hilal and Al-Kholood draw  • Ollie Watkins scored from the penalty spot to make it 1-1 between Al-Hilal and Al-Kholood."
+  "395783": "Al-Hilal and Al-Kholood draw  • Ollie Watkins scored from the penalty spot to make it 1-1 between Al-Hilal and Al-Kholood.",
+  "395784": "Ollie Watkins penalty draws Al-Hilal level  • ⚽️ Ollie Watkins scored a 65th-minute penalty for Al-Hilal against Al-Kholood to make it 1-1."
  },
  "sent_recent": {
-  "395555": {
-   "msg_id": 18814,
-   "is_media": true,
-   "src_hash": "734446daccd0",
-   "body_hash": "8b6227db70b4"
-  },
   "395557": {
    "msg_id": 18815,
    "is_media": true,
@@ -2351,14 +2345,20 @@
   "395782": {
    "msg_id": 19035,
    "is_media": false,
-   "src_hash": "78b2963430d7",
-   "body_hash": "d223b6d6d12e"
+   "src_hash": "89c0802478c2",
+   "body_hash": "5260cb2eb5bd"
   },
   "395783": {
    "msg_id": 19036,
    "is_media": false,
    "src_hash": "b7d2928fba17",
    "body_hash": "4bf8acc688ac"
+  },
+  "395784": {
+   "msg_id": 19037,
+   "is_media": true,
+   "src_hash": "2209f4f66ce4",
+   "body_hash": "86808a0c8368"
   }
  },
  "daily_clubs": {
