@@ -1,17 +1,6 @@
 {
- "offside": 395825,
+ "offside": 395831,
  "seen": [
-  "93e76a970add",
-  "ca065be8c91b",
-  "7148aacf0d00",
-  "bafd8fad3c0b",
-  "a4aa88c2f997",
-  "135b39cd2e47",
-  "f7efc10d307d",
-  "6aa376cee4fc",
-  "63f6b30551b7",
-  "38d872602ea7",
-  "e9b81d105f04",
   "287db8412a27",
   "45e7702cb88c",
   "a7f3be190ee3",
@@ -300,17 +289,23 @@
   "b840fe055f9d",
   "57692e341dfb",
   "4b18a889c386",
-  "6ffb685b7110"
+  "6ffb685b7110",
+  "1efe643957c3",
+  "7a972502a8e5",
+  "3fd3bf30a9e2",
+  "d1182636640d",
+  "dc7c2f3f4312",
+  "029744fad8d2",
+  "1c5685ad0716",
+  "cc46e79852f3",
+  "e5c9172edf95",
+  "f8fbe9876588",
+  "62db10ea64f6"
  ],
- "seo_msg": 19059,
+ "seo_msg": 19082,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395598": 18856,
-  "395599": 18857,
-  "395600": 18858,
-  "395602": 18859,
-  "395603": 18860,
   "395604": 18861,
   "395605": 18862,
   "395606": 18863,
@@ -505,7 +500,12 @@
   "395822": 19073,
   "395823": 19074,
   "395824": 19075,
-  "395825": 19076
+  "395825": 19076,
+  "395826": 19077,
+  "395827": 19078,
+  "395829": 19079,
+  "395830": 19080,
+  "395831": 19081
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 17
+   "ok": 38,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
@@ -554,26 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "زال يعاني": 1796988090,
-  "علي اللعب": 1796988384,
-  "مركزي الظهير": 1796988384,
-  "الايمن وقلب": 1796988384,
-  "كلاهما يستطيع": 1796988384,
-  "كلا المركزين": 1796988384,
-  "استاد ارامكو": 1796988709,
-  "الذي سيلعبون": 1796988709,
-  "عليه بعد": 1796988709,
-  "قليل امام": 1796988709,
-  "الجديد": 1796988709,
-  "استاد": 1796988709,
-  "بدايه المباراه": 1797001045,
-  "جعفر الصليح": 1796989327,
-  "بدايه": 1797010296,
-  "المباراه": 1796989327,
-  "الجوله": 1797004010,
-  "دانييل فاركيه": 1796989891,
-  "مدرب الشهر": 1796989891,
-  "ورسميا": 1796989891,
   "دانييل": 1796989891,
   "فاركيه": 1796989891,
   "الشهر": 1797012557,
@@ -717,10 +697,10 @@
   "غير واقعيه": 1797010591,
   "الاتحادد\r\n\r\nايفان": 1797011038,
   "الاتحادد": 1797011038,
-  "ايفان": 1797011183,
+  "ايفان": 1797013328,
   "للاهلي": 1797010910,
   "الاعاده": 1797011216,
-  "ايفان توني": 1797011183,
+  "ايفان توني": 1797013328,
   "تسديده خطييره": 1797011526,
   "فاارس عبديي": 1797011526,
   "لكن تصدي": 1797011526,
@@ -741,9 +721,9 @@
   "لكن تغطييه": 1797012983,
   "حساام": 1797012569,
   "عووار": 1797012569,
-  "تغطييه": 1797012569,
+  "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797012565,
+  "انذاار": 1797013328,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -753,10 +733,29 @@
   "نمر الاتي": 1797013086,
   "الاتي": 1797013086,
   "الشهير": 1797013086,
-  "كادت الاتحاد": 1797012991
+  "كادت الاتحاد": 1797012991,
+  "عاابددي وتصددي": 1797013333,
+  "تسدييده": 1797013333,
+  "عاابددي": 1797013333,
+  "وتصددي": 1797013333,
+  "ادواارد": 1797013333,
+  "للتحايل": 1797013328,
+  "كااد التعاادل": 1797013324,
+  "الاتحااد ولكن": 1797013324,
+  "تغطييه ديميراال": 1797013324,
+  "التعاادل": 1797013324,
+  "الاتحااد": 1797013324,
+  "تصويبه مختار": 1797013285,
+  "تصويبه": 1797013285,
+  "مختار": 1797013285,
+  "مختاار علي": 1797013279,
+  "ولكن تصديي": 1797013279,
+  "تصوييبه": 1797013279,
+  "مختاار": 1797013279,
+  "تصديي": 1797013279,
+  "خراافي": 1797013279
  },
  "match_glossary": {
-  "Andoni Iraola": 1796988388.258533,
   "Thibaut Courtois": 1796857894.4278505,
   "Kang-in Lee": 1796857894.4278505,
   "Aurélien Tchouaméni's": 1796857894.4278505,
@@ -935,7 +934,7 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797013023.1701667,
+  "Al-Ittihad": 1797013324.7345636,
   "Al-Ahli": 1797012986.9921434,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
@@ -946,23 +945,19 @@
   "Al-Inma Stadium": 1797010302.0024037,
   "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
-  "Ivan Toney": 1797011213.1145296,
+  "Ivan Toney": 1797013329.0117075,
   "Early Al-Ahli": 1797011213.1145296,
   "Fares Abdi": 1797011849.934103,
   "Houssem Aouar": 1797012603.4487665,
-  "Merih Demiral": 1797012603.4487665,
+  "Merih Demiral": 1797013324.7345636,
   "Mohammad Sulaiman Bakour": 1797012565.7719517,
   "Florian Wirtz": 1797012561.242558,
   "Liverpool's Player": 1797012561.242558,
   "Nimr Al-Ati": 1797013088.1704457,
-  "Marwan Al-Sahafi": 1797012986.9921434
+  "Marwan Al-Sahafi": 1797012986.9921434,
+  "Mokhtar Ali": 1797013316.910784
  },
  "parent_en": {
-  "395591": "VAR check cancelled.",
-  "395592": "Juventus extend lead over ***  • Third goal for Juventus against *** [0-3]. ⚽ Kolo Muani scored, assisted by Ikhator.",
-  "395593": "Trabzonspor take the lead  • Paul Onuachu scored the first goal for Trabzonspor against Jablonec [1-0].",
-  "395594": "Salah assist  • Salah provided an assist",
-  "395596": "Celta Vigo missed penalty",
   "395597": "32' | A third goal for Juventus. [3-0]  ⚽️ Randal Kolo Muani. 🎯 Jeff Ekhator.",
   "395598": "Goal replays",
   "395599": "Joan Laporta rules out January defensive signing  • Joan Laporta confirmed that no defenders will be signed in the winter transfer window.",
@@ -1157,39 +1152,14 @@
   "395821": "Merih Demiral versus Houssem Aouar",
   "395822": "Marwan Al-Sahafi denied by Al-Ahli defense  • Marwan Al-Sahafi created a dangerous chance, but the Al-Ahli defense provided a brilliant reco",
   "395823": "Al-Ittihad nearly scored",
-  "395825": "Nimr Al-Ati the famous"
+  "395825": "Nimr Al-Ati the famous",
+  "395826": "Mokhtar Ali shot saved by Mendy  • Mokhtar Ali unleashed a shot, but Mendy pulled off a stunning save.",
+  "395827": "Mokhtar Ali shot",
+  "395829": "Al-Ittihad almost equalized but Demiral's cover • Merih Demiral made a crucial defensive cover to deny Al-Ittihad an equalizer.",
+  "395830": "Ivan Toney yellow card  • Ivan Toney was booked for simulation.",
+  "395831": "Abeddi shot saved by Edouard"
  },
  "sent_recent": {
-  "395598": {
-   "msg_id": 18856,
-   "is_media": true,
-   "src_hash": "1f27f2ac712c",
-   "body_hash": "d6613c723fd1"
-  },
-  "395599": {
-   "msg_id": 18857,
-   "is_media": true,
-   "src_hash": "d4c92ceb5d5d",
-   "body_hash": "466258a9eeb3"
-  },
-  "395600": {
-   "msg_id": 18858,
-   "is_media": true,
-   "src_hash": "f9aedd4ac075",
-   "body_hash": "35483d4be59e"
-  },
-  "395602": {
-   "msg_id": 18859,
-   "is_media": true,
-   "src_hash": "8cfa198a95a8",
-   "body_hash": "443fc2fe1757"
-  },
-  "395603": {
-   "msg_id": 18860,
-   "is_media": true,
-   "src_hash": "32b07001b3c8",
-   "body_hash": "5395955dad7e"
-  },
   "395604": {
    "msg_id": 18861,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "4b18a889c386",
    "body_hash": "6ffb685b7110"
+  },
+  "395826": {
+   "msg_id": 19077,
+   "is_media": false,
+   "src_hash": "7a972502a8e5",
+   "body_hash": "3fd3bf30a9e2"
+  },
+  "395827": {
+   "msg_id": 19078,
+   "is_media": true,
+   "src_hash": "d1182636640d",
+   "body_hash": "dc7c2f3f4312"
+  },
+  "395829": {
+   "msg_id": 19079,
+   "is_media": false,
+   "src_hash": "029744fad8d2",
+   "body_hash": "1c5685ad0716"
+  },
+  "395830": {
+   "msg_id": 19080,
+   "is_media": false,
+   "src_hash": "cc46e79852f3",
+   "body_hash": "e5c9172edf95"
+  },
+  "395831": {
+   "msg_id": 19081,
+   "is_media": false,
+   "src_hash": "f8fbe9876588",
+   "body_hash": "62db10ea64f6"
   }
  },
  "daily_clubs": {
