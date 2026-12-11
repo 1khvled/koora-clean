@@ -1,12 +1,6 @@
 {
- "offside": 395822,
+ "offside": 395825,
  "seen": [
-  "9c4c525e4c29",
-  "6eae7e07a945",
-  "21a266cfdfd3",
-  "1d303588bab4",
-  "a88377cef90a",
-  "efdcac269b3d",
   "93e76a970add",
   "ca065be8c91b",
   "7148aacf0d00",
@@ -300,18 +294,18 @@
   "c823690d5fc1",
   "331ba7735aba",
   "48beb2f57264",
-  "16c934257a10"
+  "16c934257a10",
+  "1d3d69486142",
+  "a0c6262b09e6",
+  "b840fe055f9d",
+  "57692e341dfb",
+  "4b18a889c386",
+  "6ffb685b7110"
  ],
  "seo_msg": 19059,
  "last_promo": 1796992376.477864,
- "post_retry": {
-  "395822": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "395593": 18850,
-  "395594": 18853,
-  "395596": 18854,
-  "395597": 18855,
   "395598": 18856,
   "395599": 18857,
   "395600": 18858,
@@ -507,7 +501,11 @@
   "395817": 19069,
   "395819": 19070,
   "395820": 19071,
-  "395821": 19072
+  "395821": 19072,
+  "395822": 19073,
+  "395823": 19074,
+  "395824": 19075,
+  "395825": 19076
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -515,51 +513,47 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 15
+   "ok": 40,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 25,
-   "fail": 31
+   "ok": 26,
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 28,
-   "fail": 32
+   "ok": 23,
+   "fail": 28
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 19,
-   "fail": 33
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "التدريب يوم": 1796988090,
-  "الخميس بسبب": 1796988090,
-  "وسيخضع للتقييم": 1796988090,
-  "ريان جرافنبيرخ": 1796988090,
   "زال يعاني": 1796988090,
   "علي اللعب": 1796988384,
   "مركزي الظهير": 1796988384,
@@ -683,7 +677,7 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797012487,
+  "الاتحاد": 1797012991,
   "الاهلي": 1797011183,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
@@ -731,7 +725,7 @@
   "فاارس عبديي": 1797011526,
   "لكن تصدي": 1797011526,
   "تسديده": 1797011526,
-  "خطييره": 1797012720,
+  "خطييره": 1797012983,
   "فاارس": 1797011526,
   "الحايطط": 1797011522,
   "خطا للاتحادد": 1797011501,
@@ -744,7 +738,7 @@
   "حسام عوار": 1797012573,
   "ديميرال": 1797012573,
   "حساام عووار": 1797012569,
-  "لكن تغطييه": 1797012720,
+  "لكن تغطييه": 1797012983,
   "حساام": 1797012569,
   "عووار": 1797012569,
   "تغطييه": 1797012569,
@@ -752,14 +746,16 @@
   "انذاار": 1797012565,
   "سليمان": 1797012565,
   "باكور": 1797012565,
-  "مرواان الصحفيي": 1797012720,
-  "ولا ارووع": 1797012720,
-  "دفااع الاهليي": 1797012720,
-  "مرواان": 1797012720
+  "مرواان الصحفيي": 1797012983,
+  "ولا ارووع": 1797012983,
+  "دفااع الاهليي": 1797012983,
+  "مرواان": 1797012983,
+  "نمر الاتي": 1797013086,
+  "الاتي": 1797013086,
+  "الشهير": 1797013086,
+  "كادت الاتحاد": 1797012991
  },
  "match_glossary": {
-  "Tottenham Hotspur": 1796856418.7480843,
-  "Arsène Wenger's": 1796856708.4497116,
   "Andoni Iraola": 1796988388.258533,
   "Thibaut Courtois": 1796857894.4278505,
   "Kang-in Lee": 1796857894.4278505,
@@ -939,8 +935,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797012516.8222854,
-  "Al-Ahli": 1797011213.1145296,
+  "Al-Ittihad": 1797013023.1701667,
+  "Al-Ahli": 1797012986.9921434,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -957,12 +953,11 @@
   "Merih Demiral": 1797012603.4487665,
   "Mohammad Sulaiman Bakour": 1797012565.7719517,
   "Florian Wirtz": 1797012561.242558,
-  "Liverpool's Player": 1797012561.242558
+  "Liverpool's Player": 1797012561.242558,
+  "Nimr Al-Ati": 1797013088.1704457,
+  "Marwan Al-Sahafi": 1797012986.9921434
  },
  "parent_en": {
-  "395588": "Referee reviews incident",
-  "395589": "Borja Iglesias misses penalty for Celta Vigo  • Borja Iglesias missed a penalty for Celta Vigo against Olympique de Marseille.",
-  "395590": "Referee goes to the VAR monitor",
   "395591": "VAR check cancelled.",
   "395592": "Juventus extend lead over ***  • Third goal for Juventus against *** [0-3]. ⚽ Kolo Muani scored, assisted by Ikhator.",
   "395593": "Trabzonspor take the lead  • Paul Onuachu scored the first goal for Trabzonspor against Jablonec [1-0].",
@@ -1159,33 +1154,12 @@
   "395817": "Florian Wirtz wins Liverpool award  • Florian Wirtz has been named Liverpool's Player of the Month for November.",
   "395819": "Yellow card for Mohammad Sulaiman Bakour",
   "395820": "Houssem Aouar denied by Demiral  • Houssem Aouar saw a dangerous effort blocked by a world-class challenge from Demiral.",
-  "395821": "Merih Demiral versus Houssem Aouar"
+  "395821": "Merih Demiral versus Houssem Aouar",
+  "395822": "Marwan Al-Sahafi denied by Al-Ahli defense  • Marwan Al-Sahafi created a dangerous chance, but the Al-Ahli defense provided a brilliant reco",
+  "395823": "Al-Ittihad nearly scored",
+  "395825": "Nimr Al-Ati the famous"
  },
  "sent_recent": {
-  "395593": {
-   "msg_id": 18850,
-   "is_media": false,
-   "src_hash": "49cd86721e86",
-   "body_hash": "209724d285c4"
-  },
-  "395594": {
-   "msg_id": 18853,
-   "is_media": false,
-   "src_hash": "1cc24960d092",
-   "body_hash": "f43ffeee36c7"
-  },
-  "395596": {
-   "msg_id": 18854,
-   "is_media": true,
-   "src_hash": "a1c8e90dda19",
-   "body_hash": "9186b384ff9b"
-  },
-  "395597": {
-   "msg_id": 18855,
-   "is_media": true,
-   "src_hash": "ffba14c759ca",
-   "body_hash": "eca4e823be91"
-  },
   "395598": {
    "msg_id": 18856,
    "is_media": true,
@@ -2347,8 +2321,8 @@
   "395819": {
    "msg_id": 19070,
    "is_media": false,
-   "src_hash": "39043f580e31",
-   "body_hash": "b739a9575209"
+   "src_hash": "b4ed6e3fa78a",
+   "body_hash": "1efe643957c3"
   },
   "395820": {
    "msg_id": 19071,
@@ -2361,6 +2335,30 @@
    "is_media": true,
    "src_hash": "48beb2f57264",
    "body_hash": "16c934257a10"
+  },
+  "395822": {
+   "msg_id": 19073,
+   "is_media": false,
+   "src_hash": "1d3d69486142",
+   "body_hash": "a0c6262b09e6"
+  },
+  "395823": {
+   "msg_id": 19074,
+   "is_media": true,
+   "src_hash": "b840fe055f9d",
+   "body_hash": "57692e341dfb"
+  },
+  "395824": {
+   "msg_id": 19075,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395825": {
+   "msg_id": 19076,
+   "is_media": true,
+   "src_hash": "4b18a889c386",
+   "body_hash": "6ffb685b7110"
   }
  },
  "daily_clubs": {
