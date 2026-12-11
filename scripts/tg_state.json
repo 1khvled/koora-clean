@@ -1,15 +1,6 @@
 {
- "offside": 395769,
+ "offside": 395774,
  "seen": [
-  "5395955dad7e",
-  "52c8824de502",
-  "d361d44c0b89",
-  "ee8b32c832c9",
-  "7d0b6c44e16a",
-  "4615881e3d72",
-  "ce40b0775e71",
-  "00252cef6f5a",
-  "b13cabe2b5aa",
   "7eccbada18ea",
   "4ae7848af21e",
   "1c5aac551a1e",
@@ -300,17 +291,21 @@
   "9b3a8b871183",
   "ae0f1461c646",
   "99066cd95ca6",
-  "6ad5906ca222"
+  "6ad5906ca222",
+  "e82ca428c2f4",
+  "8136619be8b1",
+  "b08a632365a3",
+  "94e173fba5d4",
+  "722a5ba11734",
+  "886cabd07444",
+  "82d20a608d59",
+  "0f83fff624b3",
+  "bc6a23c86dae"
  ],
  "seo_msg": 19011,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395541": 18797,
-  "395543": 18798,
-  "395544": 18799,
-  "395545": 18800,
-  "395547": 18801,
   "395548": 18803,
   "395549": 18807,
   "395550": 18808,
@@ -505,7 +500,12 @@
   "395766": 19019,
   "395767": 19020,
   "395768": 19021,
-  "395769": 19022
+  "395769": 19022,
+  "395770": 19023,
+  "395771": 19024,
+  "395772": 19025,
+  "395773": 19026,
+  "395774": 19027
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 10
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
@@ -526,47 +526,34 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
-   "fail": 30
+   "ok": 25,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 46
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 22,
-   "fail": 38
+   "ok": 18,
+   "fail": 33
   }
  },
  "unknown_ar_names": {
-  "ايدان ديووب": 1796938623,
-  "ديووب": 1796938623,
-  "اسيسست دينييس": 1796938623,
-  "دينييس": 1796938623,
-  "فاندرسون": 1796938595,
-  "اندرسوون": 1796938588,
-  "اعاده هدفي": 1796938890,
-  "يضيع الهاتريك": 1796939198,
-  "وهدف محقق": 1796939198,
-  "الهاتريك": 1796939198,
-  "الجوله الخامسه": 1797001045,
-  "ياسين عياري": 1796939797,
-  "فيليب بريبسل": 1796940133,
   "غاريل كوانساه": 1796940389,
   "غاريل": 1796940389,
   "كوانساه": 1796940389,
@@ -744,7 +731,7 @@
   "الخامسه": 1796996525,
   "نهايه المباراه": 1796996515,
   "تشكيله الهلال": 1796996901,
-  "الهلال": 1796996901,
+  "الهلال": 1797001720,
   "يان ديوماندي": 1796998897,
   "ديوماندي": 1796998897,
   "منصه ثمانيه": 1797001045,
@@ -753,14 +740,22 @@
   "عليها ثيو": 1797001302,
   "للهلال": 1797001302,
   "عليها": 1797001302,
-  "هيرنانديز": 1797001302
+  "هيرنانديز": 1797001302,
+  "يوافق علي": 1797001766,
+  "النادي الهولندي": 1797001766,
+  "محادثات مستمره": 1797001766,
+  "للتوصل لاتفاق": 1797001766,
+  "يوافق": 1797001766,
+  "النادي": 1797001766,
+  "روبن نيفيز": 1797001732,
+  "نيفيز": 1797001732,
+  "يضيع ضربه": 1797001732,
+  "حامد الشنقيطي": 1797001712,
+  "يتصدي لها": 1797001712,
+  "يضيعها": 1797001712,
+  "الشنقيطي": 1797001712
  },
  "match_glossary": {
-  "Matthieu Udol": 1796852387.4672208,
-  "Serhou Guirassy": 1796854335.312416,
-  "Christoph Lang": 1796853474.8658588,
-  "Mattéo Guendouzi": 1796853474.8658588,
-  "Mason Greenwood": 1796854611.3558593,
   "Archie Brown": 1796853474.8658588,
   "Andrija Bulatović": 1796853466.538716,
   "Massadio Haïdara": 1796853466.538716,
@@ -948,20 +943,21 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797001305.3871179,
+  "Al-Hilal": 1797001729.0134165,
   "Al-Kholood": 1797001049.852363,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
   "Abdullah Al-Harbi": 1797001049.852363,
   "Al-Hazm Club Stadium": 1797001049.852363,
-  "Theo Hernández": 1797001305.3871179
+  "Theo Hernández": 1797001305.3871179,
+  "Breaking News": 1797001770.850137,
+  "The Dutch": 1797001770.850137,
+  "Matteo Moretto": 1797001770.850137,
+  "Rúben Neves": 1797001745.3751686,
+  "Hamed Al-Shanqiti": 1797001717.1568692
  },
  "parent_en": {
-  "395540": "Kylian Mbappé breaks Lionel Messi Champions League record  • Kylian Mbappé has broken Lionel Messi's record for the most UEFA Champions Leag",
-  "395541": "Real Madrid secure last-16 spot  • Real Madrid have officially qualified for the round of 16 after matchday six in the UEFA Champions League",
-  "395543": "UEFA Champions League goal of the day nominees  • UEFA Champions League goal of the day nominees.",
-  "395544": "Champions League Player of the Week nominees announced",
   "395545": "Thierry Henry questions Kylian Mbappé over Real Madrid display  • Kylian Mbappé said that sometimes shots go in and sometimes they fly into ",
   "395547": "Thierry Henry and Kylian Mbappé on expectations  🎤 Thierry Henry: \"We expect so much from Mbappé, including myself, that we sometimes forget",
   "395548": "Real Madrid bus leaves Dean Huijsen behind at Emirates Stadium",
@@ -1157,39 +1153,13 @@
   "395766": "Al-Hilal starting XI against Al-Kholood  • Al-Hilal announced their official starting lineup to face Al-Kholood.",
   "395767": "Yian Diomande wins Real Madrid Player of the Month",
   "395768": "Al-Kholood vs Al-Hilal kicks off  • Saudi Roshan League, Matchday 15. • Broadcast on Thmanyah 2 and the Thmanyah platform. • Commentators: S",
-  "395769": "Penalty awarded to Al-Hilal  • Theo Hernández won the penalty for Al-Hilal."
+  "395769": "Penalty awarded to Al-Hilal  • Theo Hernández won the penalty for Al-Hilal.",
+  "395770": "Rúben Neves misses the penalty • Hamed Al-Shanqiti saved the shot.",
+  "395771": "Al-Hilal penalty replay",
+  "395772": "Rúben Neves misses a penalty",
+  "395774": "🚨🚨🚨 Breaking News 🚨🚨🚨  • Kevin De Bruyne accepts PSV's offer.   • The Dutch club is now in ongoing talks with Napoli to reach an agreement. "
  },
  "sent_recent": {
-  "395541": {
-   "msg_id": 18797,
-   "is_media": true,
-   "src_hash": "99e004aca29a",
-   "body_hash": "3738a87f583e"
-  },
-  "395543": {
-   "msg_id": 18798,
-   "is_media": true,
-   "src_hash": "9d4d4bd36408",
-   "body_hash": "acfced846aa7"
-  },
-  "395544": {
-   "msg_id": 18799,
-   "is_media": true,
-   "src_hash": "822f600b7db8",
-   "body_hash": "02944e193e24"
-  },
-  "395545": {
-   "msg_id": 18800,
-   "is_media": true,
-   "src_hash": "2c502e64e94f",
-   "body_hash": "c7f52e3bfaba"
-  },
-  "395547": {
-   "msg_id": 18801,
-   "is_media": true,
-   "src_hash": "aba481ff2fa7",
-   "body_hash": "42f804d4de08"
-  },
   "395548": {
    "msg_id": 18803,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "99066cd95ca6",
    "body_hash": "6ad5906ca222"
+  },
+  "395770": {
+   "msg_id": 19023,
+   "is_media": false,
+   "src_hash": "8136619be8b1",
+   "body_hash": "b08a632365a3"
+  },
+  "395771": {
+   "msg_id": 19024,
+   "is_media": true,
+   "src_hash": "94e173fba5d4",
+   "body_hash": "722a5ba11734"
+  },
+  "395772": {
+   "msg_id": 19025,
+   "is_media": true,
+   "src_hash": "886cabd07444",
+   "body_hash": "82d20a608d59"
+  },
+  "395773": {
+   "msg_id": 19026,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395774": {
+   "msg_id": 19027,
+   "is_media": true,
+   "src_hash": "0f83fff624b3",
+   "body_hash": "bc6a23c86dae"
   }
  },
  "daily_clubs": {
