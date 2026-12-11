@@ -1,8 +1,6 @@
 {
- "offside": 395875,
+ "offside": 395876,
  "seen": [
-  "5bbb854b8240",
-  "dde86024bf53",
   "f0b89d0a58a6",
   "16eebbf933d3",
   "677cb235901f",
@@ -300,13 +298,14 @@
   "5fbf68718516",
   "22ee81b2c1c0",
   "a0e9d33313fc",
-  "5cb84e2a3820"
+  "5cb84e2a3820",
+  "1e394e74b7a5",
+  "dfe56e4e4b6f"
  ],
  "seo_msg": 19125,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395645": 18904,
   "395646": 18905,
   "395647": 18906,
   "395648": 18907,
@@ -505,7 +504,8 @@
   "395872": 19121,
   "395873": 19122,
   "395874": 19123,
-  "395875": 19124
+  "395875": 19124,
+  "395876": 19127
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لويك ايسومبا": 1797008225,
-  "التعادل الهلال": 1797006101,
-  "علامه الجزاء": 1797011038,
   "التعادل": 1797016692,
   "علامه": 1797011038,
   "الجزاء": 1797006101,
@@ -753,7 +750,10 @@
   "اتحادي": 1797017200,
   "نهايه ديربي": 1797017515,
   "نهايه": 1797017515,
-  "ديربي": 1797017515
+  "ديربي": 1797017515,
+  "احصاييات المباراه": 1797019282,
+  "احصاييات": 1797019282,
+  "المباراه": 1797019282
  },
  "match_glossary": {
   "Fernando Polo": 1796910147.098442,
@@ -958,7 +958,6 @@
   "Jeddah Derby": 1797017518.7217736
  },
  "parent_en": {
-  "395633": "Juventus concede fifth goal  • Fifth Juventus against [1-5]",
   "395634": "Juventus concede late goal  • 87th minute: Juventus concede their first goal, making it 1-5.",
   "395635": "Trabzonspor double their lead  • Trabzonspor scored their second goal against Jablonec to make it 2-0.",
   "395636": "Fabinho scores from the spot  • Fabinho scored a penalty.",
@@ -1157,15 +1156,10 @@
   "395869": "Youssef En-Nesyri goal ruled out  • Youssef En-Nesyri scored, but it was ruled out for offside.",
   "395871": "Al-Ittihad goal disallowed  • Al-Ittihad had a goal ruled out for offside.",
   "395873": "Yellow card for Youssef En-Nesyri",
-  "395874": "Jeddah Derby ends in a stalemate  • Al-Ittihad 1-1 Al-Ahli • Steven Bergwijn scored a penalty for Al-Ittihad. • Ivan Toney scored a penalty "
+  "395874": "Jeddah Derby ends in a stalemate  • Al-Ittihad 1-1 Al-Ahli • Steven Bergwijn scored a penalty for Al-Ittihad. • Ivan Toney scored a penalty ",
+  "395876": "Match statistics"
  },
  "sent_recent": {
-  "395645": {
-   "msg_id": 18904,
-   "is_media": false,
-   "src_hash": "393ca07ae69d",
-   "body_hash": "00f9c8c322fc"
-  },
   "395646": {
    "msg_id": 18905,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "395876": {
+   "msg_id": 19127,
+   "is_media": true,
+   "src_hash": "1e394e74b7a5",
+   "body_hash": "dfe56e4e4b6f"
   }
  },
  "daily_clubs": {
