@@ -1,10 +1,6 @@
 {
- "offside": 395729,
+ "offside": 395731,
  "seen": [
-  "e175cbc208e5",
-  "7d464ddcbccf",
-  "cde96cc57b25",
-  "030258013768",
   "30c2cbabdedd",
   "91553b9695b9",
   "d3c29e06aaec",
@@ -300,14 +296,16 @@
   "f724ac002f5a",
   "f776d2e47ea8",
   "b7a6f4b21f67",
-  "f23cf25de29a"
+  "f23cf25de29a",
+  "04adc577c6b9",
+  "a68c6c673ee6",
+  "852f98cc3bc9",
+  "688747193074"
  ],
  "seo_msg": 18967,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395509": 18763,
-  "395510": 18764,
   "395511": 18765,
   "395512": 18766,
   "395513": 18767,
@@ -505,7 +503,9 @@
   "395725": 18981,
   "395727": 18982,
   "395728": 18984,
-  "395729": 18985
+  "395729": 18985,
+  "395730": 18986,
+  "395731": 18987
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 16
+   "ok": 38,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 29
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عثماان": 1796933523,
-  "جورجينيوو": 1796933523,
-  "فيكتورياا بلزن": 1796935630,
-  "اسيسست برووكس": 1796933518,
-  "فيكتورياا": 1796938013,
-  "برووكس": 1796933518,
-  "تاجيل انطلاق": 1796933508,
-  "بشكتاش بسبب": 1796933508,
-  "وصول احد": 1796933508,
-  "الفريقين متاخرا": 1796933508,
-  "وستبدا المباراه": 1796933508,
   "تمام الساعه": 1796933508,
   "غونزالو راموس": 1796934125,
   "اردون ياشاري": 1796939810,
@@ -742,7 +731,7 @@
   "يغادر نادي": 1796970672,
   "علي سبيل": 1796970672,
   "الاعاره خلال": 1796970672,
-  "فتره الانتقالات": 1796977897,
+  "فتره الانتقالات": 1796980584,
   "نيكولو شيرا": 1796977897,
   "يغادر": 1796977897,
   "الانتقالات": 1796977897,
@@ -753,12 +742,20 @@
   "ليله الجمعه": 1796979693,
   "ويوم الجمعه": 1796979693,
   "فان صلاتكم": 1796979693,
-  "معروضه علي": 1796979693
+  "معروضه علي": 1796979693,
+  "يغيب مايكل": 1796980622,
+  "هوفنهايم يوم": 1796980622,
+  "الاحد بسبب": 1796980622,
+  "انزعاجات القدم": 1796980622,
+  "دانيال خان": 1796980622,
+  "المتوقع": 1796980622,
+  "يتطلع بشده": 1796980584,
+  "الصيفيه المقبله": 1796980584,
+  "ويليام لاساندرا": 1796980584,
+  "يتطلع": 1796980584,
+  "للتعاقد": 1796980584
  },
  "match_glossary": {
-  "Ayase Ueda's": 1796847728.05179,
-  "Ayase Ueda": 1796854432.844529,
-  "Suriiba Diaun": 1796847728.05179,
   "Alex Baena": 1796847998.451663,
   "Florian Thauvin": 1796854596.6091468,
   "Florian Sotoca": 1796853466.538716,
@@ -833,7 +830,7 @@
   "Champions League Player": 1796911612.7089298,
   "Aston Villa": 1796899900.9136586,
   "Unai Emery": 1796899900.9136586,
-  "Bayern Munich": 1796910724.8616,
+  "Bayern Munich": 1796980623.8173661,
   "Paul Scholes": 1796908423.0452783,
   "Alessandro Bastoni": 1796910147.098442,
   "Nico Schlotterbeck": 1796910147.098442,
@@ -955,11 +952,12 @@
   "Hamza Abdel Karim": 1796970678.4397042,
   "Romelu Lukaku": 1796977904.7204416,
   "Nicolò Schira": 1796977904.7204416,
-  "Prophet Muhammad": 1796979699.449047
+  "Prophet Muhammad": 1796979699.449047,
+  "Marcus Thuram": 1796980590.7185502,
+  "Michael Olise": 1796980623.8173661,
+  "Sunday's Bayern Munich": 1796980623.8173661
  },
  "parent_en": {
-  "395508": "José Mourinho on Arsenal tactics  • José Mourinho noted that Arsenal pressed high and man-marked tightly, but admitted they did not expect s",
-  "395509": "José Mourinho praises player response • José Mourinho stated he could not find a single negative thing to say about his players after their ",
   "395510": "Real Madrid ends two Arsenal Champions League records  • Arsenal's 20-match unbeaten run (14 wins, 6 draws), the third-longest in competitio",
   "395511": "José Mourinho explains lack of substitutions  • José Mourinho explained that he chose not to make substitutions unless forced by physical is",
   "395512": "José Mourinho reaches milestone win with Real Madrid  • José Mourinho thanked his players after securing a win in his 200th match in charge ",
@@ -1157,21 +1155,11 @@
   "395725": "Mohamed Salah’s output matches Liverpool’s league goal tally  • Mohamed Salah’s goal contributions for Trabzonspor this season are equal to ",
   "395727": "Hamza Abdel Karim could leave Barcelona on loan  • Hamza Abdel Karim may depart Barcelona on a temporary loan deal in the upcoming winter tr",
   "395728": "Romelu Lukaku transfer exit on the cards  • Romelu Lukaku could leave Fenerbahçe in the winter transfer window, according to Nicolò Schira.",
-  "395729": "Friday blessings on the Prophet  • May peace and blessings be upon the Prophet Muhammad."
+  "395729": "Friday blessings on the Prophet  • May peace and blessings be upon the Prophet Muhammad.",
+  "395730": "Arsenal target Marcus Thuram  • Arsenal are keen to sign Inter striker Marcus Thuram in the upcoming summer transfer window.",
+  "395731": "Michael Olise set to miss Bayern Munich vs Hoffenheim  • Michael Olise is expected to be absent from Sunday's Bayern Munich vs Hoffenheim ma"
  },
  "sent_recent": {
-  "395509": {
-   "msg_id": 18763,
-   "is_media": true,
-   "src_hash": "c00c7709741d",
-   "body_hash": "575d0879f299"
-  },
-  "395510": {
-   "msg_id": 18764,
-   "is_media": true,
-   "src_hash": "abd75fd0eff3",
-   "body_hash": "5aecc40a27de"
-  },
   "395511": {
    "msg_id": 18765,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "b7a6f4b21f67",
    "body_hash": "f23cf25de29a"
+  },
+  "395730": {
+   "msg_id": 18986,
+   "is_media": true,
+   "src_hash": "04adc577c6b9",
+   "body_hash": "a68c6c673ee6"
+  },
+  "395731": {
+   "msg_id": 18987,
+   "is_media": true,
+   "src_hash": "852f98cc3bc9",
+   "body_hash": "688747193074"
   }
  },
  "daily_clubs": {
