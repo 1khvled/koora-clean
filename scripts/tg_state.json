@@ -1,8 +1,6 @@
 {
- "offside": 395778,
+ "offside": 395779,
  "seen": [
-  "a85fe3738a2b",
-  "43cf425159af",
   "31358dd6fc0a",
   "8f4f9f028741",
   "41126cd56a0a",
@@ -300,13 +298,14 @@
   "b320b41f02e5",
   "c4120f5bb5fd",
   "89a81a58677d",
-  "898e7832101c"
+  "898e7832101c",
+  "a79016979a7e",
+  "86bb3299e620"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395552": 18811,
   "395553": 18812,
   "395554": 18813,
   "395555": 18814,
@@ -505,7 +504,8 @@
   "395775": 19028,
   "395776": 19029,
   "395777": 19030,
-  "395778": 19031
+  "395778": 19031,
+  "395779": 19034
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 48,
-   "fail": 11
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 26,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "المسابقات الاوروبيه": 1796940996,
-  "هذا الاسبوع": 1796940996,
-  "انديه": 1796940996,
   "الممتاز": 1796953593,
   "الفوز": 1796940996,
   "المسابقات": 1796940996,
@@ -669,7 +666,7 @@
   "جعفر الصليح": 1796989327,
   "بدايه": 1797001045,
   "المباراه": 1796989327,
-  "الجوله": 1796996525,
+  "الجوله": 1797004010,
   "دانييل فاركيه": 1796989891,
   "مدرب الشهر": 1796989891,
   "ورسميا": 1796989891,
@@ -700,7 +697,7 @@
   "يحتسسب": 1796991987,
   "الهددف": 1796991987,
   "عبد العزيز": 1796992370,
-  "نهايه": 1796992370,
+  "نهايه": 1797004010,
   "دييغو غوميز": 1796994979,
   "يفوز بجايزه": 1796994979,
   "البريميرليغ للشهر": 1796994979,
@@ -735,7 +732,7 @@
   "للتوصل لاتفاق": 1797001766,
   "يوافق": 1797001766,
   "النادي": 1797001766,
-  "روبن نيفيز": 1797001732,
+  "روبن نيفيز": 1797004010,
   "نيفيز": 1797001732,
   "يضيع ضربه": 1797001732,
   "حامد الشنقيطي": 1797001712,
@@ -753,7 +750,10 @@
   "كورتاغارينا": 1797003102,
   "انطوان لويك": 1797003102,
   "انطوان": 1797003102,
-  "ايسومبا": 1797003102
+  "ايسومبا": 1797003102,
+  "الجوله الخامسه": 1797004010,
+  "ايكر كورتاخارينا": 1797004010,
+  "لويك ايسومبا": 1797004010
  },
  "match_glossary": {
   "Massadio Haïdara": 1796853466.538716,
@@ -941,8 +941,8 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797003136.8112495,
-  "Al-Kholood": 1797003195.9658043,
+  "Al-Hilal": 1797004016.073649,
+  "Al-Kholood": 1797004016.073649,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -952,13 +952,12 @@
   "Breaking News": 1797001770.850137,
   "The Dutch": 1797001770.850137,
   "Matteo Moretto": 1797001770.850137,
-  "Rúben Neves": 1797001745.3751686,
+  "Rúben Neves": 1797004016.073649,
   "Hamed Al-Shanqiti": 1797001717.1568692,
-  "Iker Undabarrena": 1797003136.8112495,
-  "Antoine Leogue Essomba": 1797003136.8112495
+  "Iker Undabarrena": 1797004016.073649,
+  "Antoine Leogue Essomba": 1797004016.073649
  },
  "parent_en": {
-  "395550": "Dressing room tension at Bayern Munich  • Friction has emerged between Olise and several Bayern Munich teammates over his reactions to other",
   "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr",
   "395552": "Donyell Malen claims Serie A Player of the Month award",
   "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
@@ -1157,15 +1156,10 @@
   "395775": "Al-Kholood take the lead against Al-Hilal  • Iker Undabarrena scored the opening goal as Al-Kholood lead Al-Hilal 1-0.",
   "395776": "Al-Kholood take the lead against Al-Hilal  ⚽️ Iker Undabarrena scored the opening goal for Al-Kholood in the 33rd minute, assisted by Antoin",
   "395777": "Goal replay for Al-Kholood  • Goal replay for Al-Kholood.",
-  "395778": "Medical update from Atlético Madrid  • Atlético Madrid confirmed that Álex Baena sustained a left thigh muscle injury during the Champions L"
+  "395778": "Medical update from Atlético Madrid  • Atlético Madrid confirmed that Álex Baena sustained a left thigh muscle injury during the Champions L",
+  "395779": "Al-Kholood lead Al-Hilal 1-0 at halftime  ⚽ Iker Undabarrena scored, assisted by Antoine Leogue Essomba. • Rúben Neves missed a penalty."
  },
  "sent_recent": {
-  "395552": {
-   "msg_id": 18811,
-   "is_media": true,
-   "src_hash": "07303595f49c",
-   "body_hash": "de69540071e3"
-  },
   "395553": {
    "msg_id": 18812,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c4120f5bb5fd",
    "body_hash": "89a81a58677d"
+  },
+  "395779": {
+   "msg_id": 19034,
+   "is_media": true,
+   "src_hash": "a79016979a7e",
+   "body_hash": "86bb3299e620"
   }
  },
  "daily_clubs": {
