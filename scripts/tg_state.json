@@ -1,10 +1,6 @@
 {
- "offside": 395749,
+ "offside": 395751,
  "seen": [
-  "071b41215d8b",
-  "0829ffe40748",
-  "bf6ea5a496e3",
-  "0ca040ca91c6",
   "7398fc925b0d",
   "3a314e3e5db7",
   "badee26cd6f7",
@@ -300,14 +296,16 @@
   "035c1d2b9a22",
   "c05217768a86",
   "5e67e8f99c66",
-  "f5f135a152a6"
+  "f5f135a152a6",
+  "50014df1fbe4",
+  "fb4a309e2a26",
+  "06787190a2b1",
+  "ca5896b54198"
  ],
  "seo_msg": 18989,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395522": 18776,
-  "395523": 18777,
   "395524": 18778,
   "395525": 18779,
   "395526": 18780,
@@ -505,7 +503,9 @@
   "395740": 18997,
   "395741": 18998,
   "395748": 18999,
-  "395749": 19000
+  "395749": 19000,
+  "395750": 19001,
+  "395751": 19002
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 42,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تعرضت": 1796935964,
-  "اسنانه": 1796935964,
-  "للكسر": 1796935964,
-  "غونسالو راموس": 1796939810,
-  "فرانشيسكو كامارادا": 1796939810,
-  "فيليب": 1796936930,
-  "فيليب بربسل": 1796936930,
-  "بربسل": 1796936930,
-  "فيليب بريبسلل": 1796936925,
   "بريبسلل": 1796936925,
   "وليد الركراكي": 1796936918,
   "نادي رين": 1796936918,
@@ -745,7 +736,7 @@
   "استاد": 1796988709,
   "بدايه المباراه": 1796989327,
   "جعفر الصليح": 1796989327,
-  "بدايه": 1796989327,
+  "بدايه": 1796990197,
   "المباراه": 1796989327,
   "الجوله": 1796989327,
   "دانييل فاركيه": 1796989891,
@@ -753,11 +744,18 @@
   "ورسميا": 1796989891,
   "دانييل": 1796989891,
   "فاركيه": 1796989891,
-  "الشهر": 1796989891
+  "الشهر": 1796989891,
+  "بدايه الحصه": 1796990197,
+  "الحصه": 1796990197,
+  "التدريبيه": 1796990197,
+  "تكليف طاقم": 1796990190,
+  "تحكيم محلي": 1796990190,
+  "بقياده خالد": 1796990190,
+  "الطريس حكم": 1796990190,
+  "الساحه لقياده": 1796990190,
+  "ديربي البحر": 1796990190
  },
  "match_glossary": {
-  "Viktor Gyökeres": 1796857018.5673952,
-  "Mikel Arteta": 1796857303.8431349,
   "Cristiano Ronaldo": 1796910714.263337,
   "Jude Bellingham": 1796856699.921022,
   "Dean Huijsen": 1796863889.8686838,
@@ -933,7 +931,7 @@
   "UEFA Europa Conference": 1796943389.6923456,
   "Atlético Madrid": 1796944027.1809068,
   "Real Betis": 1796944027.1809068,
-  "Real Madrid": 1796944027.1809068,
+  "Real Madrid": 1796990201.5674868,
   "Real Sociedad": 1796944027.1809068,
   "Inter Klopp Descaldez": 1796944027.1809068,
   "Hamza Abdel Karim": 1796970678.4397042,
@@ -955,11 +953,11 @@
   "Saudi Roshan League": 1796989331.3203373,
   "Jaafar Al-Saleh": 1796989331.3203373,
   "Daniel Farke": 1796989898.197545,
-  "Premier League Manager": 1796989898.197545
+  "Premier League Manager": 1796989898.197545,
+  "Real Madrid's": 1796990201.5674868,
+  "Khaled Al-Teris": 1796990194.3527782
  },
  "parent_en": {
-  "395521": "Jude Bellingham sets sights on silverware  • Jude Bellingham stated that after two trophyeleess years, they want to return Real Madrid to th",
-  "395522": "José Mourinho defends Vinícius  • José Mourinho rejected the claim that Real Madrid are better off without Vinícius.",
   "395523": "José Mourinho recalls historic Arsenal thrashing  • José Mourinho highlighted his Chelsea side's 6-0 win over Arsenal as Arsène Wenger's 100",
   "395524": "José Mourinho rejects turning point talk  • José Mourinho questioned the premise, pointing out his side has won 12 of their last 14 matches.",
   "395525": "José Mourinho confirms Vinícius selection  • José Mourinho stated that Vinícius will play in the upcoming match against Osasuna.",
@@ -1157,21 +1155,11 @@
   "395740": "Andoni Iraola praises defensive versatility of Joe Gomez and Ronald Araújo  • Andoni Iraola highlighted the ability of Joe Gomez and Ronald ",
   "395741": "Al-Qadsiah new stadium ready for Al-Fateh clash  • Al-Qadsiah prepare to host Al-Fateh at their new home ground, the Aramco Stadium.",
   "395748": "Al-Qadsiah vs Al-Fateh kick off in Saudi Roshan League  • Match starts in Aramco Stadium. • Broadcast on Channel 8 2. • Commentator: Jaafar ",
-  "395749": "Daniel Farke wins Premier League Manager of the Month"
+  "395749": "Daniel Farke wins Premier League Manager of the Month",
+  "395750": "Local referee crew appointed for the Gulf derby  • Khaled Al-Teris has been named as the main referee to officiate the Gulf derby.",
+  "395751": "Rodrygo back in training for Real Madrid  • Rodrygo took part in the start of Real Madrid's training session today."
  },
  "sent_recent": {
-  "395522": {
-   "msg_id": 18776,
-   "is_media": true,
-   "src_hash": "b6156d21220a",
-   "body_hash": "67775d983aba"
-  },
-  "395523": {
-   "msg_id": 18777,
-   "is_media": true,
-   "src_hash": "85ec000e5df2",
-   "body_hash": "909fb2695d34"
-  },
   "395524": {
    "msg_id": 18778,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "5e67e8f99c66",
    "body_hash": "f5f135a152a6"
+  },
+  "395750": {
+   "msg_id": 19001,
+   "is_media": true,
+   "src_hash": "50014df1fbe4",
+   "body_hash": "fb4a309e2a26"
+  },
+  "395751": {
+   "msg_id": 19002,
+   "is_media": true,
+   "src_hash": "06787190a2b1",
+   "body_hash": "ca5896b54198"
   }
  },
  "daily_clubs": {
