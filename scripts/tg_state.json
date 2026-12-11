@@ -1,10 +1,6 @@
 {
- "offside": 395808,
+ "offside": 395810,
  "seen": [
-  "ea641bffea58",
-  "84339dc11743",
-  "d2ae258082ad",
-  "7d9ddf3eecd3",
   "162dad20c6d3",
   "e0093e0fa22c",
   "15ea71ea71b6",
@@ -300,14 +296,16 @@
   "4f33e3cd7c40",
   "22c7928dfbe8",
   "c99b38a6f9f4",
-  "a2403a8db0e3"
+  "a2403a8db0e3",
+  "5340fad6bab0",
+  "a30ae6da6d72",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd"
  ],
  "seo_msg": 19059,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395581": 18838,
-  "395582": 18839,
   "395583": 18840,
   "395584": 18841,
   "395585": 18842,
@@ -505,7 +503,9 @@
   "395805": 19055,
   "395806": 19056,
   "395807": 19057,
-  "395808": 19058
+  "395808": 19058,
+  "395809": 19061,
+  "395810": 19062
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 41,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هوفنهايم يوم": 1796980622,
-  "الاحد بسبب": 1796980622,
   "انزعاجات القدم": 1796980622,
   "دانيال خان": 1796980622,
   "المتوقع": 1796980622,
@@ -712,8 +710,8 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797010910,
-  "الاهلي": 1797011038,
+  "الاتحاد": 1797011183,
+  "الاهلي": 1797011183,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -752,11 +750,12 @@
   "غير واقعيه": 1797010591,
   "الاتحادد\r\n\r\nايفان": 1797011038,
   "الاتحادد": 1797011038,
-  "ايفان": 1797011038,
-  "للاهلي": 1797010910
+  "ايفان": 1797011183,
+  "للاهلي": 1797010910,
+  "الاعاده": 1797011216,
+  "ايفان توني": 1797011183
  },
  "match_glossary": {
-  "Manchester City": 1796980909.6482604,
   "Bernardo Silva": 1796855555.483494,
   "Los Blancos": 1796855835.9902906,
   "Declan Rice's": 1796855829.5014796,
@@ -944,8 +943,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797011038.6615558,
-  "Al-Ahli": 1797011038.6615558,
+  "Al-Ittihad": 1797011213.1145296,
+  "Al-Ahli": 1797011213.1145296,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,11 +954,10 @@
   "Al-Inma Stadium": 1797010302.0024037,
   "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
-  "Ivan Toney": 1797011038.6615558
+  "Ivan Toney": 1797011213.1145296,
+  "Early Al-Ahli": 1797011213.1145296
  },
  "parent_en": {
-  "395577": "Trabzonspor vs Jablonec kicks off in the Conference League  • The Europa Conference League Round 5 match between Trabzonspor and Jablonec is",
-  "395578": "Juventus 0-1 ***  ⚽ Chif Ekhator scored the first goal for ***.",
   "395579": "Kuluu Muwany founded",
   "395580": "Juventus opening goal  • Juventus scored their first goal.",
   "395581": "Juventus score their second  • Nicolás González scored the second goal for Juventus, making it 0-2.",
@@ -1157,21 +1155,11 @@
   "395804": "Penalty awarded to Al-Ahli",
   "395806": "Goal  • Goal scored.",
   "395807": "Al-Ahli opening goal  • Al-Ahli scored the first goal.",
-  "395808": "First goal for Al-Ahli against Al-Ittihad  ⚽️ Ivan Toney scored a penalty for Al-Ahli."
+  "395808": "First goal for Al-Ahli against Al-Ittihad  ⚽️ Ivan Toney scored a penalty for Al-Ahli.",
+  "395809": "Early Al-Ahli lead against Al-Ittihad  • ⚽ Ivan Toney scored a penalty in the 10th minute for Al-Ahli, making it 1-0 against Al-Ittihad.",
+  "395810": "Replay"
  },
  "sent_recent": {
-  "395581": {
-   "msg_id": 18838,
-   "is_media": false,
-   "src_hash": "e4f571d4f224",
-   "body_hash": "f5f9262391eb"
-  },
-  "395582": {
-   "msg_id": 18839,
-   "is_media": true,
-   "src_hash": "071b41215d8b",
-   "body_hash": "0829ffe40748"
-  },
   "395583": {
    "msg_id": 18840,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "c99b38a6f9f4",
    "body_hash": "a2403a8db0e3"
+  },
+  "395809": {
+   "msg_id": 19061,
+   "is_media": true,
+   "src_hash": "5340fad6bab0",
+   "body_hash": "a30ae6da6d72"
+  },
+  "395810": {
+   "msg_id": 19062,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
   }
  },
  "daily_clubs": {
