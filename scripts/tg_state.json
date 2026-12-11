@@ -1,18 +1,6 @@
 {
- "offside": 395853,
+ "offside": 395862,
  "seen": [
-  "fcc84cb29c03",
-  "6d42a853699d",
-  "1ea02ec593cb",
-  "4a6ea3aa9841",
-  "71ba509655e2",
-  "9d0f9bb0139e",
-  "4386f759c412",
-  "3fcba9aa2f4e",
-  "752c88f90d7f",
-  "7d595203c885",
-  "d48137127122",
-  "7c70fdcfc524",
   "68ac9da62af0",
   "adf060b5bcd4",
   "04e03ab15cfd",
@@ -300,20 +288,24 @@
   "22e56244ef78",
   "fb78c9754e71",
   "b684a6346ddc",
-  "db016488bf68"
+  "db016488bf68",
+  "5a6a86053d94",
+  "b4e0b76aecc2",
+  "s:badf869c5423",
+  "s:c8f39db21b5d",
+  "a16f55659b75",
+  "327ba98aa1f4",
+  "2e1544ed1243",
+  "1401e5fc0af2",
+  "775157dcc937",
+  "0dc5d2fe1e95",
+  "75ddfdf7db7e",
+  "070cb7efc88b"
  ],
  "seo_msg": 19103,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395624": 18882,
-  "395625": 18883,
-  "395626": 18884,
-  "395627": 18885,
-  "395628": 18886,
-  "395629": 18887,
-  "395630": 18888,
-  "395632": 18889,
   "395633": 18890,
   "395634": 18891,
   "395635": 18892,
@@ -505,7 +497,15 @@
   "395849": 19099,
   "395850": 19100,
   "395851": 19101,
-  "395853": 19102
+  "395853": 19102,
+  "395854": 19105,
+  "395855": 19106,
+  "395856": 19107,
+  "395857": 19108,
+  "395858": 19109,
+  "395859": 19110,
+  "395861": 19111,
+  "395862": 19112
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,23 +513,23 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 41,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 23,
-   "fail": 28
+   "ok": 24,
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 38
+   "ok": 15,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 0,
+   "ok": 1,
    "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "النادي الهولندي": 1797001766,
-  "محادثات مستمره": 1797001766,
-  "للتوصل لاتفاق": 1797001766,
-  "يوافق": 1797001766,
-  "النادي": 1797001766,
-  "روبن نيفيز": 1797004010,
-  "نيفيز": 1797001732,
-  "يضيع ضربه": 1797001732,
-  "حامد الشنقيطي": 1797001712,
-  "يتصدي لها": 1797001712,
   "يضيعها": 1797001712,
   "الشنقيطي": 1797001712,
   "بيان طبي": 1797003200,
@@ -583,7 +573,7 @@
   "لويك ايسومبا": 1797008225,
   "التعادل الهلال": 1797006101,
   "علامه الجزاء": 1797011038,
-  "التعادل": 1797007919,
+  "التعادل": 1797016692,
   "علامه": 1797011038,
   "الجزاء": 1797006101,
   "بعد لمسه": 1797006091,
@@ -600,8 +590,8 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797016006,
-  "الاهلي": 1797016017,
+  "الاتحاد": 1797016692,
+  "الاهلي": 1797016692,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -666,7 +656,7 @@
   "عووار": 1797012569,
   "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797016002,
+  "انذاار": 1797016869,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -686,8 +676,8 @@
   "كااد التعاادل": 1797013324,
   "الاتحااد ولكن": 1797013324,
   "تغطييه ديميراال": 1797013324,
-  "التعاادل": 1797013324,
-  "الاتحااد": 1797013324,
+  "التعاادل": 1797016685,
+  "الاتحااد": 1797016685,
   "تصويبه مختار": 1797013285,
   "تصويبه": 1797013285,
   "مختار": 1797013285,
@@ -709,7 +699,7 @@
   "ادوارد ميندي": 1797015392,
   "ساقط علي": 1797015392,
   "ادوارد": 1797015392,
-  "ميندي": 1797015684,
+  "ميندي": 1797016869,
   "الارض": 1797015392,
   "فراس البريكان": 1797015383,
   "غونسالفيس\r\nخروج": 1797015383,
@@ -753,10 +743,19 @@
   "ودفااع الاهليي": 1797016304,
   "ديوون": 1797016304,
   "لوبيي": 1797016304,
-  "ودفااع": 1797016304
+  "ودفااع": 1797016304,
+  "اتي ماشاء": 1797016809,
+  "ماشاء": 1797016809,
+  "ستيفن بيرخفين": 1797016692,
+  "ستيفن": 1797016692,
+  "بيرخفين": 1797016692,
+  "جول \r\n\r\nالتعاادل": 1797016685,
+  "علامه الجزااء": 1797016685,
+  "الاهليي": 1797016685,
+  "بيرغووين": 1797016685,
+  "للاتحاد": 1797016629
  },
  "match_glossary": {
-  "Bayern Munich": 1796980623.8173661,
   "Paul Scholes": 1796908423.0452783,
   "Alessandro Bastoni": 1796910147.098442,
   "Nico Schlotterbeck": 1796910147.098442,
@@ -925,8 +924,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797016007.5515544,
-  "Al-Ahli": 1797016309.1704838,
+  "Al-Ittihad": 1797016740.1463711,
+  "Al-Ahli": 1797016740.1463711,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,16 +954,10 @@
   "Youssef En-Nesyri": 1797016007.5515544,
   "George Ilenikhena": 1797016007.5515544,
   "Ahmed Sharahili": 1797016002.9026418,
-  "Dion Lopy": 1797016309.1704838
+  "Dion Lopy": 1797016309.1704838,
+  "Steven Bergwijn": 1797016740.1463711
  },
  "parent_en": {
-  "395615": "Zeki Çelik assist",
-  "395616": "Jeff Ekhator nets fourth for Juventus  ⚽ Jeff Ekhator scored a 53rd‑minute goal for Juventus, assisted by Zaki Shilayk, making it 4-0.",
-  "395618": "Crystal Palace draw level against Jagiellonia Bialystok  ⚽️ Eddie Nketiah scored, assisted by Jean-Philippe Mateta [2-2]",
-  "395619": "First goal Celta Vigo against Olympique Marseille [0-1]  ⚽️ Hugo Álvarez scored, assisted by Pablo Durán.",
-  "395620": "Crystal Palace level at 2-2 against Jagiellonia Bialystok  ⚽ Eddie Nketiah scored the equalizer in the 64th minute, assisted by Jean-Philipp",
-  "395621": "Celta Vigo take the lead against Olympique Marseille  • Hugo Álvarez scored the opening goal in the 70th minute for Celta Vigo against Olymp",
-  "395622": "Crystal Palace goal replay",
   "395623": "Celta Vigo goal replay",
   "395624": "Penalty for Olympique Marseille",
   "395625": "Olympique Marseille level with Celta Vigo  • Igor Paixão scored a penalty for the first goal of Olympique Marseille against Celta Vigo [1-1]",
@@ -1157,57 +1150,16 @@
   "395848": "Al-Ahli miss chance for second  • Demiral came close to scoring Al-Ahli's second, but the defense blocked the shot.",
   "395849": "Derby save",
   "395851": "Dion Lopy shot blocked by Al-Ahli defense",
-  "395853": "Penalty appeal requested"
+  "395853": "Penalty appeal requested",
+  "395855": "Al-Ittihad awarded penalty",
+  "395856": "Penalty",
+  "395857": "Al-Ittihad draw level against Al-Ahli  • Bergwijn scored from the penalty spot.",
+  "395858": "Steven Bergwijn levels the score for Al-Ittihad  • ⚽️ Steven Bergwijn scored a penalty in the 80th minute to make it 1-1 for Al-Ittihad agai",
+  "395859": "🔥🔥🔥🔥🔥🔥🔥🔥",
+  "395861": "Wow, what a wonderful thing",
+  "395862": "Yellow card for Mendy"
  },
  "sent_recent": {
-  "395624": {
-   "msg_id": 18882,
-   "is_media": false,
-   "src_hash": "5ac5eb8d9597",
-   "body_hash": "43fda5fb244c"
-  },
-  "395625": {
-   "msg_id": 18883,
-   "is_media": false,
-   "src_hash": "e43233d48dac",
-   "body_hash": "e69b08259d11"
-  },
-  "395626": {
-   "msg_id": 18884,
-   "is_media": true,
-   "src_hash": "4e84889f431c",
-   "body_hash": "0785c3212714"
-  },
-  "395627": {
-   "msg_id": 18885,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "395628": {
-   "msg_id": 18886,
-   "is_media": false,
-   "src_hash": "5a299e4cf437",
-   "body_hash": "1af5b0c66e55"
-  },
-  "395629": {
-   "msg_id": 18887,
-   "is_media": false,
-   "src_hash": "d47220d09787",
-   "body_hash": "e99a0d3d08ee"
-  },
-  "395630": {
-   "msg_id": 18888,
-   "is_media": true,
-   "src_hash": "51f1b16b1417",
-   "body_hash": "b4e6d0eeec0b"
-  },
-  "395632": {
-   "msg_id": 18889,
-   "is_media": true,
-   "src_hash": "eefde5671d77",
-   "body_hash": "aa104541eb20"
-  },
   "395633": {
    "msg_id": 18890,
    "is_media": false,
@@ -2359,6 +2311,54 @@
    "is_media": true,
    "src_hash": "b684a6346ddc",
    "body_hash": "db016488bf68"
+  },
+  "395854": {
+   "msg_id": 19105,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395855": {
+   "msg_id": 19106,
+   "is_media": false,
+   "src_hash": "5a6a86053d94",
+   "body_hash": "b4e0b76aecc2"
+  },
+  "395856": {
+   "msg_id": 19107,
+   "is_media": true,
+   "src_hash": "s:badf869c5423",
+   "body_hash": "s:c8f39db21b5d"
+  },
+  "395857": {
+   "msg_id": 19108,
+   "is_media": false,
+   "src_hash": "a16f55659b75",
+   "body_hash": "327ba98aa1f4"
+  },
+  "395858": {
+   "msg_id": 19109,
+   "is_media": true,
+   "src_hash": "2e1544ed1243",
+   "body_hash": "1401e5fc0af2"
+  },
+  "395859": {
+   "msg_id": 19110,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395861": {
+   "msg_id": 19111,
+   "is_media": true,
+   "src_hash": "775157dcc937",
+   "body_hash": "0dc5d2fe1e95"
+  },
+  "395862": {
+   "msg_id": 19112,
+   "is_media": false,
+   "src_hash": "75ddfdf7db7e",
+   "body_hash": "070cb7efc88b"
   }
  },
  "daily_clubs": {
