@@ -1,10 +1,6 @@
 {
- "offside": 395837,
+ "offside": 395839,
  "seen": [
-  "19d8b8db910d",
-  "8e7ed9df7e04",
-  "e2fed209d466",
-  "ecb40f887ddb",
   "a207cdec1aa0",
   "b0a1b5967b36",
   "94b885d4f46f",
@@ -300,14 +296,16 @@
   "ba488e0ad25b",
   "85cec62f984f",
   "3e75dbfb1638",
-  "d707b8d4bef3"
+  "d707b8d4bef3",
+  "c8af77dfc0c4",
+  "7d48b17c9830",
+  "ed2fa619a596",
+  "e59b2632a781"
  ],
  "seo_msg": 19082,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395609": 18866,
-  "395610": 18867,
   "395611": 18868,
   "395612": 18869,
   "395613": 18870,
@@ -505,7 +503,9 @@
   "395833": 19085,
   "395834": 19086,
   "395835": 19087,
-  "395837": 19088
+  "395837": 19088,
+  "395838": 19089,
+  "395839": 19090
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الطريس حكم": 1796990190,
-  "الساحه لقياده": 1796990190,
-  "ديربي البحر": 1796990190,
-  "ماتيو ريتيغي": 1796996515,
-  "ماتيو": 1796991391,
-  "ريتيغي": 1796991391,
-  "ناتشو فيرنانديز": 1796996515,
-  "ناتشو": 1796991391,
-  "التععاددل الفتح": 1796991687,
-  "مراد باتنا": 1796992370,
   "التععاددل": 1796991687,
   "باتنا": 1796992300,
   "مرراجععه": 1796991987,
@@ -649,7 +639,7 @@
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
   "الاتحاد": 1797013639,
-  "الاهلي": 1797011183,
+  "الاهلي": 1797015383,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -753,12 +743,19 @@
   "كادت عوار": 1797013647,
   "قبل نهايه": 1797013647,
   "الجوله": 1797013639,
-  "العابددي": 1797013589
+  "العابددي": 1797013589,
+  "ادوارد ميندي": 1797015392,
+  "ساقط علي": 1797015392,
+  "ادوارد": 1797015392,
+  "ميندي": 1797015392,
+  "الارض": 1797015392,
+  "فراس البريكان": 1797015383,
+  "غونسالفيس\r\nخروج": 1797015383,
+  "زياد الجهني": 1797015383,
+  "تبديلين": 1797015383,
+  "البريكان": 1797015383
  },
  "match_glossary": {
-  "Aurélien Tchouaméni's": 1796857894.4278505,
-  "Athletic Bilbao": 1796857894.4278505,
-  "Lionel Messi Champions": 1796859101.931647,
   "Lionel Messi's": 1796859101.931647,
   "Champions League Player": 1796911612.7089298,
   "Aston Villa": 1796899900.9136586,
@@ -933,7 +930,7 @@
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
   "Al-Ittihad": 1797013643.1740222,
-  "Al-Ahli": 1797013643.1740222,
+  "Al-Ahli": 1797015386.3498595,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,11 +952,12 @@
   "Marwan Al-Sahafi": 1797012986.9921434,
   "Mokhtar Ali": 1797013316.910784,
   "Hugo Lloris": 1797013702.1203487,
-  "Al-Abeddi": 1797013627.7968183
+  "Al-Abeddi": 1797013627.7968183,
+  "Edouard Mendy": 1797015392.4893894,
+  "Feras Al-Buraikan": 1797015386.3498595,
+  "Ziad Al-Juhani": 1797015386.3498595
  },
  "parent_en": {
-  "395602": "Half-time: Olympique Marseille 0-0 Celta Vigo  • Borja Iglesias missed a chance.",
-  "395603": "Juventus 3-0 at half-time  ⚽ Jeff Ekhator scored, assisted by Randal Kolo Muani. ⚽ Nicolás González scored. ⚽ Randal Kolo Muani scored, assi",
   "395604": "Trabzonspor lead Jablonec 1-0 at the break  ⚽ Paul Onuachu scored, assisted by Mohamed Salah.",
   "395605": "Crystal Palace lead 2-1 against Jagiellonia Bialystok  ⚽ Kacper Szymanski scored a penalty for Crystal Palace.",
   "395606": "Jagiellonia Bialystok lead Crystal Palace 2-1 at the break  ⚽ Ousmane Sow scored, assisted by Kamil Jóźwiak. ⚽ Kacper Szymanski scored a pen",
@@ -1157,21 +1155,11 @@
   "395832": "Al-Abeddi nearly opens the scoring",
   "395833": "Half-time: Al-Ittihad 0-1 Al-Ahli  ⚽ Ivan Toney scored a penalty for Al-Ahli.",
   "395834": "Houssem Aouar came close before the break",
-  "395835": "Hugo Lloris retires from football  • Hugo Lloris has announced his retirement from football."
+  "395835": "Hugo Lloris retires from football  • Hugo Lloris has announced his retirement from football.",
+  "395838": "Al-Ahli double substitution  • Al-Ahli made a double substitution bringing on Feras Al-Buraikan and Goncalves for Trincao and Ziad Al-Juhani",
+  "395839": "Edouard Mendy down on the pitch"
  },
  "sent_recent": {
-  "395609": {
-   "msg_id": 18866,
-   "is_media": true,
-   "src_hash": "1c5aac551a1e",
-   "body_hash": "2955f81a11fc"
-  },
-  "395610": {
-   "msg_id": 18867,
-   "is_media": true,
-   "src_hash": "8269d776b849",
-   "body_hash": "982237bcbef8"
-  },
   "395611": {
    "msg_id": 18868,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "395838": {
+   "msg_id": 19089,
+   "is_media": false,
+   "src_hash": "c8af77dfc0c4",
+   "body_hash": "7d48b17c9830"
+  },
+  "395839": {
+   "msg_id": 19090,
+   "is_media": false,
+   "src_hash": "ed2fa619a596",
+   "body_hash": "e59b2632a781"
   }
  },
  "daily_clubs": {
