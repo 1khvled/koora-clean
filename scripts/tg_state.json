@@ -1,18 +1,6 @@
 {
- "offside": 395843,
+ "offside": 395850,
  "seen": [
-  "59677649e0a5",
-  "b785601ecb3a",
-  "9619137b9645",
-  "857790c0e444",
-  "519e801cab22",
-  "21fcb339e264",
-  "2b903e7ba88e",
-  "e2fe63d9afd4",
-  "e678b7e64f7d",
-  "920ab344ca22",
-  "fe20748dd2b8",
-  "1b81408403c4",
   "78508b115c87",
   "55f39f02fb4d",
   "3e9fef8ba344",
@@ -300,19 +288,24 @@
   "a1c000001e5c",
   "f175097dd3d2",
   "6761464a3d8d",
-  "df3f8aa22468"
+  "df3f8aa22468",
+  "39298e9da06d",
+  "3a5ecca7bc38",
+  "c332897c2fe1",
+  "1f96c724960b",
+  "0e0d775a50a4",
+  "d9607d70338d",
+  "21064e22a820",
+  "88f4a6c19cfc",
+  "c7495740c214",
+  "ce41a772cb04",
+  "3e8767dffc58",
+  "4757c4afe389"
  ],
  "seo_msg": 19082,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395614": 18871,
-  "395615": 18872,
-  "395616": 18873,
-  "395618": 18876,
-  "395619": 18877,
-  "395620": 18878,
-  "395621": 18879,
   "395622": 18880,
   "395623": 18881,
   "395624": 18882,
@@ -505,7 +498,14 @@
   "395839": 19090,
   "395840": 19091,
   "395842": 19092,
-  "395843": 19093
+  "395843": 19093,
+  "395844": 19094,
+  "395845": 19095,
+  "395846": 19096,
+  "395847": 19097,
+  "395848": 19098,
+  "395849": 19099,
+  "395850": 19100
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 12
+   "ok": 45,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
+   "ok": 14,
    "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,29 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يفوز بجايزه": 1796994979,
-  "البريميرليغ للشهر": 1796994979,
-  "خلال شهر": 1796994979,
-  "اضغط هنا": 1796994979,
-  "دييغو": 1796994979,
-  "محمد القحطاني": 1796996515,
-  "الثثانيي": 1796995892,
-  "القحطاني": 1796996198,
-  "عبد الله": 1797001045,
-  "معلقو مباريات": 1796996525,
-  "الجوله السادسه": 1796996187,
-  "معلقو": 1796996525,
-  "مباريات": 1796996525,
-  "السادسه": 1796996187,
-  "الخامسه": 1797013639,
-  "نهايه المباراه": 1797008225,
-  "تشكيله الهلال": 1796996901,
-  "الهلال": 1797007919,
-  "يان ديوماندي": 1796998897,
-  "ديوماندي": 1796998897,
-  "منصه ثمانيه": 1797010296,
-  "سليمان الشريف": 1797001045,
-  "للهلال \r\n\r\nتحصل": 1797001302,
   "عليها ثيو": 1797001302,
   "للهلال": 1797007317,
   "عليها": 1797001302,
@@ -628,8 +605,8 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797013639,
-  "الاهلي": 1797015383,
+  "الاتحاد": 1797016006,
+  "الاهلي": 1797016017,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -694,7 +671,7 @@
   "عووار": 1797012569,
   "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797015691,
+  "انذاار": 1797016002,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -753,12 +730,32 @@
   "غونسالفيس": 1797015691,
   "للاشتباك": 1797015691,
   "عاد ميندي": 1797015684,
-  "سريعا": 1797015684
+  "سريعا": 1797015684,
+  "تصصدي الديربيي": 1797016070,
+  "تصصدي": 1797016070,
+  "الديربيي": 1797016070,
+  "كادد الثااني": 1797016063,
+  "ديمييرال ولكن": 1797016063,
+  "تصددي الدفااع": 1797016063,
+  "الثااني": 1797016063,
+  "للاهليي": 1797016063,
+  "ديمييرال": 1797016063,
+  "كادت الاهلي": 1797016017,
+  "وتصدي رايكوفيتش": 1797016017,
+  "وتصدي": 1797016017,
+  "رايكوفيتش": 1797016017,
+  "يوسف النصيري": 1797016006,
+  "النصيري": 1797016006,
+  "جورج الينيخينا": 1797016006,
+  "تبديل": 1797016006,
+  "الينيخينا": 1797016006,
+  "احمد شراحيلي": 1797016002,
+  "شراحيلي": 1797016002,
+  "يستعد للدخول": 1797015990,
+  "يستعد": 1797015990,
+  "للدخول": 1797015990
  },
  "match_glossary": {
-  "Lionel Messi's": 1796859101.931647,
-  "Champions League Player": 1796911612.7089298,
-  "Aston Villa": 1796899900.9136586,
   "Unai Emery": 1796899900.9136586,
   "Bayern Munich": 1796980623.8173661,
   "Paul Scholes": 1796908423.0452783,
@@ -929,8 +926,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797015721.749345,
-  "Al-Ahli": 1797015721.749345,
+  "Al-Ittihad": 1797016007.5515544,
+  "Al-Ahli": 1797016064.4777324,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,15 +952,12 @@
   "Al-Abeddi": 1797013627.7968183,
   "Edouard Mendy": 1797015688.090944,
   "Feras Al-Buraikan": 1797015386.3498595,
-  "Ziad Al-Juhani": 1797015386.3498595
+  "Ziad Al-Juhani": 1797015386.3498595,
+  "Youssef En-Nesyri": 1797016007.5515544,
+  "George Ilenikhena": 1797016007.5515544,
+  "Ahmed Sharahili": 1797016002.9026418
  },
  "parent_en": {
-  "395607": "Jagiellonia Bialystok's second goal puts them 2-1 up at Crystal Palace  ⚽ Kajetan Schmid scored a penalty in the 45+5'.",
-  "395608": "Confirmed line-ups for Bayer Leverkusen against Beşiktaş  • Confirmed starting XIs for the match between Bayer Leverkusen and Beşiktaş.",
-  "395609": "Milan and Sunderland starting XIs",
-  "395610": "Official lineups announced for Bournemouth against Viktoria Plzeň",
-  "395611": "Confirmed starting lineups for Brighton and Monaco  • Brighton and Monaco announced their starting XIs.",
-  "395612": "Second half underway in European matches  • The second half has kicked off across the Europa League and Conference League fixtures.",
   "395613": "Mohamed Salah substituted at half-time  • Mohamed Salah was substituted at half-time in the match between Trabzonspor and Jablonec.",
   "395614": "Fourth Juventus goal  • Fourth goal for Juventus against *** [0-4], scored by Echeverri",
   "395615": "Zeki Çelik assist",
@@ -1157,51 +1151,15 @@
   "395839": "Edouard Mendy down on the pitch",
   "395840": "Edouard Mendy quick return  • Edouard Mendy made a swift recovery.",
   "395842": "Bookings for Bergwijn and Gonçalves  • Yellow cards shown to Bergwijn and Gonçalves for clashing.",
-  "395843": "Al-Ahli chance turns into Al-Ittihad counter-attack"
+  "395843": "Al-Ahli chance turns into Al-Ittihad counter-attack",
+  "395844": "Youssef En-Nesyri prepares to enter  • Youssef En-Nesyri is getting ready to come on.",
+  "395845": "Yellow card for Ahmed Sharahili  • Ahmed Sharahili was booked.",
+  "395846": "Al-Ittihad substitution at the 69th minute  • Youssef En-Nesyri came on for George Ilenikhena in the 69th minute for Al-Ittihad.",
+  "395847": "Al-Ahli miss and Rajković save  • Al-Ahli came close to scoring before Rajković made a crucial save.",
+  "395848": "Al-Ahli miss chance for second  • Demiral came close to scoring Al-Ahli's second, but the defense blocked the shot.",
+  "395849": "Derby save"
  },
  "sent_recent": {
-  "395614": {
-   "msg_id": 18871,
-   "is_media": false,
-   "src_hash": "8f4f9f028741",
-   "body_hash": "41126cd56a0a"
-  },
-  "395615": {
-   "msg_id": 18872,
-   "is_media": false,
-   "src_hash": "970fe1438a08",
-   "body_hash": "34c6d93b7c7c"
-  },
-  "395616": {
-   "msg_id": 18873,
-   "is_media": true,
-   "src_hash": "b285d816a6be",
-   "body_hash": "1274b8b9e408"
-  },
-  "395618": {
-   "msg_id": 18876,
-   "is_media": false,
-   "src_hash": "3b60254dd402",
-   "body_hash": "4f599bd628e3"
-  },
-  "395619": {
-   "msg_id": 18877,
-   "is_media": false,
-   "src_hash": "a53fc199fba9",
-   "body_hash": "58058db56818"
-  },
-  "395620": {
-   "msg_id": 18878,
-   "is_media": true,
-   "src_hash": "4fc4f958ad55",
-   "body_hash": "2216671c4907"
-  },
-  "395621": {
-   "msg_id": 18879,
-   "is_media": true,
-   "src_hash": "eced473d1cab",
-   "body_hash": "f2f4ec1125b1"
-  },
   "395622": {
    "msg_id": 18880,
    "is_media": true,
@@ -2333,8 +2291,8 @@
   "395838": {
    "msg_id": 19089,
    "is_media": false,
-   "src_hash": "c8af77dfc0c4",
-   "body_hash": "7d48b17c9830"
+   "src_hash": "304651baf9f8",
+   "body_hash": "22e2910fd8a2"
   },
   "395839": {
    "msg_id": 19090,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "6761464a3d8d",
    "body_hash": "df3f8aa22468"
+  },
+  "395844": {
+   "msg_id": 19094,
+   "is_media": false,
+   "src_hash": "39298e9da06d",
+   "body_hash": "3a5ecca7bc38"
+  },
+  "395845": {
+   "msg_id": 19095,
+   "is_media": false,
+   "src_hash": "c332897c2fe1",
+   "body_hash": "1f96c724960b"
+  },
+  "395846": {
+   "msg_id": 19096,
+   "is_media": false,
+   "src_hash": "0e0d775a50a4",
+   "body_hash": "d9607d70338d"
+  },
+  "395847": {
+   "msg_id": 19097,
+   "is_media": true,
+   "src_hash": "21064e22a820",
+   "body_hash": "88f4a6c19cfc"
+  },
+  "395848": {
+   "msg_id": 19098,
+   "is_media": false,
+   "src_hash": "c7495740c214",
+   "body_hash": "ce41a772cb04"
+  },
+  "395849": {
+   "msg_id": 19099,
+   "is_media": true,
+   "src_hash": "3e8767dffc58",
+   "body_hash": "4757c4afe389"
+  },
+  "395850": {
+   "msg_id": 19100,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
