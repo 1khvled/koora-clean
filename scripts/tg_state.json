@@ -1,16 +1,6 @@
 {
- "offside": 395801,
+ "offside": 395808,
  "seen": [
-  "5bebea0158ce",
-  "db97a61c19ea",
-  "a48ac9653158",
-  "b44ffc370b60",
-  "5d1a4b06bc1a",
-  "797276bdc868",
-  "d12b0ad8e3fe",
-  "6243b810bfc1",
-  "542b71cb6161",
-  "d20e938d8b31",
   "ea641bffea58",
   "84339dc11743",
   "d2ae258082ad",
@@ -300,19 +290,22 @@
   "f93446f6bd5a",
   "e80154cd061f",
   "07f881c3714c",
-  "f93bac03b7c8"
+  "f93bac03b7c8",
+  "45fe2a1af7e1",
+  "880ec8150fbd",
+  "927beb9efe68",
+  "f0b927b1f0d2",
+  "s:ea6f9aa39701",
+  "46ea57d9b1e1",
+  "4f33e3cd7c40",
+  "22c7928dfbe8",
+  "c99b38a6f9f4",
+  "a2403a8db0e3"
  ],
- "seo_msg": 19032,
+ "seo_msg": 19059,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395574": 18831,
-  "395575": 18832,
-  "395576": 18833,
-  "395577": 18834,
-  "395578": 18835,
-  "395579": 18836,
-  "395580": 18837,
   "395581": 18838,
   "395582": 18839,
   "395583": 18840,
@@ -505,7 +498,14 @@
   "395798": 19048,
   "395799": 19049,
   "395800": 19050,
-  "395801": 19051
+  "395801": 19051,
+  "395802": 19052,
+  "395803": 19053,
+  "395804": 19054,
+  "395805": 19055,
+  "395806": 19056,
+  "395807": 19057,
+  "395808": 19058
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 40,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 25,
-   "fail": 33
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
+   "ok": 15,
    "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ويوم الجمعه": 1796979693,
-  "فان صلاتكم": 1796979693,
-  "معروضه علي": 1796979693,
-  "يغيب مايكل": 1796980622,
   "هوفنهايم يوم": 1796980622,
   "الاحد بسبب": 1796980622,
   "انزعاجات القدم": 1796980622,
@@ -698,9 +694,9 @@
   "ايكر كورتاخارينا": 1797008225,
   "لويك ايسومبا": 1797008225,
   "التعادل الهلال": 1797006101,
-  "علامه الجزاء": 1797006101,
+  "علامه الجزاء": 1797011038,
   "التعادل": 1797007919,
-  "علامه": 1797006101,
+  "علامه": 1797011038,
   "الجزاء": 1797006101,
   "بعد لمسه": 1797006091,
   "صوعان": 1797006091,
@@ -716,8 +712,8 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797007304,
-  "الاهلي": 1797007304,
+  "الاتحاد": 1797010910,
+  "الاهلي": 1797011038,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -753,10 +749,13 @@
   "التعاقدات والنهج": 1797010591,
   "الذي اتبعناه": 1797010591,
   "نشات توقعات": 1797010591,
-  "غير واقعيه": 1797010591
+  "غير واقعيه": 1797010591,
+  "الاتحادد\r\n\r\nايفان": 1797011038,
+  "الاتحادد": 1797011038,
+  "ايفان": 1797011038,
+  "للاهلي": 1797010910
  },
  "match_glossary": {
-  "Arsenal Champions League": 1796855612.4564655,
   "Manchester City": 1796980909.6482604,
   "Bernardo Silva": 1796855555.483494,
   "Los Blancos": 1796855835.9902906,
@@ -945,8 +944,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797010302.0024037,
-  "Al-Ahli": 1797010302.0024037,
+  "Al-Ittihad": 1797011038.6615558,
+  "Al-Ahli": 1797011038.6615558,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -955,14 +954,10 @@
   "Saudi Pro League": 1797010302.0024037,
   "Al-Inma Stadium": 1797010302.0024037,
   "Khaled Al-Mudaifer": 1797010302.0024037,
-  "Fares Awad": 1797010302.0024037
+  "Fares Awad": 1797010302.0024037,
+  "Ivan Toney": 1797011038.6615558
  },
  "parent_en": {
-  "395570": "Piers Morgan: \"Palmer looks like a spoiled child.\"",
-  "395572": "Emmanuel Emegha on the Ballon d'Or  • Emmanuel Emegha said he never told himself he wanted to win the Ballon d'Or, but knows it is possible ",
-  "395574": "Fabrizio Romano confirms Roberto Martínez as Qatar manager",
-  "395575": "Harvey Barnes' all-time best player by nationality  • Argentina: Lionel Messi • Scotland: John McGinn • Spain: Andrés Iniesta • Netherlands:",
-  "395576": "Europa League Round 6 Kick-Offs  • Olympique Marseille vs Celta Vigo: beIN SPORTS 2, Hassan Al-Aidrous, Velodrome. • *** vs Juventus: beIN S",
   "395577": "Trabzonspor vs Jablonec kicks off in the Conference League  • The Europa Conference League Round 5 match between Trabzonspor and Jablonec is",
   "395578": "Juventus 0-1 ***  ⚽ Chif Ekhator scored the first goal for ***.",
   "395579": "Kuluu Muwany founded",
@@ -1157,51 +1152,14 @@
   "395798": "Jeddah derby gets underway in the Saudi Pro League  • Al-Ittihad face Al-Ahli in the 15th round of the Saudi Pro League at Al-Inma Stadium, ",
   "395799": "Arne Slot reflects on title-winning expectations  • Arne Slot admits that winning the league in his first season, alongside the signings and",
   "395800": "Arne Slot reflects on managerial pressure  • Arne Slot admitted it is shocking to think that a single trophery-free season would have been e",
-  "395801": "Arne Slot discusses Liverpool transition  • Arne Slot revealed that Liverpool management informed him the club is currently in a transitiona"
+  "395801": "Arne Slot discusses Liverpool transition  • Arne Slot revealed that Liverpool management informed him the club is currently in a transitiona",
+  "395803": "Penalty awarded to Al-Ahli  • Penalty awarded to Al-Ahli against Al-Ittihad.",
+  "395804": "Penalty awarded to Al-Ahli",
+  "395806": "Goal  • Goal scored.",
+  "395807": "Al-Ahli opening goal  • Al-Ahli scored the first goal.",
+  "395808": "First goal for Al-Ahli against Al-Ittihad  ⚽️ Ivan Toney scored a penalty for Al-Ahli."
  },
  "sent_recent": {
-  "395574": {
-   "msg_id": 18831,
-   "is_media": true,
-   "src_hash": "a67a4b80eb98",
-   "body_hash": "7dc8edfeede7"
-  },
-  "395575": {
-   "msg_id": 18832,
-   "is_media": true,
-   "src_hash": "00922e29a4b9",
-   "body_hash": "88004b1425dc"
-  },
-  "395576": {
-   "msg_id": 18833,
-   "is_media": true,
-   "src_hash": "ab11d0f907dd",
-   "body_hash": "a81dbf651bd7"
-  },
-  "395577": {
-   "msg_id": 18834,
-   "is_media": true,
-   "src_hash": "95621f2eff4a",
-   "body_hash": "1268a8dcceca"
-  },
-  "395578": {
-   "msg_id": 18835,
-   "is_media": false,
-   "src_hash": "c6c21da2af32",
-   "body_hash": "8f554f758ffb"
-  },
-  "395579": {
-   "msg_id": 18836,
-   "is_media": false,
-   "src_hash": "acff8276652c",
-   "body_hash": "14ff587dba1a"
-  },
-  "395580": {
-   "msg_id": 18837,
-   "is_media": true,
-   "src_hash": "7e61aada1725",
-   "body_hash": "0f3482843463"
-  },
   "395581": {
    "msg_id": 18838,
    "is_media": false,
@@ -2359,6 +2317,48 @@
    "is_media": true,
    "src_hash": "07f881c3714c",
    "body_hash": "f93bac03b7c8"
+  },
+  "395802": {
+   "msg_id": 19052,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395803": {
+   "msg_id": 19053,
+   "is_media": false,
+   "src_hash": "45fe2a1af7e1",
+   "body_hash": "880ec8150fbd"
+  },
+  "395804": {
+   "msg_id": 19054,
+   "is_media": true,
+   "src_hash": "927beb9efe68",
+   "body_hash": "f0b927b1f0d2"
+  },
+  "395805": {
+   "msg_id": 19055,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395806": {
+   "msg_id": 19056,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "46ea57d9b1e1"
+  },
+  "395807": {
+   "msg_id": 19057,
+   "is_media": false,
+   "src_hash": "4f33e3cd7c40",
+   "body_hash": "22c7928dfbe8"
+  },
+  "395808": {
+   "msg_id": 19058,
+   "is_media": false,
+   "src_hash": "c99b38a6f9f4",
+   "body_hash": "a2403a8db0e3"
   }
  },
  "daily_clubs": {
