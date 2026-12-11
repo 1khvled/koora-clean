@@ -1,12 +1,6 @@
 {
- "offside": 395798,
+ "offside": 395801,
  "seen": [
-  "e99a0d3d08ee",
-  "51f1b16b1417",
-  "b4e6d0eeec0b",
-  "eefde5671d77",
-  "aa104541eb20",
-  "e6cc2022106d",
   "5bebea0158ce",
   "db97a61c19ea",
   "a48ac9653158",
@@ -300,15 +294,18 @@
   "02a96e14d351",
   "d5ac64a3bf82",
   "2911640588d3",
-  "9de16bb755a1"
+  "9de16bb755a1",
+  "d86d691a163a",
+  "0f1bbb92fbf3",
+  "f93446f6bd5a",
+  "e80154cd061f",
+  "07f881c3714c",
+  "f93bac03b7c8"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395569": 18828,
-  "395570": 18829,
-  "395572": 18830,
   "395574": 18831,
   "395575": 18832,
   "395576": 18833,
@@ -505,7 +502,10 @@
   "395794": 19045,
   "395796": 19046,
   "395797": 19047,
-  "395798": 19048
+  "395798": 19048,
+  "395799": 19049,
+  "395800": 19050,
+  "395801": 19051
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 45,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 24,
+   "ok": 25,
    "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,24 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تاريخيا بعد": 1796944022,
-  "طرابزون سبور": 1796953593,
-  "مساهمات": 1796953593,
-  "طرابزون": 1796953593,
-  "راديو كتالونيا": 1796970672,
-  "حمزه عبد": 1796970672,
-  "يغادر نادي": 1796970672,
-  "علي سبيل": 1796970672,
-  "الاعاره خلال": 1796970672,
-  "فتره الانتقالات": 1796980584,
-  "نيكولو شيرا": 1796977897,
-  "يغادر": 1796977897,
-  "الانتقالات": 1796977897,
-  "الشتويه": 1796977897,
-  "نيكولو": 1796977897,
-  "قال رسول": 1796979693,
-  "الصلاه علي": 1796979693,
-  "ليله الجمعه": 1796979693,
   "ويوم الجمعه": 1796979693,
   "فان صلاتكم": 1796979693,
   "معروضه علي": 1796979693,
@@ -753,7 +735,25 @@
   "بالسماح": 1797009396,
   "بدايه ديربي": 1797010296,
   "خالد المديفر": 1797010296,
-  "فارس عوض": 1797010296
+  "فارس عوض": 1797010296,
+  "قبل التعاقد": 1797010624,
+  "النادي يمر": 1797010624,
+  "بمرحله انتقاليه": 1797010624,
+  "هذه العمليه": 1797010624,
+  "تحتاج الي": 1797010624,
+  "لاعبين جدد": 1797010624,
+  "الصادم حقا": 1797010602,
+  "موسما واحدا": 1797010602,
+  "دون تحقيق": 1797010602,
+  "بطوله كان": 1797010602,
+  "كافيا لانهاء": 1797010602,
+  "مسيرتي فورا": 1797010602,
+  "بسبب تحقيق": 1797010591,
+  "الي جانب": 1797010591,
+  "التعاقدات والنهج": 1797010591,
+  "الذي اتبعناه": 1797010591,
+  "نشات توقعات": 1797010591,
+  "غير واقعيه": 1797010591
  },
  "match_glossary": {
   "Arsenal Champions League": 1796855612.4564655,
@@ -950,7 +950,7 @@
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
-  "Arne Slot": 1797009403.940408,
+  "Arne Slot": 1797010625.8199337,
   "Luis Díaz": 1797009403.940408,
   "Saudi Pro League": 1797010302.0024037,
   "Al-Inma Stadium": 1797010302.0024037,
@@ -958,9 +958,6 @@
   "Fares Awad": 1797010302.0024037
  },
  "parent_en": {
-  "395567": "Official lineups: Olympique Marseille vs Celta Vigo",
-  "395568": "Official lineups: Jagiellonia Bialystok vs Crystal Palace",
-  "395569": "Everton midfielder Christian Nørgaard undergoes Achilles surgery  • Christian Nørgaard has undergone surgery for an Achilles tendon injury. ",
   "395570": "Piers Morgan: \"Palmer looks like a spoiled child.\"",
   "395572": "Emmanuel Emegha on the Ballon d'Or  • Emmanuel Emegha said he never told himself he wanted to win the Ballon d'Or, but knows it is possible ",
   "395574": "Fabrizio Romano confirms Roberto Martínez as Qatar manager",
@@ -1157,27 +1154,12 @@
   "395794": "Al-Kholood snatch late equalizer against Al-Hilal  • ⚽️ Iker Kortajarena scored the 90+2nd-minute equalizer for Al-Kholood against Al-Hilal,",
   "395796": "Al-Kholood 2-2 Al-Hilal  ⚽ Iker Kortajarena scored, assisted by Loic Isoma. ⚽ Iker Kortajarena scored, assisted by Mohammed Al-Rashedi. • Rú",
   "395797": "Slot admits Diaz sale regret  • Arne Slot admitted it was a grave mistake to allow Luis Díaz to leave for Bayern.",
-  "395798": "Jeddah derby gets underway in the Saudi Pro League  • Al-Ittihad face Al-Ahli in the 15th round of the Saudi Pro League at Al-Inma Stadium, "
+  "395798": "Jeddah derby gets underway in the Saudi Pro League  • Al-Ittihad face Al-Ahli in the 15th round of the Saudi Pro League at Al-Inma Stadium, ",
+  "395799": "Arne Slot reflects on title-winning expectations  • Arne Slot admits that winning the league in his first season, alongside the signings and",
+  "395800": "Arne Slot reflects on managerial pressure  • Arne Slot admitted it is shocking to think that a single trophery-free season would have been e",
+  "395801": "Arne Slot discusses Liverpool transition  • Arne Slot revealed that Liverpool management informed him the club is currently in a transitiona"
  },
  "sent_recent": {
-  "395569": {
-   "msg_id": 18828,
-   "is_media": true,
-   "src_hash": "cde96cc57b25",
-   "body_hash": "030258013768"
-  },
-  "395570": {
-   "msg_id": 18829,
-   "is_media": true,
-   "src_hash": "30c2cbabdedd",
-   "body_hash": "91553b9695b9"
-  },
-  "395572": {
-   "msg_id": 18830,
-   "is_media": true,
-   "src_hash": "d3c29e06aaec",
-   "body_hash": "cc76d52c2160"
-  },
   "395574": {
    "msg_id": 18831,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "2911640588d3",
    "body_hash": "9de16bb755a1"
+  },
+  "395799": {
+   "msg_id": 19049,
+   "is_media": true,
+   "src_hash": "d86d691a163a",
+   "body_hash": "0f1bbb92fbf3"
+  },
+  "395800": {
+   "msg_id": 19050,
+   "is_media": true,
+   "src_hash": "f93446f6bd5a",
+   "body_hash": "e80154cd061f"
+  },
+  "395801": {
+   "msg_id": 19051,
+   "is_media": true,
+   "src_hash": "07f881c3714c",
+   "body_hash": "f93bac03b7c8"
   }
  },
  "daily_clubs": {
