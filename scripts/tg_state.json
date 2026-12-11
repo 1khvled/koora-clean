@@ -1,8 +1,6 @@
 {
- "offside": 395813,
+ "offside": 395814,
  "seen": [
-  "8e434afea17f",
-  "f7e35be7ea5e",
   "fef8d2350e10",
   "393ca07ae69d",
   "00f9c8c322fc",
@@ -300,13 +298,14 @@
   "39191a7ecf58",
   "42ba6533cb1b",
   "7255a3fafd17",
-  "cc23f4369a90"
+  "cc23f4369a90",
+  "e1dc250b186b",
+  "544c500d3c3b"
  ],
  "seo_msg": 19059,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395586": 18843,
   "395587": 18844,
   "395588": 18845,
   "395589": 18846,
@@ -505,7 +504,8 @@
   "395810": 19062,
   "395811": 19063,
   "395812": 19064,
-  "395813": 19065
+  "395813": 19065,
+  "395814": 19066
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -514,48 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 15
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 30
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 15,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 28,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 18,
+   "ok": 19,
    "fail": 33
   }
  },
  "unknown_ar_names": {
-  "لدراسه العروض": 1796980901,
-  "المقدمه لبيعه": 1796980901,
   "تشكيله": 1797007304,
   "الرسميه": 1797007304,
   "الفتح": 1796996198,
@@ -698,7 +696,7 @@
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
-  "الاتحاد": 1797011183,
+  "الاتحاد": 1797011811,
   "الاهلي": 1797011183,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
@@ -753,7 +751,9 @@
   "منطقه قرييبه": 1797011501,
   "للاتحادد": 1797011501,
   "منطقه": 1797011501,
-  "قرييبه": 1797011501
+  "قرييبه": 1797011501,
+  "جماهير الاتحاد": 1797011811,
+  "جماهير": 1797011811
  },
  "match_glossary": {
   "Los Blancos": 1796855835.9902906,
@@ -942,7 +942,7 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797011505.8538125,
+  "Al-Ittihad": 1797011849.934103,
   "Al-Ahli": 1797011213.1145296,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
@@ -955,10 +955,9 @@
   "Fares Awad": 1797010302.0024037,
   "Ivan Toney": 1797011213.1145296,
   "Early Al-Ahli": 1797011213.1145296,
-  "Fares Abdi": 1797011527.5043218
+  "Fares Abdi": 1797011849.934103
  },
  "parent_en": {
-  "395582": "Juventus double their lead against Juventus  • Nicolás González scored the second goal for Juventus in the 7th minute, making it 2-0.",
   "395583": "Crystal Palace trail Jagiellonia Białystok  • Jagiellonia Białystok scored their first goal against Crystal Palace to make it 0-1, scored by",
   "395584": "Crystal Palace take 1-0 lead over Jagiellonia Białystok  ⚽ Jørgen Strand Larsen scored in the 16th minute, assisted by Quinten Timber.",
   "395585": "Jagiellonia Białystok level against Crystal Palace  ⚽ Ousmane Camara scored the first goal for Jagiellonia Białystok, assisted by Kamil Jóźw",
@@ -1157,15 +1156,10 @@
   "395810": "Replay",
   "395811": "Al-Ittihad win a dangerous free-kick",
   "395812": "The ball hit the wall",
-  "395813": "Mendy denies Fares Abdi  • Fares Abdi unleashed a dangerous shot, but Mendy made the save."
+  "395813": "Mendy denies Fares Abdi  • Fares Abdi unleashed a dangerous shot, but Mendy made the save.",
+  "395814": "Fares Abdi leads Al-Ittihad fans"
  },
  "sent_recent": {
-  "395586": {
-   "msg_id": 18843,
-   "is_media": true,
-   "src_hash": "8034191b00b3",
-   "body_hash": "6f9886a55002"
-  },
   "395587": {
    "msg_id": 18844,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "7255a3fafd17",
    "body_hash": "cc23f4369a90"
+  },
+  "395814": {
+   "msg_id": 19066,
+   "is_media": true,
+   "src_hash": "e1dc250b186b",
+   "body_hash": "544c500d3c3b"
   }
  },
  "daily_clubs": {
