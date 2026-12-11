@@ -1,8 +1,6 @@
 {
- "offside": 395753,
+ "offside": 395754,
  "seen": [
-  "8034191b00b3",
-  "6f9886a55002",
   "d7a2028d00a6",
   "c3926a29fd9c",
   "a35ec2add81b",
@@ -300,13 +298,14 @@
   "46a11701b1be",
   "97714f5ba25c",
   "a2204d00f476",
-  "4a40749b8e88"
+  "4a40749b8e88",
+  "82b2276ce460",
+  "625095e2f3bd"
  ],
  "seo_msg": 18989,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395526": 18780,
   "395527": 18781,
   "395528": 18782,
   "395529": 18785,
@@ -505,7 +504,8 @@
   "395750": 19001,
   "395751": 19002,
   "395752": 19003,
-  "395753": 19004
+  "395753": 19004,
+  "395754": 19005
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "افونسو مويرا": 1796940708,
-  "ياسين العياري": 1796937420,
-  "باسكال غروس": 1796937420,
-  "ياسين": 1796937420,
   "العياري": 1796937420,
   "باسكال": 1796937420,
   "ياسيين العيااري": 1796937407,
@@ -700,7 +696,7 @@
   "المقدمه لبيعه": 1796980901,
   "تشكيله": 1796986008,
   "الرسميه": 1796986008,
-  "الفتح": 1796991391,
+  "الفتح": 1796991687,
   "لاعب شهر": 1796986905,
   "البريميرليغ بشكل": 1796986905,
   "نوفمبر": 1796986905,
@@ -753,10 +749,13 @@
   "ماتيو": 1796991391,
   "ريتيغي": 1796991391,
   "ناتشو فيرنانديز": 1796991391,
-  "ناتشو": 1796991391
+  "ناتشو": 1796991391,
+  "التععاددل الفتح": 1796991687,
+  "مراد باتنا": 1796991687,
+  "التععاددل": 1796991687,
+  "باتنا": 1796991687
  },
  "match_glossary": {
-  "Dean Huijsen": 1796863889.8686838,
   "Jurriën Timber": 1796850794.7057257,
   "Ezri Konsa": 1796850719.7304103,
   "Bruno Guimarães": 1796852916.5446112,
@@ -940,8 +939,8 @@
   "Michael Olise": 1796980623.8173661,
   "Sunday's Bayern Munich": 1796980623.8173661,
   "Rayan Aït-Nouri": 1796980909.6482604,
-  "Al-Qadsiah": 1796991418.603278,
-  "Al-Fateh": 1796991418.603278,
+  "Al-Qadsiah": 1796991690.3418713,
+  "Al-Fateh": 1796991690.3418713,
   "Official Al-Qadsiah": 1796986014.9824884,
   "Premier League Player": 1796986917.3816237,
   "Ryan Gravenberch": 1796988094.715409,
@@ -955,10 +954,10 @@
   "Real Madrid's": 1796990201.5674868,
   "Khaled Al-Teris": 1796990194.3527782,
   "Mateo Retegui": 1796991418.603278,
-  "Nacho Fernández": 1796991418.603278
+  "Nacho Fernández": 1796991418.603278,
+  "Mourad Batna": 1796991690.3418713
  },
  "parent_en": {
-  "395525": "José Mourinho confirms Vinícius selection  • José Mourinho stated that Vinícius will play in the upcoming match against Osasuna.",
   "395526": "José Mourinho backs Vinícius Júnior",
   "395527": "José Mourinho explains Vinícius decision  • José Mourinho explains that he kept Vinícius on the bench because he wanted to avoid making chan",
   "395528": "Viktor Gyökeres shines in the Champions League for Arsenal  • Viktor Gyökeres has contributed 11 goals in 19 Champions League appearances fo",
@@ -1157,15 +1156,10 @@
   "395750": "Local referee crew appointed for the Gulf derby  • Khaled Al-Teris has been named as the main referee to officiate the Gulf derby.",
   "395751": "Rodrygo back in training for Real Madrid  • Rodrygo took part in the start of Real Madrid's training session today.",
   "395752": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring to make it 1-0 for Al-Qadsiah against Al-Fateh.",
-  "395753": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring for Al-Qadsiah in the 27th minute, assisted by Nacho Fernández"
+  "395753": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring for Al-Qadsiah in the 27th minute, assisted by Nacho Fernández",
+  "395754": "Al-Fateh and Al-Qadsiah draw  • Mourad Batna scored for Al-Fateh in a 1-1 draw against Al-Qadsiah."
  },
  "sent_recent": {
-  "395526": {
-   "msg_id": 18780,
-   "is_media": true,
-   "src_hash": "a123e60b756f",
-   "body_hash": "1845707c237b"
-  },
   "395527": {
    "msg_id": 18781,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "a2204d00f476",
    "body_hash": "4a40749b8e88"
+  },
+  "395754": {
+   "msg_id": 19005,
+   "is_media": false,
+   "src_hash": "82b2276ce460",
+   "body_hash": "625095e2f3bd"
   }
  },
  "daily_clubs": {
