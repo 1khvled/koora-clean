@@ -1,8 +1,6 @@
 {
- "offside": 395741,
+ "offside": 395748,
  "seen": [
-  "7e61aada1725",
-  "0f3482843463",
   "e4f571d4f224",
   "f5f9262391eb",
   "071b41215d8b",
@@ -300,13 +298,14 @@
   "f8060dd228cf",
   "a04c76b5fe4c",
   "c04b2edbb447",
-  "0d3b812aaf59"
+  "0d3b812aaf59",
+  "035c1d2b9a22",
+  "c05217768a86"
  ],
  "seo_msg": 18989,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395520": 18774,
   "395521": 18775,
   "395522": 18776,
   "395523": 18777,
@@ -505,7 +504,8 @@
   "395738": 18995,
   "395739": 18996,
   "395740": 18997,
-  "395741": 18998
+  "395741": 18998,
+  "395748": 18999
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 14
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 30
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "جول\r\n\r\nالثالث": 1796935332,
-  "فرانشيسكو كاماردا": 1796935647,
-  "فرانشيسكو": 1796935647,
-  "اميين عدليي": 1796935630,
-  "اميين": 1796935630,
   "عدليي": 1796935630,
   "دوري الموتمرات": 1796939797,
   "الموتمرات": 1796935985,
@@ -628,7 +623,7 @@
   "يضيع الهاتريك": 1796939198,
   "وهدف محقق": 1796939198,
   "الهاتريك": 1796939198,
-  "الجوله الخامسه": 1796943385,
+  "الجوله الخامسه": 1796989327,
   "ياسين عياري": 1796939797,
   "فيليب بريبسل": 1796940133,
   "غاريل كوانساه": 1796940389,
@@ -753,11 +748,14 @@
   "عليه بعد": 1796988709,
   "قليل امام": 1796988709,
   "الجديد": 1796988709,
-  "استاد": 1796988709
+  "استاد": 1796988709,
+  "بدايه المباراه": 1796989327,
+  "جعفر الصليح": 1796989327,
+  "بدايه": 1796989327,
+  "المباراه": 1796989327,
+  "الجوله": 1796989327
  },
  "match_glossary": {
-  "Late Real Madrid": 1796849574.2764173,
-  "Souriba Diaw": 1796853513.0754828,
   "Didi Mamarco": 1796849512.6728225,
   "Myles Lewis-Skelly": 1796853856.8405635,
   "Viktor Gyökeres": 1796857018.5673952,
@@ -948,17 +946,18 @@
   "Michael Olise": 1796980623.8173661,
   "Sunday's Bayern Munich": 1796980623.8173661,
   "Rayan Aït-Nouri": 1796980909.6482604,
-  "Al-Qadsiah": 1796988716.8560748,
-  "Al-Fateh": 1796988716.8560748,
+  "Al-Qadsiah": 1796989331.3203373,
+  "Al-Fateh": 1796989331.3203373,
   "Official Al-Qadsiah": 1796986014.9824884,
   "Premier League Player": 1796986917.3816237,
   "Ryan Gravenberch": 1796988094.715409,
   "Joe Gomez": 1796988388.258533,
   "Ronald Araújo": 1796988388.258533,
-  "Aramco Stadium": 1796988716.8560748
+  "Aramco Stadium": 1796989331.3203373,
+  "Saudi Roshan League": 1796989331.3203373,
+  "Jaafar Al-Saleh": 1796989331.3203373
  },
  "parent_en": {
-  "395519": "José Mourinho deflects praise after win  • José Mourinho rejected any credit for the victory, insisting the players deserve all the praise. ",
   "395520": "José Mourinho extends Arsenal winning record  • José Mourinho secured his 13th career win against Arsenal, matching his personal best record",
   "395521": "Jude Bellingham sets sights on silverware  • Jude Bellingham stated that after two trophyeleess years, they want to return Real Madrid to th",
   "395522": "José Mourinho defends Vinícius  • José Mourinho rejected the claim that Real Madrid are better off without Vinícius.",
@@ -1157,15 +1156,10 @@
   "395738": "Andoni Iraola injury update on Virgil van Dijk and Ryan Gravenberch  • Andoni Iraola confirmed that Virgil van Dijk missed Thursday training",
   "395739": "Andoni Iraola reflects on chances and control  • Andoni Iraola stated that control means creating better chances to win. • He noted his side",
   "395740": "Andoni Iraola praises defensive versatility of Joe Gomez and Ronald Araújo  • Andoni Iraola highlighted the ability of Joe Gomez and Ronald ",
-  "395741": "Al-Qadsiah new stadium ready for Al-Fateh clash  • Al-Qadsiah prepare to host Al-Fateh at their new home ground, the Aramco Stadium."
+  "395741": "Al-Qadsiah new stadium ready for Al-Fateh clash  • Al-Qadsiah prepare to host Al-Fateh at their new home ground, the Aramco Stadium.",
+  "395748": "Al-Qadsiah vs Al-Fateh kick off in Saudi Roshan League  • Match starts in Aramco Stadium. • Broadcast on Channel 8 2. • Commentator: Jaafar "
  },
  "sent_recent": {
-  "395520": {
-   "msg_id": 18774,
-   "is_media": true,
-   "src_hash": "1a1ba39a1be2",
-   "body_hash": "93bea8b45fae"
-  },
   "395521": {
    "msg_id": 18775,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c04b2edbb447",
    "body_hash": "0d3b812aaf59"
+  },
+  "395748": {
+   "msg_id": 18999,
+   "is_media": false,
+   "src_hash": "035c1d2b9a22",
+   "body_hash": "c05217768a86"
   }
  },
  "daily_clubs": {
