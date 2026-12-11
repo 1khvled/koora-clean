@@ -1,10 +1,6 @@
 {
- "offside": 395754,
+ "offside": 395756,
  "seen": [
-  "d7a2028d00a6",
-  "c3926a29fd9c",
-  "a35ec2add81b",
-  "b159025aadf6",
   "4178bdb08350",
   "2fe4d27158b2",
   "22528ddb4979",
@@ -300,14 +296,16 @@
   "a2204d00f476",
   "4a40749b8e88",
   "82b2276ce460",
-  "625095e2f3bd"
+  "625095e2f3bd",
+  "3e308f99eec9",
+  "1dee66906096",
+  "087f5f8cedf0",
+  "8d5bed8b022a"
  ],
  "seo_msg": 18989,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395527": 18781,
-  "395528": 18782,
   "395529": 18785,
   "395530": 18786,
   "395531": 18787,
@@ -505,7 +503,9 @@
   "395751": 19002,
   "395752": 19003,
   "395753": 19004,
-  "395754": 19005
+  "395754": 19005,
+  "395755": 19006,
+  "395756": 19007
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "العياري": 1796937420,
-  "باسكال": 1796937420,
-  "ياسيين العيااري": 1796937407,
-  "اسيسست غرووس": 1796937407,
-  "ياسيين": 1796937407,
   "العيااري": 1796937407,
   "غرووس": 1796937407,
   "الثالث فيكتورياا": 1796938013,
@@ -753,7 +748,12 @@
   "التععاددل الفتح": 1796991687,
   "مراد باتنا": 1796991687,
   "التععاددل": 1796991687,
-  "باتنا": 1796991687
+  "باتنا": 1796991687,
+  "مرراجععه": 1796991987,
+  "بعدد مرراجععه": 1796991987,
+  "يحتسسب الهددف": 1796991987,
+  "يحتسسب": 1796991987,
+  "الهددف": 1796991987
  },
  "match_glossary": {
   "Jurriën Timber": 1796850794.7057257,
@@ -958,8 +958,6 @@
   "Mourad Batna": 1796991690.3418713
  },
  "parent_en": {
-  "395526": "José Mourinho backs Vinícius Júnior",
-  "395527": "José Mourinho explains Vinícius decision  • José Mourinho explains that he kept Vinícius on the bench because he wanted to avoid making chan",
   "395528": "Viktor Gyökeres shines in the Champions League for Arsenal  • Viktor Gyökeres has contributed 11 goals in 19 Champions League appearances fo",
   "395529": "Mikel Arteta reacts to defeat against Real Madrid  • Mikel Arteta admitted that while Real Madrid deserved their win and he congratulated th",
   "395530": "Mikel Arteta heaps praise on Mbappé  • Mikel Arteta stated that perhaps only one player in the world could pull off what Mbappé did for the ",
@@ -1157,21 +1155,11 @@
   "395751": "Rodrygo back in training for Real Madrid  • Rodrygo took part in the start of Real Madrid's training session today.",
   "395752": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring to make it 1-0 for Al-Qadsiah against Al-Fateh.",
   "395753": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring for Al-Qadsiah in the 27th minute, assisted by Nacho Fernández",
-  "395754": "Al-Fateh and Al-Qadsiah draw  • Mourad Batna scored for Al-Fateh in a 1-1 draw against Al-Qadsiah."
+  "395754": "Al-Fateh and Al-Qadsiah draw  • Mourad Batna scored for Al-Fateh in a 1-1 draw against Al-Qadsiah.",
+  "395755": "VAR review underway",
+  "395756": "Goal awarded after VAR check  • VAR review concludes and the goal stands."
  },
  "sent_recent": {
-  "395527": {
-   "msg_id": 18781,
-   "is_media": true,
-   "src_hash": "75f8446fc72f",
-   "body_hash": "5fe0c6c7e410"
-  },
-  "395528": {
-   "msg_id": 18782,
-   "is_media": true,
-   "src_hash": "a78e8595a336",
-   "body_hash": "a42d29207375"
-  },
   "395529": {
    "msg_id": 18785,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "82b2276ce460",
    "body_hash": "625095e2f3bd"
+  },
+  "395755": {
+   "msg_id": 19006,
+   "is_media": false,
+   "src_hash": "3e308f99eec9",
+   "body_hash": "1dee66906096"
+  },
+  "395756": {
+   "msg_id": 19007,
+   "is_media": false,
+   "src_hash": "087f5f8cedf0",
+   "body_hash": "8d5bed8b022a"
   }
  },
  "daily_clubs": {
