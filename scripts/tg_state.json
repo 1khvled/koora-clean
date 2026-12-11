@@ -1,8 +1,6 @@
 {
- "offside": 395751,
+ "offside": 395752,
  "seen": [
-  "7398fc925b0d",
-  "3a314e3e5db7",
   "badee26cd6f7",
   "2f5adaa8ccb8",
   "8034191b00b3",
@@ -300,13 +298,14 @@
   "50014df1fbe4",
   "fb4a309e2a26",
   "06787190a2b1",
-  "ca5896b54198"
+  "ca5896b54198",
+  "46a11701b1be",
+  "97714f5ba25c"
  ],
  "seo_msg": 18989,
  "last_promo": 1796949091.057349,
  "post_retry": {},
  "msgmap": {
-  "395524": 18778,
   "395525": 18779,
   "395526": 18780,
   "395527": 18781,
@@ -505,7 +504,8 @@
   "395748": 18999,
   "395749": 19000,
   "395750": 19001,
-  "395751": 19002
+  "395751": 19002,
+  "395752": 19003
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796949091.057349,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بريبسلل": 1796936925,
-  "وليد الركراكي": 1796936918,
-  "نادي رين": 1796936918,
   "الركراكي": 1796936918,
   "مدربا": 1796936918,
   "افونسو مويرا": 1796940708,
@@ -705,7 +702,7 @@
   "المقدمه لبيعه": 1796980901,
   "تشكيله": 1796986008,
   "الرسميه": 1796986008,
-  "الفتح": 1796986008,
+  "الفتح": 1796991088,
   "لاعب شهر": 1796986905,
   "البريميرليغ بشكل": 1796986905,
   "نوفمبر": 1796986905,
@@ -753,10 +750,12 @@
   "بقياده خالد": 1796990190,
   "الطريس حكم": 1796990190,
   "الساحه لقياده": 1796990190,
-  "ديربي البحر": 1796990190
+  "ديربي البحر": 1796990190,
+  "ماتيو ريتيغي": 1796991088,
+  "ماتيو": 1796991088,
+  "ريتيغي": 1796991088
  },
  "match_glossary": {
-  "Cristiano Ronaldo": 1796910714.263337,
   "Jude Bellingham": 1796856699.921022,
   "Dean Huijsen": 1796863889.8686838,
   "Jurriën Timber": 1796850794.7057257,
@@ -942,8 +941,8 @@
   "Michael Olise": 1796980623.8173661,
   "Sunday's Bayern Munich": 1796980623.8173661,
   "Rayan Aït-Nouri": 1796980909.6482604,
-  "Al-Qadsiah": 1796989331.3203373,
-  "Al-Fateh": 1796989331.3203373,
+  "Al-Qadsiah": 1796991091.536836,
+  "Al-Fateh": 1796991091.536836,
   "Official Al-Qadsiah": 1796986014.9824884,
   "Premier League Player": 1796986917.3816237,
   "Ryan Gravenberch": 1796988094.715409,
@@ -955,10 +954,10 @@
   "Daniel Farke": 1796989898.197545,
   "Premier League Manager": 1796989898.197545,
   "Real Madrid's": 1796990201.5674868,
-  "Khaled Al-Teris": 1796990194.3527782
+  "Khaled Al-Teris": 1796990194.3527782,
+  "Mateo Retegui": 1796991091.536836
  },
  "parent_en": {
-  "395523": "José Mourinho recalls historic Arsenal thrashing  • José Mourinho highlighted his Chelsea side's 6-0 win over Arsenal as Arsène Wenger's 100",
   "395524": "José Mourinho rejects turning point talk  • José Mourinho questioned the premise, pointing out his side has won 12 of their last 14 matches.",
   "395525": "José Mourinho confirms Vinícius selection  • José Mourinho stated that Vinícius will play in the upcoming match against Osasuna.",
   "395526": "José Mourinho backs Vinícius Júnior",
@@ -1157,15 +1156,10 @@
   "395748": "Al-Qadsiah vs Al-Fateh kick off in Saudi Roshan League  • Match starts in Aramco Stadium. • Broadcast on Channel 8 2. • Commentator: Jaafar ",
   "395749": "Daniel Farke wins Premier League Manager of the Month",
   "395750": "Local referee crew appointed for the Gulf derby  • Khaled Al-Teris has been named as the main referee to officiate the Gulf derby.",
-  "395751": "Rodrygo back in training for Real Madrid  • Rodrygo took part in the start of Real Madrid's training session today."
+  "395751": "Rodrygo back in training for Real Madrid  • Rodrygo took part in the start of Real Madrid's training session today.",
+  "395752": "Al-Qadsiah take the lead against Al-Fateh  • Mateo Retegui opened the scoring to make it 1-0 for Al-Qadsiah against Al-Fateh."
  },
  "sent_recent": {
-  "395524": {
-   "msg_id": 18778,
-   "is_media": true,
-   "src_hash": "a28feb72215c",
-   "body_hash": "faed4fb40036"
-  },
   "395525": {
    "msg_id": 18779,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "06787190a2b1",
    "body_hash": "ca5896b54198"
+  },
+  "395752": {
+   "msg_id": 19003,
+   "is_media": false,
+   "src_hash": "46a11701b1be",
+   "body_hash": "97714f5ba25c"
   }
  },
  "daily_clubs": {
