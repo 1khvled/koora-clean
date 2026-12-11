@@ -1,14 +1,6 @@
 {
- "offside": 395774,
+ "offside": 395778,
  "seen": [
-  "7eccbada18ea",
-  "4ae7848af21e",
-  "1c5aac551a1e",
-  "2955f81a11fc",
-  "8269d776b849",
-  "982237bcbef8",
-  "c6544ac14faa",
-  "b6337e97ef07",
   "1b83554ac18b",
   "a85fe3738a2b",
   "43cf425159af",
@@ -300,16 +292,20 @@
   "886cabd07444",
   "82d20a608d59",
   "0f83fff624b3",
-  "bc6a23c86dae"
+  "bc6a23c86dae",
+  "ce0a8fd7d92f",
+  "78add2c2e27d",
+  "cd2ef06e9d47",
+  "22aab68c5a41",
+  "81442093b0b7",
+  "b320b41f02e5",
+  "c4120f5bb5fd",
+  "89a81a58677d"
  ],
- "seo_msg": 19011,
+ "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395548": 18803,
-  "395549": 18807,
-  "395550": 18808,
-  "395551": 18809,
   "395552": 18811,
   "395553": 18812,
   "395554": 18813,
@@ -505,7 +501,11 @@
   "395771": 19024,
   "395772": 19025,
   "395773": 19026,
-  "395774": 19027
+  "395774": 19027,
+  "395775": 19028,
+  "395776": 19029,
+  "395777": 19030,
+  "395778": 19031
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 47,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "غاريل كوانساه": 1796940389,
-  "غاريل": 1796940389,
-  "كوانساه": 1796940389,
-  "الثالث باير": 1796940094,
-  "الثالث": 1796940373,
-  "كووانساه": 1796940377,
-  "اليكس غارسيا": 1796940389,
-  "اليكس": 1796940389,
-  "الراابع باير": 1796940377,
-  "كووانساه ثنايييه": 1796940377,
-  "اسيسست الييكس": 1796940377,
-  "الرابع": 1796940700,
   "المسابقات الاوروبيه": 1796940996,
   "هذا الاسبوع": 1796940996,
   "انديه": 1796940996,
@@ -731,7 +719,7 @@
   "الخامسه": 1796996525,
   "نهايه المباراه": 1796996515,
   "تشكيله الهلال": 1796996901,
-  "الهلال": 1797001720,
+  "الهلال": 1797003102,
   "يان ديوماندي": 1796998897,
   "ديوماندي": 1796998897,
   "منصه ثمانيه": 1797001045,
@@ -753,11 +741,21 @@
   "حامد الشنقيطي": 1797001712,
   "يتصدي لها": 1797001712,
   "يضيعها": 1797001712,
-  "الشنقيطي": 1797001712
+  "الشنقيطي": 1797001712,
+  "بيان طبي": 1797003200,
+  "تعرض اليكس": 1797003200,
+  "باينا للاصابه": 1797003200,
+  "بسبب اصابه": 1797003200,
+  "فخذه الايسر": 1797003200,
+  "تعرض لها": 1797003200,
+  "اعاده": 1797003141,
+  "ايكر كورتاغارينا": 1797003102,
+  "كورتاغارينا": 1797003102,
+  "انطوان لويك": 1797003102,
+  "انطوان": 1797003102,
+  "ايسومبا": 1797003102
  },
  "match_glossary": {
-  "Archie Brown": 1796853474.8658588,
-  "Andrija Bulatović": 1796853466.538716,
   "Massadio Haïdara": 1796853466.538716,
   "Borhca Saenz": 1796853455.2900343,
   "Late Porto": 1796853455.2900343,
@@ -907,7 +905,7 @@
   "André Onana": 1796942196.4765832,
   "UEFA Europa League": 1796943395.170436,
   "UEFA Europa Conference": 1796943389.6923456,
-  "Atlético Madrid": 1796944027.1809068,
+  "Atlético Madrid": 1797003205.3675644,
   "Real Betis": 1796944027.1809068,
   "Real Madrid": 1796990201.5674868,
   "Real Sociedad": 1796944027.1809068,
@@ -943,8 +941,8 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797001729.0134165,
-  "Al-Kholood": 1797001049.852363,
+  "Al-Hilal": 1797003136.8112495,
+  "Al-Kholood": 1797003195.9658043,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -955,13 +953,11 @@
   "The Dutch": 1797001770.850137,
   "Matteo Moretto": 1797001770.850137,
   "Rúben Neves": 1797001745.3751686,
-  "Hamed Al-Shanqiti": 1797001717.1568692
+  "Hamed Al-Shanqiti": 1797001717.1568692,
+  "Iker Undabarrena": 1797003136.8112495,
+  "Antoine Leogue Essomba": 1797003136.8112495
  },
  "parent_en": {
-  "395545": "Thierry Henry questions Kylian Mbappé over Real Madrid display  • Kylian Mbappé said that sometimes shots go in and sometimes they fly into ",
-  "395547": "Thierry Henry and Kylian Mbappé on expectations  🎤 Thierry Henry: \"We expect so much from Mbappé, including myself, that we sometimes forget",
-  "395548": "Real Madrid bus leaves Dean Huijsen behind at Emirates Stadium",
-  "395549": "Aston Villa tie down Unai Emery to long-term deal  • Aston Villa have officially announced that Spanish manager Unai Emery has signed a cont",
   "395550": "Dressing room tension at Bayern Munich  • Friction has emerged between Olise and several Bayern Munich teammates over his reactions to other",
   "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr",
   "395552": "Donyell Malen claims Serie A Player of the Month award",
@@ -1157,33 +1153,13 @@
   "395770": "Rúben Neves misses the penalty • Hamed Al-Shanqiti saved the shot.",
   "395771": "Al-Hilal penalty replay",
   "395772": "Rúben Neves misses a penalty",
-  "395774": "🚨🚨🚨 Breaking News 🚨🚨🚨  • Kevin De Bruyne accepts PSV's offer.   • The Dutch club is now in ongoing talks with Napoli to reach an agreement. "
+  "395774": "🚨🚨🚨 Breaking News 🚨🚨🚨  • Kevin De Bruyne accepts PSV's offer.   • The Dutch club is now in ongoing talks with Napoli to reach an agreement. ",
+  "395775": "Al-Kholood take the lead against Al-Hilal  • Iker Undabarrena scored the opening goal as Al-Kholood lead Al-Hilal 1-0.",
+  "395776": "Al-Kholood take the lead against Al-Hilal  ⚽️ Iker Undabarrena scored the opening goal for Al-Kholood in the 33rd minute, assisted by Antoin",
+  "395777": "Goal replay for Al-Kholood  • Goal replay for Al-Kholood.",
+  "395778": "Medical update from Atlético Madrid  • Atlético Madrid confirmed that Álex Baena sustained a left thigh muscle injury during the Champions L"
  },
  "sent_recent": {
-  "395548": {
-   "msg_id": 18803,
-   "is_media": true,
-   "src_hash": "492fc1192cb0",
-   "body_hash": "e80557917d77"
-  },
-  "395549": {
-   "msg_id": 18807,
-   "is_media": true,
-   "src_hash": "135c057ef2cd",
-   "body_hash": "79e22b3defbb"
-  },
-  "395550": {
-   "msg_id": 18808,
-   "is_media": true,
-   "src_hash": "e0bf64469590",
-   "body_hash": "4ad0162c61c5"
-  },
-  "395551": {
-   "msg_id": 18809,
-   "is_media": true,
-   "src_hash": "5beb708d8155",
-   "body_hash": "c225b4505291"
-  },
   "395552": {
    "msg_id": 18811,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "0f83fff624b3",
    "body_hash": "bc6a23c86dae"
+  },
+  "395775": {
+   "msg_id": 19028,
+   "is_media": false,
+   "src_hash": "ce0a8fd7d92f",
+   "body_hash": "78add2c2e27d"
+  },
+  "395776": {
+   "msg_id": 19029,
+   "is_media": true,
+   "src_hash": "cd2ef06e9d47",
+   "body_hash": "22aab68c5a41"
+  },
+  "395777": {
+   "msg_id": 19030,
+   "is_media": true,
+   "src_hash": "81442093b0b7",
+   "body_hash": "b320b41f02e5"
+  },
+  "395778": {
+   "msg_id": 19031,
+   "is_media": true,
+   "src_hash": "c4120f5bb5fd",
+   "body_hash": "89a81a58677d"
   }
  },
  "daily_clubs": {
