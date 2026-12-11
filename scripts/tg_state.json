@@ -1,10 +1,6 @@
 {
- "offside": 395780,
+ "offside": 395783,
  "seen": [
-  "31358dd6fc0a",
-  "8f4f9f028741",
-  "41126cd56a0a",
-  "4adbef9cf4b7",
   "970fe1438a08",
   "34c6d93b7c7c",
   "b285d816a6be",
@@ -300,14 +296,16 @@
   "89a81a58677d",
   "898e7832101c",
   "a79016979a7e",
-  "86bb3299e620"
+  "86bb3299e620",
+  "78b2963430d7",
+  "d223b6d6d12e",
+  "b7d2928fba17",
+  "4bf8acc688ac"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395553": 18812,
-  "395554": 18813,
   "395555": 18814,
   "395557": 18815,
   "395558": 18816,
@@ -505,7 +503,9 @@
   "395776": 19029,
   "395777": 19030,
   "395778": 19031,
-  "395779": 19034
+  "395779": 19034,
+  "395782": 19035,
+  "395783": 19036
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 41,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
+   "ok": 11,
    "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الممتاز": 1796953593,
-  "الفوز": 1796940996,
-  "المسابقات": 1796940996,
-  "حقق فريق": 1796941299,
-  "سته انتصارات": 1796941299,
-  "مختلف المسابقات": 1796941299,
-  "لاول مره": 1796941299,
   "منذ ربيع": 1796941299,
   "الروسونيري يفوز": 1796941299,
   "الرقم القياسي": 1796941625,
@@ -716,14 +709,14 @@
   "الخامسه": 1796996525,
   "نهايه المباراه": 1796996515,
   "تشكيله الهلال": 1796996901,
-  "الهلال": 1797003102,
+  "الهلال": 1797006101,
   "يان ديوماندي": 1796998897,
   "ديوماندي": 1796998897,
   "منصه ثمانيه": 1797001045,
   "سليمان الشريف": 1797001045,
   "للهلال \r\n\r\nتحصل": 1797001302,
   "عليها ثيو": 1797001302,
-  "للهلال": 1797001302,
+  "للهلال": 1797006091,
   "عليها": 1797001302,
   "هيرنانديز": 1797001302,
   "يوافق علي": 1797001766,
@@ -753,10 +746,16 @@
   "ايسومبا": 1797003102,
   "الجوله الخامسه": 1797004010,
   "ايكر كورتاخارينا": 1797004010,
-  "لويك ايسومبا": 1797004010
+  "لويك ايسومبا": 1797004010,
+  "التعادل الهلال": 1797006101,
+  "علامه الجزاء": 1797006101,
+  "التعادل": 1797006101,
+  "علامه": 1797006101,
+  "الجزاء": 1797006101,
+  "بعد لمسه": 1797006091,
+  "صوعان": 1797006091
  },
  "match_glossary": {
-  "Massadio Haïdara": 1796853466.538716,
   "Borhca Saenz": 1796853455.2900343,
   "Late Porto": 1796853455.2900343,
   "Max Dowman": 1796853953.798068,
@@ -865,7 +864,7 @@
   "Brilliant Brighton": 1796933878.6356888,
   "Hove Albion": 1796938653.0188234,
   "Kristoffer Kapong": 1796935978.422292,
-  "Ali Mohamed": 1796934109.9242318,
+  "Ali Mohamed": 1797006095.524779,
   "Afonso Moreira": 1796940715.0347524,
   "Patrik Chic": 1796935055.792936,
   "Francesco Camarda": 1796939811.7000632,
@@ -941,8 +940,8 @@
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
   "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797004016.073649,
-  "Al-Kholood": 1797004016.073649,
+  "Al-Hilal": 1797006101.9257665,
+  "Al-Kholood": 1797006101.9257665,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -955,11 +954,10 @@
   "Rúben Neves": 1797004016.073649,
   "Hamed Al-Shanqiti": 1797001717.1568692,
   "Iker Undabarrena": 1797004016.073649,
-  "Antoine Leogue Essomba": 1797004016.073649
+  "Antoine Leogue Essomba": 1797004016.073649,
+  "Ollie Watkins": 1797006101.9257665
  },
  "parent_en": {
-  "395551": "Barcelona back Frenkie de Jong for defensive role  • Barcelona's coaching staff have complete confidence in Frenkie de Jong to play at centr",
-  "395552": "Donyell Malen claims Serie A Player of the Month award",
   "395553": "Real Madrid win rate analysis with Vinícius Júnior  • Real Madrid boast a 100% win rate when Vinícius Júnior starts on the bench. • The win ",
   "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games",
   "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer",
@@ -1157,21 +1155,11 @@
   "395776": "Al-Kholood take the lead against Al-Hilal  ⚽️ Iker Undabarrena scored the opening goal for Al-Kholood in the 33rd minute, assisted by Antoin",
   "395777": "Goal replay for Al-Kholood  • Goal replay for Al-Kholood.",
   "395778": "Medical update from Atlético Madrid  • Atlético Madrid confirmed that Álex Baena sustained a left thigh muscle injury during the Champions L",
-  "395779": "Al-Kholood lead Al-Hilal 1-0 at halftime  ⚽ Iker Undabarrena scored, assisted by Antoine Leogue Essomba. • Rúben Neves missed a penalty."
+  "395779": "Al-Kholood lead Al-Hilal 1-0 at halftime  ⚽ Iker Undabarrena scored, assisted by Antoine Leogue Essomba. • Rúben Neves missed a penalty.",
+  "395782": "Penalty for Al-Hilal against Al-Kholood  • Penalty awarded to Al-Hilal following a handball by Ali Mohamed.",
+  "395783": "Al-Hilal and Al-Kholood draw  • Ollie Watkins scored from the penalty spot to make it 1-1 between Al-Hilal and Al-Kholood."
  },
  "sent_recent": {
-  "395553": {
-   "msg_id": 18812,
-   "is_media": true,
-   "src_hash": "80c2ece3d6ac",
-   "body_hash": "91b812fba4d9"
-  },
-  "395554": {
-   "msg_id": 18813,
-   "is_media": true,
-   "src_hash": "58e2e40abe0c",
-   "body_hash": "8d7c1b868fae"
-  },
   "395555": {
    "msg_id": 18814,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "a79016979a7e",
    "body_hash": "86bb3299e620"
+  },
+  "395782": {
+   "msg_id": 19035,
+   "is_media": false,
+   "src_hash": "78b2963430d7",
+   "body_hash": "d223b6d6d12e"
+  },
+  "395783": {
+   "msg_id": 19036,
+   "is_media": false,
+   "src_hash": "b7d2928fba17",
+   "body_hash": "4bf8acc688ac"
   }
  },
  "daily_clubs": {
