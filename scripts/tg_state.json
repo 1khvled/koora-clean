@@ -1,9 +1,6 @@
 {
- "offside": 395765,
+ "offside": 395766,
  "seen": [
-  "1f27f2ac712c",
-  "d6613c723fd1",
-  "d4c92ceb5d5d",
   "466258a9eeb3",
   "f9aedd4ac075",
   "35483d4be59e",
@@ -300,13 +297,15 @@
   "8f0bd6e75559",
   "d19c8b807524",
   "94307753afd7",
-  "49a623848976"
+  "49a623848976",
+  "973fd7a4a09d",
+  "555c252c430a",
+  "ff28a047d305"
  ],
  "seo_msg": 19011,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395537": 18793,
   "395538": 18794,
   "395539": 18795,
   "395540": 18796,
@@ -505,7 +504,8 @@
   "395762": 19015,
   "395763": 19016,
   "395764": 19017,
-  "395765": 19018
+  "395765": 19018,
+  "395766": 19019
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كريستياان": 1796938427,
-  "توبياش باليتشاك": 1796938302,
   "ماتي فيدرا": 1796938302,
   "توبياش": 1796938302,
   "باليتشاك": 1796938302,
@@ -670,8 +668,8 @@
   "وسيكون مستعدا": 1796980901,
   "لدراسه العروض": 1796980901,
   "المقدمه لبيعه": 1796980901,
-  "تشكيله": 1796986008,
-  "الرسميه": 1796986008,
+  "تشكيله": 1796996901,
+  "الرسميه": 1796996901,
   "الفتح": 1796996198,
   "لاعب شهر": 1796986905,
   "البريميرليغ بشكل": 1796986905,
@@ -753,11 +751,11 @@
   "مباريات": 1796996525,
   "السادسه": 1796996187,
   "الخامسه": 1796996525,
-  "نهايه المباراه": 1796996515
+  "نهايه المباراه": 1796996515,
+  "تشكيله الهلال": 1796996901,
+  "الهلال": 1796996901
  },
  "match_glossary": {
-  "Bradley Barcola": 1796851484.000791,
-  "Marin Ljubičić": 1796851440.8093522,
   "Ozan Tufan": 1796851440.8093522,
   "Samuel Adeniran": 1796853474.8658588,
   "Robert Ljubičić": 1796853474.8658588,
@@ -955,10 +953,11 @@
   "Premier League Goal": 1796994985.2590067,
   "Mohammed Al-Qahtani": 1796996239.4065375,
   "Abdullah Al-Salem": 1796996239.4065375,
-  "Roshn Saudi League": 1796996522.1048648
+  "Roshn Saudi League": 1796996522.1048648,
+  "Al-Hilal": 1796996908.8822846,
+  "Al-Kholood": 1796996908.8822846
  },
  "parent_en": {
-  "395536": "Andoni Iraola expresses frustration over unfair result  • Andoni Iraola admitted he was very frustrated when the equalizer went in and even ",
   "395537": "Iraola explains van Dijk absence  • Andoni Iraola explained that van Dijk finished the Chelsea match with some pain, had a slightly swollen ",
   "395538": "Andoni Iraola rues harsh defeat  • Andoni Iraola admitted the defeat is tough to take and insisted his side deserved to win, calling the res",
   "395539": "Martin Ødegaard reflects on strong league and European positions  • Martin Ødegaard stated that the team remains top of the Premier League a",
@@ -1157,15 +1156,10 @@
   "395762": "Commentators announced for matchday 16 in La Liga",
   "395763": "Al-Qadsiah take late lead against Al-Fateh  • Mohammed Al-Qahtani scored the second goal for Al-Qadsiah against Al-Fateh in the 90th minute,",
   "395764": "Al-Qadsiah edge Al-Fateh in Roshn Saudi League  • Al-Qadsiah beat Al-Fateh 2-1 in round 15 of the Saudi Roshan League • Matteo Retegui score",
-  "395765": "Premier League matchday 15 commentators announced"
+  "395765": "Premier League matchday 15 commentators announced",
+  "395766": "Al-Hilal starting XI against Al-Kholood  • Al-Hilal announced their official starting lineup to face Al-Kholood."
  },
  "sent_recent": {
-  "395537": {
-   "msg_id": 18793,
-   "is_media": true,
-   "src_hash": "f95bfd08e5c3",
-   "body_hash": "8126c3458d5b"
-  },
   "395538": {
    "msg_id": 18794,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "94307753afd7",
    "body_hash": "49a623848976"
+  },
+  "395766": {
+   "msg_id": 19019,
+   "is_media": true,
+   "src_hash": "555c252c430a",
+   "body_hash": "ff28a047d305"
   }
  },
  "daily_clubs": {
