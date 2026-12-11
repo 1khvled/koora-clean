@@ -1,20 +1,6 @@
 {
- "offside": 395862,
+ "offside": 395871,
  "seen": [
-  "68ac9da62af0",
-  "adf060b5bcd4",
-  "04e03ab15cfd",
-  "df6041165686",
-  "d0a279bcb7c8",
-  "d3e34d76b79d",
-  "0d846d5b4ac1",
-  "6e9a73a36913",
-  "78f792407426",
-  "707b86b30212",
-  "30fd5d5751f1",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "d4a345d99798",
   "86fe07021100",
   "91b8bf000795",
   "876f070b3eb1",
@@ -300,20 +286,26 @@
   "775157dcc937",
   "0dc5d2fe1e95",
   "75ddfdf7db7e",
-  "070cb7efc88b"
+  "070cb7efc88b",
+  "e9053acf15d2",
+  "afeacca61c07",
+  "ad645ebc4600",
+  "bb6ee1c1825f",
+  "33d2242806a7",
+  "2115044458e4",
+  "9420593d0711",
+  "3234f83391d9",
+  "f748255e2692",
+  "776005a43ffc",
+  "8229f519004e",
+  "ff401e214740",
+  "f6f39a8120ed",
+  "a08b654a34e7"
  ],
  "seo_msg": 19103,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395633": 18890,
-  "395634": 18891,
-  "395635": 18892,
-  "395636": 18893,
-  "395637": 18894,
-  "395638": 18895,
-  "395639": 18896,
-  "395640": 18897,
   "395641": 18898,
   "395642": 18901,
   "395643": 18902,
@@ -505,7 +497,15 @@
   "395858": 19109,
   "395859": 19110,
   "395861": 19111,
-  "395862": 19112
+  "395862": 19112,
+  "395863": 19113,
+  "395864": 19114,
+  "395865": 19115,
+  "395866": 19116,
+  "395867": 19117,
+  "395868": 19118,
+  "395869": 19119,
+  "395871": 19120
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 15
+   "ok": 39,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 24,
-   "fail": 30
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 39
+   "ok": 16,
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 28
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
+   "ok": 13,
    "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,19 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يضيعها": 1797001712,
-  "الشنقيطي": 1797001712,
-  "بيان طبي": 1797003200,
-  "تعرض اليكس": 1797003200,
-  "باينا للاصابه": 1797003200,
-  "بسبب اصابه": 1797003200,
-  "فخذه الايسر": 1797003200,
-  "تعرض لها": 1797003200,
-  "اعاده": 1797007592,
-  "ايكر كورتاغارينا": 1797003102,
-  "كورتاغارينا": 1797003102,
-  "انطوان لويك": 1797003102,
-  "انطوان": 1797003102,
   "ايسومبا": 1797003102,
   "الجوله الخامسه": 1797013639,
   "ايكر كورتاخارينا": 1797008225,
@@ -591,7 +578,7 @@
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
   "الاتحاد": 1797016692,
-  "الاهلي": 1797016692,
+  "الاهلي": 1797017292,
   "لمواجهه ملقا": 1797007294,
   "قايمه": 1797007294,
   "لمواجهه": 1797007294,
@@ -656,7 +643,7 @@
   "عووار": 1797012569,
   "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797016869,
+  "انذاار": 1797017336,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -677,7 +664,7 @@
   "الاتحااد ولكن": 1797013324,
   "تغطييه ديميراال": 1797013324,
   "التعاادل": 1797016685,
-  "الاتحااد": 1797016685,
+  "الاتحااد": 1797017341,
   "تصويبه مختار": 1797013285,
   "تصويبه": 1797013285,
   "مختار": 1797013285,
@@ -751,13 +738,24 @@
   "بيرخفين": 1797016692,
   "جول \r\n\r\nالتعاادل": 1797016685,
   "علامه الجزااء": 1797016685,
-  "الاهليي": 1797016685,
+  "الاهليي": 1797017341,
   "بيرغووين": 1797016685,
-  "للاتحاد": 1797016629
+  "للاتحاد": 1797017354,
+  "للاتحاد بداعي": 1797017354,
+  "بداعي": 1797017354,
+  "التسلل": 1797017354,
+  "سجله النصيريي": 1797017345,
+  "لكن تسلل": 1797017345,
+  "النصيريي": 1797017345,
+  "مهند الشنقيطي": 1797017336,
+  "الجوهره اتحاديه": 1797017246,
+  "الجوهره": 1797017246,
+  "اتحاديه": 1797017246,
+  "عاالي عالي": 1797017200,
+  "عاالي": 1797017200,
+  "اتحادي": 1797017200
  },
  "match_glossary": {
-  "Paul Scholes": 1796908423.0452783,
-  "Alessandro Bastoni": 1796910147.098442,
   "Nico Schlotterbeck": 1796910147.098442,
   "Fernando Polo": 1796910147.098442,
   "Al-Nassr": 1796910714.263337,
@@ -924,8 +922,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797016740.1463711,
-  "Al-Ahli": 1797016740.1463711,
+  "Al-Ittihad": 1797017389.0885746,
+  "Al-Ahli": 1797017341.697291,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -951,20 +949,15 @@
   "Edouard Mendy": 1797015688.090944,
   "Feras Al-Buraikan": 1797015386.3498595,
   "Ziad Al-Juhani": 1797015386.3498595,
-  "Youssef En-Nesyri": 1797016007.5515544,
+  "Youssef En-Nesyri": 1797017346.198182,
   "George Ilenikhena": 1797016007.5515544,
   "Ahmed Sharahili": 1797016002.9026418,
   "Dion Lopy": 1797016309.1704838,
-  "Steven Bergwijn": 1797016740.1463711
+  "Steven Bergwijn": 1797016740.1463711,
+  "Mohanad Al-Shanqeeti": 1797017336.8454187,
+  "The Jewel": 1797017283.7359657
  },
  "parent_en": {
-  "395623": "Celta Vigo goal replay",
-  "395624": "Penalty for Olympique Marseille",
-  "395625": "Olympique Marseille level with Celta Vigo  • Igor Paixão scored a penalty for the first goal of Olympique Marseille against Celta Vigo [1-1]",
-  "395626": "Olympique Marseille level against Celta Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille in the 74th minute to make it 1-1.",
-  "395627": "Replay",
-  "395628": "Juventus secure 5-0 win  • Randal Kolo Muani scored the 5th goal for Juventus to make it 5-0.",
-  "395629": "Jeff Ekhator assist  • Jeff Ekhator provided an assist.",
   "395630": "Juventus extend lead  • Randal Kolo Muani scored the fifth goal for Juventus in the 80th minute, assisted by Jeff Ekhator, making it 5-0",
   "395632": "Jeff Ekhator bags four goal contributions",
   "395633": "Juventus concede fifth goal  • Fifth Juventus against [1-5]",
@@ -1157,57 +1150,16 @@
   "395858": "Steven Bergwijn levels the score for Al-Ittihad  • ⚽️ Steven Bergwijn scored a penalty in the 80th minute to make it 1-1 for Al-Ittihad agai",
   "395859": "🔥🔥🔥🔥🔥🔥🔥🔥",
   "395861": "Wow, what a wonderful thing",
-  "395862": "Yellow card for Mendy"
+  "395862": "Yellow card for Mendy",
+  "395863": "Al‑Ittihad, go high 🔥",
+  "395864": "The Jewel of the Federation is on fire 🔥",
+  "395866": "Al-Ahli nearly score a second",
+  "395867": "Yellow card for Mohanad Al-Shanqeeti",
+  "395868": "Al-Ittihad double their lead against Al-Ahli  • Second goal: Al-Ittihad trail Al-Ahli 2-1",
+  "395869": "Youssef En-Nesyri goal ruled out  • Youssef En-Nesyri scored, but it was ruled out for offside.",
+  "395871": "Al-Ittihad goal disallowed  • Al-Ittihad had a goal ruled out for offside."
  },
  "sent_recent": {
-  "395633": {
-   "msg_id": 18890,
-   "is_media": false,
-   "src_hash": "e6cc2022106d",
-   "body_hash": "5bebea0158ce"
-  },
-  "395634": {
-   "msg_id": 18891,
-   "is_media": true,
-   "src_hash": "db97a61c19ea",
-   "body_hash": "a48ac9653158"
-  },
-  "395635": {
-   "msg_id": 18892,
-   "is_media": false,
-   "src_hash": "b44ffc370b60",
-   "body_hash": "5d1a4b06bc1a"
-  },
-  "395636": {
-   "msg_id": 18893,
-   "is_media": false,
-   "src_hash": "797276bdc868",
-   "body_hash": "d12b0ad8e3fe"
-  },
-  "395637": {
-   "msg_id": 18894,
-   "is_media": true,
-   "src_hash": "6243b810bfc1",
-   "body_hash": "542b71cb6161"
-  },
-  "395638": {
-   "msg_id": 18895,
-   "is_media": true,
-   "src_hash": "d20e938d8b31",
-   "body_hash": "ea641bffea58"
-  },
-  "395639": {
-   "msg_id": 18896,
-   "is_media": true,
-   "src_hash": "84339dc11743",
-   "body_hash": "d2ae258082ad"
-  },
-  "395640": {
-   "msg_id": 18897,
-   "is_media": true,
-   "src_hash": "7d9ddf3eecd3",
-   "body_hash": "162dad20c6d3"
-  },
   "395641": {
    "msg_id": 18898,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "75ddfdf7db7e",
    "body_hash": "070cb7efc88b"
+  },
+  "395863": {
+   "msg_id": 19113,
+   "is_media": true,
+   "src_hash": "e9053acf15d2",
+   "body_hash": "afeacca61c07"
+  },
+  "395864": {
+   "msg_id": 19114,
+   "is_media": true,
+   "src_hash": "ad645ebc4600",
+   "body_hash": "bb6ee1c1825f"
+  },
+  "395865": {
+   "msg_id": 19115,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395866": {
+   "msg_id": 19116,
+   "is_media": true,
+   "src_hash": "33d2242806a7",
+   "body_hash": "2115044458e4"
+  },
+  "395867": {
+   "msg_id": 19117,
+   "is_media": false,
+   "src_hash": "9420593d0711",
+   "body_hash": "3234f83391d9"
+  },
+  "395868": {
+   "msg_id": 19118,
+   "is_media": false,
+   "src_hash": "f748255e2692",
+   "body_hash": "776005a43ffc"
+  },
+  "395869": {
+   "msg_id": 19119,
+   "is_media": false,
+   "src_hash": "8229f519004e",
+   "body_hash": "ff401e214740"
+  },
+  "395871": {
+   "msg_id": 19120,
+   "is_media": true,
+   "src_hash": "f6f39a8120ed",
+   "body_hash": "a08b654a34e7"
   }
  },
  "daily_clubs": {
