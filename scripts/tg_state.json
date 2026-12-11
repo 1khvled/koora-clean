@@ -1,10 +1,6 @@
 {
- "offside": 395871,
+ "offside": 395875,
  "seen": [
-  "86fe07021100",
-  "91b8bf000795",
-  "876f070b3eb1",
-  "a863e2d3998e",
   "5bbb854b8240",
   "dde86024bf53",
   "f0b89d0a58a6",
@@ -300,16 +296,16 @@
   "8229f519004e",
   "ff401e214740",
   "f6f39a8120ed",
-  "a08b654a34e7"
+  "a08b654a34e7",
+  "5fbf68718516",
+  "22ee81b2c1c0",
+  "a0e9d33313fc",
+  "5cb84e2a3820"
  ],
- "seo_msg": 19103,
+ "seo_msg": 19125,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395641": 18898,
-  "395642": 18901,
-  "395643": 18902,
-  "395644": 18903,
   "395645": 18904,
   "395646": 18905,
   "395647": 18906,
@@ -505,7 +501,11 @@
   "395867": 19117,
   "395868": 19118,
   "395869": 19119,
-  "395871": 19120
+  "395871": 19120,
+  "395872": 19121,
+  "395873": 19122,
+  "395874": 19123,
+  "395875": 19124
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 14
+   "ok": 40,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 24,
+   "ok": 25,
    "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ايسومبا": 1797003102,
-  "الجوله الخامسه": 1797013639,
-  "ايكر كورتاخارينا": 1797008225,
   "لويك ايسومبا": 1797008225,
   "التعادل الهلال": 1797006101,
   "علامه الجزاء": 1797011038,
@@ -643,7 +640,7 @@
   "عووار": 1797012569,
   "تغطييه": 1797013324,
   "محمد سليمان": 1797012565,
-  "انذاار": 1797017336,
+  "انذاار": 1797017506,
   "سليمان": 1797012565,
   "باكور": 1797012565,
   "مرواان الصحفيي": 1797012983,
@@ -681,7 +678,7 @@
   "القدم": 1797013697,
   "كادت عوار": 1797013647,
   "قبل نهايه": 1797013647,
-  "الجوله": 1797013639,
+  "الجوله": 1797017515,
   "العابددي": 1797013589,
   "ادوارد ميندي": 1797015392,
   "ساقط علي": 1797015392,
@@ -717,7 +714,7 @@
   "وتصدي": 1797016017,
   "رايكوفيتش": 1797016017,
   "يوسف النصيري": 1797016006,
-  "النصيري": 1797016006,
+  "النصيري": 1797017506,
   "جورج الينيخينا": 1797016006,
   "تبديل": 1797016006,
   "الينيخينا": 1797016006,
@@ -733,7 +730,7 @@
   "ودفااع": 1797016304,
   "اتي ماشاء": 1797016809,
   "ماشاء": 1797016809,
-  "ستيفن بيرخفين": 1797016692,
+  "ستيفن بيرخفين": 1797017515,
   "ستيفن": 1797016692,
   "بيرخفين": 1797016692,
   "جول \r\n\r\nالتعاادل": 1797016685,
@@ -753,10 +750,12 @@
   "اتحاديه": 1797017246,
   "عاالي عالي": 1797017200,
   "عاالي": 1797017200,
-  "اتحادي": 1797017200
+  "اتحادي": 1797017200,
+  "نهايه ديربي": 1797017515,
+  "نهايه": 1797017515,
+  "ديربي": 1797017515
  },
  "match_glossary": {
-  "Nico Schlotterbeck": 1796910147.098442,
   "Fernando Polo": 1796910147.098442,
   "Al-Nassr": 1796910714.263337,
   "Joshua Kimmich's": 1796910724.8616,
@@ -922,8 +921,8 @@
   "Niclas Füllkrug": 1797006728.9609766,
   "Bundesliga Player": 1797006728.9609766,
   "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797017389.0885746,
-  "Al-Ahli": 1797017341.697291,
+  "Al-Ittihad": 1797017518.7217736,
+  "Al-Ahli": 1797017518.7217736,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -933,7 +932,7 @@
   "Al-Inma Stadium": 1797010302.0024037,
   "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
-  "Ivan Toney": 1797013643.1740222,
+  "Ivan Toney": 1797017518.7217736,
   "Early Al-Ahli": 1797011213.1145296,
   "Fares Abdi": 1797011849.934103,
   "Houssem Aouar": 1797013685.9162126,
@@ -949,17 +948,16 @@
   "Edouard Mendy": 1797015688.090944,
   "Feras Al-Buraikan": 1797015386.3498595,
   "Ziad Al-Juhani": 1797015386.3498595,
-  "Youssef En-Nesyri": 1797017346.198182,
+  "Youssef En-Nesyri": 1797017509.0568476,
   "George Ilenikhena": 1797016007.5515544,
   "Ahmed Sharahili": 1797016002.9026418,
   "Dion Lopy": 1797016309.1704838,
-  "Steven Bergwijn": 1797016740.1463711,
+  "Steven Bergwijn": 1797017518.7217736,
   "Mohanad Al-Shanqeeti": 1797017336.8454187,
-  "The Jewel": 1797017283.7359657
+  "The Jewel": 1797017283.7359657,
+  "Jeddah Derby": 1797017518.7217736
  },
  "parent_en": {
-  "395630": "Juventus extend lead  • Randal Kolo Muani scored the fifth goal for Juventus in the 80th minute, assisted by Jeff Ekhator, making it 5-0",
-  "395632": "Jeff Ekhator bags four goal contributions",
   "395633": "Juventus concede fifth goal  • Fifth Juventus against [1-5]",
   "395634": "Juventus concede late goal  • 87th minute: Juventus concede their first goal, making it 1-5.",
   "395635": "Trabzonspor double their lead  • Trabzonspor scored their second goal against Jablonec to make it 2-0.",
@@ -1157,33 +1155,11 @@
   "395867": "Yellow card for Mohanad Al-Shanqeeti",
   "395868": "Al-Ittihad double their lead against Al-Ahli  • Second goal: Al-Ittihad trail Al-Ahli 2-1",
   "395869": "Youssef En-Nesyri goal ruled out  • Youssef En-Nesyri scored, but it was ruled out for offside.",
-  "395871": "Al-Ittihad goal disallowed  • Al-Ittihad had a goal ruled out for offside."
+  "395871": "Al-Ittihad goal disallowed  • Al-Ittihad had a goal ruled out for offside.",
+  "395873": "Yellow card for Youssef En-Nesyri",
+  "395874": "Jeddah Derby ends in a stalemate  • Al-Ittihad 1-1 Al-Ahli • Steven Bergwijn scored a penalty for Al-Ittihad. • Ivan Toney scored a penalty "
  },
  "sent_recent": {
-  "395641": {
-   "msg_id": 18898,
-   "is_media": true,
-   "src_hash": "e0093e0fa22c",
-   "body_hash": "15ea71ea71b6"
-  },
-  "395642": {
-   "msg_id": 18901,
-   "is_media": false,
-   "src_hash": "c9e1ed307b00",
-   "body_hash": "93e76a970add"
-  },
-  "395643": {
-   "msg_id": 18902,
-   "is_media": false,
-   "src_hash": "dc94a6fe6d26",
-   "body_hash": "8e434afea17f"
-  },
-  "395644": {
-   "msg_id": 18903,
-   "is_media": false,
-   "src_hash": "f7e35be7ea5e",
-   "body_hash": "fef8d2350e10"
-  },
   "395645": {
    "msg_id": 18904,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "f6f39a8120ed",
    "body_hash": "a08b654a34e7"
+  },
+  "395872": {
+   "msg_id": 19121,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "395873": {
+   "msg_id": 19122,
+   "is_media": false,
+   "src_hash": "5fbf68718516",
+   "body_hash": "22ee81b2c1c0"
+  },
+  "395874": {
+   "msg_id": 19123,
+   "is_media": true,
+   "src_hash": "a0e9d33313fc",
+   "body_hash": "5cb84e2a3820"
+  },
+  "395875": {
+   "msg_id": 19124,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
