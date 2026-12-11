@@ -1,9 +1,6 @@
 {
- "offside": 395785,
+ "offside": 395786,
  "seen": [
-  "b285d816a6be",
-  "1274b8b9e408",
-  "3b60254dd402",
   "4f599bd628e3",
   "a53fc199fba9",
   "58058db56818",
@@ -300,13 +297,15 @@
   "b7d2928fba17",
   "4bf8acc688ac",
   "2209f4f66ce4",
-  "86808a0c8368"
+  "86808a0c8368",
+  "5260cb2eb5bd",
+  "361dcc2f7aa6",
+  "eb477660ba34"
  ],
  "seo_msg": 19032,
  "last_promo": 1796992376.477864,
  "post_retry": {},
  "msgmap": {
-  "395557": 18815,
   "395558": 18816,
   "395559": 18817,
   "395560": 18818,
@@ -505,7 +504,8 @@
   "395779": 19034,
   "395782": 19035,
   "395783": 19036,
-  "395784": 19037
+  "395784": 19037,
+  "395786": 19038
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1796992376.477864,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261211",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 12
+   "ok": 43,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 30
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
+   "ok": 27,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "منذ ربيع": 1796941299,
-  "الروسونيري يفوز": 1796941299,
-  "الرقم القياسي": 1796941625,
-  "باستقباله هدفا": 1796941625,
-  "واحدا فقط": 1796942191,
-  "وهو رقم": 1796941625,
   "قبل سوي": 1796941625,
   "دينامو زغرب": 1796941625,
   "كروبي رابع": 1796941902,
@@ -753,11 +747,15 @@
   "علامه": 1797006101,
   "الجزاء": 1797006101,
   "بعد لمسه": 1797006091,
-  "صوعان": 1797006091
+  "صوعان": 1797006091,
+  "نيكلاس فولكروغ": 1797006723,
+  "لاعب الشهر": 1797006723,
+  "لشهر نوفمبر": 1797006723,
+  "يحصل علي": 1797006723,
+  "الجايزه للمره": 1797006723,
+  "الثانيه هذا": 1797006723
  },
  "match_glossary": {
-  "Borhca Saenz": 1796853455.2900343,
-  "Late Porto": 1796853455.2900343,
   "Max Dowman": 1796853953.798068,
   "Ricardo Pepi": 1796853899.3493428,
   "David Raya": 1796853891.2689435,
@@ -955,10 +953,11 @@
   "Hamed Al-Shanqiti": 1797001717.1568692,
   "Iker Undabarrena": 1797004016.073649,
   "Antoine Leogue Essomba": 1797004016.073649,
-  "Ollie Watkins": 1797006427.7661448
+  "Ollie Watkins": 1797006427.7661448,
+  "Niclas Füllkrug": 1797006728.9609766,
+  "Bundesliga Player": 1797006728.9609766
  },
  "parent_en": {
-  "395554": "Paul Scholes admits bafflement over Arsenal appeal  • Paul Scholes confesses he doesn't understand the obsession with watching Arsenal games",
   "395555": "Flick unimpressed by defensive duo  • Alessandro Bastoni and Nico Schlotterbeck have failed to convince Hansi Flick so far, according to Fer",
   "395557": "Al-Nassr legend Cristiano Ronaldo in training",
   "395558": "Bayern Munich appeal rejected  • Joshua Kimmich's red card appeal was rejected by Bayern Munich, leaving him suspended for three league matc",
@@ -1157,15 +1156,10 @@
   "395779": "Al-Kholood lead Al-Hilal 1-0 at halftime  ⚽ Iker Undabarrena scored, assisted by Antoine Leogue Essomba. • Rúben Neves missed a penalty.",
   "395782": "Penalty for Al-Hilal against Al-Kholood  • Penalty awarded to Al-Hilal following a handball by Ali Mohamed.",
   "395783": "Al-Hilal and Al-Kholood draw  • Ollie Watkins scored from the penalty spot to make it 1-1 between Al-Hilal and Al-Kholood.",
-  "395784": "Ollie Watkins penalty draws Al-Hilal level  • ⚽️ Ollie Watkins scored a 65th-minute penalty for Al-Hilal against Al-Kholood to make it 1-1."
+  "395784": "Ollie Watkins penalty draws Al-Hilal level  • ⚽️ Ollie Watkins scored a 65th-minute penalty for Al-Hilal against Al-Kholood to make it 1-1.",
+  "395786": "Niclas Füllkrug wins Bundesliga Player of the Month • He has claimed the award for the second time this season."
  },
  "sent_recent": {
-  "395557": {
-   "msg_id": 18815,
-   "is_media": true,
-   "src_hash": "f01b57c91414",
-   "body_hash": "1f2e576a45b0"
-  },
   "395558": {
    "msg_id": 18816,
    "is_media": true,
@@ -2345,8 +2339,8 @@
   "395782": {
    "msg_id": 19035,
    "is_media": false,
-   "src_hash": "89c0802478c2",
-   "body_hash": "5260cb2eb5bd"
+   "src_hash": "78b2963430d7",
+   "body_hash": "b385fc2b875f"
   },
   "395783": {
    "msg_id": 19036,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "2209f4f66ce4",
    "body_hash": "86808a0c8368"
+  },
+  "395786": {
+   "msg_id": 19038,
+   "is_media": true,
+   "src_hash": "361dcc2f7aa6",
+   "body_hash": "eb477660ba34"
   }
  },
  "daily_clubs": {
