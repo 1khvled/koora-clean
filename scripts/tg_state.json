@@ -1,10 +1,6 @@
 {
- "offside": 395897,
+ "offside": 395900,
  "seen": [
-  "ea2297401827",
-  "1a4a3f3c29b6",
-  "0ce799de3a6a",
-  "f38c1cc7cf7c",
   "4976703e362e",
   "5e27698245e5",
   "7bd8e71e017a",
@@ -300,14 +296,16 @@
   "ab44e16d735e",
   "2c305e69253c",
   "c5e13e62e3df",
-  "536e51b60ecc"
+  "536e51b60ecc",
+  "c7b301975b18",
+  "8c56e0493118",
+  "ff7b5deead44",
+  "e83abe6c0bf0"
  ],
  "seo_msg": 19146,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395663": 18920,
-  "395664": 18921,
   "395665": 18924,
   "395666": 18925,
   "395667": 18926,
@@ -505,7 +503,9 @@
   "395892": 19142,
   "395893": 19143,
   "395895": 19144,
-  "395897": 19145
+  "395897": 19145,
+  "395899": 19148,
+  "395900": 19149
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 10
+   "ok": 42,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 25,
+   "ok": 26,
    "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بطوله كان": 1797010602,
-  "كافيا لانهاء": 1797010602,
-  "مسيرتي فورا": 1797010602,
-  "بسبب تحقيق": 1797010591,
-  "الي جانب": 1797010591,
-  "التعاقدات والنهج": 1797010591,
-  "الذي اتبعناه": 1797010591,
-  "نشات توقعات": 1797010591,
-  "غير واقعيه": 1797010591,
   "الاتحادد\r\n\r\nايفان": 1797011038,
   "الاتحادد": 1797011038,
   "ايفان": 1797013328,
@@ -753,12 +744,18 @@
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
-  "ايبسويتش": 1797083504
+  "ايبسويتش": 1797083504,
+  "بدايه المباراه": 1797085903,
+  "الجوله الثالثه": 1797085903,
+  "منقوله عبر": 1797085903,
+  "احمد النفيسه": 1797085903,
+  "سيغنال ايدونا": 1797085903,
+  "بدايه": 1797085903,
+  "سيمون جونز": 1797085893,
+  "سيمون": 1797085893,
+  "يتواجد": 1797085893
  },
  "match_glossary": {
-  "Crystal Palace": 1796931894.914037,
-  "Olympique Marseille": 1796931831.697847,
-  "Celta Vigo": 1796930638.815059,
   "Piers Morgan": 1796922511.922292,
   "Christian Nørgaard": 1796922494.0051463,
   "The Everton": 1796922494.0051463,
@@ -952,14 +949,15 @@
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797082321.3182192,
+  "Borussia Dortmund": 1797085904.4608731,
   "Leeds United": 1797083494.1085157,
   "Ipswich Town": 1797083506.0272622,
-  "Newcastle United": 1797083506.0272622
+  "Newcastle United": 1797083506.0272622,
+  "Bukayo Saka": 1797085899.7754228,
+  "Manchester United": 1797085899.7754228,
+  "Signal Iduna Park": 1797085904.4608731
  },
  "parent_en": {
-  "395649": "Goal replay for Bournemouth",
-  "395650": "Milan take the lead against Sunderland  • Gonçalo Ramos scored the first goal for Milan, assisted by Jashari [1-0].",
   "395651": "Early Milan opener against Sunderland  • Gonçalo Ramos scored the opening goal for Milan in the 12th minute, assisted by Ardon Jashari, maki",
   "395653": "Bournemouth goal ruled out  • Álvaro Rodríguez had a goal disallowed for Bournemouth.",
   "395654": "Bayer Leverkusen vs Beşiktaş kicks off in the Europa League  • Matchday 6 of the Europa League is underway at the BayArena between Bayer Lev",
@@ -1157,21 +1155,11 @@
   "395892": "Borussia Dortmund starting XI announced  • Borussia Dortmund released their official lineup to face Augsburg.",
   "395893": "Confirmed line-ups for Liverpool against Leeds United",
   "395895": "Confirmed line-ups for Fulham against Brentford  • Fulham and Brentford announced their starting line-ups for the match.",
-  "395897": "Confirmed starting lineups for Ipswich Town and Newcastle United"
+  "395897": "Confirmed starting lineups for Ipswich Town and Newcastle United",
+  "395899": "Bukayo Saka in contention to face Manchester United  • Bukayo Saka could feature against Manchester United.",
+  "395900": "Borussia Dortmund vs Augsburg kicks off  • Borussia Dortmund face Augsburg in the 13th round of the Bundesliga at Signal Iduna Park."
  },
  "sent_recent": {
-  "395663": {
-   "msg_id": 18920,
-   "is_media": true,
-   "src_hash": "19d8b8db910d",
-   "body_hash": "8e7ed9df7e04"
-  },
-  "395664": {
-   "msg_id": 18921,
-   "is_media": true,
-   "src_hash": "e2fed209d466",
-   "body_hash": "ecb40f887ddb"
-  },
   "395665": {
    "msg_id": 18924,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "c5e13e62e3df",
    "body_hash": "536e51b60ecc"
+  },
+  "395899": {
+   "msg_id": 19148,
+   "is_media": true,
+   "src_hash": "c7b301975b18",
+   "body_hash": "8c56e0493118"
+  },
+  "395900": {
+   "msg_id": 19149,
+   "is_media": false,
+   "src_hash": "ff7b5deead44",
+   "body_hash": "e83abe6c0bf0"
   }
  },
  "daily_clubs": {
