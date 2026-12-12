@@ -1,10 +1,6 @@
 {
- "offside": 395935,
+ "offside": 395938,
  "seen": [
-  "d7a2028d00a6",
-  "30410d412c76",
-  "0363b9660b75",
-  "7a69d6794445",
   "6ab295100425",
   "50c909a9a88a",
   "15a7cb47cd20",
@@ -300,14 +296,18 @@
   "f1b83d622a59",
   "aaf82236e150",
   "a6423ca55ef4",
-  "14c23d5200b6"
+  "14c23d5200b6",
+  "851530c5b904",
+  "9b359a8db7fc",
+  "ed54602d914f",
+  "d89c653a4139"
  ],
  "seo_msg": 19168,
  "last_promo": 1797078986.645666,
- "post_retry": {},
+ "post_retry": {
+  "395937": 1
+ },
  "msgmap": {
-  "395698": 18957,
-  "395699": 18958,
   "395700": 18959,
   "395701": 18960,
   "395703": 18961,
@@ -505,7 +505,9 @@
   "395931": 19179,
   "395933": 19180,
   "395934": 19181,
-  "395935": 19182
+  "395935": 19182,
+  "395936": 19183,
+  "395938": 19184
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,11 +515,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 16
+   "ok": 41,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 24,
    "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,11 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "غونسالفيس\r\nخروج": 1797015383,
-  "زياد الجهني": 1797015383,
-  "تبديلين": 1797015383,
-  "البريكان": 1797015383,
-  "فرصه للاهلي": 1797015695,
   "تتحول مباشره": 1797015695,
   "الي فرصه": 1797015695,
   "تتحول": 1797015695,
@@ -703,8 +700,8 @@
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
-  "ابسويتش تاون": 1797088583,
-  "ماتياس فيرنانديز": 1797088406,
+  "ابسويتش تاون": 1797090705,
+  "ماتياس فيرنانديز": 1797090705,
   "جاكوب ميرفي": 1797088406,
   "ابسويتش": 1797088583,
   "ماتياس": 1797088406,
@@ -718,7 +715,7 @@
   "ابسوييتش": 1797088025,
   "بارردوو": 1797088025,
   "بدايه المباريات": 1797087999,
-  "الجوله الخامسه": 1797087999,
+  "الجوله الخامسه": 1797090713,
   "احمد عبده": 1797087999,
   "كرافن كوتيج": 1797087999,
   "بورتمان رود": 1797087999,
@@ -733,7 +730,7 @@
   "فيرنانديزز باردوو": 1797088314,
   "دبل اسيسست": 1797088314,
   "جايددن": 1797088310,
-  "كين لويس": 1797088695,
+  "كين لويس": 1797090713,
   "لويس بووترر": 1797088674,
   "بووترر": 1797088674,
   "دارا اوشي": 1797088583,
@@ -753,11 +750,14 @@
   "تياغو الضايعه": 1797090412,
   "ايغور": 1797090412,
   "تياغو": 1797090412,
-  "الضايعه": 1797090412
+  "الضايعه": 1797090412,
+  "جيكوب ميرفي": 1797090705,
+  "نهايه": 1797090713,
+  "الممتاز": 1797090713,
+  "الجوله": 1797090713,
+  "الخامسه": 1797090713
  },
  "match_glossary": {
-  "Ousmane Camara": 1796931894.914037,
-  "Kamil Jóźwiak": 1796931894.914037,
   "Paul Onuachu": 1796931849.784037,
   "Kolo Muani": 1796926963.6104004,
   "Borja Iglesias": 1796931831.697847,
@@ -924,7 +924,7 @@
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
   "Borussia Dortmund": 1797090154.5037706,
-  "Leeds United": 1797088006.6006489,
+  "Leeds United": 1797090700.6527128,
   "Ipswich Town": 1797088613.0221732,
   "Newcastle United": 1797088613.0221732,
   "Bukayo Saka": 1797085899.7754228,
@@ -955,11 +955,11 @@
   "Paris Saint-Germain": 1797089504.4194617,
   "Anton Kadi": 1797090154.5037706,
   "Antwone Kaddour": 1797090101.1599643,
-  "Igor Thiago": 1797090437.620766
+  "Igor Thiago": 1797090437.620766,
+  "Jayden Antony": 1797090715.5605497,
+  "Keane Lewis-Potter": 1797090715.5605497
  },
  "parent_en": {
-  "395685": "Brighton double their lead against Monaco  • Yassine Ayari scored the second goal for Brighton, assisted by Gross [2-0].",
-  "395686": "Brighton & Hove Albion double their lead against Monaco  • 54th minute: Second goal for Brighton & Hove Albion against Monaco [2-0] ⚽ Yassin",
   "395687": "Brighton second goal replay",
   "395688": "Second half underway",
   "395689": "Chelsea closing in on £119M deal  • Simon Phillips reports Chelsea are on the verge of signing Alex Scott for 119 million euros.",
@@ -1157,21 +1157,11 @@
   "395931": "Augsburg's first goal against Borussia Dortmund  ⚽ Anton Kadi scored the first goal for Augsburg in the 46th minute, making the score 1-4.",
   "395933": "Leeds missed a chance",
   "395934": "Igor Thiago missed chance",
-  "395935": "Munoz misses a golden chance  • Munoz missed a big chance."
+  "395935": "Munoz misses a golden chance  • Munoz missed a big chance.",
+  "395936": "Half-time deadlock in the Premier League  • Liverpool 0-0 Leeds United at the break",
+  "395938": "Brentford lead Fulham at the break  • Brentford lead Fulham 2-0 at half-time in the Premier League. • Jayden Antony scored for Brentford. • "
  },
  "sent_recent": {
-  "395698": {
-   "msg_id": 18957,
-   "is_media": true,
-   "src_hash": "f3e61f8d72f4",
-   "body_hash": "b95dd1b724fd"
-  },
-  "395699": {
-   "msg_id": 18958,
-   "is_media": false,
-   "src_hash": "1ed4a1eb9f46",
-   "body_hash": "b2d869febbd6"
-  },
   "395700": {
    "msg_id": 18959,
    "is_media": true,
@@ -2359,6 +2349,18 @@
    "is_media": true,
    "src_hash": "a6423ca55ef4",
    "body_hash": "14c23d5200b6"
+  },
+  "395936": {
+   "msg_id": 19183,
+   "is_media": true,
+   "src_hash": "851530c5b904",
+   "body_hash": "9b359a8db7fc"
+  },
+  "395938": {
+   "msg_id": 19184,
+   "is_media": true,
+   "src_hash": "ed54602d914f",
+   "body_hash": "d89c653a4139"
   }
  },
  "daily_clubs": {
