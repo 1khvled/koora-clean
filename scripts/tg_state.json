@@ -1,10 +1,6 @@
 {
- "offside": 395882,
+ "offside": 395884,
  "seen": [
-  "9155ca64dd6b",
-  "f3e61f8d72f4",
-  "b95dd1b724fd",
-  "1ed4a1eb9f46",
   "b2d869febbd6",
   "b1d16dd2f52d",
   "183e712bf9ff",
@@ -300,14 +296,16 @@
   "0b40a6f9b825",
   "7873591386b1",
   "858195c9edae",
-  "b1265e73cdb4"
+  "b1265e73cdb4",
+  "db0df7ca37b7",
+  "be4067abea82",
+  "68b01d2f74a3",
+  "9e3ac90c46da"
  ],
  "seo_msg": 19125,
  "last_promo": 1797035774.661365,
  "post_retry": {},
  "msgmap": {
-  "395649": 18908,
-  "395650": 18909,
   "395651": 18910,
   "395653": 18911,
   "395654": 18912,
@@ -505,7 +503,9 @@
   "395876": 19127,
   "395877": 19128,
   "395879": 19129,
-  "395882": 19132
+  "395882": 19132,
+  "395883": 19133,
+  "395884": 19134
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797035774.661365,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 15
+   "ok": 39,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 25,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد لمسه": 1797006091,
-  "صوعان": 1797006091,
-  "نيكلاس فولكروغ": 1797006723,
-  "لاعب الشهر": 1797012557,
-  "لشهر نوفمبر": 1797012557,
-  "يحصل علي": 1797006723,
-  "الجايزه للمره": 1797006723,
-  "الثانيه هذا": 1797006723,
-  "سلطان": 1797007336,
-  "سلطان مندش": 1797007336,
-  "بصناعه سلطان": 1797007317,
   "بصناعه": 1797007317,
   "تشكيله الفريقين": 1797007304,
   "الفريقين": 1797007304,
@@ -753,7 +742,18 @@
   "لانه يستحق": 1797066979,
   "اسدي اليه": 1797066979,
   "يستحق": 1797066979,
-  "الاحترام": 1797066979
+  "الاحترام": 1797066979,
+  "الاصعب للفوز": 1797067286,
+  "دوري الابطال": 1797067286,
+  "هذه الاسيله": 1797067286,
+  "الاصعب": 1797067286,
+  "للفوز": 1797067286,
+  "الابطال": 1797067286,
+  "قال لابورتا": 1797067278,
+  "ولا اريد": 1797067278,
+  "لابورتا": 1797067278,
+  "بالامس": 1797067278,
+  "يقوله": 1797067278
  },
  "match_glossary": {
   "Al-Nassr": 1796910714.263337,
@@ -955,11 +955,9 @@
   "Mohanad Al-Shanqeeti": 1797017336.8454187,
   "The Jewel": 1797017283.7359657,
   "Jeddah Derby": 1797017518.7217736,
-  "José Mourinho": 1797066983.9390125
+  "José Mourinho": 1797067288.7847273
  },
  "parent_en": {
-  "395637": "Olympique Marseille 1-1 RC Celta de Vigo  ⚽ Igor Paixão scored a penalty for Olympique Marseille. • Borja Iglesias missed a penalty for RC C",
-  "395638": "Juventus cruise to 5-1 victory in Europa League  • Jeff Ekhator scored, assisted by Randal Kolo Muani. • Nicolás González scored for Juventu",
   "395639": "Trabzonspor secure 2-0 win over Jablonec  • Paul Onuachu scored, assisted by Mohamed Salah. ⚽️ Fabinho scored a penalty.",
   "395640": "Trabzonspor double lead against Jablonec  ⚽️ Fabinho scored a penalty in the 90+1st minute for Trabzonspor to make it 2-0.",
   "395641": "Jagiellonia Białystok and Crystal Palace draw in Europa League thriller  • Jagiellonia Białystok 2-2 Crystal Palace. • Ousmane Camara scored",
@@ -1157,21 +1155,11 @@
   "395876": "Match statistics",
   "395877": "Mesut Özil speaks out on Palestine  • Mesut Özil stated his love for Palestinian children and voiced his sadness over their suffering amid g",
   "395879": "Michael Olise celebrates birthday  • Michael Olise turns 25 today.",
-  "395882": "José Mourinho backs Vinícius ahead of tomorrow  • José Mourinho stated that Vinícius deserves respect and will feature tomorrow on merit rat"
+  "395882": "José Mourinho backs Vinícius ahead of tomorrow  • José Mourinho stated that Vinícius deserves respect and will feature tomorrow on merit rat",
+  "395883": "José Mourinho responds to Laporta  • José Mourinho stated that he does not want to know what Laporta said and will not reply.",
+  "395884": "José Mourinho on football's ultimate prizes  • José Mourinho questioned which is harder to win between the Champions League and the league t"
  },
  "sent_recent": {
-  "395649": {
-   "msg_id": 18908,
-   "is_media": true,
-   "src_hash": "9c4c525e4c29",
-   "body_hash": "6eae7e07a945"
-  },
-  "395650": {
-   "msg_id": 18909,
-   "is_media": false,
-   "src_hash": "21a266cfdfd3",
-   "body_hash": "1d303588bab4"
-  },
   "395651": {
    "msg_id": 18910,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "858195c9edae",
    "body_hash": "b1265e73cdb4"
+  },
+  "395883": {
+   "msg_id": 19133,
+   "is_media": true,
+   "src_hash": "db0df7ca37b7",
+   "body_hash": "be4067abea82"
+  },
+  "395884": {
+   "msg_id": 19134,
+   "is_media": true,
+   "src_hash": "68b01d2f74a3",
+   "body_hash": "9e3ac90c46da"
   }
  },
  "daily_clubs": {
