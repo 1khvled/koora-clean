@@ -1,12 +1,6 @@
 {
- "offside": 395928,
+ "offside": 395931,
  "seen": [
-  "06787190a2b1",
-  "ca5896b54198",
-  "46a11701b1be",
-  "97714f5ba25c",
-  "a2204d00f476",
-  "4a40749b8e88",
   "82b2276ce460",
   "625095e2f3bd",
   "3e308f99eec9",
@@ -300,15 +294,18 @@
   "5e0f46456c9d",
   "2065a6ba522d",
   "2cd946812017",
-  "09a9b1ef42eb"
+  "09a9b1ef42eb",
+  "debd854093f6",
+  "0a2a288dfa65",
+  "a8f48b9e5315",
+  "778699ffad03",
+  "90b398804659",
+  "9216c0245576"
  ],
  "seo_msg": 19168,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395691": 18951,
-  "395692": 18952,
-  "395693": 18953,
   "395694": 18954,
   "395696": 18955,
   "395697": 18956,
@@ -505,7 +502,10 @@
   "395924": 19173,
   "395925": 19174,
   "395927": 19175,
-  "395928": 19176
+  "395928": 19176,
+  "395929": 19177,
+  "395930": 19178,
+  "395931": 19179
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 15
+   "ok": 37,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 26,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 13,
+   "ok": 14,
    "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يعتزل": 1797013697,
-  "القدم": 1797013697,
-  "كادت عوار": 1797013647,
-  "قبل نهايه": 1797013647,
-  "العابددي": 1797013589,
   "ادوارد ميندي": 1797015392,
   "ساقط علي": 1797015392,
   "ادوارد": 1797015392,
@@ -679,7 +674,7 @@
   "لمواجهه": 1797082314,
   "الرسميه لمواجهه": 1797087092,
   "تشكيله": 1797089499,
-  "اوغسبورغ": 1797088636,
+  "اوغسبورغ": 1797090119,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
@@ -689,15 +684,15 @@
   "منقوله عبر": 1797085903,
   "احمد النفيسه": 1797085903,
   "سيغنال ايدونا": 1797085903,
-  "بدايه": 1797085903,
+  "بدايه": 1797090092,
   "سيمون جونز": 1797085893,
   "سيمون": 1797085893,
   "يتواجد": 1797085893,
   "عبد الله": 1797088887,
   "جمعه باه": 1797088887,
   "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797088286,
-  "اوغسبوورغ": 1797088286,
+  "بوروسييا": 1797090100,
+  "اوغسبوورغ": 1797090100,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
@@ -753,11 +748,14 @@
   "ديربي": 1797089499,
   "خطيره جاكيه": 1797089811,
   "خطيره": 1797089811,
-  "جاكيه": 1797089811
+  "جاكيه": 1797089811,
+  "انطون كادي": 1797090119,
+  "انطون": 1797090119,
+  "انتوون كاديي": 1797090100,
+  "انتوون": 1797090100,
+  "كاديي": 1797090100
  },
  "match_glossary": {
-  "Quinten Timber": 1796926030.5277007,
-  "Jørgen Strand Larsen": 1796931894.914037,
   "Strand Larsen": 1796925992.6406927,
   "Ousmane Camara": 1796931894.914037,
   "Kamil Jóźwiak": 1796931894.914037,
@@ -926,7 +924,7 @@
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797088894.1429753,
+  "Borussia Dortmund": 1797090154.5037706,
   "Leeds United": 1797088006.6006489,
   "Ipswich Town": 1797088613.0221732,
   "Newcastle United": 1797088613.0221732,
@@ -955,12 +953,11 @@
   "Dara O'Shea": 1797088613.0221732,
   "Abdoulaye Kamara": 1797088894.1429753,
   "Fábio Silva": 1797088894.1429753,
-  "Paris Saint-Germain": 1797089504.4194617
+  "Paris Saint-Germain": 1797089504.4194617,
+  "Anton Kadi": 1797090154.5037706,
+  "Antwone Kaddour": 1797090101.1599643
  },
  "parent_en": {
-  "395678": "AC Milan lead Sunderland 3-0 at half-time in the Europa League  • Gonçalo Ramos scored, assisted by Ardon Jashari. • Ardon Jashari scored. •",
-  "395679": "Bayer Leverkusen lead at the break  • Afonso Moreira scored the first goal for Bayer Leverkusen, assisted by Patrik Schick [1-0].",
-  "395680": "Walid Regragui appointed Rennes manager  • Fabrizio Romano confirms Walid Regragui is the new manager of French club Rennes with a HERE WE G",
   "395682": "Bournemouth pegged back by Viktoria Plzeň  • Bournemouth concede their second goal against Viktoria Plzeň, bringing the scoreline to 2-2. • ",
   "395683": "Viktoria Plzeň pull level against Bournemouth  • 46th-minute equalizer for Viktoria Plzeň against Bournemouth [2-2] ⚽ Filip Prebsl scored.",
   "395684": "Goal replay: Viktoria Plzeň second goal",
@@ -1157,27 +1154,12 @@
   "395924": "Louis Bootrr nets second for Brentford in 2‑0 win over Fulham  ⚽ Louis Bootrr scored a 12th‑minute goal for Brentford, making it 2‑0.",
   "395925": "Borussia Dortmund dominate Augsburg at the break  • Borussia Dortmund lead Augsburg 4-0 at half-time. • Abdoulaye Kamara scored an own goal.",
   "395927": "Paris Saint-Germain announce starting lineup for Paris FC derby",
-  "395928": "Dangerous chance for Jaké"
+  "395928": "Dangerous chance for Jaké",
+  "395929": "Second half underway",
+  "395930": "Augsburg trail 4-1 against Borussia Dortmund  • Antwone Kaddour",
+  "395931": "Augsburg's first goal against Borussia Dortmund  ⚽ Anton Kadi scored the first goal for Augsburg in the 46th minute, making the score 1-4."
  },
  "sent_recent": {
-  "395691": {
-   "msg_id": 18951,
-   "is_media": true,
-   "src_hash": "a863e2d3998e",
-   "body_hash": "5bbb854b8240"
-  },
-  "395692": {
-   "msg_id": 18952,
-   "is_media": true,
-   "src_hash": "dde86024bf53",
-   "body_hash": "f0b89d0a58a6"
-  },
-  "395693": {
-   "msg_id": 18953,
-   "is_media": false,
-   "src_hash": "16eebbf933d3",
-   "body_hash": "677cb235901f"
-  },
   "395694": {
    "msg_id": 18954,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "2cd946812017",
    "body_hash": "09a9b1ef42eb"
+  },
+  "395929": {
+   "msg_id": 19177,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
+  },
+  "395930": {
+   "msg_id": 19178,
+   "is_media": false,
+   "src_hash": "a8f48b9e5315",
+   "body_hash": "778699ffad03"
+  },
+  "395931": {
+   "msg_id": 19179,
+   "is_media": true,
+   "src_hash": "90b398804659",
+   "body_hash": "9216c0245576"
   }
  },
  "daily_clubs": {
