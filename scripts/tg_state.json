@@ -1,14 +1,6 @@
 {
- "offside": 396229,
+ "offside": 396233,
  "seen": [
-  "943dda2b04f1",
-  "7990a2ff0c5d",
-  "887e8dc60ad9",
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "86a46c8c18ce",
-  "956d0b1dd933",
-  "6a0cdf4ca5f3",
   "998dbd6cf22f",
   "dd24589b7a12",
   "d616b9f17d51",
@@ -300,16 +292,20 @@
   "8903018ecef9",
   "c5574bc86f1c",
   "debd854093f6",
-  "0a2a288dfa65"
+  "0a2a288dfa65",
+  "056745ef7a6b",
+  "3afb5aff6623",
+  "530c64c047fb",
+  "f36495cb0053",
+  "4ca15b9ce54b",
+  "6bf25568e043",
+  "a9d3e22df0de",
+  "69204099f3fb"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395976": 19222,
-  "395977": 19223,
-  "395978": 19224,
-  "395979": 19225,
   "395980": 19226,
   "395981": 19227,
   "395982": 19228,
@@ -505,7 +501,11 @@
   "396225": 19436,
   "396226": 19437,
   "396228": 19438,
-  "396229": 19439
+  "396229": 19439,
+  "396230": 19440,
+  "396231": 19441,
+  "396232": 19442,
+  "396233": 19443
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
-   "fail": 12
+   "ok": 47,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
+   "ok": 11,
    "fail": 49
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الي الاشواط": 1797101783,
-  "دخل بديلا": 1797102216,
-  "بديلا": 1797102216,
-  "هندرسون": 1797104271,
-  "خروج ويلبيك": 1797102198,
-  "ودخول هندرسون": 1797102198,
-  "ودخول": 1797102198,
-  "جوردان هندرسون": 1797102193,
-  "جوردان": 1797102193,
-  "مملقا بالععارضضهه": 1797102105,
-  "ضضاعع": 1797102105,
-  "بالععارضضهه": 1797102105,
   "سييتي ضدد": 1797102092,
   "مانشسسترر": 1797102092,
   "سييتي": 1797102092,
@@ -592,7 +580,7 @@
   "كادد الثثاالث": 1797102373,
   "الثثاالث": 1797102373,
   "بيدرو نيتو": 1797104582,
-  "التعادل": 1797102755,
+  "التعادل": 1797110186,
   "بيدرو": 1797102755,
   "اسييست نييتوو": 1797102750,
   "مره اخري": 1797102750,
@@ -753,11 +741,21 @@
   "تصدر التفسير": 1797108392,
   "لكنني رايت": 1797108392,
   "سنكتفي بهذا": 1797108392,
-  "الامر بشان": 1797108392
+  "الامر بشان": 1797108392,
+  "القايم يحررم": 1797110201,
+  "القايم": 1797110201,
+  "يحررم": 1797110201,
+  "الارجنتيني": 1797110201,
+  "التقددم": 1797110201,
+  "نيكوو باز": 1797110197,
+  "نيكوو": 1797110197,
+  "جاكوبو رامون": 1797110194,
+  "جاكوبو": 1797110194,
+  "رامون": 1797110194,
+  "جول \r\n\r\nالتعادل": 1797110186,
+  "كوومو": 1797110186
  },
  "match_glossary": {
-  "Romelu Lukaku": 1796977904.7204416,
-  "Nicolò Schira": 1796977904.7204416,
   "Prophet Muhammad": 1796979699.449047,
   "Marcus Thuram": 1796980590.7185502,
   "Michael Olise": 1797032191.097132,
@@ -955,13 +953,11 @@
   "Juan Miranda": 1797107849.1064115,
   "Racing Santander": 1797108165.4820898,
   "Real Betis": 1797108165.4820898,
-  "Iñigo Vissenti": 1797108165.4820898
+  "Iñigo Vissenti": 1797108165.4820898,
+  "Nico Paz": 1797110198.3565452,
+  "Jacobo Ramón": 1797110194.6067233
  },
  "parent_en": {
-  "395969": "Daniel Podence gives Al‑Shabab 1-0 win over Al‑Nasr  ⚽ Daniel Podence scored a 28th‑minute goal for Al‑Shabab, assisted by Yassin Adly.",
-  "395970": "Calvert-Lewin misses early chance  • Dominic Calvert-Lewin missed a chance to score the opening goal.",
-  "395971": "Cristiano Ronaldo reacts to Al-Shabab goal  • Cristiano Ronaldo reacted to the goal scored by Al-Shabab.",
-  "395972": "Full Al-Shabab goal against Al-Nassr",
   "395973": "Araújo makes crucial block  • Araújo made a vital defensive clearance.",
   "395974": "Wirtz close",
   "395975": "Al-Shabab lead Al-Nassr at the break  • Daniel Podence scored, assisted by Yassin Adly to put Al-Shabab 1-0 up against Al-Nassr.",
@@ -1157,33 +1153,13 @@
   "396225": "Como 0-1 Bologna at half-time  ⚽ Luis Ferguson scored, assisted by Juan Miranda.",
   "396226": "Racing Santander 1-0 Real Betis  ⚽ Yasser Al Zaberi scored the opening goal in the 30th minute for Racing Santander. 🎯 Iñigo Vissenti assist",
   "396228": "Xabi Alonso questions Manchester City's third goal  • Xabi Alonso stated that he saw a push for Manchester City's third goal and believes VA",
-  "396229": "Second half underway"
+  "396229": "Second half underway",
+  "396230": "Goal for Como  • Como equalized",
+  "396231": "Jacobo Ramón",
+  "396232": "Nico Paz misses a chance to score a second goal",
+  "396233": "The post hits the woodwork  • The woodwork denies the Argentine the opening goal."
  },
  "sent_recent": {
-  "395976": {
-   "msg_id": 19222,
-   "is_media": true,
-   "src_hash": "7afc4a8e1c9c",
-   "body_hash": "26031b0798bd"
-  },
-  "395977": {
-   "msg_id": 19223,
-   "is_media": true,
-   "src_hash": "8646b27e8fbb",
-   "body_hash": "ef3942dcfc97"
-  },
-  "395978": {
-   "msg_id": 19224,
-   "is_media": true,
-   "src_hash": "3c8720968a18",
-   "body_hash": "483e838b1602"
-  },
-  "395979": {
-   "msg_id": 19225,
-   "is_media": false,
-   "src_hash": "c8e9281ab778",
-   "body_hash": "f5ac64d774e9"
-  },
   "395980": {
    "msg_id": 19226,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "debd854093f6",
    "body_hash": "0a2a288dfa65"
+  },
+  "396230": {
+   "msg_id": 19440,
+   "is_media": false,
+   "src_hash": "056745ef7a6b",
+   "body_hash": "3afb5aff6623"
+  },
+  "396231": {
+   "msg_id": 19441,
+   "is_media": false,
+   "src_hash": "530c64c047fb",
+   "body_hash": "f36495cb0053"
+  },
+  "396232": {
+   "msg_id": 19442,
+   "is_media": false,
+   "src_hash": "4ca15b9ce54b",
+   "body_hash": "6bf25568e043"
+  },
+  "396233": {
+   "msg_id": 19443,
+   "is_media": false,
+   "src_hash": "a9d3e22df0de",
+   "body_hash": "69204099f3fb"
   }
  },
  "daily_clubs": {
