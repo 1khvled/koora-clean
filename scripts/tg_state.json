@@ -1,8 +1,6 @@
 {
- "offside": 395891,
+ "offside": 395892,
  "seen": [
-  "2366f00c0bdb",
-  "6b8bd8171d63",
   "df2e57d768b2",
   "c64713f04d77",
   "53dcf2d0b352",
@@ -300,13 +298,14 @@
   "b59deda8c08b",
   "e3a0c1411cdc",
   "989141b04cb7",
-  "210fa48aff99"
+  "210fa48aff99",
+  "7810af556599",
+  "ede84da6ad85"
  ],
  "seo_msg": 19125,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395658": 18916,
   "395660": 18917,
   "395661": 18918,
   "395662": 18919,
@@ -505,7 +504,8 @@
   "395887": 19137,
   "395888": 19138,
   "395890": 19139,
-  "395891": 19141
+  "395891": 19141,
+  "395892": 19142
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بمرحله انتقاليه": 1797010624,
-  "هذه العمليه": 1797010624,
-  "تحتاج الي": 1797010624,
   "لاعبين جدد": 1797010624,
   "الصادم حقا": 1797010602,
   "موسما واحدا": 1797010602,
@@ -733,7 +730,7 @@
   "الرسميه المستدعاه": 1797067886,
   "لمواجهه باريس": 1797067886,
   "اوروبا": 1797078687,
-  "الرسميه": 1797067886,
+  "الرسميه": 1797082314,
   "فرق المسافه": 1797073584,
   "بين البارك": 1797073584,
   "برانس وستاد": 1797073584,
@@ -753,10 +750,12 @@
   "نهايي": 1797078687,
   "ابطال": 1797078687,
   "قايمه": 1797081087,
-  "لمواجهه": 1797081087
+  "لمواجهه": 1797082314,
+  "الرسميه لمواجهه": 1797082314,
+  "تشكيله": 1797082314,
+  "اوغسبورغ": 1797082314
  },
  "match_glossary": {
-  "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1797067889.9976408,
   "Nasser Al-Khelaifi": 1796918571.4236362,
   "Jagiellonia Bialystok": 1796930267.069774,
@@ -955,10 +954,10 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797078691.780593
+  "Manchester City": 1797078691.780593,
+  "Borussia Dortmund": 1797082321.3182192
  },
  "parent_en": {
-  "395645": "Brighton take the lead against Monaco  ⚽ Ibrahim Osman scored the first goal for Brighton against Monaco, assisted by Georginio Rutter [1-0]",
   "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by",
   "395647": "Brighton & Hove Albion take early lead against Monaco  • Ibrahim Osman scored the opening goal for Brighton & Hove Albion in the 6th minute,",
   "395648": "Brilliant Brighton goal replay",
@@ -1157,15 +1156,10 @@
   "395887": "Gabriel Magalhães names his best teammate  • Gabriel Magalhães picked Neymar Jr as the best player he has ever played with.",
   "395888": "Rodrygo in Real Madrid training",
   "395890": "Chelsea's long winless run against Manchester City  • Chelsea's last win against Manchester City came in the 2020/21 Champions League final.",
-  "395891": "Real Madrid squad announced to face Osasuna  • Real Madrid release their squad list for the Osasuna clash."
+  "395891": "Real Madrid squad announced to face Osasuna  • Real Madrid release their squad list for the Osasuna clash.",
+  "395892": "Borussia Dortmund starting XI announced  • Borussia Dortmund released their official lineup to face Augsburg."
  },
  "sent_recent": {
-  "395658": {
-   "msg_id": 18916,
-   "is_media": true,
-   "src_hash": "287db8412a27",
-   "body_hash": "45e7702cb88c"
-  },
   "395660": {
    "msg_id": 18917,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "989141b04cb7",
    "body_hash": "210fa48aff99"
+  },
+  "395892": {
+   "msg_id": 19142,
+   "is_media": true,
+   "src_hash": "7810af556599",
+   "body_hash": "ede84da6ad85"
   }
  },
  "daily_clubs": {
