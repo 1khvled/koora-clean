@@ -1,24 +1,6 @@
 {
- "offside": 396077,
+ "offside": 396087,
  "seen": [
-  "cbb3dd48decc",
-  "ac33617571c9",
-  "4c2ab1743e53",
-  "843c12efb92c",
-  "040581529210",
-  "5fce767de53c",
-  "1d9960592177",
-  "347aa8695a56",
-  "9663cd507762",
-  "65b1bc3b461b",
-  "73e7cf418688",
-  "eb9ec6d8b031",
-  "ee443bcf6adc",
-  "24aa4645bc33",
-  "adf080ec4829",
-  "30ff2519cfc3",
-  "a4b7412eed6a",
-  "2bf91da1389d",
   "df4b87500a27",
   "22b6b76a8de3",
   "af84ea5410a0",
@@ -300,21 +282,30 @@
   "54282e6f0f8c",
   "fc0ca9ead611",
   "b4905ed9426a",
-  "518474181784"
+  "518474181784",
+  "2ad45926d332",
+  "37cfcdd08d61",
+  "83debd315563",
+  "57f97304caba",
+  "f77f44ab433c",
+  "bcf3314c58a9",
+  "c0e5590cd9d3",
+  "fef2146a2544",
+  "64e1504a6225",
+  "9ec78f8169dd",
+  "cba46f217264",
+  "1ef454c7346e",
+  "38ed51b5d6f6",
+  "0bcacaeb4ac7",
+  "67bf689a4703",
+  "8ca8ef3f1781",
+  "e8ad67a3ad29",
+  "4becbff576c9"
  ],
- "seo_msg": 19306,
+ "seo_msg": 19335,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395854": 19105,
-  "395855": 19106,
-  "395856": 19107,
-  "395857": 19108,
-  "395858": 19109,
-  "395859": 19110,
-  "395861": 19111,
-  "395862": 19112,
-  "395863": 19113,
   "395864": 19114,
   "395865": 19115,
   "395866": 19116,
@@ -505,7 +496,16 @@
   "396074": 19322,
   "396075": 19323,
   "396076": 19324,
-  "396077": 19325
+  "396077": 19325,
+  "396078": 19326,
+  "396079": 19327,
+  "396080": 19328,
+  "396082": 19329,
+  "396083": 19330,
+  "396084": 19331,
+  "396085": 19332,
+  "396086": 19333,
+  "396087": 19334
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 19
+   "ok": 42,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 28,
@@ -554,29 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انقاذ": 1797094303,
-  "احصاييات المباراه": 1797094929,
-  "احصاييات": 1797094929,
-  "كوينتين": 1797094901,
-  "كوينتين ندجانتو": 1797099928,
-  "ندجانتو": 1797094901,
-  "كوينتين نديجانتو": 1797094889,
-  "الثثانيي": 1797094889,
-  "نديجانتو": 1797094889,
-  "الرابعه": 1797095490,
-  "نصف النهايي": 1797097886,
-  "ماميلودي صنداونز": 1797097886,
-  "القارات": 1797097886,
-  "بالكامل": 1797095196,
-  "لبالميراس": 1797095815,
-  "صنداونز": 1797095815,
-  "صنداونز بداعي": 1797095815,
-  "التسلل علي": 1797095815,
-  "رامون سوسا": 1797095815,
-  "التعادل للنصر": 1797096085,
-  "التعادل": 1797096406,
-  "للنصر": 1797097873,
-  "جواو فيليكس": 1797099058,
   "فيليكس": 1797096406,
   "لمملقا تصصطدمم": 1797097063,
   "لمملقا": 1797097063,
@@ -587,7 +564,7 @@
   "ديازز يبعددها": 1797097059,
   "اخر لحظظه": 1797097059,
   "عرضضييه": 1797097059,
-  "خطيرره": 1797097059,
+  "خطيرره": 1797101193,
   "بعيده": 1797097032,
   "فووق الممرمي": 1797097028,
   "تسدديده": 1797097028,
@@ -611,7 +588,7 @@
   "تصصطدمم بالدفاعع": 1797097321,
   "بالدفاعع": 1797097321,
   "للاصابه": 1797099414,
-  "تسديده": 1797097599,
+  "تسديده": 1797101197,
   "تسديده نيتو": 1797097599,
   "نييتوو فووق": 1797097584,
   "نييتوو": 1797097584,
@@ -743,7 +720,7 @@
   "دخول ندياي": 1797100920,
   "وخروج سيمينيو": 1797100920,
   "قبل بدايه": 1797100920,
-  "ندياي": 1797100920,
+  "ندياي": 1797101197,
   "وخروج": 1797100920,
   "سيمينيو": 1797100920,
   "بيرنال": 1797100914,
@@ -753,14 +730,32 @@
   "ترتيب": 1797100906,
   "البريميرليغ": 1797100906,
   "استمرار": 1797100906,
-  "مارك بيرنال": 1797100890
+  "مارك بيرنال": 1797100890,
+  "ايرلينغ بالششباك": 1797101236,
+  "ايرلينغ": 1797101236,
+  "بالششباك": 1797101236,
+  "التعاددل للسيتيي": 1797101232,
+  "التعاددل": 1797101232,
+  "للسيتيي": 1797101232,
+  "يححتفل النروييجيي": 1797101228,
+  "يححتفل": 1797101228,
+  "النروييجيي": 1797101228,
+  "هددااف": 1797101224,
+  "كالعاادده": 1797101221,
+  "تسديده ندياي": 1797101197,
+  "نديياي تذذهب": 1797101193,
+  "فووق العاارضضه": 1797101193,
+  "نديياي": 1797101193,
+  "تذذهب": 1797101193,
+  "العاارضضه": 1797101193,
+  "دون اهدار": 1797101182,
+  "معادلا رقم": 1797101182,
+  "سلافيشا يوكانوفيتش": 1797101182,
+  "ولا يتفوق": 1797101182,
+  "عليهما سوي": 1797101182,
+  "مانويل الفارو": 1797101182
  },
  "match_glossary": {
-  "Matěj Vydra": 1796938336.7956228,
-  "Edan Diop": 1796939801.3481688,
-  "Denis Zakaria": 1796939801.3481688,
-  "Yasin Ayari": 1796939801.3481688,
-  "Pascal Groß": 1796939801.3481688,
   "Junior Kroupi": 1796941908.4771445,
   "Kryštof Kabongo": 1796940134.5468583,
   "Jarell Quansah": 1796940715.0347524,
@@ -871,7 +866,7 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797100383.6932125,
+  "Manchester City": 1797101261.1654382,
   "Borussia Dortmund": 1797092877.1016865,
   "Leeds United": 1797094624.0152762,
   "Ipswich Town": 1797094618.13226,
@@ -955,18 +950,14 @@
   "Harry Kane": 1797100645.2877598,
   "Chelsea Premier League": 1797100908.1490188,
   "The Premier League": 1797100908.1490188,
-  "Marc Bernal": 1797100914.9694781
+  "Marc Bernal": 1797100914.9694781,
+  "Erling Haaland": 1797101261.1654382,
+  "Jérémy Doku": 1797101261.1654382,
+  "Slaviša Jokanović": 1797101189.8562858,
+  "Only Manuel Alfaro": 1797101189.8562858,
+  "Alen Peternac": 1797101189.8562858
  },
  "parent_en": {
-  "395845": "Yellow card for Ahmed Sharahili  • Ahmed Sharahili was booked.",
-  "395846": "Al-Ittihad substitution at the 69th minute  • Youssef En-Nesyri came on for George Ilenikhena in the 69th minute for Al-Ittihad.",
-  "395847": "Al-Ahli miss and Rajković save  • Al-Ahli came close to scoring before Rajković made a crucial save.",
-  "395848": "Al-Ahli miss chance for second  • Demiral came close to scoring Al-Ahli's second, but the defense blocked the shot.",
-  "395849": "Derby save",
-  "395851": "Dion Lopy shot blocked by Al-Ahli defense",
-  "395853": "Penalty appeal requested",
-  "395855": "Al-Ittihad awarded penalty",
-  "395856": "Penalty",
   "395857": "Al-Ittihad draw level against Al-Ahli  • Bergwijn scored from the penalty spot.",
   "395858": "Steven Bergwijn levels the score for Al-Ittihad  • ⚽️ Steven Bergwijn scored a penalty in the 80th minute to make it 1-1 for Al-Ittihad agai",
   "395859": "🔥🔥🔥🔥🔥🔥🔥🔥",
@@ -1157,63 +1148,18 @@
   "396074": "Rodri substituted for Marc Bernal",
   "396075": "Ndiaye replaces Semenyo at the break  • Ndiaye came on for Semenyo at the start of the second half.",
   "396076": "Second half kicks off in Málaga",
-  "396077": "Second half underway at Al Ittihad"
+  "396077": "Second half underway at Al Ittihad",
+  "396078": "Raphinha matches La Liga penalty record  • Raphinha has scored all 11 of his penalties in La Liga without missing, matching the record of Sl",
+  "396079": "Ndiaye fires just over the bar  • Ndiaye missed a close-range chance as his shot flew over the crossbar.",
+  "396080": "Ndiaye shot",
+  "396082": "Haaland does it again  • Haaland continued his usual scoring form.",
+  "396083": "Manchester City top scorer",
+  "396084": "No celebration from the Norwegian",
+  "396085": "Manchester City draw with Chelsea",
+  "396086": "Powerful strike hits the back of the net  • Erling Haaland scored with a powerful shot into the back of the net",
+  "396087": "Erling Haaland draws Manchester City level with Chelsea  ⚽ Erling Haaland scored in the 52nd minute, assisted by Jérémy Doku, making it Manc"
  },
  "sent_recent": {
-  "395854": {
-   "msg_id": 19105,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395855": {
-   "msg_id": 19106,
-   "is_media": false,
-   "src_hash": "5a6a86053d94",
-   "body_hash": "b4e0b76aecc2"
-  },
-  "395856": {
-   "msg_id": 19107,
-   "is_media": true,
-   "src_hash": "s:badf869c5423",
-   "body_hash": "s:c8f39db21b5d"
-  },
-  "395857": {
-   "msg_id": 19108,
-   "is_media": false,
-   "src_hash": "a16f55659b75",
-   "body_hash": "327ba98aa1f4"
-  },
-  "395858": {
-   "msg_id": 19109,
-   "is_media": true,
-   "src_hash": "2e1544ed1243",
-   "body_hash": "1401e5fc0af2"
-  },
-  "395859": {
-   "msg_id": 19110,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395861": {
-   "msg_id": 19111,
-   "is_media": true,
-   "src_hash": "775157dcc937",
-   "body_hash": "0dc5d2fe1e95"
-  },
-  "395862": {
-   "msg_id": 19112,
-   "is_media": false,
-   "src_hash": "75ddfdf7db7e",
-   "body_hash": "070cb7efc88b"
-  },
-  "395863": {
-   "msg_id": 19113,
-   "is_media": true,
-   "src_hash": "e9053acf15d2",
-   "body_hash": "afeacca61c07"
-  },
   "395864": {
    "msg_id": 19114,
    "is_media": true,
@@ -2359,6 +2305,60 @@
    "is_media": false,
    "src_hash": "b4905ed9426a",
    "body_hash": "518474181784"
+  },
+  "396078": {
+   "msg_id": 19326,
+   "is_media": true,
+   "src_hash": "2ad45926d332",
+   "body_hash": "37cfcdd08d61"
+  },
+  "396079": {
+   "msg_id": 19327,
+   "is_media": false,
+   "src_hash": "83debd315563",
+   "body_hash": "57f97304caba"
+  },
+  "396080": {
+   "msg_id": 19328,
+   "is_media": true,
+   "src_hash": "f77f44ab433c",
+   "body_hash": "bcf3314c58a9"
+  },
+  "396082": {
+   "msg_id": 19329,
+   "is_media": false,
+   "src_hash": "c0e5590cd9d3",
+   "body_hash": "fef2146a2544"
+  },
+  "396083": {
+   "msg_id": 19330,
+   "is_media": false,
+   "src_hash": "64e1504a6225",
+   "body_hash": "9ec78f8169dd"
+  },
+  "396084": {
+   "msg_id": 19331,
+   "is_media": false,
+   "src_hash": "cba46f217264",
+   "body_hash": "1ef454c7346e"
+  },
+  "396085": {
+   "msg_id": 19332,
+   "is_media": false,
+   "src_hash": "38ed51b5d6f6",
+   "body_hash": "0bcacaeb4ac7"
+  },
+  "396086": {
+   "msg_id": 19333,
+   "is_media": false,
+   "src_hash": "67bf689a4703",
+   "body_hash": "8ca8ef3f1781"
+  },
+  "396087": {
+   "msg_id": 19334,
+   "is_media": true,
+   "src_hash": "e8ad67a3ad29",
+   "body_hash": "4becbff576c9"
   }
  },
  "daily_clubs": {
