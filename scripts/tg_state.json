@@ -1,10 +1,6 @@
 {
- "offside": 396220,
+ "offside": 396222,
  "seen": [
-  "eb005fa01291",
-  "3f7de6c9289a",
-  "007d0cf4e977",
-  "f98e2846c677",
   "d6e7f76e6ff3",
   "61b692afcf9a",
   "s:c6e5ae46d58e",
@@ -300,14 +296,16 @@
   "603ff230f8c9",
   "0745997a9be9",
   "a4048d47c91c",
-  "a2a798b235e9"
+  "a2a798b235e9",
+  "33611ae9e818",
+  "b588e64e3652",
+  "e015faeef158",
+  "99877eccb786"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395968": 19212,
-  "395969": 19213,
   "395970": 19216,
   "395971": 19217,
   "395972": 19218,
@@ -505,7 +503,9 @@
   "396217": 19426,
   "396218": 19427,
   "396219": 19430,
-  "396220": 19431
+  "396220": 19431,
+  "396221": 19432,
+  "396222": 19433
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
-   "fail": 9
+   "ok": 50,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تذذهب": 1797101193,
-  "العاارضضه": 1797101193,
-  "دون اهدار": 1797101182,
-  "معادلا رقم": 1797101182,
-  "سلافيشا يوكانوفيتش": 1797101182,
-  "ولا يتفوق": 1797101182,
-  "عليهما سوي": 1797101182,
-  "مانويل الفارو": 1797101182,
-  "غضب كبير": 1797101476,
-  "اليمان ندياي": 1797104582,
-  "اليمان": 1797101855,
   "مجهوودد فرردي": 1797101850,
   "مجهوودد": 1797101850,
   "فرردي": 1797101850,
@@ -581,7 +570,7 @@
   "كولووييل": 1797101826,
   "يتراجع": 1797101822,
   "دخول خيسوس": 1797101817,
-  "خيسوس": 1797101817,
+  "خيسوس": 1797106007,
   "كانسيلو": 1797103211,
   "ودفاع": 1797101797,
   "يبعدد": 1797102410,
@@ -753,11 +742,20 @@
   "الممتاز منذ": 1797105715,
   "اللاعبين": 1797105715,
   "تسجيلا": 1797105715,
-  "للاهداف": 1797105715
+  "للاهداف": 1797105715,
+  "ينفرد باطول": 1797106038,
+  "سلسله مباريات": 1797106038,
+  "متتاليه دون": 1797106038,
+  "تاريخ الدوريات": 1797106038,
+  "الاوروبيه الخمسه": 1797106038,
+  "بعدما وصل": 1797106038,
+  "غابرييل خيسوس": 1797106007,
+  "متجاوزا عدد": 1797106007,
+  "اهدافه طوال": 1797106007,
+  "والذي بلغ": 1797106007,
+  "غابرييل": 1797106007
  },
  "match_glossary": {
-  "UEFA Europa League": 1796943395.170436,
-  "UEFA Europa Conference": 1796943389.6923456,
   "Atlético Madrid": 1797003205.3675644,
   "Real Betis": 1796944027.1809068,
   "Real Madrid": 1797081094.0410557,
@@ -951,15 +949,15 @@
   "Morgan Rogers": 1797102771.1068425,
   "Cole Palmer": 1797103529.8715107,
   "Joao Cancelo": 1797103969.133618,
-  "Gabriel Jesus": 1797103969.133618,
+  "Gabriel Jesus": 1797106013.9153533,
   "Karim Adeyemi": 1797103969.133618,
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
-  "Ronwen Williams": 1797105395.4660552
+  "Ronwen Williams": 1797105395.4660552,
+  "Aston Villa": 1797106040.2866948,
+  "Eintracht Frankfurt": 1797106040.2866948
  },
  "parent_en": {
-  "395959": "Paris penalty retaken  • The Paris penalty is being retaken.",
-  "395960": "Paris Saint-Germain take the lead against Paris FC  • Vitinha scored the first goal for Paris Saint-Germain [1-0].",
   "395961": "Borussia Dortmund beat Augsburg 4-2  • Abdoulaye Kamara scored an own goal for Borussia Dortmund. • Fábio Silva scored for Borussia Dortmund",
   "395962": "Brentford penalty",
   "395963": "Goal replay  • Replay of the penalty incident.",
@@ -1157,21 +1155,11 @@
   "396217": "Ronwen Williams saves two penalties",
   "396218": "Manchester City struggle for form  • Manchester City have managed only two wins in their last 12 matches across all competitions.",
   "396219": "Premier League top scorers in the Erling Haaland era  • Erling Haaland leads the Premier League scoring charts since joining Manchester City",
-  "396220": "Premier League standings after the heavyweight clash  • Manchester City sit second in the table. • Chelsea occupy seventh place."
+  "396220": "Premier League standings after the heavyweight clash  • Manchester City sit second in the table. • Chelsea occupy seventh place.",
+  "396221": "Gabriel Jesus outscores last season's tally at Barcelona  • Gabriel Jesus has already scored 7 goals for Barcelona this season, surpassing h",
+  "396222": "Barcelona set a new record for the longest unbeaten run in Europe's top five leagues  ⚽ Barcelona reached 52 consecutive La Liga matches wit"
  },
  "sent_recent": {
-  "395968": {
-   "msg_id": 19212,
-   "is_media": false,
-   "src_hash": "b1192af34eb3",
-   "body_hash": "cca3398c17ef"
-  },
-  "395969": {
-   "msg_id": 19213,
-   "is_media": true,
-   "src_hash": "180cd6210119",
-   "body_hash": "c9a62df4e59c"
-  },
   "395970": {
    "msg_id": 19216,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "a4048d47c91c",
    "body_hash": "a2a798b235e9"
+  },
+  "396221": {
+   "msg_id": 19432,
+   "is_media": true,
+   "src_hash": "33611ae9e818",
+   "body_hash": "b588e64e3652"
+  },
+  "396222": {
+   "msg_id": 19433,
+   "is_media": true,
+   "src_hash": "e015faeef158",
+   "body_hash": "99877eccb786"
   }
  },
  "daily_clubs": {
