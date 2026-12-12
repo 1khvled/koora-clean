@@ -1,16 +1,6 @@
 {
- "offside": 396233,
+ "offside": 396238,
  "seen": [
-  "998dbd6cf22f",
-  "dd24589b7a12",
-  "d616b9f17d51",
-  "c2d726df7c23",
-  "14b84860d08a",
-  "4c8e9f552afd",
-  "397b90425675",
-  "a39814154be0",
-  "5228e1ee704f",
-  "e6f9be45cd33",
   "2e62ba734084",
   "5a72162cef27",
   "15ff1139215d",
@@ -300,17 +290,22 @@
   "4ca15b9ce54b",
   "6bf25568e043",
   "a9d3e22df0de",
-  "69204099f3fb"
+  "69204099f3fb",
+  "s:ea6f9aa39701",
+  "3e28dc0181e3",
+  "27128144112c",
+  "eddec0dda8a5",
+  "cd712a6f2eab",
+  "6220ce2271dd",
+  "c94d41ee7efb",
+  "fa44d6fca95d",
+  "3360ce912eb7",
+  "af7ac3f5c8f3"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395980": 19226,
-  "395981": 19227,
-  "395982": 19228,
-  "395983": 19229,
-  "395984": 19230,
   "395986": 19231,
   "395987": 19232,
   "395988": 19233,
@@ -505,7 +500,12 @@
   "396230": 19440,
   "396231": 19441,
   "396232": 19442,
-  "396233": 19443
+  "396233": 19443,
+  "396234": 19444,
+  "396235": 19445,
+  "396236": 19446,
+  "396237": 19447,
+  "396238": 19448
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,53 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 42,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 34
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 30
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 41
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 47
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 44
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 25,
-   "fail": 34
+   "ok": 22,
+   "fail": 29
   }
  },
  "unknown_ar_names": {
-  "سييتي ضدد": 1797102092,
-  "مانشسسترر": 1797102092,
-  "سييتي": 1797102092,
-  "انذار روبن": 1797102492,
-  "تسديده بوعدي": 1797102470,
-  "تسديده": 1797104241,
   "بوعدي": 1797102470,
   "ايميليانوو": 1797102465,
   "بوعددي وتصددي": 1797102465,
@@ -753,10 +747,15 @@
   "جاكوبو": 1797110194,
   "رامون": 1797110194,
   "جول \r\n\r\nالتعادل": 1797110186,
-  "كوومو": 1797110186
+  "كوومو": 1797110186,
+  "انهاء رايع": 1797110528,
+  "انهاء": 1797110528,
+  "الظهير": 1797110528,
+  "اليكس فالي": 1797110524,
+  "اليكس": 1797110524,
+  "ريمونتادا": 1797110513
  },
  "match_glossary": {
-  "Prophet Muhammad": 1796979699.449047,
   "Marcus Thuram": 1796980590.7185502,
   "Michael Olise": 1797032191.097132,
   "Sunday's Bayern Munich": 1796980623.8173661,
@@ -955,14 +954,10 @@
   "Real Betis": 1797108165.4820898,
   "Iñigo Vissenti": 1797108165.4820898,
   "Nico Paz": 1797110198.3565452,
-  "Jacobo Ramón": 1797110194.6067233
+  "Jacobo Ramón": 1797110194.6067233,
+  "Alex Valley": 1797110525.419899
  },
  "parent_en": {
-  "395973": "Araújo makes crucial block  • Araújo made a vital defensive clearance.",
-  "395974": "Wirtz close",
-  "395975": "Al-Shabab lead Al-Nassr at the break  • Daniel Podence scored, assisted by Yassin Adly to put Al-Shabab 1-0 up against Al-Nassr.",
-  "395976": "Ipswich Town 0-3 Newcastle United  ⚽ Matías Fernández Barda scored, assisted by Jacob Murphy. ⚽ Dara O'Shea scored an own goal.",
-  "395977": "Stalemate at Anfield  • Liverpool and Leeds United played out a 0-0 draw.",
   "395978": "Brentford secure away win at Fulham  • Brentford beat Fulham 2-0 in the Premier League. • Antony scored for Brentford. • Keane Lewis-Potter ",
   "395979": "Paris Saint-Germain lead 2-0 against Paris FC  • Quentin Ndjantou scored the second goal for Paris Saint-Germain against Paris FC [2-0].",
   "395980": "Paris Saint-Germain's second goal against Paris [2-0]  ⚽️ Quentin Ndjantou scored, assisted by Ferran Torres in the 42nd minute.",
@@ -1157,39 +1152,14 @@
   "396230": "Goal for Como  • Como equalized",
   "396231": "Jacobo Ramón",
   "396232": "Nico Paz misses a chance to score a second goal",
-  "396233": "The post hits the woodwork  • The woodwork denies the Argentine the opening goal."
+  "396233": "The post hits the woodwork  • The woodwork denies the Argentine the opening goal.",
+  "396234": "Jol goal  • Jol scored",
+  "396235": "Second goal for Como",
+  "396236": "Comeback win for Como",
+  "396237": "Alex Valley",
+  "396238": "Brilliant finish by the Spanish full-back"
  },
  "sent_recent": {
-  "395980": {
-   "msg_id": 19226,
-   "is_media": true,
-   "src_hash": "069d2dc00430",
-   "body_hash": "bb837abf9f50"
-  },
-  "395981": {
-   "msg_id": 19227,
-   "is_media": true,
-   "src_hash": "d9eb1db58347",
-   "body_hash": "9bcabe1b0ae3"
-  },
-  "395982": {
-   "msg_id": 19228,
-   "is_media": true,
-   "src_hash": "3fedb72092d8",
-   "body_hash": "0f9df4be4a4d"
-  },
-  "395983": {
-   "msg_id": 19229,
-   "is_media": true,
-   "src_hash": "842640e52a38",
-   "body_hash": "347c04ced687"
-  },
-  "395984": {
-   "msg_id": 19230,
-   "is_media": true,
-   "src_hash": "7bd303f74062",
-   "body_hash": "32f6a991167a"
-  },
   "395986": {
    "msg_id": 19231,
    "is_media": false,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "a9d3e22df0de",
    "body_hash": "69204099f3fb"
+  },
+  "396234": {
+   "msg_id": 19444,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "3e28dc0181e3"
+  },
+  "396235": {
+   "msg_id": 19445,
+   "is_media": false,
+   "src_hash": "27128144112c",
+   "body_hash": "eddec0dda8a5"
+  },
+  "396236": {
+   "msg_id": 19446,
+   "is_media": false,
+   "src_hash": "cd712a6f2eab",
+   "body_hash": "6220ce2271dd"
+  },
+  "396237": {
+   "msg_id": 19447,
+   "is_media": false,
+   "src_hash": "c94d41ee7efb",
+   "body_hash": "fa44d6fca95d"
+  },
+  "396238": {
+   "msg_id": 19448,
+   "is_media": false,
+   "src_hash": "3360ce912eb7",
+   "body_hash": "af7ac3f5c8f3"
   }
  },
  "daily_clubs": {
