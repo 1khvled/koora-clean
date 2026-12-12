@@ -1,16 +1,6 @@
 {
- "offside": 395962,
+ "offside": 395969,
  "seen": [
-  "d223b6d6d12e",
-  "b7d2928fba17",
-  "4bf8acc688ac",
-  "2209f4f66ce4",
-  "86808a0c8368",
-  "5260cb2eb5bd",
-  "361dcc2f7aa6",
-  "eb477660ba34",
-  "b385fc2b875f",
-  "a6b0a8ae5929",
   "fe6c9c8faf8b",
   "b5f742542aab",
   "6ad58de10ddd",
@@ -300,17 +290,22 @@
   "a00c923f4f0a",
   "1ea4fa40a8fc",
   "03cde250dcbd",
-  "7136dabe7ba6"
+  "7136dabe7ba6",
+  "28b0772eaa61",
+  "76928286f85e",
+  "8f55e97adfbc",
+  "5339c7f26555",
+  "0635dc8886a5",
+  "93ef8c60ce4c",
+  "b1192af34eb3",
+  "cca3398c17ef",
+  "180cd6210119",
+  "c9a62df4e59c"
  ],
- "seo_msg": 19191,
+ "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395729": 18985,
-  "395730": 18986,
-  "395731": 18987,
-  "395732": 18988,
-  "395733": 18991,
   "395734": 18992,
   "395736": 18993,
   "395737": 18994,
@@ -505,7 +500,12 @@
   "395959": 19205,
   "395960": 19206,
   "395961": 19207,
-  "395962": 19208
+  "395962": 19208,
+  "395963": 19209,
+  "395965": 19210,
+  "395966": 19211,
+  "395968": 19212,
+  "395969": 19213
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 18
+   "ok": 39,
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 28,
-   "fail": 26
+   "ok": 29,
+   "fail": 27
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 14,
+   "ok": 15,
    "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,16 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "عاالي": 1797017200,
-  "اتحادي": 1797017200,
-  "مسعود اوزيل": 1797028286,
-  "احب الاطفال": 1797028286,
-  "انهم يعانون": 1797028286,
-  "الاباده الجماعيه": 1797028286,
-  "ينعموا بالسلام": 1797028286,
-  "الشعب الفلسطيني": 1797028286,
-  "الساحر والغزال": 1797032185,
-  "اوليسي عامه": 1797032185,
   "الخامس والعشرين": 1797032185,
   "الساحر": 1797032185,
   "والغزال": 1797032185,
@@ -634,8 +624,8 @@
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
-  "النصر": 1797087092,
-  "اعاده": 1797090382,
+  "النصر": 1797093181,
+  "اعاده": 1797093084,
   "سيلفا": 1797091889,
   "فابيو سيلفا": 1797092872,
   "فابيو": 1797087704,
@@ -682,7 +672,7 @@
   "بووترر": 1797088674,
   "دارا اوشي": 1797088583,
   "ديربي باريس": 1797089499,
-  "باريس": 1797092866,
+  "باريس": 1797093127,
   "ديربي": 1797089499,
   "خطيره جاكيه": 1797089811,
   "خطيره": 1797089811,
@@ -742,7 +732,7 @@
   "المباراه": 1797092531,
   "جزااءء": 1797092880,
   "نهايه المباراه": 1797092872,
-  "فيتينيا": 1797092866,
+  "فيتينيا": 1797093127,
   "تعاد ركله": 1797092861,
   "كيفين تراب": 1797092857,
   "كيفين": 1797092857,
@@ -753,11 +743,19 @@
   "لكن يلغي": 1797092794,
   "بداعي التسلل": 1797092794,
   "بداعي": 1797092794,
-  "التسلل": 1797092794
+  "التسلل": 1797092794,
+  "دانييل بودينس": 1797093181,
+  "الشباب": 1797093181,
+  "دانييل": 1797093181,
+  "بودينس": 1797093181,
+  "ياسين عدلي": 1797093181,
+  "فيتينا يضيع": 1797093106,
+  "فيتينا": 1797093106,
+  "اعاده لقطه": 1797093084,
+  "ضربه الجزاء": 1797093084,
+  "الجزاء": 1797093084
  },
  "match_glossary": {
-  "Zaki Shilayk": 1796929363.8780515,
-  "Pablo Durán": 1796931831.697847,
   "Eddie Nketiah": 1796930267.069774,
   "Igor Paixão": 1796931831.697847,
   "Fifth Juventus": 1796931381.217019,
@@ -937,7 +935,7 @@
   "Dara O'Shea": 1797091589.1992846,
   "Abdoulaye Kamara": 1797092877.1016865,
   "Fábio Silva": 1797092877.1016865,
-  "Paris Saint-Germain": 1797092867.5907967,
+  "Paris Saint-Germain": 1797093157.4590514,
   "Anton Kadi": 1797090154.5037706,
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
@@ -955,14 +953,11 @@
   "Jude Bellingham": 1797092840.2422104,
   "Amer Al-Khudairi": 1797092532.0305588,
   "The Paris": 1797092862.8120716,
-  "Kevin Trapp": 1797092858.2897742
+  "Kevin Trapp": 1797092858.2897742,
+  "Daniel Podence": 1797093204.2247546,
+  "Yassin Adly": 1797093204.2247546
  },
  "parent_en": {
-  "395713": "Bayer Leverkusen cruise to victory over Beşiktaş  • Bayer Leverkusen 4-0 Beşiktaş • Afonso Moreira scored, assisted by Patrik Schick. • Chri",
-  "395714": "Premier League clubs miss out in Europe  • No Premier League side managed to win in European competition this week.",
-  "395715": "Milan extend winning run under Rúben Amorim  • Milan secured six consecutive wins across all competitions for the first time since the sprin",
-  "395716": "Bayer Leverkusen equal Europa League defensive record  • Bayer Leverkusen have conceded just one goal in 6 Europa League matches, matching t",
-  "395717": "Éli Junior Kroupi among top U20 scorers in Europe's big five leagues  • Since his Bournemouth debut in August 2025, Éli Junior Kroupi ranks ",
   "395718": "André Onana shines in recent run  • André Onana has conceded just 1 goal, kept 5 clean sheets, and made 22 saves across his last 6 matches i",
   "395719": "UEFA Europa Conference League standings  • UEFA Europa Conference League results and standings following the conclusion of matchday 5.",
   "395721": "Europa League standings after matchday six  • UEFA Europa League results and table following the conclusion of matchday six.",
@@ -1157,39 +1152,14 @@
   "395959": "Paris penalty retaken  • The Paris penalty is being retaken.",
   "395960": "Paris Saint-Germain take the lead against Paris FC  • Vitinha scored the first goal for Paris Saint-Germain [1-0].",
   "395961": "Borussia Dortmund beat Augsburg 4-2  • Abdoulaye Kamara scored an own goal for Borussia Dortmund. • Fábio Silva scored for Borussia Dortmund",
-  "395962": "Brentford penalty"
+  "395962": "Brentford penalty",
+  "395963": "Goal replay  • Replay of the penalty incident.",
+  "395965": "Vitinha penalty drama  • Vitinha missed a penalty before it was retaken.",
+  "395966": "Paris Saint-Germain lead 1-0  ⚽ Vitinha scored a penalty for Paris Saint-Germain in the 10th minute.",
+  "395968": "Al Shabab trail Al Nassr • Daniel Podence scored the opening goal as Al Shabab trail Al Nassr 0-1",
+  "395969": "Daniel Podence gives Al‑Shabab 1-0 win over Al‑Nasr  ⚽ Daniel Podence scored a 28th‑minute goal for Al‑Shabab, assisted by Yassin Adly."
  },
  "sent_recent": {
-  "395729": {
-   "msg_id": 18985,
-   "is_media": true,
-   "src_hash": "b7a6f4b21f67",
-   "body_hash": "f23cf25de29a"
-  },
-  "395730": {
-   "msg_id": 18986,
-   "is_media": true,
-   "src_hash": "04adc577c6b9",
-   "body_hash": "a68c6c673ee6"
-  },
-  "395731": {
-   "msg_id": 18987,
-   "is_media": true,
-   "src_hash": "852f98cc3bc9",
-   "body_hash": "688747193074"
-  },
-  "395732": {
-   "msg_id": 18988,
-   "is_media": true,
-   "src_hash": "a4189a324f73",
-   "body_hash": "1647410fddea"
-  },
-  "395733": {
-   "msg_id": 18991,
-   "is_media": true,
-   "src_hash": "53822daef1c2",
-   "body_hash": "b9bf781bd15e"
-  },
   "395734": {
    "msg_id": 18992,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "03cde250dcbd",
    "body_hash": "7136dabe7ba6"
+  },
+  "395963": {
+   "msg_id": 19209,
+   "is_media": true,
+   "src_hash": "28b0772eaa61",
+   "body_hash": "76928286f85e"
+  },
+  "395965": {
+   "msg_id": 19210,
+   "is_media": true,
+   "src_hash": "8f55e97adfbc",
+   "body_hash": "5339c7f26555"
+  },
+  "395966": {
+   "msg_id": 19211,
+   "is_media": true,
+   "src_hash": "0635dc8886a5",
+   "body_hash": "93ef8c60ce4c"
+  },
+  "395968": {
+   "msg_id": 19212,
+   "is_media": false,
+   "src_hash": "b1192af34eb3",
+   "body_hash": "cca3398c17ef"
+  },
+  "395969": {
+   "msg_id": 19213,
+   "is_media": true,
+   "src_hash": "180cd6210119",
+   "body_hash": "c9a62df4e59c"
   }
  },
  "daily_clubs": {
