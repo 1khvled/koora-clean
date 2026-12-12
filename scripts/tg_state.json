@@ -1,10 +1,6 @@
 {
- "offside": 395904,
+ "offside": 395907,
  "seen": [
-  "912444453fa9",
-  "983ffc74b4de",
-  "f72170238350",
-  "463d19b5812c",
   "703bae3162d9",
   "cdb6cd4c4389",
   "af9c7bb9690b",
@@ -300,14 +296,16 @@
   "6989c3404f42",
   "7191965cb6a3",
   "f295bf9a67ab",
-  "56dd942666bb"
+  "56dd942666bb",
+  "39f62e6ef92d",
+  "1c2b21db8e4a",
+  "316d7438cfca",
+  "f7eab04e5727"
  ],
  "seo_msg": 19146,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395668": 18927,
-  "395669": 18928,
   "395670": 18929,
   "395671": 18930,
   "395672": 18931,
@@ -505,7 +503,9 @@
   "395900": 19149,
   "395901": 19150,
   "395902": 19151,
-  "395903": 19152
+  "395903": 19152,
+  "395905": 19153,
+  "395906": 19154
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 13
+   "ok": 45,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 27,
-   "fail": 33
+   "ok": 22,
+   "fail": 28
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 16,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خطييره": 1797012983,
-  "فاارس": 1797011526,
-  "الحايطط": 1797011522,
-  "خطا للاتحادد": 1797011501,
-  "منطقه قرييبه": 1797011501,
   "للاتحادد": 1797011501,
   "منطقه": 1797011501,
   "قرييبه": 1797011501,
@@ -730,7 +725,7 @@
   "لمواجهه": 1797082314,
   "الرسميه لمواجهه": 1797087092,
   "تشكيله": 1797087092,
-  "اوغسبورغ": 1797087120,
+  "اوغسبورغ": 1797087704,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
@@ -747,17 +742,20 @@
   "عبد الله": 1797087120,
   "جمعه باه": 1797087120,
   "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797087102,
-  "اوغسبوورغ": 1797087102,
+  "بوروسييا": 1797087697,
+  "اوغسبوورغ": 1797087697,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
   "النصر": 1797087092,
-  "اعاده": 1797087383
+  "اعاده": 1797087729,
+  "سيلفا": 1797087704,
+  "فابيو سيلفا": 1797087704,
+  "فابيو": 1797087704,
+  "فابيوو سيلفا": 1797087697,
+  "فابيوو": 1797087697
  },
  "match_glossary": {
-  "Paul Joyce": 1796922494.0051463,
-  "Emmanuel Emegha": 1796923421.890699,
   "Fabrizio Romano": 1796936921.1420608,
   "Roberto Martínez": 1796923601.84818,
   "Harvey Barnes": 1796924814.9226804,
@@ -946,7 +944,7 @@
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797087146.2317874,
+  "Borussia Dortmund": 1797087726.6854043,
   "Leeds United": 1797083494.1085157,
   "Ipswich Town": 1797083506.0272622,
   "Newcastle United": 1797083506.0272622,
@@ -955,11 +953,11 @@
   "Signal Iduna Park": 1797085904.4608731,
   "Official Al-Nassr": 1797087098.557759,
   "Al-Shabab": 1797087098.557759,
-  "Abdallah Gomaa Bah": 1797087146.2317874
+  "Abdallah Gomaa Bah": 1797087146.2317874,
+  "Fabio Silva": 1797087726.6854043,
+  "Borussia Dortmund's": 1797087700.9268966
  },
  "parent_en": {
-  "395655": "Goal replay for Gonçalo Ramos",
-  "395656": "Bournemouth goal ruled out  • Bournemouth had a goal disallowed.",
   "395657": "Viktoria Plzeň level against Bournemouth  • ⚽️ Kabongo scored the first goal for Viktoria Plzeň, assisted by Hrošovský [1-1].",
   "395658": "Viktoria Plzeň 1-1 Bournemouth  ⚽️ Kristoffer Kapong scored the equalizer for Viktoria Plzeň in the 17th minute.",
   "395660": "Viktoria Plzeň level against Bournemouth  • ⚽️ Kristoffer Kapong scored the 17th-minute equaliser for Viktoria Plzeň against Bournemouth to ",
@@ -1157,21 +1155,11 @@
   "395900": "Borussia Dortmund vs Augsburg kicks off  • Borussia Dortmund face Augsburg in the 13th round of the Bundesliga at Signal Iduna Park.",
   "395901": "Official Al-Nassr lineup for the Riyadh derby against Al-Shabab",
   "395902": "Borussia Dortmund take the lead against Augsburg  • Borussia Dortmund scored their first goal against Augsburg [1-0] via an own goal from Ab",
-  "395903": "Borussia Dortmund lead Augsburg 1-0  ⚽ Abdallah Gomaa Bah scored an own goal in the 17th minute."
+  "395903": "Borussia Dortmund lead Augsburg 1-0  ⚽ Abdallah Gomaa Bah scored an own goal in the 17th minute.",
+  "395905": "Borussia Dortmund 2-0 Augsburg  ⚽ Fabio Silva scored Borussia Dortmund's second goal to make it 2-0.",
+  "395906": "Borussia Dortmund take 2-0 lead against Augsburg  • ⚽️ Fabio Silva scored the second goal for Borussia Dortmund in the 27th minute to make i"
  },
  "sent_recent": {
-  "395668": {
-   "msg_id": 18927,
-   "is_media": false,
-   "src_hash": "ac21b52dc5c7",
-   "body_hash": "71ba509655e2"
-  },
-  "395669": {
-   "msg_id": 18928,
-   "is_media": true,
-   "src_hash": "9619137b9645",
-   "body_hash": "857790c0e444"
-  },
   "395670": {
    "msg_id": 18929,
    "is_media": false,
@@ -2351,14 +2339,26 @@
   "395902": {
    "msg_id": 19151,
    "is_media": false,
-   "src_hash": "6989c3404f42",
-   "body_hash": "7191965cb6a3"
+   "src_hash": "2b438203d585",
+   "body_hash": "333e61605566"
   },
   "395903": {
    "msg_id": 19152,
    "is_media": true,
    "src_hash": "f295bf9a67ab",
    "body_hash": "56dd942666bb"
+  },
+  "395905": {
+   "msg_id": 19153,
+   "is_media": false,
+   "src_hash": "39f62e6ef92d",
+   "body_hash": "1c2b21db8e4a"
+  },
+  "395906": {
+   "msg_id": 19154,
+   "is_media": true,
+   "src_hash": "316d7438cfca",
+   "body_hash": "f7eab04e5727"
   }
  },
  "daily_clubs": {
