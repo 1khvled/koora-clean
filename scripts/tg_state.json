@@ -1,24 +1,6 @@
 {
- "offside": 396059,
+ "offside": 396069,
  "seen": [
-  "ede84da6ad85",
-  "5369598a341c",
-  "8c04f21bc85f",
-  "ab44e16d735e",
-  "2c305e69253c",
-  "c5e13e62e3df",
-  "536e51b60ecc",
-  "c7b301975b18",
-  "8c56e0493118",
-  "ff7b5deead44",
-  "e83abe6c0bf0",
-  "aca9a54b40f6",
-  "d980e7404b71",
-  "6989c3404f42",
-  "7191965cb6a3",
-  "f295bf9a67ab",
-  "56dd942666bb",
-  "39f62e6ef92d",
   "1c2b21db8e4a",
   "316d7438cfca",
   "f7eab04e5727",
@@ -300,22 +282,30 @@
   "9a7e6cc7fe5d",
   "53daabc2f29f",
   "53b917ce45ca",
-  "37c23bd12721"
+  "37c23bd12721",
+  "b40c667387bc",
+  "717cfe420ef6",
+  "0d8b0bfe1f19",
+  "4b8fd0ff77b2",
+  "b39e0e02d6f4",
+  "29ef8c0d196e",
+  "ad2d56e3fcd2",
+  "e0d28bdcef4d",
+  "4e31a273afe8",
+  "8336039c5958",
+  "041c771fb2c7",
+  "405734e01c18",
+  "86363655158d",
+  "cec166c95f8f",
+  "2a808e81a933",
+  "f5a5ef0194f4",
+  "196fe099b0e6",
+  "b0fd26975487"
  ],
  "seo_msg": 19306,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395833": 19085,
-  "395834": 19086,
-  "395835": 19087,
-  "395837": 19088,
-  "395838": 19089,
-  "395839": 19090,
-  "395840": 19091,
-  "395842": 19092,
-  "395843": 19093,
-  "395844": 19094,
   "395845": 19095,
   "395846": 19096,
   "395847": 19097,
@@ -505,7 +495,17 @@
   "396056": 19302,
   "396057": 19303,
   "396058": 19304,
-  "396059": 19305
+  "396059": 19305,
+  "396060": 19308,
+  "396061": 19309,
+  "396062": 19310,
+  "396063": 19311,
+  "396064": 19312,
+  "396065": 19313,
+  "396066": 19314,
+  "396067": 19315,
+  "396068": 19316,
+  "396069": 19317
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,62 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 16
+   "ok": 34,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
-   "fail": 29
+   "ok": 26,
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 43
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 32
+   "fail": 33
   }
  },
  "unknown_ar_names": {
-  "الخامس بوروسييا": 1797092550,
-  "الخامس": 1797092550,
-  "الرسم التكتيكي": 1797092543,
-  "الرسم": 1797092543,
-  "التكتيكي": 1797092543,
-  "للبارسا": 1797092543,
-  "التشكيله الرسميه": 1797092536,
-  "التشكيله": 1797092536,
-  "الجوله الرابعه": 1797099928,
-  "عامر الخوذيري": 1797092531,
-  "المباراه": 1797099928,
-  "جزااءء": 1797092880,
-  "نهايه المباراه": 1797099928,
-  "فيتينيا": 1797093127,
-  "تعاد ركله": 1797092861,
   "كيفين تراب": 1797092857,
   "كيفين": 1797092857,
   "ييتصددي": 1797092857,
@@ -638,7 +623,7 @@
   "الانطلاق": 1797097021,
   "مشكله": 1797097021,
   "تقنيه": 1797097021,
-  "الجوله السادسه": 1797097015,
+  "الجوله السادسه": 1797100448,
   "حسن العيدروس": 1797097015,
   "احمد البلوشي": 1797097008,
   "تكريم لاعبي": 1797096979,
@@ -674,8 +659,8 @@
   "كولويل": 1797098550,
   "انذار كولويل": 1797098550,
   "انذار": 1797099401,
-  "ليفي كولويل": 1797098524,
-  "بيدرو نيتو": 1797098524,
+  "ليفي كولويل": 1797100381,
+  "بيدرو نيتو": 1797100381,
   "بيدرو": 1797098524,
   "فكره تكتيكيه": 1797098516,
   "تكتيكيه": 1797098516,
@@ -696,7 +681,7 @@
   "قووييهه": 1797099064,
   "وتصددي": 1797099064,
   "الححارسس": 1797099064,
-  "الجوله الخامسه": 1797099058,
+  "الجوله الخامسه": 1797100381,
   "ايميغا": 1797099046,
   "ويلبيك": 1797099046,
   "تبديل اضطراري": 1797099046,
@@ -725,8 +710,8 @@
   "تشافاريا": 1797099920,
   "تشافاريا يتالم": 1797099684,
   "يتالم": 1797099684,
-  "جيرارد مارتن": 1797099469,
-  "جيرارد": 1797099469,
+  "جيرارد مارتن": 1797100448,
+  "جيرارد": 1797100448,
   "مارتن": 1797099469,
   "وممن غييرره": 1797099449,
   "ممبارراه تالقق": 1797099677,
@@ -740,7 +725,7 @@
   "فيرنانديز": 1797099410,
   "السابق": 1797099410,
   "جزاءء": 1797099966,
-  "الجوله": 1797099961,
+  "الجوله": 1797100448,
   "دقايق وقت": 1797099961,
   "بدل ضايع": 1797099961,
   "قمه الجوله": 1797099961,
@@ -752,13 +737,25 @@
   "مملقا لكن": 1797099934,
   "مملقا": 1797099934,
   "تسسلل": 1797099934,
-  "نهايه": 1797099928,
-  "تشافاريا يعود": 1797099920
+  "نهايه": 1797100448,
+  "تشافاريا يعود": 1797099920,
+  "السادسه": 1797100448,
+  "الممتاز": 1797100381,
+  "هداف اللالييغغا": 1797100377,
+  "بيهددر الججززاءات": 1797100377,
+  "اللالييغغا": 1797100377,
+  "بيهددر": 1797100377,
+  "الججززاءات": 1797100377,
+  "ييهدرها": 1797100373,
+  "الثالث": 1797100368,
+  "ررافا علي": 1797100363,
+  "ررافا": 1797100363,
+  "التنفييذذ": 1797100363,
+  "اكتسسبها ادديممي": 1797100285,
+  "اكتسسبها": 1797100285,
+  "ادديممي": 1797100285
  },
  "match_glossary": {
-  "Pascal Gross": 1796937456.8077354,
-  "Tobias Palščák": 1796938336.7956228,
-  "Viktoria Plzeň's": 1796938423.7796328,
   "Simon Phillips": 1796938009.1139636,
   "Alex Scott": 1796938009.1139636,
   "Christian Kofane": 1796938464.5999982,
@@ -878,7 +875,7 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797099398.8302493,
+  "Manchester City": 1797100383.6932125,
   "Borussia Dortmund": 1797092877.1016865,
   "Leeds United": 1797094624.0152762,
   "Ipswich Town": 1797094618.13226,
@@ -945,8 +942,8 @@
   "Hassan Al-Aidrous": 1797097017.9267733,
   "Etihad Stadium": 1797097010.4128845,
   "Ahmad Al-Balushi": 1797097010.4128845,
-  "Fermín López": 1797099511.4104705,
-  "Raphinha Díaz": 1797097985.895749,
+  "Fermín López": 1797100450.5515814,
+  "Raphinha Díaz": 1797100450.5515814,
   "Mamaloti Martin": 1797097941.664774,
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
@@ -955,18 +952,12 @@
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
-  "Enzo Fernández": 1797099410.8884516
+  "Enzo Fernández": 1797099410.8884516,
+  "Gerard Martín": 1797100450.5515814,
+  "Levi Colwill": 1797100383.6932125,
+  "Pedro Neto": 1797100383.6932125
  },
  "parent_en": {
-  "395823": "Al-Ittihad nearly scored",
-  "395825": "Nimr Al-Ati the famous",
-  "395826": "Mokhtar Ali shot saved by Mendy  • Mokhtar Ali unleashed a shot, but Mendy pulled off a stunning save.",
-  "395827": "Mokhtar Ali shot",
-  "395829": "Al-Ittihad almost equalized but Demiral's cover • Merih Demiral made a crucial defensive cover to deny Al-Ittihad an equalizer.",
-  "395830": "Ivan Toney yellow card  • Ivan Toney was booked for simulation.",
-  "395831": "Abeddi shot saved by Edouard",
-  "395832": "Al-Abeddi nearly opens the scoring",
-  "395833": "Half-time: Al-Ittihad 0-1 Al-Ahli  ⚽ Ivan Toney scored a penalty for Al-Ahli.",
   "395834": "Houssem Aouar came close before the break",
   "395835": "Hugo Lloris retires from football  • Hugo Lloris has announced his retirement from football.",
   "395838": "Al-Ahli double substitution  • Al-Ahli made a double substitution bringing on Feras Al-Buraikan and Goncalves for Trincao and Ziad Al-Juhani",
@@ -1157,69 +1148,18 @@
   "396055": "Narrow escape from the opening goal due to offside  • An early goal was disallowed for offside.",
   "396056": "Raphinha cross intercepted  • Raphinha delivered a cross toward Gordon, but it was cut out.",
   "396058": "5 minutes of stoppage time in the Premier League title clash  • The match is entering 5 minutes of added time.",
-  "396059": "Barcelona penalty"
+  "396059": "Barcelona penalty",
+  "396060": "Adeyemi wins the ball",
+  "396061": "Barcelona penalty claim",
+  "396063": "Rafa stepping up to take it",
+  "396064": "Raphinha scores for Barcelona  • Raphinha scored the third goal for Barcelona.",
+  "396065": "He doesn't miss those.",
+  "396066": "La Liga's top scorer wastes no penalties",
+  "396067": "Chelsea lead Manchester City at the break  • Levi Colwill scored the opening goal for Chelsea, assisted by Pedro Neto to make it Manchester ",
+  "396068": "Barcelona extend lead over Malaga  • Raphinha scored a penalty for Barcelona in the 45+4th minute to make it 3-0.",
+  "396069": "🚨⚽️ | End of the first half [LaLiga - Matchday 16]:  • [⚽️] Málaga 0-3 Barcelona [⚽️]  🇪🇸⚽️ Fermín López A Raphinha Díaz. 🇪🇸⚽️ Fermín López "
  },
  "sent_recent": {
-  "395833": {
-   "msg_id": 19085,
-   "is_media": true,
-   "src_hash": "5091bb4d5e68",
-   "body_hash": "8ed4f45fc5d9"
-  },
-  "395834": {
-   "msg_id": 19086,
-   "is_media": true,
-   "src_hash": "ba488e0ad25b",
-   "body_hash": "85cec62f984f"
-  },
-  "395835": {
-   "msg_id": 19087,
-   "is_media": true,
-   "src_hash": "3e75dbfb1638",
-   "body_hash": "d707b8d4bef3"
-  },
-  "395837": {
-   "msg_id": 19088,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395838": {
-   "msg_id": 19089,
-   "is_media": false,
-   "src_hash": "304651baf9f8",
-   "body_hash": "22e2910fd8a2"
-  },
-  "395839": {
-   "msg_id": 19090,
-   "is_media": false,
-   "src_hash": "ed2fa619a596",
-   "body_hash": "e59b2632a781"
-  },
-  "395840": {
-   "msg_id": 19091,
-   "is_media": false,
-   "src_hash": "0f1fa3e92912",
-   "body_hash": "2ab03871ca23"
-  },
-  "395842": {
-   "msg_id": 19092,
-   "is_media": false,
-   "src_hash": "a1c000001e5c",
-   "body_hash": "f175097dd3d2"
-  },
-  "395843": {
-   "msg_id": 19093,
-   "is_media": true,
-   "src_hash": "6761464a3d8d",
-   "body_hash": "df3f8aa22468"
-  },
-  "395844": {
-   "msg_id": 19094,
-   "is_media": false,
-   "src_hash": "39298e9da06d",
-   "body_hash": "3a5ecca7bc38"
-  },
   "395845": {
    "msg_id": 19095,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "53b917ce45ca",
    "body_hash": "37c23bd12721"
+  },
+  "396060": {
+   "msg_id": 19308,
+   "is_media": false,
+   "src_hash": "b40c667387bc",
+   "body_hash": "717cfe420ef6"
+  },
+  "396061": {
+   "msg_id": 19309,
+   "is_media": true,
+   "src_hash": "0d8b0bfe1f19",
+   "body_hash": "4b8fd0ff77b2"
+  },
+  "396062": {
+   "msg_id": 19310,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396063": {
+   "msg_id": 19311,
+   "is_media": false,
+   "src_hash": "b39e0e02d6f4",
+   "body_hash": "29ef8c0d196e"
+  },
+  "396064": {
+   "msg_id": 19312,
+   "is_media": false,
+   "src_hash": "ad2d56e3fcd2",
+   "body_hash": "e0d28bdcef4d"
+  },
+  "396065": {
+   "msg_id": 19313,
+   "is_media": false,
+   "src_hash": "4e31a273afe8",
+   "body_hash": "8336039c5958"
+  },
+  "396066": {
+   "msg_id": 19314,
+   "is_media": false,
+   "src_hash": "041c771fb2c7",
+   "body_hash": "405734e01c18"
+  },
+  "396067": {
+   "msg_id": 19315,
+   "is_media": true,
+   "src_hash": "86363655158d",
+   "body_hash": "cec166c95f8f"
+  },
+  "396068": {
+   "msg_id": 19316,
+   "is_media": true,
+   "src_hash": "2a808e81a933",
+   "body_hash": "f5a5ef0194f4"
+  },
+  "396069": {
+   "msg_id": 19317,
+   "is_media": true,
+   "src_hash": "196fe099b0e6",
+   "body_hash": "b0fd26975487"
   }
  },
  "daily_clubs": {
