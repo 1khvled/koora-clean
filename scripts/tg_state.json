@@ -1,12 +1,6 @@
 {
- "offside": 395975,
+ "offside": 395978,
  "seen": [
-  "bf42457aee8d",
-  "327f73068c37",
-  "5e715b4cb075",
-  "4b480cdb350b",
-  "8e6e76d4e26c",
-  "02a96e14d351",
   "d5ac64a3bf82",
   "2911640588d3",
   "9de16bb755a1",
@@ -300,15 +294,18 @@
   "49c75eb10f8a",
   "156118d8bb75",
   "eb16de072465",
-  "980f19dab163"
+  "980f19dab163",
+  "7afc4a8e1c9c",
+  "26031b0798bd",
+  "8646b27e8fbb",
+  "ef3942dcfc97",
+  "3c8720968a18",
+  "483e838b1602"
  ],
  "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395741": 18998,
-  "395748": 18999,
-  "395749": 19000,
   "395750": 19001,
   "395751": 19002,
   "395752": 19003,
@@ -505,7 +502,10 @@
   "395972": 19218,
   "395973": 19219,
   "395974": 19220,
-  "395975": 19221
+  "395975": 19221,
+  "395976": 19222,
+  "395977": 19223,
+  "395978": 19224
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 18
+   "ok": 38,
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 30,
-   "fail": 27
+   "ok": 31,
+   "fail": 28
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -632,8 +632,8 @@
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
-  "ابسويتش تاون": 1797091582,
-  "ماتياس فيرنانديز": 1797091582,
+  "ابسويتش تاون": 1797094610,
+  "ماتياس فيرنانديز": 1797094610,
   "جاكوب ميرفي": 1797088406,
   "ابسويتش": 1797088583,
   "ماتياس": 1797088406,
@@ -647,7 +647,7 @@
   "ابسوييتش": 1797088025,
   "بارردوو": 1797088025,
   "بدايه المباريات": 1797087999,
-  "الجوله الخامسه": 1797094392,
+  "الجوله الخامسه": 1797094629,
   "احمد عبده": 1797087999,
   "كرافن كوتيج": 1797087999,
   "بورتمان رود": 1797087999,
@@ -662,7 +662,7 @@
   "فيرنانديزز باردوو": 1797088314,
   "دبل اسيسست": 1797088314,
   "جايددن": 1797088310,
-  "كين لويس": 1797090713,
+  "كين لويس": 1797094629,
   "لويس بووترر": 1797088674,
   "بووترر": 1797088674,
   "دارا اوشي": 1797088583,
@@ -683,10 +683,10 @@
   "ايغور": 1797090412,
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
-  "جيكوب ميرفي": 1797091582,
-  "نهايه": 1797094392,
-  "الممتاز": 1797090713,
-  "الجوله": 1797094392,
+  "جيكوب ميرفي": 1797094610,
+  "نهايه": 1797094629,
+  "الممتاز": 1797094629,
+  "الجوله": 1797094621,
   "الخامسه": 1797094392,
   "فابياان رييدر": 1797091353,
   "اسيسست روبن": 1797091353,
@@ -724,9 +724,9 @@
   "التشكيله": 1797092536,
   "الجوله الرابعه": 1797092531,
   "عامر الخوذيري": 1797092531,
-  "المباراه": 1797092531,
+  "المباراه": 1797094629,
   "جزااءء": 1797092880,
-  "نهايه المباراه": 1797092872,
+  "نهايه المباراه": 1797094629,
   "فيتينيا": 1797093127,
   "تعاد ركله": 1797092861,
   "كيفين تراب": 1797092857,
@@ -756,7 +756,6 @@
   "انقاذ": 1797094303
  },
  "match_glossary": {
-  "Kajetan Szmyt": 1796931894.914037,
   "San Siro": 1796933215.2961497,
   "Eli Junior Kroupi": 1796935978.422292,
   "David Brooks": 1796940134.5468583,
@@ -904,9 +903,9 @@
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797092538.564443,
   "Borussia Dortmund": 1797092877.1016865,
-  "Leeds United": 1797090700.6527128,
-  "Ipswich Town": 1797091589.1992846,
-  "Newcastle United": 1797091589.1992846,
+  "Leeds United": 1797094624.0152762,
+  "Ipswich Town": 1797094618.13226,
+  "Newcastle United": 1797094618.13226,
   "Bukayo Saka": 1797085899.7754228,
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
@@ -916,7 +915,7 @@
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
   "Matias Fernández-Pardo": 1797091589.1992846,
-  "Jacob Murphy": 1797091589.1992846,
+  "Jacob Murphy": 1797094618.13226,
   "The Magpies": 1797088031.7433975,
   "Premier League Matchday": 1797088006.6006489,
   "Issam Chaouali": 1797088006.6006489,
@@ -929,7 +928,7 @@
   "Louis Bootrr": 1797088723.433209,
   "Serhou Guirassy's": 1797088662.6837919,
   "Serhou Guirassy": 1797092877.1016865,
-  "Dara O'Shea": 1797091589.1992846,
+  "Dara O'Shea": 1797094618.13226,
   "Abdoulaye Kamara": 1797092877.1016865,
   "Fábio Silva": 1797092877.1016865,
   "Paris Saint-Germain": 1797093157.4590514,
@@ -937,7 +936,7 @@
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
   "Jayden Antony": 1797090715.5605497,
-  "Keane Lewis-Potter": 1797090715.5605497,
+  "Keane Lewis-Potter": 1797094631.426198,
   "Fabian Rieder": 1797091634.3909376,
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
@@ -955,12 +954,10 @@
   "Yassin Adly": 1797094397.2585292,
   "Cristiano Ronaldo": 1797093447.9889657,
   "Dominic Calvert-Lewin": 1797093430.283478,
-  "Full Al-Shabab": 1797093926.2233152
+  "Full Al-Shabab": 1797093926.2233152,
+  "Matías Fernández Barda": 1797094618.13226
  },
  "parent_en": {
-  "395728": "Romelu Lukaku transfer exit on the cards  • Romelu Lukaku could leave Fenerbahçe in the winter transfer window, according to Nicolò Schira.",
-  "395729": "Friday blessings on the Prophet  • May peace and blessings be upon the Prophet Muhammad.",
-  "395730": "Arsenal target Marcus Thuram  • Arsenal are keen to sign Inter striker Marcus Thuram in the upcoming summer transfer window.",
   "395731": "Michael Olise set to miss Bayern Munich vs Hoffenheim  • Michael Olise is expected to be absent from Sunday's Bayern Munich vs Hoffenheim ma",
   "395732": "Manchester City open door for Rayan Aït-Nouri exit  • Manchester City are open to selling Rayan Aït-Nouri on a permanent transfer and will l",
   "395733": "Al-Qadsiah lineup announced to face Al-Fateh  • Official Al-Qadsiah starting lineup confirmed for the match against Al-Fateh.",
@@ -1157,27 +1154,12 @@
   "395972": "Full Al-Shabab goal against Al-Nassr",
   "395973": "Araújo makes crucial block  • Araújo made a vital defensive clearance.",
   "395974": "Wirtz close",
-  "395975": "Al-Shabab lead Al-Nassr at the break  • Daniel Podence scored, assisted by Yassin Adly to put Al-Shabab 1-0 up against Al-Nassr."
+  "395975": "Al-Shabab lead Al-Nassr at the break  • Daniel Podence scored, assisted by Yassin Adly to put Al-Shabab 1-0 up against Al-Nassr.",
+  "395976": "Ipswich Town 0-3 Newcastle United  ⚽ Matías Fernández Barda scored, assisted by Jacob Murphy. ⚽ Dara O'Shea scored an own goal.",
+  "395977": "Stalemate at Anfield  • Liverpool and Leeds United played out a 0-0 draw.",
+  "395978": "Brentford secure away win at Fulham  • Brentford beat Fulham 2-0 in the Premier League. • Antony scored for Brentford. • Keane Lewis-Potter "
  },
  "sent_recent": {
-  "395741": {
-   "msg_id": 18998,
-   "is_media": true,
-   "src_hash": "c04b2edbb447",
-   "body_hash": "0d3b812aaf59"
-  },
-  "395748": {
-   "msg_id": 18999,
-   "is_media": false,
-   "src_hash": "035c1d2b9a22",
-   "body_hash": "c05217768a86"
-  },
-  "395749": {
-   "msg_id": 19000,
-   "is_media": true,
-   "src_hash": "5e67e8f99c66",
-   "body_hash": "f5f135a152a6"
-  },
   "395750": {
    "msg_id": 19001,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "eb16de072465",
    "body_hash": "980f19dab163"
+  },
+  "395976": {
+   "msg_id": 19222,
+   "is_media": true,
+   "src_hash": "7afc4a8e1c9c",
+   "body_hash": "26031b0798bd"
+  },
+  "395977": {
+   "msg_id": 19223,
+   "is_media": true,
+   "src_hash": "8646b27e8fbb",
+   "body_hash": "ef3942dcfc97"
+  },
+  "395978": {
+   "msg_id": 19224,
+   "is_media": true,
+   "src_hash": "3c8720968a18",
+   "body_hash": "483e838b1602"
   }
  },
  "daily_clubs": {
