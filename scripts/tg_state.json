@@ -1,8 +1,6 @@
 {
- "offside": 395888,
+ "offside": 395890,
  "seen": [
-  "9bfa80875e44",
-  "3561e7dc27bc",
   "8f55abbd5a0e",
   "d37a6ea59aeb",
   "2366f00c0bdb",
@@ -300,13 +298,14 @@
   "4136bd93bb7a",
   "872601ee797d",
   "6d71e281bfe5",
-  "f4b32181af5f"
+  "f4b32181af5f",
+  "b59deda8c08b",
+  "e3a0c1411cdc"
  ],
  "seo_msg": 19125,
  "last_promo": 1797035774.661365,
  "post_retry": {},
  "msgmap": {
-  "395656": 18914,
   "395657": 18915,
   "395658": 18916,
   "395660": 18917,
@@ -505,7 +504,8 @@
   "395885": 19135,
   "395886": 19136,
   "395887": 19137,
-  "395888": 19138
+  "395888": 19138,
+  "395890": 19139
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797035774.661365,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فادحا": 1797009396,
-  "بالسماح": 1797009396,
-  "بدايه ديربي": 1797010296,
-  "خالد المديفر": 1797010296,
-  "فارس عوض": 1797010296,
   "قبل التعاقد": 1797010624,
   "النادي يمر": 1797010624,
   "بمرحله انتقاليه": 1797010624,
@@ -739,7 +734,7 @@
   "قايمه بطل": 1797067886,
   "الرسميه المستدعاه": 1797067886,
   "لمواجهه باريس": 1797067886,
-  "اوروبا": 1797067886,
+  "اوروبا": 1797078687,
   "الرسميه": 1797067886,
   "فرق المسافه": 1797073584,
   "بين البارك": 1797073584,
@@ -753,10 +748,14 @@
   "غابرييل": 1797073904,
   "ماغالايس": 1797073904,
   "جونيور": 1797073904,
-  "تدريبات": 1797075979
+  "تدريبات": 1797075979,
+  "نهايي دوري": 1797078687,
+  "ابطال اوروبا": 1797078687,
+  "منذ ذلك": 1797078687,
+  "نهايي": 1797078687,
+  "ابطال": 1797078687
  },
  "match_glossary": {
-  "Joan Laporta": 1796927477.5776703,
   "Thiago Silva": 1796918571.4236362,
   "Paris Saint-Germain": 1797067889.9976408,
   "Nasser Al-Khelaifi": 1796918571.4236362,
@@ -955,10 +954,10 @@
   "Jeddah Derby": 1797017518.7217736,
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
-  "Gabriel Magalhães": 1797073913.411748
+  "Gabriel Magalhães": 1797073913.411748,
+  "Manchester City": 1797078691.780593
  },
  "parent_en": {
-  "395643": "Bayer Leverkusen vs Beşiktaş delayed  • The Bayer Leverkusen against Beşiktaş kickoff was delayed because one of the teams arrived late. • T",
   "395644": "Bournemouth take the lead against Viktoria Plzeň  • Bournemouth scored their first goal through Croupy, assisted by Brooks [1-0]",
   "395645": "Brighton take the lead against Monaco  ⚽ Ibrahim Osman scored the first goal for Brighton against Monaco, assisted by Georginio Rutter [1-0]",
   "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by",
@@ -1157,15 +1156,10 @@
   "395885": "Paris Saint-Germain squad announced  • Paris Saint-Germain named their official squad to face Paris FC tonight.",
   "395886": "Stadium distance revealed  • The distance between the Parc des Princes and Stade Jean-Bouin is only [44] meters.",
   "395887": "Gabriel Magalhães names his best teammate  • Gabriel Magalhães picked Neymar Jr as the best player he has ever played with.",
-  "395888": "Rodrygo in Real Madrid training"
+  "395888": "Rodrygo in Real Madrid training",
+  "395890": "Chelsea's long winless run against Manchester City  • Chelsea's last win against Manchester City came in the 2020/21 Champions League final."
  },
  "sent_recent": {
-  "395656": {
-   "msg_id": 18914,
-   "is_media": true,
-   "src_hash": "6aa376cee4fc",
-   "body_hash": "63f6b30551b7"
-  },
   "395657": {
    "msg_id": 18915,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "6d71e281bfe5",
    "body_hash": "f4b32181af5f"
+  },
+  "395890": {
+   "msg_id": 19139,
+   "is_media": true,
+   "src_hash": "b59deda8c08b",
+   "body_hash": "e3a0c1411cdc"
   }
  },
  "daily_clubs": {
