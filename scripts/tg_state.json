@@ -1,8 +1,6 @@
 {
- "offside": 396212,
+ "offside": 396213,
  "seen": [
-  "cc991837f500",
-  "1e6ac3dbd9a0",
   "s:ea6f9aa39701",
   "bb8d8d21abdb",
   "440a36e529ec",
@@ -300,13 +298,14 @@
   "978d092d37cf",
   "a9ed8b7cb76a",
   "95d1987b99cd",
-  "71681bae611f"
+  "71681bae611f",
+  "c5a6bc2eb597",
+  "7ded3afdd109"
  ],
  "seo_msg": 19404,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395959": 19205,
   "395960": 19206,
   "395961": 19207,
   "395962": 19208,
@@ -505,7 +504,8 @@
   "396209": 19419,
   "396210": 19420,
   "396211": 19421,
-  "396212": 19422
+  "396212": 19422,
+  "396213": 19423
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعادات": 1797103931,
-  "بدايه": 1797100928,
-  "الاتحاد": 1797101842,
-  "انطلاق": 1797100924,
-  "دخول ندياي": 1797100920,
-  "وخروج سيمينيو": 1797100920,
   "قبل بدايه": 1797100920,
   "ندياي": 1797101855,
   "وخروج": 1797100920,
@@ -753,7 +747,13 @@
   "عرضضييه": 1797104487,
   "وتددخل": 1797104487,
   "لافيا": 1797104487,
-  "يبعددهاا": 1797104487
+  "يبعددهاا": 1797104487,
+  "تستمر العقده": 1797104798,
+  "تحقيق الفوز": 1797104798,
+  "جميع المسابقات": 1797104798,
+  "منذ انتصاره": 1797104798,
+  "نهايي دوري": 1797104798,
+  "ابطال اوروبا": 1797104798
  },
  "match_glossary": {
   "Yann Diomandé": 1796941908.4771445,
@@ -853,7 +853,7 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797104584.534215,
+  "Manchester City": 1797104803.7235305,
   "Borussia Dortmund": 1797092877.1016865,
   "Leeds United": 1797094624.0152762,
   "Ipswich Town": 1797094618.13226,
@@ -958,7 +958,6 @@
   "Alejandro Balde": 1797103969.133618
  },
  "parent_en": {
-  "395951": "Barça tactical setup",
   "395952": "Borussia Dortmund extend lead over Augsburg  ⚽ The fifth goal for Borussia Dortmund against Augsburg [5-2]. • Jude Bellingham.",
   "395953": "Goal ruled out for offside  • Goal ruled out for offside.",
   "395954": "Borussia Dortmund goal disallowed  • Jude Bellingham had a goal disallowed for Borussia Dortmund.",
@@ -1157,15 +1156,10 @@
   "396209": "Shocking miss  • A sitter was missed in bizarre fashion.",
   "396210": "Haaland squanders a crucial chance  • Haaland missed a valuable two-point opportunity.",
   "396211": "Manchester City 3-3 Chelsea  ⚽ Erling Haaland scored, assisted by Jérémy Doku. ⚽ Iliman Ndiaye scored, assisted by Elliot Anderson. ⚽ Levi C",
-  "396212": "Maresca reaction to Haaland missed chance  • Maresca reacted after Erling Haaland missed a chance."
+  "396212": "Maresca reaction to Haaland missed chance  • Maresca reacted after Erling Haaland missed a chance.",
+  "396213": "Chelsea's winless run against Manchester City continues  • Chelsea failed to beat Manchester City for the 15th consecutive match across all "
  },
  "sent_recent": {
-  "395959": {
-   "msg_id": 19205,
-   "is_media": false,
-   "src_hash": "662b8f6a11a3",
-   "body_hash": "b67e51835e2a"
-  },
   "395960": {
    "msg_id": 19206,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "95d1987b99cd",
    "body_hash": "71681bae611f"
+  },
+  "396213": {
+   "msg_id": 19423,
+   "is_media": true,
+   "src_hash": "c5a6bc2eb597",
+   "body_hash": "7ded3afdd109"
   }
  },
  "daily_clubs": {
