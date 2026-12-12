@@ -1,10 +1,6 @@
 {
- "offside": 396241,
+ "offside": 396243,
  "seen": [
-  "5cea6c8447e3",
-  "82082d5dcb7b",
-  "4066abda6af6",
-  "eedb0a705e66",
   "48054e8b616f",
   "837c7e67ff27",
   "010d2a865152",
@@ -300,14 +296,16 @@
   "f8003e61b7e6",
   "08e08e9198bf",
   "ada07f205f81",
-  "4a1f304c1241"
+  "4a1f304c1241",
+  "4c2589648eaa",
+  "9a6c216875fa",
+  "07ec2d7d6a2b",
+  "62d5ee4cd579"
  ],
  "seo_msg": 19449,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395989": 19234,
-  "395990": 19235,
   "395991": 19238,
   "395992": 19239,
   "395993": 19240,
@@ -505,7 +503,9 @@
   "396238": 19448,
   "396239": 19451,
   "396240": 19452,
-  "396241": 19453
+  "396241": 19453,
+  "396242": 19454,
+  "396243": 19455
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 45,
    "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "محاوله": 1797102442,
-  "يبعدد الكرره": 1797102410,
-  "برووعه ويممنع": 1797102410,
-  "الكرره": 1797102410,
-  "برووعه": 1797102410,
-  "ويممنع": 1797102410,
-  "ييضضييع الررابعع": 1797102406,
-  "ييضضييع": 1797102406,
-  "الررابعع": 1797102406,
-  "خطيره": 1797102383,
-  "تصصددي جممييل": 1797102379,
   "جممييل": 1797102379,
   "كادد الثثاالث": 1797102373,
   "الثثاالث": 1797102373,
@@ -666,7 +655,7 @@
   "يبعددهاا": 1797104487,
   "تستمر العقده": 1797104798,
   "تحقيق الفوز": 1797104798,
-  "جميع المسابقات": 1797105399,
+  "جميع المسابقات": 1797112000,
   "منذ انتصاره": 1797104798,
   "نهايي دوري": 1797104798,
   "ابطال اوروبا": 1797104798,
@@ -753,10 +742,20 @@
   "ايتور رويبال": 1797111692,
   "ايتور": 1797111692,
   "رويبال": 1797111692,
-  "اناستاسيوس دوفيكاس": 1797111684
+  "اناستاسيوس دوفيكاس": 1797111684,
+  "يصل الي": 1797112000,
+  "مساهمته التهديفيه": 1797112000,
+  "لاعب وسط": 1797112000,
+  "مساهمته": 1797112000,
+  "التهديفيه": 1797112000,
+  "سيسك فابريغاس": 1797111993,
+  "يحتفل وقام": 1797111993,
+  "بجمع اللاعبين": 1797111993,
+  "حوله ليتحدث": 1797111993,
+  "معهم عقب": 1797111993,
+  "صافره النهايه": 1797111993
  },
  "match_glossary": {
-  "Sunday's Bayern Munich": 1796980623.8173661,
   "Rayan Aït-Nouri": 1796980909.6482604,
   "Al-Qadsiah": 1796996522.1048648,
   "Al-Fateh": 1796996522.1048648,
@@ -951,15 +950,14 @@
   "Racing Santander": 1797111718.090771,
   "Real Betis": 1797111751.4109104,
   "Iñigo Vissenti": 1797108165.4820898,
-  "Nico Paz": 1797111688.6532414,
+  "Nico Paz": 1797112001.4172246,
   "Jacobo Ramón": 1797111688.6532414,
   "Alex Valley": 1797111688.6532414,
   "Aitor Ruibal": 1797111718.090771,
-  "Anastasios Dovikas": 1797111688.6532414
+  "Anastasios Dovikas": 1797111688.6532414,
+  "Cesc Fàbregas": 1797111996.901445
  },
  "parent_en": {
-  "395981": "Match statistics  • Match statistics.",
-  "395982": "Paris Saint-Germain second goal build-up",
   "395983": "Palmeiras face Mamelodi Sundowns in Intercontinental Cup semi-final  • Palmeiras play Mamelodi Sundowns in the FIFA Intercontinental Cup sem",
   "395984": "PSG lead at halftime  ⚽ Paris Saint-Germain 2-0 Paris Saint-Germain  ⚽ Vitinha scored a penalty for Paris Saint-Germain.  ⚽ Quentin Ndjantou",
   "395986": "Palmeiras goal ruled out against Mamelodi Sundowns",
@@ -1157,21 +1155,11 @@
   "396238": "Brilliant finish by the Spanish full-back",
   "396239": "Como 2-1 Bologna  ⚽ Jacobo Ramón scored, assisted by Nico Paz. ⚽ Alex Valley scored, assisted by Anastasios Dovikas. ⚽ Luis Ferguson scored,",
   "396240": "Isco levels the score for Real Betis  • ⚽️ Isco scored, assisted by Aitor Ruibal, in the 66th minute to make it 1-1 for Real Betis against R",
-  "396241": "Goal replay for Real Betis  • Goal replay for Real Betis."
+  "396241": "Goal replay for Real Betis  • Goal replay for Real Betis.",
+  "396242": "Cesc Fàbregas keeps his composure after the whistle  • Cesc Fàbregas did not celebrate and gathered his players around him to speak to them ",
+  "396243": "Nico Paz reaches milestone  • Nico Paz has reached 23 goal involvements across all competitions, more than any other midfielder."
  },
  "sent_recent": {
-  "395989": {
-   "msg_id": 19234,
-   "is_media": true,
-   "src_hash": "s:2eab55ee6916",
-   "body_hash": "s:2eab55ee6916"
-  },
-  "395990": {
-   "msg_id": 19235,
-   "is_media": true,
-   "src_hash": "b19af4fd5cd7",
-   "body_hash": "6d7315d24a1f"
-  },
   "395991": {
    "msg_id": 19238,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "ada07f205f81",
    "body_hash": "4a1f304c1241"
+  },
+  "396242": {
+   "msg_id": 19454,
+   "is_media": false,
+   "src_hash": "4c2589648eaa",
+   "body_hash": "9a6c216875fa"
+  },
+  "396243": {
+   "msg_id": 19455,
+   "is_media": true,
+   "src_hash": "07ec2d7d6a2b",
+   "body_hash": "62d5ee4cd579"
   }
  },
  "daily_clubs": {
