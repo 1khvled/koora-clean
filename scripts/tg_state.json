@@ -1,12 +1,6 @@
 {
- "offside": 395972,
+ "offside": 395975,
  "seen": [
-  "e9e4a43cbde0",
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "24da3092beb4",
-  "e005e40f5b39",
-  "b548b46a569b",
   "bf42457aee8d",
   "327f73068c37",
   "5e715b4cb075",
@@ -300,15 +294,18 @@
   "ad094c1ee61c",
   "e25e5ea3135d",
   "416bfa3ec48c",
-  "8c51fede6ed0"
+  "8c51fede6ed0",
+  "141ab19f15ca",
+  "2b9a6533b5d6",
+  "49c75eb10f8a",
+  "156118d8bb75",
+  "eb16de072465",
+  "980f19dab163"
  ],
  "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395738": 18995,
-  "395739": 18996,
-  "395740": 18997,
   "395741": 18998,
   "395748": 18999,
   "395749": 19000,
@@ -505,7 +502,10 @@
   "395969": 19213,
   "395970": 19216,
   "395971": 19217,
-  "395972": 19218
+  "395972": 19218,
+  "395973": 19219,
+  "395974": 19220,
+  "395975": 19221
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 17
+   "ok": 37,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 29,
+   "ok": 30,
    "fail": 27
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "المباراه غدا": 1797066979,
   "وهو يشارك": 1797066979,
   "لانه يستحق": 1797066979,
   "اسدي اليه": 1797066979,
@@ -648,7 +647,7 @@
   "ابسوييتش": 1797088025,
   "بارردوو": 1797088025,
   "بدايه المباريات": 1797087999,
-  "الجوله الخامسه": 1797091607,
+  "الجوله الخامسه": 1797094392,
   "احمد عبده": 1797087999,
   "كرافن كوتيج": 1797087999,
   "بورتمان رود": 1797087999,
@@ -685,10 +684,10 @@
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
   "جيكوب ميرفي": 1797091582,
-  "نهايه": 1797090713,
+  "نهايه": 1797094392,
   "الممتاز": 1797090713,
-  "الجوله": 1797092531,
-  "الخامسه": 1797090713,
+  "الجوله": 1797094392,
+  "الخامسه": 1797094392,
   "فابياان رييدر": 1797091353,
   "اسيسست روبن": 1797091353,
   "فابياان": 1797091353,
@@ -740,11 +739,11 @@
   "بداعي التسلل": 1797092794,
   "بداعي": 1797092794,
   "التسلل": 1797092794,
-  "دانييل بودينس": 1797093181,
+  "دانييل بودينس": 1797094392,
   "الشباب": 1797093703,
   "دانييل": 1797093181,
   "بودينس": 1797093181,
-  "ياسين عدلي": 1797093181,
+  "ياسين عدلي": 1797094392,
   "فيتينا يضيع": 1797093106,
   "فيتينا": 1797093106,
   "اعاده لقطه": 1797093084,
@@ -753,7 +752,8 @@
   "كالفيرت لوين": 1797093388,
   "كالفيرت": 1797093388,
   "النصر كاملا": 1797093703,
-  "كاملا": 1797093703
+  "كاملا": 1797093703,
+  "انقاذ": 1797094303
  },
  "match_glossary": {
   "Kajetan Szmyt": 1796931894.914037,
@@ -911,7 +911,7 @@
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
   "Official Al-Nassr": 1797087098.557759,
-  "Al-Shabab": 1797093447.9889657,
+  "Al-Shabab": 1797094397.2585292,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
@@ -942,7 +942,7 @@
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
-  "Al-Nassr": 1797093926.2233152,
+  "Al-Nassr": 1797094397.2585292,
   "Rashad Al-Dosari": 1797091608.2041826,
   "Mashari Al-Qarni": 1797091608.2041826,
   "Al-Ola Park": 1797091608.2041826,
@@ -951,16 +951,13 @@
   "Amer Al-Khudairi": 1797092532.0305588,
   "The Paris": 1797092862.8120716,
   "Kevin Trapp": 1797092858.2897742,
-  "Daniel Podence": 1797093204.2247546,
-  "Yassin Adly": 1797093204.2247546,
+  "Daniel Podence": 1797094397.2585292,
+  "Yassin Adly": 1797094397.2585292,
   "Cristiano Ronaldo": 1797093447.9889657,
   "Dominic Calvert-Lewin": 1797093430.283478,
   "Full Al-Shabab": 1797093926.2233152
  },
  "parent_en": {
-  "395724": "🚨🚨⚽️ – The eight Spanish clubs competing in European competitions end their week unbeaten, with 5 wins and 3 draws, for the third time in hi",
-  "395725": "Mohamed Salah’s output matches Liverpool’s league goal tally  • Mohamed Salah’s goal contributions for Trabzonspor this season are equal to ",
-  "395727": "Hamza Abdel Karim could leave Barcelona on loan  • Hamza Abdel Karim may depart Barcelona on a temporary loan deal in the upcoming winter tr",
   "395728": "Romelu Lukaku transfer exit on the cards  • Romelu Lukaku could leave Fenerbahçe in the winter transfer window, according to Nicolò Schira.",
   "395729": "Friday blessings on the Prophet  • May peace and blessings be upon the Prophet Muhammad.",
   "395730": "Arsenal target Marcus Thuram  • Arsenal are keen to sign Inter striker Marcus Thuram in the upcoming summer transfer window.",
@@ -1157,27 +1154,12 @@
   "395969": "Daniel Podence gives Al‑Shabab 1-0 win over Al‑Nasr  ⚽ Daniel Podence scored a 28th‑minute goal for Al‑Shabab, assisted by Yassin Adly.",
   "395970": "Calvert-Lewin misses early chance  • Dominic Calvert-Lewin missed a chance to score the opening goal.",
   "395971": "Cristiano Ronaldo reacts to Al-Shabab goal  • Cristiano Ronaldo reacted to the goal scored by Al-Shabab.",
-  "395972": "Full Al-Shabab goal against Al-Nassr"
+  "395972": "Full Al-Shabab goal against Al-Nassr",
+  "395973": "Araújo makes crucial block  • Araújo made a vital defensive clearance.",
+  "395974": "Wirtz close",
+  "395975": "Al-Shabab lead Al-Nassr at the break  • Daniel Podence scored, assisted by Yassin Adly to put Al-Shabab 1-0 up against Al-Nassr."
  },
  "sent_recent": {
-  "395738": {
-   "msg_id": 18995,
-   "is_media": true,
-   "src_hash": "c6d79ac8816f",
-   "body_hash": "b53cca4e1235"
-  },
-  "395739": {
-   "msg_id": 18996,
-   "is_media": false,
-   "src_hash": "d69406a4e0df",
-   "body_hash": "f6294b978db0"
-  },
-  "395740": {
-   "msg_id": 18997,
-   "is_media": true,
-   "src_hash": "f8060dd228cf",
-   "body_hash": "a04c76b5fe4c"
-  },
   "395741": {
    "msg_id": 18998,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "416bfa3ec48c",
    "body_hash": "8c51fede6ed0"
+  },
+  "395973": {
+   "msg_id": 19219,
+   "is_media": true,
+   "src_hash": "141ab19f15ca",
+   "body_hash": "2b9a6533b5d6"
+  },
+  "395974": {
+   "msg_id": 19220,
+   "is_media": true,
+   "src_hash": "49c75eb10f8a",
+   "body_hash": "156118d8bb75"
+  },
+  "395975": {
+   "msg_id": 19221,
+   "is_media": true,
+   "src_hash": "eb16de072465",
+   "body_hash": "980f19dab163"
   }
  },
  "daily_clubs": {
