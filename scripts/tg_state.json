@@ -1,16 +1,6 @@
 {
- "offside": 395946,
+ "offside": 395952,
  "seen": [
-  "ff28a047d305",
-  "d70c492d1fb0",
-  "fb13d3ef9340",
-  "9b3a8b871183",
-  "ae0f1461c646",
-  "99066cd95ca6",
-  "6ad5906ca222",
-  "e82ca428c2f4",
-  "8136619be8b1",
-  "b08a632365a3",
   "94e173fba5d4",
   "722a5ba11734",
   "886cabd07444",
@@ -300,19 +290,22 @@
   "1740982695a4",
   "623cd039441e",
   "a6f3f41b0363",
-  "6a172fe9cd5b"
+  "6a172fe9cd5b",
+  "d1baceb22aed",
+  "49bc0fb4c73f",
+  "608c0fa87d0e",
+  "cc853f7e6a73",
+  "056e812741f4",
+  "23c3a9352d71",
+  "bb2c2343e8d6",
+  "e10f621ab6a9",
+  "cb63317265c6",
+  "39c00a363f7f"
  ],
  "seo_msg": 19191,
  "last_promo": 1797078986.645666,
- "post_retry": {
-  "395946": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "395708": 18966,
-  "395710": 18969,
-  "395711": 18970,
-  "395713": 18971,
-  "395714": 18972,
   "395715": 18973,
   "395716": 18974,
   "395717": 18975,
@@ -507,7 +500,12 @@
   "395941": 19188,
   "395942": 19189,
   "395943": 19190,
-  "395944": 19193
+  "395944": 19193,
+  "395946": 19194,
+  "395948": 19195,
+  "395949": 19196,
+  "395951": 19197,
+  "395952": 19198
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -515,58 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 34,
    "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 28,
-   "fail": 30
+   "ok": 26,
+   "fail": 26
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 14,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 9,
+   "ok": 10,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 19,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "احمد شراحيلي": 1797016002,
-  "شراحيلي": 1797016002,
-  "يستعد للدخول": 1797015990,
-  "يستعد": 1797015990,
-  "للدخول": 1797015990,
-  "ديوون لوبيي": 1797016304,
-  "ودفااع الاهليي": 1797016304,
-  "ديوون": 1797016304,
-  "لوبيي": 1797016304,
-  "ودفااع": 1797016304,
-  "اتي ماشاء": 1797016809,
   "ماشاء": 1797016809,
   "ستيفن": 1797016692,
   "بيرخفين": 1797016692,
@@ -616,7 +603,7 @@
   "الرسميه المستدعاه": 1797067886,
   "لمواجهه باريس": 1797067886,
   "اوروبا": 1797078687,
-  "الرسميه": 1797092187,
+  "الرسميه": 1797092536,
   "فرق المسافه": 1797073584,
   "بين البارك": 1797073584,
   "برانس وستاد": 1797073584,
@@ -636,28 +623,28 @@
   "نهايي": 1797078687,
   "ابطال": 1797078687,
   "قايمه": 1797081087,
-  "لمواجهه": 1797092187,
-  "الرسميه لمواجهه": 1797092187,
-  "تشكيله": 1797092187,
+  "لمواجهه": 1797092536,
+  "الرسميه لمواجهه": 1797092495,
+  "تشكيله": 1797092495,
   "اوغسبورغ": 1797091611,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
   "ايبسويتش": 1797083504,
-  "بدايه المباراه": 1797085903,
+  "بدايه المباراه": 1797092531,
   "الجوله الثالثه": 1797088887,
   "منقوله عبر": 1797085903,
   "احمد النفيسه": 1797085903,
   "سيغنال ايدونا": 1797085903,
-  "بدايه": 1797091637,
+  "بدايه": 1797092531,
   "سيمون جونز": 1797085893,
   "سيمون": 1797085893,
   "يتواجد": 1797085893,
   "عبد الله": 1797088887,
   "جمعه باه": 1797088887,
   "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797091353,
-  "اوغسبوورغ": 1797091353,
+  "بوروسييا": 1797092550,
+  "اوغسبوورغ": 1797092550,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
@@ -728,7 +715,7 @@
   "جيكوب ميرفي": 1797091582,
   "نهايه": 1797090713,
   "الممتاز": 1797090713,
-  "الجوله": 1797090713,
+  "الجوله": 1797092531,
   "الخامسه": 1797090713,
   "فابياان رييدر": 1797091353,
   "اسيسست روبن": 1797091353,
@@ -755,11 +742,20 @@
   "لتياغو سيلفا": 1797091889,
   "قبل جماهير": 1797091889,
   "بطل اوروبا": 1797091889,
-  "لتياغو": 1797091889
+  "لتياغو": 1797091889,
+  "الخامس بوروسييا": 1797092550,
+  "الخامس": 1797092550,
+  "الرسم التكتيكي": 1797092543,
+  "الرسم": 1797092543,
+  "التكتيكي": 1797092543,
+  "للبارسا": 1797092543,
+  "التشكيله الرسميه": 1797092536,
+  "التشكيله": 1797092536,
+  "الجوله الرابعه": 1797092531,
+  "عامر الخوذيري": 1797092531,
+  "المباراه": 1797092531
  },
  "match_glossary": {
-  "Ousmane Sow": 1796928214.305883,
-  "Viktoria Plzeň": 1796940134.5468583,
   "Bayer Leverkusen": 1796941632.5101922,
   "Fourth Juventus": 1796929117.8782861,
   "Zaki Shilayk": 1796929363.8780515,
@@ -913,8 +909,8 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797091634.3909376,
+  "Manchester City": 1797092538.564443,
+  "Borussia Dortmund": 1797092551.047319,
   "Leeds United": 1797090700.6527128,
   "Ipswich Town": 1797091589.1992846,
   "Newcastle United": 1797091589.1992846,
@@ -943,7 +939,7 @@
   "Dara O'Shea": 1797091589.1992846,
   "Abdoulaye Kamara": 1797088894.1429753,
   "Fábio Silva": 1797088894.1429753,
-  "Paris Saint-Germain": 1797091894.9335275,
+  "Paris Saint-Germain": 1797092532.0305588,
   "Anton Kadi": 1797090154.5037706,
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
@@ -957,14 +953,11 @@
   "Rashad Al-Dosari": 1797091608.2041826,
   "Mashari Al-Qarni": 1797091608.2041826,
   "Al-Ola Park": 1797091608.2041826,
-  "Thiago Silva": 1797091894.9335275
+  "Thiago Silva": 1797091894.9335275,
+  "Jude Bellingham": 1797092551.047319,
+  "Amer Al-Khudairi": 1797092532.0305588
  },
  "parent_en": {
-  "395694": "Bayer Leverkusen double lead against Beşiktaş  ⚽️ Christian Kofane scored the second goal for Bayer Leverkusen in the 55th minute, assisted ",
-  "395697": "Monaco pull one back against Brighton  • First goal for Monaco against Brighton [2-1] ⚽️ Edan Diop scored, assisted by Vanderson.",
-  "395698": "Monaco pull one back against Brighton & Hove Albion  • ⚽️ Edan Diop scored the first goal for Monaco in the 73rd minute, assisted by Vanders",
-  "395699": "Monaco pull level against Brighton  ⚽️ Edan Diop scored, assisted by Denis Zakaria [2-2]",
-  "395700": "Monaco equalize against Brighton & Hove Albion  • Edan Diop scored in the 75th minute to make it 2-2 for Monaco against Brighton & Hove Albi",
   "395701": "Monaco goals replay",
   "395703": "Edan Diop misses hat-trick chance  • Edan Diop missed out on a hat-trick after squandering a clear-cut chance.",
   "395704": "Brighton draw 2-2 with Monaco  • Ibrahim Osman scored for Brighton, assisted by Georginio Rutter. • Yasin Ayari scored for Brighton, assiste",
@@ -1159,39 +1152,14 @@
   "395941": "Riyadh Derby kicks off  • Al-Nassr vs Al-Shabab • Broadcast on Thmanyah 1 and the Thmanyah platform • Commentators: Rashad Al-Dosari and Mas",
   "395942": "Augsburg extend lead against Borussia Dortmund  • Fabian Rieder scored the second goal for Augsburg against Borussia Dortmund, assisted by R",
   "395943": "Second halves underway in the Premier League",
-  "395944": "Paris Saint-Germain fans honor Thiago Silva"
+  "395944": "Paris Saint-Germain fans honor Thiago Silva",
+  "395946": "Barcelona starting XI confirmed for Malaga clash  • Barcelona have announced their official lineup to face Malaga.",
+  "395948": "Ligue 1 Matchday 14 kicks off: Paris Saint-Germain vs Paris  • Live on beIN SPORTS 3 with commentary by Amer Al-Khudairi at Parc des Princes",
+  "395949": "Manchester City and Chelsea starting lineups  • Official starting XIs announced for the Manchester City and Chelsea clash.",
+  "395951": "Barça tactical setup",
+  "395952": "Borussia Dortmund extend lead over Augsburg  ⚽ The fifth goal for Borussia Dortmund against Augsburg [5-2]. • Jude Bellingham."
  },
  "sent_recent": {
-  "395708": {
-   "msg_id": 18966,
-   "is_media": false,
-   "src_hash": "5b4fc27d4f78",
-   "body_hash": "f38c1cc7cf7c"
-  },
-  "395710": {
-   "msg_id": 18969,
-   "is_media": false,
-   "src_hash": "a844dbfb067b",
-   "body_hash": "40b832cb485d"
-  },
-  "395711": {
-   "msg_id": 18970,
-   "is_media": true,
-   "src_hash": "55d23f097824",
-   "body_hash": "ea2297401827"
-  },
-  "395713": {
-   "msg_id": 18971,
-   "is_media": true,
-   "src_hash": "1a4a3f3c29b6",
-   "body_hash": "0ce799de3a6a"
-  },
-  "395714": {
-   "msg_id": 18972,
-   "is_media": true,
-   "src_hash": "4976703e362e",
-   "body_hash": "5e27698245e5"
-  },
   "395715": {
    "msg_id": 18973,
    "is_media": true,
@@ -2361,6 +2329,36 @@
    "is_media": true,
    "src_hash": "a6f3f41b0363",
    "body_hash": "6a172fe9cd5b"
+  },
+  "395946": {
+   "msg_id": 19194,
+   "is_media": true,
+   "src_hash": "d1baceb22aed",
+   "body_hash": "49bc0fb4c73f"
+  },
+  "395948": {
+   "msg_id": 19195,
+   "is_media": false,
+   "src_hash": "608c0fa87d0e",
+   "body_hash": "cc853f7e6a73"
+  },
+  "395949": {
+   "msg_id": 19196,
+   "is_media": true,
+   "src_hash": "056e812741f4",
+   "body_hash": "23c3a9352d71"
+  },
+  "395951": {
+   "msg_id": 19197,
+   "is_media": true,
+   "src_hash": "bb2c2343e8d6",
+   "body_hash": "e10f621ab6a9"
+  },
+  "395952": {
+   "msg_id": 19198,
+   "is_media": false,
+   "src_hash": "cb63317265c6",
+   "body_hash": "39c00a363f7f"
   }
  },
  "daily_clubs": {
