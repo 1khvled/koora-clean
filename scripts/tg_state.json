@@ -1,8 +1,6 @@
 {
- "offside": 395925,
+ "offside": 395927,
  "seen": [
-  "5e67e8f99c66",
-  "f5f135a152a6",
   "50014df1fbe4",
   "fb4a309e2a26",
   "06787190a2b1",
@@ -300,13 +298,14 @@
   "3d36a45635fd",
   "9ec8cd072640",
   "b822945c35e0",
-  "faee87215e65"
+  "faee87215e65",
+  "5e0f46456c9d",
+  "2065a6ba522d"
  ],
  "seo_msg": 19168,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395689": 18949,
   "395690": 18950,
   "395691": 18951,
   "395692": 18952,
@@ -505,7 +504,8 @@
   "395922": 19171,
   "395923": 19172,
   "395924": 19173,
-  "395925": 19174
+  "395925": 19174,
+  "395927": 19175
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 42,
    "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مختاار": 1797013279,
-  "تصديي": 1797013279,
-  "خراافي": 1797013279,
   "هوغو لوريس": 1797013697,
   "يعتزل كره": 1797013697,
   "لوريس": 1797013697,
@@ -662,7 +659,7 @@
   "الرسميه المستدعاه": 1797067886,
   "لمواجهه باريس": 1797067886,
   "اوروبا": 1797078687,
-  "الرسميه": 1797087092,
+  "الرسميه": 1797089499,
   "فرق المسافه": 1797073584,
   "بين البارك": 1797073584,
   "برانس وستاد": 1797073584,
@@ -684,7 +681,7 @@
   "قايمه": 1797081087,
   "لمواجهه": 1797082314,
   "الرسميه لمواجهه": 1797087092,
-  "تشكيله": 1797087092,
+  "تشكيله": 1797089499,
   "اوغسبورغ": 1797088636,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
@@ -753,10 +750,12 @@
   "كين لويس": 1797088695,
   "لويس بووترر": 1797088674,
   "بووترر": 1797088674,
-  "دارا اوشي": 1797088583
+  "دارا اوشي": 1797088583,
+  "ديربي باريس": 1797089499,
+  "باريس": 1797089499,
+  "ديربي": 1797089499
  },
  "match_glossary": {
-  "Jagiellonia Białystok": 1796931894.914037,
   "Quinten Timber": 1796926030.5277007,
   "Jørgen Strand Larsen": 1796931894.914037,
   "Strand Larsen": 1796925992.6406927,
@@ -955,10 +954,10 @@
   "Serhou Guirassy": 1797088894.1429753,
   "Dara O'Shea": 1797088613.0221732,
   "Abdoulaye Kamara": 1797088894.1429753,
-  "Fábio Silva": 1797088894.1429753
+  "Fábio Silva": 1797088894.1429753,
+  "Paris Saint-Germain": 1797089504.4194617
  },
  "parent_en": {
-  "395676": "Bournemouth lead Viktoria Plzeň at the break  • Eli Junior Kroupi scored for Bournemouth, assisted by David Brooks. • Amine Adli scored the ",
   "395677": "Brighton lead Monaco at the break  • ⚽️ Ibrahim Osman scored, assisted by Georginio Rutter to put Brighton 1-0 up against Monaco in the UEFA",
   "395678": "AC Milan lead Sunderland 3-0 at half-time in the Europa League  • Gonçalo Ramos scored, assisted by Ardon Jashari. • Ardon Jashari scored. •",
   "395679": "Bayer Leverkusen lead at the break  • Afonso Moreira scored the first goal for Bayer Leverkusen, assisted by Patrik Schick [1-0].",
@@ -1157,15 +1156,10 @@
   "395922": "Serhou Guirassy's fourth goal powers Dortmund to 4-0 win over Augsburg  ⚽ Serhou Guirassy scored a 41st‑minute goal, assisted by Joey Veerma",
   "395923": "Brentford's second goal against Fulham  ⚽ Louis Bootrr scored the second goal for Brentford.",
   "395924": "Louis Bootrr nets second for Brentford in 2‑0 win over Fulham  ⚽ Louis Bootrr scored a 12th‑minute goal for Brentford, making it 2‑0.",
-  "395925": "Borussia Dortmund dominate Augsburg at the break  • Borussia Dortmund lead Augsburg 4-0 at half-time. • Abdoulaye Kamara scored an own goal."
+  "395925": "Borussia Dortmund dominate Augsburg at the break  • Borussia Dortmund lead Augsburg 4-0 at half-time. • Abdoulaye Kamara scored an own goal.",
+  "395927": "Paris Saint-Germain announce starting lineup for Paris FC derby"
  },
  "sent_recent": {
-  "395689": {
-   "msg_id": 18949,
-   "is_media": true,
-   "src_hash": "d4a345d99798",
-   "body_hash": "86fe07021100"
-  },
   "395690": {
    "msg_id": 18950,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9ec8cd072640",
    "body_hash": "b822945c35e0"
+  },
+  "395927": {
+   "msg_id": 19175,
+   "is_media": true,
+   "src_hash": "5e0f46456c9d",
+   "body_hash": "2065a6ba522d"
   }
  },
  "daily_clubs": {
