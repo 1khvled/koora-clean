@@ -1,10 +1,6 @@
 {
- "offside": 395938,
+ "offside": 395940,
  "seen": [
-  "50c909a9a88a",
-  "15a7cb47cd20",
-  "a368d026facb",
-  "34d4c1563589",
   "fbe2c1661b2e",
   "cd0a4073f9f1",
   "f1a529ef5298",
@@ -300,16 +296,18 @@
   "9b359a8db7fc",
   "ed54602d914f",
   "d89c653a4139",
-  "d7a2028d00a6"
+  "d7a2028d00a6",
+  "e1071013e5c5",
+  "2444396b8a2a",
+  "7a53d6a26f78",
+  "08c95b53f586"
  ],
  "seo_msg": 19168,
  "last_promo": 1797078986.645666,
  "post_retry": {
-  "395937": 2
+  "395937": 3
  },
  "msgmap": {
-  "395700": 18959,
-  "395701": 18960,
   "395703": 18961,
   "395704": 18962,
   "395705": 18963,
@@ -507,7 +505,9 @@
   "395934": 19181,
   "395935": 19182,
   "395936": 19183,
-  "395938": 19184
+  "395938": 19184,
+  "395939": 19185,
+  "395940": 19186
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -515,11 +515,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 19
+   "ok": 35,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 25,
+   "ok": 27,
    "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -556,15 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "تتحول مباشره": 1797015695,
-  "الي فرصه": 1797015695,
-  "تتحول": 1797015695,
-  "مباشره": 1797015695,
-  "بيرغوين": 1797015691,
-  "غونسالفيس": 1797015691,
-  "للاشتباك": 1797015691,
-  "عاد ميندي": 1797015684,
-  "سريعا": 1797015684,
   "تصصدي الديربيي": 1797016070,
   "تصصدي": 1797016070,
   "الديربيي": 1797016070,
@@ -682,8 +673,8 @@
   "عبد الله": 1797088887,
   "جمعه باه": 1797088887,
   "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797090100,
-  "اوغسبوورغ": 1797090100,
+  "بوروسييا": 1797091353,
+  "اوغسبوورغ": 1797091353,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
@@ -700,8 +691,8 @@
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
-  "ابسويتش تاون": 1797091004,
-  "ماتياس فيرنانديز": 1797091004,
+  "ابسويتش تاون": 1797091296,
+  "ماتياس فيرنانديز": 1797091296,
   "جاكوب ميرفي": 1797088406,
   "ابسويتش": 1797088583,
   "ماتياس": 1797088406,
@@ -715,7 +706,7 @@
   "ابسوييتش": 1797088025,
   "بارردوو": 1797088025,
   "بدايه المباريات": 1797087999,
-  "الجوله الخامسه": 1797091004,
+  "الجوله الخامسه": 1797091296,
   "احمد عبده": 1797087999,
   "كرافن كوتيج": 1797087999,
   "بورتمان رود": 1797087999,
@@ -751,16 +742,22 @@
   "ايغور": 1797090412,
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
-  "جيكوب ميرفي": 1797091004,
+  "جيكوب ميرفي": 1797091296,
   "نهايه": 1797090713,
   "الممتاز": 1797090713,
   "الجوله": 1797090713,
-  "الخامسه": 1797090713
+  "الخامسه": 1797090713,
+  "فابياان رييدر": 1797091353,
+  "اسيسست روبن": 1797091353,
+  "فابياان": 1797091353,
+  "رييدر": 1797091353,
+  "بلال الخنوس": 1797091313,
+  "يونيون برلين": 1797091313,
+  "الخنوس": 1797091313,
+  "يونيون": 1797091313,
+  "برلين": 1797091313
  },
  "match_glossary": {
-  "Paul Onuachu": 1796931849.784037,
-  "Kolo Muani": 1796926963.6104004,
-  "Borja Iglesias": 1796931831.697847,
   "Randal Kolo Muani": 1796931842.6987271,
   "Jeff Ekhator": 1796931842.6987271,
   "Kacper Szymanski": 1796928214.305883,
@@ -923,7 +920,7 @@
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797090154.5037706,
+  "Borussia Dortmund": 1797091353.9161012,
   "Leeds United": 1797090700.6527128,
   "Ipswich Town": 1797088613.0221732,
   "Newcastle United": 1797088613.0221732,
@@ -957,11 +954,12 @@
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
   "Jayden Antony": 1797090715.5605497,
-  "Keane Lewis-Potter": 1797090715.5605497
+  "Keane Lewis-Potter": 1797090715.5605497,
+  "Fabian Rieder": 1797091353.9161012,
+  "Robin Fellhauer": 1797091353.9161012,
+  "Union Berlin": 1797091349.8111775
  },
  "parent_en": {
-  "395687": "Brighton second goal replay",
-  "395688": "Second half underway",
   "395689": "Chelsea closing in on £119M deal  • Simon Phillips reports Chelsea are on the verge of signing Alex Scott for 119 million euros.",
   "395690": "Viktoria Plzeň trail Bournemouth 2-3  • Tobias Palščák scored Viktoria Plzeň's third goal, assisted by Vydra.",
   "395691": "Viktoria Plzeň score third against Bournemouth  • ⚽️ Tobias Palščák scored the 3rd goal for Viktoria Plzeň against Bournemouth in the 66th m",
@@ -1159,21 +1157,11 @@
   "395934": "Igor Thiago missed chance",
   "395935": "Munoz misses a golden chance  • Munoz missed a big chance.",
   "395936": "Half-time deadlock in the Premier League  • Liverpool 0-0 Leeds United at the break",
-  "395938": "Brentford lead Fulham at the break  • Brentford lead Fulham 2-0 at half-time in the Premier League. • Jayden Antony scored for Brentford. • "
+  "395938": "Brentford lead Fulham at the break  • Brentford lead Fulham 2-0 at half-time in the Premier League. • Jayden Antony scored for Brentford. • ",
+  "395939": "Bilal El Khannouss scores for Stuttgart  • Bilal El Khannouss scored for Stuttgart against Union Berlin.",
+  "395940": "Augsburg trail Borussia Dortmund 4-2  ⚽️ Fabian Rieder scored, assisted by Robin Fellhauer"
  },
  "sent_recent": {
-  "395700": {
-   "msg_id": 18959,
-   "is_media": true,
-   "src_hash": "b1d16dd2f52d",
-   "body_hash": "183e712bf9ff"
-  },
-  "395701": {
-   "msg_id": 18960,
-   "is_media": true,
-   "src_hash": "688bb749a7ac",
-   "body_hash": "ca36998370bc"
-  },
   "395703": {
    "msg_id": 18961,
    "is_media": true,
@@ -2361,6 +2349,18 @@
    "is_media": true,
    "src_hash": "ed54602d914f",
    "body_hash": "d89c653a4139"
+  },
+  "395939": {
+   "msg_id": 19185,
+   "is_media": true,
+   "src_hash": "e1071013e5c5",
+   "body_hash": "2444396b8a2a"
+  },
+  "395940": {
+   "msg_id": 19186,
+   "is_media": false,
+   "src_hash": "7a53d6a26f78",
+   "body_hash": "08c95b53f586"
   }
  },
  "daily_clubs": {
