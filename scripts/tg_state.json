@@ -1,10 +1,6 @@
 {
- "offside": 396002,
+ "offside": 396004,
  "seen": [
-  "1efe643957c3",
-  "7a972502a8e5",
-  "3fd3bf30a9e2",
-  "d1182636640d",
   "dc7c2f3f4312",
   "029744fad8d2",
   "1c5685ad0716",
@@ -300,14 +296,16 @@
   "s:89b36c098648",
   "3191819c900f",
   "1160a57f93b0",
-  "adc84ed0d382"
+  "adc84ed0d382",
+  "540e7e061e0a",
+  "57e030c7c743",
+  "4037c087c37e",
+  "85d103a7acc4"
  ],
  "seo_msg": 19236,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395774": 19027,
-  "395775": 19028,
   "395776": 19029,
   "395777": 19030,
   "395778": 19031,
@@ -505,7 +503,9 @@
   "395999": 19246,
   "396000": 19247,
   "396001": 19248,
-  "396002": 19249
+  "396002": 19249,
+  "396003": 19250,
+  "396004": 19251
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 16
+   "ok": 36,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 26,
+   "ok": 27,
    "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يتواجد": 1797085893,
-  "عبد الله": 1797092872,
-  "جمعه باه": 1797092872,
-  "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797092550,
   "اوغسبوورغ": 1797092550,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
@@ -753,7 +748,12 @@
   "العالم": 1797096979,
   "تصصطدمم بالدفاعع": 1797097321,
   "بالدفاعع": 1797097321,
-  "للاصابه": 1797097285
+  "للاصابه": 1797097285,
+  "تسديده": 1797097599,
+  "تسديده نيتو": 1797097599,
+  "نييتوو فووق": 1797097584,
+  "نييتوو": 1797097584,
+  "العاررضضه": 1797097584
  },
  "match_glossary": {
   "Ali Mohamed": 1797006095.524779,
@@ -958,8 +958,6 @@
   "Ahmad Al-Balushi": 1797097010.4128845
  },
  "parent_en": {
-  "395762": "Commentators announced for matchday 16 in La Liga",
-  "395763": "Al-Qadsiah take late lead against Al-Fateh  • Mohammed Al-Qahtani scored the second goal for Al-Qadsiah against Al-Fateh in the 90th minute,",
   "395764": "Al-Qadsiah edge Al-Fateh in Roshn Saudi League  • Al-Qadsiah beat Al-Fateh 2-1 in round 15 of the Saudi Roshan League • Matteo Retegui score",
   "395765": "Premier League matchday 15 commentators announced",
   "395766": "Al-Hilal starting XI against Al-Kholood  • Al-Hilal announced their official starting lineup to face Al-Kholood.",
@@ -1157,21 +1155,11 @@
   "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense.",
   "396000": "Caicedo injury concern  • Caicedo went down with an injury.",
   "396001": "Come back.",
-  "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense."
+  "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense.",
+  "396003": "Nieto fires over the bar  • Nieto's shot sailed over the crossbar.",
+  "396004": "Neto shot"
  },
  "sent_recent": {
-  "395774": {
-   "msg_id": 19027,
-   "is_media": true,
-   "src_hash": "0f83fff624b3",
-   "body_hash": "bc6a23c86dae"
-  },
-  "395775": {
-   "msg_id": 19028,
-   "is_media": false,
-   "src_hash": "ec4a06de42cd",
-   "body_hash": "898e7832101c"
-  },
   "395776": {
    "msg_id": 19029,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "1160a57f93b0",
    "body_hash": "adc84ed0d382"
+  },
+  "396003": {
+   "msg_id": 19250,
+   "is_media": false,
+   "src_hash": "540e7e061e0a",
+   "body_hash": "57e030c7c743"
+  },
+  "396004": {
+   "msg_id": 19251,
+   "is_media": true,
+   "src_hash": "4037c087c37e",
+   "body_hash": "85d103a7acc4"
   }
  },
  "daily_clubs": {
