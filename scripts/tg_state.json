@@ -1,9 +1,6 @@
 {
- "offside": 395987,
+ "offside": 395989,
  "seen": [
-  "a2403a8db0e3",
-  "5340fad6bab0",
-  "a30ae6da6d72",
   "s:aaa3d5e34bd2",
   "s:341d953e69dd",
   "d27a3db77a8d",
@@ -300,14 +297,15 @@
   "d77ecb945639",
   "b2d8c351d281",
   "c7e3ebcb114d",
-  "201c287d991a"
+  "201c287d991a",
+  "37046b2030e6",
+  "007606c47180",
+  "s:2eab55ee6916"
  ],
  "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395758": 19009,
-  "395760": 19013,
   "395761": 19014,
   "395762": 19015,
   "395763": 19016,
@@ -505,7 +503,9 @@
   "395983": 19229,
   "395984": 19230,
   "395986": 19231,
-  "395987": 19232
+  "395987": 19232,
+  "395988": 19233,
+  "395989": 19234
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 40,
    "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لمواجهه باريس": 1797067886,
-  "اوروبا": 1797078687,
-  "الرسميه": 1797092536,
   "فرق المسافه": 1797073584,
   "بين البارك": 1797073584,
   "برانس وستاد": 1797073584,
@@ -722,7 +719,7 @@
   "بداعي": 1797095815,
   "التسلل": 1797092794,
   "دانييل بودينس": 1797094392,
-  "الشباب": 1797093703,
+  "الشباب": 1797096085,
   "دانييل": 1797093181,
   "بودينس": 1797093181,
   "ياسين عدلي": 1797094392,
@@ -753,7 +750,10 @@
   "صنداونز": 1797095815,
   "صنداونز بداعي": 1797095815,
   "التسلل علي": 1797095815,
-  "رامون سوسا": 1797095815
+  "رامون سوسا": 1797095815,
+  "التعادل للنصر": 1797096085,
+  "التعادل": 1797096085,
+  "للنصر": 1797096085
  },
  "match_glossary": {
   "Brilliant Brighton": 1796933878.6356888,
@@ -901,7 +901,7 @@
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
   "Official Al-Nassr": 1797087098.557759,
-  "Al-Shabab": 1797094397.2585292,
+  "Al-Shabab": 1797096088.1222665,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
@@ -932,7 +932,7 @@
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
-  "Al-Nassr": 1797094397.2585292,
+  "Al-Nassr": 1797096088.1222665,
   "Rashad Al-Dosari": 1797091608.2041826,
   "Mashari Al-Qarni": 1797091608.2041826,
   "Al-Ola Park": 1797091608.2041826,
@@ -943,7 +943,7 @@
   "Kevin Trapp": 1797092858.2897742,
   "Daniel Podence": 1797094397.2585292,
   "Yassin Adly": 1797094397.2585292,
-  "Cristiano Ronaldo": 1797093447.9889657,
+  "Cristiano Ronaldo": 1797096088.1222665,
   "Dominic Calvert-Lewin": 1797093430.283478,
   "Full Al-Shabab": 1797093926.2233152,
   "Matías Fernández Barda": 1797094618.13226,
@@ -958,8 +958,6 @@
   "Ramón Sosa": 1797095856.6400006
  },
  "parent_en": {
-  "395740": "Andoni Iraola praises defensive versatility of Joe Gomez and Ronald Araújo  • Andoni Iraola highlighted the ability of Joe Gomez and Ronald ",
-  "395741": "Al-Qadsiah new stadium ready for Al-Fateh clash  • Al-Qadsiah prepare to host Al-Fateh at their new home ground, the Aramco Stadium.",
   "395748": "Al-Qadsiah vs Al-Fateh kick off in Saudi Roshan League  • Match starts in Aramco Stadium. • Broadcast on Channel 8 2. • Commentator: Jaafar ",
   "395749": "Daniel Farke wins Premier League Manager of the Month",
   "395750": "Local referee crew appointed for the Gulf derby  • Khaled Al-Teris has been named as the main referee to officiate the Gulf derby.",
@@ -1157,21 +1155,11 @@
   "395983": "Palmeiras face Mamelodi Sundowns in Intercontinental Cup semi-final  • Palmeiras play Mamelodi Sundowns in the FIFA Intercontinental Cup sem",
   "395984": "PSG lead at halftime  ⚽ Paris Saint-Germain 2-0 Paris Saint-Germain  ⚽ Vitinha scored a penalty for Paris Saint-Germain.  ⚽ Quentin Ndjantou",
   "395986": "Palmeiras goal ruled out against Mamelodi Sundowns",
-  "395987": "Palmeiras disallowed goal against Mamelodi Sundowns  • Palmeiras had a goal against Mamelodi Sundowns ruled out for offside against Ramón So"
+  "395987": "Palmeiras disallowed goal against Mamelodi Sundowns  • Palmeiras had a goal against Mamelodi Sundowns ruled out for offside against Ramón So",
+  "395988": "Al-Nassr level against Al-Shabab at 1-1  • Cristiano Ronaldo scored to make it 1-1 for Al-Nassr against Al-Shabab.",
+  "395989": "989"
  },
  "sent_recent": {
-  "395758": {
-   "msg_id": 19009,
-   "is_media": true,
-   "src_hash": "7a69d6794445",
-   "body_hash": "6ab295100425"
-  },
-  "395760": {
-   "msg_id": 19013,
-   "is_media": true,
-   "src_hash": "50c909a9a88a",
-   "body_hash": "15a7cb47cd20"
-  },
   "395761": {
    "msg_id": 19014,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "c7e3ebcb114d",
    "body_hash": "201c287d991a"
+  },
+  "395988": {
+   "msg_id": 19233,
+   "is_media": false,
+   "src_hash": "37046b2030e6",
+   "body_hash": "007606c47180"
+  },
+  "395989": {
+   "msg_id": 19234,
+   "is_media": true,
+   "src_hash": "s:2eab55ee6916",
+   "body_hash": "s:2eab55ee6916"
   }
  },
  "daily_clubs": {
