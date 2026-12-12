@@ -1,14 +1,6 @@
 {
- "offside": 395920,
+ "offside": 395924,
  "seen": [
-  "d97ef5152a4f",
-  "c6d79ac8816f",
-  "b53cca4e1235",
-  "d69406a4e0df",
-  "f6294b978db0",
-  "f8060dd228cf",
-  "a04c76b5fe4c",
-  "c04b2edbb447",
   "0d3b812aaf59",
   "035c1d2b9a22",
   "c05217768a86",
@@ -300,16 +292,20 @@
   "eb9ec6d8b031",
   "ee443bcf6adc",
   "24aa4645bc33",
-  "adf080ec4829"
+  "adf080ec4829",
+  "30ff2519cfc3",
+  "a4b7412eed6a",
+  "2bf91da1389d",
+  "df4b87500a27",
+  "22b6b76a8de3",
+  "af84ea5410a0",
+  "3c0aed0606be",
+  "3d36a45635fd"
  ],
  "seo_msg": 19168,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395684": 18942,
-  "395685": 18945,
-  "395686": 18946,
-  "395687": 18947,
   "395688": 18948,
   "395689": 18949,
   "395690": 18950,
@@ -505,7 +501,11 @@
   "395917": 19164,
   "395918": 19165,
   "395919": 19166,
-  "395920": 19167
+  "395920": 19167,
+  "395921": 19170,
+  "395922": 19171,
+  "395923": 19172,
+  "395924": 19173
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,35 +513,35 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 14
+   "ok": 40,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 25,
-   "fail": 31
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 38
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 31
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
-   "fail": 39
+   "ok": 13,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 6,
+   "ok": 7,
    "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مختار": 1797013285,
-  "مختاار علي": 1797013279,
-  "ولكن تصديي": 1797013279,
-  "تصوييبه": 1797013279,
   "مختاار": 1797013279,
   "تصديي": 1797013279,
   "خراافي": 1797013279,
@@ -689,7 +685,7 @@
   "لمواجهه": 1797082314,
   "الرسميه لمواجهه": 1797087092,
   "تشكيله": 1797087092,
-  "اوغسبورغ": 1797088370,
+  "اوغسبورغ": 1797088636,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
@@ -724,10 +720,10 @@
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
-  "ابسويتش تاون": 1797088406,
+  "ابسويتش تاون": 1797088583,
   "ماتياس فيرنانديز": 1797088406,
   "جاكوب ميرفي": 1797088406,
-  "ابسويتش": 1797088470,
+  "ابسويتش": 1797088583,
   "ماتياس": 1797088406,
   "اول دقيقه": 1797088031,
   "يسجل الماكبايز": 1797088031,
@@ -748,18 +744,18 @@
   "تااون": 1797088470,
   "اوشياا": 1797088470,
   "جايدن": 1797088432,
-  "جوي فيرمان": 1797088370,
-  "فيرمان": 1797088370,
+  "جوي فيرمان": 1797088636,
+  "فيرمان": 1797088636,
   "يتصدي": 1797088319,
   "فيرنانديزز باردوو": 1797088314,
   "دبل اسيسست": 1797088314,
-  "جايددن": 1797088310
+  "جايددن": 1797088310,
+  "كين لويس": 1797088695,
+  "لويس بووترر": 1797088674,
+  "بووترر": 1797088674,
+  "دارا اوشي": 1797088583
  },
  "match_glossary": {
-  "Papara Park": 1796925107.734833,
-  "Mohamed Al-Mabrouki": 1796925107.734833,
-  "Europa League Round": 1796933215.2961497,
-  "Hassan Al-Aidrous": 1796925099.3426769,
   "Rapid Arena": 1796925099.3426769,
   "Nicolás González": 1796931842.6987271,
   "Jagiellonia Białystok": 1796931894.914037,
@@ -935,8 +931,8 @@
   "Manchester City": 1797078691.780593,
   "Borussia Dortmund": 1797088402.3848662,
   "Leeds United": 1797088006.6006489,
-  "Ipswich Town": 1797088471.3061168,
-  "Newcastle United": 1797088428.9098928,
+  "Ipswich Town": 1797088613.0221732,
+  "Newcastle United": 1797088613.0221732,
   "Bukayo Saka": 1797085899.7754228,
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
@@ -955,13 +951,13 @@
   "Fulham Jaiden Antony": 1797088310.8778377,
   "Jaiden Antony": 1797088466.8785686,
   "Felix Nmecha": 1797088402.3848662,
-  "Joey Veerman": 1797088402.3848662
+  "Joey Veerman": 1797088662.6837919,
+  "Louis Bootrr": 1797088723.433209,
+  "Serhou Guirassy's": 1797088662.6837919,
+  "Serhou Guirassy": 1797088662.6837919,
+  "Dara O'Shea": 1797088613.0221732
  },
  "parent_en": {
-  "395671": "AC Milan extend their lead over Sunderland  • 38th minute: Francesco Camarda scores the third goal for AC Milan against Sunderland [3-0], as",
-  "395672": "Goal replay for Milan  • Goal replay for Milan's 3rd goal",
-  "395673": "Bournemouth claim second goal against Viktoria Plzeň  • Amine Adli scored the second goal for Bournemouth in the 40th minute, making it 2-1",
-  "395674": "Bournemouth goal replay",
   "395675": "Amine Adli injury update  • Amine Adli chipped a tooth while scoring.",
   "395676": "Bournemouth lead Viktoria Plzeň at the break  • Eli Junior Kroupi scored for Bournemouth, assisted by David Brooks. • Amine Adli scored the ",
   "395677": "Brighton lead Monaco at the break  • ⚽️ Ibrahim Osman scored, assisted by Georginio Rutter to put Brighton 1-0 up against Monaco in the UEFA",
@@ -1157,33 +1153,13 @@
   "395917": "Borussia Dortmund 3-0 Augsburg  ⚽️ Felix Nmecha scored the third goal in the 36th minute, assisted by Joey Veerman.",
   "395918": "Newcastle United double lead against Ipswich Town  ⚽ Matias Fernández-Pardo scored the second goal for Newcastle United in the 7th minute, a",
   "395919": "Brentford strike early against Fulham  • 5' | Jaiden Antony scored the opening goal for Brentford against Fulham [1-0].",
-  "395920": "Newcastle take commanding lead against Ipswich  • O'Shea scored an own goal as Newcastle went 3-0 up against Ipswich Town."
+  "395920": "Newcastle take commanding lead against Ipswich  • O'Shea scored an own goal as Newcastle went 3-0 up against Ipswich Town.",
+  "395921": "Newcastle United grab third against Ipswich Town  • Dara O'Shea scored an own goal in the 9th minute, putting Newcastle United 3-0 up agains",
+  "395922": "Serhou Guirassy's fourth goal powers Dortmund to 4-0 win over Augsburg  ⚽ Serhou Guirassy scored a 41st‑minute goal, assisted by Joey Veerma",
+  "395923": "Brentford's second goal against Fulham  ⚽ Louis Bootrr scored the second goal for Brentford.",
+  "395924": "Louis Bootrr nets second for Brentford in 2‑0 win over Fulham  ⚽ Louis Bootrr scored a 12th‑minute goal for Brentford, making it 2‑0."
  },
  "sent_recent": {
-  "395684": {
-   "msg_id": 18942,
-   "is_media": true,
-   "src_hash": "df6041165686",
-   "body_hash": "d0a279bcb7c8"
-  },
-  "395685": {
-   "msg_id": 18945,
-   "is_media": false,
-   "src_hash": "d3e34d76b79d",
-   "body_hash": "0d846d5b4ac1"
-  },
-  "395686": {
-   "msg_id": 18946,
-   "is_media": true,
-   "src_hash": "6e9a73a36913",
-   "body_hash": "78f792407426"
-  },
-  "395687": {
-   "msg_id": 18947,
-   "is_media": true,
-   "src_hash": "707b86b30212",
-   "body_hash": "30fd5d5751f1"
-  },
   "395688": {
    "msg_id": 18948,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "24aa4645bc33",
    "body_hash": "adf080ec4829"
+  },
+  "395921": {
+   "msg_id": 19170,
+   "is_media": true,
+   "src_hash": "30ff2519cfc3",
+   "body_hash": "a4b7412eed6a"
+  },
+  "395922": {
+   "msg_id": 19171,
+   "is_media": true,
+   "src_hash": "2bf91da1389d",
+   "body_hash": "df4b87500a27"
+  },
+  "395923": {
+   "msg_id": 19172,
+   "is_media": false,
+   "src_hash": "22b6b76a8de3",
+   "body_hash": "af84ea5410a0"
+  },
+  "395924": {
+   "msg_id": 19173,
+   "is_media": true,
+   "src_hash": "3c0aed0606be",
+   "body_hash": "3d36a45635fd"
   }
  },
  "daily_clubs": {
