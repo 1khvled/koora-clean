@@ -1,26 +1,6 @@
 {
- "offside": 396124,
+ "offside": 396135,
  "seen": [
-  "662b8f6a11a3",
-  "b67e51835e2a",
-  "e5eebcef0756",
-  "c0689524e2ff",
-  "a00c923f4f0a",
-  "1ea4fa40a8fc",
-  "03cde250dcbd",
-  "7136dabe7ba6",
-  "28b0772eaa61",
-  "76928286f85e",
-  "8f55e97adfbc",
-  "5339c7f26555",
-  "0635dc8886a5",
-  "93ef8c60ce4c",
-  "b1192af34eb3",
-  "cca3398c17ef",
-  "180cd6210119",
-  "c9a62df4e59c",
-  "7fbf2f932430",
-  "1ddf4803d07f",
   "ad094c1ee61c",
   "e25e5ea3135d",
   "416bfa3ec48c",
@@ -300,22 +280,32 @@
   "7f20128498f8",
   "c6d579ad2548",
   "14eb719b0b58",
-  "667530418b96"
+  "667530418b96",
+  "s:70c2c3794085",
+  "s:341d953e69dd",
+  "f16ddb00818c",
+  "6b2be696b1af",
+  "eefdf0429bd4",
+  "0932df91b85c",
+  "e2e1ff591899",
+  "c3d54438ebe4",
+  "fd9354621913",
+  "97b398b0a279",
+  "4385f4603623",
+  "0d99c06d45a6",
+  "fa9360ba949b",
+  "022b05863b89",
+  "5025415d433d",
+  "5f0be051f50e",
+  "ab597fa3ddf9",
+  "0f730fd9fb0a",
+  "411361c51e46",
+  "fb83b29eb1f6"
  ],
- "seo_msg": 19360,
+ "seo_msg": 19382,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395906": 19154,
-  "395908": 19155,
-  "395909": 19156,
-  "395910": 19157,
-  "395911": 19158,
-  "395912": 19159,
-  "395913": 19160,
-  "395914": 19161,
-  "395915": 19162,
-  "395916": 19163,
   "395917": 19164,
   "395918": 19165,
   "395919": 19166,
@@ -505,7 +495,17 @@
   "396121": 19368,
   "396122": 19369,
   "396123": 19370,
-  "396124": 19371
+  "396124": 19371,
+  "396125": 19372,
+  "396126": 19373,
+  "396127": 19374,
+  "396128": 19375,
+  "396129": 19376,
+  "396131": 19377,
+  "396132": 19378,
+  "396133": 19379,
+  "396134": 19380,
+  "396135": 19381
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 43,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 24,
-   "fail": 30
+   "ok": 25,
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 49
+   "ok": 10,
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,30 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تششاابي": 1797098516,
-  "اسييسست نيتوو": 1797098512,
-  "اسييسست": 1797098512,
-  "نيتوو": 1797098512,
-  "الاسسد يستفييق": 1797098507,
-  "الاسسد": 1797098507,
-  "يستفييق": 1797098507,
-  "يبدا اولي": 1797098502,
-  "الدقيقه": 1797102216,
-  "متصدر": 1797098502,
-  "الاهداف": 1797098502,
-  "وتصددي الححارسس": 1797099064,
-  "قووييهه": 1797099064,
-  "وتصددي": 1797102465,
-  "الححارسس": 1797099064,
-  "الجوله الخامسه": 1797100381,
-  "ايميغا": 1797099046,
-  "ويلبيك": 1797102216,
-  "تبديل اضطراري": 1797099046,
-  "تبديل": 1797099046,
-  "اضطراري": 1797099046,
-  "ايميغا عاجز": 1797099043,
-  "المشي": 1797099043,
-  "ييصووب وتصدي": 1797098787,
   "ييصووب": 1797098787,
   "وتصدي": 1797098787,
   "الحاررسس": 1797098787,
@@ -670,7 +646,7 @@
   "ايرلينغ": 1797101236,
   "بالششباك": 1797101236,
   "التعاددل للسيتيي": 1797101232,
-  "التعاددل": 1797101232,
+  "التعاددل": 1797102739,
   "للسيتيي": 1797101232,
   "يححتفل النروييجيي": 1797101228,
   "يححتفل": 1797101228,
@@ -753,10 +729,33 @@
   "تصصددي": 1797102379,
   "جممييل": 1797102379,
   "كادد الثثاالث": 1797102373,
-  "الثثاالث": 1797102373
+  "الثثاالث": 1797102373,
+  "بيدرو نيتو": 1797102755,
+  "التعادل": 1797102755,
+  "بيدرو": 1797102755,
+  "اسييست نييتوو": 1797102750,
+  "مره اخري": 1797102750,
+  "اسييست": 1797102750,
+  "نييتوو": 1797102750,
+  "ركنيه الاسوودد": 1797102746,
+  "ركنيه": 1797102746,
+  "الاسوودد": 1797102746,
+  "يعددلوون": 1797102746,
+  "مورغان يسسجل": 1797102742,
+  "مورغان": 1797102742,
+  "يسسجل": 1797102742,
+  "اخيررا": 1797102742,
+  "لمسه داخل": 1797102726,
+  "منطقه": 1797102726,
+  "لعناصر": 1797102726,
+  "الوسط": 1797102726,
+  "تشكيله كومو": 1797102697,
+  "تشكيله": 1797102697,
+  "الرسميه": 1797102697,
+  "بولونيا": 1797102697,
+  "الاعاده": 1797102671
  },
  "match_glossary": {
-  "The Rossoneri": 1796941305.0002885,
   "Dinamo Zagreb": 1796941632.5101922,
   "Red Bull Salzburg": 1796941632.5101922,
   "Standard Liège": 1796941632.5101922,
@@ -859,7 +858,7 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797102462.3296046,
+  "Manchester City": 1797102771.1068425,
   "Borussia Dortmund": 1797092877.1016865,
   "Leeds United": 1797094624.0152762,
   "Ipswich Town": 1797094618.13226,
@@ -939,7 +938,7 @@
   "Enzo Fernández": 1797099410.8884516,
   "Gerard Martín": 1797100450.5515814,
   "Levi Colwill": 1797101827.1856017,
-  "Pedro Neto": 1797100383.6932125,
+  "Pedro Neto": 1797102771.1068425,
   "Harry Kane": 1797100645.2877598,
   "Chelsea Premier League": 1797100908.1490188,
   "The Premier League": 1797100908.1490188,
@@ -954,20 +953,11 @@
   "Elliot Anderson": 1797101884.1700735,
   "The Intercontinental Cup": 1797101794.2848125,
   "Jordan Henderson": 1797102195.6043081,
-  "Manchester City's": 1797102102.5494144,
-  "Rúben Dias": 1797102493.33595
+  "Manchester City's": 1797102726.789768,
+  "Rúben Dias": 1797102493.33595,
+  "Morgan Rogers": 1797102771.1068425
  },
  "parent_en": {
-  "395900": "Borussia Dortmund vs Augsburg kicks off  • Borussia Dortmund face Augsburg in the 13th round of the Bundesliga at Signal Iduna Park.",
-  "395901": "Official Al-Nassr lineup for the Riyadh derby against Al-Shabab",
-  "395902": "Borussia Dortmund take the lead against Augsburg  • Borussia Dortmund scored their first goal against Augsburg [1-0] via an own goal from Ab",
-  "395903": "Borussia Dortmund lead Augsburg 1-0  ⚽ Abdallah Gomaa Bah scored an own goal in the 17th minute.",
-  "395905": "Borussia Dortmund 2-0 Augsburg  ⚽ Fabio Silva scored Borussia Dortmund's second goal to make it 2-0.",
-  "395906": "Borussia Dortmund take 2-0 lead against Augsburg  • ⚽️ Fabio Silva scored the second goal for Borussia Dortmund in the 27th minute to make i",
-  "395908": "Premier League Matchday 15 kicks off  • Liverpool vs Leeds United at Anfield, live on beIN SPORTS 1 with commentator Issam Chaouali. • Fulha",
-  "395909": "Newcastle's first goal against Ipswich  ⚽ Fernández scored, assisted by Murphy.",
-  "395910": "Magpies strike in the opening minute  • The Magpies scored in the 1st minute.",
-  "395911": "Newcastle United take early lead against Ipswich Town  ⚽ Matias Fernández-Pardo scored the first goal for Newcastle United, assisted by Jaco",
   "395912": "Goal replays for Newcastle United  • Goal replay for Newcastle",
   "395913": "Borussia Dortmund lead Augsburg 3-0  • Felix Nmecha scored Borussia Dortmund's third goal, assisted by Joey Veerman, making it 3-0 against A",
   "395914": "First goal Brentford vs Fulham Jaiden Antony  ⚽ Jaiden Antony scored for Brentford.",
@@ -1157,69 +1147,19 @@
   "396121": "Manchester City attacking threat  • Manchester City push forward in attack.",
   "396122": "Stunning strike and incredible save  • Bouaddi unleashed a powerful shot, but Emiliano produced a sensational save.",
   "396123": "Bouadi shot",
-  "396124": "Rúben Dias booked  • Rúben Dias was shown a yellow card."
+  "396124": "Rúben Dias booked  • Rúben Dias was shown a yellow card.",
+  "396125": "Replay",
+  "396126": "Comvo starting XI against Bologna  • Como announced their official starting lineup to face Bologna.",
+  "396127": "Chelsea midfielders had 0 touches inside Manchester City's penalty area",
+  "396128": "Raphinha replaced by Gavi in the 73rd minute",
+  "396129": "Estêvão is coming",
+  "396131": "Rogers draws  • Rogers draws.",
+  "396132": "Morgan finally scores  • Morgan scored at last",
+  "396133": "Lions equalize from a corner • Lions score from a corner to level the score.",
+  "396134": "Another assist from Neto",
+  "396135": "Chelsea level against Manchester City  • Morgan Rogers scored the 75th-minute equalizer for Chelsea against Manchester City, assisted by Ped"
  },
  "sent_recent": {
-  "395906": {
-   "msg_id": 19154,
-   "is_media": true,
-   "src_hash": "316d7438cfca",
-   "body_hash": "f7eab04e5727"
-  },
-  "395908": {
-   "msg_id": 19155,
-   "is_media": true,
-   "src_hash": "fcd379810aa5",
-   "body_hash": "5eced274a499"
-  },
-  "395909": {
-   "msg_id": 19156,
-   "is_media": false,
-   "src_hash": "cd5199db07c6",
-   "body_hash": "2a47de82f984"
-  },
-  "395910": {
-   "msg_id": 19157,
-   "is_media": false,
-   "src_hash": "23619cf173a8",
-   "body_hash": "b49976d8cd1f"
-  },
-  "395911": {
-   "msg_id": 19158,
-   "is_media": true,
-   "src_hash": "227c4d95c855",
-   "body_hash": "1a2844d75f45"
-  },
-  "395912": {
-   "msg_id": 19159,
-   "is_media": true,
-   "src_hash": "3b3b71f68064",
-   "body_hash": "6985d4edd0b7"
-  },
-  "395913": {
-   "msg_id": 19160,
-   "is_media": false,
-   "src_hash": "e499fd777104",
-   "body_hash": "cbb3dd48decc"
-  },
-  "395914": {
-   "msg_id": 19161,
-   "is_media": false,
-   "src_hash": "ac33617571c9",
-   "body_hash": "4c2ab1743e53"
-  },
-  "395915": {
-   "msg_id": 19162,
-   "is_media": false,
-   "src_hash": "843c12efb92c",
-   "body_hash": "040581529210"
-  },
-  "395916": {
-   "msg_id": 19163,
-   "is_media": true,
-   "src_hash": "5fce767de53c",
-   "body_hash": "1d9960592177"
-  },
   "395917": {
    "msg_id": 19164,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "14eb719b0b58",
    "body_hash": "667530418b96"
+  },
+  "396125": {
+   "msg_id": 19372,
+   "is_media": true,
+   "src_hash": "s:70c2c3794085",
+   "body_hash": "s:341d953e69dd"
+  },
+  "396126": {
+   "msg_id": 19373,
+   "is_media": true,
+   "src_hash": "f16ddb00818c",
+   "body_hash": "6b2be696b1af"
+  },
+  "396127": {
+   "msg_id": 19374,
+   "is_media": false,
+   "src_hash": "eefdf0429bd4",
+   "body_hash": "0932df91b85c"
+  },
+  "396128": {
+   "msg_id": 19375,
+   "is_media": false,
+   "src_hash": "e2e1ff591899",
+   "body_hash": "c3d54438ebe4"
+  },
+  "396129": {
+   "msg_id": 19376,
+   "is_media": false,
+   "src_hash": "fd9354621913",
+   "body_hash": "97b398b0a279"
+  },
+  "396131": {
+   "msg_id": 19377,
+   "is_media": false,
+   "src_hash": "4385f4603623",
+   "body_hash": "0d99c06d45a6"
+  },
+  "396132": {
+   "msg_id": 19378,
+   "is_media": false,
+   "src_hash": "fa9360ba949b",
+   "body_hash": "022b05863b89"
+  },
+  "396133": {
+   "msg_id": 19379,
+   "is_media": false,
+   "src_hash": "5025415d433d",
+   "body_hash": "5f0be051f50e"
+  },
+  "396134": {
+   "msg_id": 19380,
+   "is_media": false,
+   "src_hash": "ab597fa3ddf9",
+   "body_hash": "0f730fd9fb0a"
+  },
+  "396135": {
+   "msg_id": 19381,
+   "is_media": true,
+   "src_hash": "411361c51e46",
+   "body_hash": "fb83b29eb1f6"
   }
  },
  "daily_clubs": {
