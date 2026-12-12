@@ -1,8 +1,6 @@
 {
- "offside": 395971,
+ "offside": 395972,
  "seen": [
-  "07c56b8d4271",
-  "7c4eba0041f5",
   "e9e4a43cbde0",
   "a680c65bcc9e",
   "2f9e60e694b3",
@@ -300,13 +298,14 @@
   "7fbf2f932430",
   "1ddf4803d07f",
   "ad094c1ee61c",
-  "e25e5ea3135d"
+  "e25e5ea3135d",
+  "416bfa3ec48c",
+  "8c51fede6ed0"
  ],
  "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395737": 18994,
   "395738": 18995,
   "395739": 18996,
   "395740": 18997,
@@ -505,7 +504,8 @@
   "395968": 19212,
   "395969": 19213,
   "395970": 19216,
-  "395971": 19217
+  "395971": 19217,
+  "395972": 19218
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 34,
+   "ok": 35,
    "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "والغزال": 1797032185,
-  "مايكل": 1797032185,
   "المباراه غدا": 1797066979,
   "وهو يشارك": 1797066979,
   "لانه يستحق": 1797066979,
@@ -622,7 +620,7 @@
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
-  "النصر": 1797093181,
+  "النصر": 1797093703,
   "اعاده": 1797093084,
   "سيلفا": 1797091889,
   "فابيو سيلفا": 1797092872,
@@ -743,7 +741,7 @@
   "بداعي": 1797092794,
   "التسلل": 1797092794,
   "دانييل بودينس": 1797093181,
-  "الشباب": 1797093434,
+  "الشباب": 1797093703,
   "دانييل": 1797093181,
   "بودينس": 1797093181,
   "ياسين عدلي": 1797093181,
@@ -753,10 +751,11 @@
   "ضربه الجزاء": 1797093084,
   "الجزاء": 1797093084,
   "كالفيرت لوين": 1797093388,
-  "كالفيرت": 1797093388
+  "كالفيرت": 1797093388,
+  "النصر كاملا": 1797093703,
+  "كاملا": 1797093703
  },
  "match_glossary": {
-  "Fifth Juventus": 1796931381.217019,
   "Kajetan Szmyt": 1796931894.914037,
   "San Siro": 1796933215.2961497,
   "Eli Junior Kroupi": 1796935978.422292,
@@ -943,7 +942,7 @@
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
-  "Al-Nassr": 1797091608.2041826,
+  "Al-Nassr": 1797093926.2233152,
   "Rashad Al-Dosari": 1797091608.2041826,
   "Mashari Al-Qarni": 1797091608.2041826,
   "Al-Ola Park": 1797091608.2041826,
@@ -955,10 +954,10 @@
   "Daniel Podence": 1797093204.2247546,
   "Yassin Adly": 1797093204.2247546,
   "Cristiano Ronaldo": 1797093447.9889657,
-  "Dominic Calvert-Lewin": 1797093430.283478
+  "Dominic Calvert-Lewin": 1797093430.283478,
+  "Full Al-Shabab": 1797093926.2233152
  },
  "parent_en": {
-  "395721": "Europa League standings after matchday six  • UEFA Europa League results and table following the conclusion of matchday six.",
   "395724": "🚨🚨⚽️ – The eight Spanish clubs competing in European competitions end their week unbeaten, with 5 wins and 3 draws, for the third time in hi",
   "395725": "Mohamed Salah’s output matches Liverpool’s league goal tally  • Mohamed Salah’s goal contributions for Trabzonspor this season are equal to ",
   "395727": "Hamza Abdel Karim could leave Barcelona on loan  • Hamza Abdel Karim may depart Barcelona on a temporary loan deal in the upcoming winter tr",
@@ -1157,15 +1156,10 @@
   "395968": "Al Shabab trail Al Nassr • Daniel Podence scored the opening goal as Al Shabab trail Al Nassr 0-1",
   "395969": "Daniel Podence gives Al‑Shabab 1-0 win over Al‑Nasr  ⚽ Daniel Podence scored a 28th‑minute goal for Al‑Shabab, assisted by Yassin Adly.",
   "395970": "Calvert-Lewin misses early chance  • Dominic Calvert-Lewin missed a chance to score the opening goal.",
-  "395971": "Cristiano Ronaldo reacts to Al-Shabab goal  • Cristiano Ronaldo reacted to the goal scored by Al-Shabab."
+  "395971": "Cristiano Ronaldo reacts to Al-Shabab goal  • Cristiano Ronaldo reacted to the goal scored by Al-Shabab.",
+  "395972": "Full Al-Shabab goal against Al-Nassr"
  },
  "sent_recent": {
-  "395737": {
-   "msg_id": 18994,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395738": {
    "msg_id": 18995,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "ad094c1ee61c",
    "body_hash": "e25e5ea3135d"
+  },
+  "395972": {
+   "msg_id": 19218,
+   "is_media": true,
+   "src_hash": "416bfa3ec48c",
+   "body_hash": "8c51fede6ed0"
   }
  },
  "daily_clubs": {
