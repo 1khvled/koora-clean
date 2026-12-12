@@ -1,12 +1,6 @@
 {
- "offside": 396238,
+ "offside": 396241,
  "seen": [
-  "2e62ba734084",
-  "5a72162cef27",
-  "15ff1139215d",
-  "d97dbfa68f63",
-  "a7c5deb76d1c",
-  "d0f63c09a5f4",
   "5cea6c8447e3",
   "82082d5dcb7b",
   "4066abda6af6",
@@ -300,15 +294,18 @@
   "c94d41ee7efb",
   "fa44d6fca95d",
   "3360ce912eb7",
-  "af7ac3f5c8f3"
+  "af7ac3f5c8f3",
+  "9602a8fa09b3",
+  "658877e51555",
+  "f8003e61b7e6",
+  "08e08e9198bf",
+  "ada07f205f81",
+  "4a1f304c1241"
  ],
  "seo_msg": 19449,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395986": 19231,
-  "395987": 19232,
-  "395988": 19233,
   "395989": 19234,
   "395990": 19235,
   "395991": 19238,
@@ -505,7 +502,10 @@
   "396235": 19445,
   "396236": 19446,
   "396237": 19447,
-  "396238": 19448
+  "396238": 19448,
+  "396239": 19451,
+  "396240": 19452,
+  "396241": 19453
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 12
+   "ok": 43,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 23,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 9,
+   "ok": 10,
    "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بوعدي": 1797102470,
-  "ايميليانوو": 1797102465,
-  "بوعددي وتصددي": 1797102465,
-  "بوعددي": 1797102465,
-  "خررافي": 1797104182,
   "محاوله": 1797102442,
   "يبعدد الكرره": 1797102410,
   "برووعه ويممنع": 1797102410,
@@ -574,7 +569,7 @@
   "كادد الثثاالث": 1797102373,
   "الثثاالث": 1797102373,
   "بيدرو نيتو": 1797104582,
-  "التعادل": 1797110186,
+  "التعادل": 1797111692,
   "بيدرو": 1797102755,
   "اسييست نييتوو": 1797102750,
   "مره اخري": 1797102750,
@@ -652,8 +647,8 @@
   "تشافاريا": 1797104174,
   "بعد اهدار": 1797104588,
   "اهدار": 1797104588,
-  "نهايه المباراه": 1797105385,
-  "الجوله الخامسه": 1797107842,
+  "نهايه المباراه": 1797111684,
+  "الجوله الخامسه": 1797111684,
   "ليفي كولويل": 1797104582,
   "يضيع فرصه": 1797104530,
   "بنقطتين": 1797104530,
@@ -720,7 +715,7 @@
   "معادله": 1797106599,
   "كوموو": 1797106909,
   "فيرغسوون": 1797106909,
-  "لويس فيرغسون": 1797107842,
+  "لويس فيرغسون": 1797111684,
   "خوان ميراندا": 1797107842,
   "نهايه": 1797107842,
   "الجوله": 1797107842,
@@ -743,7 +738,7 @@
   "التقددم": 1797110201,
   "نيكوو باز": 1797110197,
   "نيكوو": 1797110197,
-  "جاكوبو رامون": 1797110194,
+  "جاكوبو رامون": 1797111684,
   "جاكوبو": 1797110194,
   "رامون": 1797110194,
   "جول \r\n\r\nالتعادل": 1797110186,
@@ -751,13 +746,16 @@
   "انهاء رايع": 1797110528,
   "انهاء": 1797110528,
   "الظهير": 1797110528,
-  "اليكس فالي": 1797110524,
+  "اليكس فالي": 1797111684,
   "اليكس": 1797110524,
-  "ريمونتادا": 1797110513
+  "ريمونتادا": 1797110513,
+  "اعاده": 1797111721,
+  "ايتور رويبال": 1797111692,
+  "ايتور": 1797111692,
+  "رويبال": 1797111692,
+  "اناستاسيوس دوفيكاس": 1797111684
  },
  "match_glossary": {
-  "Marcus Thuram": 1796980590.7185502,
-  "Michael Olise": 1797032191.097132,
   "Sunday's Bayern Munich": 1796980623.8173661,
   "Rayan Aït-Nouri": 1796980909.6482604,
   "Al-Qadsiah": 1796996522.1048648,
@@ -948,19 +946,18 @@
   "Aston Villa": 1797106040.2866948,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
-  "Luis Ferguson": 1797107849.1064115,
-  "Juan Miranda": 1797107849.1064115,
-  "Racing Santander": 1797108165.4820898,
-  "Real Betis": 1797108165.4820898,
+  "Luis Ferguson": 1797111688.6532414,
+  "Juan Miranda": 1797111688.6532414,
+  "Racing Santander": 1797111718.090771,
+  "Real Betis": 1797111751.4109104,
   "Iñigo Vissenti": 1797108165.4820898,
-  "Nico Paz": 1797110198.3565452,
-  "Jacobo Ramón": 1797110194.6067233,
-  "Alex Valley": 1797110525.419899
+  "Nico Paz": 1797111688.6532414,
+  "Jacobo Ramón": 1797111688.6532414,
+  "Alex Valley": 1797111688.6532414,
+  "Aitor Ruibal": 1797111718.090771,
+  "Anastasios Dovikas": 1797111688.6532414
  },
  "parent_en": {
-  "395978": "Brentford secure away win at Fulham  • Brentford beat Fulham 2-0 in the Premier League. • Antony scored for Brentford. • Keane Lewis-Potter ",
-  "395979": "Paris Saint-Germain lead 2-0 against Paris FC  • Quentin Ndjantou scored the second goal for Paris Saint-Germain against Paris FC [2-0].",
-  "395980": "Paris Saint-Germain's second goal against Paris [2-0]  ⚽️ Quentin Ndjantou scored, assisted by Ferran Torres in the 42nd minute.",
   "395981": "Match statistics  • Match statistics.",
   "395982": "Paris Saint-Germain second goal build-up",
   "395983": "Palmeiras face Mamelodi Sundowns in Intercontinental Cup semi-final  • Palmeiras play Mamelodi Sundowns in the FIFA Intercontinental Cup sem",
@@ -1157,27 +1154,12 @@
   "396235": "Second goal for Como",
   "396236": "Comeback win for Como",
   "396237": "Alex Valley",
-  "396238": "Brilliant finish by the Spanish full-back"
+  "396238": "Brilliant finish by the Spanish full-back",
+  "396239": "Como 2-1 Bologna  ⚽ Jacobo Ramón scored, assisted by Nico Paz. ⚽ Alex Valley scored, assisted by Anastasios Dovikas. ⚽ Luis Ferguson scored,",
+  "396240": "Isco levels the score for Real Betis  • ⚽️ Isco scored, assisted by Aitor Ruibal, in the 66th minute to make it 1-1 for Real Betis against R",
+  "396241": "Goal replay for Real Betis  • Goal replay for Real Betis."
  },
  "sent_recent": {
-  "395986": {
-   "msg_id": 19231,
-   "is_media": false,
-   "src_hash": "d77ecb945639",
-   "body_hash": "b2d8c351d281"
-  },
-  "395987": {
-   "msg_id": 19232,
-   "is_media": true,
-   "src_hash": "c7e3ebcb114d",
-   "body_hash": "201c287d991a"
-  },
-  "395988": {
-   "msg_id": 19233,
-   "is_media": false,
-   "src_hash": "37046b2030e6",
-   "body_hash": "007606c47180"
-  },
   "395989": {
    "msg_id": 19234,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "3360ce912eb7",
    "body_hash": "af7ac3f5c8f3"
+  },
+  "396239": {
+   "msg_id": 19451,
+   "is_media": true,
+   "src_hash": "9602a8fa09b3",
+   "body_hash": "658877e51555"
+  },
+  "396240": {
+   "msg_id": 19452,
+   "is_media": true,
+   "src_hash": "f8003e61b7e6",
+   "body_hash": "08e08e9198bf"
+  },
+  "396241": {
+   "msg_id": 19453,
+   "is_media": true,
+   "src_hash": "ada07f205f81",
+   "body_hash": "4a1f304c1241"
   }
  },
  "daily_clubs": {
