@@ -1,8 +1,6 @@
 {
- "offside": 396224,
+ "offside": 396225,
  "seen": [
-  "ebf9f2811e26",
-  "f434cb0874d5",
   "bb74771bbd81",
   "93d9ad5165d3",
   "7c9a5ff9a5f2",
@@ -300,13 +298,14 @@
   "1167ea114d8b",
   "ebfe381944e3",
   "7ba1b4ee67ac",
-  "2ba92f391961"
+  "2ba92f391961",
+  "e1dfb8a8fece",
+  "7baeba634dd3"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395972": 19218,
   "395973": 19219,
   "395974": 19220,
   "395975": 19221,
@@ -505,7 +504,8 @@
   "396221": 19432,
   "396222": 19433,
   "396223": 19434,
-  "396224": 19435
+  "396224": 19435,
+  "396225": 19436
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 10
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 31
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "السسيتينز يتقددموون": 1797101842,
-  "السسيتينز": 1797101842,
-  "يتقددموون": 1797101842,
-  "نديايي": 1797101837,
-  "عكسسي": 1797101826,
   "كولووييل": 1797101826,
   "يتراجع": 1797101822,
   "دخول خيسوس": 1797101817,
@@ -687,7 +682,7 @@
   "بعد اهدار": 1797104588,
   "اهدار": 1797104588,
   "نهايه المباراه": 1797105385,
-  "الجوله الخامسه": 1797105089,
+  "الجوله الخامسه": 1797107842,
   "ليفي كولويل": 1797104582,
   "يضيع فرصه": 1797104530,
   "بنقطتين": 1797104530,
@@ -753,11 +748,14 @@
   "يفصله": 1797106599,
   "معادله": 1797106599,
   "كوموو": 1797106909,
-  "فيرغسوون": 1797106909
+  "فيرغسوون": 1797106909,
+  "لويس فيرغسون": 1797107842,
+  "خوان ميراندا": 1797107842,
+  "نهايه": 1797107842,
+  "الجوله": 1797107842,
+  "الخامسه": 1797107842
  },
  "match_glossary": {
-  "Real Betis": 1796944027.1809068,
-  "Real Madrid": 1797081094.0410557,
   "Real Sociedad": 1796944027.1809068,
   "Inter Klopp Descaldez": 1796944027.1809068,
   "Hamza Abdel Karim": 1796970678.4397042,
@@ -955,10 +953,11 @@
   "Ronwen Williams": 1797105395.4660552,
   "Aston Villa": 1797106040.2866948,
   "Eintracht Frankfurt": 1797106040.2866948,
-  "Kylian Mbappé": 1797106604.3666391
+  "Kylian Mbappé": 1797106604.3666391,
+  "Luis Ferguson": 1797107849.1064115,
+  "Juan Miranda": 1797107849.1064115
  },
  "parent_en": {
-  "395963": "Goal replay  • Replay of the penalty incident.",
   "395965": "Vitinha penalty drama  • Vitinha missed a penalty before it was retaken.",
   "395966": "Paris Saint-Germain lead 1-0  ⚽ Vitinha scored a penalty for Paris Saint-Germain in the 10th minute.",
   "395968": "Al Shabab trail Al Nassr • Daniel Podence scored the opening goal as Al Shabab trail Al Nassr 0-1",
@@ -1157,15 +1156,10 @@
   "396221": "Gabriel Jesus outscores last season's tally at Barcelona  • Gabriel Jesus has already scored 7 goals for Barcelona this season, surpassing h",
   "396222": "Barcelona set a new record for the longest unbeaten run in Europe's top five leagues  ⚽ Barcelona reached 52 consecutive La Liga matches wit",
   "396223": "Raphinha just 3 goals behind Mbappé's La Liga record  • Kylian Mbappé scored 25 goals in 2025-2026. • Raphinha has 22 goals in 2026-2027 wit",
-  "396224": "Bologna take the lead against Como  • First goal Bologna against Como [1-0] scored by Ferguson."
+  "396224": "Bologna take the lead against Como  • First goal Bologna against Como [1-0] scored by Ferguson.",
+  "396225": "Como 0-1 Bologna at half-time  ⚽ Luis Ferguson scored, assisted by Juan Miranda."
  },
  "sent_recent": {
-  "395972": {
-   "msg_id": 19218,
-   "is_media": true,
-   "src_hash": "416bfa3ec48c",
-   "body_hash": "8c51fede6ed0"
-  },
   "395973": {
    "msg_id": 19219,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": false,
    "src_hash": "7ba1b4ee67ac",
    "body_hash": "2ba92f391961"
+  },
+  "396225": {
+   "msg_id": 19436,
+   "is_media": true,
+   "src_hash": "e1dfb8a8fece",
+   "body_hash": "7baeba634dd3"
   }
  },
  "daily_clubs": {
