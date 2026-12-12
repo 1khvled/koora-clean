@@ -1,26 +1,6 @@
 {
- "offside": 396092,
+ "offside": 396105,
  "seen": [
-  "b822945c35e0",
-  "faee87215e65",
-  "5e0f46456c9d",
-  "2065a6ba522d",
-  "2cd946812017",
-  "09a9b1ef42eb",
-  "debd854093f6",
-  "0a2a288dfa65",
-  "a8f48b9e5315",
-  "778699ffad03",
-  "90b398804659",
-  "9216c0245576",
-  "9235b5cb0cfa",
-  "9770bf9bdc53",
-  "f1b83d622a59",
-  "aaf82236e150",
-  "a6423ca55ef4",
-  "14c23d5200b6",
-  "851530c5b904",
-  "9b359a8db7fc",
   "ed54602d914f",
   "d89c653a4139",
   "d7a2028d00a6",
@@ -300,22 +280,32 @@
   "6e8c17e3ac11",
   "9fcc567d3273",
   "e52b5157825b",
-  "4d3cce836177"
+  "4d3cce836177",
+  "c7826307ac74",
+  "fd2dabcc194a",
+  "faf94ba1bdc3",
+  "0fd14ebeb2cb",
+  "0ff7dfcef8f3",
+  "13b3a2a4c9a8",
+  "39fa6bcf8bcf",
+  "dbe340c2cacb",
+  "668cfe7cee89",
+  "7a80d89b8383",
+  "s:90a86b329522",
+  "89388bf999c0",
+  "2ac1d62441c7",
+  "fe994cd89487",
+  "a9804c803f73",
+  "a909809f137b",
+  "c2be60239f18",
+  "0964cf43a07c",
+  "fe2305b49987",
+  "09b5dbc97334"
  ],
  "seo_msg": 19335,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395868": 19118,
-  "395869": 19119,
-  "395871": 19120,
-  "395872": 19121,
-  "395873": 19122,
-  "395874": 19123,
-  "395875": 19124,
-  "395876": 19127,
-  "395877": 19128,
-  "395879": 19129,
   "395882": 19132,
   "395883": 19133,
   "395884": 19134,
@@ -505,7 +495,17 @@
   "396088": 19337,
   "396090": 19338,
   "396091": 19339,
-  "396092": 19340
+  "396092": 19340,
+  "396094": 19341,
+  "396096": 19342,
+  "396097": 19343,
+  "396098": 19344,
+  "396099": 19345,
+  "396101": 19346,
+  "396102": 19347,
+  "396103": 19348,
+  "396104": 19349,
+  "396105": 19350
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -517,70 +517,43 @@
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 28,
-   "fail": 30
+   "ok": 24,
+   "fail": 27
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 45
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
-   "fail": 31
+   "ok": 21,
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 13,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
    "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 22,
+   "ok": 23,
    "fail": 33
   }
  },
  "unknown_ar_names": {
-  "لمملقا تصصطدمم": 1797097063,
-  "لمملقا": 1797097063,
-  "تصصطدمم": 1797097321,
-  "بالددفاعع": 1797097063,
-  "عرضضييه خطيرره": 1797097059,
-  "باليسستررا ولكن": 1797097059,
-  "ديازز يبعددها": 1797097059,
-  "اخر لحظظه": 1797097059,
-  "عرضضييه": 1797097059,
-  "خطيرره": 1797101193,
-  "بعيده": 1797097032,
-  "فووق الممرمي": 1797097028,
-  "تسدديده": 1797097028,
-  "الممرمي": 1797097028,
-  "كاادد": 1797097024,
-  "تاخير ضربه": 1797097021,
-  "تقنيه الفار": 1797097021,
-  "تاخير": 1797097021,
-  "الانطلاق": 1797097021,
-  "مشكله": 1797097021,
-  "تقنيه": 1797097021,
-  "الجوله السادسه": 1797100448,
-  "حسن العيدروس": 1797097015,
-  "احمد البلوشي": 1797097008,
-  "تكريم لاعبي": 1797096979,
-  "بالفوز بكاس": 1797096979,
-  "تكريم": 1797096979,
   "لاعبي": 1797096979,
   "بالفوز": 1797096979,
   "العالم": 1797096979,
@@ -689,7 +662,7 @@
   "مملقا لكن": 1797099934,
   "مملقا": 1797099934,
   "تسسلل": 1797099934,
-  "نهايه": 1797100448,
+  "نهايه": 1797101783,
   "تشافاريا يعود": 1797099920,
   "السادسه": 1797100448,
   "الممتاز": 1797100381,
@@ -714,12 +687,12 @@
   "ليصبح": 1797100643,
   "اعادات": 1797100581,
   "بدايه": 1797100928,
-  "الاتحاد": 1797100928,
+  "الاتحاد": 1797101842,
   "انطلاق": 1797100924,
   "دخول ندياي": 1797100920,
   "وخروج سيمينيو": 1797100920,
   "قبل بدايه": 1797100920,
-  "ندياي": 1797101197,
+  "ندياي": 1797101855,
   "وخروج": 1797100920,
   "سيمينيو": 1797100920,
   "بيرنال": 1797100914,
@@ -753,12 +726,36 @@
   "ولا يتفوق": 1797101182,
   "عليهما سوي": 1797101182,
   "مانويل الفارو": 1797101182,
-  "غضب كبير": 1797101476
+  "غضب كبير": 1797101476,
+  "اليمان ندياي": 1797101855,
+  "اليمان": 1797101855,
+  "مجهوودد فرردي": 1797101850,
+  "مجهوودد": 1797101850,
+  "فرردي": 1797101850,
+  "خرافي": 1797101850,
+  "اندرسسوون": 1797101850,
+  "البديل يقلب": 1797101846,
+  "البديل": 1797101846,
+  "الطاوله": 1797101846,
+  "السسيتينز يتقددموون": 1797101842,
+  "السسيتينز": 1797101842,
+  "يتقددموون": 1797101842,
+  "نديايي": 1797101837,
+  "عكسسي": 1797101826,
+  "كولووييل": 1797101826,
+  "يتراجع": 1797101822,
+  "دخول خيسوس": 1797101817,
+  "خيسوس": 1797101817,
+  "كانسيلو": 1797101817,
+  "ودفاع": 1797101797,
+  "يبعدد": 1797101797,
+  "نهايه الوقت": 1797101783,
+  "نصف النهايي": 1797101783,
+  "ماميلودي صنداونز": 1797101783,
+  "المباراه ستذهب": 1797101783,
+  "الي الاشواط": 1797101783
  },
  "match_glossary": {
-  "Kryštof Kabongo": 1796940134.5468583,
-  "Jarell Quansah": 1796940715.0347524,
-  "Aleix García": 1796940407.984258,
   "Bayer Leverkusen's": 1796940407.984258,
   "Christian Kufani": 1796940715.0347524,
   "Rúben Amorim": 1796941305.0002885,
@@ -865,7 +862,7 @@
   "José Mourinho": 1797067288.7847273,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
-  "Manchester City": 1797101705.2279134,
+  "Manchester City": 1797101884.1700735,
   "Borussia Dortmund": 1797092877.1016865,
   "Leeds United": 1797094624.0152762,
   "Ipswich Town": 1797094618.13226,
@@ -923,7 +920,7 @@
   "Quentin Ndjantou": 1797099930.5720658,
   "Paris Saint-Germain's": 1797094925.4823215,
   "Ferran Torres": 1797099930.5720658,
-  "Mamelodi Sundowns": 1797098507.8658872,
+  "Mamelodi Sundowns": 1797101794.2848125,
   "Intercontinental Cup": 1797095456.9120555,
   "FIFA Intercontinental Cup": 1797097888.2139847,
   "Jassim Bin Hamad": 1797095456.9120555,
@@ -944,7 +941,7 @@
   "Gerard Martin": 1797099496.8600397,
   "Enzo Fernández": 1797099410.8884516,
   "Gerard Martín": 1797100450.5515814,
-  "Levi Colwill": 1797100383.6932125,
+  "Levi Colwill": 1797101827.1856017,
   "Pedro Neto": 1797100383.6932125,
   "Harry Kane": 1797100645.2877598,
   "Chelsea Premier League": 1797100908.1490188,
@@ -955,19 +952,12 @@
   "Slaviša Jokanović": 1797101189.8562858,
   "Only Manuel Alfaro": 1797101189.8562858,
   "Alen Peternac": 1797101189.8562858,
-  "Xabi Alonso": 1797101493.8772428
+  "Xabi Alonso": 1797101493.8772428,
+  "Iliman Ndiaye": 1797101884.1700735,
+  "Elliot Anderson": 1797101884.1700735,
+  "The Intercontinental Cup": 1797101794.2848125
  },
  "parent_en": {
-  "395861": "Wow, what a wonderful thing",
-  "395862": "Yellow card for Mendy",
-  "395863": "Al‑Ittihad, go high 🔥",
-  "395864": "The Jewel of the Federation is on fire 🔥",
-  "395866": "Al-Ahli nearly score a second",
-  "395867": "Yellow card for Mohanad Al-Shanqeeti",
-  "395868": "Al-Ittihad double their lead against Al-Ahli  • Second goal: Al-Ittihad trail Al-Ahli 2-1",
-  "395869": "Youssef En-Nesyri goal ruled out  • Youssef En-Nesyri scored, but it was ruled out for offside.",
-  "395871": "Al-Ittihad goal disallowed  • Al-Ittihad had a goal ruled out for offside.",
-  "395873": "Yellow card for Youssef En-Nesyri",
   "395874": "Jeddah Derby ends in a stalemate  • Al-Ittihad 1-1 Al-Ahli • Steven Bergwijn scored a penalty for Al-Ittihad. • Ivan Toney scored a penalty ",
   "395876": "Match statistics",
   "395877": "Mesut Özil speaks out on Palestine  • Mesut Özil stated his love for Palestinian children and voiced his sadness over their suffering amid g",
@@ -1157,69 +1147,19 @@
   "396087": "Erling Haaland draws Manchester City level with Chelsea  ⚽ Erling Haaland scored in the 52nd minute, assisted by Jérémy Doku, making it Manc",
   "396088": "Furious reaction from Xabi Alonso  • Xabi Alonso was visibly furious following the goal.",
   "396090": "Xabi Alonso fury on the touchline  • Xabi Alonso was furious following the goal.",
-  "396091": "Manchester City first goal 4K video"
+  "396091": "Manchester City first goal 4K video",
+  "396094": "Palmeiras and Mamelodi Sundowns head to extra time  • The Intercontinental Cup semi-final between Palmeiras and Mamelodi Sundowns remains 0-",
+  "396096": "Dangerous cross cleared by Chelsea defence  • Dangerous cross whipped in, but the Chelsea defence clears it away.",
+  "396097": "Fermín, Gordon and Eric out; Jesús, Cancelo and Balde in",
+  "396098": "Manchester City pressure after the break  • Manchester City press in the second half while Chelsea drop back.",
+  "396099": "Colwill almost turns into his own net  • Levi Colwill nearly scored an own goal.",
+  "396101": "Ndiaye  ⚽ Ndiaye scored for Ndiaye.",
+  "396102": "Manchester City take the lead at the Etihad",
+  "396103": "Sub-turnaround  • The substitute turns the game around",
+  "396104": "Brilliant solo effort by Anderson • Anderson produced a sensational individual piece of play.",
+  "396105": "Manchester City double lead against Chelsea  • 62nd minute: Iliman Ndiaye scored the second goal for Manchester City against Chelsea, assist"
  },
  "sent_recent": {
-  "395868": {
-   "msg_id": 19118,
-   "is_media": false,
-   "src_hash": "f748255e2692",
-   "body_hash": "776005a43ffc"
-  },
-  "395869": {
-   "msg_id": 19119,
-   "is_media": false,
-   "src_hash": "8229f519004e",
-   "body_hash": "ff401e214740"
-  },
-  "395871": {
-   "msg_id": 19120,
-   "is_media": true,
-   "src_hash": "f6f39a8120ed",
-   "body_hash": "a08b654a34e7"
-  },
-  "395872": {
-   "msg_id": 19121,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395873": {
-   "msg_id": 19122,
-   "is_media": false,
-   "src_hash": "5fbf68718516",
-   "body_hash": "22ee81b2c1c0"
-  },
-  "395874": {
-   "msg_id": 19123,
-   "is_media": true,
-   "src_hash": "a0e9d33313fc",
-   "body_hash": "5cb84e2a3820"
-  },
-  "395875": {
-   "msg_id": 19124,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395876": {
-   "msg_id": 19127,
-   "is_media": true,
-   "src_hash": "1e394e74b7a5",
-   "body_hash": "dfe56e4e4b6f"
-  },
-  "395877": {
-   "msg_id": 19128,
-   "is_media": true,
-   "src_hash": "72e280158766",
-   "body_hash": "fc9ff5696e4f"
-  },
-  "395879": {
-   "msg_id": 19129,
-   "is_media": true,
-   "src_hash": "beda3798804e",
-   "body_hash": "0b40a6f9b825"
-  },
   "395882": {
    "msg_id": 19132,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396094": {
+   "msg_id": 19341,
+   "is_media": true,
+   "src_hash": "c7826307ac74",
+   "body_hash": "fd2dabcc194a"
+  },
+  "396096": {
+   "msg_id": 19342,
+   "is_media": false,
+   "src_hash": "faf94ba1bdc3",
+   "body_hash": "0fd14ebeb2cb"
+  },
+  "396097": {
+   "msg_id": 19343,
+   "is_media": false,
+   "src_hash": "0ff7dfcef8f3",
+   "body_hash": "13b3a2a4c9a8"
+  },
+  "396098": {
+   "msg_id": 19344,
+   "is_media": false,
+   "src_hash": "39fa6bcf8bcf",
+   "body_hash": "dbe340c2cacb"
+  },
+  "396099": {
+   "msg_id": 19345,
+   "is_media": false,
+   "src_hash": "668cfe7cee89",
+   "body_hash": "7a80d89b8383"
+  },
+  "396101": {
+   "msg_id": 19346,
+   "is_media": false,
+   "src_hash": "s:90a86b329522",
+   "body_hash": "89388bf999c0"
+  },
+  "396102": {
+   "msg_id": 19347,
+   "is_media": false,
+   "src_hash": "2ac1d62441c7",
+   "body_hash": "fe994cd89487"
+  },
+  "396103": {
+   "msg_id": 19348,
+   "is_media": false,
+   "src_hash": "a9804c803f73",
+   "body_hash": "a909809f137b"
+  },
+  "396104": {
+   "msg_id": 19349,
+   "is_media": false,
+   "src_hash": "c2be60239f18",
+   "body_hash": "0964cf43a07c"
+  },
+  "396105": {
+   "msg_id": 19350,
+   "is_media": true,
+   "src_hash": "fe2305b49987",
+   "body_hash": "09b5dbc97334"
   }
  },
  "daily_clubs": {
