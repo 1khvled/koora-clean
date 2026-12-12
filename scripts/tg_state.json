@@ -1,24 +1,6 @@
 {
- "offside": 396155,
+ "offside": 396195,
  "seen": [
-  "02a96e14d351",
-  "3f5646516351",
-  "47b1ee653ce7",
-  "069d2dc00430",
-  "bb837abf9f50",
-  "d9eb1db58347",
-  "9bcabe1b0ae3",
-  "3fedb72092d8",
-  "0f9df4be4a4d",
-  "842640e52a38",
-  "347c04ced687",
-  "7bd303f74062",
-  "32f6a991167a",
-  "f5ac64d774e9",
-  "d77ecb945639",
-  "b2d8c351d281",
-  "c7e3ebcb114d",
-  "201c287d991a",
   "37046b2030e6",
   "007606c47180",
   "s:2eab55ee6916",
@@ -300,22 +282,32 @@
   "887039c469ce",
   "363236f8298e",
   "4220e3fb2d8f",
-  "f2b317aae2a8"
+  "f2b317aae2a8",
+  "2c8b574dbacb",
+  "c8677aea9ced",
+  "8b4ef3815b3b",
+  "0945f014830c",
+  "619e8d3c7954",
+  "9b721632ca25",
+  "8be90932b2f7",
+  "fa28f895c87d",
+  "a9571ec8634d",
+  "06038c6000f0",
+  "55f14c98c604",
+  "85d6a5d8a8a2",
+  "42d6ae5e73cc",
+  "408009401140",
+  "3de14fb1d690",
+  "08d8563ce0df",
+  "a2fda21a66eb",
+  "f42c147abc68"
  ],
- "seo_msg": 19382,
+ "seo_msg": 19404,
  "last_promo": 1797078986.645666,
- "post_retry": {},
+ "post_retry": {
+  "396193": 1
+ },
  "msgmap": {
-  "395928": 19176,
-  "395929": 19177,
-  "395930": 19178,
-  "395931": 19179,
-  "395933": 19180,
-  "395934": 19181,
-  "395935": 19182,
-  "395936": 19183,
-  "395938": 19184,
-  "395939": 19185,
   "395940": 19186,
   "395937": 19187,
   "395941": 19188,
@@ -505,7 +497,17 @@
   "396151": 19390,
   "396152": 19391,
   "396153": 19392,
-  "396155": 19393
+  "396155": 19393,
+  "396184": 19394,
+  "396185": 19395,
+  "396186": 19396,
+  "396187": 19397,
+  "396188": 19398,
+  "396190": 19399,
+  "396191": 19400,
+  "396192": 19401,
+  "396194": 19402,
+  "396195": 19403
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -517,78 +519,50 @@
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 25,
-   "fail": 33
+   "ok": 26,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 39
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 5,
-   "fail": 54
+   "fail": 55
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 24,
-   "fail": 33
+   "fail": 34
   }
  },
  "unknown_ar_names": {
-  "اللعب": 1797099506,
-  "يستمر": 1797099506,
-  "منقوص": 1797099506,
-  "العدد": 1797099506,
-  "تشافاريا": 1797099920,
-  "تشافاريا يتالم": 1797099684,
-  "يتالم": 1797099684,
-  "جيرارد مارتن": 1797100448,
-  "جيرارد": 1797100448,
-  "مارتن": 1797099469,
-  "وممن غييرره": 1797099449,
-  "ممبارراه تالقق": 1797099677,
-  "ممبارراه": 1797099677,
-  "تالقق": 1797099677,
-  "لوبييزز": 1797099439,
-  "سقوط تشافاريا": 1797099414,
-  "تدخل بشكل": 1797099410,
-  "قوي علي": 1797099410,
-  "انزو فيرنانديز": 1797099410,
-  "فيرنانديز": 1797099410,
-  "السابق": 1797099410,
-  "جزاءء": 1797099966,
-  "الجوله": 1797100448,
-  "دقايق وقت": 1797099961,
-  "بدل ضايع": 1797099961,
-  "قمه الجوله": 1797099961,
-  "دقايق": 1797099961,
-  "لكن تقططعع": 1797099938,
   "عررضييهه": 1797099938,
   "اتججاهها": 1797099938,
   "تقططعع": 1797099938,
   "مملقا لكن": 1797099934,
   "مملقا": 1797102105,
   "تسسلل": 1797099934,
-  "نهايه": 1797101783,
+  "نهايه": 1797103932,
   "تشافاريا يعود": 1797099920,
   "السادسه": 1797100448,
   "الممتاز": 1797100381,
@@ -611,7 +585,7 @@
   "انديه الدوريات": 1797100643,
   "الاوروبيه الخمسه": 1797100643,
   "ليصبح": 1797100643,
-  "اعادات": 1797102985,
+  "اعادات": 1797103931,
   "بدايه": 1797100928,
   "الاتحاد": 1797101842,
   "انطلاق": 1797100924,
@@ -643,7 +617,7 @@
   "تسديده ندياي": 1797101197,
   "نديياي تذذهب": 1797101193,
   "فووق العاارضضه": 1797101193,
-  "نديياي": 1797101193,
+  "نديياي": 1797103975,
   "تذذهب": 1797101193,
   "العاارضضه": 1797101193,
   "دون اهدار": 1797101182,
@@ -713,7 +687,7 @@
   "الررابعع": 1797102406,
   "خطيره": 1797102383,
   "تصصددي جممييل": 1797102379,
-  "تصصددي": 1797102379,
+  "تصصددي": 1797103979,
   "جممييل": 1797102379,
   "كادد الثثاالث": 1797102373,
   "الثثاالث": 1797102373,
@@ -744,20 +718,46 @@
   "مرراججعه الفاارر": 1797103533,
   "مرراججعه": 1797103533,
   "الفاارر": 1797103533,
-  "انذار": 1797103497,
+  "انذار": 1797103972,
   "الرابع كامل": 1797103256,
-  "الرابع": 1797103256,
+  "الرابع": 1797103975,
   "يسسججل ولكن": 1797103252,
   "يسسججل": 1797103252,
   "يلغغي": 1797103252,
-  "جواو كانسيلو": 1797103211,
+  "جواو كانسيلو": 1797103965,
   "اسيسست كانسييلوو": 1797102970,
   "اسيسست": 1797102970,
-  "كانسييلوو": 1797102970
+  "كانسييلوو": 1797102970,
+  "تصصددي خييالي": 1797103979,
+  "خييالي": 1797103979,
+  "ايمليانوو": 1797103979,
+  "كاادد الرابع": 1797103975,
+  "كاادد": 1797103975,
+  "انذار تشافاريا": 1797103972,
+  "نهايه المباراه": 1797103965,
+  "الجوله السادسه": 1797103965,
+  "غابرييل خيسوس": 1797103965,
+  "كاد السابع": 1797103936,
+  "السابع": 1797103936,
+  "دقيقه وقت": 1797103932,
+  "علي نهايه": 1797103932,
+  "دقيقه": 1797103932,
+  "القمه": 1797103932,
+  "احتسسب الهددف": 1797103928,
+  "عكسسي علي": 1797103928,
+  "كولوييل وليس": 1797103928,
+  "ايميليانوو بعد": 1797103928,
+  "العوودده للفارر": 1797103928,
+  "احتسسب": 1797103928,
+  "احتساب": 1797103905,
+  "مباراه ممتعه": 1797103901,
+  "مباراه": 1797103901,
+  "ممتعه": 1797103901,
+  "يحتسب الهددف": 1797103895,
+  "يحتسب": 1797103895,
+  "الهددف": 1797103895
  },
  "match_glossary": {
-  "Lamine Yamal": 1796941908.4771445,
-  "Said Al-Mulla": 1796941908.4771445,
   "Yann Diomandé": 1796941908.4771445,
   "André Onana": 1796942196.4765832,
   "UEFA Europa League": 1796943395.170436,
@@ -922,7 +922,7 @@
   "Hassan Al-Aidrous": 1797097017.9267733,
   "Etihad Stadium": 1797097010.4128845,
   "Ahmad Al-Balushi": 1797097010.4128845,
-  "Fermín López": 1797100450.5515814,
+  "Fermín López": 1797103969.133618,
   "Raphinha Díaz": 1797100450.5515814,
   "Mamaloti Martin": 1797097941.664774,
   "Samu Costa": 1797099061.0440915,
@@ -933,7 +933,7 @@
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
   "Enzo Fernández": 1797099410.8884516,
-  "Gerard Martín": 1797100450.5515814,
+  "Gerard Martín": 1797103969.133618,
   "Levi Colwill": 1797101827.1856017,
   "Pedro Neto": 1797102771.1068425,
   "Harry Kane": 1797100645.2877598,
@@ -954,19 +954,12 @@
   "Rúben Dias": 1797102493.33595,
   "Morgan Rogers": 1797102771.1068425,
   "Cole Palmer": 1797103529.8715107,
-  "Joao Cancelo": 1797103248.451172,
-  "Gabriel Jesus": 1797103248.451172
+  "Joao Cancelo": 1797103969.133618,
+  "Gabriel Jesus": 1797103969.133618,
+  "Karim Adeyemi": 1797103969.133618,
+  "Alejandro Balde": 1797103969.133618
  },
  "parent_en": {
-  "395920": "Newcastle take commanding lead against Ipswich  • O'Shea scored an own goal as Newcastle went 3-0 up against Ipswich Town.",
-  "395921": "Newcastle United grab third against Ipswich Town  • Dara O'Shea scored an own goal in the 9th minute, putting Newcastle United 3-0 up agains",
-  "395922": "Serhou Guirassy's fourth goal powers Dortmund to 4-0 win over Augsburg  ⚽ Serhou Guirassy scored a 41st‑minute goal, assisted by Joey Veerma",
-  "395923": "Brentford's second goal against Fulham  ⚽ Louis Bootrr scored the second goal for Brentford.",
-  "395924": "Louis Bootrr nets second for Brentford in 2‑0 win over Fulham  ⚽ Louis Bootrr scored a 12th‑minute goal for Brentford, making it 2‑0.",
-  "395925": "Borussia Dortmund dominate Augsburg at the break  • Borussia Dortmund lead Augsburg 4-0 at half-time. • Abdoulaye Kamara scored an own goal.",
-  "395927": "Paris Saint-Germain announce starting lineup for Paris FC derby",
-  "395928": "Dangerous chance for Jaké",
-  "395929": "Second half underway",
   "395930": "Augsburg trail 4-1 against Borussia Dortmund  • Antwone Kaddour",
   "395931": "Augsburg's first goal against Borussia Dortmund  ⚽ Anton Kadi scored the first goal for Augsburg in the 46th minute, making the score 1-4.",
   "395933": "Leeds missed a chance",
@@ -1157,69 +1150,18 @@
   "396149": "Full replay of Barcelona's fourth goal",
   "396150": "Yellow card for Gvardiol",
   "396151": "Cole Palmer goal disallowed  • Cole Palmer had a goal ruled out for Chelsea.",
-  "396152": "VAR review"
+  "396152": "VAR review",
+  "396185": "Goal stands  • The goal has been awarded.",
+  "396186": "Thrilling 3-3 draw official  • It finished 3-3 in an entertaining match.",
+  "396187": "Goal awarded  • Goal awarded ✅",
+  "396188": "VAR overturns goal to own goal  • VAR review rules the goal as an own goal against Colwill instead of Emiliano.",
+  "396190": "Massive stoppage time signalled at the end of the clash  • 11 minutes of added time were awarded at the end of the match.",
+  "396191": "Olmo nearly makes it seven  • Olmo missed a chance for the seventh.",
+  "396192": "Barcelona thrash Málaga 6-0  • Fermín López scored, assisted by Raphinha. • Fermín López scored, assisted by Gerard Martín. • Raphinha score",
+  "396194": "Ndiaye almost grabs fourth  • Ndiaye came close to adding a fourth.",
+  "396195": "Brilliant save by Emiliano  • Emiliano pulled off a stunning save."
  },
  "sent_recent": {
-  "395928": {
-   "msg_id": 19176,
-   "is_media": true,
-   "src_hash": "2cd946812017",
-   "body_hash": "09a9b1ef42eb"
-  },
-  "395929": {
-   "msg_id": 19177,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
-  "395930": {
-   "msg_id": 19178,
-   "is_media": false,
-   "src_hash": "a8f48b9e5315",
-   "body_hash": "778699ffad03"
-  },
-  "395931": {
-   "msg_id": 19179,
-   "is_media": true,
-   "src_hash": "90b398804659",
-   "body_hash": "9216c0245576"
-  },
-  "395933": {
-   "msg_id": 19180,
-   "is_media": true,
-   "src_hash": "9235b5cb0cfa",
-   "body_hash": "9770bf9bdc53"
-  },
-  "395934": {
-   "msg_id": 19181,
-   "is_media": true,
-   "src_hash": "f1b83d622a59",
-   "body_hash": "aaf82236e150"
-  },
-  "395935": {
-   "msg_id": 19182,
-   "is_media": true,
-   "src_hash": "a6423ca55ef4",
-   "body_hash": "14c23d5200b6"
-  },
-  "395936": {
-   "msg_id": 19183,
-   "is_media": true,
-   "src_hash": "851530c5b904",
-   "body_hash": "9b359a8db7fc"
-  },
-  "395938": {
-   "msg_id": 19184,
-   "is_media": true,
-   "src_hash": "ed54602d914f",
-   "body_hash": "d89c653a4139"
-  },
-  "395939": {
-   "msg_id": 19185,
-   "is_media": true,
-   "src_hash": "e1071013e5c5",
-   "body_hash": "2444396b8a2a"
-  },
   "395940": {
    "msg_id": 19186,
    "is_media": false,
@@ -2359,6 +2301,66 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396184": {
+   "msg_id": 19394,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396185": {
+   "msg_id": 19395,
+   "is_media": false,
+   "src_hash": "2c8b574dbacb",
+   "body_hash": "c8677aea9ced"
+  },
+  "396186": {
+   "msg_id": 19396,
+   "is_media": false,
+   "src_hash": "8b4ef3815b3b",
+   "body_hash": "0945f014830c"
+  },
+  "396187": {
+   "msg_id": 19397,
+   "is_media": true,
+   "src_hash": "619e8d3c7954",
+   "body_hash": "9b721632ca25"
+  },
+  "396188": {
+   "msg_id": 19398,
+   "is_media": false,
+   "src_hash": "8be90932b2f7",
+   "body_hash": "fa28f895c87d"
+  },
+  "396190": {
+   "msg_id": 19399,
+   "is_media": false,
+   "src_hash": "a9571ec8634d",
+   "body_hash": "06038c6000f0"
+  },
+  "396191": {
+   "msg_id": 19400,
+   "is_media": true,
+   "src_hash": "55f14c98c604",
+   "body_hash": "85d6a5d8a8a2"
+  },
+  "396192": {
+   "msg_id": 19401,
+   "is_media": true,
+   "src_hash": "42d6ae5e73cc",
+   "body_hash": "408009401140"
+  },
+  "396194": {
+   "msg_id": 19402,
+   "is_media": false,
+   "src_hash": "3de14fb1d690",
+   "body_hash": "08d8563ce0df"
+  },
+  "396195": {
+   "msg_id": 19403,
+   "is_media": false,
+   "src_hash": "a2fda21a66eb",
+   "body_hash": "f42c147abc68"
   }
  },
  "daily_clubs": {
