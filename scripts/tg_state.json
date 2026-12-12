@@ -1,8 +1,6 @@
 {
- "offside": 395890,
+ "offside": 395891,
  "seen": [
-  "8f55abbd5a0e",
-  "d37a6ea59aeb",
   "2366f00c0bdb",
   "6b8bd8171d63",
   "df2e57d768b2",
@@ -300,13 +298,14 @@
   "6d71e281bfe5",
   "f4b32181af5f",
   "b59deda8c08b",
-  "e3a0c1411cdc"
+  "e3a0c1411cdc",
+  "989141b04cb7",
+  "210fa48aff99"
  ],
  "seo_msg": 19125,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395657": 18915,
   "395658": 18916,
   "395660": 18917,
   "395661": 18918,
@@ -505,7 +504,8 @@
   "395886": 19136,
   "395887": 19137,
   "395888": 19138,
-  "395890": 19139
+  "395890": 19139,
+  "395891": 19141
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 45,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "قبل التعاقد": 1797010624,
-  "النادي يمر": 1797010624,
   "بمرحله انتقاليه": 1797010624,
   "هذه العمليه": 1797010624,
   "تحتاج الي": 1797010624,
@@ -753,7 +751,9 @@
   "ابطال اوروبا": 1797078687,
   "منذ ذلك": 1797078687,
   "نهايي": 1797078687,
-  "ابطال": 1797078687
+  "ابطال": 1797078687,
+  "قايمه": 1797081087,
+  "لمواجهه": 1797081087
  },
  "match_glossary": {
   "Thiago Silva": 1796918571.4236362,
@@ -864,7 +864,7 @@
   "UEFA Europa Conference": 1796943389.6923456,
   "Atlético Madrid": 1797003205.3675644,
   "Real Betis": 1796944027.1809068,
-  "Real Madrid": 1797075987.107364,
+  "Real Madrid": 1797081094.0410557,
   "Real Sociedad": 1796944027.1809068,
   "Inter Klopp Descaldez": 1796944027.1809068,
   "Hamza Abdel Karim": 1796970678.4397042,
@@ -958,7 +958,6 @@
   "Manchester City": 1797078691.780593
  },
  "parent_en": {
-  "395644": "Bournemouth take the lead against Viktoria Plzeň  • Bournemouth scored their first goal through Croupy, assisted by Brooks [1-0]",
   "395645": "Brighton take the lead against Monaco  ⚽ Ibrahim Osman scored the first goal for Brighton against Monaco, assisted by Georginio Rutter [1-0]",
   "395646": "Bournemouth take early lead against Viktoria Plzeň  ⚽ Eli Junior Kroupi scored the first goal for Bournemouth in the 7th minute, assisted by",
   "395647": "Brighton & Hove Albion take early lead against Monaco  • Ibrahim Osman scored the opening goal for Brighton & Hove Albion in the 6th minute,",
@@ -1157,15 +1156,10 @@
   "395886": "Stadium distance revealed  • The distance between the Parc des Princes and Stade Jean-Bouin is only [44] meters.",
   "395887": "Gabriel Magalhães names his best teammate  • Gabriel Magalhães picked Neymar Jr as the best player he has ever played with.",
   "395888": "Rodrygo in Real Madrid training",
-  "395890": "Chelsea's long winless run against Manchester City  • Chelsea's last win against Manchester City came in the 2020/21 Champions League final."
+  "395890": "Chelsea's long winless run against Manchester City  • Chelsea's last win against Manchester City came in the 2020/21 Champions League final.",
+  "395891": "Real Madrid squad announced to face Osasuna  • Real Madrid release their squad list for the Osasuna clash."
  },
  "sent_recent": {
-  "395657": {
-   "msg_id": 18915,
-   "is_media": false,
-   "src_hash": "38d872602ea7",
-   "body_hash": "e9b81d105f04"
-  },
   "395658": {
    "msg_id": 18916,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "b59deda8c08b",
    "body_hash": "e3a0c1411cdc"
+  },
+  "395891": {
+   "msg_id": 19141,
+   "is_media": true,
+   "src_hash": "989141b04cb7",
+   "body_hash": "210fa48aff99"
   }
  },
  "daily_clubs": {
