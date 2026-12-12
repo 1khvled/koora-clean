@@ -1,8 +1,6 @@
 {
- "offside": 396226,
+ "offside": 396228,
  "seen": [
-  "7c9a5ff9a5f2",
-  "f40baabb8aaa",
   "6f289e725199",
   "e821d48f755d",
   "943dda2b04f1",
@@ -300,13 +298,14 @@
   "e1dfb8a8fece",
   "7baeba634dd3",
   "15d2b19d250c",
-  "ccae8c9c812c"
+  "ccae8c9c812c",
+  "8903018ecef9",
+  "c5574bc86f1c"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395974": 19220,
   "395975": 19221,
   "395976": 19222,
   "395977": 19223,
@@ -505,7 +504,8 @@
   "396223": 19434,
   "396224": 19435,
   "396225": 19436,
-  "396226": 19437
+  "396226": 19437,
+  "396228": 19438
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ودفاع": 1797101797,
-  "يبعدد": 1797102410,
-  "نهايه الوقت": 1797101783,
-  "نصف النهايي": 1797105385,
-  "ماميلودي صنداونز": 1797105385,
-  "المباراه ستذهب": 1797101783,
   "الي الاشواط": 1797101783,
   "دخل بديلا": 1797102216,
   "بديلا": 1797102216,
@@ -753,7 +747,13 @@
   "انييغو فيسينتي": 1797108130,
   "الزابيري": 1797108130,
   "انييغو": 1797108130,
-  "فيسينتي": 1797108130
+  "فيسينتي": 1797108130,
+  "رايت دفعه": 1797108392,
+  "علي تقنيه": 1797108392,
+  "تصدر التفسير": 1797108392,
+  "لكنني رايت": 1797108392,
+  "سنكتفي بهذا": 1797108392,
+  "الامر بشان": 1797108392
  },
  "match_glossary": {
   "Romelu Lukaku": 1796977904.7204416,
@@ -933,12 +933,12 @@
   "Slaviša Jokanović": 1797101189.8562858,
   "Only Manuel Alfaro": 1797101189.8562858,
   "Alen Peternac": 1797101189.8562858,
-  "Xabi Alonso": 1797101493.8772428,
+  "Xabi Alonso": 1797108396.9336233,
   "Iliman Ndiaye": 1797104584.534215,
   "Elliot Anderson": 1797104584.534215,
   "The Intercontinental Cup": 1797101794.2848125,
   "Jordan Henderson": 1797102195.6043081,
-  "Manchester City's": 1797102726.789768,
+  "Manchester City's": 1797108396.9336233,
   "Rúben Dias": 1797102493.33595,
   "Morgan Rogers": 1797102771.1068425,
   "Cole Palmer": 1797103529.8715107,
@@ -958,7 +958,6 @@
   "Iñigo Vissenti": 1797108165.4820898
  },
  "parent_en": {
-  "395966": "Paris Saint-Germain lead 1-0  ⚽ Vitinha scored a penalty for Paris Saint-Germain in the 10th minute.",
   "395968": "Al Shabab trail Al Nassr • Daniel Podence scored the opening goal as Al Shabab trail Al Nassr 0-1",
   "395969": "Daniel Podence gives Al‑Shabab 1-0 win over Al‑Nasr  ⚽ Daniel Podence scored a 28th‑minute goal for Al‑Shabab, assisted by Yassin Adly.",
   "395970": "Calvert-Lewin misses early chance  • Dominic Calvert-Lewin missed a chance to score the opening goal.",
@@ -1157,15 +1156,10 @@
   "396223": "Raphinha just 3 goals behind Mbappé's La Liga record  • Kylian Mbappé scored 25 goals in 2025-2026. • Raphinha has 22 goals in 2026-2027 wit",
   "396224": "Bologna take the lead against Como  • First goal Bologna against Como [1-0] scored by Ferguson.",
   "396225": "Como 0-1 Bologna at half-time  ⚽ Luis Ferguson scored, assisted by Juan Miranda.",
-  "396226": "Racing Santander 1-0 Real Betis  ⚽ Yasser Al Zaberi scored the opening goal in the 30th minute for Racing Santander. 🎯 Iñigo Vissenti assist"
+  "396226": "Racing Santander 1-0 Real Betis  ⚽ Yasser Al Zaberi scored the opening goal in the 30th minute for Racing Santander. 🎯 Iñigo Vissenti assist",
+  "396228": "Xabi Alonso questions Manchester City's third goal  • Xabi Alonso stated that he saw a push for Manchester City's third goal and believes VA"
  },
  "sent_recent": {
-  "395974": {
-   "msg_id": 19220,
-   "is_media": true,
-   "src_hash": "49c75eb10f8a",
-   "body_hash": "156118d8bb75"
-  },
   "395975": {
    "msg_id": 19221,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "15d2b19d250c",
    "body_hash": "ccae8c9c812c"
+  },
+  "396228": {
+   "msg_id": 19438,
+   "is_media": true,
+   "src_hash": "8903018ecef9",
+   "body_hash": "c5574bc86f1c"
   }
  },
  "daily_clubs": {
