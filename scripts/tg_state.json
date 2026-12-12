@@ -1,26 +1,6 @@
 {
- "offside": 396004,
+ "offside": 396014,
  "seen": [
-  "dc7c2f3f4312",
-  "029744fad8d2",
-  "1c5685ad0716",
-  "cc46e79852f3",
-  "e5c9172edf95",
-  "f8fbe9876588",
-  "62db10ea64f6",
-  "8feb987ff4d5",
-  "fd51f3ee152a",
-  "5091bb4d5e68",
-  "8ed4f45fc5d9",
-  "ba488e0ad25b",
-  "85cec62f984f",
-  "3e75dbfb1638",
-  "d707b8d4bef3",
-  "c8af77dfc0c4",
-  "7d48b17c9830",
-  "ed2fa619a596",
-  "e59b2632a781",
-  "0f1fa3e92912",
   "2ab03871ca23",
   "a1c000001e5c",
   "f175097dd3d2",
@@ -300,22 +280,32 @@
   "540e7e061e0a",
   "57e030c7c743",
   "4037c087c37e",
-  "85d103a7acc4"
+  "85d103a7acc4",
+  "87333caa8912",
+  "4e4dba492b19",
+  "cc991837f500",
+  "1e6ac3dbd9a0",
+  "s:ea6f9aa39701",
+  "bb8d8d21abdb",
+  "440a36e529ec",
+  "s:78af62cbd0fa",
+  "8c578d509400",
+  "877e3f58ec73",
+  "8074975bfe93",
+  "ac551fc86207",
+  "900c963f2378",
+  "d8766522dbc9",
+  "0a436b4d5aec",
+  "957d91f124a3",
+  "eb005fa01291",
+  "3f7de6c9289a",
+  "007d0cf4e977",
+  "f98e2846c677"
  ],
- "seo_msg": 19236,
+ "seo_msg": 19262,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395776": 19029,
-  "395777": 19030,
-  "395778": 19031,
-  "395779": 19034,
-  "395782": 19035,
-  "395783": 19036,
-  "395784": 19037,
-  "395786": 19038,
-  "395787": 19039,
-  "395788": 19040,
   "395790": 19041,
   "395791": 19042,
   "395792": 19043,
@@ -505,7 +495,17 @@
   "396001": 19248,
   "396002": 19249,
   "396003": 19250,
-  "396004": 19251
+  "396004": 19251,
+  "396005": 19252,
+  "396006": 19253,
+  "396007": 19254,
+  "396008": 19255,
+  "396009": 19256,
+  "396010": 19257,
+  "396011": 19258,
+  "396012": 19259,
+  "396013": 19260,
+  "396014": 19261
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,61 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
+   "ok": 35,
    "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 27,
-   "fail": 29
+   "ok": 28,
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 43
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 26,
-   "fail": 34
+   "ok": 22,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 15,
-   "fail": 44
+   "ok": 12,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 7,
-   "fail": 53
+   "ok": 5,
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 21,
-   "fail": 36
+   "ok": 23,
+   "fail": 37
   }
  },
  "unknown_ar_names": {
-  "اوغسبوورغ": 1797092550,
-  "عبدالله": 1797087102,
-  "تشكيله النصر": 1797087092,
-  "ديربي الرياض": 1797087092,
-  "النصر": 1797096406,
-  "اعاده": 1797093084,
-  "سيلفا": 1797091889,
-  "فابيو سيلفا": 1797092872,
-  "فابيو": 1797087704,
-  "فابيوو سيلفا": 1797087697,
-  "فابيوو": 1797087697,
-  "الثالث بوروسييا": 1797088286,
-  "فيلييكس نميتشا": 1797088286,
-  "اسيسست جووي": 1797088286,
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
@@ -623,7 +609,7 @@
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
   "جيكوب ميرفي": 1797094610,
-  "نهايه": 1797095490,
+  "نهايه": 1797097886,
   "الممتاز": 1797097008,
   "الجوله": 1797097015,
   "الخامسه": 1797094392,
@@ -679,7 +665,7 @@
   "بداعي": 1797095815,
   "التسلل": 1797092794,
   "دانييل بودينس": 1797094392,
-  "الشباب": 1797096406,
+  "الشباب": 1797097873,
   "دانييل": 1797093181,
   "بودينس": 1797093181,
   "ياسين عدلي": 1797094392,
@@ -702,9 +688,9 @@
   "الثثانيي": 1797094889,
   "نديجانتو": 1797094889,
   "الرابعه": 1797095490,
-  "نصف النهايي": 1797095454,
-  "ماميلودي صنداونز": 1797095454,
-  "القارات": 1797095454,
+  "نصف النهايي": 1797097886,
+  "ماميلودي صنداونز": 1797097886,
+  "القارات": 1797097886,
   "بالكامل": 1797095196,
   "لبالميراس": 1797095815,
   "صنداونز": 1797095815,
@@ -713,7 +699,7 @@
   "رامون سوسا": 1797095815,
   "التعادل للنصر": 1797096085,
   "التعادل": 1797096406,
-  "للنصر": 1797096085,
+  "للنصر": 1797097873,
   "جواو فيليكس": 1797096406,
   "فيليكس": 1797096406,
   "لمملقا تصصطدمم": 1797097063,
@@ -753,13 +739,23 @@
   "تسديده نيتو": 1797097599,
   "نييتوو فووق": 1797097584,
   "نييتوو": 1797097584,
-  "العاررضضه": 1797097584
+  "العاررضضه": 1797097584,
+  "اسيسست مماررتن": 1797097941,
+  "اسيسست": 1797097941,
+  "مماررتن": 1797097941,
+  "الاوول": 1797097920,
+  "قططارر": 1797097916,
+  "يسستممرر": 1797097916,
+  "لووبييزز وممن": 1797097912,
+  "لووبييزز": 1797097912,
+  "غييرره": 1797097912,
+  "للانديه": 1797097886,
+  "النهايي": 1797097886,
+  "سامو كوستا": 1797097873,
+  "كوستا": 1797097873,
+  "بصناعه": 1797097873
  },
  "match_glossary": {
-  "Ali Mohamed": 1797006095.524779,
-  "Afonso Moreira": 1796940715.0347524,
-  "Patrik Chic": 1796935055.792936,
-  "Francesco Camarda": 1796939811.7000632,
   "Amine Adli": 1796940134.5468583,
   "Omari Hutchinson": 1796939811.7000632,
   "UEFA Conference League": 1796935988.6938746,
@@ -898,7 +894,7 @@
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
   "Official Al-Nassr": 1797087098.557759,
-  "Al-Shabab": 1797096447.0729299,
+  "Al-Shabab": 1797097883.097308,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
@@ -929,7 +925,7 @@
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
-  "Al-Nassr": 1797096447.0729299,
+  "Al-Nassr": 1797097883.097308,
   "Rashad Al-Dosari": 1797091608.2041826,
   "Mashari Al-Qarni": 1797091608.2041826,
   "Al-Ola Park": 1797091608.2041826,
@@ -940,34 +936,28 @@
   "Kevin Trapp": 1797092858.2897742,
   "Daniel Podence": 1797094397.2585292,
   "Yassin Adly": 1797094397.2585292,
-  "Cristiano Ronaldo": 1797096447.0729299,
+  "Cristiano Ronaldo": 1797097883.097308,
   "Dominic Calvert-Lewin": 1797093430.283478,
   "Full Al-Shabab": 1797093926.2233152,
   "Matías Fernández Barda": 1797094618.13226,
   "Quentin Ndjantou": 1797095495.2809782,
   "Paris Saint-Germain's": 1797094925.4823215,
   "Ferran Torres": 1797095495.2809782,
-  "Mamelodi Sundowns": 1797097064.261619,
+  "Mamelodi Sundowns": 1797097888.2139847,
   "Intercontinental Cup": 1797095456.9120555,
-  "FIFA Intercontinental Cup": 1797095456.9120555,
+  "FIFA Intercontinental Cup": 1797097888.2139847,
   "Jassim Bin Hamad": 1797095456.9120555,
   "Ali Mohamed Ali": 1797095456.9120555,
   "Ramón Sosa": 1797095856.6400006,
   "Hassan Al-Aidrous": 1797097017.9267733,
   "Etihad Stadium": 1797097010.4128845,
-  "Ahmad Al-Balushi": 1797097010.4128845
+  "Ahmad Al-Balushi": 1797097010.4128845,
+  "Fermín López": 1797097985.895749,
+  "Raphinha Díaz": 1797097985.895749,
+  "Mamaloti Martin": 1797097941.664774,
+  "Samu Costa": 1797097883.097308
  },
  "parent_en": {
-  "395764": "Al-Qadsiah edge Al-Fateh in Roshn Saudi League  • Al-Qadsiah beat Al-Fateh 2-1 in round 15 of the Saudi Roshan League • Matteo Retegui score",
-  "395765": "Premier League matchday 15 commentators announced",
-  "395766": "Al-Hilal starting XI against Al-Kholood  • Al-Hilal announced their official starting lineup to face Al-Kholood.",
-  "395767": "Yian Diomande wins Real Madrid Player of the Month",
-  "395768": "Al-Kholood vs Al-Hilal kicks off  • Saudi Roshan League, Matchday 15. • Broadcast on Thmanyah 2 and the Thmanyah platform. • Commentators: S",
-  "395769": "Penalty awarded to Al-Hilal  • Theo Hernández won the penalty for Al-Hilal.",
-  "395770": "Rúben Neves misses the penalty • Hamed Al-Shanqiti saved the shot.",
-  "395771": "Al-Hilal penalty replay",
-  "395772": "Rúben Neves misses a penalty",
-  "395774": "🚨🚨🚨 Breaking News 🚨🚨🚨  • Kevin De Bruyne accepts PSV's offer.   • The Dutch club is now in ongoing talks with Napoli to reach an agreement. ",
   "395775": "Al-Kholood take the lead against Al-Hilal  • Iker Undabarrena scored the opening goal as Al-Kholood lead Al-Hilal 1-0.",
   "395776": "Al-Kholood take the lead against Al-Hilal  ⚽️ Iker Undabarrena scored the opening goal for Al-Kholood in the 33rd minute, assisted by Antoin",
   "395777": "Goal replay for Al-Kholood  • Goal replay for Al-Kholood.",
@@ -1157,69 +1147,19 @@
   "396001": "Come back.",
   "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense.",
   "396003": "Nieto fires over the bar  • Nieto's shot sailed over the crossbar.",
-  "396004": "Neto shot"
+  "396004": "Neto shot",
+  "396005": "Al-Nassr take 2-1 lead against Al-Shabab  • Samu Costa scored Al-Nassr's second goal, assisted by Cristiano Ronaldo [2-1].",
+  "396006": "Goalless half-time in FIFA Intercontinental Cup semi-final  • Palmeiras 0-0 Mamelodi Sundowns at the break.",
+  "396007": "Joul  ⚽ Joul scored a goal",
+  "396008": "Fermín",
+  "396009": "Lopezz and no one else",
+  "396010": "Barcelona train rolls on",
+  "396011": "Barcelona first goal",
+  "396012": "Mamaloti Martin assists  • Mamaloti Martin provided the assist",
+  "396013": "15' | Barcelona's first goal against Málaga. [1-0]  ⚽️ Fermín López. 🎯 Raphinha Díaz.",
+  "396014": "Full replay of Barcelona's first goal"
  },
  "sent_recent": {
-  "395776": {
-   "msg_id": 19029,
-   "is_media": true,
-   "src_hash": "cd2ef06e9d47",
-   "body_hash": "22aab68c5a41"
-  },
-  "395777": {
-   "msg_id": 19030,
-   "is_media": true,
-   "src_hash": "81442093b0b7",
-   "body_hash": "b320b41f02e5"
-  },
-  "395778": {
-   "msg_id": 19031,
-   "is_media": true,
-   "src_hash": "c4120f5bb5fd",
-   "body_hash": "89a81a58677d"
-  },
-  "395779": {
-   "msg_id": 19034,
-   "is_media": true,
-   "src_hash": "a79016979a7e",
-   "body_hash": "86bb3299e620"
-  },
-  "395782": {
-   "msg_id": 19035,
-   "is_media": false,
-   "src_hash": "78b2963430d7",
-   "body_hash": "b385fc2b875f"
-  },
-  "395783": {
-   "msg_id": 19036,
-   "is_media": false,
-   "src_hash": "b7d2928fba17",
-   "body_hash": "4bf8acc688ac"
-  },
-  "395784": {
-   "msg_id": 19037,
-   "is_media": true,
-   "src_hash": "2209f4f66ce4",
-   "body_hash": "86808a0c8368"
-  },
-  "395786": {
-   "msg_id": 19038,
-   "is_media": true,
-   "src_hash": "361dcc2f7aa6",
-   "body_hash": "eb477660ba34"
-  },
-  "395787": {
-   "msg_id": 19039,
-   "is_media": true,
-   "src_hash": "a6b0a8ae5929",
-   "body_hash": "fe6c9c8faf8b"
-  },
-  "395788": {
-   "msg_id": 19040,
-   "is_media": true,
-   "src_hash": "b5f742542aab",
-   "body_hash": "6ad58de10ddd"
-  },
   "395790": {
    "msg_id": 19041,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "4037c087c37e",
    "body_hash": "85d103a7acc4"
+  },
+  "396005": {
+   "msg_id": 19252,
+   "is_media": false,
+   "src_hash": "87333caa8912",
+   "body_hash": "4e4dba492b19"
+  },
+  "396006": {
+   "msg_id": 19253,
+   "is_media": true,
+   "src_hash": "cc991837f500",
+   "body_hash": "1e6ac3dbd9a0"
+  },
+  "396007": {
+   "msg_id": 19254,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "bb8d8d21abdb"
+  },
+  "396008": {
+   "msg_id": 19255,
+   "is_media": false,
+   "src_hash": "440a36e529ec",
+   "body_hash": "s:78af62cbd0fa"
+  },
+  "396009": {
+   "msg_id": 19256,
+   "is_media": false,
+   "src_hash": "8c578d509400",
+   "body_hash": "877e3f58ec73"
+  },
+  "396010": {
+   "msg_id": 19257,
+   "is_media": false,
+   "src_hash": "8074975bfe93",
+   "body_hash": "ac551fc86207"
+  },
+  "396011": {
+   "msg_id": 19258,
+   "is_media": false,
+   "src_hash": "900c963f2378",
+   "body_hash": "d8766522dbc9"
+  },
+  "396012": {
+   "msg_id": 19259,
+   "is_media": false,
+   "src_hash": "0a436b4d5aec",
+   "body_hash": "957d91f124a3"
+  },
+  "396013": {
+   "msg_id": 19260,
+   "is_media": true,
+   "src_hash": "eb005fa01291",
+   "body_hash": "3f7de6c9289a"
+  },
+  "396014": {
+   "msg_id": 19261,
+   "is_media": true,
+   "src_hash": "007d0cf4e977",
+   "body_hash": "f98e2846c677"
   }
  },
  "daily_clubs": {
