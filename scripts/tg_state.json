@@ -1,8 +1,6 @@
 {
- "offside": 396223,
+ "offside": 396224,
  "seen": [
-  "c640ebf92189",
-  "6b2262469c05",
   "ebf9f2811e26",
   "f434cb0874d5",
   "bb74771bbd81",
@@ -300,13 +298,14 @@
   "99877eccb786",
   "668ffe640a3c",
   "1167ea114d8b",
-  "ebfe381944e3"
+  "ebfe381944e3",
+  "7ba1b4ee67ac",
+  "2ba92f391961"
  ],
  "seo_msg": 19428,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395971": 19217,
   "395972": 19218,
   "395973": 19219,
   "395974": 19220,
@@ -505,7 +504,8 @@
   "396220": 19431,
   "396221": 19432,
   "396222": 19433,
-  "396223": 19434
+  "396223": 19434,
+  "396224": 19435
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -514,10 +514,10 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 43,
-   "fail": 9
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البديل": 1797101846,
-  "الطاوله": 1797101846,
   "السسيتينز يتقددموون": 1797101842,
   "السسيتينز": 1797101842,
   "يتقددموون": 1797101842,
@@ -631,7 +629,7 @@
   "تشكيله كومو": 1797102697,
   "تشكيله": 1797102697,
   "الرسميه": 1797102697,
-  "بولونيا": 1797102697,
+  "بولونيا": 1797106909,
   "الاعاده": 1797102671,
   "مرراججعه الفاارر": 1797103533,
   "مرراججعه": 1797103533,
@@ -753,7 +751,9 @@
   "شهر ديسمبر": 1797106599,
   "مباراه علي": 1797106599,
   "يفصله": 1797106599,
-  "معادله": 1797106599
+  "معادله": 1797106599,
+  "كوموو": 1797106909,
+  "فيرغسوون": 1797106909
  },
  "match_glossary": {
   "Real Betis": 1796944027.1809068,
@@ -958,7 +958,6 @@
   "Kylian Mbappé": 1797106604.3666391
  },
  "parent_en": {
-  "395962": "Brentford penalty",
   "395963": "Goal replay  • Replay of the penalty incident.",
   "395965": "Vitinha penalty drama  • Vitinha missed a penalty before it was retaken.",
   "395966": "Paris Saint-Germain lead 1-0  ⚽ Vitinha scored a penalty for Paris Saint-Germain in the 10th minute.",
@@ -1157,15 +1156,10 @@
   "396220": "Premier League standings after the heavyweight clash  • Manchester City sit second in the table. • Chelsea occupy seventh place.",
   "396221": "Gabriel Jesus outscores last season's tally at Barcelona  • Gabriel Jesus has already scored 7 goals for Barcelona this season, surpassing h",
   "396222": "Barcelona set a new record for the longest unbeaten run in Europe's top five leagues  ⚽ Barcelona reached 52 consecutive La Liga matches wit",
-  "396223": "Raphinha just 3 goals behind Mbappé's La Liga record  • Kylian Mbappé scored 25 goals in 2025-2026. • Raphinha has 22 goals in 2026-2027 wit"
+  "396223": "Raphinha just 3 goals behind Mbappé's La Liga record  • Kylian Mbappé scored 25 goals in 2025-2026. • Raphinha has 22 goals in 2026-2027 wit",
+  "396224": "Bologna take the lead against Como  • First goal Bologna against Como [1-0] scored by Ferguson."
  },
  "sent_recent": {
-  "395971": {
-   "msg_id": 19217,
-   "is_media": true,
-   "src_hash": "ad094c1ee61c",
-   "body_hash": "e25e5ea3135d"
-  },
   "395972": {
    "msg_id": 19218,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "1167ea114d8b",
    "body_hash": "ebfe381944e3"
+  },
+  "396224": {
+   "msg_id": 19435,
+   "is_media": false,
+   "src_hash": "7ba1b4ee67ac",
+   "body_hash": "2ba92f391961"
   }
  },
  "daily_clubs": {
