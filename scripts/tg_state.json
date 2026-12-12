@@ -1,18 +1,6 @@
 {
- "offside": 396071,
+ "offside": 396077,
  "seen": [
-  "fcd379810aa5",
-  "5eced274a499",
-  "cd5199db07c6",
-  "2a47de82f984",
-  "23619cf173a8",
-  "b49976d8cd1f",
-  "227c4d95c855",
-  "1a2844d75f45",
-  "3b3b71f68064",
-  "6985d4edd0b7",
-  "26f32dbb128d",
-  "e499fd777104",
   "cbb3dd48decc",
   "ac33617571c9",
   "4c2ab1743e53",
@@ -300,18 +288,24 @@
   "4b12d3cabb9a",
   "8d80ef385e22",
   "be56751a423f",
-  "0fd3712dd3b0"
+  "0fd3712dd3b0",
+  "6a2831767496",
+  "7b77afa14c39",
+  "9bf90c9f9aeb",
+  "a81d59ea1f82",
+  "9f1e25a964bf",
+  "5028b79876c8",
+  "d0768ca23aa6",
+  "62c678b9499d",
+  "54282e6f0f8c",
+  "fc0ca9ead611",
+  "b4905ed9426a",
+  "518474181784"
  ],
  "seo_msg": 19306,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395847": 19097,
-  "395848": 19098,
-  "395849": 19099,
-  "395850": 19100,
-  "395851": 19101,
-  "395853": 19102,
   "395854": 19105,
   "395855": 19106,
   "395856": 19107,
@@ -505,7 +499,13 @@
   "396068": 19316,
   "396069": 19317,
   "396070": 19318,
-  "396071": 19319
+  "396071": 19319,
+  "396072": 19320,
+  "396073": 19321,
+  "396074": 19322,
+  "396075": 19323,
+  "396076": 19324,
+  "396077": 19325
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 17
+   "ok": 40,
+   "fail": 19
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 26,
+   "ok": 28,
    "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,23 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بداعي التسلل": 1797092794,
-  "بداعي": 1797095815,
-  "التسلل": 1797092794,
-  "دانييل بودينس": 1797099058,
-  "الشباب": 1797098629,
-  "دانييل": 1797093181,
-  "بودينس": 1797093181,
-  "ياسين عدلي": 1797099058,
-  "فيتينا يضيع": 1797093106,
-  "فيتينا": 1797093106,
-  "اعاده لقطه": 1797093084,
-  "ضربه الجزاء": 1797093084,
-  "الجزاء": 1797093084,
-  "كالفيرت لوين": 1797093388,
-  "كالفيرت": 1797093388,
-  "النصر كاملا": 1797093703,
-  "كاملا": 1797093703,
   "انقاذ": 1797094303,
   "احصاييات المباراه": 1797094929,
   "احصاييات": 1797094929,
@@ -753,12 +736,26 @@
   "انديه الدوريات": 1797100643,
   "الاوروبيه الخمسه": 1797100643,
   "ليصبح": 1797100643,
-  "اعادات": 1797100581
+  "اعادات": 1797100581,
+  "بدايه": 1797100928,
+  "الاتحاد": 1797100928,
+  "انطلاق": 1797100924,
+  "دخول ندياي": 1797100920,
+  "وخروج سيمينيو": 1797100920,
+  "قبل بدايه": 1797100920,
+  "ندياي": 1797100920,
+  "وخروج": 1797100920,
+  "سيمينيو": 1797100920,
+  "بيرنال": 1797100914,
+  "دخول مارك": 1797100914,
+  "ترتيب البريميرليغ": 1797100906,
+  "حال استمرار": 1797100906,
+  "ترتيب": 1797100906,
+  "البريميرليغ": 1797100906,
+  "استمرار": 1797100906,
+  "مارك بيرنال": 1797100890
  },
  "match_glossary": {
-  "Alex Scott": 1796938009.1139636,
-  "Christian Kofane": 1796938464.5999982,
-  "Nathan Tella": 1796940715.0347524,
   "Matěj Vydra": 1796938336.7956228,
   "Edan Diop": 1796939801.3481688,
   "Denis Zakaria": 1796939801.3481688,
@@ -955,15 +952,12 @@
   "Gerard Martín": 1797100450.5515814,
   "Levi Colwill": 1797100383.6932125,
   "Pedro Neto": 1797100383.6932125,
-  "Harry Kane": 1797100645.2877598
+  "Harry Kane": 1797100645.2877598,
+  "Chelsea Premier League": 1797100908.1490188,
+  "The Premier League": 1797100908.1490188,
+  "Marc Bernal": 1797100914.9694781
  },
  "parent_en": {
-  "395838": "Al-Ahli double substitution  • Al-Ahli made a double substitution bringing on Feras Al-Buraikan and Goncalves for Trincao and Ziad Al-Juhani",
-  "395839": "Edouard Mendy down on the pitch",
-  "395840": "Edouard Mendy quick return  • Edouard Mendy made a swift recovery.",
-  "395842": "Bookings for Bergwijn and Gonçalves  • Yellow cards shown to Bergwijn and Gonçalves for clashing.",
-  "395843": "Al-Ahli chance turns into Al-Ittihad counter-attack",
-  "395844": "Youssef En-Nesyri prepares to enter  • Youssef En-Nesyri is getting ready to come on.",
   "395845": "Yellow card for Ahmed Sharahili  • Ahmed Sharahili was booked.",
   "395846": "Al-Ittihad substitution at the 69th minute  • Youssef En-Nesyri came on for George Ilenikhena in the 69th minute for Al-Ittihad.",
   "395847": "Al-Ahli miss and Rajković save  • Al-Ahli came close to scoring before Rajković made a crucial save.",
@@ -1157,45 +1151,15 @@
   "396068": "Barcelona extend lead over Malaga  • Raphinha scored a penalty for Barcelona in the 45+4th minute to make it 3-0.",
   "396069": "🚨⚽️ | End of the first half [LaLiga - Matchday 16]:  • [⚽️] Málaga 0-3 Barcelona [⚽️]  🇪🇸⚽️ Fermín López A Raphinha Díaz. 🇪🇸⚽️ Fermín López ",
   "396070": "Raphinha goal replays",
-  "396071": "Raphinha hits 41 goals in 2026  • Raphinha reached 41 goals in 2026, drawing level with Harry Kane as the top scorer for clubs across Europe"
+  "396071": "Raphinha hits 41 goals in 2026  • Raphinha reached 41 goals in 2026, drawing level with Harry Kane as the top scorer for clubs across Europe",
+  "396072": "Marc Bernal is coming",
+  "396073": "Chelsea Premier League table projection  • The Premier League table if Chelsea's winning run continues.",
+  "396074": "Rodri substituted for Marc Bernal",
+  "396075": "Ndiaye replaces Semenyo at the break  • Ndiaye came on for Semenyo at the start of the second half.",
+  "396076": "Second half kicks off in Málaga",
+  "396077": "Second half underway at Al Ittihad"
  },
  "sent_recent": {
-  "395847": {
-   "msg_id": 19097,
-   "is_media": true,
-   "src_hash": "21064e22a820",
-   "body_hash": "88f4a6c19cfc"
-  },
-  "395848": {
-   "msg_id": 19098,
-   "is_media": false,
-   "src_hash": "c7495740c214",
-   "body_hash": "ce41a772cb04"
-  },
-  "395849": {
-   "msg_id": 19099,
-   "is_media": true,
-   "src_hash": "3e8767dffc58",
-   "body_hash": "4757c4afe389"
-  },
-  "395850": {
-   "msg_id": 19100,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "395851": {
-   "msg_id": 19101,
-   "is_media": false,
-   "src_hash": "22e56244ef78",
-   "body_hash": "fb78c9754e71"
-  },
-  "395853": {
-   "msg_id": 19102,
-   "is_media": true,
-   "src_hash": "b684a6346ddc",
-   "body_hash": "db016488bf68"
-  },
   "395854": {
    "msg_id": 19105,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "be56751a423f",
    "body_hash": "0fd3712dd3b0"
+  },
+  "396072": {
+   "msg_id": 19320,
+   "is_media": false,
+   "src_hash": "6a2831767496",
+   "body_hash": "7b77afa14c39"
+  },
+  "396073": {
+   "msg_id": 19321,
+   "is_media": true,
+   "src_hash": "9bf90c9f9aeb",
+   "body_hash": "a81d59ea1f82"
+  },
+  "396074": {
+   "msg_id": 19322,
+   "is_media": false,
+   "src_hash": "9f1e25a964bf",
+   "body_hash": "5028b79876c8"
+  },
+  "396075": {
+   "msg_id": 19323,
+   "is_media": false,
+   "src_hash": "d0768ca23aa6",
+   "body_hash": "62c678b9499d"
+  },
+  "396076": {
+   "msg_id": 19324,
+   "is_media": false,
+   "src_hash": "54282e6f0f8c",
+   "body_hash": "fc0ca9ead611"
+  },
+  "396077": {
+   "msg_id": 19325,
+   "is_media": false,
+   "src_hash": "b4905ed9426a",
+   "body_hash": "518474181784"
   }
  },
  "daily_clubs": {
