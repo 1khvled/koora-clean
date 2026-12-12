@@ -1,12 +1,6 @@
 {
- "offside": 395981,
+ "offside": 395984,
  "seen": [
-  "07f881c3714c",
-  "f93bac03b7c8",
-  "45fe2a1af7e1",
-  "880ec8150fbd",
-  "927beb9efe68",
-  "f0b927b1f0d2",
   "s:ea6f9aa39701",
   "46ea57d9b1e1",
   "4f33e3cd7c40",
@@ -300,15 +294,18 @@
   "069d2dc00430",
   "bb837abf9f50",
   "d9eb1db58347",
-  "9bcabe1b0ae3"
+  "9bcabe1b0ae3",
+  "3fedb72092d8",
+  "0f9df4be4a4d",
+  "842640e52a38",
+  "347c04ced687",
+  "7bd303f74062",
+  "32f6a991167a"
  ],
  "seo_msg": 19214,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395753": 19004,
-  "395754": 19005,
-  "395755": 19006,
   "395756": 19007,
   "395757": 19008,
   "395758": 19009,
@@ -505,7 +502,10 @@
   "395978": 19224,
   "395979": 19225,
   "395980": 19226,
-  "395981": 19227
+  "395981": 19227,
+  "395982": 19228,
+  "395983": 19229,
+  "395984": 19230
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,52 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 34,
-   "fail": 17
+   "ok": 37,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 31,
-   "fail": 29
+   "ok": 26,
+   "fail": 25
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 14,
-   "fail": 46
+   "ok": 11,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 24,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 15,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
    "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 19,
+   "ok": 20,
    "fail": 35
   }
  },
  "unknown_ar_names": {
-  "الاصعب": 1797067286,
-  "للفوز": 1797067286,
-  "الابطال": 1797067286,
-  "قال لابورتا": 1797067278,
-  "ولا اريد": 1797067278,
   "لابورتا": 1797067278,
   "بالامس": 1797067278,
   "يقوله": 1797067278,
@@ -594,12 +589,12 @@
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
   "ايبسويتش": 1797083504,
-  "بدايه المباراه": 1797092531,
+  "بدايه المباراه": 1797095454,
   "الجوله الثالثه": 1797092872,
   "منقوله عبر": 1797085903,
   "احمد النفيسه": 1797085903,
   "سيغنال ايدونا": 1797085903,
-  "بدايه": 1797092531,
+  "بدايه": 1797095454,
   "سيمون جونز": 1797085893,
   "سيمون": 1797085893,
   "يتواجد": 1797085893,
@@ -659,7 +654,7 @@
   "بووترر": 1797088674,
   "دارا اوشي": 1797088583,
   "ديربي باريس": 1797089499,
-  "باريس": 1797094901,
+  "باريس": 1797095490,
   "ديربي": 1797089499,
   "خطيره جاكيه": 1797089811,
   "خطيره": 1797089811,
@@ -676,9 +671,9 @@
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
   "جيكوب ميرفي": 1797094610,
-  "نهايه": 1797094629,
+  "نهايه": 1797095490,
   "الممتاز": 1797094629,
-  "الجوله": 1797094621,
+  "الجوله": 1797095490,
   "الخامسه": 1797094392,
   "فابياان رييدر": 1797091353,
   "اسيسست روبن": 1797091353,
@@ -714,9 +709,9 @@
   "للبارسا": 1797092543,
   "التشكيله الرسميه": 1797092536,
   "التشكيله": 1797092536,
-  "الجوله الرابعه": 1797092531,
+  "الجوله الرابعه": 1797095490,
   "عامر الخوذيري": 1797092531,
-  "المباراه": 1797094929,
+  "المباراه": 1797095454,
   "جزااءء": 1797092880,
   "نهايه المباراه": 1797094629,
   "فيتينيا": 1797093127,
@@ -749,18 +744,18 @@
   "احصاييات المباراه": 1797094929,
   "احصاييات": 1797094929,
   "كوينتين": 1797094901,
-  "كوينتين ندجانتو": 1797094901,
+  "كوينتين ندجانتو": 1797095490,
   "ندجانتو": 1797094901,
   "كوينتين نديجانتو": 1797094889,
   "الثثانيي": 1797094889,
-  "نديجانتو": 1797094889
+  "نديجانتو": 1797094889,
+  "الرابعه": 1797095490,
+  "نصف النهايي": 1797095454,
+  "ماميلودي صنداونز": 1797095454,
+  "القارات": 1797095454,
+  "بالكامل": 1797095196
  },
  "match_glossary": {
-  "Ibrahim Osman": 1796939801.3481688,
-  "Georginio Rutter": 1796939801.3481688,
-  "The Bayer Leverkusen": 1796933514.6208138,
-  "Gonçalo Ramos": 1796939811.7000632,
-  "Early Milan": 1796933996.6399698,
   "Ardon Jashari": 1796939811.7000632,
   "Brilliant Brighton": 1796933878.6356888,
   "Hove Albion": 1796938653.0188234,
@@ -928,7 +923,7 @@
   "Dara O'Shea": 1797094618.13226,
   "Abdoulaye Kamara": 1797092877.1016865,
   "Fábio Silva": 1797092877.1016865,
-  "Paris Saint-Germain": 1797094896.2282858,
+  "Paris Saint-Germain": 1797095495.2809782,
   "Anton Kadi": 1797090154.5037706,
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
@@ -953,14 +948,16 @@
   "Dominic Calvert-Lewin": 1797093430.283478,
   "Full Al-Shabab": 1797093926.2233152,
   "Matías Fernández Barda": 1797094618.13226,
-  "Quentin Ndjantou": 1797094925.4823215,
+  "Quentin Ndjantou": 1797095495.2809782,
   "Paris Saint-Germain's": 1797094925.4823215,
-  "Ferran Torres": 1797094925.4823215
+  "Ferran Torres": 1797095495.2809782,
+  "Mamelodi Sundowns": 1797095456.9120555,
+  "Intercontinental Cup": 1797095456.9120555,
+  "FIFA Intercontinental Cup": 1797095456.9120555,
+  "Jassim Bin Hamad": 1797095456.9120555,
+  "Ali Mohamed Ali": 1797095456.9120555
  },
  "parent_en": {
-  "395734": "Florian Wirtz wins Premier League award  • Florian Wirtz has officially been named the Premier League Player of the Month for November.",
-  "395736": "Florian with the award",
-  "395737": "🤳🤩.",
   "395738": "Andoni Iraola injury update on Virgil van Dijk and Ryan Gravenberch  • Andoni Iraola confirmed that Virgil van Dijk missed Thursday training",
   "395739": "Andoni Iraola reflects on chances and control  • Andoni Iraola stated that control means creating better chances to win. • He noted his side",
   "395740": "Andoni Iraola praises defensive versatility of Joe Gomez and Ronald Araújo  • Andoni Iraola highlighted the ability of Joe Gomez and Ronald ",
@@ -1157,27 +1154,12 @@
   "395978": "Brentford secure away win at Fulham  • Brentford beat Fulham 2-0 in the Premier League. • Antony scored for Brentford. • Keane Lewis-Potter ",
   "395979": "Paris Saint-Germain lead 2-0 against Paris FC  • Quentin Ndjantou scored the second goal for Paris Saint-Germain against Paris FC [2-0].",
   "395980": "Paris Saint-Germain's second goal against Paris [2-0]  ⚽️ Quentin Ndjantou scored, assisted by Ferran Torres in the 42nd minute.",
-  "395981": "Match statistics  • Match statistics."
+  "395981": "Match statistics  • Match statistics.",
+  "395982": "Paris Saint-Germain second goal build-up",
+  "395983": "Palmeiras face Mamelodi Sundowns in Intercontinental Cup semi-final  • Palmeiras play Mamelodi Sundowns in the FIFA Intercontinental Cup sem",
+  "395984": "PSG lead at halftime  ⚽ Paris Saint-Germain 2-0 Paris Saint-Germain  ⚽ Vitinha scored a penalty for Paris Saint-Germain.  ⚽ Quentin Ndjantou"
  },
  "sent_recent": {
-  "395753": {
-   "msg_id": 19004,
-   "is_media": true,
-   "src_hash": "a2204d00f476",
-   "body_hash": "4a40749b8e88"
-  },
-  "395754": {
-   "msg_id": 19005,
-   "is_media": false,
-   "src_hash": "82b2276ce460",
-   "body_hash": "625095e2f3bd"
-  },
-  "395755": {
-   "msg_id": 19006,
-   "is_media": false,
-   "src_hash": "3e308f99eec9",
-   "body_hash": "1dee66906096"
-  },
   "395756": {
    "msg_id": 19007,
    "is_media": false,
@@ -2345,8 +2327,8 @@
   "395979": {
    "msg_id": 19225,
    "is_media": false,
-   "src_hash": "3f5646516351",
-   "body_hash": "47b1ee653ce7"
+   "src_hash": "c8e9281ab778",
+   "body_hash": "f5ac64d774e9"
   },
   "395980": {
    "msg_id": 19226,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "d9eb1db58347",
    "body_hash": "9bcabe1b0ae3"
+  },
+  "395982": {
+   "msg_id": 19228,
+   "is_media": true,
+   "src_hash": "3fedb72092d8",
+   "body_hash": "0f9df4be4a4d"
+  },
+  "395983": {
+   "msg_id": 19229,
+   "is_media": true,
+   "src_hash": "842640e52a38",
+   "body_hash": "347c04ced687"
+  },
+  "395984": {
+   "msg_id": 19230,
+   "is_media": true,
+   "src_hash": "7bd303f74062",
+   "body_hash": "32f6a991167a"
   }
  },
  "daily_clubs": {
