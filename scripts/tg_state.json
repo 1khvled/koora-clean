@@ -1,12 +1,6 @@
 {
- "offside": 395999,
+ "offside": 396002,
  "seen": [
-  "1d3d69486142",
-  "a0c6262b09e6",
-  "b840fe055f9d",
-  "57692e341dfb",
-  "4b18a889c386",
-  "6ffb685b7110",
   "1efe643957c3",
   "7a972502a8e5",
   "3fd3bf30a9e2",
@@ -300,15 +294,18 @@
   "c6831307d4cb",
   "5befa689b05b",
   "1e35ca91aee3",
-  "8ab17ab96bbb"
+  "8ab17ab96bbb",
+  "2e881f5b9f15",
+  "2a63f2fd156d",
+  "s:89b36c098648",
+  "3191819c900f",
+  "1160a57f93b0",
+  "adc84ed0d382"
  ],
  "seo_msg": 19236,
  "last_promo": 1797078986.645666,
  "post_retry": {},
  "msgmap": {
-  "395771": 19024,
-  "395772": 19025,
-  "395773": 19026,
   "395774": 19027,
   "395775": 19028,
   "395776": 19029,
@@ -505,7 +502,10 @@
   "395996": 19243,
   "395997": 19244,
   "395998": 19245,
-  "395999": 19246
+  "395999": 19246,
+  "396000": 19247,
+  "396001": 19248,
+  "396002": 19249
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 26,
-   "fail": 28
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 26,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 15,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 7,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 10,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 21,
-   "fail": 35
+   "fail": 36
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1797097015,
-  "سيمون جونز": 1797085893,
-  "سيمون": 1797085893,
   "يتواجد": 1797085893,
   "عبد الله": 1797092872,
   "جمعه باه": 1797092872,
@@ -726,7 +723,7 @@
   "فيليكس": 1797096406,
   "لمملقا تصصطدمم": 1797097063,
   "لمملقا": 1797097063,
-  "تصصطدمم": 1797097063,
+  "تصصطدمم": 1797097321,
   "بالددفاعع": 1797097063,
   "عرضضييه خطيرره": 1797097059,
   "باليسستررا ولكن": 1797097059,
@@ -753,7 +750,10 @@
   "تكريم": 1797096979,
   "لاعبي": 1797096979,
   "بالفوز": 1797096979,
-  "العالم": 1797096979
+  "العالم": 1797096979,
+  "تصصطدمم بالدفاعع": 1797097321,
+  "بالدفاعع": 1797097321,
+  "للاصابه": 1797097285
  },
  "match_glossary": {
   "Ali Mohamed": 1797006095.524779,
@@ -958,9 +958,6 @@
   "Ahmad Al-Balushi": 1797097010.4128845
  },
  "parent_en": {
-  "395758": "🚨⚽| End of the first half [Saudi Roshan League - Round 15]:  • [🔴] Al-Qadsiah 1-1 Al-Fateh [🔵]  🇮🇹⚽️ Matteo Retegui A️ Nacho Fernández.  🔵⚽️",
-  "395760": "Diego Gómez wins Premier League Goal of the Month  • Diego Gómez won the Premier League Goal of the Month award for November for his strike ",
-  "395761": "Al-Qadsiah take the lead against Al-Fateh  • Mohammed Al-Qahtani scored Al-Qadsiah's second goal to make it 2-1 against Al-Fateh.",
   "395762": "Commentators announced for matchday 16 in La Liga",
   "395763": "Al-Qadsiah take late lead against Al-Fateh  • Mohammed Al-Qahtani scored the second goal for Al-Qadsiah against Al-Fateh in the 90th minute,",
   "395764": "Al-Qadsiah edge Al-Fateh in Roshn Saudi League  • Al-Qadsiah beat Al-Fateh 2-1 in round 15 of the Saudi Roshan League • Matteo Retegui score",
@@ -1157,27 +1154,12 @@
   "395996": "Gordon shot over the bar",
   "395997": "Gordon effort flies wide  • Gordon's shot went wide.",
   "395998": "Dangerous cross cleared at the death  • A dangerous cross from Balestri was cleared by Diaz at the last moment.",
-  "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense."
+  "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense.",
+  "396000": "Caicedo injury concern  • Caicedo went down with an injury.",
+  "396001": "Come back.",
+  "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense."
  },
  "sent_recent": {
-  "395771": {
-   "msg_id": 19024,
-   "is_media": true,
-   "src_hash": "94e173fba5d4",
-   "body_hash": "722a5ba11734"
-  },
-  "395772": {
-   "msg_id": 19025,
-   "is_media": true,
-   "src_hash": "886cabd07444",
-   "body_hash": "82d20a608d59"
-  },
-  "395773": {
-   "msg_id": 19026,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "395774": {
    "msg_id": 19027,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "1e35ca91aee3",
    "body_hash": "8ab17ab96bbb"
+  },
+  "396000": {
+   "msg_id": 19247,
+   "is_media": false,
+   "src_hash": "2e881f5b9f15",
+   "body_hash": "2a63f2fd156d"
+  },
+  "396001": {
+   "msg_id": 19248,
+   "is_media": false,
+   "src_hash": "s:89b36c098648",
+   "body_hash": "3191819c900f"
+  },
+  "396002": {
+   "msg_id": 19249,
+   "is_media": false,
+   "src_hash": "1160a57f93b0",
+   "body_hash": "adc84ed0d382"
   }
  },
  "daily_clubs": {
