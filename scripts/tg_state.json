@@ -1,17 +1,6 @@
 {
- "offside": 395907,
+ "offside": 395913,
  "seen": [
-  "703bae3162d9",
-  "cdb6cd4c4389",
-  "af9c7bb9690b",
-  "2c4b70f90ee6",
-  "10e0872cefde",
-  "18c604674a3b",
-  "6c01dc087186",
-  "26f32dbb128d",
-  "5135c041aba4",
-  "aca09e839bb6",
-  "7bf63e906310",
   "d731df8934db",
   "ab1ab570bb7d",
   "f724ac002f5a",
@@ -300,17 +289,25 @@
   "39f62e6ef92d",
   "1c2b21db8e4a",
   "316d7438cfca",
-  "f7eab04e5727"
+  "f7eab04e5727",
+  "333e61605566",
+  "fcd379810aa5",
+  "5eced274a499",
+  "cd5199db07c6",
+  "2a47de82f984",
+  "23619cf173a8",
+  "b49976d8cd1f",
+  "227c4d95c855",
+  "1a2844d75f45",
+  "3b3b71f68064",
+  "6985d4edd0b7"
  ],
  "seo_msg": 19146,
  "last_promo": 1797078986.645666,
- "post_retry": {},
+ "post_retry": {
+  "395913": 1
+ },
  "msgmap": {
-  "395670": 18929,
-  "395671": 18930,
-  "395672": 18931,
-  "395673": 18932,
-  "395674": 18933,
   "395675": 18934,
   "395676": 18935,
   "395677": 18936,
@@ -505,7 +502,12 @@
   "395902": 19151,
   "395903": 19152,
   "395905": 19153,
-  "395906": 19154
+  "395906": 19154,
+  "395908": 19155,
+  "395909": 19156,
+  "395910": 19157,
+  "395911": 19158,
+  "395912": 19159
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -513,27 +515,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 14
+   "ok": 40,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
-   "fail": 28
+   "ok": 25,
+   "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 16,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
-  },
-  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
    "fail": 59
   },
+  "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+   "ok": 0,
+   "fail": 51
+  },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
+   "ok": 26,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,31 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "للاتحادد": 1797011501,
-  "منطقه": 1797011501,
-  "قرييبه": 1797011501,
-  "جماهير الاتحاد": 1797011811,
-  "جماهير": 1797011811,
-  "حسام عوار": 1797012573,
-  "ديميرال": 1797012573,
-  "حساام عووار": 1797012569,
-  "لكن تغطييه": 1797012983,
-  "حساام": 1797012569,
-  "عووار": 1797012569,
-  "تغطييه": 1797013324,
-  "محمد سليمان": 1797012565,
-  "سليمان": 1797012565,
-  "باكور": 1797012565,
-  "مرواان الصحفيي": 1797012983,
-  "ولا ارووع": 1797012983,
-  "دفااع الاهليي": 1797012983,
-  "مرواان": 1797012983,
-  "نمر الاتي": 1797013086,
-  "الاتي": 1797016314,
-  "الشهير": 1797013086,
-  "كادت الاتحاد": 1797012991,
-  "عاابددي وتصددي": 1797013333,
-  "تسدييده": 1797016304,
   "عاابددي": 1797013333,
   "وتصددي": 1797013333,
   "ادواارد": 1797013333,
@@ -742,8 +719,8 @@
   "عبد الله": 1797087120,
   "جمعه باه": 1797087120,
   "عبدالله جمعه": 1797087102,
-  "بوروسييا": 1797087697,
-  "اوغسبوورغ": 1797087697,
+  "بوروسييا": 1797088133,
+  "اوغسبوورغ": 1797088133,
   "عبدالله": 1797087102,
   "تشكيله النصر": 1797087092,
   "ديربي الرياض": 1797087092,
@@ -753,16 +730,34 @@
   "فابيو سيلفا": 1797087704,
   "فابيو": 1797087704,
   "فابيوو سيلفا": 1797087697,
-  "فابيوو": 1797087697
+  "فابيوو": 1797087697,
+  "الثالث بوروسييا": 1797088133,
+  "فيلييكس نميتشا": 1797088133,
+  "اسيسست جووي": 1797088133,
+  "الثالث": 1797088133,
+  "اعادات": 1797088060,
+  "فيرنانديز": 1797088035,
+  "ابسويتش تاون": 1797088035,
+  "ماتياس فيرنانديز": 1797088035,
+  "جاكوب ميرفي": 1797088035,
+  "ابسويتش": 1797088035,
+  "ماتياس": 1797088035,
+  "اول دقيقه": 1797088031,
+  "يسجل الماكبايز": 1797088031,
+  "دقيقه": 1797088031,
+  "الماكبايز": 1797088031,
+  "ضدد ابسوييتش": 1797088025,
+  "فيرنانديز بارردوو": 1797088025,
+  "اسيسست ميرفي": 1797088025,
+  "ابسوييتش": 1797088025,
+  "بارردوو": 1797088025,
+  "بدايه المباريات": 1797087999,
+  "الجوله الخامسه": 1797087999,
+  "احمد عبده": 1797087999,
+  "كرافن كوتيج": 1797087999,
+  "بورتمان رود": 1797087999
  },
  "match_glossary": {
-  "Fabrizio Romano": 1796936921.1420608,
-  "Roberto Martínez": 1796923601.84818,
-  "Harvey Barnes": 1796924814.9226804,
-  "Lionel Messi": 1796924814.9226804,
-  "Andrés Iniesta": 1796924814.9226804,
-  "Toni Kroos": 1796924814.9226804,
-  "Kuluu Muwany": 1796925117.5345328,
   "Chif Ekhator": 1796925111.2652142,
   "Conference League": 1796928739.1195796,
   "The Europa Conference": 1796925107.734833,
@@ -945,9 +940,9 @@
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
   "Borussia Dortmund": 1797087726.6854043,
-  "Leeds United": 1797083494.1085157,
-  "Ipswich Town": 1797083506.0272622,
-  "Newcastle United": 1797083506.0272622,
+  "Leeds United": 1797088006.6006489,
+  "Ipswich Town": 1797088056.94626,
+  "Newcastle United": 1797088121.412495,
   "Bukayo Saka": 1797085899.7754228,
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
@@ -955,14 +950,16 @@
   "Al-Shabab": 1797087098.557759,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
-  "Borussia Dortmund's": 1797087700.9268966
+  "Borussia Dortmund's": 1797087700.9268966,
+  "Matias Fernández-Pardo": 1797088056.94626,
+  "Jacob Murphy": 1797088056.94626,
+  "The Magpies": 1797088031.7433975,
+  "Premier League Matchday": 1797088006.6006489,
+  "Issam Chaouali": 1797088006.6006489,
+  "Craven Cottage": 1797088006.6006489,
+  "Ahmed Abdo": 1797088006.6006489
  },
  "parent_en": {
-  "395657": "Viktoria Plzeň level against Bournemouth  • ⚽️ Kabongo scored the first goal for Viktoria Plzeň, assisted by Hrošovský [1-1].",
-  "395658": "Viktoria Plzeň 1-1 Bournemouth  ⚽️ Kristoffer Kapong scored the equalizer for Viktoria Plzeň in the 17th minute.",
-  "395660": "Viktoria Plzeň level against Bournemouth  • ⚽️ Kristoffer Kapong scored the 17th-minute equaliser for Viktoria Plzeň against Bournemouth to ",
-  "395661": "Goal replay for Viktoria Plzeň  • Goal replay for Viktoria Plzeň.",
-  "395662": "Bayer Leverkusen lead Besiktas with the first goal  ⚽️ Afonso Moreira scored, assisted by Patrik Chic to make it 1-0 for Bayer Leverkusen.",
   "395663": "Afonso Moreira nets first for Bayer Leverkusen vs Beşiktaş  ⚽ Afonso Moreira scored the opener in the 18th minute, assisted by Patrik Chic (",
   "395664": "Goal replay for Bayer Leverkusen",
   "395665": "Milan double their lead against Sunderland  • Ardon Jashari scored the second goal for Milan against Sunderland, making it 2-0",
@@ -1157,39 +1154,14 @@
   "395902": "Borussia Dortmund take the lead against Augsburg  • Borussia Dortmund scored their first goal against Augsburg [1-0] via an own goal from Ab",
   "395903": "Borussia Dortmund lead Augsburg 1-0  ⚽ Abdallah Gomaa Bah scored an own goal in the 17th minute.",
   "395905": "Borussia Dortmund 2-0 Augsburg  ⚽ Fabio Silva scored Borussia Dortmund's second goal to make it 2-0.",
-  "395906": "Borussia Dortmund take 2-0 lead against Augsburg  • ⚽️ Fabio Silva scored the second goal for Borussia Dortmund in the 27th minute to make i"
+  "395906": "Borussia Dortmund take 2-0 lead against Augsburg  • ⚽️ Fabio Silva scored the second goal for Borussia Dortmund in the 27th minute to make i",
+  "395908": "Premier League Matchday 15 kicks off  • Liverpool vs Leeds United at Anfield, live on beIN SPORTS 1 with commentator Issam Chaouali. • Fulha",
+  "395909": "Newcastle's first goal against Ipswich  ⚽ Fernández scored, assisted by Murphy.",
+  "395910": "Magpies strike in the opening minute  • The Magpies scored in the 1st minute.",
+  "395911": "Newcastle United take early lead against Ipswich Town  ⚽ Matias Fernández-Pardo scored the first goal for Newcastle United, assisted by Jaco",
+  "395912": "Goal replays for Newcastle United  • Goal replay for Newcastle"
  },
  "sent_recent": {
-  "395670": {
-   "msg_id": 18929,
-   "is_media": false,
-   "src_hash": "519e801cab22",
-   "body_hash": "21fcb339e264"
-  },
-  "395671": {
-   "msg_id": 18930,
-   "is_media": true,
-   "src_hash": "2b903e7ba88e",
-   "body_hash": "e2fe63d9afd4"
-  },
-  "395672": {
-   "msg_id": 18931,
-   "is_media": true,
-   "src_hash": "e678b7e64f7d",
-   "body_hash": "920ab344ca22"
-  },
-  "395673": {
-   "msg_id": 18932,
-   "is_media": true,
-   "src_hash": "fe20748dd2b8",
-   "body_hash": "1b81408403c4"
-  },
-  "395674": {
-   "msg_id": 18933,
-   "is_media": true,
-   "src_hash": "55f39f02fb4d",
-   "body_hash": "3e9fef8ba344"
-  },
   "395675": {
    "msg_id": 18934,
    "is_media": true,
@@ -2359,6 +2331,36 @@
    "is_media": true,
    "src_hash": "316d7438cfca",
    "body_hash": "f7eab04e5727"
+  },
+  "395908": {
+   "msg_id": 19155,
+   "is_media": true,
+   "src_hash": "fcd379810aa5",
+   "body_hash": "5eced274a499"
+  },
+  "395909": {
+   "msg_id": 19156,
+   "is_media": false,
+   "src_hash": "cd5199db07c6",
+   "body_hash": "2a47de82f984"
+  },
+  "395910": {
+   "msg_id": 19157,
+   "is_media": false,
+   "src_hash": "23619cf173a8",
+   "body_hash": "b49976d8cd1f"
+  },
+  "395911": {
+   "msg_id": 19158,
+   "is_media": true,
+   "src_hash": "227c4d95c855",
+   "body_hash": "1a2844d75f45"
+  },
+  "395912": {
+   "msg_id": 19159,
+   "is_media": true,
+   "src_hash": "3b3b71f68064",
+   "body_hash": "6985d4edd0b7"
   }
  },
  "daily_clubs": {
