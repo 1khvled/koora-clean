@@ -1,14 +1,6 @@
 {
- "offside": 395940,
+ "offside": 395943,
  "seen": [
-  "fbe2c1661b2e",
-  "cd0a4073f9f1",
-  "f1a529ef5298",
-  "afd5df27aa4f",
-  "8f0bd6e75559",
-  "d19c8b807524",
-  "94307753afd7",
-  "49a623848976",
   "973fd7a4a09d",
   "555c252c430a",
   "ff28a047d305",
@@ -300,18 +292,20 @@
   "e1071013e5c5",
   "2444396b8a2a",
   "7a53d6a26f78",
-  "08c95b53f586"
+  "08c95b53f586",
+  "ec28051e792f",
+  "a9ba205e1108",
+  "3fc01f472b77",
+  "2746de3c765a",
+  "7b2e128b53a1",
+  "1a5628a04032",
+  "1740982695a4",
+  "623cd039441e"
  ],
- "seo_msg": 19168,
+ "seo_msg": 19191,
  "last_promo": 1797078986.645666,
- "post_retry": {
-  "395937": 3
- },
+ "post_retry": {},
  "msgmap": {
-  "395703": 18961,
-  "395704": 18962,
-  "395705": 18963,
-  "395706": 18964,
   "395707": 18965,
   "395708": 18966,
   "395710": 18969,
@@ -507,7 +501,11 @@
   "395936": 19183,
   "395938": 19184,
   "395939": 19185,
-  "395940": 19186
+  "395940": 19186,
+  "395937": 19187,
+  "395941": 19188,
+  "395942": 19189,
+  "395943": 19190
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797078986.645666,
@@ -515,27 +513,27 @@
  "last_daily_photo_date": "20261212",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 18
+   "ok": 38,
+   "fail": 19
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 27,
-   "fail": 29
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
@@ -556,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تصصدي الديربيي": 1797016070,
-  "تصصدي": 1797016070,
-  "الديربيي": 1797016070,
-  "كادد الثااني": 1797016063,
-  "ديمييرال ولكن": 1797016063,
-  "تصددي الدفااع": 1797016063,
-  "الثااني": 1797016063,
-  "للاهليي": 1797016063,
-  "ديمييرال": 1797016063,
-  "كادت الاهلي": 1797016017,
-  "وتصدي رايكوفيتش": 1797016017,
-  "وتصدي": 1797016017,
   "رايكوفيتش": 1797016017,
   "يوسف النصيري": 1797016006,
   "جورج الينيخينا": 1797016006,
@@ -656,7 +642,7 @@
   "لمواجهه": 1797082314,
   "الرسميه لمواجهه": 1797087092,
   "تشكيله": 1797089499,
-  "اوغسبورغ": 1797090119,
+  "اوغسبورغ": 1797091611,
   "تشكيله الفريقين": 1797083504,
   "الفريقين": 1797083504,
   "ايبسويتش تاون": 1797083504,
@@ -666,7 +652,7 @@
   "منقوله عبر": 1797085903,
   "احمد النفيسه": 1797085903,
   "سيغنال ايدونا": 1797085903,
-  "بدايه": 1797090092,
+  "بدايه": 1797091637,
   "سيمون جونز": 1797085893,
   "سيمون": 1797085893,
   "يتواجد": 1797085893,
@@ -691,8 +677,8 @@
   "الثالث": 1797088470,
   "اعادات": 1797088060,
   "فيرنانديز": 1797088406,
-  "ابسويتش تاون": 1797091296,
-  "ماتياس فيرنانديز": 1797091296,
+  "ابسويتش تاون": 1797091582,
+  "ماتياس فيرنانديز": 1797091582,
   "جاكوب ميرفي": 1797088406,
   "ابسويتش": 1797088583,
   "ماتياس": 1797088406,
@@ -706,7 +692,7 @@
   "ابسوييتش": 1797088025,
   "بارردوو": 1797088025,
   "بدايه المباريات": 1797087999,
-  "الجوله الخامسه": 1797091296,
+  "الجوله الخامسه": 1797091607,
   "احمد عبده": 1797087999,
   "كرافن كوتيج": 1797087999,
   "بورتمان رود": 1797087999,
@@ -742,7 +728,7 @@
   "ايغور": 1797090412,
   "تياغو": 1797090412,
   "الضايعه": 1797090412,
-  "جيكوب ميرفي": 1797091296,
+  "جيكوب ميرفي": 1797091582,
   "نهايه": 1797090713,
   "الممتاز": 1797090713,
   "الجوله": 1797090713,
@@ -755,14 +741,21 @@
   "يونيون برلين": 1797091313,
   "الخنوس": 1797091313,
   "يونيون": 1797091313,
-  "برلين": 1797091313
+  "برلين": 1797091313,
+  "البريميرليغ بالتتابع": 1797091637,
+  "لمباريات": 1797091637,
+  "البريميرليغ": 1797091637,
+  "بالتتابع": 1797091637,
+  "فابيان ريدر": 1797091611,
+  "روبن فيلهاور": 1797091611,
+  "فابيان": 1797091611,
+  "فيلهاور": 1797091611,
+  "بدايه ديربي": 1797091607,
+  "منصه ثمانيه": 1797091607,
+  "راشد الدوسري": 1797091607,
+  "مشاري القرني": 1797091607
  },
  "match_glossary": {
-  "Randal Kolo Muani": 1796931842.6987271,
-  "Jeff Ekhator": 1796931842.6987271,
-  "Kacper Szymanski": 1796928214.305883,
-  "Mohamed Salah": 1796953598.372776,
-  "Jagiellonia Bialystok's": 1796928243.608931,
   "Kajetan Schmid": 1796928243.608931,
   "Ousmane Sow": 1796928214.305883,
   "Viktoria Plzeň": 1796940134.5468583,
@@ -920,20 +913,20 @@
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
   "Manchester City": 1797078691.780593,
-  "Borussia Dortmund": 1797091353.9161012,
+  "Borussia Dortmund": 1797091634.3909376,
   "Leeds United": 1797090700.6527128,
-  "Ipswich Town": 1797088613.0221732,
-  "Newcastle United": 1797088613.0221732,
+  "Ipswich Town": 1797091589.1992846,
+  "Newcastle United": 1797091589.1992846,
   "Bukayo Saka": 1797085899.7754228,
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
   "Official Al-Nassr": 1797087098.557759,
-  "Al-Shabab": 1797087098.557759,
+  "Al-Shabab": 1797091608.2041826,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
-  "Matias Fernández-Pardo": 1797088428.9098928,
-  "Jacob Murphy": 1797088428.9098928,
+  "Matias Fernández-Pardo": 1797091589.1992846,
+  "Jacob Murphy": 1797091589.1992846,
   "The Magpies": 1797088031.7433975,
   "Premier League Matchday": 1797088006.6006489,
   "Issam Chaouali": 1797088006.6006489,
@@ -946,7 +939,7 @@
   "Louis Bootrr": 1797088723.433209,
   "Serhou Guirassy's": 1797088662.6837919,
   "Serhou Guirassy": 1797088894.1429753,
-  "Dara O'Shea": 1797088613.0221732,
+  "Dara O'Shea": 1797091589.1992846,
   "Abdoulaye Kamara": 1797088894.1429753,
   "Fábio Silva": 1797088894.1429753,
   "Paris Saint-Germain": 1797089504.4194617,
@@ -955,15 +948,16 @@
   "Igor Thiago": 1797090437.620766,
   "Jayden Antony": 1797090715.5605497,
   "Keane Lewis-Potter": 1797090715.5605497,
-  "Fabian Rieder": 1797091353.9161012,
-  "Robin Fellhauer": 1797091353.9161012,
-  "Union Berlin": 1797091349.8111775
+  "Fabian Rieder": 1797091634.3909376,
+  "Robin Fellhauer": 1797091634.3909376,
+  "Union Berlin": 1797091349.8111775,
+  "Riyadh Derby": 1797091608.2041826,
+  "Al-Nassr": 1797091608.2041826,
+  "Rashad Al-Dosari": 1797091608.2041826,
+  "Mashari Al-Qarni": 1797091608.2041826,
+  "Al-Ola Park": 1797091608.2041826
  },
  "parent_en": {
-  "395689": "Chelsea closing in on £119M deal  • Simon Phillips reports Chelsea are on the verge of signing Alex Scott for 119 million euros.",
-  "395690": "Viktoria Plzeň trail Bournemouth 2-3  • Tobias Palščák scored Viktoria Plzeň's third goal, assisted by Vydra.",
-  "395691": "Viktoria Plzeň score third against Bournemouth  • ⚽️ Tobias Palščák scored the 3rd goal for Viktoria Plzeň against Bournemouth in the 66th m",
-  "395692": "Goal replay for Viktoria Plzeň's third goal",
   "395693": "Bayer Leverkusen double their lead against Beşiktaş  ⚽ Christian Kofane scored the second goal for Bayer Leverkusen against Beşiktaş [2-0], ",
   "395694": "Bayer Leverkusen double lead against Beşiktaş  ⚽️ Christian Kofane scored the second goal for Bayer Leverkusen in the 55th minute, assisted ",
   "395697": "Monaco pull one back against Brighton  • First goal for Monaco against Brighton [2-1] ⚽️ Edan Diop scored, assisted by Vanderson.",
@@ -1159,33 +1153,13 @@
   "395936": "Half-time deadlock in the Premier League  • Liverpool 0-0 Leeds United at the break",
   "395938": "Brentford lead Fulham at the break  • Brentford lead Fulham 2-0 at half-time in the Premier League. • Jayden Antony scored for Brentford. • ",
   "395939": "Bilal El Khannouss scores for Stuttgart  • Bilal El Khannouss scored for Stuttgart against Union Berlin.",
-  "395940": "Augsburg trail Borussia Dortmund 4-2  ⚽️ Fabian Rieder scored, assisted by Robin Fellhauer"
+  "395940": "Augsburg trail Borussia Dortmund 4-2  ⚽️ Fabian Rieder scored, assisted by Robin Fellhauer",
+  "395937": "Half-time lead for Newcastle United against Ipswich Town  • Ipswich Town 0-3 Newcastle United at the break. ⚽️ Matias Fernández-Pardo scored",
+  "395941": "Riyadh Derby kicks off  • Al-Nassr vs Al-Shabab • Broadcast on Thmanyah 1 and the Thmanyah platform • Commentators: Rashad Al-Dosari and Mas",
+  "395942": "Augsburg extend lead against Borussia Dortmund  • Fabian Rieder scored the second goal for Augsburg against Borussia Dortmund, assisted by R",
+  "395943": "Second halves underway in the Premier League"
  },
  "sent_recent": {
-  "395703": {
-   "msg_id": 18961,
-   "is_media": true,
-   "src_hash": "98eed62818e7",
-   "body_hash": "847a5f86514d"
-  },
-  "395704": {
-   "msg_id": 18962,
-   "is_media": false,
-   "src_hash": "b2f50a3dd156",
-   "body_hash": "9bfa80875e44"
-  },
-  "395705": {
-   "msg_id": 18963,
-   "is_media": false,
-   "src_hash": "3561e7dc27bc",
-   "body_hash": "8f55abbd5a0e"
-  },
-  "395706": {
-   "msg_id": 18964,
-   "is_media": false,
-   "src_hash": "d37a6ea59aeb",
-   "body_hash": "2366f00c0bdb"
-  },
   "395707": {
    "msg_id": 18965,
    "is_media": true,
@@ -2361,6 +2335,30 @@
    "is_media": false,
    "src_hash": "7a53d6a26f78",
    "body_hash": "08c95b53f586"
+  },
+  "395937": {
+   "msg_id": 19187,
+   "is_media": true,
+   "src_hash": "ec28051e792f",
+   "body_hash": "a9ba205e1108"
+  },
+  "395941": {
+   "msg_id": 19188,
+   "is_media": false,
+   "src_hash": "3fc01f472b77",
+   "body_hash": "2746de3c765a"
+  },
+  "395942": {
+   "msg_id": 19189,
+   "is_media": true,
+   "src_hash": "7b2e128b53a1",
+   "body_hash": "1a5628a04032"
+  },
+  "395943": {
+   "msg_id": 19190,
+   "is_media": false,
+   "src_hash": "1740982695a4",
+   "body_hash": "623cd039441e"
   }
  },
  "daily_clubs": {
