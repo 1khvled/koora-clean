@@ -1,16 +1,6 @@
 {
- "offside": 396457,
+ "offside": 396463,
  "seen": [
-  "3e308f99eec9",
-  "245b06c45b98",
-  "28a4fe0a0363",
-  "80aa0890316b",
-  "3f109a9af524",
-  "c2b9987c0e1b",
-  "7e2043bf8948",
-  "5ca31ca96b9e",
-  "c72bdc81b828",
-  "c7167282a6a2",
   "d5741a75f888",
   "5ed4a3c2ee30",
   "39ffcb451102",
@@ -300,18 +290,22 @@
   "6c9d51b738a5",
   "bbdda91ba98a",
   "480e83c2ecdc",
-  "52bb7409d436"
+  "52bb7409d436",
+  "c7048549adef",
+  "c8ff3fdd54f6",
+  "s:69bd5c1ac4a9",
+  "03b79cdb65fd",
+  "bc1448bcfe76",
+  "9cf6a6dd1c45",
+  "069dafd80727",
+  "f6bf60904b86",
+  "s:aaa3d5e34bd2",
+  "s:341d953e69dd"
  ],
  "seo_msg": 19640,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396222": 19433,
-  "396223": 19434,
-  "396224": 19435,
-  "396225": 19436,
-  "396226": 19437,
-  "396228": 19438,
   "396229": 19439,
   "396230": 19440,
   "396231": 19441,
@@ -505,7 +499,13 @@
   "396454": 19650,
   "396455": 19651,
   "396456": 19652,
-  "396457": 19653
+  "396457": 19653,
+  "396458": 19654,
+  "396459": 19655,
+  "396460": 19656,
+  "396461": 19657,
+  "396462": 19658,
+  "396463": 19659
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,56 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 15
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 19,
-   "fail": 41
+   "ok": 16,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 48
+   "ok": 10,
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 25,
+   "ok": 26,
    "fail": 29
   }
  },
  "unknown_ar_names": {
-  "ثابته": 1797169283,
-  "الثثانيي": 1797172615,
-  "ارنوت دانجوما": 1797170217,
-  "ارنوت": 1797169599,
-  "منقوله عبر": 1797179592,
-  "عبد الله": 1797179588,
-  "جوزيبي مياتزا": 1797170494,
-  "بدايه المباريات": 1797170484,
-  "حفيظ دراجي": 1797170484,
   "محمد مبروكي": 1797170484,
   "المباريات": 1797170484,
   "اسيسست هيوم": 1797170817,
@@ -651,11 +642,11 @@
   "الثالث تورينو": 1797175854,
   "كادت تزوليس": 1797175825,
   "تشكيله الفريقين": 1797175814,
-  "كوفنتري سيتي": 1797179588,
+  "كوفنتري سيتي": 1797180419,
   "تشكيله": 1797176262,
   "الفريقين": 1797175814,
   "الرسميه": 1797176262,
-  "كوفنتري": 1797175814,
+  "كوفنتري": 1797180419,
   "كاد الرابع": 1797175809,
   "الرابع": 1797176511,
   "تزولييس": 1797175809,
@@ -753,11 +744,18 @@
   "الكاميروني": 1797179847,
   "صدها اونانا": 1797179813,
   "اونانا صدها": 1797179808,
-  "العيدروس": 1797180087
+  "العيدروس": 1797180087,
+  "الاعاده": 1797180449,
+  "جاكسون": 1797180419,
+  "نيكولاس جاكسون": 1797180419,
+  "جون ماكغين": 1797180419,
+  "نيكولاس": 1797180419,
+  "اسيست رايع": 1797180414,
+  "جون ماكجين": 1797180414,
+  "اسيست": 1797180414,
+  "ماكجين": 1797180414
  },
  "match_glossary": {
-  "Craven Cottage": 1797088006.6006489,
-  "Ahmed Abdo": 1797088006.6006489,
   "Fulham Jaiden Antony": 1797088310.8778377,
   "Jaiden Antony": 1797088466.8785686,
   "Felix Nmecha": 1797092877.1016865,
@@ -811,7 +809,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797179589.0271502,
+  "Coventry City": 1797180446.1432028,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -843,7 +841,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797179589.0271502,
+  "Aston Villa": 1797180446.1432028,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -955,14 +953,11 @@
   "Coventry Building Society": 1797179589.0271502,
   "Stefan Savić": 1797179521.3639395,
   "Vedat Muriqi": 1797179810.5217047,
-  "Hasan Al-Eidaroos": 1797180118.0252688
+  "Hasan Al-Eidaroos": 1797180118.0252688,
+  "John McGinn": 1797180446.1432028,
+  "Nicolas Jackson": 1797180446.1432028
  },
  "parent_en": {
-  "396212": "Maresca reaction to Haaland missed chance  • Maresca reacted after Erling Haaland missed a chance.",
-  "396213": "Chelsea's winless run against Manchester City continues  • Chelsea failed to beat Manchester City for the 15th consecutive match across all ",
-  "396214": "Como face Bologna in Serie A action  • Como host Bologna at the Stadio Giuseppe Sinigaglia in round 15 of Serie A.",
-  "396215": "Mamelodi Sundowns reach Intercontinental Cup final  • Mamelodi Sundowns beat Palmeiras 5-4 on penalties after a 0-0 draw to reach the Interc",
-  "396217": "Ronwen Williams saves two penalties",
   "396218": "Manchester City struggle for form  • Manchester City have managed only two wins in their last 12 matches across all competitions.",
   "396219": "Premier League top scorers in the Erling Haaland era  • Erling Haaland leads the Premier League scoring charts since joining Manchester City",
   "396220": "Premier League standings after the heavyweight clash  • Manchester City sit second in the table. • Chelsea occupy seventh place.",
@@ -1157,45 +1152,14 @@
   "396453": "Onana makes a brilliant save  • André Onana made a crucial save.",
   "396454": "Stunning performance from the Cameroonian  • A world-class display from the Cameroonian star.",
   "396456": "Hasan Al-Eidaroos on Salah goal",
-  "396457": "❤️❤️"
+  "396457": "❤️❤️",
+  "396459": "Aston Villa take the lead  • First goal for Aston Villa",
+  "396460": "Jackson  ⚽ Jackson scored for C",
+  "396461": "Brilliant assist by John McGinn",
+  "396462": "Aston Villa take early lead against Coventry City  • ⚽️ Nicolas Jackson scored the first goal for Aston Villa in the 13th minute, assisted b",
+  "396463": "Replay"
  },
  "sent_recent": {
-  "396222": {
-   "msg_id": 19433,
-   "is_media": true,
-   "src_hash": "e015faeef158",
-   "body_hash": "99877eccb786"
-  },
-  "396223": {
-   "msg_id": 19434,
-   "is_media": true,
-   "src_hash": "1167ea114d8b",
-   "body_hash": "ebfe381944e3"
-  },
-  "396224": {
-   "msg_id": 19435,
-   "is_media": false,
-   "src_hash": "7ba1b4ee67ac",
-   "body_hash": "2ba92f391961"
-  },
-  "396225": {
-   "msg_id": 19436,
-   "is_media": true,
-   "src_hash": "e1dfb8a8fece",
-   "body_hash": "7baeba634dd3"
-  },
-  "396226": {
-   "msg_id": 19437,
-   "is_media": true,
-   "src_hash": "15d2b19d250c",
-   "body_hash": "ccae8c9c812c"
-  },
-  "396228": {
-   "msg_id": 19438,
-   "is_media": true,
-   "src_hash": "8903018ecef9",
-   "body_hash": "c5574bc86f1c"
-  },
   "396229": {
    "msg_id": 19439,
    "is_media": false,
@@ -2327,8 +2291,8 @@
   "396451": {
    "msg_id": 19648,
    "is_media": false,
-   "src_hash": "17e398da4232",
-   "body_hash": "b400863e36bd"
+   "src_hash": "a46ade2eea9c",
+   "body_hash": "7626f59535a0"
   },
   "396453": {
    "msg_id": 19649,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396458": {
+   "msg_id": 19654,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396459": {
+   "msg_id": 19655,
+   "is_media": false,
+   "src_hash": "c7048549adef",
+   "body_hash": "c8ff3fdd54f6"
+  },
+  "396460": {
+   "msg_id": 19656,
+   "is_media": false,
+   "src_hash": "s:69bd5c1ac4a9",
+   "body_hash": "03b79cdb65fd"
+  },
+  "396461": {
+   "msg_id": 19657,
+   "is_media": false,
+   "src_hash": "bc1448bcfe76",
+   "body_hash": "9cf6a6dd1c45"
+  },
+  "396462": {
+   "msg_id": 19658,
+   "is_media": true,
+   "src_hash": "069dafd80727",
+   "body_hash": "f6bf60904b86"
+  },
+  "396463": {
+   "msg_id": 19659,
+   "is_media": true,
+   "src_hash": "s:aaa3d5e34bd2",
+   "body_hash": "s:341d953e69dd"
   }
  },
  "daily_clubs": {
