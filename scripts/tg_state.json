@@ -1,10 +1,6 @@
 {
- "offside": 396262,
+ "offside": 396265,
  "seen": [
-  "85b06f62717e",
-  "684abf614be1",
-  "21ecac808bbd",
-  "4d2f0447e7ff",
   "47d07c5d26ef",
   "9a7e6cc7fe5d",
   "53daabc2f29f",
@@ -300,14 +296,16 @@
   "3eb75b63d905",
   "28deb5a44ce4",
   "bfc5e9507606",
-  "e4be72b33ffc"
+  "e4be72b33ffc",
+  "34e27cbf09bb",
+  "cfeebafc0588",
+  "07265087cec7",
+  "7decd9b7e526"
  ],
  "seo_msg": 19471,
  "last_promo": 1797122500.391757,
  "post_retry": {},
  "msgmap": {
-  "396005": 19252,
-  "396006": 19253,
   "396007": 19254,
   "396008": 19255,
   "396009": 19256,
@@ -505,7 +503,9 @@
   "396258": 19468,
   "396259": 19469,
   "396260": 19470,
-  "396262": 19473
+  "396262": 19473,
+  "396264": 19474,
+  "396265": 19475
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797122500.391757,
@@ -514,47 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 11
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 31
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
-   "fail": 43
+   "ok": 11,
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 32
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 43
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   }
  },
  "unknown_ar_names": {
-  "تصدي مارتينيز": 1797104187,
   "مارتينيز": 1797104187,
   "انقااذذ خررافي": 1797104182,
   "الدقييقه الخاممسه": 1797104182,
@@ -753,7 +752,8 @@
   "الاحماء": 1797160918,
   "للذياب": 1797160918,
   "بدايه ديربي": 1797161791,
-  "فارس عوض": 1797161791
+  "فارس عوض": 1797161791,
+  "نووسليين": 1797162120
  },
  "match_glossary": {
   "Matteo Retegui": 1796996522.1048648,
@@ -958,8 +958,6 @@
   "Stadio Olimpico": 1797161801.864765
  },
  "parent_en": {
-  "395997": "Gordon effort flies wide  • Gordon's shot went wide.",
-  "395998": "Dangerous cross cleared at the death  • A dangerous cross from Balestri was cleared by Diaz at the last moment.",
   "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense.",
   "396000": "Caicedo injury concern  • Caicedo went down with an injury.",
   "396001": "Come back.",
@@ -1157,21 +1155,11 @@
   "396258": "Laporta reveals regret over missed transfer target  • Joan Laporta stated that Barcelona possess the best players in the world, though they ",
   "396259": "Harry Kane praises José Mourinho for unlocking his potential  • Harry Kane revealed that José Mourinho promised to help him reach the level ",
   "396260": "Manu Koné and Paulo Dybala ready in warm-ups • Manu Koné and Paulo Dybala pictured during warm-up drills for the team.",
-  "396262": "Rome Derby kicks off in Serie A  • Lazio face Roma in the 15th round of the Serie A season at the Stadio Olimpico."
+  "396262": "Rome Derby kicks off in Serie A  • Lazio face Roma in the 15th round of the Serie A season at the Stadio Olimpico.",
+  "396264": "Lazio 1-0 Roma  • Lazio scored the first goal against Roma to lead 1-0.",
+  "396265": "Nooslians"
  },
  "sent_recent": {
-  "396005": {
-   "msg_id": 19252,
-   "is_media": false,
-   "src_hash": "87333caa8912",
-   "body_hash": "4e4dba492b19"
-  },
-  "396006": {
-   "msg_id": 19253,
-   "is_media": true,
-   "src_hash": "cc991837f500",
-   "body_hash": "1e6ac3dbd9a0"
-  },
   "396007": {
    "msg_id": 19254,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "bfc5e9507606",
    "body_hash": "e4be72b33ffc"
+  },
+  "396264": {
+   "msg_id": 19474,
+   "is_media": false,
+   "src_hash": "34e27cbf09bb",
+   "body_hash": "cfeebafc0588"
+  },
+  "396265": {
+   "msg_id": 19475,
+   "is_media": false,
+   "src_hash": "07265087cec7",
+   "body_hash": "7decd9b7e526"
   }
  },
  "daily_clubs": {
