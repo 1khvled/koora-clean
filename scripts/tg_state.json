@@ -1,12 +1,6 @@
 {
- "offside": 396423,
+ "offside": 396427,
  "seen": [
-  "f8003e61b7e6",
-  "08e08e9198bf",
-  "ada07f205f81",
-  "4a1f304c1241",
-  "4c2589648eaa",
-  "9a6c216875fa",
   "07ec2d7d6a2b",
   "62d5ee4cd579",
   "3719fb2fb6a5",
@@ -300,15 +294,18 @@
   "e317e3793e2b",
   "4fff9e8b62d2",
   "b2df9f2972a0",
-  "18b81dfec1ef"
+  "18b81dfec1ef",
+  "s:ea6f9aa39701",
+  "bb8d8d21abdb",
+  "f7305ad4891a",
+  "785131b97d25",
+  "91e027271ff5",
+  "e5c46acd49dc"
  ],
  "seo_msg": 19616,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396188": 19398,
-  "396190": 19399,
-  "396191": 19400,
   "396192": 19401,
   "396194": 19402,
   "396195": 19403,
@@ -505,7 +502,10 @@
   "396420": 19615,
   "396421": 19618,
   "396422": 19619,
-  "396423": 19620
+  "396423": 19620,
+  "396424": 19621,
+  "396426": 19622,
+  "396427": 19623
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,49 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
-   "fail": 15
+   "ok": 38,
+   "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 32
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 23,
+   "ok": 24,
    "fail": 29
   }
  },
  "unknown_ar_names": {
-  "انقاذ رايع": 1797166879,
-  "باليردي امام": 1797166879,
   "انقاذ": 1797166879,
   "باليردي": 1797166879,
   "ايزاكسن": 1797166879,
@@ -581,7 +579,7 @@
   "دانجوما": 1797169898,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
-  "التعادل": 1797176180,
+  "التعادل": 1797177105,
   "لروما": 1797167786,
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
@@ -753,7 +751,9 @@
   "كويستوس": 1797176483,
   "طررد بييترو": 1797176794,
   "بييترو": 1797176794,
-  "كوموتسو": 1797176794
+  "كوموتسو": 1797176794,
+  "ضاع الخامس": 1797177109,
+  "الخامس": 1797177109
  },
  "match_glossary": {
   "Stade Jean-Bouin": 1797073590.1136289,
@@ -958,9 +958,6 @@
   "Pietro Comuzzo": 1797176799.8615355
  },
  "parent_en": {
-  "396149": "Full replay of Barcelona's fourth goal",
-  "396150": "Yellow card for Gvardiol",
-  "396151": "Cole Palmer goal disallowed  • Cole Palmer had a goal ruled out for Chelsea.",
   "396152": "VAR review",
   "396185": "Goal stands  • The goal has been awarded.",
   "396186": "Thrilling 3-3 draw official  • It finished 3-3 in an entertaining match.",
@@ -1157,27 +1154,12 @@
   "396420": "Everton pull one back against Brighton & Hove Albion  • ⚽️ Tyler Dibling scored the first goal for Everton in the 72nd minute, assisted by M",
   "396421": "Fourth Arsenal goal extends lead over Bournemouth  • ⚽️ Martin Ødegaard scored Arsenal's fourth goal in the 75th minute, assisted by Christo",
   "396422": "Full build-up to the fourth Arsenal goal  • Watch the complete sequence leading up to the fourth Arsenal goal.",
-  "396423": "Pietro Comuzzo sent off"
+  "396423": "Pietro Comuzzo sent off",
+  "396424": "Joul  ⚽ Joul scored a goal",
+  "396426": "Inter late equalizer  • Inter scored an 89th-minute equalizer.",
+  "396427": "Gyökeres misses fifth chance"
  },
  "sent_recent": {
-  "396188": {
-   "msg_id": 19398,
-   "is_media": false,
-   "src_hash": "8be90932b2f7",
-   "body_hash": "fa28f895c87d"
-  },
-  "396190": {
-   "msg_id": 19399,
-   "is_media": false,
-   "src_hash": "a9571ec8634d",
-   "body_hash": "06038c6000f0"
-  },
-  "396191": {
-   "msg_id": 19400,
-   "is_media": true,
-   "src_hash": "55f14c98c604",
-   "body_hash": "85d6a5d8a8a2"
-  },
   "396192": {
    "msg_id": 19401,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "b2df9f2972a0",
    "body_hash": "18b81dfec1ef"
+  },
+  "396424": {
+   "msg_id": 19621,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "bb8d8d21abdb"
+  },
+  "396426": {
+   "msg_id": 19622,
+   "is_media": false,
+   "src_hash": "f7305ad4891a",
+   "body_hash": "785131b97d25"
+  },
+  "396427": {
+   "msg_id": 19623,
+   "is_media": true,
+   "src_hash": "91e027271ff5",
+   "body_hash": "e5c46acd49dc"
   }
  },
  "daily_clubs": {
