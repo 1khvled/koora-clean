@@ -1,14 +1,6 @@
 {
- "offside": 396480,
+ "offside": 396484,
  "seen": [
-  "a4408593f26a",
-  "cb241aca9d95",
-  "1f54d45c8626",
-  "11b3c8d1935a",
-  "a577289e7940",
-  "ea43bbbbe63f",
-  "6bde0de2928c",
-  "e9b3524aba81",
   "s:e782f35b1954",
   "ece5c52d2d53",
   "15df0b28fdfd",
@@ -300,16 +292,20 @@
   "683dcd0a30a5",
   "68b5ebfcc1db",
   "2b0afb6cd259",
-  "956c7dff3549"
+  "956c7dff3549",
+  "ac39e71e34d6",
+  "89b9cfc28679",
+  "02f9434c3668",
+  "53940d9e6b68",
+  "6d1502bd6396",
+  "db0c3a1adbce",
+  "1c20e6179c59",
+  "63970ab6b121"
  ],
  "seo_msg": 19670,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396241": 19453,
-  "396242": 19454,
-  "396243": 19455,
-  "396244": 19456,
   "396246": 19457,
   "396248": 19459,
   "396249": 19461,
@@ -505,7 +501,11 @@
   "396475": 19668,
   "396477": 19669,
   "396478": 19672,
-  "396480": 19673
+  "396480": 19673,
+  "396481": 19674,
+  "396482": 19675,
+  "396483": 19676,
+  "396484": 19677
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -514,58 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 37,
-   "fail": 16
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 39
+   "ok": 16,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 48
+   "ok": 9,
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 32
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 10,
-   "fail": 42
+   "fail": 44
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 3,
-   "fail": 55
+   "ok": 2,
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 7,
-   "fail": 44
+   "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 26,
-   "fail": 30
+   "ok": 28,
+   "fail": 31
   }
  },
  "unknown_ar_names": {
-  "دييغو غوميز": 1797177446,
-  "دييغو": 1797176232,
-  "غوميز": 1797176232,
-  "يحتسسب الهددف": 1797172069,
-  "يحتسسب": 1797172069,
-  "باسكال غروس": 1797177446,
-  "باسكال": 1797172027,
-  "اسيسست دييغو": 1797172021,
-  "الملغي": 1797172659,
-  "سجله ثيرنو": 1797172655,
-  "ثيرنو": 1797172655,
-  "رولاندو ماندراغورا": 1797177439,
   "رولاندو": 1797172642,
   "ماندراغورا": 1797172642,
   "الثثانيي تورينو": 1797172615,
@@ -642,7 +630,7 @@
   "بصناعه ميرلين": 1797176268,
   "الرسميه لمواجهه": 1797176262,
   "لمواجهه": 1797176262,
-  "هوفنهايم": 1797180800,
+  "هوفنهايم": 1797181359,
   "كوستولاس": 1797176232,
   "شارالامبوس كوستولاس": 1797176232,
   "شارالامبوس": 1797176232,
@@ -747,16 +735,27 @@
   "ثناييه": 1797180759,
   "الفيلانز": 1797180759,
   "دقيقه": 1797180759,
-  "التعادل": 1797180717,
+  "التعادل": 1797181359,
   "شكرينيار": 1797180717,
   "ميسون": 1797180717,
   "شكرينيارر": 1797180712,
   "طرابزوون": 1797180701,
   "فيدات موريتشي": 1797180980,
-  "التركي": 1797180980
+  "التركي": 1797180980,
+  "ناثانييل براون": 1797181359,
+  "لينارت كارل": 1797181359,
+  "ناثانييل": 1797181359,
+  "براون": 1797181359,
+  "اسيسست كاررل": 1797181349,
+  "اسيسست": 1797181349,
+  "كاررل": 1797181349,
+  "ناثانييال برراون": 1797181339,
+  "ناثانييال": 1797181339,
+  "برراون": 1797181339,
+  "جول\r\n\r\nالتععاددل": 1797181295,
+  "التععاددل": 1797181295
  },
  "match_glossary": {
-  "Louis Bootrr": 1797088723.433209,
   "Serhou Guirassy's": 1797088662.6837919,
   "Serhou Guirassy": 1797092877.1016865,
   "Dara O'Shea": 1797094618.13226,
@@ -924,7 +923,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797180819.159758,
+  "Bayern Munich": 1797181387.6921172,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -955,13 +954,10 @@
   "Johann Manzambi": 1797180795.5275912,
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797180795.5275912,
-  "Adam Hložek": 1797180819.159758
+  "Adam Hložek": 1797180819.159758,
+  "Nathaniel Brown": 1797181387.6921172
  },
  "parent_en": {
-  "396231": "Jacobo Ramón",
-  "396232": "Nico Paz misses a chance to score a second goal",
-  "396233": "The post hits the woodwork  • The woodwork denies the Argentine the opening goal.",
-  "396234": "Jol goal  • Jol scored",
   "396235": "Second goal for Como",
   "396236": "Comeback win for Como",
   "396237": "Alex Valley",
@@ -1157,33 +1153,13 @@
   "396475": "Aston Villa double lead against Coventry City  • 18th minute: Johann Manzambi scores Aston Villa's second goal, assisted by João Gomes, maki",
   "396477": "Hoffenheim take early lead against Bayern Munich  ⚽ Adam Hložek scored a 19th-minute penalty for Hoffenheim to make it 1-0.",
   "396478": "Half-time: Fenerbahçe 1-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Mohamed Sala",
-  "396480": "Half-time whistle"
+  "396480": "Half-time whistle",
+  "396481": "Bayern Munich draw with Hoffenheim  • Bayern Munich drew 1-1 against Hoffenheim.",
+  "396482": "Nathaniel Brown",
+  "396483": "Carragher assists  • Carragher provided the assist for Nathaniel Brown",
+  "396484": "Bayern Munich 1-1 Hoffenheim  ⚽ Nathaniel Brown scored the equalizer for Bayern Munich in the 29th minute."
  },
  "sent_recent": {
-  "396241": {
-   "msg_id": 19453,
-   "is_media": true,
-   "src_hash": "ada07f205f81",
-   "body_hash": "4a1f304c1241"
-  },
-  "396242": {
-   "msg_id": 19454,
-   "is_media": false,
-   "src_hash": "4c2589648eaa",
-   "body_hash": "9a6c216875fa"
-  },
-  "396243": {
-   "msg_id": 19455,
-   "is_media": true,
-   "src_hash": "07ec2d7d6a2b",
-   "body_hash": "62d5ee4cd579"
-  },
-  "396244": {
-   "msg_id": 19456,
-   "is_media": true,
-   "src_hash": "3719fb2fb6a5",
-   "body_hash": "a2cc4405da52"
-  },
   "396246": {
    "msg_id": 19457,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "2b0afb6cd259",
    "body_hash": "956c7dff3549"
+  },
+  "396481": {
+   "msg_id": 19674,
+   "is_media": false,
+   "src_hash": "ac39e71e34d6",
+   "body_hash": "89b9cfc28679"
+  },
+  "396482": {
+   "msg_id": 19675,
+   "is_media": false,
+   "src_hash": "02f9434c3668",
+   "body_hash": "53940d9e6b68"
+  },
+  "396483": {
+   "msg_id": 19676,
+   "is_media": false,
+   "src_hash": "6d1502bd6396",
+   "body_hash": "db0c3a1adbce"
+  },
+  "396484": {
+   "msg_id": 19677,
+   "is_media": true,
+   "src_hash": "1c20e6179c59",
+   "body_hash": "63970ab6b121"
   }
  },
  "daily_clubs": {
