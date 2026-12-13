@@ -1,12 +1,6 @@
 {
- "offside": 396786,
+ "offside": 396789,
  "seen": [
-  "1ff84ed32b07",
-  "f35b0f2ed524",
-  "3b844ecb394b",
-  "903a4edd7656",
-  "efb1a44daeff",
-  "6133a173f853",
   "b7d65cace9b3",
   "2720004187c2",
   "79fe07c2442d",
@@ -300,15 +294,18 @@
   "2910370834bc",
   "52f900d2787a",
   "333beaddd785",
-  "019264accfe7"
+  "019264accfe7",
+  "e103bbf9d0c7",
+  "e2c0ddb61480",
+  "555ea0d193e8",
+  "1f4f65071dc6",
+  "de0ba652390f",
+  "aa8c7bb5698a"
  ],
  "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396561": 19735,
-  "396562": 19738,
-  "396563": 19739,
   "396564": 19740,
   "396565": 19741,
   "396566": 19742,
@@ -505,7 +502,10 @@
   "396783": 19951,
   "396784": 19952,
   "396785": 19953,
-  "396786": 19954
+  "396786": 19954,
+  "396787": 19955,
+  "396788": 19956,
+  "396789": 19957
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 48,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,22 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الدقايق": 1797195435,
-  "عرضيه لاسي": 1797195406,
-  "مرت امام": 1797195406,
-  "اماد ديالو": 1797195406,
-  "ديالو": 1797195406,
-  "وكذلك مباراه": 1797195379,
-  "وكذلك": 1797195379,
-  "مباراه": 1797200534,
-  "وليون": 1797195379,
-  "تسديده خطيره": 1797195680,
-  "غونسالو راموس": 1797195680,
-  "مرت بجوار": 1797195680,
-  "تسديده": 1797197860,
-  "خطيره": 1797197236,
-  "غونسالو": 1797195680,
-  "الممتاز هذا": 1797195979,
   "انتصارين فقط": 1797195979,
   "خلال اول": 1797195979,
   "البريميرليغ هذا": 1797195979,
@@ -749,11 +733,27 @@
   "علي تسجيل": 1797201419,
   "مثل هذا": 1797201419,
   "كيف حال": 1797201697,
-  "اعتقد انه": 1797201697,
+  "اعتقد انه": 1797201983,
   "متعر وبدون": 1797201697,
   "ملابس الان": 1797201697,
   "غرفه الملابس": 1797201697,
-  "اعتقد": 1797201697
+  "اعتقد": 1797201983,
+  "رايك بهذا": 1797201994,
+  "كان بامكاننا": 1797201994,
+  "تحقيق نتايج": 1797201994,
+  "لقد خسرنا": 1797201994,
+  "يكن ينبغي": 1797201994,
+  "وبعضها بسبب": 1797201994,
+  "محترف جدا": 1797201990,
+  "يلعب امام": 1797201990,
+  "المباراه التي": 1797201990,
+  "يريد الجميع": 1797201990,
+  "اللعب فيها": 1797201990,
+  "وكيف تعافي": 1797201990,
+  "حان الوقت": 1797201983,
+  "لكي تترك": 1797201983,
+  "الجماهير فيني": 1797201983,
+  "فقط دعوه": 1797201983
  },
  "match_glossary": {
   "Joao Cancelo": 1797103969.133618,
@@ -949,7 +949,7 @@
   "Zakaria Athekame": 1797198438.8754408,
   "Scott McTominay": 1797198431.6709726,
   "Christian Pulisic": 1797198431.6709726,
-  "José Mourinho": 1797201702.7293112,
+  "José Mourinho": 1797201996.5036216,
   "Pep Guardiola's": 1797199436.545806,
   "Goal Calculation": 1797199335.00846,
   "José Mourinho's": 1797200536.6489644,
@@ -958,9 +958,6 @@
   "Zinedine Zidane": 1797200530.9379992
  },
  "parent_en": {
-  "396544": "Fisnik Aslani",
-  "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]",
-  "396547": "Third goal for Hoffenheim against Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1] in the 85th minute, scored by Fisni",
   "396551": "Jackson hits a hat-trick",
   "396552": "Brilliant assist by Buendía",
   "396553": "A masterclass from the Senegalese gazelle",
@@ -1157,27 +1154,12 @@
   "396783": "Carlos Espí clinical scoring form • Carlos Espí has played 113 minutes this season and scored 5 goals, averaging a goal every 22.6 minutes.",
   "396784": "José Mourinho backs Vinícius after standout goal  • José Mourinho praised Vinícius after his superb goal, highlighting that not every player",
   "396785": "José Mourinho hits back at penalty claims  • José Mourinho revealed an Osasuna player complained about penalties given to Real Madrid at the",
-  "396786": "José Mourinho speaks on Vinícius  • José Mourinho joked that Vinícius is likely naked in the dressing room right now."
+  "396786": "José Mourinho speaks on Vinícius  • José Mourinho joked that Vinícius is likely naked in the dressing room right now.",
+  "396787": "José Mourinho defends Vinícius  • José Mourinho urged fans to leave Vinícius alone and just let him play.",
+  "396788": "José Mourinho praises Vinícius  • José Mourinho described Vinícius as extremely professional and mature. • José Mourinho praised how Viníciu",
+  "396789": "José Mourinho reflects on La Liga milestone  • José Mourinho noted that results could have been even better. • José Mourinho admitted the te"
  },
  "sent_recent": {
-  "396561": {
-   "msg_id": 19735,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396562": {
-   "msg_id": 19738,
-   "is_media": true,
-   "src_hash": "849b67d721a0",
-   "body_hash": "4edda33cf235"
-  },
-  "396563": {
-   "msg_id": 19739,
-   "is_media": true,
-   "src_hash": "37471232d5c4",
-   "body_hash": "c074a8dd92a1"
-  },
   "396564": {
    "msg_id": 19740,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "333beaddd785",
    "body_hash": "019264accfe7"
+  },
+  "396787": {
+   "msg_id": 19955,
+   "is_media": false,
+   "src_hash": "e103bbf9d0c7",
+   "body_hash": "e2c0ddb61480"
+  },
+  "396788": {
+   "msg_id": 19956,
+   "is_media": false,
+   "src_hash": "555ea0d193e8",
+   "body_hash": "1f4f65071dc6"
+  },
+  "396789": {
+   "msg_id": 19957,
+   "is_media": true,
+   "src_hash": "de0ba652390f",
+   "body_hash": "aa8c7bb5698a"
   }
  },
  "daily_clubs": {
