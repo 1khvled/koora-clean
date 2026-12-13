@@ -1,27 +1,6 @@
 {
- "offside": 396463,
+ "offside": 396477,
  "seen": [
-  "d5741a75f888",
-  "5ed4a3c2ee30",
-  "39ffcb451102",
-  "46895d602278",
-  "af3d10812262",
-  "fb893d30c6c5",
-  "66b221f6a4d6",
-  "23e349b1309d",
-  "9e6c71b93476",
-  "3a299bad116e",
-  "2417584b9b4f",
-  "9b69790edc84",
-  "1437c4e7eb7a",
-  "6503ada69111",
-  "3667b7acecf1",
-  "4c4c08acf029",
-  "3d22b60d7eb6",
-  "0956baf671e4",
-  "139f00da8ce0",
-  "72a428759552",
-  "48bca563bd68",
   "4eca7b9b0203",
   "f5b4fa8c3113",
   "94f92dd085d7",
@@ -300,22 +279,33 @@
   "069dafd80727",
   "f6bf60904b86",
   "s:aaa3d5e34bd2",
-  "s:341d953e69dd"
+  "s:341d953e69dd",
+  "7626f59535a0",
+  "b6e3d6f49aaf",
+  "dcc1df9ec938",
+  "935c4b2656fd",
+  "d5d197826dce",
+  "9cb65c1c85c4",
+  "7824ab607e8f",
+  "b2de3947d7f0",
+  "6f61602c481d",
+  "0c91abfedb68",
+  "9bc64f9b898e",
+  "f0591b1a1906",
+  "2acb4fd687b6",
+  "8ee621324649",
+  "e077a2346a51",
+  "613b0841ed9a",
+  "f9db1fbae08d",
+  "e60bfb1d5332",
+  "f22614370261",
+  "443d166cd706",
+  "be3a532c72df"
  ],
- "seo_msg": 19640,
+ "seo_msg": 19670,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396229": 19439,
-  "396230": 19440,
-  "396231": 19441,
-  "396232": 19442,
-  "396233": 19443,
-  "396234": 19444,
-  "396235": 19445,
-  "396236": 19446,
-  "396237": 19447,
-  "396238": 19448,
   "396239": 19451,
   "396240": 19452,
   "396241": 19453,
@@ -505,7 +495,17 @@
   "396460": 19656,
   "396461": 19657,
   "396462": 19658,
-  "396463": 19659
+  "396463": 19659,
+  "396465": 19660,
+  "396466": 19661,
+  "396467": 19662,
+  "396469": 19663,
+  "396470": 19664,
+  "396471": 19665,
+  "396472": 19666,
+  "396473": 19667,
+  "396475": 19668,
+  "396477": 19669
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,66 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 13
+   "ok": 36,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 16,
-   "fail": 35
+   "ok": 18,
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 46
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 31
+   "ok": 25,
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 3,
-   "fail": 54
+   "fail": 55
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 9,
-   "fail": 51
+   "ok": 7,
+   "fail": 44
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 26,
-   "fail": 29
+   "fail": 30
   }
  },
  "unknown_ar_names": {
-  "محمد مبروكي": 1797170484,
-  "المباريات": 1797170484,
-  "اسيسست هيوم": 1797170817,
-  "ويلسون ايسيدور": 1797177703,
-  "ويلسون": 1797171089,
-  "ايسيدور": 1797171089,
-  "تزوليس": 1797176483,
-  "اسيسست تزوليس": 1797171144,
-  "فانتسيا": 1797171144,
-  "تسديده صاروخيه": 1797171134,
-  "تشي ادامز": 1797177439,
-  "تسديده": 1797171134,
-  "صاروخيه": 1797171134,
-  "ادامز": 1797171134,
-  "تحصل عليها": 1797171126,
-  "كريستوس تزوليس": 1797177392,
-  "عليها": 1797171126,
-  "كريستوس": 1797171126,
-  "تراي هيوم": 1797177703,
   "محاوله ريان": 1797171393,
   "محاوله": 1797171393,
   "دييغو غوميز": 1797177446,
@@ -605,8 +586,8 @@
   "جول \r\n\r\nالتعادل": 1797175880,
   "الفوورسست": 1797173521,
   "غفيداس غينيتيس": 1797177439,
-  "طرابزون سبور": 1797179517,
-  "طرابزون": 1797178618,
+  "طرابزون سبور": 1797180717,
+  "طرابزون": 1797180717,
   "هوغو دورو": 1797174129,
   "بعد تدخل": 1797174129,
   "علي مارك": 1797174129,
@@ -642,11 +623,11 @@
   "الثالث تورينو": 1797175854,
   "كادت تزوليس": 1797175825,
   "تشكيله الفريقين": 1797175814,
-  "كوفنتري سيتي": 1797180419,
+  "كوفنتري سيتي": 1797180770,
   "تشكيله": 1797176262,
   "الفريقين": 1797175814,
   "الرسميه": 1797176262,
-  "كوفنتري": 1797180419,
+  "كوفنتري": 1797180770,
   "كاد الرابع": 1797175809,
   "الرابع": 1797176511,
   "تزولييس": 1797175809,
@@ -663,7 +644,7 @@
   "بصناعه ميرلين": 1797176268,
   "الرسميه لمواجهه": 1797176262,
   "لمواجهه": 1797176262,
-  "هوفنهايم": 1797176262,
+  "هوفنهايم": 1797180800,
   "كوستولاس": 1797176232,
   "شارالامبوس كوستولاس": 1797176232,
   "شارالامبوس": 1797176232,
@@ -753,13 +734,28 @@
   "اسيست رايع": 1797180414,
   "جون ماكجين": 1797180414,
   "اسيست": 1797180414,
-  "ماكجين": 1797180414
+  "ماكجين": 1797180414,
+  "ادم هلوزيك": 1797180800,
+  "هلوزيك": 1797180800,
+  "يوهان مانزامبي": 1797180770,
+  "يوهان": 1797180770,
+  "مانزامبي": 1797180770,
+  "جواو غوميز": 1797180770,
+  "اددم هلووتشيك": 1797180766,
+  "علامه الجزاء": 1797180766,
+  "هلووتشيك": 1797180766,
+  "علامه": 1797180766,
+  "الجزاء": 1797180766,
+  "ثناييه": 1797180759,
+  "الفيلانز": 1797180759,
+  "دقيقه": 1797180759,
+  "التعادل": 1797180717,
+  "شكرينيار": 1797180717,
+  "ميسون": 1797180717,
+  "شكرينيارر": 1797180712,
+  "طرابزوون": 1797180701
  },
  "match_glossary": {
-  "Fulham Jaiden Antony": 1797088310.8778377,
-  "Jaiden Antony": 1797088466.8785686,
-  "Felix Nmecha": 1797092877.1016865,
-  "Joey Veerman": 1797092877.1016865,
   "Louis Bootrr": 1797088723.433209,
   "Serhou Guirassy's": 1797088662.6837919,
   "Serhou Guirassy": 1797092877.1016865,
@@ -809,7 +805,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797180446.1432028,
+  "Coventry City": 1797180795.5275912,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -841,7 +837,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797180446.1432028,
+  "Aston Villa": 1797180795.5275912,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -928,7 +924,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797179593.2389317,
+  "Bayern Munich": 1797180819.159758,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -942,7 +938,7 @@
   "Hull City": 1797177729.6709692,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
-  "Mason Greenwood": 1797179521.3639395,
+  "Mason Greenwood": 1797180738.4939883,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
   "Mohamed Salah": 1797179089.4285898,
@@ -955,19 +951,13 @@
   "Vedat Muriqi": 1797179810.5217047,
   "Hasan Al-Eidaroos": 1797180118.0252688,
   "John McGinn": 1797180446.1432028,
-  "Nicolas Jackson": 1797180446.1432028
+  "Nicolas Jackson": 1797180446.1432028,
+  "Johann Manzambi": 1797180795.5275912,
+  "Aston Villa's": 1797180795.5275912,
+  "João Gomes": 1797180795.5275912,
+  "Adam Hložek": 1797180819.159758
  },
  "parent_en": {
-  "396218": "Manchester City struggle for form  • Manchester City have managed only two wins in their last 12 matches across all competitions.",
-  "396219": "Premier League top scorers in the Erling Haaland era  • Erling Haaland leads the Premier League scoring charts since joining Manchester City",
-  "396220": "Premier League standings after the heavyweight clash  • Manchester City sit second in the table. • Chelsea occupy seventh place.",
-  "396221": "Gabriel Jesus outscores last season's tally at Barcelona  • Gabriel Jesus has already scored 7 goals for Barcelona this season, surpassing h",
-  "396222": "Barcelona set a new record for the longest unbeaten run in Europe's top five leagues  ⚽ Barcelona reached 52 consecutive La Liga matches wit",
-  "396223": "Raphinha just 3 goals behind Mbappé's La Liga record  • Kylian Mbappé scored 25 goals in 2025-2026. • Raphinha has 22 goals in 2026-2027 wit",
-  "396224": "Bologna take the lead against Como  • First goal Bologna against Como [1-0] scored by Ferguson.",
-  "396225": "Como 0-1 Bologna at half-time  ⚽ Luis Ferguson scored, assisted by Juan Miranda.",
-  "396226": "Racing Santander 1-0 Real Betis  ⚽ Yasser Al Zaberi scored the opening goal in the 30th minute for Racing Santander. 🎯 Iñigo Vissenti assist",
-  "396228": "Xabi Alonso questions Manchester City's third goal  • Xabi Alonso stated that he saw a push for Manchester City's third goal and believes VA",
   "396229": "Second half underway",
   "396230": "Goal for Como  • Como equalized",
   "396231": "Jacobo Ramón",
@@ -1157,69 +1147,19 @@
   "396460": "Jackson  ⚽ Jackson scored for C",
   "396461": "Brilliant assist by John McGinn",
   "396462": "Aston Villa take early lead against Coventry City  • ⚽️ Nicolas Jackson scored the first goal for Aston Villa in the 13th minute, assisted b",
-  "396463": "Replay"
+  "396463": "Replay",
+  "396465": "Fenerbahçe draw against Trabzon  • Fenerbahçe and Trabzon ended level.",
+  "396466": "Milan thank Škriniar",
+  "396467": "Fenerbahçe level at 1-1 against Trabzonspor  ⚽ Milan Škriniar scored the equalizer in the 44th minute, assisted by Mason Greenwood.",
+  "396469": "Aston Villa double their lead  • Second goal for Aston Villa against Coventry City.",
+  "396470": "Johann Manzambi",
+  "396471": "Aston Villa strike twice in 17 minutes  • Aston Villa scored two quick goals in a 17-minute burst.",
+  "396472": "Hoffenheim lead Bayern Munich  • Hoffenheim scored their first goal against Bayern Munich, making it 1-0.",
+  "396473": "Adam Hložek scores from the spot  • Adam Hložek scored from the penalty spot.",
+  "396475": "Aston Villa double lead against Coventry City  • 18th minute: Johann Manzambi scores Aston Villa's second goal, assisted by João Gomes, maki",
+  "396477": "Hoffenheim take early lead against Bayern Munich  ⚽ Adam Hložek scored a 19th-minute penalty for Hoffenheim to make it 1-0."
  },
  "sent_recent": {
-  "396229": {
-   "msg_id": 19439,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
-  "396230": {
-   "msg_id": 19440,
-   "is_media": false,
-   "src_hash": "056745ef7a6b",
-   "body_hash": "3afb5aff6623"
-  },
-  "396231": {
-   "msg_id": 19441,
-   "is_media": false,
-   "src_hash": "530c64c047fb",
-   "body_hash": "f36495cb0053"
-  },
-  "396232": {
-   "msg_id": 19442,
-   "is_media": false,
-   "src_hash": "4ca15b9ce54b",
-   "body_hash": "6bf25568e043"
-  },
-  "396233": {
-   "msg_id": 19443,
-   "is_media": false,
-   "src_hash": "a9d3e22df0de",
-   "body_hash": "69204099f3fb"
-  },
-  "396234": {
-   "msg_id": 19444,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "3e28dc0181e3"
-  },
-  "396235": {
-   "msg_id": 19445,
-   "is_media": false,
-   "src_hash": "27128144112c",
-   "body_hash": "eddec0dda8a5"
-  },
-  "396236": {
-   "msg_id": 19446,
-   "is_media": false,
-   "src_hash": "cd712a6f2eab",
-   "body_hash": "6220ce2271dd"
-  },
-  "396237": {
-   "msg_id": 19447,
-   "is_media": false,
-   "src_hash": "c94d41ee7efb",
-   "body_hash": "fa44d6fca95d"
-  },
-  "396238": {
-   "msg_id": 19448,
-   "is_media": false,
-   "src_hash": "3360ce912eb7",
-   "body_hash": "af7ac3f5c8f3"
-  },
   "396239": {
    "msg_id": 19451,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "s:aaa3d5e34bd2",
    "body_hash": "s:341d953e69dd"
+  },
+  "396465": {
+   "msg_id": 19660,
+   "is_media": false,
+   "src_hash": "b6e3d6f49aaf",
+   "body_hash": "dcc1df9ec938"
+  },
+  "396466": {
+   "msg_id": 19661,
+   "is_media": false,
+   "src_hash": "935c4b2656fd",
+   "body_hash": "d5d197826dce"
+  },
+  "396467": {
+   "msg_id": 19662,
+   "is_media": true,
+   "src_hash": "9cb65c1c85c4",
+   "body_hash": "7824ab607e8f"
+  },
+  "396469": {
+   "msg_id": 19663,
+   "is_media": false,
+   "src_hash": "b2de3947d7f0",
+   "body_hash": "6f61602c481d"
+  },
+  "396470": {
+   "msg_id": 19664,
+   "is_media": false,
+   "src_hash": "0c91abfedb68",
+   "body_hash": "9bc64f9b898e"
+  },
+  "396471": {
+   "msg_id": 19665,
+   "is_media": false,
+   "src_hash": "f0591b1a1906",
+   "body_hash": "2acb4fd687b6"
+  },
+  "396472": {
+   "msg_id": 19666,
+   "is_media": false,
+   "src_hash": "8ee621324649",
+   "body_hash": "e077a2346a51"
+  },
+  "396473": {
+   "msg_id": 19667,
+   "is_media": false,
+   "src_hash": "613b0841ed9a",
+   "body_hash": "f9db1fbae08d"
+  },
+  "396475": {
+   "msg_id": 19668,
+   "is_media": true,
+   "src_hash": "e60bfb1d5332",
+   "body_hash": "f22614370261"
+  },
+  "396477": {
+   "msg_id": 19669,
+   "is_media": true,
+   "src_hash": "443d166cd706",
+   "body_hash": "be3a532c72df"
   }
  },
  "daily_clubs": {
