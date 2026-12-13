@@ -1,10 +1,6 @@
 {
- "offside": 396420,
+ "offside": 396422,
  "seen": [
-  "c94d41ee7efb",
-  "fa44d6fca95d",
-  "3360ce912eb7",
-  "af7ac3f5c8f3",
   "9602a8fa09b3",
   "658877e51555",
   "f8003e61b7e6",
@@ -300,14 +296,16 @@
   "230d4c182c91",
   "779fd4da13ea",
   "cefa3fb8ca63",
-  "cf09b8d85979"
+  "cf09b8d85979",
+  "ce3966c30dae",
+  "2d01e3a0d7e0",
+  "e317e3793e2b",
+  "4fff9e8b62d2"
  ],
  "seo_msg": 19616,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396185": 19395,
-  "396186": 19396,
   "396187": 19397,
   "396188": 19398,
   "396190": 19399,
@@ -505,7 +503,9 @@
   "396417": 19612,
   "396418": 19613,
   "396419": 19614,
-  "396420": 19615
+  "396420": 19615,
+  "396421": 19618,
+  "396422": 19619
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
+   "ok": 42,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "برايان كريستانتي": 1797168707,
-  "جان بييرو": 1797168707,
-  "لمشاهده الهدفين": 1797164813,
-  "ططررد مددرب": 1797164789,
-  "روما غاسبريني": 1797164789,
-  "ططررد": 1797164789,
   "مددرب": 1797164789,
   "غاسبريني": 1797164789,
   "فوريست": 1797170784,
@@ -641,7 +635,7 @@
   "ويلسون ايسيدور": 1797173604,
   "ويلسون": 1797171089,
   "ايسيدور": 1797171089,
-  "تزوليس": 1797176295,
+  "تزوليس": 1797176483,
   "اسيسست تزوليس": 1797171144,
   "فانتسيا": 1797171144,
   "تسديده صاروخيه": 1797171134,
@@ -729,7 +723,7 @@
   "الرسميه": 1797176262,
   "كوفنتري": 1797175814,
   "كاد الرابع": 1797175809,
-  "الرابع": 1797175809,
+  "الرابع": 1797176511,
   "تزولييس": 1797175809,
   "الثالث كامل": 1797175580,
   "تايلر": 1797176300,
@@ -753,10 +747,15 @@
   "اونيين": 1797176180,
   "نوردي": 1797176180,
   "موكيلي": 1797176180,
-  "بصناعه غوميز": 1797176172
+  "بصناعه غوميز": 1797176172,
+  "الرابع كامل": 1797176511,
+  "مارتن اوديجارد": 1797176483,
+  "كويستوس تزوليس": 1797176483,
+  "مارتن": 1797176483,
+  "اوديجارد": 1797176483,
+  "كويستوس": 1797176483
  },
  "match_glossary": {
-  "Jeddah Derby": 1797017518.7217736,
   "José Mourinho": 1797160591.317055,
   "Stade Jean-Bouin": 1797073590.1136289,
   "Gabriel Magalhães": 1797073913.411748,
@@ -926,7 +925,7 @@
   "Wilson Isidor": 1797173608.1467168,
   "Kai Havertz": 1797173541.806841,
   "Che Adams": 1797171135.5132585,
-  "Christos Tzolis": 1797172611.567964,
+  "Christos Tzolis": 1797176507.6469932,
   "Trai Hume": 1797173608.1467168,
   "Hove Albion": 1797176327.4367685,
   "Jack Hinshelwood's": 1797171726.1856172,
@@ -955,11 +954,10 @@
   "Bayern Munich": 1797176264.218981,
   "Charalampos Kostoulas": 1797176257.643405,
   "Luke O'Nien": 1797176210.1328416,
-  "Nordi Mukiele": 1797176210.1328416
+  "Nordi Mukiele": 1797176210.1328416,
+  "Fourth Arsenal": 1797176507.6469932
  },
  "parent_en": {
-  "396145": "Goal replay for Rogers",
-  "396146": "Gabriel Jesus nets fourth for Barcelona in 4-0 win over Málaga  ⚽ Gabriel Jesus scored the fourth goal for Barcelona in the 76th minute, ass",
   "396148": "Palmer scores but goal ruled out  • Palmer found the net, but the goal was disallowed.",
   "396149": "Full replay of Barcelona's fourth goal",
   "396150": "Yellow card for Gvardiol",
@@ -1157,21 +1155,11 @@
   "396417": "Arsenal score their fourth goal against Bournemouth",
   "396418": "Ødegaard",
   "396419": "Tzolis assist  • Tzolis provided an assist.",
-  "396420": "Everton pull one back against Brighton & Hove Albion  • ⚽️ Tyler Dibling scored the first goal for Everton in the 72nd minute, assisted by M"
+  "396420": "Everton pull one back against Brighton & Hove Albion  • ⚽️ Tyler Dibling scored the first goal for Everton in the 72nd minute, assisted by M",
+  "396421": "Fourth Arsenal goal extends lead over Bournemouth  • ⚽️ Martin Ødegaard scored Arsenal's fourth goal in the 75th minute, assisted by Christo",
+  "396422": "Full build-up to the fourth Arsenal goal  • Watch the complete sequence leading up to the fourth Arsenal goal."
  },
  "sent_recent": {
-  "396185": {
-   "msg_id": 19395,
-   "is_media": false,
-   "src_hash": "2c8b574dbacb",
-   "body_hash": "c8677aea9ced"
-  },
-  "396186": {
-   "msg_id": 19396,
-   "is_media": false,
-   "src_hash": "8b4ef3815b3b",
-   "body_hash": "0945f014830c"
-  },
   "396187": {
    "msg_id": 19397,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "cefa3fb8ca63",
    "body_hash": "cf09b8d85979"
+  },
+  "396421": {
+   "msg_id": 19618,
+   "is_media": true,
+   "src_hash": "ce3966c30dae",
+   "body_hash": "2d01e3a0d7e0"
+  },
+  "396422": {
+   "msg_id": 19619,
+   "is_media": true,
+   "src_hash": "e317e3793e2b",
+   "body_hash": "4fff9e8b62d2"
   }
  },
  "daily_clubs": {
