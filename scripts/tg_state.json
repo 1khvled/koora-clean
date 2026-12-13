@@ -1,10 +1,6 @@
 {
- "offside": 396433,
+ "offside": 396434,
  "seen": [
-  "50360b7f75ef",
-  "31ba8824f283",
-  "36c911926237",
-  "2aca91333154",
   "b2a8f389ed9c",
   "a574f8f35154",
   "9f64a62cddcc",
@@ -300,16 +296,16 @@
   "a894fd889402",
   "9e14f14a810c",
   "516a559cd2c1",
-  "ab80407d83c8"
+  "ab80407d83c8",
+  "8a16f7576825",
+  "58f8888c4e84",
+  "21b7a8d79105",
+  "99a703b87f89"
  ],
  "seo_msg": 19616,
  "last_promo": 1797165989.555132,
- "post_retry": {
-  "396433": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "396197": 19408,
-  "396198": 19409,
   "396199": 19410,
   "396201": 19411,
   "396202": 19412,
@@ -507,7 +503,9 @@
   "396429": 19625,
   "396430": 19626,
   "396431": 19627,
-  "396432": 19628
+  "396432": 19628,
+  "396433": 19629,
+  "396434": 19630
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -515,27 +513,27 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 17
+   "ok": 41,
+   "fail": 18
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
@@ -556,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بدايه": 1797178032,
-  "المباراه": 1797178032,
-  "رووما\r\n\r\nزاكانيي": 1797167518,
-  "علامه الجزاء": 1797174762,
   "رووما": 1797167518,
   "زاكانيي": 1797167518,
   "علامه": 1797174762,
@@ -667,7 +661,7 @@
   "جول \r\n\r\nالتعادل": 1797175880,
   "الفوورسست": 1797173521,
   "غفيداس غينيتيس": 1797177439,
-  "طرابزون سبور": 1797178032,
+  "طرابزون سبور": 1797178310,
   "طرابزون": 1797174166,
   "هوغو دورو": 1797174129,
   "بعد تدخل": 1797174129,
@@ -746,7 +740,7 @@
   "كوموتسو": 1797176794,
   "ضاع الخامس": 1797177109,
   "الخامس": 1797177109,
-  "الجوله الخامسه": 1797178032,
+  "الجوله الخامسه": 1797178310,
   "بعد سلسله": 1797177728,
   "انتصارا متتاليا": 1797177728,
   "امام فيكتوريا": 1797177728,
@@ -754,14 +748,14 @@
   "سلسله": 1797177728,
   "انتصارا": 1797177728,
   "لوك اونين": 1797177703,
-  "بدايه المباراه": 1797178032,
-  "حسن العيدروس": 1797178032
+  "بدايه المباراه": 1797178310,
+  "حسن العيدروس": 1797178310,
+  "اونانا يتصددي": 1797178323,
+  "اونانا": 1797178323,
+  "يتصددي": 1797178323,
+  "للاول": 1797178323
  },
  "match_glossary": {
-  "Bukayo Saka": 1797085899.7754228,
-  "Manchester United": 1797085899.7754228,
-  "Signal Iduna Park": 1797085904.4608731,
-  "Official Al-Nassr": 1797087098.557759,
   "Al-Shabab": 1797099061.0440915,
   "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
@@ -817,7 +811,7 @@
   "Jassim Bin Hamad": 1797095456.9120555,
   "Ali Mohamed Ali": 1797167229.991197,
   "Ramón Sosa": 1797095856.6400006,
-  "Hassan Al-Aidrous": 1797097017.9267733,
+  "Hassan Al-Aidrous": 1797178319.9247282,
   "Etihad Stadium": 1797097010.4128845,
   "Ahmad Al-Balushi": 1797097010.4128845,
   "Fermín López": 1797104229.7351863,
@@ -957,11 +951,13 @@
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
   "Hull City": 1797177729.6709692,
-  "Nordi Mukele": 1797177721.2779956
+  "Nordi Mukele": 1797177721.2779956,
+  "André Onana": 1797178323.9078436,
+  "Mason Greenwood": 1797178323.9078436,
+  "Turkish Super Lig": 1797178319.9247282,
+  "Chobani Stadium": 1797178319.9247282
  },
  "parent_en": {
-  "396190": "Massive stoppage time signalled at the end of the clash  • 11 minutes of added time were awarded at the end of the match.",
-  "396191": "Olmo nearly makes it seven  • Olmo missed a chance for the seventh.",
   "396192": "Barcelona thrash Málaga 6-0  • Fermín López scored, assisted by Raphinha. • Fermín López scored, assisted by Gerard Martín. • Raphinha score",
   "396194": "Ndiaye almost grabs fourth  • Ndiaye came close to adding a fourth.",
   "396195": "Brilliant save by Emiliano  • Emiliano pulled off a stunning save.",
@@ -1159,21 +1155,11 @@
   "396429": "Inter Milan 3-3 Torino  ⚽ Nicolò Barella scored, assisted by Lautaro Martínez.  ⚽ Lautaro Martínez scored.  ⚽ Lautaro Martínez scored, assis",
   "396430": "Brighton hold off Everton to secure 2-1 win  • Pascal Groß scored, assisted by Diego Gómez, for Brighton. • Charalampos Kostoulas scored, as",
   "396431": "Sunderland 2-2 Nottingham Forest  ⚽ Wilson Isidor scored, assisted by Trai Hume. ⚽ Luke O'Nien scored, assisted by Nordi Mukele. ⚽ Dan Ndoye",
-  "396432": "Bournemouth winless in 4 after 11-match winning streak  • They lost 1-4 to Arsenal. • They lost 2-3 to Viktoria Plzen. • They lost 0-2 to Hu"
+  "396432": "Bournemouth winless in 4 after 11-match winning streak  • They lost 1-4 to Arsenal. • They lost 2-3 to Viktoria Plzen. • They lost 0-2 to Hu",
+  "396433": "Fenerbahçe vs Trabzonspor kicks off  • Turkish Super Lig, Matchday 15, at the Chobani Stadium. • Broadcast on beIN SPORTS 6 with commentary ",
+  "396434": "Onana denies Greenwood opener  • André Onana makes a crucial save to stop Mason Greenwood from scoring the first goal."
  },
  "sent_recent": {
-  "396197": {
-   "msg_id": 19408,
-   "is_media": true,
-   "src_hash": "131f8f7bef8d",
-   "body_hash": "5602555de366"
-  },
-  "396198": {
-   "msg_id": 19409,
-   "is_media": false,
-   "src_hash": "76b985c0b123",
-   "body_hash": "47baf6639355"
-  },
   "396199": {
    "msg_id": 19410,
    "is_media": false,
@@ -2361,6 +2347,18 @@
    "is_media": true,
    "src_hash": "516a559cd2c1",
    "body_hash": "ab80407d83c8"
+  },
+  "396433": {
+   "msg_id": 19629,
+   "is_media": true,
+   "src_hash": "8a16f7576825",
+   "body_hash": "58f8888c4e84"
+  },
+  "396434": {
+   "msg_id": 19630,
+   "is_media": false,
+   "src_hash": "21b7a8d79105",
+   "body_hash": "99a703b87f89"
   }
  },
  "daily_clubs": {
