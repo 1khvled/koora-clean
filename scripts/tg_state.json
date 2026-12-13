@@ -1,18 +1,6 @@
 {
- "offside": 396706,
+ "offside": 396712,
  "seen": [
-  "20bded31c31c",
-  "cdd5b08360e0",
-  "d7a2028d00a6",
-  "d3eaa5e69c2e",
-  "ca89f0eb65a6",
-  "1926cd0df1a3",
-  "89ad5a0a4080",
-  "8ce5ba64c428",
-  "79ee1593c6b6",
-  "63287504b04f",
-  "2e60b185944b",
-  "e08ee0a69e21",
   "4ea1245e1766",
   "5204466f6dbd",
   "d16c0e15f8c2",
@@ -300,18 +288,24 @@
   "87199b1f3540",
   "d6613c723fd1",
   "afe285e10df7",
-  "53034711e6aa"
+  "53034711e6aa",
+  "447331431cb2",
+  "c736fa2e4dd7",
+  "d610f0129644",
+  "39f6f866e69d",
+  "1a60d314b93e",
+  "626a547271d3",
+  "9a1a913d2d1e",
+  "890c07a711dd",
+  "963f55fe8811",
+  "e4764b79d9bb",
+  "d514349162de",
+  "d44f69af86aa"
  ],
  "seo_msg": 19874,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396460": 19656,
-  "396461": 19657,
-  "396462": 19658,
-  "396463": 19659,
-  "396465": 19660,
-  "396466": 19661,
   "396467": 19662,
   "396469": 19663,
   "396470": 19664,
@@ -505,7 +499,13 @@
   "396703": 19870,
   "396704": 19871,
   "396705": 19872,
-  "396706": 19873
+  "396706": 19873,
+  "396707": 19876,
+  "396708": 19877,
+  "396709": 19878,
+  "396710": 19879,
+  "396711": 19880,
+  "396712": 19881
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 11
+   "ok": 45,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 20,
+   "ok": 21,
    "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اميين غويريي": 1797192422,
-  "اسيسست بيير": 1797192422,
-  "ايمييل هويبيرغ": 1797192422,
-  "برناردو يضيع": 1797192419,
-  "لكن تسلل": 1797192419,
-  "برناردو": 1797196605,
-  "سريعا": 1797194801,
-  "الجوله السادسه": 1797195180,
-  "علي محمد": 1797192410,
   "سانتياغو برنابيو": 1797192410,
   "راشفورد بدلا": 1797192393,
   "ودخول": 1797192393,
@@ -577,13 +568,13 @@
   "بودييميير": 1797193087,
   "يضييع": 1797196307,
   "اعاده صاروخيه": 1797193070,
-  "صاروخيه": 1797196696,
+  "صاروخيه": 1797196902,
   "فرصه فيني": 1797193045,
   "فيني يراوغ": 1797193035,
   "ويسد تسديدده": 1797193035,
   "ضعيفه عند": 1797193035,
   "يراوغ": 1797193035,
-  "تسديدده": 1797193035,
+  "تسديدده": 1797196929,
   "ضعيفه": 1797193035,
   "كيليان ليست": 1797193024,
   "تذهب سهله": 1797193024,
@@ -722,13 +713,13 @@
   "ديالو": 1797195406,
   "وكذلك مباراه": 1797195379,
   "وكذلك": 1797195379,
-  "مباراه": 1797195379,
+  "مباراه": 1797196925,
   "وليون": 1797195379,
   "تسديده خطيره": 1797195680,
   "غونسالو راموس": 1797195680,
   "مرت بجوار": 1797195680,
-  "تسديده": 1797195680,
-  "خطيره": 1797195680,
+  "تسديده": 1797196902,
+  "خطيره": 1797196907,
   "غونسالو": 1797195680,
   "الممتاز هذا": 1797195979,
   "انتصارين فقط": 1797195979,
@@ -753,11 +744,18 @@
   "يسجل ثاني": 1797196605,
   "الدون": 1797196605,
   "اهدافه": 1797196605,
-  "البرنابييوو": 1797196605
+  "البرنابييوو": 1797196605,
+  "كاما جاوورت": 1797196929,
+  "جاوورت": 1797196929,
+  "القايمم": 1797196929,
+  "مباراه خياليه": 1797196925,
+  "خياليه": 1797196925,
+  "تسديده صاروخيه": 1797196902,
+  "يونس موسي": 1797196902,
+  "بالقايم": 1797196902,
+  "الليغا": 1797196896
  },
  "match_glossary": {
-  "Harry Kane": 1797160591.317055,
-  "Chelsea Premier League": 1797100908.1490188,
   "The Premier League": 1797100908.1490188,
   "Marc Bernal": 1797100914.9694781,
   "Erling Haaland": 1797105725.39078,
@@ -941,7 +939,7 @@
   "Crystal Palace's": 1797193427.6196663,
   "Zakari Attahama": 1797193345.4017694,
   "First Real Madrid": 1797194448.9935641,
-  "Bernardo Silva": 1797196645.0778883,
+  "Bernardo Silva": 1797196899.246516,
   "Billy Gilmour": 1797194257.5672083,
   "Mike Maignan": 1797194257.5672083,
   "Patrick Dorgu": 1797194248.3888729,
@@ -955,15 +953,11 @@
   "Manchester United's": 1797195990.9701722,
   "Lucas Torró": 1797196308.3637521,
   "Real Madrid's": 1797196645.0778883,
-  "Arda Güler": 1797196639.9127831
+  "Arda Güler": 1797196639.9127831,
+  "Kamara Jawort": 1797196930.0288854,
+  "Yunus Musah": 1797196904.0944917
  },
  "parent_en": {
-  "396446": "Fenerbahçe awarded penalty against Trabzonspor  • Stefan Savić fouled Mason Greenwood in the box and received a yellow card.",
-  "396447": "Penalty for Fenerbahçe",
-  "396448": "Coventry City vs Aston Villa kicks off  • Premier League, Matchweek 15, broadcast on beIN SPORTS 1 with Abdullah Al-Ghamdi at Coventry Build",
-  "396449": "Hoffenheim face Bayern Munich in the Bundesliga  • Hoffenheim take on Bayern Munich in the 13th round of the Bundesliga.",
-  "396451": "Onana denies Muriqi penalty  • André Onana saved a penalty from Vedat Muriqi.",
-  "396453": "Onana makes a brilliant save  • André Onana made a crucial save.",
   "396454": "Stunning performance from the Cameroonian  • A world-class display from the Cameroonian star.",
   "396456": "Hasan Al-Eidaroos on Salah goal",
   "396457": "❤️❤️",
@@ -1157,45 +1151,15 @@
   "396703": "Real Madrid double lead against Osasuna  • Bernardo Silva scored the second goal for Real Madrid against Osasuna in the 51st minute, assiste",
   "396704": "Bernardo Silva doubles Real Madrid's lead  • Bernardo Silva scored in the 53rd minute to make it Real Madrid 2-0 Osasuna.",
   "396705": "Goal replays",
-  "396706": "Valverde long-range rocket flies just over  • Valverde fired a powerful long-range effort that sailed narrowly over the crossbar."
+  "396706": "Valverde long-range rocket flies just over  • Valverde fired a powerful long-range effort that sailed narrowly over the crossbar.",
+  "396707": "Valverde targeting goals today  • Valverde is determined to get on the scoresheet today.",
+  "396708": "Bernardo Silva nets maiden La Liga goal  • Bernardo Silva scored his first-ever La Liga goal.",
+  "396709": "Yunus Musah rattles the woodwork with fierce strike  • Yunus Musah unleashed a rocket of a shot that struck the post.",
+  "396710": "Dangerous chance for Camavinga",
+  "396711": "Kama delivers a masterclass  • A sensational performance from Kama.",
+  "396712": "Kamara Jawort hits the post  • Kamara Jawort hit a shot against the post."
  },
  "sent_recent": {
-  "396460": {
-   "msg_id": 19656,
-   "is_media": false,
-   "src_hash": "s:69bd5c1ac4a9",
-   "body_hash": "03b79cdb65fd"
-  },
-  "396461": {
-   "msg_id": 19657,
-   "is_media": false,
-   "src_hash": "bc1448bcfe76",
-   "body_hash": "9cf6a6dd1c45"
-  },
-  "396462": {
-   "msg_id": 19658,
-   "is_media": true,
-   "src_hash": "069dafd80727",
-   "body_hash": "f6bf60904b86"
-  },
-  "396463": {
-   "msg_id": 19659,
-   "is_media": true,
-   "src_hash": "s:aaa3d5e34bd2",
-   "body_hash": "s:341d953e69dd"
-  },
-  "396465": {
-   "msg_id": 19660,
-   "is_media": false,
-   "src_hash": "b6e3d6f49aaf",
-   "body_hash": "dcc1df9ec938"
-  },
-  "396466": {
-   "msg_id": 19661,
-   "is_media": false,
-   "src_hash": "935c4b2656fd",
-   "body_hash": "d5d197826dce"
-  },
   "396467": {
    "msg_id": 19662,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "afe285e10df7",
    "body_hash": "53034711e6aa"
+  },
+  "396707": {
+   "msg_id": 19876,
+   "is_media": false,
+   "src_hash": "447331431cb2",
+   "body_hash": "c736fa2e4dd7"
+  },
+  "396708": {
+   "msg_id": 19877,
+   "is_media": true,
+   "src_hash": "d610f0129644",
+   "body_hash": "39f6f866e69d"
+  },
+  "396709": {
+   "msg_id": 19878,
+   "is_media": true,
+   "src_hash": "1a60d314b93e",
+   "body_hash": "626a547271d3"
+  },
+  "396710": {
+   "msg_id": 19879,
+   "is_media": false,
+   "src_hash": "9a1a913d2d1e",
+   "body_hash": "890c07a711dd"
+  },
+  "396711": {
+   "msg_id": 19880,
+   "is_media": false,
+   "src_hash": "963f55fe8811",
+   "body_hash": "e4764b79d9bb"
+  },
+  "396712": {
+   "msg_id": 19881,
+   "is_media": false,
+   "src_hash": "d514349162de",
+   "body_hash": "d44f69af86aa"
   }
  },
  "daily_clubs": {
