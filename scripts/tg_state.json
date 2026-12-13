@@ -1,16 +1,6 @@
 {
- "offside": 396494,
+ "offside": 396501,
  "seen": [
-  "6d0c088212f7",
-  "f560d4f33737",
-  "72cd32e25977",
-  "c5643af1b150",
-  "62d9ef7d1e56",
-  "c7aa7cf89700",
-  "e873f3ac449e",
-  "03d193245816",
-  "d00c68712455",
-  "b941b168df63",
   "959099f18a21",
   "24eef898cf63",
   "dfe18e386b94",
@@ -300,17 +290,22 @@
   "e9c510d2a4c6",
   "cd21dd0729e9",
   "4b3150e1e8c0",
-  "d56b961c1996"
+  "d56b961c1996",
+  "af1b9f434a90",
+  "ba58c97d1b5f",
+  "debd854093f6",
+  "0a2a288dfa65",
+  "54584cc8b785",
+  "9ee437d83240",
+  "9596e06fe80c",
+  "14819f15b93e",
+  "c6cff0449ecf",
+  "c755a4e97a3d"
  ],
- "seo_msg": 19670,
+ "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396258": 19468,
-  "396259": 19469,
-  "396260": 19470,
-  "396262": 19473,
-  "396264": 19474,
   "396265": 19475,
   "396266": 19476,
   "396267": 19477,
@@ -505,7 +500,12 @@
   "396491": 19683,
   "396492": 19684,
   "396493": 19685,
-  "396494": 19686
+  "396494": 19686,
+  "396495": 19687,
+  "396496": 19688,
+  "396498": 19689,
+  "396499": 19690,
+  "396500": 19691
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,50 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 19
+   "ok": 38,
+   "fail": 22
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 37
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 45
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 21,
-   "fail": 31
+   "ok": 22,
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 10,
-   "fail": 46
+   "ok": 11,
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 7,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 25,
+   "ok": 26,
    "fail": 26
   }
  },
  "unknown_ar_names": {
-  "طرابزون سبور": 1797180980,
-  "طرابزون": 1797180717,
-  "هوغو دورو": 1797174129,
   "بعد تدخل": 1797174129,
   "علي مارك": 1797174129,
   "بوبيل": 1797174129,
@@ -679,7 +676,7 @@
   "صداره": 1797179200,
   "الجوله الثالثه": 1797179592,
   "فهد عريشي": 1797179592,
-  "بدايه": 1797179592,
+  "بدايه": 1797181915,
   "المباراه": 1797179592,
   "كوفنتري بيلدينغ": 1797179588,
   "سوسايتي ارينا": 1797179588,
@@ -721,8 +718,8 @@
   "شكرينيار": 1797180717,
   "ميسون": 1797180717,
   "شكرينيارر": 1797180712,
-  "طرابزوون": 1797180701,
-  "فيدات موريتشي": 1797180980,
+  "طرابزوون": 1797181934,
+  "فيدات موريتشي": 1797181949,
   "التركي": 1797180980,
   "ناثانييل براون": 1797181359,
   "لينارت كارل": 1797181359,
@@ -753,10 +750,12 @@
   "اصصلاني": 1797181610,
   "ابراهيم مباي": 1797181605,
   "ابراهيم": 1797181605,
-  "جول \r\n\r\nالثالث": 1797181575
+  "جول \r\n\r\nالثالث": 1797181575,
+  "فيدات": 1797181949,
+  "موريتشي": 1797181949,
+  "ارتشي براون": 1797181949
  },
  "match_glossary": {
-  "Serhou Guirassy": 1797092877.1016865,
   "Dara O'Shea": 1797094618.13226,
   "Abdoulaye Kamara": 1797092877.1016865,
   "Fábio Silva": 1797092877.1016865,
@@ -835,7 +834,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797181578.0147967,
+  "Aston Villa": 1797181943.651229,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -946,7 +945,7 @@
   "Abdullah Al-Ghamdi": 1797179589.0271502,
   "Coventry Building Society": 1797179589.0271502,
   "Stefan Savić": 1797179521.3639395,
-  "Vedat Muriqi": 1797180987.7596607,
+  "Vedat Muriqi": 1797181973.1425464,
   "Hasan Al-Eidaroos": 1797180118.0252688,
   "John McGinn": 1797180446.1432028,
   "Nicolas Jackson": 1797180446.1432028,
@@ -954,15 +953,11 @@
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797180795.5275912,
   "Adam Hložek": 1797180819.159758,
-  "Nathaniel Brown": 1797181387.6921172,
-  "Ibrahim Mbaye": 1797181692.165693
+  "Nathaniel Brown": 1797181973.1425464,
+  "Ibrahim Mbaye": 1797181692.165693,
+  "Verdat Muriqi": 1797181943.651229
  },
  "parent_en": {
-  "396244": "Como achieve historic home winning run  • Como secured 5 consecutive home wins in Serie A for the first time since December 1980, when they ",
-  "396246": "Vinícius Júnior urged to consider Real Madrid exit  • Vinícius Júnior's inner circle are urging him to consider leaving Real Madrid to feel ",
-  "396248": "River Plate crowned Argentine league champions  • River Plate clinched their 39th Argentine Primera División title after beating Rosario Cen",
-  "396249": "On this day four years ago",
-  "396252": "Juan Garcia on the 11-point gap to Real Madrid  • Juan Garcia: \"We don't waste our time watching the opponent.\"",
   "396253": "Arsenal target January additions  • Arsenal are looking to make new signings in January, particularly in the attacking department, according",
   "396254": "Barcelona eye Rúben Dias move  • Barcelona are interested in signing Manchester City's Portuguese defender Rúben Dias.",
   "396255": "Official lineups for the Rome derby  • Lazio and Roma have announced their starting XIs for the derby.",
@@ -1157,39 +1152,14 @@
   "396491": "VAR review  ⚽ Ibrahim Mbaye scored",
   "396492": "VAR overturns goal for offside  • The goal was ruled out following a VAR check for offside, with Jackson caught offside.",
   "396493": "Penalty miss for Hoffenheim",
-  "396494": "Penalty replay"
+  "396494": "Penalty replay",
+  "396495": "Aston Villa goal ruled out",
+  "396496": "Second half underway",
+  "396498": "Fenerbahçe's second goal against Trabzon",
+  "396499": "Verdat Muriqi  ⚽ Vedat Muriqi scored for Aston Villa",
+  "396500": "Fenerbahçe edge Trabzonspor 2-1  ⚽ 46th minute Vedat Muriqi scored, assisted by Nathaniel Brown."
  },
  "sent_recent": {
-  "396258": {
-   "msg_id": 19468,
-   "is_media": true,
-   "src_hash": "1dca15b66db0",
-   "body_hash": "77489e5104fc"
-  },
-  "396259": {
-   "msg_id": 19469,
-   "is_media": true,
-   "src_hash": "fe780420b1d2",
-   "body_hash": "9da95dd239cb"
-  },
-  "396260": {
-   "msg_id": 19470,
-   "is_media": true,
-   "src_hash": "3eb75b63d905",
-   "body_hash": "28deb5a44ce4"
-  },
-  "396262": {
-   "msg_id": 19473,
-   "is_media": true,
-   "src_hash": "bfc5e9507606",
-   "body_hash": "e4be72b33ffc"
-  },
-  "396264": {
-   "msg_id": 19474,
-   "is_media": false,
-   "src_hash": "34e27cbf09bb",
-   "body_hash": "cfeebafc0588"
-  },
   "396265": {
    "msg_id": 19475,
    "is_media": false,
@@ -2359,6 +2329,36 @@
    "is_media": true,
    "src_hash": "4b3150e1e8c0",
    "body_hash": "d56b961c1996"
+  },
+  "396495": {
+   "msg_id": 19687,
+   "is_media": true,
+   "src_hash": "af1b9f434a90",
+   "body_hash": "ba58c97d1b5f"
+  },
+  "396496": {
+   "msg_id": 19688,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
+  },
+  "396498": {
+   "msg_id": 19689,
+   "is_media": false,
+   "src_hash": "54584cc8b785",
+   "body_hash": "9ee437d83240"
+  },
+  "396499": {
+   "msg_id": 19690,
+   "is_media": false,
+   "src_hash": "9596e06fe80c",
+   "body_hash": "14819f15b93e"
+  },
+  "396500": {
+   "msg_id": 19691,
+   "is_media": true,
+   "src_hash": "c6cff0449ecf",
+   "body_hash": "c755a4e97a3d"
   }
  },
  "daily_clubs": {
