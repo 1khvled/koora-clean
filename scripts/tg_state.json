@@ -1,26 +1,6 @@
 {
- "offside": 396349,
+ "offside": 396360,
  "seen": [
-  "70bf621e02ec",
-  "4ef570ca4040",
-  "a80fd6d274cf",
-  "78200dab1c06",
-  "e5432f5fe89b",
-  "ec739cd76500",
-  "c94cca5d94f1",
-  "a80c6225e23c",
-  "b9a5027bde11",
-  "887039c469ce",
-  "363236f8298e",
-  "4220e3fb2d8f",
-  "f2b317aae2a8",
-  "2c8b574dbacb",
-  "c8677aea9ced",
-  "8b4ef3815b3b",
-  "0945f014830c",
-  "619e8d3c7954",
-  "9b721632ca25",
-  "8be90932b2f7",
   "fa28f895c87d",
   "a9571ec8634d",
   "06038c6000f0",
@@ -300,22 +280,32 @@
   "087f5f8cedf0",
   "da0c664f3b69",
   "e2e4ab6368ea",
-  "229b5c125173"
+  "229b5c125173",
+  "3c075a58973a",
+  "6f1335bb66ad",
+  "9157488df0af",
+  "5c1650b8c1c8",
+  "d25396d32059",
+  "c8354d21db8d",
+  "29553706c73e",
+  "6c44e6a2293f",
+  "068499c9dae4",
+  "6d3900e0af51",
+  "0164cb554618",
+  "d232f4f567cb",
+  "1159d08edab2",
+  "1075068b50cc",
+  "a1777853f924",
+  "66c3a70dd4f6",
+  "b050048616cb",
+  "60627c94d06e",
+  "s:1b33760ecda5",
+  "8d111d212306"
  ],
- "seo_msg": 19538,
+ "seo_msg": 19563,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396083": 19330,
-  "396084": 19331,
-  "396085": 19332,
-  "396086": 19333,
-  "396087": 19334,
-  "396088": 19337,
-  "396090": 19338,
-  "396091": 19339,
-  "396092": 19340,
-  "396094": 19341,
   "396096": 19342,
   "396097": 19343,
   "396098": 19344,
@@ -505,7 +495,17 @@
   "396345": 19549,
   "396347": 19550,
   "396348": 19551,
-  "396349": 19552
+  "396349": 19552,
+  "396350": 19553,
+  "396351": 19554,
+  "396352": 19555,
+  "396353": 19556,
+  "396354": 19557,
+  "396355": 19558,
+  "396356": 19559,
+  "396357": 19560,
+  "396359": 19561,
+  "396360": 19562
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -514,55 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 39,
-   "fail": 13
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 31
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 54
+   "fail": 55
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 34
+   "fail": 35
   }
  },
  "unknown_ar_names": {
-  "يحلم بصناعه": 1797115314,
-  "ريفر بليت": 1797123382,
-  "بطلا للدوري": 1797123382,
-  "الارجنتيني الممتاز": 1797123382,
-  "تاريخه بعد": 1797123382,
-  "الفوز علي": 1797123382,
-  "روزاريو سنترال": 1797123382,
-  "الفارق بينكم": 1797150712,
-  "خوان غارسيا": 1797150712,
   "نضيع وقتنا": 1797150712,
   "بمتابعه الخصم": 1797150712,
   "الفارق": 1797150712,
@@ -624,7 +615,7 @@
   "اسيسست": 1797172021,
   "كريستانتي": 1797163610,
   "التععاددل روومما": 1797163597,
-  "التععاددل": 1797171379,
+  "التععاددل": 1797172646,
   "روومما": 1797163597,
   "جميع البطولات": 1797164184,
   "البطولات": 1797164184,
@@ -632,9 +623,9 @@
   "اسيست": 1797168716,
   "مرراجععه": 1797172069,
   "بعدد مرراجععه": 1797172069,
-  "يلغغي الهددف": 1797164513,
-  "يلغغي": 1797164513,
-  "الهددف": 1797172069,
+  "يلغغي الهددف": 1797172650,
+  "يلغغي": 1797172650,
+  "الهددف": 1797172650,
   "الحكمم يذهب": 1797164509,
   "الحكمم": 1797164509,
   "للششاشه": 1797164509,
@@ -661,7 +652,7 @@
   "تصددي خيالي": 1797167239,
   "تصددي": 1797167239,
   "مانداس": 1797167239,
-  "تورينو": 1797171379,
+  "تورينو": 1797172615,
   "بدايه المباراه": 1797170494,
   "الجوله السادسه": 1797170217,
   "طيران الرياض": 1797167215,
@@ -680,7 +671,7 @@
   "دانجوما": 1797169898,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
-  "التعادل": 1797169898,
+  "التعادل": 1797172696,
   "لروما": 1797167786,
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
@@ -717,7 +708,7 @@
   "ركله حره": 1797169283,
   "ررايعع": 1797169283,
   "ثابته": 1797169283,
-  "الثثانيي": 1797169276,
+  "الثثانيي": 1797172615,
   "ارنوت دانجوما": 1797170217,
   "ارنوت": 1797169599,
   "منقوله عبر": 1797170494,
@@ -731,7 +722,7 @@
   "ويلسون ايسيدور": 1797171089,
   "ويلسون": 1797171089,
   "ايسيدور": 1797171089,
-  "تزوليس": 1797171144,
+  "تزوليس": 1797172585,
   "اسيسست تزوليس": 1797171144,
   "فانتسيا": 1797171144,
   "تسديده صاروخيه": 1797171134,
@@ -753,12 +744,18 @@
   "يحتسسب": 1797172069,
   "باسكال غروس": 1797172027,
   "باسكال": 1797172027,
-  "اسيسست دييغو": 1797172021
+  "اسيسست دييغو": 1797172021,
+  "الملغي": 1797172659,
+  "سجله ثيرنو": 1797172655,
+  "ثيرنو": 1797172655,
+  "رولاندو ماندراغورا": 1797172642,
+  "رولاندو": 1797172642,
+  "ماندراغورا": 1797172642,
+  "الثثانيي تورينو": 1797172615,
+  "تزوليس يضيع": 1797172585,
+  "انفراد": 1797172577
  },
  "match_glossary": {
-  "Ivan Toney": 1797017518.7217736,
-  "Early Al-Ahli": 1797011213.1145296,
-  "Fares Abdi": 1797011849.934103,
   "Houssem Aouar": 1797013685.9162126,
   "Merih Demiral": 1797013324.7345636,
   "Mohammad Sulaiman Bakour": 1797012565.7719517,
@@ -949,25 +946,18 @@
   "Wilson Isidor": 1797171123.3283725,
   "Kai Havertz": 1797171179.4373937,
   "Che Adams": 1797171135.5132585,
-  "Christos Tzolis": 1797171145.2872615,
+  "Christos Tzolis": 1797172611.567964,
   "Trai Hume": 1797171123.3283725,
   "Hove Albion": 1797172065.8926046,
   "Jack Hinshelwood's": 1797171726.1856172,
   "Jack Hinshelwood": 1797171726.1856172,
   "Diego Gomez": 1797172065.8926046,
-  "Pascal Groß": 1797172065.8926046
+  "Pascal Groß": 1797172065.8926046,
+  "James Hill": 1797172700.3056347,
+  "Thierno Barry": 1797172691.8859482,
+  "Rolando Mandragora": 1797172643.563057
  },
  "parent_en": {
-  "396074": "Rodri substituted for Marc Bernal",
-  "396075": "Ndiaye replaces Semenyo at the break  • Ndiaye came on for Semenyo at the start of the second half.",
-  "396076": "Second half kicks off in Málaga",
-  "396077": "Second half underway at Al Ittihad",
-  "396078": "Raphinha matches La Liga penalty record  • Raphinha has scored all 11 of his penalties in La Liga without missing, matching the record of Sl",
-  "396079": "Ndiaye fires just over the bar  • Ndiaye missed a close-range chance as his shot flew over the crossbar.",
-  "396080": "Ndiaye shot",
-  "396082": "Haaland does it again  • Haaland continued his usual scoring form.",
-  "396083": "Manchester City top scorer",
-  "396084": "No celebration from the Norwegian",
   "396085": "Manchester City draw with Chelsea",
   "396086": "Powerful strike hits the back of the net  • Erling Haaland scored with a powerful shot into the back of the net",
   "396087": "Erling Haaland draws Manchester City level with Chelsea  ⚽ Erling Haaland scored in the 52nd minute, assisted by Jérémy Doku, making it Manc",
@@ -1157,69 +1147,19 @@
   "396345": "Diego Gomez assist",
   "396347": "Brighton & Hove Albion take the lead against Everton  ⚽️ Pascal Groß scored the 21st-minute opener, assisted by Diego Gomez [1-0].",
   "396348": "VAR review concludes  • The goal stands following a VAR check.",
-  "396349": "Brighton opener replay  • Replay of the first Brighton goal"
+  "396349": "Brighton opener replay  • Replay of the first Brighton goal",
+  "396350": "Tzolis misses 1-on-1 chance  • Christos Tzolis missed a one-on-one chance.",
+  "396351": "Christos Tzolis misses a glaring chance  • Christos Tzolis missed a clear-cut chance.",
+  "396352": "Torino trail Inter 2-1  • Inter scored their second goal against Torino, making it 2-1.",
+  "396353": "Rolando Mandragora",
+  "396354": "Everton and Brighton draw  • Everton tied Brighton 1-1.",
+  "396355": "Goal disallowed  • The goal has been disallowed.",
+  "396356": "Thierno Barry scores  • Thierno Barry scored.",
+  "396357": "Disallowed goal for Thierno Barry",
+  "396359": "Bournemouth and Arsenal share the spoils  • Bournemouth draw with Arsenal.",
+  "396360": "James Hill"
  },
  "sent_recent": {
-  "396083": {
-   "msg_id": 19330,
-   "is_media": false,
-   "src_hash": "64e1504a6225",
-   "body_hash": "9ec78f8169dd"
-  },
-  "396084": {
-   "msg_id": 19331,
-   "is_media": false,
-   "src_hash": "cba46f217264",
-   "body_hash": "1ef454c7346e"
-  },
-  "396085": {
-   "msg_id": 19332,
-   "is_media": false,
-   "src_hash": "38ed51b5d6f6",
-   "body_hash": "0bcacaeb4ac7"
-  },
-  "396086": {
-   "msg_id": 19333,
-   "is_media": false,
-   "src_hash": "67bf689a4703",
-   "body_hash": "8ca8ef3f1781"
-  },
-  "396087": {
-   "msg_id": 19334,
-   "is_media": true,
-   "src_hash": "e8ad67a3ad29",
-   "body_hash": "4becbff576c9"
-  },
-  "396088": {
-   "msg_id": 19337,
-   "is_media": false,
-   "src_hash": "e55d15c3cc7b",
-   "body_hash": "adbd047159f5"
-  },
-  "396090": {
-   "msg_id": 19338,
-   "is_media": true,
-   "src_hash": "6e8c17e3ac11",
-   "body_hash": "9fcc567d3273"
-  },
-  "396091": {
-   "msg_id": 19339,
-   "is_media": true,
-   "src_hash": "e52b5157825b",
-   "body_hash": "4d3cce836177"
-  },
-  "396092": {
-   "msg_id": 19340,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396094": {
-   "msg_id": 19341,
-   "is_media": true,
-   "src_hash": "c7826307ac74",
-   "body_hash": "fd2dabcc194a"
-  },
   "396096": {
    "msg_id": 19342,
    "is_media": false,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "e2e4ab6368ea",
    "body_hash": "229b5c125173"
+  },
+  "396350": {
+   "msg_id": 19553,
+   "is_media": true,
+   "src_hash": "3c075a58973a",
+   "body_hash": "6f1335bb66ad"
+  },
+  "396351": {
+   "msg_id": 19554,
+   "is_media": true,
+   "src_hash": "9157488df0af",
+   "body_hash": "5c1650b8c1c8"
+  },
+  "396352": {
+   "msg_id": 19555,
+   "is_media": false,
+   "src_hash": "d25396d32059",
+   "body_hash": "c8354d21db8d"
+  },
+  "396353": {
+   "msg_id": 19556,
+   "is_media": false,
+   "src_hash": "29553706c73e",
+   "body_hash": "6c44e6a2293f"
+  },
+  "396354": {
+   "msg_id": 19557,
+   "is_media": false,
+   "src_hash": "068499c9dae4",
+   "body_hash": "6d3900e0af51"
+  },
+  "396355": {
+   "msg_id": 19558,
+   "is_media": false,
+   "src_hash": "0164cb554618",
+   "body_hash": "d232f4f567cb"
+  },
+  "396356": {
+   "msg_id": 19559,
+   "is_media": false,
+   "src_hash": "1159d08edab2",
+   "body_hash": "1075068b50cc"
+  },
+  "396357": {
+   "msg_id": 19560,
+   "is_media": true,
+   "src_hash": "a1777853f924",
+   "body_hash": "66c3a70dd4f6"
+  },
+  "396359": {
+   "msg_id": 19561,
+   "is_media": false,
+   "src_hash": "b050048616cb",
+   "body_hash": "60627c94d06e"
+  },
+  "396360": {
+   "msg_id": 19562,
+   "is_media": false,
+   "src_hash": "s:1b33760ecda5",
+   "body_hash": "8d111d212306"
   }
  },
  "daily_clubs": {
