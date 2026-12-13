@@ -1,10 +1,6 @@
 {
- "offside": 396533,
+ "offside": 396536,
  "seen": [
-  "06d8012e6769",
-  "b3ac78efcaf8",
-  "d664a0901ebd",
-  "0054059822dd",
   "db8646815e02",
   "1c5357d8591a",
   "745c4397a9ac",
@@ -300,14 +296,16 @@
   "9b247d5b7325",
   "61941af89230",
   "6cdd8acf0d11",
-  "7db46086761b"
+  "7db46086761b",
+  "e22df27bcd84",
+  "0779fbc9307b",
+  "s:3f2c1e3d601a",
+  "s:7bd1b835973c"
  ],
  "seo_msg": 19714,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396292": 19499,
-  "396293": 19500,
   "396294": 19501,
   "396295": 19502,
   "396296": 19503,
@@ -505,7 +503,9 @@
   "396530": 19711,
   "396531": 19712,
   "396532": 19713,
-  "396533": 19716
+  "396533": 19716,
+  "396535": 19717,
+  "396536": 19718
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 31,
+   "ok": 32,
    "fail": 21
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تايلر ديبلنج": 1797176300,
-  "ميرلين رول": 1797176300,
-  "ديبلنج": 1797176300,
-  "اسيست تزوليس": 1797176295,
   "الراابع": 1797176287,
   "تايلر ديبلينغ": 1797177446,
   "ديبلينغ": 1797176279,
@@ -753,7 +749,11 @@
   "وايديرسون بعد": 1797185181,
   "نهايه المبااراه": 1797185181,
   "وايديرسون": 1797185181,
-  "المبااراه": 1797185181
+  "المبااراه": 1797185181,
+  "جول \r\n\r\nالرابع": 1797185484,
+  "كوفنتري سيتي": 1797185484,
+  "الرابع": 1797185484,
+  "كوفنتري": 1797185484
  },
  "match_glossary": {
   "Keane Lewis-Potter": 1797094631.426198,
@@ -794,7 +794,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797184057.7052505,
+  "Coventry City": 1797185487.4456458,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -826,7 +826,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797184057.7052505,
+  "Aston Villa": 1797185487.4456458,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -958,8 +958,6 @@
   "Archie Brown": 1797185019.7958844
  },
  "parent_en": {
-  "396278": "Goal ruled out after VAR check  • The goal was disallowed following a VAR review.",
-  "396279": "Roma manager Gian Piero Gasperini sent off",
   "396280": "Lazio 1-1 Roma: First Half  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Donyell Malen scored, assisted by Bryan Cristante. • Gian",
   "396282": "Arsenal and Bournemouth starting lineups",
   "396284": "Brighton and Everton starting XIs  • Official starting lineups announced for Brighton against Everton.",
@@ -1157,21 +1155,11 @@
   "396530": "Hoffenheim take the lead against Bayern Munich  • Adam Hložek scored the second goal for Hoffenheim against Bayern Munich, assisted by Wout ",
   "396531": "Goal replay",
   "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as",
-  "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle."
+  "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle.",
+  "396535": "Aston Villa 4th goal against Coventry City",
+  "396536": "Alisson"
  },
  "sent_recent": {
-  "396292": {
-   "msg_id": 19499,
-   "is_media": false,
-   "src_hash": "4220a45aa562",
-   "body_hash": "d49094af79b0"
-  },
-  "396293": {
-   "msg_id": 19500,
-   "is_media": false,
-   "src_hash": "38aa45e3948b",
-   "body_hash": "a577289e7940"
-  },
   "396294": {
    "msg_id": 19501,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "6cdd8acf0d11",
    "body_hash": "7db46086761b"
+  },
+  "396535": {
+   "msg_id": 19717,
+   "is_media": false,
+   "src_hash": "e22df27bcd84",
+   "body_hash": "0779fbc9307b"
+  },
+  "396536": {
+   "msg_id": 19718,
+   "is_media": false,
+   "src_hash": "s:3f2c1e3d601a",
+   "body_hash": "s:7bd1b835973c"
   }
  },
  "daily_clubs": {
