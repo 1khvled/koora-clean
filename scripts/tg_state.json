@@ -1,12 +1,6 @@
 {
- "offside": 396594,
+ "offside": 396598,
  "seen": [
-  "06e1c55c3e4d",
-  "cb9161593394",
-  "e210bc95d4ca",
-  "cd42e932d30c",
-  "8f04e280622e",
-  "700435d2c540",
   "7e619852be91",
   "4e741ab60c75",
   "f500af613dc4",
@@ -300,16 +294,18 @@
   "e011c11d6402",
   "baeee4820697",
   "420f87bf2733",
-  "7d2324f95fe7"
+  "7d2324f95fe7",
+  "0461a497c5e1",
+  "57edb17e44ae",
+  "39094404182a",
+  "aaeb7c57f37a",
+  "0ae4944eb5ac",
+  "3eb8c65da772"
  ],
  "seo_msg": 19761,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396348": 19551,
-  "396349": 19552,
-  "396350": 19553,
-  "396351": 19554,
   "396352": 19555,
   "396353": 19556,
   "396354": 19557,
@@ -505,7 +501,11 @@
   "396591": 19765,
   "396592": 19766,
   "396593": 19767,
-  "396594": 19768
+  "396594": 19768,
+  "396595": 19769,
+  "396596": 19770,
+  "396597": 19771,
+  "396598": 19772
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 18
+   "ok": 35,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
-   "fail": 38
+   "ok": 18,
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 13,
-   "fail": 46
+   "fail": 47
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 21,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اونانا صدها": 1797179808,
-  "العيدروس": 1797182478,
-  "الاعاده": 1797180449,
-  "جاكسون": 1797186698,
-  "نيكولاس جاكسون": 1797186484,
-  "جون ماكغين": 1797186484,
-  "نيكولاس": 1797186397,
-  "اسيست رايع": 1797186379,
-  "جون ماكجين": 1797180414,
   "اسيست": 1797186379,
   "ماكجين": 1797180414,
   "ادم هلوزيك": 1797186437,
@@ -622,8 +613,8 @@
   "طرابزون سبور": 1797185016,
   "طرابزون": 1797182258,
   "ارتشي": 1797182258,
-  "نهايه": 1797185181,
-  "الجوله": 1797182546,
+  "نهايه": 1797191540,
+  "الجوله": 1797191540,
   "عاد المانيو": 1797182478,
   "المانيو": 1797182478,
   "معتذرا": 1797182478,
@@ -706,8 +697,8 @@
   "تشكيله": 1797188490,
   "الرسميه": 1797188490,
   "لمواجهه": 1797187580,
-  "بدايه المباراه": 1797188502,
-  "الجوله الخامسه": 1797188502,
+  "بدايه المباراه": 1797191510,
+  "الجوله الخامسه": 1797191540,
   "خليل البلوشي": 1797188502,
   "سيلهرست بارك": 1797188502,
   "تشكيله الفريقين": 1797188490,
@@ -753,14 +744,18 @@
   "عشر نقطتان": 1797191260,
   "الهبوط": 1797191260,
   "اعادات": 1797190965,
-  "داريو اوسوريو": 1797190915
+  "داريو اوسوريو": 1797191540,
+  "الممتاز": 1797191540,
+  "الخامسه": 1797191540,
+  "بدايه": 1797191510,
+  "منقوله عبر": 1797191510,
+  "عامر عبد": 1797191510,
+  "ارماندو مارادونا": 1797191510,
+  "الجوله الرابعه": 1797191497,
+  "المباراه": 1797191497,
+  "الرابعه": 1797191497
  },
  "match_glossary": {
-  "Dominic Calvert-Lewin": 1797093430.283478,
-  "Full Al-Shabab": 1797093926.2233152,
-  "Matías Fernández Barda": 1797094618.13226,
-  "Quentin Ndjantou": 1797099930.5720658,
-  "Paris Saint-Germain's": 1797094925.4823215,
   "Ferran Torres": 1797099930.5720658,
   "Mamelodi Sundowns": 1797105389.88867,
   "Intercontinental Cup": 1797105389.88867,
@@ -932,9 +927,9 @@
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
   "Lennart Karl": 1797182548.2324154,
-  "Manchester United": 1797190952.0565782,
+  "Manchester United": 1797191542.400663,
   "Johan Manzambi": 1797186486.3821802,
-  "Crystal Palace": 1797190952.0565782,
+  "Crystal Palace": 1797191542.400663,
   "Matheus Cunha": 1797184303.6190338,
   "Lisandro Martínez": 1797184303.6190338,
   "Wout Weghorst": 1797184926.6291623,
@@ -948,19 +943,21 @@
   "Premier League Matchday": 1797188503.3156629,
   "Khalil Al-Balushi": 1797188503.3156629,
   "Selhurst Park": 1797188503.3156629,
-  "Jean-Philippe Mateta": 1797191254.6691217,
+  "Jean-Philippe Mateta": 1797191542.400663,
   "Senne Lammens": 1797190348.2621186,
   "Seni Lammens": 1797190322.3994434,
   "Jérémie Pino": 1797190322.3994434,
   "Bryan Mbeumo": 1797190613.3563082,
-  "Dario Osorio": 1797190952.0565782,
+  "Dario Osorio": 1797191542.400663,
   "Bruno Fernandes": 1797190653.3175178,
-  "Dangerous Mbeumo": 1797190613.3563082
+  "Dangerous Mbeumo": 1797190613.3563082,
+  "Stadio Diego Armando": 1797191511.837595,
+  "Olympique Lyon": 1797191506.8514853,
+  "Olympique Marseille": 1797191506.8514853,
+  "Groupama Stadium": 1797191506.8514853,
+  "Jaouad Badda": 1797191506.8514853
  },
  "parent_en": {
-  "396333": "Inter draw with Torino  • Inter 1-1 Torino",
-  "396334": "Barella.",
-  "396335": "Lautaro Martínez assist  • Lautaro Martínez provided an assist.",
   "396336": "Rayan's attempt  • Rayan had a shot on goal.",
   "396337": "Brighton lead Everton 1-0",
   "396338": "Hinshelwood.",
@@ -1157,33 +1154,12 @@
   "396591": "Goal replay for Mateta • Goal replay for Jean-Philippe Mateta",
   "396592": "The relegation battle heats up  • Only two points separate the bottom side from 16th place.",
   "396593": "Mateta hits the post but flagged offside  • Mateta hit the post, but the flag was up for offside.",
-  "396594": "Mateta close to scoring"
+  "396594": "Mateta close to scoring",
+  "396595": "Olympique Lyon face Olympique Marseille in Ligue 1  • The match is underway at Groupama Stadium in round 14 of the French league, broadcast ",
+  "396596": "Napoli face Milan in Serie A clash  • Napoli play Milan at Stadio Diego Armando Maradona.",
+  "396597": "Crystal Palace 1-0 Manchester United at half-time  ⚽ Jean-Philippe Mateta scored, assisted by Dario Osorio."
  },
  "sent_recent": {
-  "396348": {
-   "msg_id": 19551,
-   "is_media": false,
-   "src_hash": "087f5f8cedf0",
-   "body_hash": "da0c664f3b69"
-  },
-  "396349": {
-   "msg_id": 19552,
-   "is_media": true,
-   "src_hash": "e2e4ab6368ea",
-   "body_hash": "229b5c125173"
-  },
-  "396350": {
-   "msg_id": 19553,
-   "is_media": true,
-   "src_hash": "3c075a58973a",
-   "body_hash": "6f1335bb66ad"
-  },
-  "396351": {
-   "msg_id": 19554,
-   "is_media": true,
-   "src_hash": "9157488df0af",
-   "body_hash": "5c1650b8c1c8"
-  },
   "396352": {
    "msg_id": 19555,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "420f87bf2733",
    "body_hash": "7d2324f95fe7"
+  },
+  "396595": {
+   "msg_id": 19769,
+   "is_media": true,
+   "src_hash": "0461a497c5e1",
+   "body_hash": "57edb17e44ae"
+  },
+  "396596": {
+   "msg_id": 19770,
+   "is_media": true,
+   "src_hash": "39094404182a",
+   "body_hash": "aaeb7c57f37a"
+  },
+  "396597": {
+   "msg_id": 19771,
+   "is_media": true,
+   "src_hash": "0ae4944eb5ac",
+   "body_hash": "3eb8c65da772"
+  },
+  "396598": {
+   "msg_id": 19772,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
