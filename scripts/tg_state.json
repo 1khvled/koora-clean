@@ -1,10 +1,6 @@
 {
- "offside": 396526,
+ "offside": 396529,
  "seen": [
-  "29fc08b3f6d4",
-  "91ad8e463190",
-  "6ea54f40c3a8",
-  "7e19a1da31d0",
   "s:738e7c72a72f",
   "cdac54ac87dc",
   "826138914806",
@@ -300,14 +296,16 @@
   "2e60b185944b",
   "e08ee0a69e21",
   "4ea1245e1766",
-  "5204466f6dbd"
+  "5204466f6dbd",
+  "d16c0e15f8c2",
+  "a94f31819ebb",
+  "23d988f3a90f",
+  "b5eb0b9fcd97"
  ],
  "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396284": 19491,
-  "396286": 19492,
   "396288": 19495,
   "396289": 19496,
   "396291": 19497,
@@ -505,7 +503,9 @@
   "396521": 19705,
   "396523": 19706,
   "396524": 19707,
-  "396526": 19708
+  "396526": 19708,
+  "396527": 19709,
+  "396528": 19710
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,59 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 34,
-   "fail": 22
+   "ok": 35,
+   "fail": 24
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
-   "fail": 38
+   "ok": 18,
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 36
+   "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 40
+   "fail": 41
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 7,
-   "fail": 45
+   "fail": 46
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 27,
-   "fail": 26
+   "fail": 27
   }
  },
  "unknown_ar_names": {
-  "بصناعه": 1797176268,
-  "اسييسست مووكييلي": 1797175884,
-  "اونين": 1797175884,
-  "اسييسست": 1797175884,
-  "مووكييلي": 1797175884,
-  "جيوفاني": 1797175875,
-  "الثالث تورينو": 1797175854,
-  "كادت تزوليس": 1797175825,
-  "تشكيله الفريقين": 1797184063,
-  "كوفنتري سيتي": 1797184010,
-  "تشكيله": 1797184063,
-  "الفريقين": 1797184063,
   "الرسميه": 1797184063,
   "كوفنتري": 1797184010,
   "كاد الرابع": 1797175809,
@@ -701,7 +689,7 @@
   "ناثانييل": 1797181359,
   "براون": 1797182258,
   "اسيسست كاررل": 1797181349,
-  "اسيسست": 1797181349,
+  "اسيسست": 1797184591,
   "كاررل": 1797181349,
   "ناثانييال برراون": 1797181339,
   "ناثانييال": 1797181339,
@@ -753,10 +741,21 @@
   "طريقه اعتراض": 1797184283,
   "البدلاء": 1797184283,
   "طريقه": 1797184283,
-  "اعتراض": 1797184283
+  "اعتراض": 1797184283,
+  "يتوج بكاس": 1797184618,
+  "العالم للناشيين": 1797184618,
+  "سنه قطر": 1797184618,
+  "بعد الفوز": 1797184618,
+  "علي المنتخب": 1797184618,
+  "وللمره الاولي": 1797184618,
+  "ادمم هلوتشييك": 1797184591,
+  "اسيسست ووتر": 1797184591,
+  "ثنااييه": 1797184591,
+  "هلوتشييك": 1797184591,
+  "هوفنهاايم": 1797184584,
+  "ميوونخ": 1797184584
  },
  "match_glossary": {
-  "Igor Thiago": 1797090437.620766,
   "Jayden Antony": 1797090715.5605497,
   "Keane Lewis-Potter": 1797094631.426198,
   "Fabian Rieder": 1797091634.3909376,
@@ -915,7 +914,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797182548.2324154,
+  "Bayern Munich": 1797184588.3671486,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -946,7 +945,7 @@
   "Johann Manzambi": 1797180795.5275912,
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797182798.155462,
-  "Adam Hložek": 1797182548.2324154,
+  "Adam Hložek": 1797184592.3094344,
   "Nathaniel Brown": 1797182548.2324154,
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
@@ -955,11 +954,10 @@
   "Johan Manzambi": 1797184057.7052505,
   "Crystal Palace": 1797184069.1978827,
   "Matheus Cunha": 1797184303.6190338,
-  "Lisandro Martínez": 1797184303.6190338
+  "Lisandro Martínez": 1797184303.6190338,
+  "Wout Weghorst": 1797184592.3094344
  },
  "parent_en": {
-  "396271": "Cristante assist  • Cristante provided an assist.",
-  "396272": "Donyell Malen's impressive season stats  • Donyell Malen has recorded 20 goals and 7 assists in 22 appearances across all competitions this ",
   "396274": "Roma concede second against Lazio",
   "396275": "Stunning goal from Matias Soule  • Matias Soule scored a sensational goal.",
   "396276": "VAR check underway  • VAR check underway.",
@@ -1157,21 +1155,11 @@
   "396519": "Aston Villa 3-0 Coventry City  ⚽ Nicolas Jackson scored, assisted by Johan Manzambi, in the 49th minute.",
   "396521": "Crystal Palace and Manchester United announce starting lineups",
   "396523": "Mohamed Salah mocks Fenerbahçe player's protest",
-  "396524": "Manchester United miss trio for upcoming fixture  • Matheus Cunha, Matthijs de Ligt, and Lisandro Martínez are out of the Manchester United "
+  "396524": "Manchester United miss trio for upcoming fixture  • Matheus Cunha, Matthijs de Ligt, and Lisandro Martínez are out of the Manchester United ",
+  "396527": "Hoffenheim take the lead against Bayern Munich  • Second goal for Hoffenheim against Bayern Munich [2-1].",
+  "396528": "Adam Hložek brace and Wout Weghorst assist  • Adam Hložek scored a brace, assisted by Wout Weghorst."
  },
  "sent_recent": {
-  "396284": {
-   "msg_id": 19491,
-   "is_media": true,
-   "src_hash": "46895d602278",
-   "body_hash": "af3d10812262"
-  },
-  "396286": {
-   "msg_id": 19492,
-   "is_media": true,
-   "src_hash": "fb893d30c6c5",
-   "body_hash": "66b221f6a4d6"
-  },
   "396288": {
    "msg_id": 19495,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396527": {
+   "msg_id": 19709,
+   "is_media": false,
+   "src_hash": "d16c0e15f8c2",
+   "body_hash": "a94f31819ebb"
+  },
+  "396528": {
+   "msg_id": 19710,
+   "is_media": false,
+   "src_hash": "23d988f3a90f",
+   "body_hash": "b5eb0b9fcd97"
   }
  },
  "daily_clubs": {
