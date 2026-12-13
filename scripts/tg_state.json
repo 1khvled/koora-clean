@@ -1,8 +1,6 @@
 {
- "offside": 396316,
+ "offside": 396317,
  "seen": [
-  "c2d2eaa710ae",
-  "9a175d091bd0",
   "1f27f2ac712c",
   "d6613c723fd1",
   "7dc8d2bde78e",
@@ -300,13 +298,14 @@
   "e873f3ac449e",
   "03d193245816",
   "d00c68712455",
-  "b941b168df63"
+  "b941b168df63",
+  "959099f18a21",
+  "24eef898cf63"
  ],
  "seo_msg": 19515,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396054": 19300,
   "396055": 19301,
   "396056": 19302,
   "396057": 19303,
@@ -505,7 +504,8 @@
   "396312": 19519,
   "396313": 19520,
   "396315": 19521,
-  "396316": 19522
+  "396316": 19522,
+  "396317": 19523
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 47,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "رامون": 1797110194,
-  "جول \r\n\r\nالتعادل": 1797110186,
   "كوومو": 1797110186,
   "انهاء رايع": 1797110528,
   "انهاء": 1797110528,
@@ -660,7 +658,7 @@
   "اسيسست": 1797163610,
   "كريستانتي": 1797163610,
   "التععاددل روومما": 1797163597,
-  "التععاددل": 1797168716,
+  "التععاددل": 1797169599,
   "روومما": 1797163597,
   "جميع البطولات": 1797164184,
   "البطولات": 1797164184,
@@ -713,7 +711,7 @@
   "بداعي": 1797167499,
   "التسلل": 1797167499,
   "ارنو دانجوما": 1797167496,
-  "دانجوما": 1797167496,
+  "دانجوما": 1797169599,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
   "التعادل": 1797168979,
@@ -753,7 +751,9 @@
   "ركله حره": 1797169283,
   "ررايعع": 1797169283,
   "ثابته": 1797169283,
-  "الثثانيي": 1797169276
+  "الثثانيي": 1797169276,
+  "ارنوت دانجوما": 1797169599,
+  "ارنوت": 1797169599
  },
  "match_glossary": {
   "Antoine Leogue Essomba": 1797004016.073649,
@@ -936,7 +936,7 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797169310.052376,
+  "Atlético Madrid": 1797169604.8421805,
   "Donyell Malen's": 1797164190.7567718,
   "Donyell Malen": 1797168712.567406,
   "Matias Soule": 1797164502.1478398,
@@ -947,7 +947,7 @@
   "Nottingham Forest": 1797166296.3425217,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
-  "Arnaut Danjuma": 1797167496.6485202,
+  "Arnaut Danjuma": 1797169604.8421805,
   "José Copete": 1797168471.2928083,
   "Umar Sadiq": 1797168717.016925,
   "Matia Zaccagni": 1797168712.567406,
@@ -958,7 +958,6 @@
   "Alejandro Grimaldo": 1797169336.392142
  },
  "parent_en": {
-  "396045": "Fermín delivers again  • Fermín comes through yet again.",
   "396046": "Second goal for Barcelona",
   "396048": "Barcelona 2-0 Mlaka  ⚽ Fermín López scored a second goal for Barcelona in the 23rd minute. 🎯 Gerard Martin assisted.",
   "396050": "Chelsea down to ten men  • Play continues with Chelsea playing a man down.",
@@ -1157,15 +1156,10 @@
   "396311": "Brilliant free-kick goal  • Scored a brilliant free-kick goal.",
   "396312": "Alejandro Grimaldo scores for Atlético Madrid  • ⚽️ Atlético Madrid 2-1 Valencia: Alejandro Grimaldo scored the second goal in the 34th minu",
   "396313": "Spaniard's fine finish  • The Spanish player placed it brilliantly.",
-  "396315": "Grimaldo's trademark celebration  • Alejandro Grimaldo celebrates in his usual style."
+  "396315": "Grimaldo's trademark celebration  • Alejandro Grimaldo celebrates in his usual style.",
+  "396317": "Valencia and Atlético Madrid draw  • Arnaut Danjuma scored as Valencia drew 2-2 with Atlético Madrid."
  },
  "sent_recent": {
-  "396054": {
-   "msg_id": 19300,
-   "is_media": true,
-   "src_hash": "f608b96a7422",
-   "body_hash": "85b06f62717e"
-  },
   "396055": {
    "msg_id": 19301,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396317": {
+   "msg_id": 19523,
+   "is_media": false,
+   "src_hash": "959099f18a21",
+   "body_hash": "24eef898cf63"
   }
  },
  "daily_clubs": {
