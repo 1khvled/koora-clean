@@ -1,9 +1,6 @@
 {
- "offside": 396513,
+ "offside": 396515,
  "seen": [
-  "65f53c9d71ef",
-  "d7a2028d00a6",
-  "6f078dd1a874",
   "dacc6e246657",
   "969acf8973d0",
   "5d94d4f94b15",
@@ -300,13 +297,15 @@
   "07c3a5a1a94e",
   "61b95dde0d32",
   "24296163fea9",
-  "1ce8d94de41c"
+  "1ce8d94de41c",
+  "9835079f741f",
+  "20bded31c31c",
+  "cdd5b08360e0"
  ],
  "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396275": 19483,
   "396276": 19484,
   "396277": 19485,
   "396278": 19486,
@@ -505,7 +504,8 @@
   "396508": 19698,
   "396511": 19699,
   "396512": 19700,
-  "396513": 19701
+  "396513": 19701,
+  "396515": 19702
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 24
+   "ok": 31,
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مطالبات بضربه": 1797174698,
-  "تايلر ادامز": 1797174698,
-  "عرقل ريكاردو": 1797174698,
-  "كالافيوري داخل": 1797174698,
-  "منطقه الجزاء": 1797174698,
   "مطالبات": 1797174698,
   "ليام ديلاب": 1797175213,
   "ديلاب": 1797175213,
@@ -753,7 +748,12 @@
   "يغادر": 1797183116,
   "نهايه المباراه": 1797183116,
   "بالنسبه لنا": 1797183116,
-  "الدقيقه": 1797183103
+  "الدقيقه": 1797183103,
+  "سبب مغادرته": 1797183420,
+  "تتفاقم اصابته": 1797183420,
+  "مغادرته": 1797183420,
+  "تتفاقم": 1797183420,
+  "اصابته": 1797183420
  },
  "match_glossary": {
   "Paris Saint-Germain": 1797105389.88867,
@@ -958,7 +958,6 @@
   "Johan Manzambi": 1797182798.155462
  },
  "parent_en": {
-  "396264": "Lazio 1-0 Roma  • Lazio scored the first goal against Roma to lead 1-0.",
   "396265": "Nooslians",
   "396266": "Atlético Madrid starting lineup announced  • Atlético Madrid release their official starting XI to face Valencia.",
   "396267": "Nuslin misses a golden chance  • Nuslin bizarrely misses the second.",
@@ -1157,15 +1156,10 @@
   "396508": "Half-time stalemate in the Bundesliga  • Hoffenheim 1-1 Bayern Munich • Adam Hložek scored a penalty for Hoffenheim. • Nathaniel Brown score",
   "396511": "Aston Villa lead Coventry City at the break  • Coventry City 0-2 Aston Villa • Nicolas Jackson scored, assisted by John McGinn. • Johan Manz",
   "396512": "Mohamed Salah substituted  • Mohamed Salah went off in the 64th minute.",
-  "396513": "Mohamed Salah leaves and our game is over"
+  "396513": "Mohamed Salah leaves and our game is over",
+  "396515": "Substituted to prevent his injury from getting worse"
  },
  "sent_recent": {
-  "396275": {
-   "msg_id": 19483,
-   "is_media": false,
-   "src_hash": "56b9b523ad07",
-   "body_hash": "f14e57499ea4"
-  },
   "396276": {
    "msg_id": 19484,
    "is_media": false,
@@ -2351,14 +2345,20 @@
   "396512": {
    "msg_id": 19700,
    "is_media": false,
-   "src_hash": "07c3a5a1a94e",
-   "body_hash": "61b95dde0d32"
+   "src_hash": "d38ec7cb8643",
+   "body_hash": "d3eaa5e69c2e"
   },
   "396513": {
    "msg_id": 19701,
    "is_media": true,
    "src_hash": "24296163fea9",
    "body_hash": "1ce8d94de41c"
+  },
+  "396515": {
+   "msg_id": 19702,
+   "is_media": false,
+   "src_hash": "20bded31c31c",
+   "body_hash": "cdd5b08360e0"
   }
  },
  "daily_clubs": {
