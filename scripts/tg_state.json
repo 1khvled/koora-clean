@@ -1,12 +1,6 @@
 {
- "offside": 396449,
+ "offside": 396455,
  "seen": [
-  "6cffdef60103",
-  "39d6bc17ecf4",
-  "d6abdd476347",
-  "69d4768e612b",
-  "59cf9dc1b9c6",
-  "8dd7f7fb53ee",
   "56b9b523ad07",
   "f14e57499ea4",
   "3e308f99eec9",
@@ -300,17 +294,18 @@
   "dc4751f00abc",
   "51127c972e21",
   "cb5e3124cc85",
-  "fcb7b5525c7e"
+  "fcb7b5525c7e",
+  "17e398da4232",
+  "b400863e36bd",
+  "d3af3db6c37c",
+  "6d92ff266b42",
+  "6c9d51b738a5",
+  "bbdda91ba98a"
  ],
  "seo_msg": 19640,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396214": 19424,
-  "396215": 19425,
-  "396217": 19426,
-  "396218": 19427,
-  "396219": 19430,
   "396220": 19431,
   "396221": 19432,
   "396222": 19433,
@@ -505,7 +500,12 @@
   "396446": 19643,
   "396447": 19644,
   "396448": 19645,
-  "396449": 19646
+  "396449": 19646,
+  "396450": 19647,
+  "396451": 19648,
+  "396453": 19649,
+  "396454": 19650,
+  "396455": 19651
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
+   "ok": 40,
    "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "وضعها": 1797169313,
-  "اليخاندرو غريمالدو": 1797174148,
-  "اليخاندرو": 1797169287,
-  "هددف ررايعع": 1797169283,
-  "ركله حره": 1797169283,
   "ررايعع": 1797169283,
   "ثابته": 1797169283,
   "الثثانيي": 1797172615,
@@ -710,7 +705,7 @@
   "بدايه المباراه": 1797179592,
   "حسن العيدروس": 1797178310,
   "اونانا يتصددي": 1797178323,
-  "اونانا": 1797178323,
+  "اونانا": 1797179813,
   "يتصددي": 1797178323,
   "للاول": 1797178323,
   "الملك": 1797178649,
@@ -753,10 +748,14 @@
   "عرقل ميسون": 1797179517,
   "داخل منطقه": 1797179517,
   "الجزاء وحصل": 1797179517,
-  "علي انذار": 1797179517
+  "علي انذار": 1797179517,
+  "عالمي الكاميروني": 1797179847,
+  "عالمي": 1797179847,
+  "الكاميروني": 1797179847,
+  "صدها اونانا": 1797179813,
+  "اونانا صدها": 1797179808
  },
  "match_glossary": {
-  "Premier League Matchday": 1797088006.6006489,
   "Issam Chaouali": 1797088006.6006489,
   "Craven Cottage": 1797088006.6006489,
   "Ahmed Abdo": 1797088006.6006489,
@@ -945,7 +944,7 @@
   "Viktoria Plzen": 1797177729.6709692,
   "Hull City": 1797177729.6709692,
   "Nordi Mukele": 1797177721.2779956,
-  "André Onana": 1797178323.9078436,
+  "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797179521.3639395,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
@@ -955,12 +954,10 @@
   "Legendary Mohamed Salah": 1797179089.4285898,
   "Abdullah Al-Ghamdi": 1797179589.0271502,
   "Coventry Building Society": 1797179589.0271502,
-  "Stefan Savić": 1797179521.3639395
+  "Stefan Savić": 1797179521.3639395,
+  "Vedat Muriqi": 1797179810.5217047
  },
  "parent_en": {
-  "396207": "Haaland close chance",
-  "396208": "How did he miss that, the Norwegian",
-  "396209": "Shocking miss  • A sitter was missed in bizarre fashion.",
   "396210": "Haaland squanders a crucial chance  • Haaland missed a valuable two-point opportunity.",
   "396211": "Manchester City 3-3 Chelsea  ⚽ Erling Haaland scored, assisted by Jérémy Doku. ⚽ Iliman Ndiaye scored, assisted by Elliot Anderson. ⚽ Levi C",
   "396212": "Maresca reaction to Haaland missed chance  • Maresca reacted after Erling Haaland missed a chance.",
@@ -1157,39 +1154,12 @@
   "396446": "Fenerbahçe awarded penalty against Trabzonspor  • Stefan Savić fouled Mason Greenwood in the box and received a yellow card.",
   "396447": "Penalty for Fenerbahçe",
   "396448": "Coventry City vs Aston Villa kicks off  • Premier League, Matchweek 15, broadcast on beIN SPORTS 1 with Abdullah Al-Ghamdi at Coventry Build",
-  "396449": "Hoffenheim face Bayern Munich in the Bundesliga  • Hoffenheim take on Bayern Munich in the 13th round of the Bundesliga."
+  "396449": "Hoffenheim face Bayern Munich in the Bundesliga  • Hoffenheim take on Bayern Munich in the 13th round of the Bundesliga.",
+  "396451": "Onana denies Muriqi penalty  • André Onana saved a penalty from Vedat Muriqi.",
+  "396453": "Onana makes a brilliant save  • André Onana made a crucial save.",
+  "396454": "Stunning performance from the Cameroonian  • A world-class display from the Cameroonian star."
  },
  "sent_recent": {
-  "396214": {
-   "msg_id": 19424,
-   "is_media": false,
-   "src_hash": "decc5984e3c7",
-   "body_hash": "854e1c25078a"
-  },
-  "396215": {
-   "msg_id": 19425,
-   "is_media": true,
-   "src_hash": "0d58a775eacb",
-   "body_hash": "668ffe640a3c"
-  },
-  "396217": {
-   "msg_id": 19426,
-   "is_media": true,
-   "src_hash": "7893656cc3d6",
-   "body_hash": "7a714f67e285"
-  },
-  "396218": {
-   "msg_id": 19427,
-   "is_media": true,
-   "src_hash": "196f30b21134",
-   "body_hash": "c4832c25eb2f"
-  },
-  "396219": {
-   "msg_id": 19430,
-   "is_media": true,
-   "src_hash": "603ff230f8c9",
-   "body_hash": "0745997a9be9"
-  },
   "396220": {
    "msg_id": 19431,
    "is_media": true,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "cb5e3124cc85",
    "body_hash": "fcb7b5525c7e"
+  },
+  "396450": {
+   "msg_id": 19647,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396451": {
+   "msg_id": 19648,
+   "is_media": false,
+   "src_hash": "17e398da4232",
+   "body_hash": "b400863e36bd"
+  },
+  "396453": {
+   "msg_id": 19649,
+   "is_media": true,
+   "src_hash": "d3af3db6c37c",
+   "body_hash": "6d92ff266b42"
+  },
+  "396454": {
+   "msg_id": 19650,
+   "is_media": true,
+   "src_hash": "6c9d51b738a5",
+   "body_hash": "bbdda91ba98a"
+  },
+  "396455": {
+   "msg_id": 19651,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
