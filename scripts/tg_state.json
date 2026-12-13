@@ -1,12 +1,6 @@
 {
- "offside": 396529,
+ "offside": 396532,
  "seen": [
-  "s:738e7c72a72f",
-  "cdac54ac87dc",
-  "826138914806",
-  "83f9883d8b50",
-  "ee080ac26782",
-  "55e356013d74",
   "c38b4d5e4666",
   "52cbc4825402",
   "06d8012e6769",
@@ -300,15 +294,18 @@
   "d16c0e15f8c2",
   "a94f31819ebb",
   "23d988f3a90f",
-  "b5eb0b9fcd97"
+  "b5eb0b9fcd97",
+  "f6276fc8e66e",
+  "fbfb1e736299",
+  "a680c65bcc9e",
+  "2f9e60e694b3",
+  "9b247d5b7325",
+  "61941af89230"
  ],
- "seo_msg": 19692,
+ "seo_msg": 19714,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396288": 19495,
-  "396289": 19496,
-  "396291": 19497,
   "396290": 19498,
   "396292": 19499,
   "396293": 19500,
@@ -505,7 +502,10 @@
   "396524": 19707,
   "396526": 19708,
   "396527": 19709,
-  "396528": 19710
+  "396528": 19710,
+  "396530": 19711,
+  "396531": 19712,
+  "396532": 19713
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 24
+   "ok": 30,
+   "fail": 21
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الرسميه": 1797184063,
-  "كوفنتري": 1797184010,
-  "كاد الرابع": 1797175809,
-  "الرابع": 1797176511,
   "تزولييس": 1797175809,
   "الثالث كامل": 1797175580,
   "تايلر": 1797176300,
@@ -572,7 +568,7 @@
   "بصناعه ميرلين": 1797176268,
   "الرسميه لمواجهه": 1797176262,
   "لمواجهه": 1797176262,
-  "هوفنهايم": 1797181699,
+  "هوفنهايم": 1797184885,
   "كوستولاس": 1797176232,
   "شارالامبوس كوستولاس": 1797176232,
   "شارالامبوس": 1797176232,
@@ -593,7 +589,7 @@
   "كوموتسو": 1797176794,
   "ضاع الخامس": 1797177109,
   "الخامس": 1797177109,
-  "الجوله الخامسه": 1797182793,
+  "الجوله الخامسه": 1797185016,
   "بعد سلسله": 1797177728,
   "انتصارا متتاليا": 1797177728,
   "امام فيكتوريا": 1797177728,
@@ -663,8 +659,8 @@
   "جون ماكجين": 1797180414,
   "اسيست": 1797183691,
   "ماكجين": 1797180414,
-  "ادم هلوزيك": 1797182546,
-  "هلوزيك": 1797180800,
+  "ادم هلوزيك": 1797184885,
+  "هلوزيك": 1797184885,
   "يوهان مانزامبي": 1797184010,
   "يوهان": 1797183691,
   "مانزامبي": 1797183691,
@@ -696,7 +692,7 @@
   "برراون": 1797181339,
   "جول\r\n\r\nالتععاددل": 1797181295,
   "التععاددل": 1797181295,
-  "اعاده": 1797181723,
+  "اعاده": 1797184930,
   "اعاده ركله": 1797181723,
   "الجزاء الضايعه": 1797181723,
   "الضايعه": 1797181723,
@@ -716,8 +712,8 @@
   "جول \r\n\r\nالثالث": 1797181575,
   "فيدات": 1797181949,
   "موريتشي": 1797181949,
-  "ارتشي براون": 1797182258,
-  "طرابزون سبور": 1797182258,
+  "ارتشي براون": 1797185016,
+  "طرابزون سبور": 1797185016,
   "طرابزون": 1797182258,
   "ارتشي": 1797182258,
   "نهايه": 1797183116,
@@ -726,7 +722,7 @@
   "المانيو": 1797182478,
   "معتذرا": 1797182478,
   "يغادر": 1797183116,
-  "نهايه المباراه": 1797183116,
+  "نهايه المباراه": 1797185016,
   "بالنسبه لنا": 1797183116,
   "الدقيقه": 1797183103,
   "سبب مغادرته": 1797183420,
@@ -753,10 +749,13 @@
   "ثنااييه": 1797184591,
   "هلوتشييك": 1797184591,
   "هوفنهاايم": 1797184584,
-  "ميوونخ": 1797184584
+  "ميوونخ": 1797184584,
+  "فيدات موريشي": 1797185016,
+  "فاوتر بيرخر": 1797184885,
+  "فاوتر": 1797184885,
+  "بيرخر": 1797184885
  },
  "match_glossary": {
-  "Jayden Antony": 1797090715.5605497,
   "Keane Lewis-Potter": 1797094631.426198,
   "Fabian Rieder": 1797091634.3909376,
   "Robin Fellhauer": 1797091634.3909376,
@@ -914,7 +913,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797184588.3671486,
+  "Bayern Munich": 1797184926.6291623,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -928,24 +927,24 @@
   "Hull City": 1797177729.6709692,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
-  "Mason Greenwood": 1797182303.7807796,
+  "Mason Greenwood": 1797185019.7958844,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
-  "Mohamed Salah": 1797184297.0479324,
-  "Ozan Tufan": 1797180987.7596607,
+  "Mohamed Salah": 1797185019.7958844,
+  "Ozan Tufan": 1797185019.7958844,
   "Mikel Arteta": 1797179101.5520136,
   "Legendary Mohamed Salah": 1797179089.4285898,
   "Abdullah Al-Ghamdi": 1797179589.0271502,
   "Coventry Building Society": 1797179589.0271502,
   "Stefan Savić": 1797179521.3639395,
-  "Vedat Muriqi": 1797181973.1425464,
+  "Vedat Muriqi": 1797185019.7958844,
   "Hasan Al-Eidaroos": 1797182542.2124977,
   "John McGinn": 1797182798.155462,
   "Nicolas Jackson": 1797184057.7052505,
   "Johann Manzambi": 1797180795.5275912,
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797182798.155462,
-  "Adam Hložek": 1797184592.3094344,
+  "Adam Hložek": 1797184926.6291623,
   "Nathaniel Brown": 1797182548.2324154,
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
@@ -955,12 +954,10 @@
   "Crystal Palace": 1797184069.1978827,
   "Matheus Cunha": 1797184303.6190338,
   "Lisandro Martínez": 1797184303.6190338,
-  "Wout Weghorst": 1797184592.3094344
+  "Wout Weghorst": 1797184926.6291623,
+  "Archie Brown": 1797185019.7958844
  },
  "parent_en": {
-  "396274": "Roma concede second against Lazio",
-  "396275": "Stunning goal from Matias Soule  • Matias Soule scored a sensational goal.",
-  "396276": "VAR check underway  • VAR check underway.",
   "396277": "Referee heads to the monitor",
   "396278": "Goal ruled out after VAR check  • The goal was disallowed following a VAR review.",
   "396279": "Roma manager Gian Piero Gasperini sent off",
@@ -1157,27 +1154,12 @@
   "396523": "Mohamed Salah mocks Fenerbahçe player's protest",
   "396524": "Manchester United miss trio for upcoming fixture  • Matheus Cunha, Matthijs de Ligt, and Lisandro Martínez are out of the Manchester United ",
   "396527": "Hoffenheim take the lead against Bayern Munich  • Second goal for Hoffenheim against Bayern Munich [2-1].",
-  "396528": "Adam Hložek brace and Wout Weghorst assist  • Adam Hložek scored a brace, assisted by Wout Weghorst."
+  "396528": "Adam Hložek brace and Wout Weghorst assist  • Adam Hložek scored a brace, assisted by Wout Weghorst.",
+  "396530": "Hoffenheim take the lead against Bayern Munich  • Adam Hložek scored the second goal for Hoffenheim against Bayern Munich, assisted by Wout ",
+  "396531": "Goal replay",
+  "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as"
  },
  "sent_recent": {
-  "396288": {
-   "msg_id": 19495,
-   "is_media": true,
-   "src_hash": "23e349b1309d",
-   "body_hash": "9e6c71b93476"
-  },
-  "396289": {
-   "msg_id": 19496,
-   "is_media": true,
-   "src_hash": "3a299bad116e",
-   "body_hash": "2417584b9b4f"
-  },
-  "396291": {
-   "msg_id": 19497,
-   "is_media": false,
-   "src_hash": "deda6c686f5f",
-   "body_hash": "1f54d45c8626"
-  },
   "396290": {
    "msg_id": 19498,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "23d988f3a90f",
    "body_hash": "b5eb0b9fcd97"
+  },
+  "396530": {
+   "msg_id": 19711,
+   "is_media": true,
+   "src_hash": "f6276fc8e66e",
+   "body_hash": "fbfb1e736299"
+  },
+  "396531": {
+   "msg_id": 19712,
+   "is_media": true,
+   "src_hash": "a680c65bcc9e",
+   "body_hash": "2f9e60e694b3"
+  },
+  "396532": {
+   "msg_id": 19713,
+   "is_media": true,
+   "src_hash": "9b247d5b7325",
+   "body_hash": "61941af89230"
   }
  },
  "daily_clubs": {
