@@ -1,8 +1,6 @@
 {
- "offside": 396561,
+ "offside": 396562,
  "seen": [
-  "3e9fef8ba344",
-  "b53b45e33c96",
   "e3ff71f76861",
   "bffa09b115ab",
   "54418d560489",
@@ -300,13 +298,14 @@
   "80f75c9ca1e7",
   "f22631deeefb",
   "e69c434d7268",
-  "222e6c4633ff"
+  "222e6c4633ff",
+  "849b67d721a0",
+  "4edda33cf235"
  ],
  "seo_msg": 19736,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396313": 19520,
   "396315": 19521,
   "396316": 19522,
   "396317": 19523,
@@ -505,7 +504,8 @@
   "396558": 19732,
   "396559": 19733,
   "396560": 19734,
-  "396561": 19735
+  "396561": 19735,
+  "396562": 19738
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
+   "ok": 37,
    "fail": 23
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "امام هال": 1797177728,
-  "سلسله": 1797177728,
-  "انتصارا": 1797177728,
   "لوك اونين": 1797177703,
   "بدايه المباراه": 1797179592,
   "حسن العيدروس": 1797182478,
@@ -753,7 +750,10 @@
   "بوينديا": 1797186379,
   "جاكسون بكره": 1797186698,
   "هدفا هذا": 1797186689,
-  "لنيكولاس": 1797186689
+  "لنيكولاس": 1797186689,
+  "وكوفنتري سيتي": 1797186997,
+  "مباراه": 1797186997,
+  "وكوفنتري": 1797186997
  },
  "match_glossary": {
   "Riyadh Derby": 1797091608.2041826,
@@ -790,7 +790,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797186486.3821802,
+  "Coventry City": 1797187195.7954547,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -822,7 +822,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797186486.3821802,
+  "Aston Villa": 1797187195.7954547,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -958,7 +958,6 @@
   "Emiliano Buendia": 1797186433.9638133
  },
  "parent_en": {
-  "396301": "An own goal is awarded against Copete  • Copete scored an own goal.",
   "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against",
   "396304": "Ndicka misses equalizer  • Ndicka misses a chance to equalize.",
   "396305": "Lazio 2-1 Roma  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Matia Zaccagni scored a penalty. ⚽ Donyell Malen scored, assisted by ",
@@ -1157,15 +1156,10 @@
   "396557": "Nicolas Jackson hits a hat-trick • Nicolas Jackson scored a hat-trick.",
   "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • ",
   "396559": "Nicolas Jackson hits hat-trick to reach 15 goals for the season  • Nicolas Jackson scored a hat-trick to reach 15 goals for the season.",
-  "396560": "Jackson closes in on the matchball  • Nicolas Jackson chases his hat-trick."
+  "396560": "Jackson closes in on the matchball  • Nicolas Jackson chases his hat-trick.",
+  "396562": "Aston Villa thrash Coventry City 6-0"
  },
  "sent_recent": {
-  "396313": {
-   "msg_id": 19520,
-   "is_media": true,
-   "src_hash": "e873f3ac449e",
-   "body_hash": "03d193245816"
-  },
   "396315": {
    "msg_id": 19521,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396562": {
+   "msg_id": 19738,
+   "is_media": true,
+   "src_hash": "849b67d721a0",
+   "body_hash": "4edda33cf235"
   }
  },
  "daily_clubs": {
