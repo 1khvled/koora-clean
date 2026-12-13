@@ -1,14 +1,6 @@
 {
- "offside": 396440,
+ "offside": 396444,
  "seen": [
-  "fe780420b1d2",
-  "9da95dd239cb",
-  "3eb75b63d905",
-  "28deb5a44ce4",
-  "bfc5e9507606",
-  "e4be72b33ffc",
-  "34e27cbf09bb",
-  "cfeebafc0588",
   "07265087cec7",
   "7decd9b7e526",
   "1c57b12e7596",
@@ -300,16 +292,20 @@
   "a49dcb790c39",
   "521f4456a5ff",
   "0f3e3c35f22b",
-  "11bcce032156"
+  "11bcce032156",
+  "7290ba54d3eb",
+  "e1ed9779a50d",
+  "f2d2fc7eb490",
+  "4c171f422315",
+  "84f71cd53b85",
+  "5453ea33995e",
+  "8988e24e10e4",
+  "842831ece3fd"
  ],
- "seo_msg": 19616,
+ "seo_msg": 19640,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396205": 19415,
-  "396206": 19416,
-  "396207": 19417,
-  "396208": 19418,
   "396209": 19419,
   "396210": 19420,
   "396211": 19421,
@@ -505,7 +501,11 @@
   "396437": 19632,
   "396438": 19633,
   "396439": 19634,
-  "396440": 19635
+  "396440": 19635,
+  "396441": 19636,
+  "396442": 19637,
+  "396443": 19638,
+  "396444": 19639
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
+   "ok": 41,
    "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,25 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بداعي": 1797167499,
-  "التسلل": 1797167499,
-  "ارنو دانجوما": 1797169898,
-  "دانجوما": 1797169898,
-  "لولي يضيع": 1797167786,
-  "التعادل لروما": 1797167786,
-  "التعادل": 1797177105,
-  "لروما": 1797167786,
-  "كارددوسو": 1797168421,
-  "الاعاده": 1797168474,
-  "كوبيتي": 1797168430,
-  "خوسيه كوبيتي": 1797174148,
-  "خوسيه": 1797168430,
-  "يحتسب علي": 1797168425,
-  "كوبيتي هدفا": 1797168425,
-  "يحتسب": 1797168425,
-  "عكسيا": 1797168425,
-  "عمر صادق": 1797174148,
-  "اسيست ريوخا": 1797168716,
   "ريوخا": 1797168979,
   "نهايه المباراه": 1797177703,
   "ماتيا زاكاني": 1797168707,
@@ -753,11 +734,28 @@
   "اوزان توفان": 1797178618,
   "اوزان": 1797178618,
   "توفان": 1797178618,
-  "بعد خطا": 1797178592
+  "بعد خطا": 1797178592,
+  "يدخل قايمه": 1797179097,
+  "اكثر المدربين": 1797179097,
+  "فوزا بالمباريات": 1797179097,
+  "تاريخ البريميرليغ": 1797179097,
+  "قايمه": 1797179097,
+  "المدربين": 1797179097,
+  "الذهب الذي": 1797179092,
+  "والملك الذي": 1797179092,
+  "اختلاف السنوات": 1797179092,
+  "الذهب": 1797179092,
+  "والملك": 1797179092,
+  "يتنازل": 1797179092,
+  "الاسطوره": 1797178905,
+  "يستمتع بمشاهده": 1797178896,
+  "الكره وهي": 1797178896,
+  "تعانق الشباك": 1797178896,
+  "يستمتع": 1797178896,
+  "بمشاهده": 1797178896,
+  "الكره": 1797178896
  },
  "match_glossary": {
-  "Fabio Silva": 1797087726.6854043,
-  "Borussia Dortmund's": 1797088290.7603295,
   "Matias Fernández-Pardo": 1797091589.1992846,
   "Jacob Murphy": 1797094618.13226,
   "The Magpies": 1797088031.7433975,
@@ -954,14 +952,12 @@
   "Mason Greenwood": 1797178323.9078436,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
-  "Mohamed Salah": 1797178645.8662124,
-  "Ozan Tufan": 1797178645.8662124
+  "Mohamed Salah": 1797179089.4285898,
+  "Ozan Tufan": 1797178645.8662124,
+  "Mikel Arteta": 1797179101.5520136,
+  "Legendary Mohamed Salah": 1797179089.4285898
  },
  "parent_en": {
-  "396197": "Martinez save",
-  "396198": "Haaland misses a chance",
-  "396199": "Defensive clearance denies the chance  • The defense cleared the ball to stop the chance.",
-  "396201": "Fermín López man of the match",
   "396202": "Fast tempo in the closing stages  • Fast-paced tempo in the final minutes.",
   "396203": "Doku shot straight at the keeper  • Doku fired a routine shot straight into the goalkeeper's hands.",
   "396204": "Doku shot",
@@ -1157,33 +1153,13 @@
   "396437": "First goal Trabzonspor vs Fenerbahçe",
   "396438": "Ederson error gifts goal  • Ederson made a costly mistake leading to a brilliant goal.",
   "396439": "Mohamed Salah stuns Trabzonspor 1-0 over Fenerbahçe  ⚽ Mohamed Salah scored a 10th‑minute goal, assisted by Ozan Tufan.",
-  "396440": "Goal replay of the King"
+  "396440": "Goal replay of the King",
+  "396441": "Ederson watches on  • Ederson watches as the ball hits the back of the net.",
+  "396442": "Legendary Mohamed Salah goal footage  • The full goal scored by the legend Mohamed Salah.",
+  "396443": "Timeless greatness from the king",
+  "396444": "Mikel Arteta enters top 10 Premier League win list  • Mikel Arteta has broken into the top 10 managers with the most wins in Premier League "
  },
  "sent_recent": {
-  "396205": {
-   "msg_id": 19415,
-   "is_media": false,
-   "src_hash": "54dbd00203a7",
-   "body_hash": "3e13edd574b5"
-  },
-  "396206": {
-   "msg_id": 19416,
-   "is_media": false,
-   "src_hash": "21cd8e205baf",
-   "body_hash": "5349f4ac75f1"
-  },
-  "396207": {
-   "msg_id": 19417,
-   "is_media": false,
-   "src_hash": "653f5e46840e",
-   "body_hash": "a39948da28c0"
-  },
-  "396208": {
-   "msg_id": 19418,
-   "is_media": false,
-   "src_hash": "a08d1e76b2ce",
-   "body_hash": "45e0fa768e04"
-  },
   "396209": {
    "msg_id": 19419,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "0f3e3c35f22b",
    "body_hash": "11bcce032156"
+  },
+  "396441": {
+   "msg_id": 19636,
+   "is_media": true,
+   "src_hash": "7290ba54d3eb",
+   "body_hash": "e1ed9779a50d"
+  },
+  "396442": {
+   "msg_id": 19637,
+   "is_media": true,
+   "src_hash": "f2d2fc7eb490",
+   "body_hash": "4c171f422315"
+  },
+  "396443": {
+   "msg_id": 19638,
+   "is_media": true,
+   "src_hash": "84f71cd53b85",
+   "body_hash": "5453ea33995e"
+  },
+  "396444": {
+   "msg_id": 19639,
+   "is_media": true,
+   "src_hash": "8988e24e10e4",
+   "body_hash": "842831ece3fd"
   }
  },
  "daily_clubs": {
