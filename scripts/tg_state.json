@@ -1,18 +1,6 @@
 {
- "offside": 396379,
+ "offside": 396388,
  "seen": [
-  "8e2090ad94d8",
-  "54dbd00203a7",
-  "3e13edd574b5",
-  "21cd8e205baf",
-  "5349f4ac75f1",
-  "653f5e46840e",
-  "a39948da28c0",
-  "a08d1e76b2ce",
-  "45e0fa768e04",
-  "a59c1c7696bc",
-  "c970eabe22d9",
-  "f5aca9e611a1",
   "e55e54a5a3ea",
   "978d092d37cf",
   "a9ed8b7cb76a",
@@ -300,20 +288,24 @@
   "020f07ff42ec",
   "c90a4dc7db6d",
   "16cc04b76faa",
-  "fa2efcab3fab"
+  "fa2efcab3fab",
+  "469d506ba7d3",
+  "1a8a15bf79e3",
+  "157721b89047",
+  "23f6f0efe2fd",
+  "s:1bc321444b89",
+  "s:75006e929210",
+  "9ebd31db3797",
+  "8092ce0d8b5e",
+  "5201fc621c7f",
+  "59105d915a09",
+  "31a62302a7a5",
+  "11f3f184c356"
  ],
- "seo_msg": 19563,
+ "seo_msg": 19588,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396112": 19357,
-  "396113": 19358,
-  "396114": 19359,
-  "396115": 19362,
-  "396116": 19363,
-  "396117": 19364,
-  "396118": 19365,
-  "396119": 19366,
   "396120": 19367,
   "396121": 19368,
   "396122": 19369,
@@ -505,7 +497,15 @@
   "396375": 19576,
   "396376": 19577,
   "396365": 19578,
-  "396378": 19579
+  "396378": 19579,
+  "396380": 19580,
+  "396382": 19581,
+  "396383": 19582,
+  "396384": 19583,
+  "396385": 19584,
+  "396386": 19585,
+  "396387": 19586,
+  "396388": 19587
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
-   "fail": 17
+   "ok": 37,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 21,
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الرسميه": 1797174166,
-  "ديربي": 1797161791,
-  "للتذكير بترتيب": 1797159691,
-  "الكالتشيو هذا": 1797159691,
-  "بدء ديربي": 1797159691,
-  "للتذكير": 1797159691,
-  "بترتيب": 1797159691,
-  "الكالتشيو": 1797159691,
-  "ندم بعد": 1797160307,
-  "عبور فتره": 1797160307,
-  "الانتقالات الصيفيه": 1797160307,
   "خوان لابورتا": 1797160307,
   "اعتبره ندما": 1797160307,
   "لاني اعتقد": 1797160307,
@@ -636,11 +625,11 @@
   "بدايه": 1797174411,
   "المباراه": 1797167215,
   "رووما\r\n\r\nزاكانيي": 1797167518,
-  "علامه الجزاء": 1797171140,
+  "علامه الجزاء": 1797174762,
   "رووما": 1797167518,
   "زاكانيي": 1797167518,
-  "علامه": 1797171140,
-  "الجزاء": 1797171140,
+  "علامه": 1797174762,
+  "الجزاء": 1797174762,
   "بداعي التسلل": 1797167499,
   "بداعي": 1797167499,
   "التسلل": 1797167499,
@@ -648,7 +637,7 @@
   "دانجوما": 1797169898,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
-  "التعادل": 1797173569,
+  "التعادل": 1797174710,
   "لروما": 1797167786,
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
@@ -753,11 +742,20 @@
   "البريميرليغ بالتتابع": 1797174411,
   "لمباريات": 1797174411,
   "البريميرليغ": 1797174411,
-  "بالتتابع": 1797174411
+  "بالتتابع": 1797174411,
+  "بعد العوده": 1797174718,
+  "لتقنيه الفيديو": 1797174718,
+  "العوده": 1797174718,
+  "لتقنيه": 1797174718,
+  "الفيديو": 1797174718,
+  "مطالبات بضربه": 1797174698,
+  "تايلر ادامز": 1797174698,
+  "عرقل ريكاردو": 1797174698,
+  "كالافيوري داخل": 1797174698,
+  "منطقه الجزاء": 1797174698,
+  "مطالبات": 1797174698
  },
  "match_glossary": {
-  "Al-Abeddi": 1797013627.7968183,
-  "Edouard Mendy": 1797015688.090944,
   "Feras Al-Buraikan": 1797015386.3498595,
   "Ziad Al-Juhani": 1797015386.3498595,
   "Youssef En-Nesyri": 1797017509.0568476,
@@ -955,15 +953,11 @@
   "Marc Pubill": 1797174130.5583837,
   "Nicolò Barella": 1797174407.6154263,
   "Chi Adams": 1797174407.6154263,
-  "Gvidis Genetis": 1797174407.6154263
+  "Gvidis Genetis": 1797174407.6154263,
+  "Tyler Adams": 1797174705.7195513,
+  "Riccardo Calafiori": 1797174705.7195513
  },
  "parent_en": {
-  "396104": "Brilliant solo effort by Anderson • Anderson produced a sensational individual piece of play.",
-  "396105": "Manchester City double lead against Chelsea  • 62nd minute: Iliman Ndiaye scored the second goal for Manchester City against Chelsea, assist",
-  "396106": "Manchester City's second goal against Chelsea",
-  "396107": "Missed chance hits the crossbar",
-  "396108": "Malaga miss early chance  • Malaga missed a golden chance to open the scoring.",
-  "396110": "Goal replays",
   "396111": "Jordan Henderson incoming  • Jordan Henderson is on his way.",
   "396112": "Welbeck subbed off  • Welbeck came off and Henderson came on.",
   "396113": "Maresca's joy  • Maresca celebrated",
@@ -1157,57 +1151,15 @@
   "396375": "Atlético Madrid 2-2 Valencia  ⚽ José Copete scored an own goal. ⚽ Alejandro Grimaldo scored. ⚽ Oumar Sacko scored, assisted by Luis Rioja. ⚽",
   "396376": "Official lineups for Fenerbahçe vs Trabzonspor  • The starting XIs have been confirmed for the Fenerbahçe vs Trabzonspor clash.",
   "396365": "Half-time: Inter Milan 1-2 Torino  ⚽ Inter Milan 1-2 Torino ⚽ Nicolò Barella scored, assisted by Lautaro Martínez. ⚽ Chi Adams scored, assis",
-  "396378": "Second half underway across the Premier League  • The second half has kicked off in the ongoing Premier League fixtures."
+  "396378": "Second half underway across the Premier League  • The second half has kicked off in the ongoing Premier League fixtures.",
+  "396380": "Penalty appeal waved away for Arsenal  • Tyler Adams brought down Riccardo Calafiori inside the penalty area.",
+  "396382": "Inter draw  • Inter drew.",
+  "396383": "Lautaro",
+  "396384": "Arsenal penalty awarded following VAR check",
+  "396386": "Arsenal double their lead against Bournemouth  • Martin Ødegaard scored the second goal for Arsenal against Bournemouth from the penalty spo",
+  "396387": "Arsenal retake the lead against Bournemouth  ⚽ Martin Ødegaard scored the second goal for Arsenal from a penalty in the 52nd minute, making "
  },
  "sent_recent": {
-  "396112": {
-   "msg_id": 19357,
-   "is_media": false,
-   "src_hash": "93e977bc74f1",
-   "body_hash": "1d60ec65e6e9"
-  },
-  "396113": {
-   "msg_id": 19358,
-   "is_media": true,
-   "src_hash": "b9efde3fc2bb",
-   "body_hash": "6143fcc944e9"
-  },
-  "396114": {
-   "msg_id": 19359,
-   "is_media": false,
-   "src_hash": "c3cfe2f938d5",
-   "body_hash": "f0c88a01b295"
-  },
-  "396115": {
-   "msg_id": 19362,
-   "is_media": false,
-   "src_hash": "b525816774ac",
-   "body_hash": "4a21c7c074db"
-  },
-  "396116": {
-   "msg_id": 19363,
-   "is_media": false,
-   "src_hash": "15773ed88454",
-   "body_hash": "784c1520247f"
-  },
-  "396117": {
-   "msg_id": 19364,
-   "is_media": true,
-   "src_hash": "5866728f8c78",
-   "body_hash": "432f25b179e4"
-  },
-  "396118": {
-   "msg_id": 19365,
-   "is_media": false,
-   "src_hash": "c63cc36cdc8e",
-   "body_hash": "b9fedf17bf9f"
-  },
-  "396119": {
-   "msg_id": 19366,
-   "is_media": false,
-   "src_hash": "6c7b46a170ac",
-   "body_hash": "1ac99099cf2b"
-  },
   "396120": {
    "msg_id": 19367,
    "is_media": true,
@@ -2359,6 +2311,54 @@
    "is_media": false,
    "src_hash": "16cc04b76faa",
    "body_hash": "fa2efcab3fab"
+  },
+  "396380": {
+   "msg_id": 19580,
+   "is_media": false,
+   "src_hash": "469d506ba7d3",
+   "body_hash": "1a8a15bf79e3"
+  },
+  "396382": {
+   "msg_id": 19581,
+   "is_media": false,
+   "src_hash": "157721b89047",
+   "body_hash": "23f6f0efe2fd"
+  },
+  "396383": {
+   "msg_id": 19582,
+   "is_media": false,
+   "src_hash": "s:1bc321444b89",
+   "body_hash": "s:75006e929210"
+  },
+  "396384": {
+   "msg_id": 19583,
+   "is_media": false,
+   "src_hash": "9ebd31db3797",
+   "body_hash": "8092ce0d8b5e"
+  },
+  "396385": {
+   "msg_id": 19584,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396386": {
+   "msg_id": 19585,
+   "is_media": false,
+   "src_hash": "5201fc621c7f",
+   "body_hash": "59105d915a09"
+  },
+  "396387": {
+   "msg_id": 19586,
+   "is_media": true,
+   "src_hash": "31a62302a7a5",
+   "body_hash": "11f3f184c356"
+  },
+  "396388": {
+   "msg_id": 19587,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
