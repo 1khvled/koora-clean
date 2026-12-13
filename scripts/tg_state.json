@@ -1,16 +1,6 @@
 {
- "offside": 396434,
+ "offside": 396440,
  "seen": [
-  "b2a8f389ed9c",
-  "a574f8f35154",
-  "9f64a62cddcc",
-  "96d9fd1406f5",
-  "27355893291b",
-  "9e73bf28c243",
-  "58f4046cc76f",
-  "ee9564c0b445",
-  "1dca15b66db0",
-  "77489e5104fc",
   "fe780420b1d2",
   "9da95dd239cb",
   "3eb75b63d905",
@@ -300,17 +290,22 @@
   "8a16f7576825",
   "58f8888c4e84",
   "21b7a8d79105",
-  "99a703b87f89"
+  "99a703b87f89",
+  "s:272672adb313",
+  "s:b0cb27789417",
+  "917979f3a6c2",
+  "e3d2586e460a",
+  "7253e31d1fdb",
+  "b3d900a9e6fd",
+  "a49dcb790c39",
+  "521f4456a5ff",
+  "0f3e3c35f22b",
+  "11bcce032156"
  ],
  "seo_msg": 19616,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396199": 19410,
-  "396201": 19411,
-  "396202": 19412,
-  "396203": 19413,
-  "396204": 19414,
   "396205": 19415,
   "396206": 19416,
   "396207": 19417,
@@ -505,7 +500,12 @@
   "396431": 19627,
   "396432": 19628,
   "396433": 19629,
-  "396434": 19630
+  "396434": 19630,
+  "396436": 19631,
+  "396437": 19632,
+  "396438": 19633,
+  "396439": 19634,
+  "396440": 19635
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 18
+   "ok": 37,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
-   "fail": 35
+   "ok": 21,
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "رووما": 1797167518,
-  "زاكانيي": 1797167518,
-  "علامه": 1797174762,
-  "الجزاء": 1797174762,
-  "بداعي التسلل": 1797167499,
   "بداعي": 1797167499,
   "التسلل": 1797167499,
   "ارنو دانجوما": 1797169898,
@@ -648,7 +643,7 @@
   "الثثانيي تورينو": 1797172615,
   "تزوليس يضيع": 1797172585,
   "انفراد": 1797172577,
-  "اعادات": 1797172914,
+  "اعادات": 1797178649,
   "نوتنجهام": 1797173612,
   "دان ندوي": 1797175213,
   "نهايه": 1797177392,
@@ -661,8 +656,8 @@
   "جول \r\n\r\nالتعادل": 1797175880,
   "الفوورسست": 1797173521,
   "غفيداس غينيتيس": 1797177439,
-  "طرابزون سبور": 1797178310,
-  "طرابزون": 1797174166,
+  "طرابزون سبور": 1797178618,
+  "طرابزون": 1797178618,
   "هوغو دورو": 1797174129,
   "بعد تدخل": 1797174129,
   "علي مارك": 1797174129,
@@ -753,11 +748,14 @@
   "اونانا يتصددي": 1797178323,
   "اونانا": 1797178323,
   "يتصددي": 1797178323,
-  "للاول": 1797178323
+  "للاول": 1797178323,
+  "الملك": 1797178649,
+  "اوزان توفان": 1797178618,
+  "اوزان": 1797178618,
+  "توفان": 1797178618,
+  "بعد خطا": 1797178592
  },
  "match_glossary": {
-  "Al-Shabab": 1797099061.0440915,
-  "Abdallah Gomaa Bah": 1797087146.2317874,
   "Fabio Silva": 1797087726.6854043,
   "Borussia Dortmund's": 1797088290.7603295,
   "Matias Fernández-Pardo": 1797091589.1992846,
@@ -955,14 +953,11 @@
   "André Onana": 1797178323.9078436,
   "Mason Greenwood": 1797178323.9078436,
   "Turkish Super Lig": 1797178319.9247282,
-  "Chobani Stadium": 1797178319.9247282
+  "Chobani Stadium": 1797178319.9247282,
+  "Mohamed Salah": 1797178645.8662124,
+  "Ozan Tufan": 1797178645.8662124
  },
  "parent_en": {
-  "396192": "Barcelona thrash Málaga 6-0  • Fermín López scored, assisted by Raphinha. • Fermín López scored, assisted by Gerard Martín. • Raphinha score",
-  "396194": "Ndiaye almost grabs fourth  • Ndiaye came close to adding a fourth.",
-  "396195": "Brilliant save by Emiliano  • Emiliano pulled off a stunning save.",
-  "396193": "Chavarría booked  • Chavarría was shown a yellow card.",
-  "396196": "Incredible 95th-minute save",
   "396197": "Martinez save",
   "396198": "Haaland misses a chance",
   "396199": "Defensive clearance denies the chance  • The defense cleared the ball to stop the chance.",
@@ -1157,39 +1152,14 @@
   "396431": "Sunderland 2-2 Nottingham Forest  ⚽ Wilson Isidor scored, assisted by Trai Hume. ⚽ Luke O'Nien scored, assisted by Nordi Mukele. ⚽ Dan Ndoye",
   "396432": "Bournemouth winless in 4 after 11-match winning streak  • They lost 1-4 to Arsenal. • They lost 2-3 to Viktoria Plzen. • They lost 0-2 to Hu",
   "396433": "Fenerbahçe vs Trabzonspor kicks off  • Turkish Super Lig, Matchday 15, at the Chobani Stadium. • Broadcast on beIN SPORTS 6 with commentary ",
-  "396434": "Onana denies Greenwood opener  • André Onana makes a crucial save to stop Mason Greenwood from scoring the first goal."
+  "396434": "Onana denies Greenwood opener  • André Onana makes a crucial save to stop Mason Greenwood from scoring the first goal.",
+  "396436": "Salah",
+  "396437": "First goal Trabzonspor vs Fenerbahçe",
+  "396438": "Ederson error gifts goal  • Ederson made a costly mistake leading to a brilliant goal.",
+  "396439": "Mohamed Salah stuns Trabzonspor 1-0 over Fenerbahçe  ⚽ Mohamed Salah scored a 10th‑minute goal, assisted by Ozan Tufan.",
+  "396440": "Goal replay of the King"
  },
  "sent_recent": {
-  "396199": {
-   "msg_id": 19410,
-   "is_media": false,
-   "src_hash": "96a13152d915",
-   "body_hash": "4e438a00c34b"
-  },
-  "396201": {
-   "msg_id": 19411,
-   "is_media": true,
-   "src_hash": "08bde2b1d484",
-   "body_hash": "4aeeaa4c8422"
-  },
-  "396202": {
-   "msg_id": 19412,
-   "is_media": false,
-   "src_hash": "8a7af24628fd",
-   "body_hash": "9be23870ef82"
-  },
-  "396203": {
-   "msg_id": 19413,
-   "is_media": false,
-   "src_hash": "4368fd233195",
-   "body_hash": "904983b7c188"
-  },
-  "396204": {
-   "msg_id": 19414,
-   "is_media": true,
-   "src_hash": "19b44bddc8d8",
-   "body_hash": "8e2090ad94d8"
-  },
   "396205": {
    "msg_id": 19415,
    "is_media": false,
@@ -2359,6 +2329,36 @@
    "is_media": false,
    "src_hash": "21b7a8d79105",
    "body_hash": "99a703b87f89"
+  },
+  "396436": {
+   "msg_id": 19631,
+   "is_media": false,
+   "src_hash": "s:272672adb313",
+   "body_hash": "s:b0cb27789417"
+  },
+  "396437": {
+   "msg_id": 19632,
+   "is_media": false,
+   "src_hash": "917979f3a6c2",
+   "body_hash": "e3d2586e460a"
+  },
+  "396438": {
+   "msg_id": 19633,
+   "is_media": false,
+   "src_hash": "7253e31d1fdb",
+   "body_hash": "b3d900a9e6fd"
+  },
+  "396439": {
+   "msg_id": 19634,
+   "is_media": true,
+   "src_hash": "a49dcb790c39",
+   "body_hash": "521f4456a5ff"
+  },
+  "396440": {
+   "msg_id": 19635,
+   "is_media": true,
+   "src_hash": "0f3e3c35f22b",
+   "body_hash": "11bcce032156"
   }
  },
  "daily_clubs": {
