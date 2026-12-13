@@ -1,14 +1,6 @@
 {
- "offside": 396300,
+ "offside": 396303,
  "seen": [
-  "4becbff576c9",
-  "e55d15c3cc7b",
-  "adbd047159f5",
-  "6e8c17e3ac11",
-  "9fcc567d3273",
-  "e52b5157825b",
-  "4d3cce836177",
-  "c7826307ac74",
   "fd2dabcc194a",
   "faf94ba1bdc3",
   "0fd14ebeb2cb",
@@ -300,19 +292,20 @@
   "cb241aca9d95",
   "1f54d45c8626",
   "11b3c8d1935a",
-  "a577289e7940"
+  "a577289e7940",
+  "ea43bbbbe63f",
+  "6bde0de2928c",
+  "e9b3524aba81",
+  "s:e782f35b1954",
+  "ece5c52d2d53",
+  "15df0b28fdfd",
+  "f61626e3ff21",
+  "560481ac8d33"
  ],
  "seo_msg": 19493,
  "last_promo": 1797165989.555132,
- "post_retry": {
-  "396299": 1,
-  "396300": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "396034": 19282,
-  "396035": 19283,
-  "396038": 19286,
-  "396039": 19287,
   "396040": 19288,
   "396041": 19289,
   "396043": 19290,
@@ -508,7 +501,11 @@
   "396294": 19501,
   "396295": 19502,
   "396296": 19503,
-  "396297": 19504
+  "396297": 19504,
+  "396299": 19505,
+  "396300": 19506,
+  "396301": 19507,
+  "396302": 19508
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -516,55 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
-   "fail": 11
+   "ok": 46,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 21,
-   "fail": 30
+   "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 47
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 25,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 46
+   "fail": 47
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 30
+   "fail": 31
   }
  },
  "unknown_ar_names": {
-  "والذي بلغ": 1797106007,
-  "غابرييل": 1797106007,
-  "معادله عدد": 1797106599,
-  "هدفا حتي": 1797106599,
-  "شهر ديسمبر": 1797106599,
-  "مباراه علي": 1797106599,
-  "يفصله": 1797106599,
-  "معادله": 1797106599,
   "كوموو": 1797106909,
   "فيرغسوون": 1797106909,
   "لويس فيرغسون": 1797111684,
@@ -756,10 +745,17 @@
   "التعادل لروما": 1797167786,
   "التعادل": 1797167786,
   "لروما": 1797167786,
-  "كارددوسو": 1797168114
+  "كارددوسو": 1797168421,
+  "الاعاده": 1797168474,
+  "كوبيتي": 1797168430,
+  "خوسيه كوبيتي": 1797168430,
+  "خوسيه": 1797168430,
+  "يحتسب علي": 1797168425,
+  "كوبيتي هدفا": 1797168425,
+  "يحتسب": 1797168425,
+  "عكسيا": 1797168425
  },
  "match_glossary": {
-  "Al-Hazm Club Stadium": 1797001049.852363,
   "Theo Hernández": 1797001305.3871179,
   "Breaking News": 1797001770.850137,
   "The Dutch": 1797001770.850137,
@@ -947,7 +943,7 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797167496.6485202,
+  "Atlético Madrid": 1797168471.2928083,
   "Donyell Malen's": 1797164190.7567718,
   "Donyell Malen": 1797167240.1926577,
   "Matias Soule": 1797164502.1478398,
@@ -958,13 +954,10 @@
   "Nottingham Forest": 1797166296.3425217,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
-  "Arnaut Danjuma": 1797167496.6485202
+  "Arnaut Danjuma": 1797167496.6485202,
+  "José Copete": 1797168471.2928083
  },
  "parent_en": {
-  "396026": "Raphinha credited with assist",
-  "396027": "Emegha injury concern forces Welbeck warm-up  • Emegha went down injured, prompting Welbeck to start warming up.",
-  "396028": "Olmo shot saved by the goalkeeper",
-  "396029": "Chelsea opening goal in 4K",
   "396030": "Olmo  ⚽ Olmo nearly scored",
   "396031": "Emegha unable to walk",
   "396032": "Forced Chelsea substitution  • Chelsea made a forced substitution in the 26th minute as Emegha came off injured and Welbeck replaced him.",
@@ -1160,33 +1153,13 @@
   "396294": "Goal disallowed for offside  • Goal ruled out for offside.",
   "396295": "Lazio's second goal against Roma  ⚽ Zaccagni scored a penalty for Lazio.",
   "396296": "Disallowed Valencia goal",
-  "396297": "Loli misses equalizer for Roma  • Loli missed a chance to equalize for Roma."
+  "396297": "Loli misses equalizer for Roma  • Loli missed a chance to equalize for Roma.",
+  "396299": "Atlético Madrid take the lead against Valencia  • Atlético Madrid scored the first goal against Valencia",
+  "396300": "Cardoso",
+  "396301": "An own goal is awarded against Copete  • Copete scored an own goal.",
+  "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against"
  },
  "sent_recent": {
-  "396034": {
-   "msg_id": 19282,
-   "is_media": false,
-   "src_hash": "d0f63c09a5f4",
-   "body_hash": "5cea6c8447e3"
-  },
-  "396035": {
-   "msg_id": 19283,
-   "is_media": true,
-   "src_hash": "82082d5dcb7b",
-   "body_hash": "4066abda6af6"
-  },
-  "396038": {
-   "msg_id": 19286,
-   "is_media": true,
-   "src_hash": "eedb0a705e66",
-   "body_hash": "48054e8b616f"
-  },
-  "396039": {
-   "msg_id": 19287,
-   "is_media": false,
-   "src_hash": "837c7e67ff27",
-   "body_hash": "010d2a865152"
-  },
   "396040": {
    "msg_id": 19288,
    "is_media": false,
@@ -2330,8 +2303,8 @@
   "396292": {
    "msg_id": 19499,
    "is_media": false,
-   "src_hash": "58570db4c75f",
-   "body_hash": "11b3c8d1935a"
+   "src_hash": "4220a45aa562",
+   "body_hash": "d49094af79b0"
   },
   "396293": {
    "msg_id": 19500,
@@ -2362,6 +2335,30 @@
    "is_media": true,
    "src_hash": "a4408593f26a",
    "body_hash": "cb241aca9d95"
+  },
+  "396299": {
+   "msg_id": 19505,
+   "is_media": false,
+   "src_hash": "ea43bbbbe63f",
+   "body_hash": "6bde0de2928c"
+  },
+  "396300": {
+   "msg_id": 19506,
+   "is_media": false,
+   "src_hash": "e9b3524aba81",
+   "body_hash": "s:e782f35b1954"
+  },
+  "396301": {
+   "msg_id": 19507,
+   "is_media": false,
+   "src_hash": "ece5c52d2d53",
+   "body_hash": "15df0b28fdfd"
+  },
+  "396302": {
+   "msg_id": 19508,
+   "is_media": true,
+   "src_hash": "f61626e3ff21",
+   "body_hash": "560481ac8d33"
   }
  },
  "daily_clubs": {
