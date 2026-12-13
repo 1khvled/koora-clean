@@ -1,10 +1,6 @@
 {
- "offside": 396278,
+ "offside": 396280,
  "seen": [
-  "b0fd26975487",
-  "4b12d3cabb9a",
-  "8d80ef385e22",
-  "be56751a423f",
   "0fd3712dd3b0",
   "6a2831767496",
   "7b77afa14c39",
@@ -300,14 +296,16 @@
   "28a4fe0a0363",
   "80aa0890316b",
   "3f109a9af524",
-  "c2b9987c0e1b"
+  "c2b9987c0e1b",
+  "7e2043bf8948",
+  "5ca31ca96b9e",
+  "c72bdc81b828",
+  "c7167282a6a2"
  ],
  "seo_msg": 19471,
  "last_promo": 1797122500.391757,
  "post_retry": {},
  "msgmap": {
-  "396019": 19267,
-  "396020": 19268,
   "396021": 19269,
   "396022": 19270,
   "396023": 19271,
@@ -505,7 +503,9 @@
   "396275": 19483,
   "396276": 19484,
   "396277": 19485,
-  "396278": 19486
+  "396278": 19486,
+  "396279": 19487,
+  "396280": 19488
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797122500.391757,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 11
+   "ok": 41,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 24,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
+   "ok": 24,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,15 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تحقيق الفوز": 1797104798,
-  "جميع المسابقات": 1797112000,
-  "منذ انتصاره": 1797104798,
-  "نهايي دوري": 1797104798,
-  "ابطال اوروبا": 1797104798,
-  "بدايه المباراه": 1797105089,
-  "منقوله عبر": 1797161791,
-  "محمد الشامسي": 1797105089,
-  "بدايه": 1797161791,
   "انتصارين فقط": 1797105399,
   "انتصارين": 1797105399,
   "المسابقات": 1797105399,
@@ -606,8 +597,8 @@
   "فيرغسوون": 1797106909,
   "لويس فيرغسون": 1797111684,
   "خوان ميراندا": 1797107842,
-  "نهايه": 1797107842,
-  "الجوله": 1797107842,
+  "نهايه": 1797164813,
+  "الجوله": 1797164813,
   "الخامسه": 1797107842,
   "ياسر الزابيري": 1797108130,
   "انييغو فيسينتي": 1797108130,
@@ -753,13 +744,18 @@
   "هددف خيالي": 1797164501,
   "ماتياس": 1797164501,
   "سوولي": 1797164501,
-  "خيالي": 1797164501
+  "خيالي": 1797164501,
+  "الجوله الخامسه": 1797164813,
+  "برايان كريستانتي": 1797164813,
+  "جان بييرو": 1797164813,
+  "لمشاهده الهدفين": 1797164813,
+  "ططررد مددرب": 1797164789,
+  "روما غاسبريني": 1797164789,
+  "ططررد": 1797164789,
+  "مددرب": 1797164789,
+  "غاسبريني": 1797164789
  },
  "match_glossary": {
-  "Abdullah Al-Salem": 1796996239.4065375,
-  "Roshn Saudi League": 1796996522.1048648,
-  "Al-Hilal": 1797008233.1443992,
-  "Al-Kholood": 1797008233.1443992,
   "Yian Diomande": 1796998903.0058255,
   "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
@@ -954,12 +950,14 @@
   "Stadio Olimpico": 1797161801.864765,
   "Atlético Madrid": 1797162690.5630996,
   "Donyell Malen's": 1797164190.7567718,
-  "Donyell Malen": 1797164190.7567718,
-  "Matias Soule": 1797164502.1478398
+  "Donyell Malen": 1797164818.1064155,
+  "Matias Soule": 1797164502.1478398,
+  "Gian Piero Gasperini": 1797164818.1064155,
+  "Tijjani Noslin": 1797164818.1064155,
+  "Gustav Isaksen": 1797164818.1064155,
+  "Bryan Cristante": 1797164818.1064155
  },
  "parent_en": {
-  "396010": "Barcelona train rolls on",
-  "396011": "Barcelona first goal",
   "396012": "Mamaloti Martin assists  • Mamaloti Martin provided the assist",
   "396013": "15' | Barcelona's first goal against Málaga. [1-0]  ⚽️ Fermín López. 🎯 Raphinha Díaz.",
   "396014": "Full replay of Barcelona's first goal",
@@ -1157,21 +1155,11 @@
   "396275": "Stunning goal from Matias Soule  • Matias Soule scored a sensational goal.",
   "396276": "VAR check underway  • VAR check underway.",
   "396277": "Referee heads to the monitor",
-  "396278": "Goal ruled out after VAR check  • The goal was disallowed following a VAR review."
+  "396278": "Goal ruled out after VAR check  • The goal was disallowed following a VAR review.",
+  "396279": "Roma manager Gian Piero Gasperini sent off",
+  "396280": "Lazio 1-1 Roma: First Half  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Donyell Malen scored, assisted by Bryan Cristante. • Gian"
  },
  "sent_recent": {
-  "396019": {
-   "msg_id": 19267,
-   "is_media": false,
-   "src_hash": "f434cb0874d5",
-   "body_hash": "bb74771bbd81"
-  },
-  "396020": {
-   "msg_id": 19268,
-   "is_media": false,
-   "src_hash": "93d9ad5165d3",
-   "body_hash": "7c9a5ff9a5f2"
-  },
   "396021": {
    "msg_id": 19269,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "3f109a9af524",
    "body_hash": "c2b9987c0e1b"
+  },
+  "396279": {
+   "msg_id": 19487,
+   "is_media": false,
+   "src_hash": "7e2043bf8948",
+   "body_hash": "5ca31ca96b9e"
+  },
+  "396280": {
+   "msg_id": 19488,
+   "is_media": true,
+   "src_hash": "c72bdc81b828",
+   "body_hash": "c7167282a6a2"
   }
  },
  "daily_clubs": {
