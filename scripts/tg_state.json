@@ -1,10 +1,6 @@
 {
- "offside": 396430,
+ "offside": 396432,
  "seen": [
-  "26f32dbb128d",
-  "46c8519be708",
-  "8943f4f185db",
-  "e90a0736bad8",
   "50360b7f75ef",
   "31ba8824f283",
   "36c911926237",
@@ -300,14 +296,16 @@
   "c334892306d9",
   "ca77b691cf5b",
   "1ac58119f54e",
-  "90d22fcd4a29"
+  "90d22fcd4a29",
+  "a894fd889402",
+  "9e14f14a810c",
+  "516a559cd2c1",
+  "ab80407d83c8"
  ],
  "seo_msg": 19616,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396193": 19406,
-  "396196": 19407,
   "396197": 19408,
   "396198": 19409,
   "396199": 19410,
@@ -505,7 +503,9 @@
   "396427": 19623,
   "396428": 19624,
   "396429": 19625,
-  "396430": 19626
+  "396430": 19626,
+  "396431": 19627,
+  "396432": 19628
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -514,26 +514,26 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 40,
-   "fail": 14
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 34
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 47
+   "ok": 12,
+   "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "باليردي": 1797166879,
-  "ايزاكسن": 1797166879,
-  "تصددي خيالي": 1797167239,
-  "تصددي": 1797167239,
-  "مانداس": 1797167239,
-  "تورينو": 1797175854,
-  "بدايه المباراه": 1797170494,
   "الجوله السادسه": 1797174148,
   "طيران الرياض": 1797167215,
   "بدايه": 1797174411,
@@ -592,7 +585,7 @@
   "عمر صادق": 1797174148,
   "اسيست ريوخا": 1797168716,
   "ريوخا": 1797168979,
-  "نهايه المباراه": 1797177446,
+  "نهايه المباراه": 1797177703,
   "ماتيا زاكاني": 1797168707,
   "نديكا يضيع": 1797168683,
   "نديكا": 1797168683,
@@ -626,7 +619,7 @@
   "محمد مبروكي": 1797170484,
   "المباريات": 1797170484,
   "اسيسست هيوم": 1797170817,
-  "ويلسون ايسيدور": 1797173604,
+  "ويلسون ايسيدور": 1797177703,
   "ويلسون": 1797171089,
   "ايسيدور": 1797171089,
   "تزوليس": 1797176483,
@@ -641,7 +634,7 @@
   "كريستوس تزوليس": 1797177392,
   "عليها": 1797171126,
   "كريستوس": 1797171126,
-  "تراي هيوم": 1797173604,
+  "تراي هيوم": 1797177703,
   "محاوله ريان": 1797171393,
   "محاوله": 1797171393,
   "دييغو غوميز": 1797177446,
@@ -737,7 +730,7 @@
   "شارالامبوس كوستولاس": 1797176232,
   "شارالامبوس": 1797176232,
   "لوك اونيين": 1797176180,
-  "نوردي موكيلي": 1797176180,
+  "نوردي موكيلي": 1797177703,
   "اونيين": 1797176180,
   "نوردي": 1797176180,
   "موكيلي": 1797176180,
@@ -753,12 +746,16 @@
   "كوموتسو": 1797176794,
   "ضاع الخامس": 1797177109,
   "الخامس": 1797177109,
-  "الجوله الخامسه": 1797177446
+  "الجوله الخامسه": 1797177703,
+  "بعد سلسله": 1797177728,
+  "انتصارا متتاليا": 1797177728,
+  "امام فيكتوريا": 1797177728,
+  "امام هال": 1797177728,
+  "سلسله": 1797177728,
+  "انتصارا": 1797177728,
+  "لوك اونين": 1797177703
  },
  "match_glossary": {
-  "Leeds United": 1797094624.0152762,
-  "Ipswich Town": 1797094618.13226,
-  "Newcastle United": 1797094618.13226,
   "Bukayo Saka": 1797085899.7754228,
   "Manchester United": 1797085899.7754228,
   "Signal Iduna Park": 1797085904.4608731,
@@ -899,7 +896,7 @@
   "Tijjani Noslin": 1797168712.567406,
   "Gustav Isaksen": 1797168712.567406,
   "Bryan Cristante": 1797168712.567406,
-  "Nottingham Forest": 1797176210.1328416,
+  "Nottingham Forest": 1797177721.2779956,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
   "Arnaut Danjuma": 1797170227.3893833,
@@ -917,11 +914,11 @@
   "American Express Stadium": 1797170489.1441972,
   "Mohamed Mabrouki": 1797170489.1441972,
   "Nawfal Bachi": 1797170489.1441972,
-  "Wilson Isidor": 1797173608.1467168,
+  "Wilson Isidor": 1797177721.2779956,
   "Kai Havertz": 1797177407.8748443,
   "Che Adams": 1797171135.5132585,
   "Christos Tzolis": 1797177407.8748443,
-  "Trai Hume": 1797173608.1467168,
+  "Trai Hume": 1797177721.2779956,
   "Hove Albion": 1797176327.4367685,
   "Jack Hinshelwood's": 1797171726.1856172,
   "Jack Hinshelwood": 1797171726.1856172,
@@ -931,7 +928,7 @@
   "Thierno Barry": 1797172691.8859482,
   "Rolando Mandragora": 1797174407.6154263,
   "Justin Kluivert": 1797177407.8748443,
-  "Dan Ndoye": 1797175236.1995513,
+  "Dan Ndoye": 1797177721.2779956,
   "Oumar Sacko": 1797174154.9311078,
   "Arnout Danjuma": 1797174154.9311078,
   "Hugo Duro": 1797174130.5583837,
@@ -948,18 +945,19 @@
   "Merlin Röhl": 1797177448.8229778,
   "Bayern Munich": 1797176264.218981,
   "Charalampos Kostoulas": 1797177448.8229778,
-  "Luke O'Nien": 1797176210.1328416,
+  "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
   "Fourth Arsenal": 1797176507.6469932,
   "Pietro Comuzzo": 1797176799.8615355,
   "Diego Gómez": 1797177448.8229778,
   "Ché Adams": 1797177441.7998128,
   "Roland Mandragora": 1797177441.7998128,
-  "Guvidas Ginitis": 1797177441.7998128
+  "Guvidas Ginitis": 1797177441.7998128,
+  "Viktoria Plzen": 1797177729.6709692,
+  "Hull City": 1797177729.6709692,
+  "Nordi Mukele": 1797177721.2779956
  },
  "parent_en": {
-  "396187": "Goal awarded  • Goal awarded ✅",
-  "396188": "VAR overturns goal to own goal  • VAR review rules the goal as an own goal against Colwill instead of Emiliano.",
   "396190": "Massive stoppage time signalled at the end of the clash  • 11 minutes of added time were awarded at the end of the match.",
   "396191": "Olmo nearly makes it seven  • Olmo missed a chance for the seventh.",
   "396192": "Barcelona thrash Málaga 6-0  • Fermín López scored, assisted by Raphinha. • Fermín López scored, assisted by Gerard Martín. • Raphinha score",
@@ -1157,21 +1155,11 @@
   "396427": "Gyökeres misses fifth chance",
   "396428": "Arsenal cruise past Bournemouth to seal 4-1 win  • Kai Havertz scored a penalty for Arsenal. • Martin Ødegaard scored a penalty for Arsenal.",
   "396429": "Inter Milan 3-3 Torino  ⚽ Nicolò Barella scored, assisted by Lautaro Martínez.  ⚽ Lautaro Martínez scored.  ⚽ Lautaro Martínez scored, assis",
-  "396430": "Brighton hold off Everton to secure 2-1 win  • Pascal Groß scored, assisted by Diego Gómez, for Brighton. • Charalampos Kostoulas scored, as"
+  "396430": "Brighton hold off Everton to secure 2-1 win  • Pascal Groß scored, assisted by Diego Gómez, for Brighton. • Charalampos Kostoulas scored, as",
+  "396431": "Sunderland 2-2 Nottingham Forest  ⚽ Wilson Isidor scored, assisted by Trai Hume. ⚽ Luke O'Nien scored, assisted by Nordi Mukele. ⚽ Dan Ndoye",
+  "396432": "Bournemouth winless in 4 after 11-match winning streak  • They lost 1-4 to Arsenal. • They lost 2-3 to Viktoria Plzen. • They lost 0-2 to Hu"
  },
  "sent_recent": {
-  "396193": {
-   "msg_id": 19406,
-   "is_media": false,
-   "src_hash": "6e5f3f2c2b54",
-   "body_hash": "c8fc36829ad0"
-  },
-  "396196": {
-   "msg_id": 19407,
-   "is_media": false,
-   "src_hash": "0b795cbbb904",
-   "body_hash": "4de63583edc0"
-  },
   "396197": {
    "msg_id": 19408,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "1ac58119f54e",
    "body_hash": "90d22fcd4a29"
+  },
+  "396431": {
+   "msg_id": 19627,
+   "is_media": true,
+   "src_hash": "a894fd889402",
+   "body_hash": "9e14f14a810c"
+  },
+  "396432": {
+   "msg_id": 19628,
+   "is_media": true,
+   "src_hash": "516a559cd2c1",
+   "body_hash": "ab80407d83c8"
   }
  },
  "daily_clubs": {
