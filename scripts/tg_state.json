@@ -1,10 +1,6 @@
 {
- "offside": 396783,
+ "offside": 396785,
  "seen": [
-  "617cb93920ef",
-  "eaf6a25bbaec",
-  "4c798dffe3ad",
-  "3feffbbca644",
   "ca49aa62c896",
   "222678fe02aa",
   "1ff84ed32b07",
@@ -300,14 +296,16 @@
   "badc49d58354",
   "8e0c0376428f",
   "49a6f7ae8e84",
-  "609573593316"
+  "609573593316",
+  "eba7ca646772",
+  "fae981e045f7",
+  "2910370834bc",
+  "52f900d2787a"
  ],
  "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396558": 19732,
-  "396559": 19733,
   "396560": 19734,
   "396561": 19735,
   "396562": 19738,
@@ -505,7 +503,9 @@
   "396780": 19948,
   "396781": 19949,
   "396782": 19950,
-  "396783": 19951
+  "396783": 19951,
+  "396784": 19952,
+  "396785": 19953
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 44,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "فرصه مدريد": 1797195099,
-  "ضغط قوي": 1797195089,
-  "روديغير يضييع": 1797195086,
-  "الثانيي لكن": 1797195086,
-  "روديغير": 1797195086,
-  "الثانيي": 1797195086,
-  "كانت اسيست": 1797195072,
-  "كاريراس بعد": 1797195072,
-  "مجهود فردي": 1797195072,
-  "كاريراس": 1797197856,
-  "مجهود": 1797195072,
-  "ماكتوممناي": 1797195509,
   "نهايه المباراه": 1797199419,
   "الجوله الخامسه": 1797198428,
   "بريان مبومو": 1797195480,
@@ -753,7 +741,19 @@
   "دقيقه": 1797200781,
   "استطاع": 1797200781,
   "تسجيل": 1797200781,
-  "بمعدل": 1797200781
+  "بمعدل": 1797200781,
+  "قال احد": 1797201429,
+  "انهم يعرفون": 1797201429,
+  "ركلات الجزاء": 1797201429,
+  "التي تمنح": 1797201429,
+  "كنت ساقول": 1797201429,
+  "انهم محظوظون": 1797201429,
+  "ودعم الجماهير": 1797201419,
+  "هدفا وانا": 1797201419,
+  "سعيد جدا": 1797201419,
+  "لاعب قادرا": 1797201419,
+  "علي تسجيل": 1797201419,
+  "مثل هذا": 1797201419
  },
  "match_glossary": {
   "Joao Cancelo": 1797103969.133618,
@@ -778,7 +778,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797200198.7003014,
-  "Real Madrid": 1797200530.9379992,
+  "Real Madrid": 1797201430.4370983,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -931,7 +931,7 @@
   "Mason Mount": 1797194866.6702733,
   "Shea Lacey": 1797195431.910265,
   "Zakaria Adli": 1797194794.109704,
-  "Jude Bellingham": 1797199421.0390632,
+  "Jude Bellingham": 1797201430.4370983,
   "Amad Diallo": 1797195431.910265,
   "Gonçalo Ramos": 1797195691.999229,
   "Manchester United's": 1797195990.9701722,
@@ -949,7 +949,7 @@
   "Zakaria Athekame": 1797198438.8754408,
   "Scott McTominay": 1797198431.6709726,
   "Christian Pulisic": 1797198431.6709726,
-  "José Mourinho": 1797200530.9379992,
+  "José Mourinho": 1797201430.4370983,
   "Pep Guardiola's": 1797199436.545806,
   "Goal Calculation": 1797199335.00846,
   "José Mourinho's": 1797200536.6489644,
@@ -958,8 +958,6 @@
   "Zinedine Zidane": 1797200530.9379992
  },
  "parent_en": {
-  "396539": "Defensive shambles for Coventry City  • Massive gaps in the Coventry City defense.",
-  "396540": "Golden substitute scores quick-fire double",
   "396542": "Hoffenheim extend lead over Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1].",
   "396544": "Fisnik Aslani",
   "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]",
@@ -1157,21 +1155,11 @@
   "396780": "Kylian Mbappé surpasses Lionel Messi record  • Kylian Mbappé has surpassed Lionel Messi to become the 21st century player with the most goal",
   "396781": "José Mourinho joins Real Madrid's 100-win La Liga club  • José Mourinho became the fourth manager in Real Madrid history to reach 100 La Lig",
   "396782": "José Mourinho's La Liga record  • 131 matches, 100 wins, 17 draws, 14 losses.",
-  "396783": "Carlos Espí clinical scoring form • Carlos Espí has played 113 minutes this season and scored 5 goals, averaging a goal every 22.6 minutes."
+  "396783": "Carlos Espí clinical scoring form • Carlos Espí has played 113 minutes this season and scored 5 goals, averaging a goal every 22.6 minutes.",
+  "396784": "José Mourinho backs Vinícius after standout goal  • José Mourinho praised Vinícius after his superb goal, highlighting that not every player",
+  "396785": "José Mourinho hits back at penalty claims  • José Mourinho revealed an Osasuna player complained about penalties given to Real Madrid at the"
  },
  "sent_recent": {
-  "396558": {
-   "msg_id": 19732,
-   "is_media": true,
-   "src_hash": "59f98b7d9cb6",
-   "body_hash": "3698d18e2fd5"
-  },
-  "396559": {
-   "msg_id": 19733,
-   "is_media": true,
-   "src_hash": "80f75c9ca1e7",
-   "body_hash": "f22631deeefb"
-  },
   "396560": {
    "msg_id": 19734,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "49a6f7ae8e84",
    "body_hash": "609573593316"
+  },
+  "396784": {
+   "msg_id": 19952,
+   "is_media": true,
+   "src_hash": "eba7ca646772",
+   "body_hash": "fae981e045f7"
+  },
+  "396785": {
+   "msg_id": 19953,
+   "is_media": true,
+   "src_hash": "2910370834bc",
+   "body_hash": "52f900d2787a"
   }
  },
  "daily_clubs": {
