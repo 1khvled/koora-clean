@@ -1,18 +1,6 @@
 {
- "offside": 396291,
+ "offside": 396296,
  "seen": [
-  "2ad45926d332",
-  "37cfcdd08d61",
-  "83debd315563",
-  "57f97304caba",
-  "f77f44ab433c",
-  "bcf3314c58a9",
-  "c0e5590cd9d3",
-  "fef2146a2544",
-  "64e1504a6225",
-  "9ec78f8169dd",
-  "cba46f217264",
-  "1ef454c7346e",
   "38ed51b5d6f6",
   "0bcacaeb4ac7",
   "67bf689a4703",
@@ -300,20 +288,24 @@
   "3a299bad116e",
   "2417584b9b4f",
   "9b69790edc84",
-  "1437c4e7eb7a"
+  "1437c4e7eb7a",
+  "6503ada69111",
+  "3667b7acecf1",
+  "4c4c08acf029",
+  "3d22b60d7eb6",
+  "0956baf671e4",
+  "139f00da8ce0",
+  "72a428759552",
+  "48bca563bd68",
+  "4eca7b9b0203",
+  "f5b4fa8c3113",
+  "94f92dd085d7",
+  "f11bd4c17787"
  ],
  "seo_msg": 19493,
  "last_promo": 1797165989.555132,
- "post_retry": {
-  "396290": 1
- },
+ "post_retry": {},
  "msgmap": {
-  "396027": 19275,
-  "396028": 19276,
-  "396029": 19277,
-  "396030": 19278,
-  "396031": 19279,
-  "396032": 19280,
   "396033": 19281,
   "396034": 19282,
   "396035": 19283,
@@ -507,7 +499,13 @@
   "396286": 19492,
   "396288": 19495,
   "396289": 19496,
-  "396291": 19497
+  "396291": 19497,
+  "396290": 19498,
+  "396292": 19499,
+  "396293": 19500,
+  "396294": 19501,
+  "396295": 19502,
+  "396296": 19503
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -515,27 +513,27 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
-   "fail": 10
+   "ok": 45,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 24,
-   "fail": 34
+   "ok": 25,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
+   "ok": 25,
    "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
@@ -556,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "البريميرليغ": 1797105729,
-  "اكثر اللاعبين": 1797105715,
-  "تسجيلا للاهداف": 1797105715,
-  "الممتاز منذ": 1797105715,
-  "اللاعبين": 1797105715,
-  "تسجيلا": 1797105715,
-  "للاهداف": 1797105715,
-  "ينفرد باطول": 1797106038,
-  "سلسله مباريات": 1797106038,
-  "متتاليه دون": 1797106038,
-  "تاريخ الدوريات": 1797106038,
   "الاوروبيه الخمسه": 1797106038,
   "بعدما وصل": 1797106038,
   "غابرييل خيسوس": 1797106007,
@@ -673,9 +660,9 @@
   "البرتغالي": 1797156400,
   "تشكيله الفريقين": 1797166294,
   "ديربي روما": 1797158193,
-  "تشكيله": 1797167234,
+  "تشكيله": 1797167483,
   "الفريقين": 1797166294,
-  "الرسميه": 1797167234,
+  "الرسميه": 1797167483,
   "ديربي": 1797161791,
   "للتذكير بترتيب": 1797159691,
   "الكالتشيو هذا": 1797159691,
@@ -707,8 +694,8 @@
   "نوسلين يضيع": 1797162694,
   "نوسلين": 1797162694,
   "بغرابه": 1797162694,
-  "الرسميه لمواجهه": 1797167234,
-  "لمواجهه": 1797167234,
+  "الرسميه لمواجهه": 1797167483,
+  "لمواجهه": 1797167483,
   "اسيسست كريستانتي": 1797163610,
   "اسيسست": 1797163610,
   "كريستانتي": 1797163610,
@@ -750,16 +737,25 @@
   "تصددي خيالي": 1797167239,
   "تصددي": 1797167239,
   "مانداس": 1797167239,
-  "تورينو": 1797167234,
+  "تورينو": 1797167483,
   "بدايه المباراه": 1797167215,
   "الجوله السادسه": 1797167215,
   "طيران الرياض": 1797167215,
   "بدايه": 1797167215,
-  "المباراه": 1797167215
+  "المباراه": 1797167215,
+  "رووما\r\n\r\nزاكانيي": 1797167518,
+  "علامه الجزاء": 1797167518,
+  "رووما": 1797167518,
+  "زاكانيي": 1797167518,
+  "علامه": 1797167518,
+  "الجزاء": 1797167518,
+  "بداعي التسلل": 1797167499,
+  "بداعي": 1797167499,
+  "التسلل": 1797167499,
+  "ارنو دانجوما": 1797167496,
+  "دانجوما": 1797167496
  },
  "match_glossary": {
-  "Sulaiman Al-Sharif": 1797001049.852363,
-  "Abdullah Al-Harbi": 1797001049.852363,
   "Al-Hazm Club Stadium": 1797001049.852363,
   "Theo Hernández": 1797001305.3871179,
   "Breaking News": 1797001770.850137,
@@ -948,7 +944,7 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797167229.991197,
+  "Atlético Madrid": 1797167496.6485202,
   "Donyell Malen's": 1797164190.7567718,
   "Donyell Malen": 1797167240.1926577,
   "Matias Soule": 1797164502.1478398,
@@ -957,15 +953,11 @@
   "Gustav Isaksen": 1797164818.1064155,
   "Bryan Cristante": 1797164818.1064155,
   "Nottingham Forest": 1797166296.3425217,
-  "Riyadh Air Metropolitano": 1797167229.991197
+  "Riyadh Air Metropolitano": 1797167229.991197,
+  "Disallowed Valencia": 1797167549.452842,
+  "Arnaut Danjuma": 1797167496.6485202
  },
  "parent_en": {
-  "396019": "Mamelodi Sundowns wake up",
-  "396020": "Neto assist  • Neto provided an assist.",
-  "396021": "Brilliant tactical setup by Chelsea  • Chelsea executed a brilliant tactical plan as Xabi celebrated on the touchline.",
-  "396022": "Chelsea 1-0 over Manchester City  • Lifa Kuluuil scored a 20th‑minute goal, assisted by Bidru Nitu.",
-  "396023": "Colwill booked  • Yellow card for Colwill.",
-  "396024": "Goal replay",
   "396025": "Al-Nassr edge ahead against Al-Shabab  • Samu Costa scored the second goal for Al-Nassr against Al-Shabab in the 84th minute, assisted by Cr",
   "396026": "Raphinha credited with assist",
   "396027": "Emegha injury concern forces Welbeck warm-up  • Emegha went down injured, prompting Welbeck to start warming up.",
@@ -1159,45 +1151,15 @@
   "396286": "Official lineups announced for Sunderland against Nottingham Forest  • Sunderland and Nottingham Forest release their starting lineups.",
   "396288": "Brilliant goal-saving challenge by Balerdi • Balerdi made a brilliant defensive stop to deny Isaksen.",
   "396289": "Atlético Madrid face Valencia in La Liga  • Atlético Madrid play Valencia at the Riyadh Air Metropolitano in round 16 of La Liga, broadcast ",
-  "396291": "Mandas denies Malen • Donyell Malen missed the second goal. • Mandas pulled off a stunning save."
+  "396291": "Mandas denies Malen • Donyell Malen missed the second goal. • Mandas pulled off a stunning save.",
+  "396290": "Inter starting XI confirmed for Torino clash  • Inter have announced their official lineup to face Torino.",
+  "396292": "Penalty awarded to Lazio",
+  "396293": "Arnaut Danjuma scores for Valencia against Atlético Madrid  • Arnaut Danjuma scored the opening goal for Valencia against Atlético Madrid",
+  "396294": "Goal disallowed for offside  • Goal ruled out for offside.",
+  "396295": "Lazio's second goal against Roma  ⚽ Zaccagni scored a penalty for Lazio.",
+  "396296": "Disallowed Valencia goal"
  },
  "sent_recent": {
-  "396027": {
-   "msg_id": 19275,
-   "is_media": false,
-   "src_hash": "dd24589b7a12",
-   "body_hash": "d616b9f17d51"
-  },
-  "396028": {
-   "msg_id": 19276,
-   "is_media": false,
-   "src_hash": "c2d726df7c23",
-   "body_hash": "14b84860d08a"
-  },
-  "396029": {
-   "msg_id": 19277,
-   "is_media": true,
-   "src_hash": "4c8e9f552afd",
-   "body_hash": "397b90425675"
-  },
-  "396030": {
-   "msg_id": 19278,
-   "is_media": true,
-   "src_hash": "a39814154be0",
-   "body_hash": "5228e1ee704f"
-  },
-  "396031": {
-   "msg_id": 19279,
-   "is_media": false,
-   "src_hash": "e6f9be45cd33",
-   "body_hash": "2e62ba734084"
-  },
-  "396032": {
-   "msg_id": 19280,
-   "is_media": false,
-   "src_hash": "5a72162cef27",
-   "body_hash": "15ff1139215d"
-  },
   "396033": {
    "msg_id": 19281,
    "is_media": true,
@@ -2361,6 +2323,42 @@
    "is_media": false,
    "src_hash": "9b69790edc84",
    "body_hash": "1437c4e7eb7a"
+  },
+  "396290": {
+   "msg_id": 19498,
+   "is_media": true,
+   "src_hash": "6503ada69111",
+   "body_hash": "3667b7acecf1"
+  },
+  "396292": {
+   "msg_id": 19499,
+   "is_media": false,
+   "src_hash": "4c4c08acf029",
+   "body_hash": "3d22b60d7eb6"
+  },
+  "396293": {
+   "msg_id": 19500,
+   "is_media": false,
+   "src_hash": "0956baf671e4",
+   "body_hash": "139f00da8ce0"
+  },
+  "396294": {
+   "msg_id": 19501,
+   "is_media": false,
+   "src_hash": "72a428759552",
+   "body_hash": "48bca563bd68"
+  },
+  "396295": {
+   "msg_id": 19502,
+   "is_media": false,
+   "src_hash": "4eca7b9b0203",
+   "body_hash": "f5b4fa8c3113"
+  },
+  "396296": {
+   "msg_id": 19503,
+   "is_media": true,
+   "src_hash": "94f92dd085d7",
+   "body_hash": "f11bd4c17787"
   }
  },
  "daily_clubs": {
