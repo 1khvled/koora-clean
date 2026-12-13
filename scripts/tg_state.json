@@ -1,18 +1,6 @@
 {
- "offside": 396715,
+ "offside": 396723,
  "seen": [
-  "fbfb1e736299",
-  "a680c65bcc9e",
-  "2f9e60e694b3",
-  "9b247d5b7325",
-  "61941af89230",
-  "6cdd8acf0d11",
-  "7db46086761b",
-  "e22df27bcd84",
-  "0779fbc9307b",
-  "s:3f2c1e3d601a",
-  "s:7bd1b835973c",
-  "19889e1dbe27",
   "52b854839cae",
   "07aead5f20ba",
   "80be3f6ff201",
@@ -300,18 +288,24 @@
   "282b9c5e3cf9",
   "8d0b7f4a3848",
   "57236b3fec85",
-  "58ad341893af"
+  "58ad341893af",
+  "s:1d3a0749807f",
+  "s:9b2efc76ae17",
+  "14a5755eb4c9",
+  "ab005a326469",
+  "8c662f9ccde4",
+  "fcca6bfd8de5",
+  "50bcf6bde794",
+  "653ec35af2c4",
+  "a51a63ae2807",
+  "21fcd77a847f",
+  "2bc287ed4f15",
+  "bd5dd57921d3"
  ],
  "seo_msg": 19874,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396471": 19665,
-  "396472": 19666,
-  "396473": 19667,
-  "396475": 19668,
-  "396477": 19669,
-  "396478": 19672,
   "396480": 19673,
   "396481": 19674,
   "396482": 19675,
@@ -505,7 +499,13 @@
   "396712": 19881,
   "396713": 19882,
   "396714": 19883,
-  "396715": 19884
+  "396715": 19884,
+  "396717": 19885,
+  "396718": 19886,
+  "396720": 19887,
+  "396721": 19888,
+  "396722": 19889,
+  "396723": 19890
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,57 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 42,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
-   "fail": 37
+   "ok": 18,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 16,
-   "fail": 44
+   "ok": 15,
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 44
+   "fail": 45
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 57
+   "fail": 58
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 28,
-   "fail": 29
+   "fail": 30
   }
  },
  "unknown_ar_names": {
-  "بعد عرضييه": 1797193087,
-  "طالت امام": 1797193087,
-  "الهداف": 1797193087,
-  "بودييميير": 1797193087,
-  "يضييع": 1797197216,
-  "اعاده صاروخيه": 1797193070,
-  "صاروخيه": 1797196902,
-  "فرصه فيني": 1797193045,
-  "فيني يراوغ": 1797193035,
-  "ويسد تسديدده": 1797193035,
   "ضعيفه عند": 1797193035,
   "يراوغ": 1797193035,
   "تسديدده": 1797196929,
@@ -607,7 +597,7 @@
   "يستعد": 1797194019,
   "كسبها كيليان": 1797194006,
   "كسبها": 1797194006,
-  "مدريد": 1797196587,
+  "مدريد": 1797197535,
   "مرور جيد": 1797193995,
   "وعرضييه خطيره": 1797193995,
   "ارتطمت بالدفاع": 1797193995,
@@ -636,7 +626,7 @@
   "باتريك": 1797194223,
   "ومن غيره": 1797194216,
   "يمنح التقدم": 1797194216,
-  "الدقيقه": 1797196644,
+  "الدقيقه": 1797197589,
   "التقدم": 1797194216,
   "احتفال جديد": 1797194174,
   "احتفال": 1797194174,
@@ -646,7 +636,7 @@
   "ممتاز": 1797194883,
   "هيريرا": 1797194883,
   "اسيست راشفورد": 1797194874,
-  "اسيست": 1797196614,
+  "اسيست": 1797197537,
   "كرييستال بالاس": 1797194871,
   "يوناييتد": 1797194871,
   "وتصدي": 1797194840,
@@ -753,7 +743,17 @@
   "مووروو مرره": 1797197216,
   "اخرري يضييع": 1797197216,
   "مووروو": 1797197216,
-  "اخرري": 1797197216
+  "اخرري": 1797197216,
+  "يوسع الفارق": 1797197589,
+  "الفارق": 1797197589,
+  "الي اردا": 1797197543,
+  "اردا الي": 1797197543,
+  "جماعي": 1797197543,
+  "كتيبه": 1797197543,
+  "الشباكك": 1797197543,
+  "الثالث مدريد": 1797197535,
+  "الثالث": 1797197535,
+  "التركي": 1797197513
  },
  "match_glossary": {
   "Marc Bernal": 1797100914.9694781,
@@ -793,7 +793,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797115321.2564108,
-  "Real Madrid": 1797196645.0778883,
+  "Real Madrid": 1797197590.3369462,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -946,24 +946,18 @@
   "Mason Mount": 1797194866.6702733,
   "Shea Lacey": 1797195431.910265,
   "Zakaria Adli": 1797194794.109704,
-  "Jude Bellingham": 1797195137.3765795,
+  "Jude Bellingham": 1797197580.9012847,
   "Amad Diallo": 1797195431.910265,
   "Gonçalo Ramos": 1797195691.999229,
   "Manchester United's": 1797195990.9701722,
   "Lucas Torró": 1797197217.521539,
-  "Real Madrid's": 1797196645.0778883,
-  "Arda Güler": 1797196639.9127831,
+  "Real Madrid's": 1797197590.3369462,
+  "Arda Güler": 1797197590.3369462,
   "Kamara Jawort": 1797196930.0288854,
   "Yunus Musah": 1797196904.0944917,
   "Thibaut Courtois": 1797197237.182268
  },
  "parent_en": {
-  "396459": "Aston Villa take the lead  • First goal for Aston Villa",
-  "396460": "Jackson  ⚽ Jackson scored for C",
-  "396461": "Brilliant assist by John McGinn",
-  "396462": "Aston Villa take early lead against Coventry City  • ⚽️ Nicolas Jackson scored the first goal for Aston Villa in the 13th minute, assisted b",
-  "396463": "Replay",
-  "396465": "Fenerbahçe draw against Trabzon  • Fenerbahçe and Trabzon ended level.",
   "396466": "Milan thank Škriniar",
   "396467": "Fenerbahçe level at 1-1 against Trabzonspor  ⚽ Milan Škriniar scored the equalizer in the 44th minute, assisted by Mason Greenwood.",
   "396469": "Aston Villa double their lead  • Second goal for Aston Villa against Coventry City.",
@@ -1157,45 +1151,15 @@
   "396712": "Kamara Jawort hits the post  • Kamara Jawort hit a shot against the post.",
   "396713": "Camavinga shot",
   "396714": "Lucas Torró misses another chance for Osasuna",
-  "396715": "Thibaut Courtois survives a massive scare  • A dangerous effort flashed just past the post of Thibaut."
+  "396715": "Thibaut Courtois survives a massive scare  • A dangerous effort flashed just past the post of Thibaut.",
+  "396717": "Güler",
+  "396718": "Beautiful goal from the Turk",
+  "396720": "Jude Bellingham assist  • Jude Bellingham provided an assist.",
+  "396721": "Mourinho's squad produces a team goal  • The goal saw the ball move from Mbappé to Bellingham, from Bellingham to Arda, and finally into the",
+  "396722": "Real Madrid extend lead over Osasuna  • ⚽️ Arda Güler scored the third goal for Real Madrid against Osasuna in the 69th minute, assisted by ",
+  "396723": "Real Madrid take 3-0 lead against Osasuna  • Arda Güler scored Real Madrid's third goal in the 70th minute to extend their lead against Osas"
  },
  "sent_recent": {
-  "396471": {
-   "msg_id": 19665,
-   "is_media": false,
-   "src_hash": "f0591b1a1906",
-   "body_hash": "2acb4fd687b6"
-  },
-  "396472": {
-   "msg_id": 19666,
-   "is_media": false,
-   "src_hash": "8ee621324649",
-   "body_hash": "e077a2346a51"
-  },
-  "396473": {
-   "msg_id": 19667,
-   "is_media": false,
-   "src_hash": "613b0841ed9a",
-   "body_hash": "f9db1fbae08d"
-  },
-  "396475": {
-   "msg_id": 19668,
-   "is_media": true,
-   "src_hash": "e60bfb1d5332",
-   "body_hash": "f22614370261"
-  },
-  "396477": {
-   "msg_id": 19669,
-   "is_media": true,
-   "src_hash": "443d166cd706",
-   "body_hash": "be3a532c72df"
-  },
-  "396478": {
-   "msg_id": 19672,
-   "is_media": true,
-   "src_hash": "683dcd0a30a5",
-   "body_hash": "68b5ebfcc1db"
-  },
   "396480": {
    "msg_id": 19673,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "57236b3fec85",
    "body_hash": "58ad341893af"
+  },
+  "396717": {
+   "msg_id": 19885,
+   "is_media": false,
+   "src_hash": "s:1d3a0749807f",
+   "body_hash": "s:9b2efc76ae17"
+  },
+  "396718": {
+   "msg_id": 19886,
+   "is_media": false,
+   "src_hash": "14a5755eb4c9",
+   "body_hash": "ab005a326469"
+  },
+  "396720": {
+   "msg_id": 19887,
+   "is_media": false,
+   "src_hash": "8c662f9ccde4",
+   "body_hash": "fcca6bfd8de5"
+  },
+  "396721": {
+   "msg_id": 19888,
+   "is_media": false,
+   "src_hash": "50bcf6bde794",
+   "body_hash": "653ec35af2c4"
+  },
+  "396722": {
+   "msg_id": 19889,
+   "is_media": true,
+   "src_hash": "a51a63ae2807",
+   "body_hash": "21fcd77a847f"
+  },
+  "396723": {
+   "msg_id": 19890,
+   "is_media": false,
+   "src_hash": "2bc287ed4f15",
+   "body_hash": "bd5dd57921d3"
   }
  },
  "daily_clubs": {
