@@ -1,12 +1,6 @@
 {
- "offside": 396267,
+ "offside": 396271,
  "seen": [
-  "37c23bd12721",
-  "b40c667387bc",
-  "717cfe420ef6",
-  "0d8b0bfe1f19",
-  "4b8fd0ff77b2",
-  "b39e0e02d6f4",
   "29ef8c0d196e",
   "ad2d56e3fcd2",
   "e0d28bdcef4d",
@@ -300,15 +294,18 @@
   "1c57b12e7596",
   "522a9653806f",
   "f099bebe319d",
-  "567f6792734c"
+  "567f6792734c",
+  "7ee693fad537",
+  "bf6e3a55f9c5",
+  "s:4a38aeeda797",
+  "s:c292de9b5377",
+  "6cffdef60103",
+  "39d6bc17ecf4"
  ],
  "seo_msg": 19471,
  "last_promo": 1797122500.391757,
  "post_retry": {},
  "msgmap": {
-  "396009": 19256,
-  "396010": 19257,
-  "396011": 19258,
   "396012": 19259,
   "396013": 19260,
   "396014": 19261,
@@ -505,7 +502,10 @@
   "396264": 19474,
   "396265": 19475,
   "396266": 19476,
-  "396267": 19477
+  "396267": 19477,
+  "396269": 19478,
+  "396270": 19479,
+  "396271": 19480
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797122500.391757,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الخاممسه": 1797104182,
-  "انذار تشافاريا": 1797104174,
-  "تشافاريا": 1797104174,
-  "بعد اهدار": 1797104588,
-  "اهدار": 1797104588,
-  "نهايه المباراه": 1797111684,
   "الجوله الخامسه": 1797161791,
   "ليفي كولويل": 1797104582,
   "يضيع فرصه": 1797104530,
@@ -753,7 +747,13 @@
   "نوسلين": 1797162694,
   "بغرابه": 1797162694,
   "الرسميه لمواجهه": 1797162685,
-  "لمواجهه": 1797162685
+  "لمواجهه": 1797162685,
+  "اسيسست كريستانتي": 1797163610,
+  "اسيسست": 1797163610,
+  "كريستانتي": 1797163610,
+  "التععاددل روومما": 1797163597,
+  "التععاددل": 1797163597,
+  "روومما": 1797163597
  },
  "match_glossary": {
   "Diego Gómez": 1796994985.2590067,
@@ -958,9 +958,6 @@
   "Atlético Madrid": 1797162690.5630996
  },
  "parent_en": {
-  "396001": "Come back.",
-  "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense.",
-  "396003": "Nieto fires over the bar  • Nieto's shot sailed over the crossbar.",
   "396004": "Neto shot",
   "396005": "Al-Nassr take 2-1 lead against Al-Shabab  • Samu Costa scored Al-Nassr's second goal, assisted by Cristiano Ronaldo [2-1].",
   "396006": "Goalless half-time in FIFA Intercontinental Cup semi-final  • Palmeiras 0-0 Mamelodi Sundowns at the break.",
@@ -1157,27 +1154,12 @@
   "396264": "Lazio 1-0 Roma  • Lazio scored the first goal against Roma to lead 1-0.",
   "396265": "Nooslians",
   "396266": "Atlético Madrid starting lineup announced  • Atlético Madrid release their official starting XI to face Valencia.",
-  "396267": "Nuslin misses a golden chance  • Nuslin bizarrely misses the second."
+  "396267": "Nuslin misses a golden chance  • Nuslin bizarrely misses the second.",
+  "396269": "Roma and Lazio share the spoils  • Roma drew 1-1 against Lazio.",
+  "396270": "Malen. 🐺🐺",
+  "396271": "Cristante assist  • Cristante provided an assist."
  },
  "sent_recent": {
-  "396009": {
-   "msg_id": 19256,
-   "is_media": false,
-   "src_hash": "8c578d509400",
-   "body_hash": "877e3f58ec73"
-  },
-  "396010": {
-   "msg_id": 19257,
-   "is_media": false,
-   "src_hash": "8074975bfe93",
-   "body_hash": "ac551fc86207"
-  },
-  "396011": {
-   "msg_id": 19258,
-   "is_media": false,
-   "src_hash": "900c963f2378",
-   "body_hash": "d8766522dbc9"
-  },
   "396012": {
    "msg_id": 19259,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "f099bebe319d",
    "body_hash": "567f6792734c"
+  },
+  "396269": {
+   "msg_id": 19478,
+   "is_media": false,
+   "src_hash": "7ee693fad537",
+   "body_hash": "bf6e3a55f9c5"
+  },
+  "396270": {
+   "msg_id": 19479,
+   "is_media": false,
+   "src_hash": "s:4a38aeeda797",
+   "body_hash": "s:c292de9b5377"
+  },
+  "396271": {
+   "msg_id": 19480,
+   "is_media": false,
+   "src_hash": "6cffdef60103",
+   "body_hash": "39d6bc17ecf4"
   }
  },
  "daily_clubs": {
