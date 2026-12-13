@@ -1,10 +1,6 @@
 {
- "offside": 396288,
+ "offside": 396291,
  "seen": [
-  "54282e6f0f8c",
-  "fc0ca9ead611",
-  "b4905ed9426a",
-  "518474181784",
   "2ad45926d332",
   "37cfcdd08d61",
   "83debd315563",
@@ -300,14 +296,18 @@
   "fb893d30c6c5",
   "66b221f6a4d6",
   "23e349b1309d",
-  "9e6c71b93476"
+  "9e6c71b93476",
+  "3a299bad116e",
+  "2417584b9b4f",
+  "9b69790edc84",
+  "1437c4e7eb7a"
  ],
  "seo_msg": 19493,
  "last_promo": 1797165989.555132,
- "post_retry": {},
+ "post_retry": {
+  "396290": 1
+ },
  "msgmap": {
-  "396025": 19273,
-  "396026": 19274,
   "396027": 19275,
   "396028": 19276,
   "396029": 19277,
@@ -505,7 +505,9 @@
   "396282": 19490,
   "396284": 19491,
   "396286": 19492,
-  "396288": 19495
+  "396288": 19495,
+  "396289": 19496,
+  "396291": 19497
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +515,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 24,
@@ -554,15 +556,6 @@
   }
  },
  "unknown_ar_names": {
-  "ويليامز": 1797105393,
-  "لركلتي": 1797105393,
-  "يخطف بطاقه": 1797105385,
-  "التاهل بركلات": 1797105385,
-  "ترتيب البريميرليغ": 1797105729,
-  "بعد نهايه": 1797105729,
-  "قمه الجوله": 1797105729,
-  "المركز السابع": 1797105729,
-  "ترتيب": 1797105729,
   "البريميرليغ": 1797105729,
   "اكثر اللاعبين": 1797105715,
   "تسجيلا للاهداف": 1797105715,
@@ -592,7 +585,7 @@
   "لويس فيرغسون": 1797111684,
   "خوان ميراندا": 1797107842,
   "نهايه": 1797164813,
-  "الجوله": 1797164813,
+  "الجوله": 1797167215,
   "الخامسه": 1797107842,
   "ياسر الزابيري": 1797108130,
   "انييغو فيسينتي": 1797108130,
@@ -680,9 +673,9 @@
   "البرتغالي": 1797156400,
   "تشكيله الفريقين": 1797166294,
   "ديربي روما": 1797158193,
-  "تشكيله": 1797166294,
+  "تشكيله": 1797167234,
   "الفريقين": 1797166294,
-  "الرسميه": 1797166294,
+  "الرسميه": 1797167234,
   "ديربي": 1797161791,
   "للتذكير بترتيب": 1797159691,
   "الكالتشيو هذا": 1797159691,
@@ -714,8 +707,8 @@
   "نوسلين يضيع": 1797162694,
   "نوسلين": 1797162694,
   "بغرابه": 1797162694,
-  "الرسميه لمواجهه": 1797162685,
-  "لمواجهه": 1797162685,
+  "الرسميه لمواجهه": 1797167234,
+  "لمواجهه": 1797167234,
   "اسيسست كريستانتي": 1797163610,
   "اسيسست": 1797163610,
   "كريستانتي": 1797163610,
@@ -738,7 +731,7 @@
   "هددف خيالي": 1797164501,
   "ماتياس": 1797164501,
   "سوولي": 1797164501,
-  "خيالي": 1797164501,
+  "خيالي": 1797167239,
   "الجوله الخامسه": 1797164813,
   "برايان كريستانتي": 1797164813,
   "جان بييرو": 1797164813,
@@ -753,10 +746,18 @@
   "باليردي امام": 1797166879,
   "انقاذ": 1797166879,
   "باليردي": 1797166879,
-  "ايزاكسن": 1797166879
+  "ايزاكسن": 1797166879,
+  "تصددي خيالي": 1797167239,
+  "تصددي": 1797167239,
+  "مانداس": 1797167239,
+  "تورينو": 1797167234,
+  "بدايه المباراه": 1797167215,
+  "الجوله السادسه": 1797167215,
+  "طيران الرياض": 1797167215,
+  "بدايه": 1797167215,
+  "المباراه": 1797167215
  },
  "match_glossary": {
-  "Real Madrid Player": 1796998903.0058255,
   "Sulaiman Al-Sharif": 1797001049.852363,
   "Abdullah Al-Harbi": 1797001049.852363,
   "Al-Hazm Club Stadium": 1797001049.852363,
@@ -872,7 +873,7 @@
   "Intercontinental Cup": 1797105389.88867,
   "FIFA Intercontinental Cup": 1797097888.2139847,
   "Jassim Bin Hamad": 1797095456.9120555,
-  "Ali Mohamed Ali": 1797095456.9120555,
+  "Ali Mohamed Ali": 1797167229.991197,
   "Ramón Sosa": 1797095856.6400006,
   "Hassan Al-Aidrous": 1797097017.9267733,
   "Etihad Stadium": 1797097010.4128845,
@@ -947,19 +948,18 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797162690.5630996,
+  "Atlético Madrid": 1797167229.991197,
   "Donyell Malen's": 1797164190.7567718,
-  "Donyell Malen": 1797164818.1064155,
+  "Donyell Malen": 1797167240.1926577,
   "Matias Soule": 1797164502.1478398,
   "Gian Piero Gasperini": 1797164818.1064155,
   "Tijjani Noslin": 1797164818.1064155,
   "Gustav Isaksen": 1797164818.1064155,
   "Bryan Cristante": 1797164818.1064155,
-  "Nottingham Forest": 1797166296.3425217
+  "Nottingham Forest": 1797166296.3425217,
+  "Riyadh Air Metropolitano": 1797167229.991197
  },
  "parent_en": {
-  "396017": "Coventry City",
-  "396018": "Barcelona take early lead against Malaga  • Barcelona lead 1-0 in the 18th minute against Malaga.",
   "396019": "Mamelodi Sundowns wake up",
   "396020": "Neto assist  • Neto provided an assist.",
   "396021": "Brilliant tactical setup by Chelsea  • Chelsea executed a brilliant tactical plan as Xabi celebrated on the touchline.",
@@ -1157,21 +1157,11 @@
   "396282": "Arsenal and Bournemouth starting lineups",
   "396284": "Brighton and Everton starting XIs  • Official starting lineups announced for Brighton against Everton.",
   "396286": "Official lineups announced for Sunderland against Nottingham Forest  • Sunderland and Nottingham Forest release their starting lineups.",
-  "396288": "Brilliant goal-saving challenge by Balerdi • Balerdi made a brilliant defensive stop to deny Isaksen."
+  "396288": "Brilliant goal-saving challenge by Balerdi • Balerdi made a brilliant defensive stop to deny Isaksen.",
+  "396289": "Atlético Madrid face Valencia in La Liga  • Atlético Madrid play Valencia at the Riyadh Air Metropolitano in round 16 of La Liga, broadcast ",
+  "396291": "Mandas denies Malen • Donyell Malen missed the second goal. • Mandas pulled off a stunning save."
  },
  "sent_recent": {
-  "396025": {
-   "msg_id": 19273,
-   "is_media": true,
-   "src_hash": "86a46c8c18ce",
-   "body_hash": "956d0b1dd933"
-  },
-  "396026": {
-   "msg_id": 19274,
-   "is_media": false,
-   "src_hash": "6a0cdf4ca5f3",
-   "body_hash": "998dbd6cf22f"
-  },
   "396027": {
    "msg_id": 19275,
    "is_media": false,
@@ -2359,6 +2349,18 @@
    "is_media": true,
    "src_hash": "23e349b1309d",
    "body_hash": "9e6c71b93476"
+  },
+  "396289": {
+   "msg_id": 19496,
+   "is_media": true,
+   "src_hash": "3a299bad116e",
+   "body_hash": "2417584b9b4f"
+  },
+  "396291": {
+   "msg_id": 19497,
+   "is_media": false,
+   "src_hash": "9b69790edc84",
+   "body_hash": "1437c4e7eb7a"
   }
  },
  "daily_clubs": {
