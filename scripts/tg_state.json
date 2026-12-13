@@ -1,12 +1,6 @@
 {
- "offside": 396562,
+ "offside": 396565,
  "seen": [
-  "e3ff71f76861",
-  "bffa09b115ab",
-  "54418d560489",
-  "6b6c86cf2864",
-  "0cdf250278aa",
-  "52990339464d",
   "e3cdc53731cd",
   "d74276b63f40",
   "b73dc97848e1",
@@ -300,15 +294,18 @@
   "e69c434d7268",
   "222e6c4633ff",
   "849b67d721a0",
-  "4edda33cf235"
+  "4edda33cf235",
+  "37471232d5c4",
+  "c074a8dd92a1",
+  "eb9640bec73e",
+  "0bc78097fb37",
+  "a02200329f60",
+  "9a6d13b9373c"
  ],
  "seo_msg": 19736,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396315": 19521,
-  "396316": 19522,
-  "396317": 19523,
   "396318": 19524,
   "396320": 19525,
   "396321": 19526,
@@ -505,7 +502,10 @@
   "396559": 19733,
   "396560": 19734,
   "396561": 19735,
-  "396562": 19738
+  "396562": 19738,
+  "396563": 19739,
+  "396564": 19740,
+  "396565": 19741
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 23
+   "ok": 33,
+   "fail": 20
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
+   "ok": 12,
    "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,19 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لوك اونين": 1797177703,
-  "بدايه المباراه": 1797179592,
-  "حسن العيدروس": 1797182478,
-  "اونانا يتصددي": 1797178323,
-  "اونانا": 1797179813,
-  "يتصددي": 1797178323,
-  "للاول": 1797178323,
-  "الملك": 1797178649,
-  "اوزان توفان": 1797180980,
-  "اوزان": 1797178618,
-  "توفان": 1797178618,
-  "بعد خطا": 1797178592,
-  "يدخل قايمه": 1797179097,
   "اكثر المدربين": 1797179097,
   "فوزا بالمباريات": 1797179097,
   "تاريخ البريميرليغ": 1797179097,
@@ -753,7 +740,20 @@
   "لنيكولاس": 1797186689,
   "وكوفنتري سيتي": 1797186997,
   "مباراه": 1797186997,
-  "وكوفنتري": 1797186997
+  "وكوفنتري": 1797186997,
+  "حقق هوفنهايم": 1797187600,
+  "مباراه خاضها": 1797187600,
+  "علي ارضه": 1797187600,
+  "ليكون بذلك": 1797187600,
+  "اكثر فريق": 1797187600,
+  "حقق انتصارات": 1797187600,
+  "الرسم التكتيكي": 1797187595,
+  "الرسم": 1797187595,
+  "التكتيكي": 1797187595,
+  "الرسميه لمواجهه": 1797187580,
+  "تشكيله": 1797187580,
+  "الرسميه": 1797187580,
+  "لمواجهه": 1797187580
  },
  "match_glossary": {
   "Riyadh Derby": 1797091608.2041826,
@@ -838,7 +838,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797115321.2564108,
-  "Real Madrid": 1797150714.1643498,
+  "Real Madrid": 1797187590.2395117,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -909,7 +909,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797186439.7998028,
+  "Bayern Munich": 1797187601.9611084,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -958,9 +958,6 @@
   "Emiliano Buendia": 1797186433.9638133
  },
  "parent_en": {
-  "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against",
-  "396304": "Ndicka misses equalizer  • Ndicka misses a chance to equalize.",
-  "396305": "Lazio 2-1 Roma  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Matia Zaccagni scored a penalty. ⚽ Donyell Malen scored, assisted by ",
   "396306": "Valencia and Atlético Madrid draw 1-1  ⚽ Umar Sadiq scored, assisted by Rioja.",
   "396307": "Valencia level against Atlético Madrid  • Omar Sadiq scored the 29th-minute equalizer for Valencia against Atlético Madrid, assisted by Luis",
   "396308": "Gattuso's Lazio clear at the top  • Gattuso's Lazio lead Serie A by six points clear of their nearest rivals.",
@@ -1157,27 +1154,12 @@
   "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • ",
   "396559": "Nicolas Jackson hits hat-trick to reach 15 goals for the season  • Nicolas Jackson scored a hat-trick to reach 15 goals for the season.",
   "396560": "Jackson closes in on the matchball  • Nicolas Jackson chases his hat-trick.",
-  "396562": "Aston Villa thrash Coventry City 6-0"
+  "396562": "Aston Villa thrash Coventry City 6-0",
+  "396563": "Real Madrid lineup announced  • Real Madrid release their starting lineup to face Osasuna.",
+  "396564": "Tactical formation  • Tactical formation.",
+  "396565": "Hoffenheim's impressive home record against Bayern Munich  • Hoffenheim have won 5 of their last 11 home matches against Bayern Munich in th"
  },
  "sent_recent": {
-  "396315": {
-   "msg_id": 19521,
-   "is_media": true,
-   "src_hash": "d00c68712455",
-   "body_hash": "b941b168df63"
-  },
-  "396316": {
-   "msg_id": 19522,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396317": {
-   "msg_id": 19523,
-   "is_media": false,
-   "src_hash": "b1ab5ffeda4c",
-   "body_hash": "bf5e15d01798"
-  },
   "396318": {
    "msg_id": 19524,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "849b67d721a0",
    "body_hash": "4edda33cf235"
+  },
+  "396563": {
+   "msg_id": 19739,
+   "is_media": true,
+   "src_hash": "37471232d5c4",
+   "body_hash": "c074a8dd92a1"
+  },
+  "396564": {
+   "msg_id": 19740,
+   "is_media": true,
+   "src_hash": "eb9640bec73e",
+   "body_hash": "0bc78097fb37"
+  },
+  "396565": {
+   "msg_id": 19741,
+   "is_media": true,
+   "src_hash": "a02200329f60",
+   "body_hash": "9a6d13b9373c"
   }
  },
  "daily_clubs": {
