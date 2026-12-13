@@ -1,10 +1,6 @@
 {
- "offside": 396546,
+ "offside": 396551,
  "seen": [
-  "5c1650b8c1c8",
-  "d25396d32059",
-  "c8354d21db8d",
-  "29553706c73e",
   "6c44e6a2293f",
   "068499c9dae4",
   "6d3900e0af51",
@@ -300,14 +296,16 @@
   "bb6c610ea1db",
   "f2e54e472225",
   "0a0b6d44d343",
-  "a848ac9b615d"
+  "a848ac9b615d",
+  "144ff075a4b5",
+  "eea109a208f6",
+  "f12efc74f670",
+  "8e88995cb53c"
  ],
  "seo_msg": 19714,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396301": 19507,
-  "396302": 19508,
   "396304": 19509,
   "396305": 19510,
   "396306": 19511,
@@ -505,7 +503,9 @@
   "396540": 19721,
   "396542": 19722,
   "396544": 19723,
-  "396546": 19724
+  "396546": 19724,
+  "396547": 19725,
+  "396551": 19726
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 35,
-   "fail": 24
+   "ok": 30,
+   "fail": 21
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 17,
+   "ok": 18,
    "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اونيين": 1797176180,
-  "نوردي": 1797176180,
-  "موكيلي": 1797176180,
-  "بصناعه غوميز": 1797176172,
-  "الرابع كامل": 1797176511,
-  "مارتن اوديجارد": 1797176483,
-  "كويستوس تزوليس": 1797176483,
-  "مارتن": 1797176483,
   "اوديجارد": 1797176483,
   "كويستوس": 1797176483,
   "طررد بييترو": 1797176794,
@@ -631,7 +623,7 @@
   "اونانا صدها": 1797179808,
   "العيدروس": 1797182478,
   "الاعاده": 1797180449,
-  "جاكسون": 1797184010,
+  "جاكسون": 1797186146,
   "نيكولاس جاكسون": 1797184010,
   "جون ماكغين": 1797182793,
   "نيكولاس": 1797184010,
@@ -753,10 +745,17 @@
   "الذهبي": 1797185808,
   "دفاع كوفنتري": 1797185803,
   "شوارع": 1797185803,
-  "جول \r\n\r\nالخامس": 1797185793
+  "جول \r\n\r\nالخامس": 1797185793,
+  "الهاتريك جاكسون": 1797186146,
+  "الهاتريك": 1797186146,
+  "فيسنيك اسلاني": 1797186100,
+  "تيم ليمبيرلي": 1797186100,
+  "هوفنهايم": 1797186100,
+  "فيسنيك": 1797186100,
+  "اسلاني": 1797186100,
+  "ليمبيرلي": 1797186100
  },
  "match_glossary": {
-  "Fabian Rieder": 1797091634.3909376,
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
@@ -912,7 +911,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797185815.8066766,
+  "Bayern Munich": 1797186138.010262,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -955,11 +954,10 @@
   "Lisandro Martínez": 1797184303.6190338,
   "Wout Weghorst": 1797184926.6291623,
   "Archie Brown": 1797185019.7958844,
-  "Fisnik Aslani": 1797185823.5927756
+  "Fisnik Aslani": 1797186138.010262,
+  "Tim Lemperle": 1797186138.010262
  },
  "parent_en": {
-  "396291": "Mandas denies Malen • Donyell Malen missed the second goal. • Mandas pulled off a stunning save.",
-  "396290": "Inter starting XI confirmed for Torino clash  • Inter have announced their official lineup to face Torino.",
   "396292": "Penalty awarded to Lazio",
   "396293": "Arnaut Danjuma scores for Valencia against Atlético Madrid  • Arnaut Danjuma scored the opening goal for Valencia against Atlético Madrid",
   "396294": "Goal disallowed for offside  • Goal ruled out for offside.",
@@ -1157,21 +1155,11 @@
   "396540": "Golden substitute scores quick-fire double",
   "396542": "Hoffenheim extend lead over Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1].",
   "396544": "Fisnik Aslani",
-  "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]"
+  "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]",
+  "396547": "Third goal for Hoffenheim against Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1] in the 85th minute, scored by Fisni",
+  "396551": "Jackson hits a hat-trick"
  },
  "sent_recent": {
-  "396301": {
-   "msg_id": 19507,
-   "is_media": false,
-   "src_hash": "ece5c52d2d53",
-   "body_hash": "15df0b28fdfd"
-  },
-  "396302": {
-   "msg_id": 19508,
-   "is_media": true,
-   "src_hash": "f61626e3ff21",
-   "body_hash": "560481ac8d33"
-  },
   "396304": {
    "msg_id": 19509,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "0a0b6d44d343",
    "body_hash": "a848ac9b615d"
+  },
+  "396547": {
+   "msg_id": 19725,
+   "is_media": true,
+   "src_hash": "144ff075a4b5",
+   "body_hash": "eea109a208f6"
+  },
+  "396551": {
+   "msg_id": 19726,
+   "is_media": false,
+   "src_hash": "f12efc74f670",
+   "body_hash": "8e88995cb53c"
   }
  },
  "daily_clubs": {
