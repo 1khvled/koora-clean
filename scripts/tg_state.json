@@ -1,8 +1,6 @@
 {
- "offside": 396776,
+ "offside": 396777,
  "seen": [
-  "7d2324f95fe7",
-  "0461a497c5e1",
   "57edb17e44ae",
   "39094404182a",
   "aaeb7c57f37a",
@@ -300,13 +298,14 @@
   "5aa8e3158093",
   "d12e891d38e6",
   "c863e4cf6a53",
-  "5c59285700cb"
+  "5c59285700cb",
+  "65c8cbbeeeee",
+  "fd14f3194b57"
  ],
  "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396547": 19725,
   "396551": 19726,
   "396552": 19727,
   "396553": 19728,
@@ -505,7 +504,8 @@
   "396773": 19939,
   "396774": 19940,
   "396775": 19941,
-  "396776": 19942
+  "396776": 19942,
+  "396777": 19945
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 46,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هيريرا": 1797194883,
-  "اسيست راشفورد": 1797194874,
-  "اسيست": 1797198376,
-  "كرييستال بالاس": 1797194871,
-  "يوناييتد": 1797194871,
-  "وتصدي": 1797194840,
   "ميسون ماونت": 1797194840,
   "ميسون": 1797194840,
   "ماونت": 1797194840,
@@ -753,7 +747,13 @@
   "بديلا": 1797199339,
   "ويبصم": 1797199339,
   "احتساب": 1797199315,
-  "خماسييه": 1797199290
+  "خماسييه": 1797199290,
+  "يختتم مبارياته": 1797199600,
+  "علي سانتياغو": 1797199600,
+  "باكبر انتصار": 1797199600,
+  "يختتم": 1797199600,
+  "مبارياته": 1797199600,
+  "سانتياغو": 1797199600
  },
  "match_glossary": {
   "Manchester City's": 1797108396.9336233,
@@ -782,7 +782,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797199421.0390632,
-  "Real Madrid": 1797199421.0390632,
+  "Real Madrid": 1797199607.523128,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -958,7 +958,6 @@
   "Goal Calculation": 1797199335.00846
  },
  "parent_en": {
-  "396530": "Hoffenheim take the lead against Bayern Munich  • Adam Hložek scored the second goal for Hoffenheim against Bayern Munich, assisted by Wout ",
   "396531": "Goal replay",
   "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as",
   "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle.",
@@ -1157,15 +1156,10 @@
   "396773": "Carlos Espí goal replay  • Goal replay: Carlos Espí",
   "396774": "Real Madrid thrash Osasuna 5-0  ⚽ Kylian Mbappé scored a penalty for Real Madrid. ⚽ Bernardo Silva scored, assisted by Arda Güler. ⚽ Arda Gü",
   "396775": "Arda Güler named man of the match",
-  "396776": "José Mourinho sets La Liga record  • José Mourinho became the fastest manager to reach 100 wins in La Liga, doing so in 131 matches to surpa"
+  "396776": "José Mourinho sets La Liga record  • José Mourinho became the fastest manager to reach 100 wins in La Liga, doing so in 131 matches to surpa",
+  "396777": "Real Madrid wrap up 2026 Bernabéu fixtures with biggest La Liga win"
  },
  "sent_recent": {
-  "396547": {
-   "msg_id": 19725,
-   "is_media": true,
-   "src_hash": "144ff075a4b5",
-   "body_hash": "eea109a208f6"
-  },
   "396551": {
    "msg_id": 19726,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "c863e4cf6a53",
    "body_hash": "5c59285700cb"
+  },
+  "396777": {
+   "msg_id": 19945,
+   "is_media": true,
+   "src_hash": "65c8cbbeeeee",
+   "body_hash": "fd14f3194b57"
   }
  },
  "daily_clubs": {
