@@ -1,12 +1,6 @@
 {
- "offside": 396322,
+ "offside": 396325,
  "seen": [
-  "f0c88a01b295",
-  "d7a2028d00a6",
-  "b525816774ac",
-  "4a21c7c074db",
-  "15773ed88454",
-  "784c1520247f",
   "5866728f8c78",
   "432f25b179e4",
   "c63cc36cdc8e",
@@ -300,15 +294,18 @@
   "75bd2acf7a35",
   "f4adcbde6b32",
   "68976e3e31d6",
-  "22673e61daf6"
+  "22673e61daf6",
+  "32c34eacb634",
+  "5440557c1e22",
+  "93ecac621947",
+  "166f32b76a46",
+  "9586a9463588",
+  "65f53c9d71ef"
  ],
  "seo_msg": 19515,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396059": 19305,
-  "396060": 19308,
-  "396061": 19309,
   "396062": 19310,
   "396063": 19311,
   "396064": 19312,
@@ -505,7 +502,10 @@
   "396318": 19524,
   "396320": 19525,
   "396321": 19526,
-  "396322": 19527
+  "396322": 19527,
+  "396323": 19528,
+  "396324": 19529,
+  "396325": 19530
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -514,50 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 41,
-   "fail": 12
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 24,
-   "fail": 33
+   "ok": 26,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 30
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 32
+   "fail": 33
   }
  },
  "unknown_ar_names": {
-  "اعاده": 1797169016,
-  "ايتور رويبال": 1797111692,
-  "ايتور": 1797111692,
-  "رويبال": 1797111692,
   "اناستاسيوس دوفيكاس": 1797111684,
   "يصل الي": 1797112000,
   "مساهمته التهديفيه": 1797112000,
@@ -648,7 +644,7 @@
   "الرسميه لمواجهه": 1797167483,
   "لمواجهه": 1797167483,
   "اسيسست كريستانتي": 1797163610,
-  "اسيسست": 1797163610,
+  "اسيسست": 1797170817,
   "كريستانتي": 1797163610,
   "التععاددل روومما": 1797163597,
   "التععاددل": 1797169599,
@@ -679,7 +675,7 @@
   "ططررد": 1797164789,
   "مددرب": 1797164789,
   "غاسبريني": 1797164789,
-  "فوريست": 1797166294,
+  "فوريست": 1797170784,
   "انقاذ رايع": 1797166879,
   "باليردي امام": 1797166879,
   "انقاذ": 1797166879,
@@ -753,10 +749,13 @@
   "بدايه المباريات": 1797170484,
   "حفيظ دراجي": 1797170484,
   "محمد مبروكي": 1797170484,
-  "المباريات": 1797170484
+  "المباريات": 1797170484,
+  "اسيسست هيوم": 1797170817,
+  "ويلسون ايسيدور": 1797170812,
+  "ويلسون": 1797170812,
+  "ايسيدور": 1797170812
  },
  "match_glossary": {
-  "Al-Ahli": 1797017518.7217736,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
   "Loic Isoma": 1797008233.1443992,
@@ -938,7 +937,7 @@
   "Tijjani Noslin": 1797168712.567406,
   "Gustav Isaksen": 1797168712.567406,
   "Bryan Cristante": 1797168712.567406,
-  "Nottingham Forest": 1797170489.1441972,
+  "Nottingham Forest": 1797170789.7696714,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
   "Arnaut Danjuma": 1797170227.3893833,
@@ -955,12 +954,10 @@
   "Emirates Stadium": 1797170489.1441972,
   "American Express Stadium": 1797170489.1441972,
   "Mohamed Mabrouki": 1797170489.1441972,
-  "Nawfal Bachi": 1797170489.1441972
+  "Nawfal Bachi": 1797170489.1441972,
+  "Wilson Isidor": 1797170812.8105626
  },
  "parent_en": {
-  "396044": "Fermín shines  • Fermín put in a standout performance.",
-  "396049": "Chavarría in severe pain and doubtful to continue  • Chavarría is in severe pain and may have to be substituted.",
-  "396052": "Full video of the second Barcelona goal",
   "396053": "Chavarría returns  • Chavarría returns.",
   "396054": "Paris Saint-Germain secure 2-0 victory  • Vitinha scored a penalty for Paris Saint-Germain. • Quentin Ndjantou scored, assisted by Ferran To",
   "396055": "Narrow escape from the opening goal due to offside  • An early goal was disallowed for offside.",
@@ -1157,27 +1154,12 @@
   "396318": "Arnaut Danjuma draws Valencia level  • ⚽️ Arnaut Danjuma scored in the 44th minute as Valencia made it 2-2 against Atlético Madrid.",
   "396320": "🚨⚽️ | End of the first half [Spanish La Liga - Matchday 16]:  • [⚽️] Atlético Madrid 2-2 Valencia [⚽️]  ⚽️⚽️ José Copete. [OG] 🤩⚽️ Alejandro",
   "396321": "Premier League matchday 15 kick-offs underway  • Arsenal face Bournemouth at Emirates Stadium, broadcast on beIN SPORTS 1 with commentary by",
-  "396322": "Inter Milan vs Torino kicks off in Serie A  • Inter Milan face Torino at the Stadio Giuseppe Meazza in Serie A matchday 15."
+  "396322": "Inter Milan vs Torino kicks off in Serie A  • Inter Milan face Torino at the Stadio Giuseppe Meazza in Serie A matchday 15.",
+  "396323": "Sunderland take the lead against Nottingham Forest  • First goal Sunderland against Nottingham Forest [1-0]",
+  "396324": "Wilson Isidor",
+  "396325": "Hume assist"
  },
  "sent_recent": {
-  "396059": {
-   "msg_id": 19305,
-   "is_media": false,
-   "src_hash": "53b917ce45ca",
-   "body_hash": "37c23bd12721"
-  },
-  "396060": {
-   "msg_id": 19308,
-   "is_media": false,
-   "src_hash": "b40c667387bc",
-   "body_hash": "717cfe420ef6"
-  },
-  "396061": {
-   "msg_id": 19309,
-   "is_media": true,
-   "src_hash": "0d8b0bfe1f19",
-   "body_hash": "4b8fd0ff77b2"
-  },
   "396062": {
    "msg_id": 19310,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "68976e3e31d6",
    "body_hash": "22673e61daf6"
+  },
+  "396323": {
+   "msg_id": 19528,
+   "is_media": false,
+   "src_hash": "32c34eacb634",
+   "body_hash": "5440557c1e22"
+  },
+  "396324": {
+   "msg_id": 19529,
+   "is_media": false,
+   "src_hash": "93ecac621947",
+   "body_hash": "166f32b76a46"
+  },
+  "396325": {
+   "msg_id": 19530,
+   "is_media": false,
+   "src_hash": "9586a9463588",
+   "body_hash": "65f53c9d71ef"
   }
  },
  "daily_clubs": {
