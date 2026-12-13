@@ -1,10 +1,6 @@
 {
- "offside": 396777,
+ "offside": 396779,
  "seen": [
-  "57edb17e44ae",
-  "39094404182a",
-  "aaeb7c57f37a",
-  "0ae4944eb5ac",
   "3eb8c65da772",
   "2534a0ab7400",
   "f1137222c57a",
@@ -300,14 +296,16 @@
   "c863e4cf6a53",
   "5c59285700cb",
   "65c8cbbeeeee",
-  "fd14f3194b57"
+  "fd14f3194b57",
+  "cd3bac6e3d30",
+  "cf3d0eb950cd",
+  "32bc8f095dcd",
+  "9654d320cd00"
  ],
  "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396551": 19726,
-  "396552": 19727,
   "396553": 19728,
   "396554": 19729,
   "396555": 19730,
@@ -505,7 +503,9 @@
   "396774": 19940,
   "396775": 19941,
   "396776": 19942,
-  "396777": 19945
+  "396777": 19945,
+  "396778": 19946,
+  "396779": 19947
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
+   "ok": 48,
    "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ميسون ماونت": 1797194840,
-  "ميسون": 1797194840,
-  "ماونت": 1797194840,
-  "لاسي وتصدي": 1797194810,
-  "دين هندرسون": 1797194810,
-  "هندرسون": 1797194810,
-  "يعود سريعا": 1797194801,
-  "ولكن يعرج": 1797194801,
-  "يطالب": 1797194801,
-  "بالانذار": 1797194801,
-  "نهايه": 1797199419,
   "زكاراي اثيكامي": 1797198435,
   "الجوله": 1797199419,
   "السادسه": 1797199419,
@@ -609,7 +598,7 @@
   "ديالو": 1797195406,
   "وكذلك مباراه": 1797195379,
   "وكذلك": 1797195379,
-  "مباراه": 1797199435,
+  "مباراه": 1797200196,
   "وليون": 1797195379,
   "تسديده خطيره": 1797195680,
   "غونسالو راموس": 1797195680,
@@ -753,7 +742,18 @@
   "باكبر انتصار": 1797199600,
   "يختتم": 1797199600,
   "مبارياته": 1797199600,
-  "سانتياغو": 1797199600
+  "سانتياغو": 1797199600,
+  "وقدم مباراه": 1797200196,
+  "مذهله وسجل": 1797200196,
+  "هدفا رايعا": 1797200196,
+  "انا سعيد": 1797200196,
+  "رايعا": 1797200196,
+  "التسجيل مجددا": 1797200187,
+  "مقاعد البدلاء": 1797200187,
+  "كما اقول": 1797200187,
+  "اكون مستعدا": 1797200187,
+  "وان اغتنم": 1797200187,
+  "وصلتني تسديده": 1797200187
  },
  "match_glossary": {
   "Manchester City's": 1797108396.9336233,
@@ -781,7 +781,7 @@
   "Anastasios Dovikas": 1797111688.6532414,
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
-  "Vinícius Júnior": 1797199421.0390632,
+  "Vinícius Júnior": 1797200198.7003014,
   "Real Madrid": 1797199607.523128,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
@@ -946,7 +946,7 @@
   "Yunus Musah": 1797196904.0944917,
   "Thibaut Courtois": 1797197237.182268,
   "Ante Budimir": 1797197881.3085783,
-  "Carlos Espí": 1797199408.810021,
+  "Carlos Espí": 1797200198.7003014,
   "Ferland Mendy": 1797198682.7927375,
   "The General": 1797198676.772375,
   "Thiago Pitarch": 1797198668.7617614,
@@ -958,8 +958,6 @@
   "Goal Calculation": 1797199335.00846
  },
  "parent_en": {
-  "396531": "Goal replay",
-  "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as",
   "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle.",
   "396535": "Aston Villa 4th goal against Coventry City",
   "396536": "Alisson",
@@ -1157,21 +1155,11 @@
   "396774": "Real Madrid thrash Osasuna 5-0  ⚽ Kylian Mbappé scored a penalty for Real Madrid. ⚽ Bernardo Silva scored, assisted by Arda Güler. ⚽ Arda Gü",
   "396775": "Arda Güler named man of the match",
   "396776": "José Mourinho sets La Liga record  • José Mourinho became the fastest manager to reach 100 wins in La Liga, doing so in 131 matches to surpa",
-  "396777": "Real Madrid wrap up 2026 Bernabéu fixtures with biggest La Liga win"
+  "396777": "Real Madrid wrap up 2026 Bernabéu fixtures with biggest La Liga win",
+  "396778": "Carlos Espí delighted after latest substitute goal  • Carlos Espí: Scoring off the bench again is all about staying ready and taking my chan",
+  "396779": "Carlos Espí heaps praise on Vinícius Júnior  • Carlos Espí described the goal by Vinícius Júnior as brilliant, noting his amazing performanc"
  },
  "sent_recent": {
-  "396551": {
-   "msg_id": 19726,
-   "is_media": false,
-   "src_hash": "f12efc74f670",
-   "body_hash": "8e88995cb53c"
-  },
-  "396552": {
-   "msg_id": 19727,
-   "is_media": false,
-   "src_hash": "dd910567e037",
-   "body_hash": "c64db6385eff"
-  },
   "396553": {
    "msg_id": 19728,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "65c8cbbeeeee",
    "body_hash": "fd14f3194b57"
+  },
+  "396778": {
+   "msg_id": 19946,
+   "is_media": true,
+   "src_hash": "cd3bac6e3d30",
+   "body_hash": "cf3d0eb950cd"
+  },
+  "396779": {
+   "msg_id": 19947,
+   "is_media": true,
+   "src_hash": "32bc8f095dcd",
+   "body_hash": "9654d320cd00"
   }
  },
  "daily_clubs": {
