@@ -1,10 +1,6 @@
 {
- "offside": 396360,
+ "offside": 396364,
  "seen": [
-  "fa28f895c87d",
-  "a9571ec8634d",
-  "06038c6000f0",
-  "55f14c98c604",
   "85d6a5d8a8a2",
   "42d6ae5e73cc",
   "408009401140",
@@ -300,15 +296,16 @@
   "b050048616cb",
   "60627c94d06e",
   "s:1b33760ecda5",
-  "8d111d212306"
+  "8d111d212306",
+  "baaad45de932",
+  "bbf164e405bc",
+  "71d5ac8db87d",
+  "3e9fef8ba344"
  ],
  "seo_msg": 19563,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396096": 19342,
-  "396097": 19343,
-  "396098": 19344,
   "396099": 19345,
   "396101": 19346,
   "396102": 19347,
@@ -505,7 +502,10 @@
   "396356": 19559,
   "396357": 19560,
   "396359": 19561,
-  "396360": 19562
+  "396360": 19562,
+  "396362": 19565,
+  "396363": 19566,
+  "396364": 19567
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,7 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "نضيع وقتنا": 1797150712,
   "بمتابعه الخصم": 1797150712,
   "الفارق": 1797150712,
   "بينكم": 1797150712,
@@ -671,7 +670,7 @@
   "دانجوما": 1797169898,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
-  "التعادل": 1797172696,
+  "التعادل": 1797172886,
   "لروما": 1797167786,
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
@@ -753,10 +752,10 @@
   "ماندراغورا": 1797172642,
   "الثثانيي تورينو": 1797172615,
   "تزوليس يضيع": 1797172585,
-  "انفراد": 1797172577
+  "انفراد": 1797172577,
+  "اعادات": 1797172914
  },
  "match_glossary": {
-  "Houssem Aouar": 1797013685.9162126,
   "Merih Demiral": 1797013324.7345636,
   "Mohammad Sulaiman Bakour": 1797012565.7719517,
   "Florian Wirtz": 1797012561.242558,
@@ -953,13 +952,12 @@
   "Jack Hinshelwood": 1797171726.1856172,
   "Diego Gomez": 1797172065.8926046,
   "Pascal Groß": 1797172065.8926046,
-  "James Hill": 1797172700.3056347,
+  "James Hill": 1797172911.5923343,
   "Thierno Barry": 1797172691.8859482,
-  "Rolando Mandragora": 1797172643.563057
+  "Rolando Mandragora": 1797172643.563057,
+  "Justin Kluivert": 1797172911.5923343
  },
  "parent_en": {
-  "396085": "Manchester City draw with Chelsea",
-  "396086": "Powerful strike hits the back of the net  • Erling Haaland scored with a powerful shot into the back of the net",
   "396087": "Erling Haaland draws Manchester City level with Chelsea  ⚽ Erling Haaland scored in the 52nd minute, assisted by Jérémy Doku, making it Manc",
   "396088": "Furious reaction from Xabi Alonso  • Xabi Alonso was visibly furious following the goal.",
   "396090": "Xabi Alonso fury on the touchline  • Xabi Alonso was furious following the goal.",
@@ -1157,27 +1155,11 @@
   "396356": "Thierno Barry scores  • Thierno Barry scored.",
   "396357": "Disallowed goal for Thierno Barry",
   "396359": "Bournemouth and Arsenal share the spoils  • Bournemouth draw with Arsenal.",
-  "396360": "James Hill"
+  "396360": "James Hill",
+  "396363": "Bournemouth draw level against Arsenal  • James Hill scored the 32nd-minute equalising goal for Bournemouth against Arsenal, making it 1-1, ",
+  "396364": "Bournemouth goal replay"
  },
  "sent_recent": {
-  "396096": {
-   "msg_id": 19342,
-   "is_media": false,
-   "src_hash": "faf94ba1bdc3",
-   "body_hash": "0fd14ebeb2cb"
-  },
-  "396097": {
-   "msg_id": 19343,
-   "is_media": false,
-   "src_hash": "0ff7dfcef8f3",
-   "body_hash": "13b3a2a4c9a8"
-  },
-  "396098": {
-   "msg_id": 19344,
-   "is_media": false,
-   "src_hash": "39fa6bcf8bcf",
-   "body_hash": "dbe340c2cacb"
-  },
   "396099": {
    "msg_id": 19345,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": false,
    "src_hash": "s:1b33760ecda5",
    "body_hash": "8d111d212306"
+  },
+  "396362": {
+   "msg_id": 19565,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396363": {
+   "msg_id": 19566,
+   "is_media": true,
+   "src_hash": "baaad45de932",
+   "body_hash": "bbf164e405bc"
+  },
+  "396364": {
+   "msg_id": 19567,
+   "is_media": true,
+   "src_hash": "71d5ac8db87d",
+   "body_hash": "3e9fef8ba344"
   }
  },
  "daily_clubs": {
