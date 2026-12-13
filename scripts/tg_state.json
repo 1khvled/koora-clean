@@ -1,13 +1,6 @@
 {
- "offside": 396303,
+ "offside": 396306,
  "seen": [
-  "fd2dabcc194a",
-  "faf94ba1bdc3",
-  "0fd14ebeb2cb",
-  "0ff7dfcef8f3",
-  "13b3a2a4c9a8",
-  "39fa6bcf8bcf",
-  "dbe340c2cacb",
   "668cfe7cee89",
   "7a80d89b8383",
   "s:90a86b329522",
@@ -300,15 +293,19 @@
   "ece5c52d2d53",
   "15df0b28fdfd",
   "f61626e3ff21",
-  "560481ac8d33"
+  "560481ac8d33",
+  "d49094af79b0",
+  "08c542b18377",
+  "34b678179b6c",
+  "d639a3ae8f4e",
+  "431b33660ba3",
+  "0adc442a3127",
+  "adc8ac458747"
  ],
  "seo_msg": 19493,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396040": 19288,
-  "396041": 19289,
-  "396043": 19290,
   "396045": 19291,
   "396046": 19292,
   "396048": 19293,
@@ -505,7 +502,10 @@
   "396299": 19505,
   "396300": 19506,
   "396301": 19507,
-  "396302": 19508
+  "396302": 19508,
+  "396304": 19509,
+  "396305": 19510,
+  "396306": 19511
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,28 +513,28 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 46,
-   "fail": 12
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 21,
-   "fail": 31
+   "ok": 22,
+   "fail": 32
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 11,
-   "fail": 48
+   "fail": 49
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 25,
-   "fail": 35
+   "ok": 22,
+   "fail": 29
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كوموو": 1797106909,
-  "فيرغسوون": 1797106909,
-  "لويس فيرغسون": 1797111684,
-  "خوان ميراندا": 1797107842,
-  "نهايه": 1797164813,
-  "الجوله": 1797167215,
-  "الخامسه": 1797107842,
   "ياسر الزابيري": 1797108130,
   "انييغو فيسينتي": 1797108130,
   "الزابيري": 1797108130,
@@ -687,12 +680,12 @@
   "اسيسست": 1797163610,
   "كريستانتي": 1797163610,
   "التععاددل روومما": 1797163597,
-  "التععاددل": 1797163597,
+  "التععاددل": 1797168716,
   "روومما": 1797163597,
   "جميع البطولات": 1797164184,
   "البطولات": 1797164184,
   "مباراه": 1797164184,
-  "اسيست": 1797164184,
+  "اسيست": 1797168716,
   "مرراجععه": 1797164513,
   "بعدد مرراجععه": 1797164513,
   "يلغغي الهددف": 1797164513,
@@ -706,9 +699,9 @@
   "ماتياس": 1797164501,
   "سوولي": 1797164501,
   "خيالي": 1797167239,
-  "الجوله الخامسه": 1797164813,
-  "برايان كريستانتي": 1797164813,
-  "جان بييرو": 1797164813,
+  "الجوله الخامسه": 1797168707,
+  "برايان كريستانتي": 1797168707,
+  "جان بييرو": 1797168707,
   "لمشاهده الهدفين": 1797164813,
   "ططررد مددرب": 1797164789,
   "روما غاسبريني": 1797164789,
@@ -743,7 +736,7 @@
   "دانجوما": 1797167496,
   "لولي يضيع": 1797167786,
   "التعادل لروما": 1797167786,
-  "التعادل": 1797167786,
+  "التعادل": 1797168683,
   "لروما": 1797167786,
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
@@ -753,11 +746,16 @@
   "يحتسب علي": 1797168425,
   "كوبيتي هدفا": 1797168425,
   "يحتسب": 1797168425,
-  "عكسيا": 1797168425
+  "عكسيا": 1797168425,
+  "عمر صادق": 1797168716,
+  "اسيست ريوخا": 1797168716,
+  "ريوخا": 1797168716,
+  "نهايه المباراه": 1797168707,
+  "ماتيا زاكاني": 1797168707,
+  "نديكا يضيع": 1797168683,
+  "نديكا": 1797168683
  },
  "match_glossary": {
-  "Theo Hernández": 1797001305.3871179,
-  "Breaking News": 1797001770.850137,
   "The Dutch": 1797001770.850137,
   "Matteo Moretto": 1797001770.850137,
   "Rúben Neves": 1797008233.1443992,
@@ -943,24 +941,23 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797168471.2928083,
+  "Atlético Madrid": 1797168717.016925,
   "Donyell Malen's": 1797164190.7567718,
-  "Donyell Malen": 1797167240.1926577,
+  "Donyell Malen": 1797168712.567406,
   "Matias Soule": 1797164502.1478398,
-  "Gian Piero Gasperini": 1797164818.1064155,
-  "Tijjani Noslin": 1797164818.1064155,
-  "Gustav Isaksen": 1797164818.1064155,
-  "Bryan Cristante": 1797164818.1064155,
+  "Gian Piero Gasperini": 1797168712.567406,
+  "Tijjani Noslin": 1797168712.567406,
+  "Gustav Isaksen": 1797168712.567406,
+  "Bryan Cristante": 1797168712.567406,
   "Nottingham Forest": 1797166296.3425217,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
   "Arnaut Danjuma": 1797167496.6485202,
-  "José Copete": 1797168471.2928083
+  "José Copete": 1797168471.2928083,
+  "Umar Sadiq": 1797168717.016925,
+  "Matia Zaccagni": 1797168712.567406
  },
  "parent_en": {
-  "396030": "Olmo  ⚽ Olmo nearly scored",
-  "396031": "Emegha unable to walk",
-  "396032": "Forced Chelsea substitution  • Chelsea made a forced substitution in the 26th minute as Emegha came off injured and Welbeck replaced him.",
   "396033": "Al-Nassr 2-1 Al-Shabab  ⚽ Cristiano Ronaldo scored, assisted by Joao Felix. ⚽ Samu Costa scored, assisted by Cristiano Ronaldo. ⚽ Daniel Pod",
   "396034": "Brilliant effort from Gordon saved by the keeper  • Gordon unleashed a powerful strike that was brilliantly saved by the goalkeeper.",
   "396035": "Gordon almost scored",
@@ -1157,27 +1154,12 @@
   "396299": "Atlético Madrid take the lead against Valencia  • Atlético Madrid scored the first goal against Valencia",
   "396300": "Cardoso",
   "396301": "An own goal is awarded against Copete  • Copete scored an own goal.",
-  "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against"
+  "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against",
+  "396304": "Ndicka misses equalizer  • Ndicka misses a chance to equalize.",
+  "396305": "Lazio 2-1 Roma  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Matia Zaccagni scored a penalty. ⚽ Donyell Malen scored, assisted by ",
+  "396306": "Valencia and Atlético Madrid draw 1-1  ⚽ Umar Sadiq scored, assisted by Rioja."
  },
  "sent_recent": {
-  "396040": {
-   "msg_id": 19288,
-   "is_media": false,
-   "src_hash": "50e450378be9",
-   "body_hash": "8996970f59aa"
-  },
-  "396041": {
-   "msg_id": 19289,
-   "is_media": false,
-   "src_hash": "ee13193d4f16",
-   "body_hash": "bda908a8b658"
-  },
-  "396043": {
-   "msg_id": 19290,
-   "is_media": false,
-   "src_hash": "s:6d89e4cf7517",
-   "body_hash": "s:e58b0f284321"
-  },
   "396045": {
    "msg_id": 19291,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "f61626e3ff21",
    "body_hash": "560481ac8d33"
+  },
+  "396304": {
+   "msg_id": 19509,
+   "is_media": true,
+   "src_hash": "08c542b18377",
+   "body_hash": "34b678179b6c"
+  },
+  "396305": {
+   "msg_id": 19510,
+   "is_media": true,
+   "src_hash": "d639a3ae8f4e",
+   "body_hash": "431b33660ba3"
+  },
+  "396306": {
+   "msg_id": 19511,
+   "is_media": false,
+   "src_hash": "0adc442a3127",
+   "body_hash": "adc8ac458747"
   }
  },
  "daily_clubs": {
