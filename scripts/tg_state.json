@@ -1,10 +1,6 @@
 {
- "offside": 396518,
+ "offside": 396521,
  "seen": [
-  "6b8b3f451b04",
-  "deb0f8bfba3a",
-  "941c364637e9",
-  "4724f034de78",
   "f7942a02f7d0",
   "6af054149916",
   "19366e4ca565",
@@ -300,14 +296,16 @@
   "d7a2028d00a6",
   "d3eaa5e69c2e",
   "ca89f0eb65a6",
-  "1926cd0df1a3"
+  "1926cd0df1a3",
+  "89ad5a0a4080",
+  "8ce5ba64c428",
+  "79ee1593c6b6",
+  "63287504b04f"
  ],
  "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396277": 19485,
-  "396278": 19486,
   "396279": 19487,
   "396280": 19488,
   "396282": 19490,
@@ -505,7 +503,9 @@
   "396512": 19700,
   "396513": 19701,
   "396515": 19702,
-  "396518": 19703
+  "396518": 19703,
+  "396519": 19704,
+  "396521": 19705
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,32 +513,32 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 31,
-   "fail": 21
+   "ok": 32,
+   "fail": 22
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 37
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 9,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
-   "fail": 48
+   "ok": 11,
+   "fail": 40
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
@@ -569,12 +569,12 @@
   "جيوفاني": 1797175875,
   "الثالث تورينو": 1797175854,
   "كادت تزوليس": 1797175825,
-  "تشكيله الفريقين": 1797175814,
-  "كوفنتري سيتي": 1797182793,
-  "تشكيله": 1797176262,
-  "الفريقين": 1797175814,
-  "الرسميه": 1797176262,
-  "كوفنتري": 1797181575,
+  "تشكيله الفريقين": 1797184063,
+  "كوفنتري سيتي": 1797184010,
+  "تشكيله": 1797184063,
+  "الفريقين": 1797184063,
+  "الرسميه": 1797184063,
+  "كوفنتري": 1797184010,
   "كاد الرابع": 1797175809,
   "الرابع": 1797176511,
   "تزولييس": 1797175809,
@@ -674,17 +674,17 @@
   "اونانا صدها": 1797179808,
   "العيدروس": 1797182478,
   "الاعاده": 1797180449,
-  "جاكسون": 1797183691,
-  "نيكولاس جاكسون": 1797182793,
+  "جاكسون": 1797184010,
+  "نيكولاس جاكسون": 1797184010,
   "جون ماكغين": 1797182793,
-  "نيكولاس": 1797180419,
+  "نيكولاس": 1797184010,
   "اسيست رايع": 1797180414,
   "جون ماكجين": 1797180414,
   "اسيست": 1797183691,
   "ماكجين": 1797180414,
   "ادم هلوزيك": 1797182546,
   "هلوزيك": 1797180800,
-  "يوهان مانزامبي": 1797183691,
+  "يوهان مانزامبي": 1797184010,
   "يوهان": 1797183691,
   "مانزامبي": 1797183691,
   "جواو غوميز": 1797182793,
@@ -756,7 +756,6 @@
   "جاكسون \r\n\r\nاسيست": 1797183691
  },
  "match_glossary": {
-  "Paris Saint-Germain": 1797105389.88867,
   "Anton Kadi": 1797090154.5037706,
   "Antwone Kaddour": 1797090101.1599643,
   "Igor Thiago": 1797090437.620766,
@@ -799,7 +798,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797182798.155462,
+  "Coventry City": 1797184057.7052505,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -831,7 +830,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797182798.155462,
+  "Aston Villa": 1797184057.7052505,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -945,7 +944,7 @@
   "Vedat Muriqi": 1797181973.1425464,
   "Hasan Al-Eidaroos": 1797182542.2124977,
   "John McGinn": 1797182798.155462,
-  "Nicolas Jackson": 1797183699.2664516,
+  "Nicolas Jackson": 1797184057.7052505,
   "Johann Manzambi": 1797180795.5275912,
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797182798.155462,
@@ -954,12 +953,11 @@
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
   "Lennart Karl": 1797182548.2324154,
-  "Manchester United": 1797182542.2124977,
-  "Johan Manzambi": 1797183699.2664516
+  "Manchester United": 1797184069.1978827,
+  "Johan Manzambi": 1797184057.7052505,
+  "Crystal Palace": 1797184069.1978827
  },
  "parent_en": {
-  "396266": "Atlético Madrid starting lineup announced  • Atlético Madrid release their official starting XI to face Valencia.",
-  "396267": "Nuslin misses a golden chance  • Nuslin bizarrely misses the second.",
   "396269": "Roma and Lazio share the spoils  • Roma drew 1-1 against Lazio.",
   "396270": "Malen. 🐺🐺",
   "396271": "Cristante assist  • Cristante provided an assist.",
@@ -1157,21 +1155,11 @@
   "396512": "Mohamed Salah substituted  • Mohamed Salah went off in the 64th minute.",
   "396513": "Mohamed Salah leaves and our game is over",
   "396515": "Substituted to prevent his injury from getting worse",
-  "396518": "Nicolas Jackson scores  • Nicolas Jackson scored, assisted by Johan Manzambi."
+  "396518": "Nicolas Jackson scores  • Nicolas Jackson scored, assisted by Johan Manzambi.",
+  "396519": "Aston Villa 3-0 Coventry City  ⚽ Nicolas Jackson scored, assisted by Johan Manzambi, in the 49th minute.",
+  "396521": "Crystal Palace and Manchester United announce starting lineups"
  },
  "sent_recent": {
-  "396277": {
-   "msg_id": 19485,
-   "is_media": false,
-   "src_hash": "28a4fe0a0363",
-   "body_hash": "80aa0890316b"
-  },
-  "396278": {
-   "msg_id": 19486,
-   "is_media": false,
-   "src_hash": "5479f53112f2",
-   "body_hash": "d5741a75f888"
-  },
   "396279": {
    "msg_id": 19487,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "ca89f0eb65a6",
    "body_hash": "1926cd0df1a3"
+  },
+  "396519": {
+   "msg_id": 19704,
+   "is_media": true,
+   "src_hash": "89ad5a0a4080",
+   "body_hash": "8ce5ba64c428"
+  },
+  "396521": {
+   "msg_id": 19705,
+   "is_media": true,
+   "src_hash": "79ee1593c6b6",
+   "body_hash": "63287504b04f"
   }
  },
  "daily_clubs": {
