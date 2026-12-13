@@ -1,10 +1,6 @@
 {
- "offside": 396265,
+ "offside": 396267,
  "seen": [
-  "47d07c5d26ef",
-  "9a7e6cc7fe5d",
-  "53daabc2f29f",
-  "53b917ce45ca",
   "37c23bd12721",
   "b40c667387bc",
   "717cfe420ef6",
@@ -300,14 +296,16 @@
   "34e27cbf09bb",
   "cfeebafc0588",
   "07265087cec7",
-  "7decd9b7e526"
+  "7decd9b7e526",
+  "1c57b12e7596",
+  "522a9653806f",
+  "f099bebe319d",
+  "567f6792734c"
  ],
  "seo_msg": 19471,
  "last_promo": 1797122500.391757,
  "post_retry": {},
  "msgmap": {
-  "396007": 19254,
-  "396008": 19255,
   "396009": 19256,
   "396010": 19257,
   "396011": 19258,
@@ -505,7 +503,9 @@
   "396260": 19470,
   "396262": 19473,
   "396264": 19474,
-  "396265": 19475
+  "396265": 19475,
+  "396266": 19476,
+  "396267": 19477
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797122500.391757,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 39,
+   "ok": 41,
    "fail": 13
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "مارتينيز": 1797104187,
-  "انقااذذ خررافي": 1797104182,
-  "الدقييقه الخاممسه": 1797104182,
-  "انقااذذ": 1797104182,
-  "الدقييقه": 1797104182,
   "الخاممسه": 1797104182,
   "انذار تشافاريا": 1797104174,
   "تشافاريا": 1797104174,
@@ -723,9 +718,9 @@
   "البرتغالي": 1797156400,
   "تشكيله الفريقين": 1797158193,
   "ديربي روما": 1797158193,
-  "تشكيله": 1797158193,
+  "تشكيله": 1797162685,
   "الفريقين": 1797158193,
-  "الرسميه": 1797158193,
+  "الرسميه": 1797162685,
   "ديربي": 1797161791,
   "للتذكير بترتيب": 1797159691,
   "الكالتشيو هذا": 1797159691,
@@ -753,10 +748,14 @@
   "للذياب": 1797160918,
   "بدايه ديربي": 1797161791,
   "فارس عوض": 1797161791,
-  "نووسليين": 1797162120
+  "نووسليين": 1797162120,
+  "نوسلين يضيع": 1797162694,
+  "نوسلين": 1797162694,
+  "بغرابه": 1797162694,
+  "الرسميه لمواجهه": 1797162685,
+  "لمواجهه": 1797162685
  },
  "match_glossary": {
-  "Matteo Retegui": 1796996522.1048648,
   "Diego Gómez": 1796994985.2590067,
   "Premier League Goal": 1796994985.2590067,
   "Mohammed Al-Qahtani": 1796996239.4065375,
@@ -955,11 +954,10 @@
   "Manu Koné": 1797160928.1235502,
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
-  "Stadio Olimpico": 1797161801.864765
+  "Stadio Olimpico": 1797161801.864765,
+  "Atlético Madrid": 1797162690.5630996
  },
  "parent_en": {
-  "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense.",
-  "396000": "Caicedo injury concern  • Caicedo went down with an injury.",
   "396001": "Come back.",
   "396002": "Olmo close to scoring  • Olmo's effort was blocked by the defense.",
   "396003": "Nieto fires over the bar  • Nieto's shot sailed over the crossbar.",
@@ -1157,21 +1155,11 @@
   "396260": "Manu Koné and Paulo Dybala ready in warm-ups • Manu Koné and Paulo Dybala pictured during warm-up drills for the team.",
   "396262": "Rome Derby kicks off in Serie A  • Lazio face Roma in the 15th round of the Serie A season at the Stadio Olimpico.",
   "396264": "Lazio 1-0 Roma  • Lazio scored the first goal against Roma to lead 1-0.",
-  "396265": "Nooslians"
+  "396265": "Nooslians",
+  "396266": "Atlético Madrid starting lineup announced  • Atlético Madrid release their official starting XI to face Valencia.",
+  "396267": "Nuslin misses a golden chance  • Nuslin bizarrely misses the second."
  },
  "sent_recent": {
-  "396007": {
-   "msg_id": 19254,
-   "is_media": false,
-   "src_hash": "s:ea6f9aa39701",
-   "body_hash": "bb8d8d21abdb"
-  },
-  "396008": {
-   "msg_id": 19255,
-   "is_media": false,
-   "src_hash": "440a36e529ec",
-   "body_hash": "s:78af62cbd0fa"
-  },
   "396009": {
    "msg_id": 19256,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "07265087cec7",
    "body_hash": "7decd9b7e526"
+  },
+  "396266": {
+   "msg_id": 19476,
+   "is_media": true,
+   "src_hash": "1c57b12e7596",
+   "body_hash": "522a9653806f"
+  },
+  "396267": {
+   "msg_id": 19477,
+   "is_media": true,
+   "src_hash": "f099bebe319d",
+   "body_hash": "567f6792734c"
   }
  },
  "daily_clubs": {
