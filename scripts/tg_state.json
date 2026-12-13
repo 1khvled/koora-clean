@@ -1,9 +1,6 @@
 {
- "offside": 396570,
+ "offside": 396571,
  "seen": [
-  "98ef4feb5abe",
-  "ba1c6134e71c",
-  "030fa7198789",
   "020f07ff42ec",
   "c90a4dc7db6d",
   "16cc04b76faa",
@@ -300,13 +297,15 @@
   "e9cca9058bad",
   "02a96e14d351",
   "70ca5c60baf2",
-  "4d0f51c960e8"
+  "4d0f51c960e8",
+  "86deb6acc2c8",
+  "742872ddbc04",
+  "24f30baeb0cb"
  ],
  "seo_msg": 19736,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396324": 19529,
   "396325": 19530,
   "396326": 19531,
   "396327": 19532,
@@ -505,7 +504,8 @@
   "396567": 19743,
   "396568": 19744,
   "396569": 19745,
-  "396570": 19746
+  "396570": 19746,
+  "396571": 19747
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 21
+   "ok": 34,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 19,
@@ -631,7 +631,7 @@
   "برراون": 1797181339,
   "جول\r\n\r\nالتععاددل": 1797181295,
   "التععاددل": 1797181295,
-  "اعاده": 1797184930,
+  "اعاده": 1797189696,
   "اعاده ركله": 1797181723,
   "الجزاء الضايعه": 1797181723,
   "الضايعه": 1797181723,
@@ -746,9 +746,10 @@
   "تشكيله الفريقين": 1797188490,
   "الفريقين": 1797188490,
   "زيركزي يضيع": 1797189118,
-  "زيركزي": 1797189398,
+  "زيركزي": 1797189696,
   "انفراد": 1797189118,
-  "فرصه زيركزي": 1797189398
+  "فرصه زيركزي": 1797189398,
+  "اعاده فرصه": 1797189696
  },
  "match_glossary": {
   "Thiago Silva": 1797091894.9335275,
@@ -953,7 +954,6 @@
   "Selhurst Park": 1797188503.3156629
  },
  "parent_en": {
-  "396311": "Brilliant free-kick goal  • Scored a brilliant free-kick goal.",
   "396312": "Alejandro Grimaldo scores for Atlético Madrid  • ⚽️ Atlético Madrid 2-1 Valencia: Alejandro Grimaldo scored the second goal in the 34th minu",
   "396313": "Spaniard's fine finish  • The Spanish player placed it brilliantly.",
   "396315": "Grimaldo's trademark celebration  • Alejandro Grimaldo celebrates in his usual style.",
@@ -1152,15 +1152,10 @@
   "396567": "Official lineups confirmed for Napoli against AC Milan  • Official starting XIs announced for Napoli and Milan.",
   "396568": "Match start: Crystal Palace vs Manchester United  • Crystal Palace vs Manchester United in the Premier League Matchday 15. • The match is be",
   "396569": "Zirkzee misses one-on-one chance",
-  "396570": "Zirkzee chance"
+  "396570": "Zirkzee chance",
+  "396571": "Zirkzee chance replay"
  },
  "sent_recent": {
-  "396324": {
-   "msg_id": 19529,
-   "is_media": false,
-   "src_hash": "93ecac621947",
-   "body_hash": "166f32b76a46"
-  },
   "396325": {
    "msg_id": 19530,
    "is_media": false,
@@ -2346,14 +2341,20 @@
   "396569": {
    "msg_id": 19745,
    "is_media": false,
-   "src_hash": "70b6f8cafe09",
-   "body_hash": "86deb6acc2c8"
+   "src_hash": "9dac53b4e991",
+   "body_hash": "cb53c44d2966"
   },
   "396570": {
    "msg_id": 19746,
    "is_media": true,
    "src_hash": "70ca5c60baf2",
    "body_hash": "4d0f51c960e8"
+  },
+  "396571": {
+   "msg_id": 19747,
+   "is_media": true,
+   "src_hash": "742872ddbc04",
+   "body_hash": "24f30baeb0cb"
   }
  },
  "daily_clubs": {
