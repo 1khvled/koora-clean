@@ -1,8 +1,6 @@
 {
- "offside": 396296,
+ "offside": 396297,
  "seen": [
-  "38ed51b5d6f6",
-  "0bcacaeb4ac7",
   "67bf689a4703",
   "8ca8ef3f1781",
   "e8ad67a3ad29",
@@ -300,13 +298,14 @@
   "4eca7b9b0203",
   "f5b4fa8c3113",
   "94f92dd085d7",
-  "f11bd4c17787"
+  "f11bd4c17787",
+  "a4408593f26a",
+  "cb241aca9d95"
  ],
  "seo_msg": 19493,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396033": 19281,
   "396034": 19282,
   "396035": 19283,
   "396038": 19286,
@@ -505,7 +504,8 @@
   "396293": 19500,
   "396294": 19501,
   "396295": 19502,
-  "396296": 19503
+  "396296": 19503,
+  "396297": 19504
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 12
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 25,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الاوروبيه الخمسه": 1797106038,
-  "بعدما وصل": 1797106038,
-  "غابرييل خيسوس": 1797106007,
-  "متجاوزا عدد": 1797106007,
   "اهدافه طوال": 1797106007,
   "والذي بلغ": 1797106007,
   "غابرييل": 1797106007,
@@ -753,7 +749,11 @@
   "بداعي": 1797167499,
   "التسلل": 1797167499,
   "ارنو دانجوما": 1797167496,
-  "دانجوما": 1797167496
+  "دانجوما": 1797167496,
+  "لولي يضيع": 1797167786,
+  "التعادل لروما": 1797167786,
+  "التعادل": 1797167786,
+  "لروما": 1797167786
  },
  "match_glossary": {
   "Al-Hazm Club Stadium": 1797001049.852363,
@@ -958,7 +958,6 @@
   "Arnaut Danjuma": 1797167496.6485202
  },
  "parent_en": {
-  "396025": "Al-Nassr edge ahead against Al-Shabab  • Samu Costa scored the second goal for Al-Nassr against Al-Shabab in the 84th minute, assisted by Cr",
   "396026": "Raphinha credited with assist",
   "396027": "Emegha injury concern forces Welbeck warm-up  • Emegha went down injured, prompting Welbeck to start warming up.",
   "396028": "Olmo shot saved by the goalkeeper",
@@ -1157,15 +1156,10 @@
   "396293": "Arnaut Danjuma scores for Valencia against Atlético Madrid  • Arnaut Danjuma scored the opening goal for Valencia against Atlético Madrid",
   "396294": "Goal disallowed for offside  • Goal ruled out for offside.",
   "396295": "Lazio's second goal against Roma  ⚽ Zaccagni scored a penalty for Lazio.",
-  "396296": "Disallowed Valencia goal"
+  "396296": "Disallowed Valencia goal",
+  "396297": "Loli misses equalizer for Roma  • Loli missed a chance to equalize for Roma."
  },
  "sent_recent": {
-  "396033": {
-   "msg_id": 19281,
-   "is_media": true,
-   "src_hash": "d97dbfa68f63",
-   "body_hash": "a7c5deb76d1c"
-  },
   "396034": {
    "msg_id": 19282,
    "is_media": false,
@@ -2321,8 +2315,8 @@
   "396291": {
    "msg_id": 19497,
    "is_media": false,
-   "src_hash": "9b69790edc84",
-   "body_hash": "1437c4e7eb7a"
+   "src_hash": "deda6c686f5f",
+   "body_hash": "1f54d45c8626"
   },
   "396290": {
    "msg_id": 19498,
@@ -2333,14 +2327,14 @@
   "396292": {
    "msg_id": 19499,
    "is_media": false,
-   "src_hash": "4c4c08acf029",
-   "body_hash": "3d22b60d7eb6"
+   "src_hash": "58570db4c75f",
+   "body_hash": "11b3c8d1935a"
   },
   "396293": {
    "msg_id": 19500,
    "is_media": false,
-   "src_hash": "0956baf671e4",
-   "body_hash": "139f00da8ce0"
+   "src_hash": "38aa45e3948b",
+   "body_hash": "a577289e7940"
   },
   "396294": {
    "msg_id": 19501,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "94f92dd085d7",
    "body_hash": "f11bd4c17787"
+  },
+  "396297": {
+   "msg_id": 19504,
+   "is_media": true,
+   "src_hash": "a4408593f26a",
+   "body_hash": "cb241aca9d95"
   }
  },
  "daily_clubs": {
