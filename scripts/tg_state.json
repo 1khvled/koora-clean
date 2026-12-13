@@ -1,10 +1,6 @@
 {
- "offside": 396558,
+ "offside": 396561,
  "seen": [
-  "8d111d212306",
-  "baaad45de932",
-  "bbf164e405bc",
-  "71d5ac8db87d",
   "3e9fef8ba344",
   "b53b45e33c96",
   "e3ff71f76861",
@@ -300,15 +296,16 @@
   "4a2f7ef57ea1",
   "795c1d4490ba",
   "59f98b7d9cb6",
-  "3698d18e2fd5"
+  "3698d18e2fd5",
+  "80f75c9ca1e7",
+  "f22631deeefb",
+  "e69c434d7268",
+  "222e6c4633ff"
  ],
- "seo_msg": 19714,
+ "seo_msg": 19736,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396310": 19517,
-  "396311": 19518,
-  "396312": 19519,
   "396313": 19520,
   "396315": 19521,
   "396316": 19522,
@@ -505,7 +502,10 @@
   "396554": 19729,
   "396555": 19730,
   "396557": 19731,
-  "396558": 19732
+  "396558": 19732,
+  "396559": 19733,
+  "396560": 19734,
+  "396561": 19735
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 34,
+   "ok": 36,
    "fail": 23
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد سلسله": 1797177728,
-  "انتصارا متتاليا": 1797177728,
-  "امام فيكتوريا": 1797177728,
   "امام هال": 1797177728,
   "سلسله": 1797177728,
   "انتصارا": 1797177728,
@@ -615,7 +612,7 @@
   "اونانا صدها": 1797179808,
   "العيدروس": 1797182478,
   "الاعاده": 1797180449,
-  "جاكسون": 1797186444,
+  "جاكسون": 1797186698,
   "نيكولاس جاكسون": 1797186484,
   "جون ماكغين": 1797186484,
   "نيكولاس": 1797186397,
@@ -739,7 +736,7 @@
   "شوارع": 1797185803,
   "جول \r\n\r\nالخامس": 1797185793,
   "الهاتريك جاكسون": 1797186146,
-  "الهاتريك": 1797186146,
+  "الهاتريك": 1797186698,
   "فيسنيك اسلاني": 1797186437,
   "تيم ليمبيرلي": 1797186100,
   "هوفنهايم": 1797186100,
@@ -747,13 +744,16 @@
   "اسلاني": 1797186100,
   "ليمبيرلي": 1797186100,
   "جاكسون مين": 1797186444,
-  "هاتريك": 1797186444,
+  "هاتريك": 1797186689,
   "ايميليانو بوينديا": 1797186397,
   "ليله تالق": 1797186388,
   "الغزال السنغالي": 1797186388,
   "الغزال": 1797186388,
   "السنغالي": 1797186388,
-  "بوينديا": 1797186379
+  "بوينديا": 1797186379,
+  "جاكسون بكره": 1797186698,
+  "هدفا هذا": 1797186689,
+  "لنيكولاس": 1797186689
  },
  "match_glossary": {
   "Riyadh Derby": 1797091608.2041826,
@@ -936,7 +936,7 @@
   "Vedat Muriqi": 1797185019.7958844,
   "Hasan Al-Eidaroos": 1797182542.2124977,
   "John McGinn": 1797186486.3821802,
-  "Nicolas Jackson": 1797186486.3821802,
+  "Nicolas Jackson": 1797186745.682646,
   "Johann Manzambi": 1797180795.5275912,
   "Aston Villa's": 1797186433.9638133,
   "João Gomes": 1797186486.3821802,
@@ -958,8 +958,6 @@
   "Emiliano Buendia": 1797186433.9638133
  },
  "parent_en": {
-  "396299": "Atlético Madrid take the lead against Valencia  • Atlético Madrid scored the first goal against Valencia",
-  "396300": "Cardoso",
   "396301": "An own goal is awarded against Copete  • Copete scored an own goal.",
   "396302": "Atlético Madrid take the lead against Valencia  ⚽ José Copete scored an own goal in the 18th minute to put Atlético Madrid ahead 1-0 against",
   "396304": "Ndicka misses equalizer  • Ndicka misses a chance to equalize.",
@@ -1157,27 +1155,11 @@
   "396554": "Aston Villa's sixth goal against Coventry City [6-0]  ⚽️ Nicolas Jackson scored, assisted by Emiliano Buendia in the 89th minute.",
   "396555": "Hoffenheim defeats Bayern Munich 3-1  • Adam Hložek opened the scoring for Hoffenheim from the penalty spot. • Fisnik Aslani missed a penalt",
   "396557": "Nicolas Jackson hits a hat-trick • Nicolas Jackson scored a hat-trick.",
-  "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • "
+  "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • ",
+  "396559": "Nicolas Jackson hits hat-trick to reach 15 goals for the season  • Nicolas Jackson scored a hat-trick to reach 15 goals for the season.",
+  "396560": "Jackson closes in on the matchball  • Nicolas Jackson chases his hat-trick."
  },
  "sent_recent": {
-  "396310": {
-   "msg_id": 19517,
-   "is_media": false,
-   "src_hash": "6d0c088212f7",
-   "body_hash": "f560d4f33737"
-  },
-  "396311": {
-   "msg_id": 19518,
-   "is_media": false,
-   "src_hash": "72cd32e25977",
-   "body_hash": "c5643af1b150"
-  },
-  "396312": {
-   "msg_id": 19519,
-   "is_media": true,
-   "src_hash": "62d9ef7d1e56",
-   "body_hash": "c7aa7cf89700"
-  },
   "396313": {
    "msg_id": 19520,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "59f98b7d9cb6",
    "body_hash": "3698d18e2fd5"
+  },
+  "396559": {
+   "msg_id": 19733,
+   "is_media": true,
+   "src_hash": "80f75c9ca1e7",
+   "body_hash": "f22631deeefb"
+  },
+  "396560": {
+   "msg_id": 19734,
+   "is_media": true,
+   "src_hash": "e69c434d7268",
+   "body_hash": "222e6c4633ff"
+  },
+  "396561": {
+   "msg_id": 19735,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
