@@ -1,14 +1,6 @@
 {
- "offside": 396332,
+ "offside": 396336,
  "seen": [
-  "667530418b96",
-  "s:70c2c3794085",
-  "s:341d953e69dd",
-  "f16ddb00818c",
-  "6b2be696b1af",
-  "eefdf0429bd4",
-  "0932df91b85c",
-  "e2e1ff591899",
   "c3d54438ebe4",
   "fd9354621913",
   "97b398b0a279",
@@ -300,16 +292,20 @@
   "6af054149916",
   "19366e4ca565",
   "35bbe5423948",
-  "29fc08b3f6d4"
+  "29fc08b3f6d4",
+  "91ad8e463190",
+  "6ea54f40c3a8",
+  "7e19a1da31d0",
+  "s:738e7c72a72f",
+  "cdac54ac87dc",
+  "826138914806",
+  "83f9883d8b50",
+  "ee080ac26782"
  ],
  "seo_msg": 19538,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396069": 19317,
-  "396070": 19318,
-  "396071": 19319,
-  "396072": 19320,
   "396073": 19321,
   "396074": 19322,
   "396075": 19323,
@@ -505,7 +501,11 @@
   "396329": 19534,
   "396330": 19535,
   "396331": 19536,
-  "396332": 19537
+  "396332": 19537,
+  "396333": 19540,
+  "396334": 19541,
+  "396335": 19542,
+  "396336": 19543
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 13
+   "ok": 42,
+   "fail": 14
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "fail": 29
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "خمسه انتصارات": 1797112290,
-  "متتاليه علي": 1797112290,
   "لاول مره": 1797112290,
   "منذ ديسمبر": 1797112290,
   "عندما حقق": 1797112290,
@@ -631,10 +629,10 @@
   "الرسميه لمواجهه": 1797167483,
   "لمواجهه": 1797167483,
   "اسيسست كريستانتي": 1797163610,
-  "اسيسست": 1797171144,
+  "اسيسست": 1797171387,
   "كريستانتي": 1797163610,
   "التععاددل روومما": 1797163597,
-  "التععاددل": 1797169599,
+  "التععاددل": 1797171379,
   "روومما": 1797163597,
   "جميع البطولات": 1797164184,
   "البطولات": 1797164184,
@@ -671,7 +669,7 @@
   "تصددي خيالي": 1797167239,
   "تصددي": 1797167239,
   "مانداس": 1797167239,
-  "تورينو": 1797171130,
+  "تورينو": 1797171379,
   "بدايه المباراه": 1797170494,
   "الجوله السادسه": 1797170217,
   "طيران الرياض": 1797167215,
@@ -753,7 +751,9 @@
   "كريستوس تزوليس": 1797171126,
   "عليها": 1797171126,
   "كريستوس": 1797171126,
-  "تراي هيوم": 1797171089
+  "تراي هيوم": 1797171089,
+  "محاوله ريان": 1797171393,
+  "محاوله": 1797171393
  },
  "match_glossary": {
   "Luis Díaz": 1797009403.940408,
@@ -918,7 +918,7 @@
   "Fabrizio Romano": 1797154584.2778888,
   "Manchester City's Portuguese": 1797156407.8629224,
   "Joan Laporta": 1797160318.2922573,
-  "Lautaro Martínez": 1797160318.2922573,
+  "Lautaro Martínez": 1797171388.4010518,
   "Lionel Messi": 1797160591.317055,
   "Tottenham Hotspur": 1797160591.317055,
   "Manu Koné": 1797160928.1235502,
@@ -958,10 +958,6 @@
   "Trai Hume": 1797171123.3283725
  },
  "parent_en": {
-  "396061": "Barcelona penalty claim",
-  "396063": "Rafa stepping up to take it",
-  "396064": "Raphinha scores for Barcelona  • Raphinha scored the third goal for Barcelona.",
-  "396065": "He doesn't miss those.",
   "396066": "La Liga's top scorer wastes no penalties",
   "396067": "Chelsea lead Manchester City at the break  • Levi Colwill scored the opening goal for Chelsea, assisted by Pedro Neto to make it Manchester ",
   "396068": "Barcelona extend lead over Malaga  • Raphinha scored a penalty for Barcelona in the 45+4th minute to make it 3-0.",
@@ -1157,33 +1153,13 @@
   "396329": "Rocket strike from Che Adams  • Che Adams unleashes a powerful rocket shot.",
   "396330": "Arsenal take the lead against Bournemouth  ⚽️ Kai Havertz scored a penalty for Arsenal to make it the first goal.",
   "396331": "Christos Tzolis assist  • Christos Tzolis provided an assist.",
-  "396332": "Arsenal take early lead against Bournemouth  ⚽ Kai Havertz scored the first goal for Arsenal against Bournemouth from a penalty in the 9th m"
+  "396332": "Arsenal take early lead against Bournemouth  ⚽ Kai Havertz scored the first goal for Arsenal against Bournemouth from a penalty in the 9th m",
+  "396333": "Inter draw with Torino  • Inter 1-1 Torino",
+  "396334": "Barella.",
+  "396335": "Lautaro Martínez assist  • Lautaro Martínez provided an assist.",
+  "396336": "Rayan's attempt  • Rayan had a shot on goal."
  },
  "sent_recent": {
-  "396069": {
-   "msg_id": 19317,
-   "is_media": true,
-   "src_hash": "196fe099b0e6",
-   "body_hash": "b0fd26975487"
-  },
-  "396070": {
-   "msg_id": 19318,
-   "is_media": true,
-   "src_hash": "4b12d3cabb9a",
-   "body_hash": "8d80ef385e22"
-  },
-  "396071": {
-   "msg_id": 19319,
-   "is_media": true,
-   "src_hash": "be56751a423f",
-   "body_hash": "0fd3712dd3b0"
-  },
-  "396072": {
-   "msg_id": 19320,
-   "is_media": false,
-   "src_hash": "6a2831767496",
-   "body_hash": "7b77afa14c39"
-  },
   "396073": {
    "msg_id": 19321,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "35bbe5423948",
    "body_hash": "29fc08b3f6d4"
+  },
+  "396333": {
+   "msg_id": 19540,
+   "is_media": false,
+   "src_hash": "91ad8e463190",
+   "body_hash": "6ea54f40c3a8"
+  },
+  "396334": {
+   "msg_id": 19541,
+   "is_media": false,
+   "src_hash": "7e19a1da31d0",
+   "body_hash": "s:738e7c72a72f"
+  },
+  "396335": {
+   "msg_id": 19542,
+   "is_media": false,
+   "src_hash": "cdac54ac87dc",
+   "body_hash": "826138914806"
+  },
+  "396336": {
+   "msg_id": 19543,
+   "is_media": true,
+   "src_hash": "83f9883d8b50",
+   "body_hash": "ee080ac26782"
   }
  },
  "daily_clubs": {
