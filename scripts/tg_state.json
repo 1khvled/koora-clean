@@ -1,8 +1,6 @@
 {
- "offside": 396260,
+ "offside": 396262,
  "seen": [
-  "8712305e1c48",
-  "f608b96a7422",
   "85b06f62717e",
   "684abf614be1",
   "21ecac808bbd",
@@ -300,13 +298,14 @@
   "fe780420b1d2",
   "9da95dd239cb",
   "3eb75b63d905",
-  "28deb5a44ce4"
+  "28deb5a44ce4",
+  "bfc5e9507606",
+  "e4be72b33ffc"
  ],
  "seo_msg": 19471,
  "last_promo": 1797122500.391757,
  "post_retry": {},
  "msgmap": {
-  "396004": 19251,
   "396005": 19252,
   "396006": 19253,
   "396007": 19254,
@@ -505,7 +504,8 @@
   "396257": 19467,
   "396258": 19468,
   "396259": 19469,
-  "396260": 19470
+  "396260": 19470,
+  "396262": 19473
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797122500.391757,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 39,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الدفاع": 1797104221,
-  "انقذذهاا": 1797104221,
   "تصدي مارتينيز": 1797104187,
   "مارتينيز": 1797104187,
   "انقااذذ خررافي": 1797104182,
@@ -568,7 +566,7 @@
   "بعد اهدار": 1797104588,
   "اهدار": 1797104588,
   "نهايه المباراه": 1797111684,
-  "الجوله الخامسه": 1797111684,
+  "الجوله الخامسه": 1797161791,
   "ليفي كولويل": 1797104582,
   "يضيع فرصه": 1797104530,
   "بنقطتين": 1797104530,
@@ -591,9 +589,9 @@
   "نهايي دوري": 1797104798,
   "ابطال اوروبا": 1797104798,
   "بدايه المباراه": 1797105089,
-  "منقوله عبر": 1797105089,
+  "منقوله عبر": 1797161791,
   "محمد الشامسي": 1797105089,
-  "بدايه": 1797108682,
+  "بدايه": 1797161791,
   "انتصارين فقط": 1797105399,
   "انتصارين": 1797105399,
   "المسابقات": 1797105399,
@@ -729,7 +727,7 @@
   "تشكيله": 1797158193,
   "الفريقين": 1797158193,
   "الرسميه": 1797158193,
-  "ديربي": 1797158193,
+  "ديربي": 1797161791,
   "للتذكير بترتيب": 1797159691,
   "الكالتشيو هذا": 1797159691,
   "بدء ديربي": 1797159691,
@@ -753,11 +751,11 @@
   "كونيه": 1797160918,
   "عمليات": 1797160918,
   "الاحماء": 1797160918,
-  "للذياب": 1797160918
+  "للذياب": 1797160918,
+  "بدايه ديربي": 1797161791,
+  "فارس عوض": 1797161791
  },
  "match_glossary": {
-  "Nacho Fernández": 1796996522.1048648,
-  "Mourad Batna": 1796992374.254619,
   "Matteo Retegui": 1796996522.1048648,
   "Diego Gómez": 1796994985.2590067,
   "Premier League Goal": 1796994985.2590067,
@@ -955,10 +953,11 @@
   "Lionel Messi": 1797160591.317055,
   "Tottenham Hotspur": 1797160591.317055,
   "Manu Koné": 1797160928.1235502,
-  "Paulo Dybala": 1797160928.1235502
+  "Paulo Dybala": 1797160928.1235502,
+  "Rome Derby": 1797161801.864765,
+  "Stadio Olimpico": 1797161801.864765
  },
  "parent_en": {
-  "395996": "Gordon shot over the bar",
   "395997": "Gordon effort flies wide  • Gordon's shot went wide.",
   "395998": "Dangerous cross cleared at the death  • A dangerous cross from Balestri was cleared by Diaz at the last moment.",
   "395999": "Mamelodi Sundowns miss early chance  • Mamelodi Sundowns almost scored the opening goal, but the shot hit the defense.",
@@ -1157,15 +1156,10 @@
   "396257": "Serie A standings reminder ahead of Rome derby",
   "396258": "Laporta reveals regret over missed transfer target  • Joan Laporta stated that Barcelona possess the best players in the world, though they ",
   "396259": "Harry Kane praises José Mourinho for unlocking his potential  • Harry Kane revealed that José Mourinho promised to help him reach the level ",
-  "396260": "Manu Koné and Paulo Dybala ready in warm-ups • Manu Koné and Paulo Dybala pictured during warm-up drills for the team."
+  "396260": "Manu Koné and Paulo Dybala ready in warm-ups • Manu Koné and Paulo Dybala pictured during warm-up drills for the team.",
+  "396262": "Rome Derby kicks off in Serie A  • Lazio face Roma in the 15th round of the Serie A season at the Stadio Olimpico."
  },
  "sent_recent": {
-  "396004": {
-   "msg_id": 19251,
-   "is_media": true,
-   "src_hash": "4037c087c37e",
-   "body_hash": "85d103a7acc4"
-  },
   "396005": {
    "msg_id": 19252,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "3eb75b63d905",
    "body_hash": "28deb5a44ce4"
+  },
+  "396262": {
+   "msg_id": 19473,
+   "is_media": true,
+   "src_hash": "bfc5e9507606",
+   "body_hash": "e4be72b33ffc"
   }
  },
  "daily_clubs": {
