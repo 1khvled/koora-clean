@@ -1,23 +1,6 @@
 {
- "offside": 396753,
+ "offside": 396766,
  "seen": [
-  "24f30baeb0cb",
-  "cb53c44d2966",
-  "2784a0d82906",
-  "f6bc92948add",
-  "c619a5b8b2ab",
-  "45381357ac97",
-  "c2b24c35a03d",
-  "fc1e164888eb",
-  "914b55111722",
-  "5719ace6239b",
-  "b678caf38a14",
-  "112cc8b04a7d",
-  "341be3aae25c",
-  "2bef57fe8090",
-  "d4a14e613882",
-  "4fb87922b0fa",
-  "9daf0cca67ac",
   "cc8963369968",
   "9134b796644f",
   "40d4f2b7f2b5",
@@ -300,22 +283,29 @@
   "7fbc663890c3",
   "78388422b954",
   "7374d08a4ed4",
-  "3cd1785db85b"
+  "3cd1785db85b",
+  "02a96e14d351",
+  "d23ae585c0fd",
+  "14c36c9be757",
+  "85533d058a37",
+  "b8d59f341f05",
+  "545185d5312a",
+  "c575807da231",
+  "6bfe953eb7f2",
+  "e4057eec2d78",
+  "s:85d2095ea54b",
+  "386a2fc85be1",
+  "94155a5921d1",
+  "2f189bf2f612",
+  "3410814172ac",
+  "bf748b07f42c",
+  "f5dfb5a3a786",
+  "a6eabb241940"
  ],
  "seo_msg": 19921,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396518": 19703,
-  "396519": 19704,
-  "396521": 19705,
-  "396523": 19706,
-  "396524": 19707,
-  "396526": 19708,
-  "396527": 19709,
-  "396528": 19710,
-  "396530": 19711,
-  "396531": 19712,
   "396532": 19713,
   "396533": 19716,
   "396535": 19717,
@@ -505,7 +495,17 @@
   "396750": 19917,
   "396751": 19918,
   "396752": 19919,
-  "396753": 19920
+  "396753": 19920,
+  "396756": 19923,
+  "396757": 19924,
+  "396758": 19925,
+  "396759": 19926,
+  "396760": 19927,
+  "396762": 19928,
+  "396763": 19929,
+  "396764": 19930,
+  "396765": 19931,
+  "396766": 19932
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,23 +513,23 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
-   "fail": 13
+   "ok": 45,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 39
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 18,
-   "fail": 40
+   "fail": 41
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
    "fail": 60
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 0,
+   "ok": 1,
    "fail": 52
   },
   "groq:qwen/qwen3.8-27b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "سيلفا": 1797196618,
-  "عوده رايعه": 1797193937,
-  "الواجب الدفاعي": 1797193937,
-  "رايعه": 1797193937,
-  "الواجب": 1797193937,
-  "الدفاعي": 1797193937,
-  "سددها": 1797194470,
-  "بالجدار": 1797194470,
-  "منطقه الجزاء": 1797194465,
-  "تحصل عليه": 1797194465,
-  "منطقه": 1797194465,
-  "الجزاء": 1797194465,
   "فاول قريب": 1797194460,
   "للريال": 1797194460,
   "بيلي غيلمور": 1797194256,
@@ -576,7 +564,7 @@
   "باتريك": 1797194223,
   "ومن غيره": 1797194216,
   "يمنح التقدم": 1797194216,
-  "الدقيقه": 1797197589,
+  "الدقيقه": 1797198987,
   "التقدم": 1797194216,
   "احتفال جديد": 1797194174,
   "احتفال": 1797194174,
@@ -753,7 +741,19 @@
   "بيير ايميل": 1797198435,
   "سكوت ماكتومناي": 1797198428,
   "المباراه": 1797198428,
-  "اسيست اخر": 1797198376
+  "اسيست اخر": 1797198376,
+  "يراجع": 1797199059,
+  "عرضييه رايعه": 1797199046,
+  "خلف المدافعين": 1797199046,
+  "يلحق بها": 1797199046,
+  "عرضييه": 1797199046,
+  "المدافعين": 1797199046,
+  "محاوله": 1797199013,
+  "مدريد": 1797199013,
+  "اجل الخامس": 1797199002,
+  "الخامس": 1797199002,
+  "ورباعيه": 1797198987,
+  "الميرينغي": 1797198987
  },
  "match_glossary": {
   "Elliot Anderson": 1797104584.534215,
@@ -785,7 +785,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797198421.583161,
-  "Real Madrid": 1797198668.7617614,
+  "Real Madrid": 1797199003.3965173,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -949,7 +949,7 @@
   "Yunus Musah": 1797196904.0944917,
   "Thibaut Courtois": 1797197237.182268,
   "Ante Budimir": 1797197881.3085783,
-  "Carlos Espí": 1797198458.873159,
+  "Carlos Espí": 1797199100.644155,
   "Ferland Mendy": 1797198682.7927375,
   "The General": 1797198676.772375,
   "Thiago Pitarch": 1797198668.7617614,
@@ -958,14 +958,6 @@
   "Christian Pulisic": 1797198431.6709726
  },
  "parent_en": {
-  "396499": "Verdat Muriqi  ⚽ Vedat Muriqi scored for Aston Villa",
-  "396500": "Fenerbahçe edge Trabzonspor 2-1  ⚽ 46th minute Vedat Muriqi scored, assisted by Nathaniel Brown.",
-  "396503": "Fenerbahçe 3-X Trabzonspor  • Fenerbahçe scored their third goal against Trabzonspor.",
-  "396504": "Mason Greenwood",
-  "396505": "Mason Greenwood nets third for Fenerbahçe in 3‑1 win over Trabzonspor  ⚽ Mason Greenwood scored a 51st‑minute goal, assisted by Nathaniel Br",
-  "396507": "Hasan Al-Eidaroos questions a Manchester United return for Greenwood  • Hasan Al-Eidaroos ponders whether Manchester United might apologize ",
-  "396508": "Half-time stalemate in the Bundesliga  • Hoffenheim 1-1 Bayern Munich • Adam Hložek scored a penalty for Hoffenheim. • Nathaniel Brown score",
-  "396511": "Aston Villa lead Coventry City at the break  • Coventry City 0-2 Aston Villa • Nicolas Jackson scored, assisted by John McGinn. • Johan Manz",
   "396512": "Mohamed Salah substituted  • Mohamed Salah went off in the 64th minute.",
   "396513": "Mohamed Salah leaves and our game is over",
   "396515": "Substituted to prevent his injury from getting worse",
@@ -1157,69 +1149,17 @@
   "396750": "Real Madrid substitution  • Thiago Pitarch replaced Bernardo Silva for Real Madrid.",
   "396751": "🚨🚨🚨🚨🚨🔥🔥🔥🔥🔥",
   "396752": "The General is coming",
-  "396753": "Ferland Mendy preparing to come on  • Ferland Mendy is getting ready to enter the pitch."
+  "396753": "Ferland Mendy preparing to come on  • Ferland Mendy is getting ready to enter the pitch.",
+  "396757": "Vinícius fourth goal caps Real Madrid rout  • Vinícius scored in the 85th minute to make it Real Madrid 4-0 Osasuna.",
+  "396758": "Real Madrid pushing for fifth  • Real Madrid are pressing hard for a fifth goal.",
+  "396759": "Madrid attempt  • Madrid attempted a shot",
+  "396760": "Valverde superb cross goes begging  • Valverde delivered a brilliant cross behind the defenders that Díaz failed to reach.",
+  "396762": "Carlos Espí",
+  "396763": "Goal ruled out  • The goal has been ruled out.",
+  "396764": "Referee reviews the incident",
+  "396765": "Carlos Espí disallowed goal"
  },
  "sent_recent": {
-  "396518": {
-   "msg_id": 19703,
-   "is_media": false,
-   "src_hash": "ca89f0eb65a6",
-   "body_hash": "1926cd0df1a3"
-  },
-  "396519": {
-   "msg_id": 19704,
-   "is_media": true,
-   "src_hash": "89ad5a0a4080",
-   "body_hash": "8ce5ba64c428"
-  },
-  "396521": {
-   "msg_id": 19705,
-   "is_media": true,
-   "src_hash": "79ee1593c6b6",
-   "body_hash": "63287504b04f"
-  },
-  "396523": {
-   "msg_id": 19706,
-   "is_media": true,
-   "src_hash": "2e60b185944b",
-   "body_hash": "e08ee0a69e21"
-  },
-  "396524": {
-   "msg_id": 19707,
-   "is_media": true,
-   "src_hash": "4ea1245e1766",
-   "body_hash": "5204466f6dbd"
-  },
-  "396526": {
-   "msg_id": 19708,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396527": {
-   "msg_id": 19709,
-   "is_media": false,
-   "src_hash": "d16c0e15f8c2",
-   "body_hash": "a94f31819ebb"
-  },
-  "396528": {
-   "msg_id": 19710,
-   "is_media": false,
-   "src_hash": "23d988f3a90f",
-   "body_hash": "b5eb0b9fcd97"
-  },
-  "396530": {
-   "msg_id": 19711,
-   "is_media": true,
-   "src_hash": "f6276fc8e66e",
-   "body_hash": "fbfb1e736299"
-  },
-  "396531": {
-   "msg_id": 19712,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
   "396532": {
    "msg_id": 19713,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "7374d08a4ed4",
    "body_hash": "3cd1785db85b"
+  },
+  "396756": {
+   "msg_id": 19923,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396757": {
+   "msg_id": 19924,
+   "is_media": false,
+   "src_hash": "d23ae585c0fd",
+   "body_hash": "14c36c9be757"
+  },
+  "396758": {
+   "msg_id": 19925,
+   "is_media": false,
+   "src_hash": "85533d058a37",
+   "body_hash": "b8d59f341f05"
+  },
+  "396759": {
+   "msg_id": 19926,
+   "is_media": true,
+   "src_hash": "545185d5312a",
+   "body_hash": "c575807da231"
+  },
+  "396760": {
+   "msg_id": 19927,
+   "is_media": false,
+   "src_hash": "6bfe953eb7f2",
+   "body_hash": "e4057eec2d78"
+  },
+  "396762": {
+   "msg_id": 19928,
+   "is_media": false,
+   "src_hash": "s:85d2095ea54b",
+   "body_hash": "386a2fc85be1"
+  },
+  "396763": {
+   "msg_id": 19929,
+   "is_media": false,
+   "src_hash": "94155a5921d1",
+   "body_hash": "2f189bf2f612"
+  },
+  "396764": {
+   "msg_id": 19930,
+   "is_media": false,
+   "src_hash": "3410814172ac",
+   "body_hash": "bf748b07f42c"
+  },
+  "396765": {
+   "msg_id": 19931,
+   "is_media": true,
+   "src_hash": "f5dfb5a3a786",
+   "body_hash": "a6eabb241940"
+  },
+  "396766": {
+   "msg_id": 19932,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
