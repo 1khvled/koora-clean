@@ -1,18 +1,6 @@
 {
- "offside": 396388,
+ "offside": 396395,
  "seen": [
-  "e55e54a5a3ea",
-  "978d092d37cf",
-  "a9ed8b7cb76a",
-  "95d1987b99cd",
-  "71681bae611f",
-  "c5a6bc2eb597",
-  "7ded3afdd109",
-  "decc5984e3c7",
-  "854e1c25078a",
-  "39d2a1a99140",
-  "2d94905842ac",
-  "7893656cc3d6",
   "7a714f67e285",
   "196f30b21134",
   "c4832c25eb2f",
@@ -300,18 +288,24 @@
   "5201fc621c7f",
   "59105d915a09",
   "31a62302a7a5",
-  "11f3f184c356"
+  "11f3f184c356",
+  "b29bd1fbdd12",
+  "1249e4c923c0",
+  "5c780fb85a2d",
+  "d9f6fce8438f",
+  "286c4fb05fdf",
+  "8c6ec5591e5e",
+  "a949f507e22a",
+  "2155fce36f6e",
+  "bf33af6f2fe5",
+  "479a2b57e297",
+  "1349398a8f9d",
+  "0c0f0d020817"
  ],
  "seo_msg": 19588,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396120": 19367,
-  "396121": 19368,
-  "396122": 19369,
-  "396123": 19370,
-  "396124": 19371,
-  "396125": 19372,
   "396126": 19373,
   "396127": 19374,
   "396128": 19375,
@@ -505,7 +499,13 @@
   "396385": 19584,
   "396386": 19585,
   "396387": 19586,
-  "396388": 19587
+  "396388": 19587,
+  "396389": 19590,
+  "396390": 19591,
+  "396392": 19592,
+  "396393": 19593,
+  "396394": 19594,
+  "396395": 19595
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,55 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 14
+   "ok": 42,
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 21,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 41
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 42
+   "fail": 43
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 4,
-   "fail": 56
+   "ok": 3,
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 23,
+   "ok": 24,
    "fail": 35
   }
  },
  "unknown_ar_names": {
-  "خوان لابورتا": 1797160307,
-  "اعتبره ندما": 1797160307,
-  "لاني اعتقد": 1797160307,
-  "انه قادر": 1797160584,
-  "علي مساعدتي": 1797160584,
-  "للوصول الي": 1797160584,
-  "وقد فعل": 1797160584,
-  "ذلك بالفعل": 1797160584,
   "ساعدني علي": 1797160584,
   "مانو كونيه": 1797160918,
   "عمليات الاحماء": 1797160918,
@@ -722,7 +714,7 @@
   "انفراد": 1797172577,
   "اعادات": 1797172914,
   "نوتنجهام": 1797173612,
-  "دان ندوي": 1797173604,
+  "دان ندوي": 1797175213,
   "نهايه": 1797174394,
   "الممتاز": 1797173604,
   "الجوله": 1797173558,
@@ -753,11 +745,17 @@
   "عرقل ريكاردو": 1797174698,
   "كالافيوري داخل": 1797174698,
   "منطقه الجزاء": 1797174698,
-  "مطالبات": 1797174698
+  "مطالبات": 1797174698,
+  "ليام ديلاب": 1797175213,
+  "ديلاب": 1797175213,
+  "برونو غيماريش": 1797175239,
+  "برونو": 1797175239,
+  "غيماريش": 1797175239,
+  "الثالث": 1797175187,
+  "بصناعه دان": 1797175182,
+  "بصناعه": 1797175182
  },
  "match_glossary": {
-  "Feras Al-Buraikan": 1797015386.3498595,
-  "Ziad Al-Juhani": 1797015386.3498595,
   "Youssef En-Nesyri": 1797017509.0568476,
   "George Ilenikhena": 1797016007.5515544,
   "Ahmed Sharahili": 1797016002.9026418,
@@ -842,7 +840,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797098498.1207225,
+  "Coventry City": 1797175210.239351,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -914,7 +912,7 @@
   "Tijjani Noslin": 1797168712.567406,
   "Gustav Isaksen": 1797168712.567406,
   "Bryan Cristante": 1797168712.567406,
-  "Nottingham Forest": 1797173847.1442585,
+  "Nottingham Forest": 1797175236.1995513,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
   "Arnaut Danjuma": 1797170227.3893833,
@@ -946,7 +944,7 @@
   "Thierno Barry": 1797172691.8859482,
   "Rolando Mandragora": 1797174407.6154263,
   "Justin Kluivert": 1797173541.806841,
-  "Dan Ndoye": 1797173608.1467168,
+  "Dan Ndoye": 1797175236.1995513,
   "Oumar Sacko": 1797174154.9311078,
   "Arnout Danjuma": 1797174154.9311078,
   "Hugo Duro": 1797174130.5583837,
@@ -955,15 +953,11 @@
   "Chi Adams": 1797174407.6154263,
   "Gvidis Genetis": 1797174407.6154263,
   "Tyler Adams": 1797174705.7195513,
-  "Riccardo Calafiori": 1797174705.7195513
+  "Riccardo Calafiori": 1797174705.7195513,
+  "Bruno Guimarães": 1797175260.7684205,
+  "Liam Delap": 1797175236.1995513
  },
  "parent_en": {
-  "396111": "Jordan Henderson incoming  • Jordan Henderson is on his way.",
-  "396112": "Welbeck subbed off  • Welbeck came off and Henderson came on.",
-  "396113": "Maresca's joy  • Maresca celebrated",
-  "396114": "Welbeck subbed off again  • Welbeck came on as a 26th-minute substitute before being taken off in the 66th minute.",
-  "396115": "Haaland close to a third",
-  "396116": "Brilliant save by Emiliano",
   "396117": "Dangerous chance for Haaland  • Erling Haaland had a dangerous chance.",
   "396118": "Raphinha misses fourth chance",
   "396119": "Caicedo brilliant defensive clearance denies a third  • Caicedo made a brilliant clearance to prevent a third goal.",
@@ -1157,45 +1151,15 @@
   "396383": "Lautaro",
   "396384": "Arsenal penalty awarded following VAR check",
   "396386": "Arsenal double their lead against Bournemouth  • Martin Ødegaard scored the second goal for Arsenal against Bournemouth from the penalty spo",
-  "396387": "Arsenal retake the lead against Bournemouth  ⚽ Martin Ødegaard scored the second goal for Arsenal from a penalty in the 52nd minute, making "
+  "396387": "Arsenal retake the lead against Bournemouth  ⚽ Martin Ødegaard scored the second goal for Arsenal from a penalty in the 52nd minute, making ",
+  "396389": "Full build-up to Arsenal's second goal  • Watch the complete sequence leading up to Arsenal's second goal.",
+  "396390": "Nottingham Forest double their lead against Sunderland  ⚽ Liam Delap scored the second goal for Nottingham Forest against Sunderland, assist",
+  "396392": "Arsenal score third against Bournemouth  • Arsenal scored their third goal against Bournemouth",
+  "396393": "Bruno Guimarães  • Bruno Guimarães linked up with Coventry City",
+  "396394": "Nottingham Forest take lead against Sunderland  • Liam Delap scored the second goal for Nottingham Forest in the 52nd minute, assisted by Da",
+  "396395": "Arsenal extend lead against Bournemouth  • Arsenal scored their third goal in the 57th minute against Bournemouth to make it 3-1. ⚽ Bruno Gu"
  },
  "sent_recent": {
-  "396120": {
-   "msg_id": 19367,
-   "is_media": true,
-   "src_hash": "cf8d4ea1d255",
-   "body_hash": "a382b700168a"
-  },
-  "396121": {
-   "msg_id": 19368,
-   "is_media": true,
-   "src_hash": "ec5e8b863c7e",
-   "body_hash": "7503a4794025"
-  },
-  "396122": {
-   "msg_id": 19369,
-   "is_media": false,
-   "src_hash": "e31acfecb2fe",
-   "body_hash": "6f7e0a8b2be6"
-  },
-  "396123": {
-   "msg_id": 19370,
-   "is_media": true,
-   "src_hash": "7f20128498f8",
-   "body_hash": "c6d579ad2548"
-  },
-  "396124": {
-   "msg_id": 19371,
-   "is_media": false,
-   "src_hash": "14eb719b0b58",
-   "body_hash": "667530418b96"
-  },
-  "396125": {
-   "msg_id": 19372,
-   "is_media": true,
-   "src_hash": "s:70c2c3794085",
-   "body_hash": "s:341d953e69dd"
-  },
   "396126": {
    "msg_id": 19373,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396389": {
+   "msg_id": 19590,
+   "is_media": true,
+   "src_hash": "b29bd1fbdd12",
+   "body_hash": "1249e4c923c0"
+  },
+  "396390": {
+   "msg_id": 19591,
+   "is_media": false,
+   "src_hash": "5c780fb85a2d",
+   "body_hash": "d9f6fce8438f"
+  },
+  "396392": {
+   "msg_id": 19592,
+   "is_media": false,
+   "src_hash": "286c4fb05fdf",
+   "body_hash": "8c6ec5591e5e"
+  },
+  "396393": {
+   "msg_id": 19593,
+   "is_media": false,
+   "src_hash": "a949f507e22a",
+   "body_hash": "2155fce36f6e"
+  },
+  "396394": {
+   "msg_id": 19594,
+   "is_media": true,
+   "src_hash": "bf33af6f2fe5",
+   "body_hash": "479a2b57e297"
+  },
+  "396395": {
+   "msg_id": 19595,
+   "is_media": true,
+   "src_hash": "1349398a8f9d",
+   "body_hash": "0c0f0d020817"
   }
  },
  "daily_clubs": {
