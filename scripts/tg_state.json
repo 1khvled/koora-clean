@@ -1,10 +1,6 @@
 {
- "offside": 396695,
+ "offside": 396697,
  "seen": [
-  "9596e06fe80c",
-  "14819f15b93e",
-  "c6cff0449ecf",
-  "c755a4e97a3d",
   "c19dcb7af211",
   "6a43945a1b2e",
   "ac24eba2fb37",
@@ -300,14 +296,16 @@
   "1311b13057a1",
   "9ae04de7ca8c",
   "d3387fc6ff42",
-  "0c1337b53366"
+  "0c1337b53366",
+  "debd854093f6",
+  "0a2a288dfa65",
+  "be97030df9ad",
+  "c1ff6c8c6bd5"
  ],
  "seo_msg": 19850,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396449": 19646,
-  "396450": 19647,
   "396451": 19648,
   "396453": 19649,
   "396454": 19650,
@@ -505,7 +503,9 @@
   "396692": 19860,
   "396693": 19861,
   "396694": 19862,
-  "396695": 19863
+  "396695": 19863,
+  "396696": 19864,
+  "396697": 19865
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 44,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,11 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الجوله الرابعه": 1797194792,
-  "المباراه": 1797192410,
-  "الرابعه": 1797191497,
-  "خرج للعب": 1797191804,
-  "لكنه مررها": 1797191804,
   "الي اقدام": 1797191804,
   "راسموس هويلوند": 1797191804,
   "يتدارك الموقف": 1797191804,
@@ -593,7 +588,7 @@
   "طالت امام": 1797193087,
   "الهداف": 1797193087,
   "بودييميير": 1797193087,
-  "يضييع": 1797195086,
+  "يضييع": 1797196307,
   "اعاده صاروخيه": 1797193070,
   "صاروخيه": 1797195169,
   "فرصه فيني": 1797193045,
@@ -632,7 +627,7 @@
   "يسد لكن": 1797193377,
   "ذهبت عاليه": 1797193377,
   "عاليه": 1797193377,
-  "التعادل": 1797195493,
+  "التعادل": 1797196307,
   "اثيكامي": 1797193307,
   "زاكاري اثيكامي": 1797193307,
   "زاكاري": 1797193307,
@@ -753,10 +748,14 @@
   "خلال اول": 1797195979,
   "البريميرليغ هذا": 1797195979,
   "الوحيد": 1797195979,
-  "ملعبه": 1797195979
+  "ملعبه": 1797195979,
+  "لوكاس توورو": 1797196307,
+  "يضييع التعادل": 1797196307,
+  "لوكاس": 1797196307,
+  "توورو": 1797196307,
+  "بدايه": 1797196292
  },
  "match_glossary": {
-  "Gerard Martín": 1797103969.133618,
   "Levi Colwill": 1797104584.534215,
   "Pedro Neto": 1797102771.1068425,
   "Harry Kane": 1797160591.317055,
@@ -955,11 +954,10 @@
   "Jude Bellingham": 1797195137.3765795,
   "Amad Diallo": 1797195431.910265,
   "Gonçalo Ramos": 1797195691.999229,
-  "Manchester United's": 1797195990.9701722
+  "Manchester United's": 1797195990.9701722,
+  "Lucas Torró": 1797196308.3637521
  },
  "parent_en": {
-  "396436": "Salah",
-  "396437": "First goal Trabzonspor vs Fenerbahçe",
   "396438": "Ederson error gifts goal  • Ederson made a costly mistake leading to a brilliant goal.",
   "396439": "Mohamed Salah stuns Trabzonspor 1-0 over Fenerbahçe  ⚽ Mohamed Salah scored a 10th‑minute goal, assisted by Ozan Tufan.",
   "396440": "Goal replay of the King",
@@ -1157,21 +1155,11 @@
   "396692": "De Bruyne assist",
   "396693": "Gonçalo Ramos comes close  • Gonçalo Ramos fired a dangerous shot just past the post.",
   "396694": "Manchester United's away struggles  • Manchester United are the only Premier League side without an away win this season. • The team has man",
-  "396695": "De Bruyne substituted  • De Bruyne was substituted in the 61st minute."
+  "396695": "De Bruyne substituted  • De Bruyne was substituted in the 61st minute.",
+  "396696": "Second half underway",
+  "396697": "Lucas Torró misses huge chance  • Lucas Torró bizarrely missed an equalizer for Osasuna."
  },
  "sent_recent": {
-  "396449": {
-   "msg_id": 19646,
-   "is_media": false,
-   "src_hash": "cb5e3124cc85",
-   "body_hash": "fcb7b5525c7e"
-  },
-  "396450": {
-   "msg_id": 19647,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
   "396451": {
    "msg_id": 19648,
    "is_media": false,
@@ -2357,8 +2345,20 @@
   "396695": {
    "msg_id": 19863,
    "is_media": true,
-   "src_hash": "d3387fc6ff42",
-   "body_hash": "0c1337b53366"
+   "src_hash": "ffef8c7209ea",
+   "body_hash": "9333bdb487df"
+  },
+  "396696": {
+   "msg_id": 19864,
+   "is_media": false,
+   "src_hash": "debd854093f6",
+   "body_hash": "0a2a288dfa65"
+  },
+  "396697": {
+   "msg_id": 19865,
+   "is_media": false,
+   "src_hash": "be97030df9ad",
+   "body_hash": "c1ff6c8c6bd5"
   }
  },
  "daily_clubs": {
