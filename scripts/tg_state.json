@@ -1,10 +1,6 @@
 {
- "offside": 396607,
+ "offside": 396611,
  "seen": [
-  "9b7fe080b5a5",
-  "2a0450e57311",
-  "52c5ee6f4b39",
-  "eda792d0ce5c",
   "082daa5fa77a",
   "230d4c182c91",
   "779fd4da13ea",
@@ -300,15 +296,16 @@
   "3feffbbca644",
   "ca49aa62c896",
   "222678fe02aa",
-  "1ff84ed32b07"
+  "1ff84ed32b07",
+  "f35b0f2ed524",
+  "3b844ecb394b",
+  "903a4edd7656",
+  "efb1a44daeff"
  ],
- "seo_msg": 19761,
+ "seo_msg": 19784,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396362": 19565,
-  "396363": 19566,
-  "396364": 19567,
   "396366": 19568,
   "396367": 19569,
   "396368": 19570,
@@ -505,7 +502,10 @@
   "396604": 19777,
   "396605": 19778,
   "396606": 19779,
-  "396607": 19780
+  "396607": 19780,
+  "396609": 19781,
+  "396610": 19782,
+  "396611": 19783
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 41,
+   "ok": 43,
    "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اسيسست": 1797184591,
-  "كاررل": 1797181349,
-  "ناثانييال برراون": 1797181339,
   "ناثانييال": 1797181339,
   "برراون": 1797181339,
   "جول\r\n\r\nالتععاددل": 1797181295,
@@ -691,7 +688,7 @@
   "خطيره": 1797190616,
   "بريان مبومو": 1797190288,
   "تمر بجوار": 1797190288,
-  "تسديده": 1797191266,
+  "تسديده": 1797192704,
   "بريان": 1797190288,
   "مبومو": 1797190288,
   "بجوار": 1797190288,
@@ -746,14 +743,17 @@
   "ايمييل هويبيرغ": 1797192422,
   "برناردو يضيع": 1797192419,
   "لكن تسلل": 1797192419,
-  "برناردو": 1797192419,
+  "برناردو": 1797192723,
   "سريعا": 1797192419,
   "الجوله السادسه": 1797192410,
   "علي محمد": 1797192410,
   "سانتياغو برنابيو": 1797192410,
   "راشفورد بدلا": 1797192393,
   "ودخول": 1797192393,
-  "راشفورد": 1797192393
+  "راشفورد": 1797192704,
+  "فرصه برناردو": 1797192723,
+  "تسديده بعيده": 1797192704,
+  "بعيده": 1797192704
  },
  "match_glossary": {
   "Ali Mohamed Ali": 1797192411.8216894,
@@ -955,12 +955,9 @@
   "Amine Gouiri": 1797192455.2897608,
   "Pierre-Emile Højbjerg": 1797192455.2897608,
   "Santiago Bernabéu": 1797192411.8216894,
-  "Marcus Rashford": 1797192404.087677
+  "Marcus Rashford": 1797192719.7078493
  },
  "parent_en": {
-  "396348": "VAR review concludes  • The goal stands following a VAR check.",
-  "396349": "Brighton opener replay  • Replay of the first Brighton goal",
-  "396350": "Tzolis misses 1-on-1 chance  • Christos Tzolis missed a one-on-one chance.",
   "396351": "Christos Tzolis misses a glaring chance  • Christos Tzolis missed a clear-cut chance.",
   "396352": "Torino trail Inter 2-1  • Inter scored their second goal against Torino, making it 2-1.",
   "396353": "Rolando Mandragora",
@@ -1157,27 +1154,12 @@
   "396603": "Match start: Real Madrid vs Osasuna  • Broadcast on beIN SPORTS 2. • Commentated by Ali Mohamed Ali. • Playing at Santiago Bernabéu.",
   "396605": "Early disallowed chance for Bernardo  • Bernardo quickly missed the opening goal, but the flag was up for offside.",
   "396606": "Marseille trail Lyon  • Amine Gouiri scored the first goal for Marseille against Lyon, assisted by Pierre-Emile Højbjerg [0-1]",
-  "396607": "Marseille take the lead against Olympique Lyon  • Amine Gouiri scored the first goal for Olympique Marseille against Olympique Lyon in the 1"
+  "396607": "Marseille take the lead against Olympique Lyon  • Amine Gouiri scored the first goal for Olympique Marseille against Olympique Lyon in the 1",
+  "396609": "🤩🤩🤩",
+  "396610": "Long-range shot by Rashford  • Marcus Rashford unleashed a long-range shot.",
+  "396611": "Bernardo chance"
  },
  "sent_recent": {
-  "396362": {
-   "msg_id": 19565,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396363": {
-   "msg_id": 19566,
-   "is_media": true,
-   "src_hash": "baaad45de932",
-   "body_hash": "bbf164e405bc"
-  },
-  "396364": {
-   "msg_id": 19567,
-   "is_media": true,
-   "src_hash": "71d5ac8db87d",
-   "body_hash": "3e9fef8ba344"
-  },
   "396366": {
    "msg_id": 19568,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "222678fe02aa",
    "body_hash": "1ff84ed32b07"
+  },
+  "396609": {
+   "msg_id": 19781,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396610": {
+   "msg_id": 19782,
+   "is_media": true,
+   "src_hash": "f35b0f2ed524",
+   "body_hash": "3b844ecb394b"
+  },
+  "396611": {
+   "msg_id": 19783,
+   "is_media": true,
+   "src_hash": "903a4edd7656",
+   "body_hash": "efb1a44daeff"
   }
  },
  "daily_clubs": {
