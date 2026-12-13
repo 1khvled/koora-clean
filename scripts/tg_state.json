@@ -1,10 +1,6 @@
 {
- "offside": 396511,
+ "offside": 396513,
  "seen": [
-  "5440557c1e22",
-  "93ecac621947",
-  "166f32b76a46",
-  "9586a9463588",
   "65f53c9d71ef",
   "d7a2028d00a6",
   "6f078dd1a874",
@@ -300,14 +296,16 @@
   "003f60a6c160",
   "762a738b7ef3",
   "e3007b5a43b5",
-  "7582e1d2c681"
+  "7582e1d2c681",
+  "07c3a5a1a94e",
+  "61b95dde0d32",
+  "24296163fea9",
+  "1ce8d94de41c"
  ],
  "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396272": 19481,
-  "396274": 19482,
   "396275": 19483,
   "396276": 19484,
   "396277": 19485,
@@ -505,7 +503,9 @@
   "396505": 19696,
   "396507": 19697,
   "396508": 19698,
-  "396511": 19699
+  "396511": 19699,
+  "396512": 19700,
+  "396513": 19701
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,51 +513,47 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 33,
-   "fail": 23
+   "ok": 35,
+   "fail": 24
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 16,
-   "fail": 36
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 57
+   "fail": 58
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 59
+   "fail": 60
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 34
+   "fail": 35
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 47
+   "fail": 48
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 2,
-   "fail": 52
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 7,
    "fail": 45
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 26,
+   "ok": 27,
    "fail": 26
   }
  },
  "unknown_ar_names": {
-  "لتقنيه الفيديو": 1797174718,
-  "العوده": 1797174718,
-  "لتقنيه": 1797174718,
-  "الفيديو": 1797174718,
   "مطالبات بضربه": 1797174698,
   "تايلر ادامز": 1797174698,
   "عرقل ريكاردو": 1797174698,
@@ -653,7 +649,7 @@
   "الذهب": 1797179092,
   "والملك": 1797179092,
   "يتنازل": 1797179092,
-  "الاسطوره": 1797178905,
+  "الاسطوره": 1797183116,
   "يستمتع بمشاهده": 1797178896,
   "الكره وهي": 1797178896,
   "تعانق الشباك": 1797178896,
@@ -669,7 +665,7 @@
   "الجوله الثالثه": 1797182546,
   "فهد عريشي": 1797179592,
   "بدايه": 1797181915,
-  "المباراه": 1797179592,
+  "المباراه": 1797183116,
   "كوفنتري بيلدينغ": 1797179588,
   "سوسايتي ارينا": 1797179588,
   "ستيفان سافيتش": 1797179517,
@@ -749,11 +745,15 @@
   "طرابزون سبور": 1797182258,
   "طرابزون": 1797182258,
   "ارتشي": 1797182258,
-  "نهايه": 1797182546,
+  "نهايه": 1797183116,
   "الجوله": 1797182546,
   "عاد المانيو": 1797182478,
   "المانيو": 1797182478,
-  "معتذرا": 1797182478
+  "معتذرا": 1797182478,
+  "يغادر": 1797183116,
+  "نهايه المباراه": 1797183116,
+  "بالنسبه لنا": 1797183116,
+  "الدقيقه": 1797183103
  },
  "match_glossary": {
   "Paris Saint-Germain": 1797105389.88867,
@@ -935,7 +935,7 @@
   "Mason Greenwood": 1797182303.7807796,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
-  "Mohamed Salah": 1797180987.7596607,
+  "Mohamed Salah": 1797183151.2862227,
   "Ozan Tufan": 1797180987.7596607,
   "Mikel Arteta": 1797179101.5520136,
   "Legendary Mohamed Salah": 1797179089.4285898,
@@ -958,8 +958,6 @@
   "Johan Manzambi": 1797182798.155462
  },
  "parent_en": {
-  "396260": "Manu Koné and Paulo Dybala ready in warm-ups • Manu Koné and Paulo Dybala pictured during warm-up drills for the team.",
-  "396262": "Rome Derby kicks off in Serie A  • Lazio face Roma in the 15th round of the Serie A season at the Stadio Olimpico.",
   "396264": "Lazio 1-0 Roma  • Lazio scored the first goal against Roma to lead 1-0.",
   "396265": "Nooslians",
   "396266": "Atlético Madrid starting lineup announced  • Atlético Madrid release their official starting XI to face Valencia.",
@@ -1157,21 +1155,11 @@
   "396505": "Mason Greenwood nets third for Fenerbahçe in 3‑1 win over Trabzonspor  ⚽ Mason Greenwood scored a 51st‑minute goal, assisted by Nathaniel Br",
   "396507": "Hasan Al-Eidaroos questions a Manchester United return for Greenwood  • Hasan Al-Eidaroos ponders whether Manchester United might apologize ",
   "396508": "Half-time stalemate in the Bundesliga  • Hoffenheim 1-1 Bayern Munich • Adam Hložek scored a penalty for Hoffenheim. • Nathaniel Brown score",
-  "396511": "Aston Villa lead Coventry City at the break  • Coventry City 0-2 Aston Villa • Nicolas Jackson scored, assisted by John McGinn. • Johan Manz"
+  "396511": "Aston Villa lead Coventry City at the break  • Coventry City 0-2 Aston Villa • Nicolas Jackson scored, assisted by John McGinn. • Johan Manz",
+  "396512": "Mohamed Salah substituted  • Mohamed Salah went off in the 64th minute.",
+  "396513": "Mohamed Salah leaves and our game is over"
  },
  "sent_recent": {
-  "396272": {
-   "msg_id": 19481,
-   "is_media": true,
-   "src_hash": "d6abdd476347",
-   "body_hash": "69d4768e612b"
-  },
-  "396274": {
-   "msg_id": 19482,
-   "is_media": false,
-   "src_hash": "59cf9dc1b9c6",
-   "body_hash": "8dd7f7fb53ee"
-  },
   "396275": {
    "msg_id": 19483,
    "is_media": false,
@@ -2315,8 +2303,8 @@
   "396499": {
    "msg_id": 19690,
    "is_media": false,
-   "src_hash": "9596e06fe80c",
-   "body_hash": "14819f15b93e"
+   "src_hash": "5333793c1714",
+   "body_hash": "9835079f741f"
   },
   "396500": {
    "msg_id": 19691,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "e3007b5a43b5",
    "body_hash": "7582e1d2c681"
+  },
+  "396512": {
+   "msg_id": 19700,
+   "is_media": false,
+   "src_hash": "07c3a5a1a94e",
+   "body_hash": "61b95dde0d32"
+  },
+  "396513": {
+   "msg_id": 19701,
+   "is_media": true,
+   "src_hash": "24296163fea9",
+   "body_hash": "1ce8d94de41c"
   }
  },
  "daily_clubs": {
