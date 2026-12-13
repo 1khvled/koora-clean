@@ -1,12 +1,6 @@
 {
- "offside": 396779,
+ "offside": 396782,
  "seen": [
-  "3eb8c65da772",
-  "2534a0ab7400",
-  "f1137222c57a",
-  "03fc71815ef7",
-  "e7f49909c69e",
-  "1dbb6f9682b9",
   "f18c63d58b77",
   "3381569e3a5f",
   "617cb93920ef",
@@ -300,15 +294,18 @@
   "cd3bac6e3d30",
   "cf3d0eb950cd",
   "32bc8f095dcd",
-  "9654d320cd00"
+  "9654d320cd00",
+  "7dbe3129f747",
+  "abc6e5b80b3e",
+  "28fd4e86f0b0",
+  "5da3d30352cd",
+  "badc49d58354",
+  "8e0c0376428f"
  ],
  "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396553": 19728,
-  "396554": 19729,
-  "396555": 19730,
   "396557": 19731,
   "396558": 19732,
   "396559": 19733,
@@ -505,7 +502,10 @@
   "396776": 19942,
   "396777": 19945,
   "396778": 19946,
-  "396779": 19947
+  "396779": 19947,
+  "396780": 19948,
+  "396781": 19949,
+  "396782": 19950
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 41,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
@@ -522,18 +522,18 @@
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 35
+   "fail": 36
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 51
+   "fail": 52
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 53
+   "fail": 54
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 20,
+   "ok": 22,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,20 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "زكاراي اثيكامي": 1797198435,
-  "الجوله": 1797199419,
-  "السادسه": 1797199419,
-  "دقيقه واحده": 1797195175,
-  "كوقت مضاف": 1797199359,
-  "دقيقه": 1797195175,
-  "واحده": 1797195175,
-  "لنهايه": 1797199359,
-  "البرنابيو": 1797195175,
-  "تسديدات صاروخيه": 1797195169,
-  "متتاليه تذهب": 1797195169,
-  "الي ركله": 1797195169,
-  "تسديدات": 1797195169,
-  "متتاليه": 1797195169,
   "ماركوس راشفورد": 1797195480,
   "ماركوس": 1797195147,
   "يوجد شيء": 1797195142,
@@ -598,7 +584,7 @@
   "ديالو": 1797195406,
   "وكذلك مباراه": 1797195379,
   "وكذلك": 1797195379,
-  "مباراه": 1797200196,
+  "مباراه": 1797200534,
   "وليون": 1797195379,
   "تسديده خطيره": 1797195680,
   "غونسالو راموس": 1797195680,
@@ -722,7 +708,7 @@
   "يصبح اسرع": 1797199435,
   "مدرب يصل": 1797199435,
   "ورسميا": 1797199435,
-  "انتصار": 1797199435,
+  "انتصار": 1797200534,
   "رجل المباراه": 1797199430,
   "الجوله السادسه": 1797199419,
   "ثلاث دقايق": 1797199359,
@@ -753,13 +739,23 @@
   "كما اقول": 1797200187,
   "اكون مستعدا": 1797200187,
   "وان اغتنم": 1797200187,
-  "وصلتني تسديده": 1797200187
+  "وصلتني تسديده": 1797200187,
+  "لاليغا": 1797200534,
+  "تعادلا": 1797200534,
+  "هزيمه": 1797200534,
+  "رابع مدرب": 1797200529,
+  "يصل الي": 1797200529,
+  "ميغيل مونيوز": 1797200529,
+  "وزين الدين": 1797200529,
+  "تاريخ": 1797200529,
+  "الاكثر تسجيلا": 1797200502,
+  "للاهداف قبل": 1797200502,
+  "القرن الحادي": 1797200502,
+  "يتجاوز": 1797200502,
+  "ويصبح": 1797200502,
+  "الاكثر": 1797200502
  },
  "match_glossary": {
-  "Manchester City's": 1797108396.9336233,
-  "Rúben Dias": 1797156407.8629224,
-  "Morgan Rogers": 1797102771.1068425,
-  "Cole Palmer": 1797103529.8715107,
   "Joao Cancelo": 1797103969.133618,
   "Gabriel Jesus": 1797106013.9153533,
   "Karim Adeyemi": 1797103969.133618,
@@ -768,7 +764,7 @@
   "Ronwen Williams": 1797105395.4660552,
   "Aston Villa": 1797188187.7965674,
   "Eintracht Frankfurt": 1797106040.2866948,
-  "Kylian Mbappé": 1797199421.0390632,
+  "Kylian Mbappé": 1797200508.0049803,
   "Luis Ferguson": 1797111688.6532414,
   "Juan Miranda": 1797111688.6532414,
   "Racing Santander": 1797111718.090771,
@@ -782,7 +778,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797200198.7003014,
-  "Real Madrid": 1797199607.523128,
+  "Real Madrid": 1797200530.9379992,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -792,7 +788,7 @@
   "Manchester City's Portuguese": 1797156407.8629224,
   "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
-  "Lionel Messi": 1797160591.317055,
+  "Lionel Messi": 1797200508.0049803,
   "Tottenham Hotspur": 1797160591.317055,
   "Manu Koné": 1797160928.1235502,
   "Paulo Dybala": 1797160928.1235502,
@@ -940,7 +936,7 @@
   "Gonçalo Ramos": 1797195691.999229,
   "Manchester United's": 1797195990.9701722,
   "Lucas Torró": 1797197217.521539,
-  "Real Madrid's": 1797198421.583161,
+  "Real Madrid's": 1797200530.9379992,
   "Arda Güler": 1797199431.298685,
   "Kamara Jawort": 1797196930.0288854,
   "Yunus Musah": 1797196904.0944917,
@@ -953,14 +949,15 @@
   "Zakaria Athekame": 1797198438.8754408,
   "Scott McTominay": 1797198431.6709726,
   "Christian Pulisic": 1797198431.6709726,
-  "José Mourinho": 1797199436.545806,
+  "José Mourinho": 1797200530.9379992,
   "Pep Guardiola's": 1797199436.545806,
-  "Goal Calculation": 1797199335.00846
+  "Goal Calculation": 1797199335.00846,
+  "José Mourinho's": 1797200536.6489644,
+  "Miguel Munoz": 1797200530.9379992,
+  "Carlo Ancelotti": 1797200530.9379992,
+  "Zinedine Zidane": 1797200530.9379992
  },
  "parent_en": {
-  "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle.",
-  "396535": "Aston Villa 4th goal against Coventry City",
-  "396536": "Alisson",
   "396537": "Aston Villa extend lead over Coventry City  • Fifth goal for Aston Villa against Coventry City.",
   "396539": "Defensive shambles for Coventry City  • Massive gaps in the Coventry City defense.",
   "396540": "Golden substitute scores quick-fire double",
@@ -1157,27 +1154,12 @@
   "396776": "José Mourinho sets La Liga record  • José Mourinho became the fastest manager to reach 100 wins in La Liga, doing so in 131 matches to surpa",
   "396777": "Real Madrid wrap up 2026 Bernabéu fixtures with biggest La Liga win",
   "396778": "Carlos Espí delighted after latest substitute goal  • Carlos Espí: Scoring off the bench again is all about staying ready and taking my chan",
-  "396779": "Carlos Espí heaps praise on Vinícius Júnior  • Carlos Espí described the goal by Vinícius Júnior as brilliant, noting his amazing performanc"
+  "396779": "Carlos Espí heaps praise on Vinícius Júnior  • Carlos Espí described the goal by Vinícius Júnior as brilliant, noting his amazing performanc",
+  "396780": "Kylian Mbappé surpasses Lionel Messi record  • Kylian Mbappé has surpassed Lionel Messi to become the 21st century player with the most goal",
+  "396781": "José Mourinho joins Real Madrid's 100-win La Liga club  • José Mourinho became the fourth manager in Real Madrid history to reach 100 La Lig",
+  "396782": "José Mourinho's La Liga record  • 131 matches, 100 wins, 17 draws, 14 losses."
  },
  "sent_recent": {
-  "396553": {
-   "msg_id": 19728,
-   "is_media": false,
-   "src_hash": "b7227b56bfdc",
-   "body_hash": "43be998c501c"
-  },
-  "396554": {
-   "msg_id": 19729,
-   "is_media": true,
-   "src_hash": "1126cabd2aaf",
-   "body_hash": "63ac86e45bb3"
-  },
-  "396555": {
-   "msg_id": 19730,
-   "is_media": true,
-   "src_hash": "403b3914b574",
-   "body_hash": "b40c7e95cc4a"
-  },
   "396557": {
    "msg_id": 19731,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "32bc8f095dcd",
    "body_hash": "9654d320cd00"
+  },
+  "396780": {
+   "msg_id": 19948,
+   "is_media": true,
+   "src_hash": "7dbe3129f747",
+   "body_hash": "abc6e5b80b3e"
+  },
+  "396781": {
+   "msg_id": 19949,
+   "is_media": true,
+   "src_hash": "28fd4e86f0b0",
+   "body_hash": "5da3d30352cd"
+  },
+  "396782": {
+   "msg_id": 19950,
+   "is_media": true,
+   "src_hash": "badc49d58354",
+   "body_hash": "8e0c0376428f"
   }
  },
  "daily_clubs": {
