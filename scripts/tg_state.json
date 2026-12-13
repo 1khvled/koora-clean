@@ -1,9 +1,6 @@
 {
- "offside": 396319,
+ "offside": 396320,
  "seen": [
-  "7dc8d2bde78e",
-  "8d969bbd4bf6",
-  "93e977bc74f1",
   "1d60ec65e6e9",
   "b9efde3fc2bb",
   "6143fcc944e9",
@@ -300,13 +297,15 @@
   "959099f18a21",
   "24eef898cf63",
   "dfe18e386b94",
-  "7bbb3b409229"
+  "7bbb3b409229",
+  "bf5e15d01798",
+  "df83a7b8143a",
+  "33c5d8862086"
  ],
  "seo_msg": 19515,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396056": 19302,
   "396057": 19303,
   "396058": 19304,
   "396059": 19305,
@@ -505,7 +504,8 @@
   "396315": 19521,
   "396316": 19522,
   "396317": 19523,
-  "396318": 19524
+  "396318": 19524,
+  "396320": 19525
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,44 +513,44 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 40,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 32
+   "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 11,
-   "fail": 49
+   "ok": 9,
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 29
+   "fail": 30
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 4,
-   "fail": 51
+   "fail": 52
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 9,
-   "fail": 47
+   "fail": 48
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 22,
-   "fail": 31
+   "fail": 32
   }
  },
  "unknown_ar_names": {
@@ -697,7 +697,7 @@
   "مانداس": 1797167239,
   "تورينو": 1797167483,
   "بدايه المباراه": 1797167215,
-  "الجوله السادسه": 1797167215,
+  "الجوله السادسه": 1797170217,
   "طيران الرياض": 1797167215,
   "بدايه": 1797167215,
   "المباراه": 1797167215,
@@ -719,13 +719,13 @@
   "كارددوسو": 1797168421,
   "الاعاده": 1797168474,
   "كوبيتي": 1797168430,
-  "خوسيه كوبيتي": 1797168430,
+  "خوسيه كوبيتي": 1797170217,
   "خوسيه": 1797168430,
   "يحتسب علي": 1797168425,
   "كوبيتي هدفا": 1797168425,
   "يحتسب": 1797168425,
   "عكسيا": 1797168425,
-  "عمر صادق": 1797168979,
+  "عمر صادق": 1797170217,
   "اسيست ريوخا": 1797168716,
   "ريوخا": 1797168979,
   "نهايه المباراه": 1797168707,
@@ -738,21 +738,21 @@
   "غاتوزو": 1797169010,
   "ينفرد": 1797169010,
   "بصداره": 1797169010,
-  "لويس ريوخا": 1797168979,
+  "لويس ريوخا": 1797170217,
   "غريمالدو": 1797169319,
   "احتفاليه غريمالدو": 1797169319,
   "احتفاليه": 1797169319,
   "المعتاده": 1797169319,
   "هنا وضعها": 1797169313,
   "وضعها": 1797169313,
-  "اليخاندرو غريمالدو": 1797169287,
+  "اليخاندرو غريمالدو": 1797170217,
   "اليخاندرو": 1797169287,
   "هددف ررايعع": 1797169283,
   "ركله حره": 1797169283,
   "ررايعع": 1797169283,
   "ثابته": 1797169283,
   "الثثانيي": 1797169276,
-  "ارنوت دانجوما": 1797169599,
+  "ارنوت دانجوما": 1797170217,
   "ارنوت": 1797169599
  },
  "match_glossary": {
@@ -936,7 +936,7 @@
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
-  "Atlético Madrid": 1797169943.9005623,
+  "Atlético Madrid": 1797170227.3893833,
   "Donyell Malen's": 1797164190.7567718,
   "Donyell Malen": 1797168712.567406,
   "Matias Soule": 1797164502.1478398,
@@ -947,18 +947,17 @@
   "Nottingham Forest": 1797166296.3425217,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
-  "Arnaut Danjuma": 1797169943.9005623,
-  "José Copete": 1797168471.2928083,
-  "Umar Sadiq": 1797168717.016925,
+  "Arnaut Danjuma": 1797170227.3893833,
+  "José Copete": 1797170227.3893833,
+  "Umar Sadiq": 1797170227.3893833,
   "Matia Zaccagni": 1797168712.567406,
   "Gattuso's Lazio": 1797169013.730675,
   "Omar Sadiq": 1797169006.871073,
-  "Luis Rioja": 1797169006.871073,
+  "Luis Rioja": 1797170227.3893833,
   "The Spanish": 1797169314.4574976,
-  "Alejandro Grimaldo": 1797169336.392142
+  "Alejandro Grimaldo": 1797170227.3893833
  },
  "parent_en": {
-  "396048": "Barcelona 2-0 Mlaka  ⚽ Fermín López scored a second goal for Barcelona in the 23rd minute. 🎯 Gerard Martin assisted.",
   "396050": "Chelsea down to ten men  • Play continues with Chelsea playing a man down.",
   "396051": "Fermín doubles Barcelona's lead against Málaga  • Fermín López scored in the 34th minute to put Barcelona 2-0 up against Málaga.",
   "396044": "Fermín shines  • Fermín put in a standout performance.",
@@ -1157,15 +1156,10 @@
   "396313": "Spaniard's fine finish  • The Spanish player placed it brilliantly.",
   "396315": "Grimaldo's trademark celebration  • Alejandro Grimaldo celebrates in his usual style.",
   "396317": "Valencia and Atlético Madrid draw  • Arnaut Danjuma scored as Valencia drew 2-2 with Atlético Madrid.",
-  "396318": "Arnaut Danjuma draws Valencia level  • ⚽️ Arnaut Danjuma scored in the 44th minute as Valencia made it 2-2 against Atlético Madrid."
+  "396318": "Arnaut Danjuma draws Valencia level  • ⚽️ Arnaut Danjuma scored in the 44th minute as Valencia made it 2-2 against Atlético Madrid.",
+  "396320": "🚨⚽️ | End of the first half [Spanish La Liga - Matchday 16]:  • [⚽️] Atlético Madrid 2-2 Valencia [⚽️]  ⚽️⚽️ José Copete. [OG] 🤩⚽️ Alejandro"
  },
  "sent_recent": {
-  "396056": {
-   "msg_id": 19302,
-   "is_media": false,
-   "src_hash": "4d2f0447e7ff",
-   "body_hash": "47d07c5d26ef"
-  },
   "396057": {
    "msg_id": 19303,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "dfe18e386b94",
    "body_hash": "7bbb3b409229"
+  },
+  "396320": {
+   "msg_id": 19525,
+   "is_media": true,
+   "src_hash": "df83a7b8143a",
+   "body_hash": "33c5d8862086"
   }
  },
  "daily_clubs": {
