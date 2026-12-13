@@ -1,26 +1,6 @@
 {
- "offside": 396766,
+ "offside": 396776,
  "seen": [
-  "cc8963369968",
-  "9134b796644f",
-  "40d4f2b7f2b5",
-  "2e193c211d1c",
-  "e2af5d88cdd0",
-  "b909c2097049",
-  "5661f140adb2",
-  "7e6275487620",
-  "b435a5f02bf1",
-  "3206c8e30c0d",
-  "8b3d107e0e9f",
-  "0f7b5798c683",
-  "964a7a9cd408",
-  "2119560e5d33",
-  "c800d384e1cb",
-  "8ec4f061cf1c",
-  "bf9255fa7026",
-  "e011c11d6402",
-  "baeee4820697",
-  "420f87bf2733",
   "7d2324f95fe7",
   "0461a497c5e1",
   "57edb17e44ae",
@@ -300,22 +280,32 @@
   "3410814172ac",
   "bf748b07f42c",
   "f5dfb5a3a786",
-  "a6eabb241940"
+  "a6eabb241940",
+  "s:9a1b4b69283e",
+  "ae2d3e5f484f",
+  "fc86b9a38b0c",
+  "e5c0e34327d8",
+  "619e8d3c7954",
+  "543093c7f609",
+  "029a45e02a09",
+  "4fad78e4ff4a",
+  "ff0d1e3a61ba",
+  "8e2812da9cbe",
+  "2fc8220246b5",
+  "3ae6ce774ce8",
+  "f9826ea7f4ab",
+  "2050174c9c47",
+  "23610e8e51ab",
+  "728f4bf7016f",
+  "5aa8e3158093",
+  "d12e891d38e6",
+  "c863e4cf6a53",
+  "5c59285700cb"
  ],
- "seo_msg": 19921,
+ "seo_msg": 19943,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396532": 19713,
-  "396533": 19716,
-  "396535": 19717,
-  "396536": 19718,
-  "396537": 19719,
-  "396539": 19720,
-  "396540": 19721,
-  "396542": 19722,
-  "396544": 19723,
-  "396546": 19724,
   "396547": 19725,
   "396551": 19726,
   "396552": 19727,
@@ -505,7 +495,17 @@
   "396763": 19929,
   "396764": 19930,
   "396765": 19931,
-  "396766": 19932
+  "396766": 19932,
+  "396767": 19933,
+  "396768": 19934,
+  "396769": 19935,
+  "396770": 19936,
+  "396771": 19937,
+  "396772": 19938,
+  "396773": 19939,
+  "396774": 19940,
+  "396775": 19941,
+  "396776": 19942
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -518,60 +518,42 @@
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 40
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 18,
-   "fail": 41
+   "ok": 17,
+   "fail": 35
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 52
+   "fail": 53
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 24,
-   "fail": 36
+   "ok": 20,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 46
+   "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 49
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 28,
-   "fail": 31
+   "fail": 32
   }
  },
  "unknown_ar_names": {
-  "فاول قريب": 1797194460,
-  "للريال": 1797194460,
-  "بيلي غيلمور": 1797194256,
-  "يتصدي لها": 1797194256,
-  "مايك مينيان": 1797194256,
-  "باتريك دورغو": 1797194223,
-  "وتصدي دين": 1797194840,
-  "باتريك": 1797194223,
-  "ومن غيره": 1797194216,
-  "يمنح التقدم": 1797194216,
-  "الدقيقه": 1797198987,
-  "التقدم": 1797194216,
-  "احتفال جديد": 1797194174,
-  "احتفال": 1797194174,
-  "كاددت فرصصه": 1797194883,
-  "خروج ممتاز": 1797194883,
-  "كاددت": 1797194883,
-  "ممتاز": 1797194883,
   "هيريرا": 1797194883,
   "اسيست راشفورد": 1797194874,
   "اسيست": 1797198376,
@@ -588,15 +570,15 @@
   "ولكن يعرج": 1797194801,
   "يطالب": 1797194801,
   "بالانذار": 1797194801,
-  "نهايه": 1797198428,
+  "نهايه": 1797199419,
   "زكاراي اثيكامي": 1797198435,
-  "الجوله": 1797198428,
-  "السادسه": 1797195180,
+  "الجوله": 1797199419,
+  "السادسه": 1797199419,
   "دقيقه واحده": 1797195175,
-  "كوقت مضاف": 1797195175,
+  "كوقت مضاف": 1797199359,
   "دقيقه": 1797195175,
   "واحده": 1797195175,
-  "لنهايه": 1797195175,
+  "لنهايه": 1797199359,
   "البرنابيو": 1797195175,
   "تسديدات صاروخيه": 1797195169,
   "متتاليه تذهب": 1797195169,
@@ -620,7 +602,7 @@
   "كاريراس": 1797197856,
   "مجهود": 1797195072,
   "ماكتوممناي": 1797195509,
-  "نهايه المباراه": 1797198435,
+  "نهايه المباراه": 1797199419,
   "الجوله الخامسه": 1797198428,
   "بريان مبومو": 1797195480,
   "كاد التعادل": 1797195435,
@@ -633,7 +615,7 @@
   "ديالو": 1797195406,
   "وكذلك مباراه": 1797195379,
   "وكذلك": 1797195379,
-  "مباراه": 1797196925,
+  "مباراه": 1797199435,
   "وليون": 1797195379,
   "تسديده خطيره": 1797195680,
   "غونسالو راموس": 1797195680,
@@ -664,7 +646,7 @@
   "يسجل ثاني": 1797196605,
   "الدون": 1797196605,
   "اهدافه": 1797196605,
-  "البرنابييوو": 1797196605,
+  "البرنابييوو": 1797199290,
   "كاما جاوورت": 1797196929,
   "جاوورت": 1797196929,
   "القايمم": 1797196929,
@@ -673,7 +655,7 @@
   "تسديده صاروخيه": 1797196902,
   "يونس موسي": 1797196902,
   "بالقايم": 1797196902,
-  "الليغا": 1797196896,
+  "الليغا": 1797199435,
   "خطيره جددا": 1797197236,
   "مرت بجانب": 1797197236,
   "مرمي تيبو": 1797197236,
@@ -722,7 +704,7 @@
   "خرافي": 1797198164,
   "مستحيل": 1797198160,
   "اعاده فرصه": 1797198118,
-  "اعاده": 1797198466,
+  "اعاده": 1797199363,
   "يستعد للدخول": 1797198682,
   "للدخول": 1797198682,
   "فيني يضيع": 1797198074,
@@ -740,7 +722,7 @@
   "امين غويري": 1797198435,
   "بيير ايميل": 1797198435,
   "سكوت ماكتومناي": 1797198428,
-  "المباراه": 1797198428,
+  "المباراه": 1797199430,
   "اسيست اخر": 1797198376,
   "يراجع": 1797199059,
   "عرضييه رايعه": 1797199046,
@@ -753,12 +735,27 @@
   "اجل الخامس": 1797199002,
   "الخامس": 1797199002,
   "ورباعيه": 1797198987,
-  "الميرينغي": 1797198987
+  "الميرينغي": 1797198987,
+  "يصبح اسرع": 1797199435,
+  "مدرب يصل": 1797199435,
+  "ورسميا": 1797199435,
+  "انتصار": 1797199435,
+  "رجل المباراه": 1797199430,
+  "الجوله السادسه": 1797199419,
+  "ثلاث دقايق": 1797199359,
+  "لنهايه المباراه": 1797199359,
+  "دقايق": 1797199359,
+  "بعد تاكيد": 1797199345,
+  "تاكيد": 1797199345,
+  "يشارك بديلا": 1797199339,
+  "ويبصم علي": 1797199339,
+  "يشارك": 1797199339,
+  "بديلا": 1797199339,
+  "ويبصم": 1797199339,
+  "احتساب": 1797199315,
+  "خماسييه": 1797199290
  },
  "match_glossary": {
-  "Elliot Anderson": 1797104584.534215,
-  "The Intercontinental Cup": 1797101794.2848125,
-  "Jordan Henderson": 1797102195.6043081,
   "Manchester City's": 1797108396.9336233,
   "Rúben Dias": 1797156407.8629224,
   "Morgan Rogers": 1797102771.1068425,
@@ -771,7 +768,7 @@
   "Ronwen Williams": 1797105395.4660552,
   "Aston Villa": 1797188187.7965674,
   "Eintracht Frankfurt": 1797106040.2866948,
-  "Kylian Mbappé": 1797195181.8368683,
+  "Kylian Mbappé": 1797199421.0390632,
   "Luis Ferguson": 1797111688.6532414,
   "Juan Miranda": 1797111688.6532414,
   "Racing Santander": 1797111718.090771,
@@ -784,8 +781,8 @@
   "Anastasios Dovikas": 1797111688.6532414,
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
-  "Vinícius Júnior": 1797198421.583161,
-  "Real Madrid": 1797199003.3965173,
+  "Vinícius Júnior": 1797199421.0390632,
+  "Real Madrid": 1797199421.0390632,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -930,7 +927,7 @@
   "Crystal Palace's": 1797193427.6196663,
   "Zakari Attahama": 1797193345.4017694,
   "First Real Madrid": 1797194448.9935641,
-  "Bernardo Silva": 1797198668.7617614,
+  "Bernardo Silva": 1797199421.0390632,
   "Billy Gilmour": 1797194257.5672083,
   "Mike Maignan": 1797194257.5672083,
   "Patrick Dorgu": 1797194248.3888729,
@@ -938,36 +935,29 @@
   "Mason Mount": 1797194866.6702733,
   "Shea Lacey": 1797195431.910265,
   "Zakaria Adli": 1797194794.109704,
-  "Jude Bellingham": 1797198421.583161,
+  "Jude Bellingham": 1797199421.0390632,
   "Amad Diallo": 1797195431.910265,
   "Gonçalo Ramos": 1797195691.999229,
   "Manchester United's": 1797195990.9701722,
   "Lucas Torró": 1797197217.521539,
   "Real Madrid's": 1797198421.583161,
-  "Arda Güler": 1797197590.3369462,
+  "Arda Güler": 1797199431.298685,
   "Kamara Jawort": 1797196930.0288854,
   "Yunus Musah": 1797196904.0944917,
   "Thibaut Courtois": 1797197237.182268,
   "Ante Budimir": 1797197881.3085783,
-  "Carlos Espí": 1797199100.644155,
+  "Carlos Espí": 1797199408.810021,
   "Ferland Mendy": 1797198682.7927375,
   "The General": 1797198676.772375,
   "Thiago Pitarch": 1797198668.7617614,
   "Zakaria Athekame": 1797198438.8754408,
   "Scott McTominay": 1797198431.6709726,
-  "Christian Pulisic": 1797198431.6709726
+  "Christian Pulisic": 1797198431.6709726,
+  "José Mourinho": 1797199436.545806,
+  "Pep Guardiola's": 1797199436.545806,
+  "Goal Calculation": 1797199335.00846
  },
  "parent_en": {
-  "396512": "Mohamed Salah substituted  • Mohamed Salah went off in the 64th minute.",
-  "396513": "Mohamed Salah leaves and our game is over",
-  "396515": "Substituted to prevent his injury from getting worse",
-  "396518": "Nicolas Jackson scores  • Nicolas Jackson scored, assisted by Johan Manzambi.",
-  "396519": "Aston Villa 3-0 Coventry City  ⚽ Nicolas Jackson scored, assisted by Johan Manzambi, in the 49th minute.",
-  "396521": "Crystal Palace and Manchester United announce starting lineups",
-  "396523": "Mohamed Salah mocks Fenerbahçe player's protest",
-  "396524": "Manchester United miss trio for upcoming fixture  • Matheus Cunha, Matthijs de Ligt, and Lisandro Martínez are out of the Manchester United ",
-  "396527": "Hoffenheim take the lead against Bayern Munich  • Second goal for Hoffenheim against Bayern Munich [2-1].",
-  "396528": "Adam Hložek brace and Wout Weghorst assist  • Adam Hložek scored a brace, assisted by Wout Weghorst.",
   "396530": "Hoffenheim take the lead against Bayern Munich  • Adam Hložek scored the second goal for Hoffenheim against Bayern Munich, assisted by Wout ",
   "396531": "Goal replay",
   "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as",
@@ -1157,69 +1147,19 @@
   "396762": "Carlos Espí",
   "396763": "Goal ruled out  • The goal has been ruled out.",
   "396764": "Referee reviews the incident",
-  "396765": "Carlos Espí disallowed goal"
+  "396765": "Carlos Espí disallowed goal",
+  "396767": "Goal disallowed",
+  "396768": "Five-goal masterclass for Real Madrid at the Bernabéu  • Real Madrid secured a commanding 5-goal victory at the Bernabéu.",
+  "396769": "Goal Calculation",
+  "396770": "Real Madrid 5-0 Osasuna  • Real Madrid scored their fifth goal in the 89th minute. • Carlos Espí came on as a substitute to score the fifth.",
+  "396771": "Carlos Espí celebrates after goal is confirmed",
+  "396772": "Three added minutes at the Bernabéu",
+  "396773": "Carlos Espí goal replay  • Goal replay: Carlos Espí",
+  "396774": "Real Madrid thrash Osasuna 5-0  ⚽ Kylian Mbappé scored a penalty for Real Madrid. ⚽ Bernardo Silva scored, assisted by Arda Güler. ⚽ Arda Gü",
+  "396775": "Arda Güler named man of the match",
+  "396776": "José Mourinho sets La Liga record  • José Mourinho became the fastest manager to reach 100 wins in La Liga, doing so in 131 matches to surpa"
  },
  "sent_recent": {
-  "396532": {
-   "msg_id": 19713,
-   "is_media": true,
-   "src_hash": "9b247d5b7325",
-   "body_hash": "61941af89230"
-  },
-  "396533": {
-   "msg_id": 19716,
-   "is_media": true,
-   "src_hash": "6cdd8acf0d11",
-   "body_hash": "7db46086761b"
-  },
-  "396535": {
-   "msg_id": 19717,
-   "is_media": false,
-   "src_hash": "e22df27bcd84",
-   "body_hash": "0779fbc9307b"
-  },
-  "396536": {
-   "msg_id": 19718,
-   "is_media": false,
-   "src_hash": "s:3f2c1e3d601a",
-   "body_hash": "s:7bd1b835973c"
-  },
-  "396537": {
-   "msg_id": 19719,
-   "is_media": false,
-   "src_hash": "19889e1dbe27",
-   "body_hash": "52b854839cae"
-  },
-  "396539": {
-   "msg_id": 19720,
-   "is_media": false,
-   "src_hash": "07aead5f20ba",
-   "body_hash": "80be3f6ff201"
-  },
-  "396540": {
-   "msg_id": 19721,
-   "is_media": false,
-   "src_hash": "75d3ed1f62ee",
-   "body_hash": "fc73f30ccba0"
-  },
-  "396542": {
-   "msg_id": 19722,
-   "is_media": false,
-   "src_hash": "b91f7c94df81",
-   "body_hash": "88b10b76275f"
-  },
-  "396544": {
-   "msg_id": 19723,
-   "is_media": false,
-   "src_hash": "bb6c610ea1db",
-   "body_hash": "f2e54e472225"
-  },
-  "396546": {
-   "msg_id": 19724,
-   "is_media": true,
-   "src_hash": "0a0b6d44d343",
-   "body_hash": "a848ac9b615d"
-  },
   "396547": {
    "msg_id": 19725,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
+  },
+  "396767": {
+   "msg_id": 19933,
+   "is_media": false,
+   "src_hash": "s:9a1b4b69283e",
+   "body_hash": "ae2d3e5f484f"
+  },
+  "396768": {
+   "msg_id": 19934,
+   "is_media": false,
+   "src_hash": "fc86b9a38b0c",
+   "body_hash": "e5c0e34327d8"
+  },
+  "396769": {
+   "msg_id": 19935,
+   "is_media": true,
+   "src_hash": "619e8d3c7954",
+   "body_hash": "543093c7f609"
+  },
+  "396770": {
+   "msg_id": 19936,
+   "is_media": false,
+   "src_hash": "029a45e02a09",
+   "body_hash": "4fad78e4ff4a"
+  },
+  "396771": {
+   "msg_id": 19937,
+   "is_media": true,
+   "src_hash": "ff0d1e3a61ba",
+   "body_hash": "8e2812da9cbe"
+  },
+  "396772": {
+   "msg_id": 19938,
+   "is_media": false,
+   "src_hash": "2fc8220246b5",
+   "body_hash": "3ae6ce774ce8"
+  },
+  "396773": {
+   "msg_id": 19939,
+   "is_media": true,
+   "src_hash": "f9826ea7f4ab",
+   "body_hash": "2050174c9c47"
+  },
+  "396774": {
+   "msg_id": 19940,
+   "is_media": true,
+   "src_hash": "23610e8e51ab",
+   "body_hash": "728f4bf7016f"
+  },
+  "396775": {
+   "msg_id": 19941,
+   "is_media": true,
+   "src_hash": "5aa8e3158093",
+   "body_hash": "d12e891d38e6"
+  },
+  "396776": {
+   "msg_id": 19942,
+   "is_media": true,
+   "src_hash": "c863e4cf6a53",
+   "body_hash": "5c59285700cb"
   }
  },
  "daily_clubs": {
