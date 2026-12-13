@@ -1,18 +1,6 @@
 {
- "offside": 396551,
+ "offside": 396558,
  "seen": [
-  "6c44e6a2293f",
-  "068499c9dae4",
-  "6d3900e0af51",
-  "0164cb554618",
-  "d232f4f567cb",
-  "1159d08edab2",
-  "1075068b50cc",
-  "a1777853f924",
-  "66c3a70dd4f6",
-  "b050048616cb",
-  "60627c94d06e",
-  "s:1b33760ecda5",
   "8d111d212306",
   "baaad45de932",
   "bbf164e405bc",
@@ -300,18 +288,24 @@
   "144ff075a4b5",
   "eea109a208f6",
   "f12efc74f670",
-  "8e88995cb53c"
+  "8e88995cb53c",
+  "dd910567e037",
+  "c64db6385eff",
+  "b7227b56bfdc",
+  "43be998c501c",
+  "1126cabd2aaf",
+  "63ac86e45bb3",
+  "403b3914b574",
+  "b40c7e95cc4a",
+  "4a2f7ef57ea1",
+  "795c1d4490ba",
+  "59f98b7d9cb6",
+  "3698d18e2fd5"
  ],
  "seo_msg": 19714,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396304": 19509,
-  "396305": 19510,
-  "396306": 19511,
-  "396307": 19512,
-  "396308": 19513,
-  "396309": 19514,
   "396310": 19517,
   "396311": 19518,
   "396312": 19519,
@@ -505,7 +499,13 @@
   "396544": 19723,
   "396546": 19724,
   "396547": 19725,
-  "396551": 19726
+  "396551": 19726,
+  "396552": 19727,
+  "396553": 19728,
+  "396554": 19729,
+  "396555": 19730,
+  "396557": 19731,
+  "396558": 19732
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 30,
-   "fail": 21
+   "ok": 34,
+   "fail": 23
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 34
+   "ok": 19,
+   "fail": 35
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
+   "ok": 11,
    "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,14 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اوديجارد": 1797176483,
-  "كويستوس": 1797176483,
-  "طررد بييترو": 1797176794,
-  "بييترو": 1797176794,
-  "كوموتسو": 1797176794,
-  "ضاع الخامس": 1797177109,
-  "الخامس": 1797185793,
-  "الجوله الخامسه": 1797185016,
   "بعد سلسله": 1797177728,
   "انتصارا متتاليا": 1797177728,
   "امام فيكتوريا": 1797177728,
@@ -605,7 +597,7 @@
   "مره خلال": 1797179200,
   "سيكون": 1797179200,
   "صداره": 1797179200,
-  "الجوله الثالثه": 1797182546,
+  "الجوله الثالثه": 1797186437,
   "فهد عريشي": 1797179592,
   "بدايه": 1797181915,
   "المباراه": 1797183116,
@@ -623,17 +615,17 @@
   "اونانا صدها": 1797179808,
   "العيدروس": 1797182478,
   "الاعاده": 1797180449,
-  "جاكسون": 1797186146,
-  "نيكولاس جاكسون": 1797184010,
-  "جون ماكغين": 1797182793,
-  "نيكولاس": 1797184010,
-  "اسيست رايع": 1797180414,
+  "جاكسون": 1797186444,
+  "نيكولاس جاكسون": 1797186484,
+  "جون ماكغين": 1797186484,
+  "نيكولاس": 1797186397,
+  "اسيست رايع": 1797186379,
   "جون ماكجين": 1797180414,
-  "اسيست": 1797183691,
+  "اسيست": 1797186379,
   "ماكجين": 1797180414,
-  "ادم هلوزيك": 1797184885,
+  "ادم هلوزيك": 1797186437,
   "هلوزيك": 1797184885,
-  "يوهان مانزامبي": 1797184010,
+  "يوهان مانزامبي": 1797186484,
   "يوهان": 1797183691,
   "مانزامبي": 1797183691,
   "جواو غوميز": 1797182793,
@@ -694,7 +686,7 @@
   "المانيو": 1797182478,
   "معتذرا": 1797182478,
   "يغادر": 1797183116,
-  "نهايه المباراه": 1797185016,
+  "نهايه المباراه": 1797186484,
   "بالنسبه لنا": 1797183116,
   "الدقيقه": 1797183103,
   "سبب مغادرته": 1797183420,
@@ -723,7 +715,7 @@
   "هوفنهاايم": 1797185815,
   "ميوونخ": 1797185815,
   "فيدات موريشي": 1797185016,
-  "فاوتر بيرخر": 1797184885,
+  "فاوتر بيرخر": 1797186437,
   "فاوتر": 1797184885,
   "بيرخر": 1797184885,
   "وايديرسون بعد": 1797185181,
@@ -731,9 +723,9 @@
   "وايديرسون": 1797185181,
   "المبااراه": 1797185181,
   "جول \r\n\r\nالرابع": 1797185484,
-  "كوفنتري سيتي": 1797185827,
+  "كوفنتري سيتي": 1797186484,
   "الرابع": 1797185484,
-  "كوفنتري": 1797185827,
+  "كوفنتري": 1797186397,
   "فيسنك اصلاني": 1797185822,
   "فيسنك": 1797185822,
   "اصلاني": 1797185822,
@@ -748,16 +740,22 @@
   "جول \r\n\r\nالخامس": 1797185793,
   "الهاتريك جاكسون": 1797186146,
   "الهاتريك": 1797186146,
-  "فيسنيك اسلاني": 1797186100,
+  "فيسنيك اسلاني": 1797186437,
   "تيم ليمبيرلي": 1797186100,
   "هوفنهايم": 1797186100,
   "فيسنيك": 1797186100,
   "اسلاني": 1797186100,
-  "ليمبيرلي": 1797186100
+  "ليمبيرلي": 1797186100,
+  "جاكسون مين": 1797186444,
+  "هاتريك": 1797186444,
+  "ايميليانو بوينديا": 1797186397,
+  "ليله تالق": 1797186388,
+  "الغزال السنغالي": 1797186388,
+  "الغزال": 1797186388,
+  "السنغالي": 1797186388,
+  "بوينديا": 1797186379
  },
  "match_glossary": {
-  "Robin Fellhauer": 1797091634.3909376,
-  "Union Berlin": 1797091349.8111775,
   "Riyadh Derby": 1797091608.2041826,
   "Al-Nassr": 1797099061.0440915,
   "Rashad Al-Dosari": 1797091608.2041826,
@@ -792,7 +790,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797185871.5586002,
+  "Coventry City": 1797186486.3821802,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -824,7 +822,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797185871.5586002,
+  "Aston Villa": 1797186486.3821802,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -911,7 +909,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797186138.010262,
+  "Bayern Munich": 1797186439.7998028,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -937,33 +935,29 @@
   "Stefan Savić": 1797179521.3639395,
   "Vedat Muriqi": 1797185019.7958844,
   "Hasan Al-Eidaroos": 1797182542.2124977,
-  "John McGinn": 1797182798.155462,
-  "Nicolas Jackson": 1797184057.7052505,
+  "John McGinn": 1797186486.3821802,
+  "Nicolas Jackson": 1797186486.3821802,
   "Johann Manzambi": 1797180795.5275912,
-  "Aston Villa's": 1797180795.5275912,
-  "João Gomes": 1797182798.155462,
-  "Adam Hložek": 1797184926.6291623,
-  "Nathaniel Brown": 1797182548.2324154,
+  "Aston Villa's": 1797186433.9638133,
+  "João Gomes": 1797186486.3821802,
+  "Adam Hložek": 1797186439.7998028,
+  "Nathaniel Brown": 1797186439.7998028,
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
   "Lennart Karl": 1797182548.2324154,
   "Manchester United": 1797184303.6190338,
-  "Johan Manzambi": 1797184057.7052505,
+  "Johan Manzambi": 1797186486.3821802,
   "Crystal Palace": 1797184069.1978827,
   "Matheus Cunha": 1797184303.6190338,
   "Lisandro Martínez": 1797184303.6190338,
   "Wout Weghorst": 1797184926.6291623,
   "Archie Brown": 1797185019.7958844,
-  "Fisnik Aslani": 1797186138.010262,
-  "Tim Lemperle": 1797186138.010262
+  "Fisnik Aslani": 1797186439.7998028,
+  "Tim Lemperle": 1797186439.7998028,
+  "Wout Burger": 1797186439.7998028,
+  "Emiliano Buendia": 1797186433.9638133
  },
  "parent_en": {
-  "396292": "Penalty awarded to Lazio",
-  "396293": "Arnaut Danjuma scores for Valencia against Atlético Madrid  • Arnaut Danjuma scored the opening goal for Valencia against Atlético Madrid",
-  "396294": "Goal disallowed for offside  • Goal ruled out for offside.",
-  "396295": "Lazio's second goal against Roma  ⚽ Zaccagni scored a penalty for Lazio.",
-  "396296": "Disallowed Valencia goal",
-  "396297": "Loli misses equalizer for Roma  • Loli missed a chance to equalize for Roma.",
   "396299": "Atlético Madrid take the lead against Valencia  • Atlético Madrid scored the first goal against Valencia",
   "396300": "Cardoso",
   "396301": "An own goal is awarded against Copete  • Copete scored an own goal.",
@@ -1157,45 +1151,15 @@
   "396544": "Fisnik Aslani",
   "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]",
   "396547": "Third goal for Hoffenheim against Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1] in the 85th minute, scored by Fisni",
-  "396551": "Jackson hits a hat-trick"
+  "396551": "Jackson hits a hat-trick",
+  "396552": "Brilliant assist by Buendía",
+  "396553": "A masterclass from the Senegalese gazelle",
+  "396554": "Aston Villa's sixth goal against Coventry City [6-0]  ⚽️ Nicolas Jackson scored, assisted by Emiliano Buendia in the 89th minute.",
+  "396555": "Hoffenheim defeats Bayern Munich 3-1  • Adam Hložek opened the scoring for Hoffenheim from the penalty spot. • Fisnik Aslani missed a penalt",
+  "396557": "Nicolas Jackson hits a hat-trick • Nicolas Jackson scored a hat-trick.",
+  "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • "
  },
  "sent_recent": {
-  "396304": {
-   "msg_id": 19509,
-   "is_media": true,
-   "src_hash": "08c542b18377",
-   "body_hash": "34b678179b6c"
-  },
-  "396305": {
-   "msg_id": 19510,
-   "is_media": true,
-   "src_hash": "d639a3ae8f4e",
-   "body_hash": "431b33660ba3"
-  },
-  "396306": {
-   "msg_id": 19511,
-   "is_media": false,
-   "src_hash": "0adc442a3127",
-   "body_hash": "adc8ac458747"
-  },
-  "396307": {
-   "msg_id": 19512,
-   "is_media": true,
-   "src_hash": "927b901680a5",
-   "body_hash": "97fea43fc5b5"
-  },
-  "396308": {
-   "msg_id": 19513,
-   "is_media": true,
-   "src_hash": "b50aa6fbfba5",
-   "body_hash": "5bbd7dd5442b"
-  },
-  "396309": {
-   "msg_id": 19514,
-   "is_media": true,
-   "src_hash": "a680c65bcc9e",
-   "body_hash": "2f9e60e694b3"
-  },
   "396310": {
    "msg_id": 19517,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "f12efc74f670",
    "body_hash": "8e88995cb53c"
+  },
+  "396552": {
+   "msg_id": 19727,
+   "is_media": false,
+   "src_hash": "dd910567e037",
+   "body_hash": "c64db6385eff"
+  },
+  "396553": {
+   "msg_id": 19728,
+   "is_media": false,
+   "src_hash": "b7227b56bfdc",
+   "body_hash": "43be998c501c"
+  },
+  "396554": {
+   "msg_id": 19729,
+   "is_media": true,
+   "src_hash": "1126cabd2aaf",
+   "body_hash": "63ac86e45bb3"
+  },
+  "396555": {
+   "msg_id": 19730,
+   "is_media": true,
+   "src_hash": "403b3914b574",
+   "body_hash": "b40c7e95cc4a"
+  },
+  "396557": {
+   "msg_id": 19731,
+   "is_media": true,
+   "src_hash": "4a2f7ef57ea1",
+   "body_hash": "795c1d4490ba"
+  },
+  "396558": {
+   "msg_id": 19732,
+   "is_media": true,
+   "src_hash": "59f98b7d9cb6",
+   "body_hash": "3698d18e2fd5"
   }
  },
  "daily_clubs": {
