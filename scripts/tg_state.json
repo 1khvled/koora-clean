@@ -1,24 +1,6 @@
 {
- "offside": 396731,
+ "offside": 396743,
  "seen": [
-  "c64db6385eff",
-  "b7227b56bfdc",
-  "43be998c501c",
-  "1126cabd2aaf",
-  "63ac86e45bb3",
-  "403b3914b574",
-  "b40c7e95cc4a",
-  "4a2f7ef57ea1",
-  "795c1d4490ba",
-  "59f98b7d9cb6",
-  "3698d18e2fd5",
-  "80f75c9ca1e7",
-  "f22631deeefb",
-  "e69c434d7268",
-  "222e6c4633ff",
-  "849b67d721a0",
-  "4edda33cf235",
-  "37471232d5c4",
   "c074a8dd92a1",
   "eb9640bec73e",
   "0bc78097fb37",
@@ -300,22 +282,30 @@
   "a9fd91041c92",
   "c0cf2dadac9e",
   "ee88e37cb105",
-  "c9c82d7095da"
+  "c9c82d7095da",
+  "a76765cffb30",
+  "212939f1c8b4",
+  "6809b05dd3f7",
+  "87c393169bfd",
+  "e209f256253b",
+  "b98a356901c6",
+  "s:1f52894e828e",
+  "1cc4b17e2c05",
+  "bb53bc42fc2c",
+  "ab5c72e4f3b2",
+  "a336e7a13435",
+  "63b27794e0fe",
+  "bf8402c9ffdb",
+  "5ee7cef47309",
+  "8bc0130c6879",
+  "de49f6daad9f",
+  "bfaf781bd018",
+  "878cba2790eb"
  ],
  "seo_msg": 19899,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396489": 19681,
-  "396490": 19682,
-  "396491": 19683,
-  "396492": 19684,
-  "396493": 19685,
-  "396494": 19686,
-  "396495": 19687,
-  "396496": 19688,
-  "396498": 19689,
-  "396499": 19690,
   "396500": 19691,
   "396503": 19694,
   "396504": 19695,
@@ -505,7 +495,17 @@
   "396728": 19895,
   "396729": 19896,
   "396730": 19897,
-  "396731": 19898
+  "396731": 19898,
+  "396732": 19901,
+  "396733": 19902,
+  "396734": 19903,
+  "396735": 19904,
+  "396738": 19905,
+  "396739": 19906,
+  "396740": 19907,
+  "396741": 19908,
+  "396742": 19909,
+  "396743": 19910
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,71 +513,57 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 40,
    "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 34
+   "fail": 37
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 15,
-   "fail": 38
+   "ok": 17,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 60
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 35
+   "fail": 36
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 45
+   "fail": 46
   },
   "groq:openai/gpt-oss-120b": {
-   "ok": 2,
-   "fail": 58
+   "ok": 1,
+   "fail": 50
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 48
+   "fail": 49
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 28,
-   "fail": 30
+   "fail": 31
   }
  },
  "unknown_ar_names": {
-  "مقاعد": 1797192972,
-  "بلغت سرعتها": 1797193701,
-  "كيلو متر": 1797193701,
-  "سرعتها": 1797193701,
-  "الساعه": 1797193701,
-  "فرصصه خطيره": 1797193432,
-  "كيليان امام": 1797193432,
-  "الشباك لكن": 1797193432,
-  "تكن بالشكل": 1797193432,
-  "فرصصه": 1797194883,
-  "يسد لكن": 1797193377,
-  "ذهبت عاليه": 1797193377,
-  "عاليه": 1797193377,
-  "التعادل": 1797196307,
   "اثيكامي": 1797193307,
   "زاكاري اثيكامي": 1797193307,
   "زاكاري": 1797193307,
   "التعادل ليون": 1797193287,
   "صاروخي": 1797193287,
   "كيليان يستعد": 1797194019,
-  "يستعد": 1797194019,
+  "يستعد": 1797198114,
   "كسبها كيليان": 1797194006,
   "كسبها": 1797194006,
-  "مدريد": 1797197535,
+  "مدريد": 1797198192,
   "مرور جيد": 1797193995,
   "وعرضييه خطيره": 1797193995,
   "ارتطمت بالدفاع": 1797193995,
@@ -753,10 +739,23 @@
   "يسدد تسديدده": 1797197848,
   "يتصددي لها": 1797197848,
   "يضييع": 1797197848,
-  "الرابع": 1797197848
+  "الرابع": 1797198192,
+  "موسم الخامسه": 1797198196,
+  "بذكريات": 1797198196,
+  "الخامسه": 1797198196,
+  "الرابع مدريد": 1797198192,
+  "صاروخ ارض": 1797198167,
+  "صاروخ": 1797198167,
+  "التسعين": 1797198167,
+  "خرافي": 1797198164,
+  "مستحيل": 1797198160,
+  "اعاده فرصه": 1797198118,
+  "اعاده": 1797198118,
+  "يستعد للدخول": 1797198114,
+  "للدخول": 1797198114,
+  "فيني يضيع": 1797198074
  },
  "match_glossary": {
-  "Erling Haaland": 1797105725.39078,
   "Jérémy Doku": 1797104584.534215,
   "Slaviša Jokanović": 1797101189.8562858,
   "Only Manuel Alfaro": 1797101189.8562858,
@@ -791,7 +790,7 @@
   "Anastasios Dovikas": 1797111688.6532414,
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
-  "Vinícius Júnior": 1797115321.2564108,
+  "Vinícius Júnior": 1797198150.8750486,
   "Real Madrid": 1797197590.3369462,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
@@ -955,18 +954,10 @@
   "Kamara Jawort": 1797196930.0288854,
   "Yunus Musah": 1797196904.0944917,
   "Thibaut Courtois": 1797197237.182268,
-  "Ante Budimir": 1797197881.3085783
+  "Ante Budimir": 1797197881.3085783,
+  "Carlos Espí": 1797198114.6058583
  },
  "parent_en": {
-  "396477": "Hoffenheim take early lead against Bayern Munich  ⚽ Adam Hložek scored a 19th-minute penalty for Hoffenheim to make it 1-0.",
-  "396478": "Half-time: Fenerbahçe 1-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Mohamed Sala",
-  "396480": "Half-time whistle",
-  "396481": "Bayern Munich draw with Hoffenheim  • Bayern Munich drew 1-1 against Hoffenheim.",
-  "396482": "Nathaniel Brown",
-  "396483": "Carragher assists  • Carragher provided the assist for Nathaniel Brown",
-  "396484": "Bayern Munich 1-1 Hoffenheim  ⚽ Nathaniel Brown scored the equalizer for Bayern Munich in the 29th minute.",
-  "396485": "Aston Villa concede third against Coventry City  • Coventry City scored their third goal against Aston Villa",
-  "396487": "Ibrahim Mbaye  ⚽ Ibrahim Mbaye scored",
   "396488": "Asllani misses penalty for Hoffenheim  • Asllani missed a penalty for Hoffenheim against Bayern Munich.",
   "396489": "Penalty awarded to Hoffenheim",
   "396490": "Goal replay • Replay",
@@ -1157,69 +1148,18 @@
   "396728": "Ante Budimir substituted  • Ante Budimir has been taken off.",
   "396729": "Vini misses in front of goal  • Vini failed to convert a chance right in front of goal.",
   "396730": "Missed the shot entirely  • Swung at thin air instead of the ball.",
-  "396731": "Fans applaud and back Vinícius  • Supporters applaud and show their support for Vinícius."
+  "396731": "Fans applaud and back Vinícius  • Supporters applaud and show their support for Vinícius.",
+  "396732": "Vinícius Júnior misses chance",
+  "396733": "Carlos Espí prepares to enter  • Carlos Espí is getting ready to come on.",
+  "396734": "Replay of Vinícius chance  • Goal replay of the Vinícius chance.",
+  "396738": "Vinícius Júnior",
+  "396739": "Unbelievable goal  • Impossible goal",
+  "396740": "Vinícius brilliant goal  • Vinícius scored an incredible goal.",
+  "396741": "Late thunderbolt from distance",
+  "396742": "Fourth: Madrid",
+  "396743": "Vinícius goal echoes historic 15th-season memories"
  },
  "sent_recent": {
-  "396489": {
-   "msg_id": 19681,
-   "is_media": true,
-   "src_hash": "e75b2f31da94",
-   "body_hash": "5d6c0b22c73b"
-  },
-  "396490": {
-   "msg_id": 19682,
-   "is_media": true,
-   "src_hash": "ee9ea55890bf",
-   "body_hash": "7696330f2b7f"
-  },
-  "396491": {
-   "msg_id": 19683,
-   "is_media": false,
-   "src_hash": "1a7fbaf9020f",
-   "body_hash": "1cebc54708d9"
-  },
-  "396492": {
-   "msg_id": 19684,
-   "is_media": false,
-   "src_hash": "d66fac3c13c1",
-   "body_hash": "7f03ef58ef53"
-  },
-  "396493": {
-   "msg_id": 19685,
-   "is_media": true,
-   "src_hash": "e9c510d2a4c6",
-   "body_hash": "cd21dd0729e9"
-  },
-  "396494": {
-   "msg_id": 19686,
-   "is_media": true,
-   "src_hash": "4b3150e1e8c0",
-   "body_hash": "d56b961c1996"
-  },
-  "396495": {
-   "msg_id": 19687,
-   "is_media": true,
-   "src_hash": "af1b9f434a90",
-   "body_hash": "ba58c97d1b5f"
-  },
-  "396496": {
-   "msg_id": 19688,
-   "is_media": false,
-   "src_hash": "debd854093f6",
-   "body_hash": "0a2a288dfa65"
-  },
-  "396498": {
-   "msg_id": 19689,
-   "is_media": false,
-   "src_hash": "54584cc8b785",
-   "body_hash": "9ee437d83240"
-  },
-  "396499": {
-   "msg_id": 19690,
-   "is_media": false,
-   "src_hash": "5333793c1714",
-   "body_hash": "9835079f741f"
-  },
   "396500": {
    "msg_id": 19691,
    "is_media": true,
@@ -2359,6 +2299,66 @@
    "is_media": false,
    "src_hash": "ee88e37cb105",
    "body_hash": "c9c82d7095da"
+  },
+  "396732": {
+   "msg_id": 19901,
+   "is_media": true,
+   "src_hash": "a76765cffb30",
+   "body_hash": "212939f1c8b4"
+  },
+  "396733": {
+   "msg_id": 19902,
+   "is_media": false,
+   "src_hash": "6809b05dd3f7",
+   "body_hash": "87c393169bfd"
+  },
+  "396734": {
+   "msg_id": 19903,
+   "is_media": true,
+   "src_hash": "e209f256253b",
+   "body_hash": "b98a356901c6"
+  },
+  "396735": {
+   "msg_id": 19904,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396738": {
+   "msg_id": 19905,
+   "is_media": false,
+   "src_hash": "s:1f52894e828e",
+   "body_hash": "1cc4b17e2c05"
+  },
+  "396739": {
+   "msg_id": 19906,
+   "is_media": false,
+   "src_hash": "bb53bc42fc2c",
+   "body_hash": "ab5c72e4f3b2"
+  },
+  "396740": {
+   "msg_id": 19907,
+   "is_media": false,
+   "src_hash": "a336e7a13435",
+   "body_hash": "63b27794e0fe"
+  },
+  "396741": {
+   "msg_id": 19908,
+   "is_media": false,
+   "src_hash": "bf8402c9ffdb",
+   "body_hash": "5ee7cef47309"
+  },
+  "396742": {
+   "msg_id": 19909,
+   "is_media": false,
+   "src_hash": "8bc0130c6879",
+   "body_hash": "de49f6daad9f"
+  },
+  "396743": {
+   "msg_id": 19910,
+   "is_media": false,
+   "src_hash": "bfaf781bd018",
+   "body_hash": "878cba2790eb"
   }
  },
  "daily_clubs": {
