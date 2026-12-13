@@ -1,10 +1,6 @@
 {
- "offside": 396320,
+ "offside": 396322,
  "seen": [
-  "1d60ec65e6e9",
-  "b9efde3fc2bb",
-  "6143fcc944e9",
-  "c3cfe2f938d5",
   "f0c88a01b295",
   "d7a2028d00a6",
   "b525816774ac",
@@ -300,14 +296,16 @@
   "7bbb3b409229",
   "bf5e15d01798",
   "df83a7b8143a",
-  "33c5d8862086"
+  "33c5d8862086",
+  "75bd2acf7a35",
+  "f4adcbde6b32",
+  "68976e3e31d6",
+  "22673e61daf6"
  ],
  "seo_msg": 19515,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396057": 19303,
-  "396058": 19304,
   "396059": 19305,
   "396060": 19308,
   "396061": 19309,
@@ -505,7 +503,9 @@
   "396316": 19522,
   "396317": 19523,
   "396318": 19524,
-  "396320": 19525
+  "396320": 19525,
+  "396321": 19526,
+  "396322": 19527
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,11 +513,11 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 40,
-   "fail": 11
+   "ok": 41,
+   "fail": 12
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 23,
+   "ok": 24,
    "fail": 33
   },
   "gemini:gemma-4-26b-a4b-it": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "كوومو": 1797110186,
-  "انهاء رايع": 1797110528,
-  "انهاء": 1797110528,
-  "الظهير": 1797110528,
-  "اليكس فالي": 1797111684,
-  "اليكس": 1797110524,
-  "ريمونتادا": 1797110513,
   "اعاده": 1797169016,
   "ايتور رويبال": 1797111692,
   "ايتور": 1797111692,
@@ -677,7 +670,7 @@
   "ماتياس": 1797164501,
   "سوولي": 1797164501,
   "خيالي": 1797167239,
-  "الجوله الخامسه": 1797168707,
+  "الجوله الخامسه": 1797170494,
   "برايان كريستانتي": 1797168707,
   "جان بييرو": 1797168707,
   "لمشاهده الهدفين": 1797164813,
@@ -696,10 +689,10 @@
   "تصددي": 1797167239,
   "مانداس": 1797167239,
   "تورينو": 1797167483,
-  "بدايه المباراه": 1797167215,
+  "بدايه المباراه": 1797170494,
   "الجوله السادسه": 1797170217,
   "طيران الرياض": 1797167215,
-  "بدايه": 1797167215,
+  "بدايه": 1797170494,
   "المباراه": 1797167215,
   "رووما\r\n\r\nزاكانيي": 1797167518,
   "علامه الجزاء": 1797167518,
@@ -753,15 +746,16 @@
   "ثابته": 1797169283,
   "الثثانيي": 1797169276,
   "ارنوت دانجوما": 1797170217,
-  "ارنوت": 1797169599
+  "ارنوت": 1797169599,
+  "منقوله عبر": 1797170494,
+  "عبد الله": 1797170494,
+  "جوزيبي مياتزا": 1797170494,
+  "بدايه المباريات": 1797170484,
+  "حفيظ دراجي": 1797170484,
+  "محمد مبروكي": 1797170484,
+  "المباريات": 1797170484
  },
  "match_glossary": {
-  "Antoine Leogue Essomba": 1797004016.073649,
-  "Ollie Watkins": 1797007359.4260707,
-  "Niclas Füllkrug": 1797006728.9609766,
-  "Bundesliga Player": 1797006728.9609766,
-  "Sultan Mandash": 1797007359.4260707,
-  "Al-Ittihad": 1797017518.7217736,
   "Al-Ahli": 1797017518.7217736,
   "Iker Kortajarena": 1797008233.1443992,
   "Mohammed Al-Rashedi": 1797008233.1443992,
@@ -944,7 +938,7 @@
   "Tijjani Noslin": 1797168712.567406,
   "Gustav Isaksen": 1797168712.567406,
   "Bryan Cristante": 1797168712.567406,
-  "Nottingham Forest": 1797166296.3425217,
+  "Nottingham Forest": 1797170489.1441972,
   "Riyadh Air Metropolitano": 1797167229.991197,
   "Disallowed Valencia": 1797167549.452842,
   "Arnaut Danjuma": 1797170227.3893833,
@@ -955,11 +949,15 @@
   "Omar Sadiq": 1797169006.871073,
   "Luis Rioja": 1797170227.3893833,
   "The Spanish": 1797169314.4574976,
-  "Alejandro Grimaldo": 1797170227.3893833
+  "Alejandro Grimaldo": 1797170227.3893833,
+  "Inter Milan": 1797170495.9446743,
+  "Stadio Giuseppe Meazza": 1797170495.9446743,
+  "Emirates Stadium": 1797170489.1441972,
+  "American Express Stadium": 1797170489.1441972,
+  "Mohamed Mabrouki": 1797170489.1441972,
+  "Nawfal Bachi": 1797170489.1441972
  },
  "parent_en": {
-  "396050": "Chelsea down to ten men  • Play continues with Chelsea playing a man down.",
-  "396051": "Fermín doubles Barcelona's lead against Málaga  • Fermín López scored in the 34th minute to put Barcelona 2-0 up against Málaga.",
   "396044": "Fermín shines  • Fermín put in a standout performance.",
   "396049": "Chavarría in severe pain and doubtful to continue  • Chavarría is in severe pain and may have to be substituted.",
   "396052": "Full video of the second Barcelona goal",
@@ -1157,21 +1155,11 @@
   "396315": "Grimaldo's trademark celebration  • Alejandro Grimaldo celebrates in his usual style.",
   "396317": "Valencia and Atlético Madrid draw  • Arnaut Danjuma scored as Valencia drew 2-2 with Atlético Madrid.",
   "396318": "Arnaut Danjuma draws Valencia level  • ⚽️ Arnaut Danjuma scored in the 44th minute as Valencia made it 2-2 against Atlético Madrid.",
-  "396320": "🚨⚽️ | End of the first half [Spanish La Liga - Matchday 16]:  • [⚽️] Atlético Madrid 2-2 Valencia [⚽️]  ⚽️⚽️ José Copete. [OG] 🤩⚽️ Alejandro"
+  "396320": "🚨⚽️ | End of the first half [Spanish La Liga - Matchday 16]:  • [⚽️] Atlético Madrid 2-2 Valencia [⚽️]  ⚽️⚽️ José Copete. [OG] 🤩⚽️ Alejandro",
+  "396321": "Premier League matchday 15 kick-offs underway  • Arsenal face Bournemouth at Emirates Stadium, broadcast on beIN SPORTS 1 with commentary by",
+  "396322": "Inter Milan vs Torino kicks off in Serie A  • Inter Milan face Torino at the Stadio Giuseppe Meazza in Serie A matchday 15."
  },
  "sent_recent": {
-  "396057": {
-   "msg_id": 19303,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396058": {
-   "msg_id": 19304,
-   "is_media": false,
-   "src_hash": "9a7e6cc7fe5d",
-   "body_hash": "53daabc2f29f"
-  },
   "396059": {
    "msg_id": 19305,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "df83a7b8143a",
    "body_hash": "33c5d8862086"
+  },
+  "396321": {
+   "msg_id": 19526,
+   "is_media": true,
+   "src_hash": "75bd2acf7a35",
+   "body_hash": "f4adcbde6b32"
+  },
+  "396322": {
+   "msg_id": 19527,
+   "is_media": true,
+   "src_hash": "68976e3e31d6",
+   "body_hash": "22673e61daf6"
   }
  },
  "daily_clubs": {
