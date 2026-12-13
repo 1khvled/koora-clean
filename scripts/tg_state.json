@@ -1,12 +1,6 @@
 {
- "offside": 396336,
+ "offside": 396342,
  "seen": [
-  "c3d54438ebe4",
-  "fd9354621913",
-  "97b398b0a279",
-  "4385f4603623",
-  "0d99c06d45a6",
-  "fa9360ba949b",
   "022b05863b89",
   "5025415d433d",
   "5f0be051f50e",
@@ -300,16 +294,18 @@
   "cdac54ac87dc",
   "826138914806",
   "83f9883d8b50",
-  "ee080ac26782"
+  "ee080ac26782",
+  "55e356013d74",
+  "c38b4d5e4666",
+  "52cbc4825402",
+  "06d8012e6769",
+  "b3ac78efcaf8",
+  "d664a0901ebd"
  ],
  "seo_msg": 19538,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396073": 19321,
-  "396074": 19322,
-  "396075": 19323,
-  "396076": 19324,
   "396077": 19325,
   "396078": 19326,
   "396079": 19327,
@@ -505,7 +501,11 @@
   "396333": 19540,
   "396334": 19541,
   "396335": 19542,
-  "396336": 19543
+  "396336": 19543,
+  "396337": 19544,
+  "396338": 19545,
+  "396340": 19546,
+  "396342": 19547
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -514,30 +514,30 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 42,
-   "fail": 14
+   "fail": 15
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 23,
-   "fail": 29
+   "fail": 30
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 10,
-   "fail": 43
+   "fail": 44
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 31
+   "fail": 32
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 12,
+   "ok": 13,
    "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لاول مره": 1797112290,
-  "منذ ديسمبر": 1797112290,
-  "عندما حقق": 1797112290,
   "يحثونه علي": 1797115314,
   "حتي يشعر": 1797115314,
   "بالتقدير الذي": 1797115314,
@@ -753,13 +750,12 @@
   "كريستوس": 1797171126,
   "تراي هيوم": 1797171089,
   "محاوله ريان": 1797171393,
-  "محاوله": 1797171393
+  "محاوله": 1797171393,
+  "دييغو غوميز": 1797171706,
+  "دييغو": 1797171706,
+  "غوميز": 1797171706
  },
  "match_glossary": {
-  "Luis Díaz": 1797009403.940408,
-  "Saudi Pro League": 1797010302.0024037,
-  "Al-Inma Stadium": 1797010302.0024037,
-  "Khaled Al-Mudaifer": 1797010302.0024037,
   "Fares Awad": 1797010302.0024037,
   "Ivan Toney": 1797017518.7217736,
   "Early Al-Ahli": 1797011213.1145296,
@@ -955,12 +951,13 @@
   "Kai Havertz": 1797171179.4373937,
   "Che Adams": 1797171135.5132585,
   "Christos Tzolis": 1797171145.2872615,
-  "Trai Hume": 1797171123.3283725
+  "Trai Hume": 1797171123.3283725,
+  "Hove Albion": 1797171726.1856172,
+  "Jack Hinshelwood's": 1797171726.1856172,
+  "Jack Hinshelwood": 1797171726.1856172,
+  "Diego Gomez": 1797171726.1856172
  },
  "parent_en": {
-  "396066": "La Liga's top scorer wastes no penalties",
-  "396067": "Chelsea lead Manchester City at the break  • Levi Colwill scored the opening goal for Chelsea, assisted by Pedro Neto to make it Manchester ",
-  "396068": "Barcelona extend lead over Malaga  • Raphinha scored a penalty for Barcelona in the 45+4th minute to make it 3-0.",
   "396069": "🚨⚽️ | End of the first half [LaLiga - Matchday 16]:  • [⚽️] Málaga 0-3 Barcelona [⚽️]  🇪🇸⚽️ Fermín López A Raphinha Díaz. 🇪🇸⚽️ Fermín López ",
   "396070": "Raphinha goal replays",
   "396071": "Raphinha hits 41 goals in 2026  • Raphinha reached 41 goals in 2026, drawing level with Harry Kane as the top scorer for clubs across Europe",
@@ -1157,33 +1154,12 @@
   "396333": "Inter draw with Torino  • Inter 1-1 Torino",
   "396334": "Barella.",
   "396335": "Lautaro Martínez assist  • Lautaro Martínez provided an assist.",
-  "396336": "Rayan's attempt  • Rayan had a shot on goal."
+  "396336": "Rayan's attempt  • Rayan had a shot on goal.",
+  "396337": "Brighton lead Everton 1-0",
+  "396338": "Hinshelwood.",
+  "396340": "Brighton & Hove Albion take 1-0 lead with Jack Hinshelwood's 18th‑minute goal  ⚽ Jack Hinshelwood scored a 18th‑minute goal for Brighton & H"
  },
  "sent_recent": {
-  "396073": {
-   "msg_id": 19321,
-   "is_media": true,
-   "src_hash": "9bf90c9f9aeb",
-   "body_hash": "a81d59ea1f82"
-  },
-  "396074": {
-   "msg_id": 19322,
-   "is_media": false,
-   "src_hash": "9f1e25a964bf",
-   "body_hash": "5028b79876c8"
-  },
-  "396075": {
-   "msg_id": 19323,
-   "is_media": false,
-   "src_hash": "d0768ca23aa6",
-   "body_hash": "62c678b9499d"
-  },
-  "396076": {
-   "msg_id": 19324,
-   "is_media": false,
-   "src_hash": "54282e6f0f8c",
-   "body_hash": "fc0ca9ead611"
-  },
   "396077": {
    "msg_id": 19325,
    "is_media": false,
@@ -2359,6 +2335,30 @@
    "is_media": true,
    "src_hash": "83f9883d8b50",
    "body_hash": "ee080ac26782"
+  },
+  "396337": {
+   "msg_id": 19544,
+   "is_media": false,
+   "src_hash": "55e356013d74",
+   "body_hash": "c38b4d5e4666"
+  },
+  "396338": {
+   "msg_id": 19545,
+   "is_media": false,
+   "src_hash": "52cbc4825402",
+   "body_hash": "06d8012e6769"
+  },
+  "396340": {
+   "msg_id": 19546,
+   "is_media": true,
+   "src_hash": "b3ac78efcaf8",
+   "body_hash": "d664a0901ebd"
+  },
+  "396342": {
+   "msg_id": 19547,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
   }
  },
  "daily_clubs": {
