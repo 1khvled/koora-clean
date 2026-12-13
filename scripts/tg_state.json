@@ -1,18 +1,6 @@
 {
- "offside": 396536,
+ "offside": 396546,
  "seen": [
-  "db8646815e02",
-  "1c5357d8591a",
-  "745c4397a9ac",
-  "c5b8d809ca82",
-  "a328234c96ac",
-  "087f5f8cedf0",
-  "da0c664f3b69",
-  "e2e4ab6368ea",
-  "229b5c125173",
-  "3c075a58973a",
-  "6f1335bb66ad",
-  "9157488df0af",
   "5c1650b8c1c8",
   "d25396d32059",
   "c8354d21db8d",
@@ -300,18 +288,24 @@
   "e22df27bcd84",
   "0779fbc9307b",
   "s:3f2c1e3d601a",
-  "s:7bd1b835973c"
+  "s:7bd1b835973c",
+  "19889e1dbe27",
+  "52b854839cae",
+  "07aead5f20ba",
+  "80be3f6ff201",
+  "75d3ed1f62ee",
+  "fc73f30ccba0",
+  "b91f7c94df81",
+  "88b10b76275f",
+  "bb6c610ea1db",
+  "f2e54e472225",
+  "0a0b6d44d343",
+  "a848ac9b615d"
  ],
  "seo_msg": 19714,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396294": 19501,
-  "396295": 19502,
-  "396296": 19503,
-  "396297": 19504,
-  "396299": 19505,
-  "396300": 19506,
   "396301": 19507,
   "396302": 19508,
   "396304": 19509,
@@ -505,7 +499,13 @@
   "396532": 19713,
   "396533": 19716,
   "396535": 19717,
-  "396536": 19718
+  "396536": 19718,
+  "396537": 19719,
+  "396539": 19720,
+  "396540": 19721,
+  "396542": 19722,
+  "396544": 19723,
+  "396546": 19724
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 32,
-   "fail": 21
+   "ok": 35,
+   "fail": 24
   },
   "gemini:gemini-3.1-flash-lite": {
-   "ok": 18,
-   "fail": 40
+   "ok": 17,
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 9,
+   "ok": 10,
    "fail": 45
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الراابع": 1797176287,
-  "تايلر ديبلينغ": 1797177446,
-  "ديبلينغ": 1797176279,
-  "بصناعه ميرلين": 1797176268,
-  "الرسميه لمواجهه": 1797176262,
-  "لمواجهه": 1797176262,
-  "هوفنهايم": 1797184885,
-  "كوستولاس": 1797176232,
-  "شارالامبوس كوستولاس": 1797176232,
-  "شارالامبوس": 1797176232,
-  "لوك اونيين": 1797176180,
-  "نوردي موكيلي": 1797177703,
   "اونيين": 1797176180,
   "نوردي": 1797176180,
   "موكيلي": 1797176180,
@@ -580,7 +568,7 @@
   "بييترو": 1797176794,
   "كوموتسو": 1797176794,
   "ضاع الخامس": 1797177109,
-  "الخامس": 1797177109,
+  "الخامس": 1797185793,
   "الجوله الخامسه": 1797185016,
   "بعد سلسله": 1797177728,
   "انتصارا متتاليا": 1797177728,
@@ -662,7 +650,7 @@
   "هلووتشيك": 1797180766,
   "علامه": 1797180766,
   "الجزاء": 1797181723,
-  "ثناييه": 1797180759,
+  "ثناييه": 1797185808,
   "الفيلانز": 1797180759,
   "دقيقه": 1797180759,
   "التعادل": 1797181359,
@@ -701,7 +689,7 @@
   "اصصلاني": 1797181610,
   "ابراهيم مباي": 1797181605,
   "ابراهيم": 1797181605,
-  "جول \r\n\r\nالثالث": 1797181575,
+  "جول \r\n\r\nالثالث": 1797185815,
   "فيدات": 1797181949,
   "موريتشي": 1797181949,
   "ارتشي براون": 1797185016,
@@ -740,8 +728,8 @@
   "اسيسست ووتر": 1797184591,
   "ثنااييه": 1797184591,
   "هلوتشييك": 1797184591,
-  "هوفنهاايم": 1797184584,
-  "ميوونخ": 1797184584,
+  "هوفنهاايم": 1797185815,
+  "ميوونخ": 1797185815,
   "فيدات موريشي": 1797185016,
   "فاوتر بيرخر": 1797184885,
   "فاوتر": 1797184885,
@@ -751,12 +739,23 @@
   "وايديرسون": 1797185181,
   "المبااراه": 1797185181,
   "جول \r\n\r\nالرابع": 1797185484,
-  "كوفنتري سيتي": 1797185484,
+  "كوفنتري سيتي": 1797185827,
   "الرابع": 1797185484,
-  "كوفنتري": 1797185484
+  "كوفنتري": 1797185827,
+  "فيسنك اصلاني": 1797185822,
+  "فيسنك": 1797185822,
+  "اصلاني": 1797185822,
+  "الثالث": 1797185815,
+  "البديل الذهبي": 1797185808,
+  "يسجل ثناييه": 1797185808,
+  "فور دخوله": 1797185808,
+  "البديل": 1797185808,
+  "الذهبي": 1797185808,
+  "دفاع كوفنتري": 1797185803,
+  "شوارع": 1797185803,
+  "جول \r\n\r\nالخامس": 1797185793
  },
  "match_glossary": {
-  "Keane Lewis-Potter": 1797094631.426198,
   "Fabian Rieder": 1797091634.3909376,
   "Robin Fellhauer": 1797091634.3909376,
   "Union Berlin": 1797091349.8111775,
@@ -794,7 +793,7 @@
   "Samu Costa": 1797099061.0440915,
   "Lifa Kuluuil": 1797098547.4481518,
   "Bidru Nitu": 1797098547.4481518,
-  "Coventry City": 1797185487.4456458,
+  "Coventry City": 1797185871.5586002,
   "Joao Felix": 1797099061.0440915,
   "Forced Chelsea": 1797099047.3474295,
   "Gerard Martin": 1797099496.8600397,
@@ -826,7 +825,7 @@
   "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
-  "Aston Villa": 1797185487.4456458,
+  "Aston Villa": 1797185871.5586002,
   "Eintracht Frankfurt": 1797106040.2866948,
   "Kylian Mbappé": 1797106604.3666391,
   "Luis Ferguson": 1797111688.6532414,
@@ -913,7 +912,7 @@
   "Giovanni Simeone": 1797175876.7499702,
   "Tyler Dibling": 1797177448.8229778,
   "Merlin Röhl": 1797177448.8229778,
-  "Bayern Munich": 1797184926.6291623,
+  "Bayern Munich": 1797185815.8066766,
   "Charalampos Kostoulas": 1797177448.8229778,
   "Luke O'Nien": 1797177721.2779956,
   "Nordi Mukiele": 1797176210.1328416,
@@ -955,15 +954,10 @@
   "Matheus Cunha": 1797184303.6190338,
   "Lisandro Martínez": 1797184303.6190338,
   "Wout Weghorst": 1797184926.6291623,
-  "Archie Brown": 1797185019.7958844
+  "Archie Brown": 1797185019.7958844,
+  "Fisnik Aslani": 1797185823.5927756
  },
  "parent_en": {
-  "396280": "Lazio 1-1 Roma: First Half  ⚽ Tijjani Noslin scored, assisted by Gustav Isaksen. ⚽ Donyell Malen scored, assisted by Bryan Cristante. • Gian",
-  "396282": "Arsenal and Bournemouth starting lineups",
-  "396284": "Brighton and Everton starting XIs  • Official starting lineups announced for Brighton against Everton.",
-  "396286": "Official lineups announced for Sunderland against Nottingham Forest  • Sunderland and Nottingham Forest release their starting lineups.",
-  "396288": "Brilliant goal-saving challenge by Balerdi • Balerdi made a brilliant defensive stop to deny Isaksen.",
-  "396289": "Atlético Madrid face Valencia in La Liga  • Atlético Madrid play Valencia at the Riyadh Air Metropolitano in round 16 of La Liga, broadcast ",
   "396291": "Mandas denies Malen • Donyell Malen missed the second goal. • Mandas pulled off a stunning save.",
   "396290": "Inter starting XI confirmed for Torino clash  • Inter have announced their official lineup to face Torino.",
   "396292": "Penalty awarded to Lazio",
@@ -1157,45 +1151,15 @@
   "396532": "Fenerbahçe 3-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Vedat Muriqi scored, as",
   "396533": "Mohamed Salah and Ederson after the match  • Mohamed Salah and Ederson spotted together after the full-time whistle.",
   "396535": "Aston Villa 4th goal against Coventry City",
-  "396536": "Alisson"
+  "396536": "Alisson",
+  "396537": "Aston Villa extend lead over Coventry City  • Fifth goal for Aston Villa against Coventry City.",
+  "396539": "Defensive shambles for Coventry City  • Massive gaps in the Coventry City defense.",
+  "396540": "Golden substitute scores quick-fire double",
+  "396542": "Hoffenheim extend lead over Bayern Munich  • Third goal for Hoffenheim against Bayern Munich [3-1].",
+  "396544": "Fisnik Aslani",
+  "396546": "Aston Villa extend lead over Coventry City  • ⚽ Alisson scored the fifth goal for Aston Villa in the 80th minute. [5-0]"
  },
  "sent_recent": {
-  "396294": {
-   "msg_id": 19501,
-   "is_media": false,
-   "src_hash": "72a428759552",
-   "body_hash": "48bca563bd68"
-  },
-  "396295": {
-   "msg_id": 19502,
-   "is_media": false,
-   "src_hash": "4eca7b9b0203",
-   "body_hash": "f5b4fa8c3113"
-  },
-  "396296": {
-   "msg_id": 19503,
-   "is_media": true,
-   "src_hash": "94f92dd085d7",
-   "body_hash": "f11bd4c17787"
-  },
-  "396297": {
-   "msg_id": 19504,
-   "is_media": true,
-   "src_hash": "a4408593f26a",
-   "body_hash": "cb241aca9d95"
-  },
-  "396299": {
-   "msg_id": 19505,
-   "is_media": false,
-   "src_hash": "ea43bbbbe63f",
-   "body_hash": "6bde0de2928c"
-  },
-  "396300": {
-   "msg_id": 19506,
-   "is_media": false,
-   "src_hash": "e9b3524aba81",
-   "body_hash": "s:e782f35b1954"
-  },
   "396301": {
    "msg_id": 19507,
    "is_media": false,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "s:3f2c1e3d601a",
    "body_hash": "s:7bd1b835973c"
+  },
+  "396537": {
+   "msg_id": 19719,
+   "is_media": false,
+   "src_hash": "19889e1dbe27",
+   "body_hash": "52b854839cae"
+  },
+  "396539": {
+   "msg_id": 19720,
+   "is_media": false,
+   "src_hash": "07aead5f20ba",
+   "body_hash": "80be3f6ff201"
+  },
+  "396540": {
+   "msg_id": 19721,
+   "is_media": false,
+   "src_hash": "75d3ed1f62ee",
+   "body_hash": "fc73f30ccba0"
+  },
+  "396542": {
+   "msg_id": 19722,
+   "is_media": false,
+   "src_hash": "b91f7c94df81",
+   "body_hash": "88b10b76275f"
+  },
+  "396544": {
+   "msg_id": 19723,
+   "is_media": false,
+   "src_hash": "bb6c610ea1db",
+   "body_hash": "f2e54e472225"
+  },
+  "396546": {
+   "msg_id": 19724,
+   "is_media": true,
+   "src_hash": "0a0b6d44d343",
+   "body_hash": "a848ac9b615d"
   }
  },
  "daily_clubs": {
