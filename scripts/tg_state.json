@@ -1,16 +1,6 @@
 {
- "offside": 396601,
+ "offside": 396607,
  "seen": [
-  "2ced9fcac51c",
-  "610936bcdd1b",
-  "ff08e7ed3d9e",
-  "db5fe7b2dd40",
-  "f63fc8bc0f90",
-  "d6236cad930f",
-  "777a91d371a2",
-  "4b1ba28a50ce",
-  "7345a0c0d851",
-  "d9d003ce0ae0",
   "9b7fe080b5a5",
   "2a0450e57311",
   "52c5ee6f4b39",
@@ -300,18 +290,22 @@
   "2534a0ab7400",
   "f1137222c57a",
   "03fc71815ef7",
-  "e7f49909c69e"
+  "e7f49909c69e",
+  "1dbb6f9682b9",
+  "f18c63d58b77",
+  "3381569e3a5f",
+  "617cb93920ef",
+  "eaf6a25bbaec",
+  "4c798dffe3ad",
+  "3feffbbca644",
+  "ca49aa62c896",
+  "222678fe02aa",
+  "1ff84ed32b07"
  ],
  "seo_msg": 19761,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396354": 19557,
-  "396355": 19558,
-  "396356": 19559,
-  "396357": 19560,
-  "396359": 19561,
-  "396360": 19562,
   "396362": 19565,
   "396363": 19566,
   "396364": 19567,
@@ -505,7 +499,13 @@
   "396597": 19771,
   "396598": 19772,
   "396600": 19773,
-  "396601": 19774
+  "396601": 19774,
+  "396602": 19775,
+  "396603": 19776,
+  "396604": 19777,
+  "396605": 19778,
+  "396606": 19779,
+  "396607": 19780
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,16 +513,16 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 37,
-   "fail": 16
+   "ok": 41,
+   "fail": 17
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 33
+   "fail": 34
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 13,
-   "fail": 47
+   "ok": 11,
+   "fail": 39
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
@@ -554,26 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اددم هلووتشيك": 1797180766,
-  "علامه الجزاء": 1797180766,
-  "هلووتشيك": 1797180766,
-  "علامه": 1797180766,
-  "الجزاء": 1797181723,
-  "ثناييه": 1797185808,
-  "الفيلانز": 1797180759,
-  "دقيقه": 1797180759,
-  "التعادل": 1797181359,
-  "شكرينيار": 1797180717,
-  "ميسون": 1797182258,
-  "شكرينيارر": 1797180712,
-  "طرابزوون": 1797182206,
-  "فيدات موريتشي": 1797181949,
-  "التركي": 1797180980,
-  "ناثانييل براون": 1797182546,
-  "لينارت كارل": 1797182546,
-  "ناثانييل": 1797181359,
-  "براون": 1797182258,
-  "اسيسست كاررل": 1797181349,
   "اسيسست": 1797184591,
   "كاررل": 1797181349,
   "ناثانييال برراون": 1797181339,
@@ -689,14 +669,14 @@
   "تشكيله": 1797188490,
   "الرسميه": 1797188490,
   "لمواجهه": 1797187580,
-  "بدايه المباراه": 1797191510,
+  "بدايه المباراه": 1797192410,
   "الجوله الخامسه": 1797191540,
   "خليل البلوشي": 1797188502,
   "سيلهرست بارك": 1797188502,
   "تشكيله الفريقين": 1797188490,
   "الفريقين": 1797188490,
   "زيركزي يضيع": 1797189118,
-  "زيركزي": 1797189696,
+  "زيركزي": 1797192393,
   "انفراد": 1797189118,
   "فرصه زيركزي": 1797189398,
   "اعاده فرصه": 1797189696,
@@ -739,12 +719,12 @@
   "داريو اوسوريو": 1797191540,
   "الممتاز": 1797191540,
   "الخامسه": 1797191540,
-  "بدايه": 1797191510,
+  "بدايه": 1797192410,
   "منقوله عبر": 1797191510,
   "عامر عبد": 1797191510,
   "ارماندو مارادونا": 1797191510,
   "الجوله الرابعه": 1797191497,
-  "المباراه": 1797191497,
+  "المباراه": 1797192410,
   "الرابعه": 1797191497,
   "خرج للعب": 1797191804,
   "لكنه مررها": 1797191804,
@@ -753,14 +733,30 @@
   "يتدارك الموقف": 1797191804,
   "ويتصدي للكره": 1797191804,
   "هوييلوندد يضيع": 1797192078,
-  "هوييلوندد": 1797192078
+  "هوييلوندد": 1797192078,
+  "اولمبيك": 1797192427,
+  "امين غويري": 1797192427,
+  "بيير ايميل": 1797192427,
+  "غويري": 1797192427,
+  "ايميل": 1797192427,
+  "هويبيرغ": 1797192427,
+  "اولمبيك ليوون": 1797192422,
+  "اميين غويريي": 1797192422,
+  "اسيسست بيير": 1797192422,
+  "ايمييل هويبيرغ": 1797192422,
+  "برناردو يضيع": 1797192419,
+  "لكن تسلل": 1797192419,
+  "برناردو": 1797192419,
+  "سريعا": 1797192419,
+  "الجوله السادسه": 1797192410,
+  "علي محمد": 1797192410,
+  "سانتياغو برنابيو": 1797192410,
+  "راشفورد بدلا": 1797192393,
+  "ودخول": 1797192393,
+  "راشفورد": 1797192393
  },
  "match_glossary": {
-  "Mamelodi Sundowns": 1797105389.88867,
-  "Intercontinental Cup": 1797105389.88867,
-  "FIFA Intercontinental Cup": 1797097888.2139847,
-  "Jassim Bin Hamad": 1797095456.9120555,
-  "Ali Mohamed Ali": 1797167229.991197,
+  "Ali Mohamed Ali": 1797192411.8216894,
   "Ramón Sosa": 1797095856.6400006,
   "Hassan Al-Aidrous": 1797178319.9247282,
   "Etihad Stadium": 1797097010.4128845,
@@ -819,7 +815,7 @@
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797115321.2564108,
-  "Real Madrid": 1797187590.2395117,
+  "Real Madrid": 1797192411.8216894,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
   "Argentine Primera División": 1797123387.979942,
@@ -926,7 +922,7 @@
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229,
   "Lennart Karl": 1797182548.2324154,
-  "Manchester United": 1797191542.400663,
+  "Manchester United": 1797192404.087677,
   "Johan Manzambi": 1797186486.3821802,
   "Crystal Palace": 1797191542.400663,
   "Matheus Cunha": 1797184303.6190338,
@@ -951,18 +947,17 @@
   "Bruno Fernandes": 1797190653.3175178,
   "Dangerous Mbeumo": 1797190613.3563082,
   "Stadio Diego Armando": 1797191511.837595,
-  "Olympique Lyon": 1797191506.8514853,
-  "Olympique Marseille": 1797191506.8514853,
+  "Olympique Lyon": 1797192455.2897608,
+  "Olympique Marseille": 1797192455.2897608,
   "Groupama Stadium": 1797191506.8514853,
   "Jaouad Badda": 1797191506.8514853,
-  "Rasmus Højlund": 1797192088.8500454
+  "Rasmus Højlund": 1797192088.8500454,
+  "Amine Gouiri": 1797192455.2897608,
+  "Pierre-Emile Højbjerg": 1797192455.2897608,
+  "Santiago Bernabéu": 1797192411.8216894,
+  "Marcus Rashford": 1797192404.087677
  },
  "parent_en": {
-  "396338": "Hinshelwood.",
-  "396340": "Brighton & Hove Albion take 1-0 lead with Jack Hinshelwood's 18th‑minute goal  ⚽ Jack Hinshelwood scored a 18th‑minute goal for Brighton & H",
-  "396344": "Pascal Groß",
-  "396345": "Diego Gomez assist",
-  "396347": "Brighton & Hove Albion take the lead against Everton  ⚽️ Pascal Groß scored the 21st-minute opener, assisted by Diego Gomez [1-0].",
   "396348": "VAR review concludes  • The goal stands following a VAR check.",
   "396349": "Brighton opener replay  • Replay of the first Brighton goal",
   "396350": "Tzolis misses 1-on-1 chance  • Christos Tzolis missed a one-on-one chance.",
@@ -1157,45 +1152,14 @@
   "396596": "Napoli face Milan in Serie A clash  • Napoli play Milan at Stadio Diego Armando Maradona.",
   "396597": "Crystal Palace 1-0 Manchester United at half-time  ⚽ Jean-Philippe Mateta scored, assisted by Dario Osorio.",
   "396600": "Maignan error almost gifts Højlund goal  • Maignan rushed out to play the ball but accidentally passed it straight to Rasmus Højlund before ",
-  "396601": "Rasmus Højlund hits the post"
+  "396601": "Rasmus Højlund hits the post",
+  "396602": "Marcus Rashford comes on for Manchester United  • Rashford replaces Zirkzee as the second half gets underway.",
+  "396603": "Match start: Real Madrid vs Osasuna  • Broadcast on beIN SPORTS 2. • Commentated by Ali Mohamed Ali. • Playing at Santiago Bernabéu.",
+  "396605": "Early disallowed chance for Bernardo  • Bernardo quickly missed the opening goal, but the flag was up for offside.",
+  "396606": "Marseille trail Lyon  • Amine Gouiri scored the first goal for Marseille against Lyon, assisted by Pierre-Emile Højbjerg [0-1]",
+  "396607": "Marseille take the lead against Olympique Lyon  • Amine Gouiri scored the first goal for Olympique Marseille against Olympique Lyon in the 1"
  },
  "sent_recent": {
-  "396354": {
-   "msg_id": 19557,
-   "is_media": false,
-   "src_hash": "068499c9dae4",
-   "body_hash": "6d3900e0af51"
-  },
-  "396355": {
-   "msg_id": 19558,
-   "is_media": false,
-   "src_hash": "0164cb554618",
-   "body_hash": "d232f4f567cb"
-  },
-  "396356": {
-   "msg_id": 19559,
-   "is_media": false,
-   "src_hash": "1159d08edab2",
-   "body_hash": "1075068b50cc"
-  },
-  "396357": {
-   "msg_id": 19560,
-   "is_media": true,
-   "src_hash": "a1777853f924",
-   "body_hash": "66c3a70dd4f6"
-  },
-  "396359": {
-   "msg_id": 19561,
-   "is_media": false,
-   "src_hash": "b050048616cb",
-   "body_hash": "60627c94d06e"
-  },
-  "396360": {
-   "msg_id": 19562,
-   "is_media": false,
-   "src_hash": "s:1b33760ecda5",
-   "body_hash": "8d111d212306"
-  },
   "396362": {
    "msg_id": 19565,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": false,
    "src_hash": "03fc71815ef7",
    "body_hash": "e7f49909c69e"
+  },
+  "396602": {
+   "msg_id": 19775,
+   "is_media": false,
+   "src_hash": "1dbb6f9682b9",
+   "body_hash": "f18c63d58b77"
+  },
+  "396603": {
+   "msg_id": 19776,
+   "is_media": true,
+   "src_hash": "3381569e3a5f",
+   "body_hash": "617cb93920ef"
+  },
+  "396604": {
+   "msg_id": 19777,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396605": {
+   "msg_id": 19778,
+   "is_media": false,
+   "src_hash": "eaf6a25bbaec",
+   "body_hash": "4c798dffe3ad"
+  },
+  "396606": {
+   "msg_id": 19779,
+   "is_media": false,
+   "src_hash": "3feffbbca644",
+   "body_hash": "ca49aa62c896"
+  },
+  "396607": {
+   "msg_id": 19780,
+   "is_media": true,
+   "src_hash": "222678fe02aa",
+   "body_hash": "1ff84ed32b07"
   }
  },
  "daily_clubs": {
