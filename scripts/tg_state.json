@@ -1,10 +1,6 @@
 {
- "offside": 396477,
+ "offside": 396480,
  "seen": [
-  "4eca7b9b0203",
-  "f5b4fa8c3113",
-  "94f92dd085d7",
-  "f11bd4c17787",
   "a4408593f26a",
   "cb241aca9d95",
   "1f54d45c8626",
@@ -300,14 +296,16 @@
   "e60bfb1d5332",
   "f22614370261",
   "443d166cd706",
-  "be3a532c72df"
+  "be3a532c72df",
+  "683dcd0a30a5",
+  "68b5ebfcc1db",
+  "2b0afb6cd259",
+  "956c7dff3549"
  ],
  "seo_msg": 19670,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396239": 19451,
-  "396240": 19452,
   "396241": 19453,
   "396242": 19454,
   "396243": 19455,
@@ -505,7 +503,9 @@
   "396472": 19666,
   "396473": 19667,
   "396475": 19668,
-  "396477": 19669
+  "396477": 19669,
+  "396478": 19672,
+  "396480": 19673
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,15 +513,15 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 36,
-   "fail": 15
+   "ok": 37,
+   "fail": 16
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 38
+   "fail": 39
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 10,
+   "ok": 11,
    "fail": 48
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "محاوله ريان": 1797171393,
-  "محاوله": 1797171393,
   "دييغو غوميز": 1797177446,
   "دييغو": 1797176232,
   "غوميز": 1797176232,
@@ -576,7 +574,7 @@
   "اعادات": 1797178649,
   "نوتنجهام": 1797173612,
   "دان ندوي": 1797175213,
-  "نهايه": 1797177392,
+  "نهايه": 1797180992,
   "الممتاز": 1797173604,
   "الجوله": 1797173558,
   "نددوي اسيسست": 1797173551,
@@ -586,7 +584,7 @@
   "جول \r\n\r\nالتعادل": 1797175880,
   "الفوورسست": 1797173521,
   "غفيداس غينيتيس": 1797177439,
-  "طرابزون سبور": 1797180717,
+  "طرابزون سبور": 1797180980,
   "طرابزون": 1797180717,
   "هوغو دورو": 1797174129,
   "بعد تدخل": 1797174129,
@@ -665,7 +663,7 @@
   "كوموتسو": 1797176794,
   "ضاع الخامس": 1797177109,
   "الخامس": 1797177109,
-  "الجوله الخامسه": 1797179588,
+  "الجوله الخامسه": 1797180980,
   "بعد سلسله": 1797177728,
   "انتصارا متتاليا": 1797177728,
   "امام فيكتوريا": 1797177728,
@@ -680,7 +678,7 @@
   "يتصددي": 1797178323,
   "للاول": 1797178323,
   "الملك": 1797178649,
-  "اوزان توفان": 1797178618,
+  "اوزان توفان": 1797180980,
   "اوزان": 1797178618,
   "توفان": 1797178618,
   "بعد خطا": 1797178592,
@@ -753,7 +751,9 @@
   "شكرينيار": 1797180717,
   "ميسون": 1797180717,
   "شكرينيارر": 1797180712,
-  "طرابزوون": 1797180701
+  "طرابزوون": 1797180701,
+  "فيدات موريتشي": 1797180980,
+  "التركي": 1797180980
  },
  "match_glossary": {
   "Louis Bootrr": 1797088723.433209,
@@ -938,17 +938,17 @@
   "Hull City": 1797177729.6709692,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
-  "Mason Greenwood": 1797180738.4939883,
+  "Mason Greenwood": 1797180987.7596607,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
-  "Mohamed Salah": 1797179089.4285898,
-  "Ozan Tufan": 1797178645.8662124,
+  "Mohamed Salah": 1797180987.7596607,
+  "Ozan Tufan": 1797180987.7596607,
   "Mikel Arteta": 1797179101.5520136,
   "Legendary Mohamed Salah": 1797179089.4285898,
   "Abdullah Al-Ghamdi": 1797179589.0271502,
   "Coventry Building Society": 1797179589.0271502,
   "Stefan Savić": 1797179521.3639395,
-  "Vedat Muriqi": 1797179810.5217047,
+  "Vedat Muriqi": 1797180987.7596607,
   "Hasan Al-Eidaroos": 1797180118.0252688,
   "John McGinn": 1797180446.1432028,
   "Nicolas Jackson": 1797180446.1432028,
@@ -958,8 +958,6 @@
   "Adam Hložek": 1797180819.159758
  },
  "parent_en": {
-  "396229": "Second half underway",
-  "396230": "Goal for Como  • Como equalized",
   "396231": "Jacobo Ramón",
   "396232": "Nico Paz misses a chance to score a second goal",
   "396233": "The post hits the woodwork  • The woodwork denies the Argentine the opening goal.",
@@ -1157,21 +1155,11 @@
   "396472": "Hoffenheim lead Bayern Munich  • Hoffenheim scored their first goal against Bayern Munich, making it 1-0.",
   "396473": "Adam Hložek scores from the spot  • Adam Hložek scored from the penalty spot.",
   "396475": "Aston Villa double lead against Coventry City  • 18th minute: Johann Manzambi scores Aston Villa's second goal, assisted by João Gomes, maki",
-  "396477": "Hoffenheim take early lead against Bayern Munich  ⚽ Adam Hložek scored a 19th-minute penalty for Hoffenheim to make it 1-0."
+  "396477": "Hoffenheim take early lead against Bayern Munich  ⚽ Adam Hložek scored a 19th-minute penalty for Hoffenheim to make it 1-0.",
+  "396478": "Half-time: Fenerbahçe 1-1 Trabzonspor  • Vedat Muriqi missed a penalty. ⚽ Milan Škriniar scored, assisted by Mason Greenwood. ⚽ Mohamed Sala",
+  "396480": "Half-time whistle"
  },
  "sent_recent": {
-  "396239": {
-   "msg_id": 19451,
-   "is_media": true,
-   "src_hash": "9602a8fa09b3",
-   "body_hash": "658877e51555"
-  },
-  "396240": {
-   "msg_id": 19452,
-   "is_media": true,
-   "src_hash": "f8003e61b7e6",
-   "body_hash": "08e08e9198bf"
-  },
   "396241": {
    "msg_id": 19453,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "443d166cd706",
    "body_hash": "be3a532c72df"
+  },
+  "396478": {
+   "msg_id": 19672,
+   "is_media": true,
+   "src_hash": "683dcd0a30a5",
+   "body_hash": "68b5ebfcc1db"
+  },
+  "396480": {
+   "msg_id": 19673,
+   "is_media": true,
+   "src_hash": "2b0afb6cd259",
+   "body_hash": "956c7dff3549"
   }
  },
  "daily_clubs": {
