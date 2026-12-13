@@ -1,12 +1,6 @@
 {
- "offside": 396501,
+ "offside": 396506,
  "seen": [
-  "959099f18a21",
-  "24eef898cf63",
-  "dfe18e386b94",
-  "7bbb3b409229",
-  "bf5e15d01798",
-  "df83a7b8143a",
   "33c5d8862086",
   "75bd2acf7a35",
   "f4adcbde6b32",
@@ -300,15 +294,18 @@
   "9596e06fe80c",
   "14819f15b93e",
   "c6cff0449ecf",
-  "c755a4e97a3d"
+  "c755a4e97a3d",
+  "c19dcb7af211",
+  "6a43945a1b2e",
+  "ac24eba2fb37",
+  "9820388fbfd1",
+  "23e603176e71",
+  "e5dd3665534b"
  ],
  "seo_msg": 19692,
  "last_promo": 1797165989.555132,
  "post_retry": {},
  "msgmap": {
-  "396265": 19475,
-  "396266": 19476,
-  "396267": 19477,
   "396269": 19478,
   "396270": 19479,
   "396271": 19480,
@@ -505,7 +502,10 @@
   "396496": 19688,
   "396498": 19689,
   "396499": 19690,
-  "396500": 19691
+  "396500": 19691,
+  "396503": 19694,
+  "396504": 19695,
+  "396505": 19696
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797165989.555132,
@@ -513,31 +513,31 @@
  "last_daily_photo_date": "20261213",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 38,
-   "fail": 22
+   "ok": 32,
+   "fail": 21
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 40
+   "fail": 43
   },
   "gemini:gemma-4-26b-a4b-it": {
-   "ok": 9,
-   "fail": 48
+   "ok": 11,
+   "fail": 49
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 0,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 22,
-   "fail": 33
+   "fail": 34
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
+   "ok": 12,
    "fail": 47
   },
   "groq:openai/gpt-oss-120b": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد تدخل": 1797174129,
-  "علي مارك": 1797174129,
-  "بوبيل": 1797174129,
   "البريميرليغ بالتتابع": 1797174411,
   "لمباريات": 1797174411,
   "البريميرليغ": 1797174411,
@@ -577,7 +574,7 @@
   "برونو غيماريش": 1797177392,
   "برونو": 1797175239,
   "غيماريش": 1797175239,
-  "الثالث": 1797181575,
+  "الثالث": 1797182206,
   "بصناعه دان": 1797175182,
   "بصناعه": 1797176268,
   "اسييسست مووكييلي": 1797175884,
@@ -716,15 +713,15 @@
   "دقيقه": 1797180759,
   "التعادل": 1797181359,
   "شكرينيار": 1797180717,
-  "ميسون": 1797180717,
+  "ميسون": 1797182258,
   "شكرينيارر": 1797180712,
-  "طرابزوون": 1797181934,
+  "طرابزوون": 1797182206,
   "فيدات موريتشي": 1797181949,
   "التركي": 1797180980,
   "ناثانييل براون": 1797181359,
   "لينارت كارل": 1797181359,
   "ناثانييل": 1797181359,
-  "براون": 1797181359,
+  "براون": 1797182258,
   "اسيسست كاررل": 1797181349,
   "اسيسست": 1797181349,
   "كاررل": 1797181349,
@@ -753,7 +750,10 @@
   "جول \r\n\r\nالثالث": 1797181575,
   "فيدات": 1797181949,
   "موريتشي": 1797181949,
-  "ارتشي براون": 1797181949
+  "ارتشي براون": 1797182258,
+  "طرابزون سبور": 1797182258,
+  "طرابزون": 1797182258,
+  "ارتشي": 1797182258
  },
  "match_glossary": {
   "Dara O'Shea": 1797094618.13226,
@@ -935,7 +935,7 @@
   "Hull City": 1797177729.6709692,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
-  "Mason Greenwood": 1797180987.7596607,
+  "Mason Greenwood": 1797182303.7807796,
   "Turkish Super Lig": 1797178319.9247282,
   "Chobani Stadium": 1797178319.9247282,
   "Mohamed Salah": 1797180987.7596607,
@@ -953,14 +953,11 @@
   "Aston Villa's": 1797180795.5275912,
   "João Gomes": 1797180795.5275912,
   "Adam Hložek": 1797180819.159758,
-  "Nathaniel Brown": 1797181973.1425464,
+  "Nathaniel Brown": 1797182303.7807796,
   "Ibrahim Mbaye": 1797181692.165693,
   "Verdat Muriqi": 1797181943.651229
  },
  "parent_en": {
-  "396253": "Arsenal target January additions  • Arsenal are looking to make new signings in January, particularly in the attacking department, according",
-  "396254": "Barcelona eye Rúben Dias move  • Barcelona are interested in signing Manchester City's Portuguese defender Rúben Dias.",
-  "396255": "Official lineups for the Rome derby  • Lazio and Roma have announced their starting XIs for the derby.",
   "396257": "Serie A standings reminder ahead of Rome derby",
   "396258": "Laporta reveals regret over missed transfer target  • Joan Laporta stated that Barcelona possess the best players in the world, though they ",
   "396259": "Harry Kane praises José Mourinho for unlocking his potential  • Harry Kane revealed that José Mourinho promised to help him reach the level ",
@@ -1157,27 +1154,12 @@
   "396496": "Second half underway",
   "396498": "Fenerbahçe's second goal against Trabzon",
   "396499": "Verdat Muriqi  ⚽ Vedat Muriqi scored for Aston Villa",
-  "396500": "Fenerbahçe edge Trabzonspor 2-1  ⚽ 46th minute Vedat Muriqi scored, assisted by Nathaniel Brown."
+  "396500": "Fenerbahçe edge Trabzonspor 2-1  ⚽ 46th minute Vedat Muriqi scored, assisted by Nathaniel Brown.",
+  "396503": "Fenerbahçe 3-X Trabzonspor  • Fenerbahçe scored their third goal against Trabzonspor.",
+  "396504": "Mason Greenwood",
+  "396505": "Mason Greenwood nets third for Fenerbahçe in 3‑1 win over Trabzonspor  ⚽ Mason Greenwood scored a 51st‑minute goal, assisted by Nathaniel Br"
  },
  "sent_recent": {
-  "396265": {
-   "msg_id": 19475,
-   "is_media": false,
-   "src_hash": "07265087cec7",
-   "body_hash": "7decd9b7e526"
-  },
-  "396266": {
-   "msg_id": 19476,
-   "is_media": true,
-   "src_hash": "1c57b12e7596",
-   "body_hash": "522a9653806f"
-  },
-  "396267": {
-   "msg_id": 19477,
-   "is_media": true,
-   "src_hash": "f099bebe319d",
-   "body_hash": "567f6792734c"
-  },
   "396269": {
    "msg_id": 19478,
    "is_media": false,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "c6cff0449ecf",
    "body_hash": "c755a4e97a3d"
+  },
+  "396503": {
+   "msg_id": 19694,
+   "is_media": false,
+   "src_hash": "c19dcb7af211",
+   "body_hash": "6a43945a1b2e"
+  },
+  "396504": {
+   "msg_id": 19695,
+   "is_media": false,
+   "src_hash": "ac24eba2fb37",
+   "body_hash": "9820388fbfd1"
+  },
+  "396505": {
+   "msg_id": 19696,
+   "is_media": true,
+   "src_hash": "23e603176e71",
+   "body_hash": "e5dd3665534b"
   }
  },
  "daily_clubs": {
