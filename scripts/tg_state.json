@@ -1,14 +1,6 @@
 {
- "offside": 396835,
+ "offside": 396839,
  "seen": [
-  "9153bfab3db2",
-  "7ec49784c671",
-  "62e1fdfcafeb",
-  "e93fc2bc87ed",
-  "9672df802197",
-  "8342efd5c86c",
-  "cf1be2167580",
-  "de8cf96ab0a1",
   "efef8c874a08",
   "9e47d611ba00",
   "4cccca89e35d",
@@ -300,16 +292,20 @@
   "570c65ab7436",
   "6afb01a9e979",
   "20a96e5ef64f",
-  "f1e074d571ef"
+  "f1e074d571ef",
+  "ffa5a5c60a70",
+  "947ae84719e8",
+  "bedfbdae3a40",
+  "80cef85f40d1",
+  "4840bbfcf7fb",
+  "e5340e6e27d0",
+  "b174ccf2a273",
+  "9bc7707bcb07"
  ],
  "seo_msg": 19987,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396604": 19777,
-  "396605": 19778,
-  "396606": 19779,
-  "396607": 19780,
   "396609": 19781,
   "396610": 19782,
   "396611": 19783,
@@ -505,7 +501,11 @@
   "396832": 19996,
   "396833": 19997,
   "396834": 19998,
-  "396835": 19999
+  "396835": 19999,
+  "396836": 20000,
+  "396837": 20001,
+  "396838": 20002,
+  "396839": 20003
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -514,54 +514,46 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 44,
-   "fail": 8
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 38
+   "fail": 40
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 40
+   "fail": 42
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 54
+   "fail": 55
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 57
+   "fail": 58
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 33
+   "fail": 37
   },
   "groq:openai/gpt-oss-20b": {
-   "ok": 11,
-   "fail": 49
+   "ok": 12,
+   "fail": 42
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 53
+   "fail": 54
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "ok": 8,
+   "ok": 9,
    "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
    "ok": 24,
-   "fail": 28
+   "fail": 29
   }
  },
  "unknown_ar_names": {
-  "التسجيل مجددا": 1797200187,
-  "مقاعد البدلاء": 1797200187,
-  "كما اقول": 1797200187,
-  "اكون مستعدا": 1797200187,
-  "وان اغتنم": 1797200187,
-  "وصلتني تسديده": 1797200187,
-  "لاليغا": 1797200534,
-  "تعادلا": 1797200534,
   "هزيمه": 1797200534,
   "رابع مدرب": 1797200529,
   "يصل الي": 1797200529,
@@ -704,9 +696,9 @@
   "يعتزل": 1797272538,
   "تشكيله": 1797274314,
   "الرسميه": 1797274314,
-  "مونزا": 1797273696,
+  "مونزا": 1797280030,
   "تشكيله الفريقين": 1797274314,
-  "هال سيتي": 1797279420,
+  "هال سيتي": 1797280060,
   "الفريقين": 1797274314,
   "بدايه المباراه": 1797278809,
   "الجوله الخامسه": 1797278809,
@@ -753,10 +745,17 @@
   "الحارس": 1797279400,
   "تسبب بها": 1797279700,
   "محمد قدوس": 1797279700,
-  "سيتيي": 1797279688
+  "سيتيي": 1797279688,
+  "ماكبيرني": 1797280060,
+  "اولي ماكبيرني": 1797280060,
+  "جول \r\n\r\nماكبيرني": 1797280055,
+  "ضدد السسبيرزز": 1797280055,
+  "للنموور": 1797280055,
+  "السسبيرزز": 1797280055,
+  "فولتماده": 1797280050,
+  "ضدد مونزا": 1797280030
  },
  "match_glossary": {
-  "Vinícius Júnior": 1797250317.5491145,
   "Real Madrid": 1797201430.4370983,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
@@ -768,7 +767,7 @@
   "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
   "Lionel Messi": 1797200508.0049803,
-  "Tottenham Hotspur": 1797279459.7501683,
+  "Tottenham Hotspur": 1797280080.3709483,
   "Manu Koné": 1797160928.1235502,
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
@@ -839,7 +838,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797279692.2616558,
+  "Hull City": 1797280080.3709483,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -955,13 +954,10 @@
   "Andoni Iraola": 1797278820.32098,
   "Levi Colwill": 1797278824.6382182,
   "Antonín Kinský": 1797279459.7501683,
-  "Mohammed Kudus": 1797279701.2184184
+  "Mohammed Kudus": 1797279701.2184184,
+  "Auli Makbirni": 1797280080.3709483
  },
  "parent_en": {
-  "396591": "Goal replay for Mateta • Goal replay for Jean-Philippe Mateta",
-  "396592": "The relegation battle heats up  • Only two points separate the bottom side from 16th place.",
-  "396593": "Mateta hits the post but flagged offside  • Mateta hit the post, but the flag was up for offside.",
-  "396594": "Mateta close to scoring",
   "396595": "Olympique Lyon face Olympique Marseille in Ligue 1  • The match is underway at Groupama Stadium in round 14 of the French league, broadcast ",
   "396596": "Napoli face Milan in Serie A clash  • Napoli play Milan at Stadio Diego Armando Maradona.",
   "396597": "Crystal Palace 1-0 Manchester United at half-time  ⚽ Jean-Philippe Mateta scored, assisted by Dario Osorio.",
@@ -1157,33 +1153,13 @@
   "396830": "Disastrous mistake by Kinski  • Disastrous error from goalkeeper Kinski.",
   "396833": "Hull City take early lead against Tottenham Hotspur  • 10' first goal for Hull City against Tottenham Hotspur [1-0] ⚽️ Antonín Kinský [OG]",
   "396834": "Hull City penalty",
-  "396835": "Mohammed Kudus caused it"
+  "396835": "Mohammed Kudus caused it",
+  "396836": "Juventus take lead against Monza  ⚽ Juventus scored the first goal against Monza.",
+  "396837": "Foul throw  • Goal replay",
+  "396838": "Makbirni nets second goal to double the lead over Spurs  ⚽ Makbirni scored the second goal for Alnamwr, putting the team 2-0 up against the ",
+  "396839": "Hull City 2-0 Tottenham Hotspur  ⚽️ Auli Makbirni scored a penalty in the 21st minute for Hull City."
  },
  "sent_recent": {
-  "396604": {
-   "msg_id": 19777,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396605": {
-   "msg_id": 19778,
-   "is_media": false,
-   "src_hash": "eaf6a25bbaec",
-   "body_hash": "4c798dffe3ad"
-  },
-  "396606": {
-   "msg_id": 19779,
-   "is_media": false,
-   "src_hash": "3feffbbca644",
-   "body_hash": "ca49aa62c896"
-  },
-  "396607": {
-   "msg_id": 19780,
-   "is_media": true,
-   "src_hash": "222678fe02aa",
-   "body_hash": "1ff84ed32b07"
-  },
   "396609": {
    "msg_id": 19781,
    "is_media": true,
@@ -2359,6 +2335,30 @@
    "is_media": false,
    "src_hash": "20a96e5ef64f",
    "body_hash": "f1e074d571ef"
+  },
+  "396836": {
+   "msg_id": 20000,
+   "is_media": false,
+   "src_hash": "ffa5a5c60a70",
+   "body_hash": "947ae84719e8"
+  },
+  "396837": {
+   "msg_id": 20001,
+   "is_media": false,
+   "src_hash": "bedfbdae3a40",
+   "body_hash": "80cef85f40d1"
+  },
+  "396838": {
+   "msg_id": 20002,
+   "is_media": false,
+   "src_hash": "4840bbfcf7fb",
+   "body_hash": "e5340e6e27d0"
+  },
+  "396839": {
+   "msg_id": 20003,
+   "is_media": true,
+   "src_hash": "b174ccf2a273",
+   "body_hash": "9bc7707bcb07"
   }
  },
  "daily_clubs": {
