@@ -1,8 +1,6 @@
 {
- "offside": 396866,
+ "offside": 396867,
  "seen": [
-  "da5ed70a0421",
-  "fdebcf4dc4e5",
   "3ba5e6fd0815",
   "2755d02811fb",
   "08bcfeaf8c5e",
@@ -300,13 +298,14 @@
   "9291f10d95ad",
   "b23567b9014e",
   "ca1972daaae5",
-  "a37e0d2a7b60"
+  "a37e0d2a7b60",
+  "7e4477688f6e",
+  "6a280f46a2c5"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396636": 19808,
   "396637": 19809,
   "396638": 19810,
   "396639": 19811,
@@ -505,7 +504,8 @@
   "396863": 20025,
   "396864": 20026,
   "396865": 20027,
-  "396866": 20028
+  "396866": 20028,
+  "396867": 20029
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 43,
+   "ok": 44,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "الكبري": 1797203496,
-  "يوم ميلاد": 1797212808,
-  "سعيد للسوبر": 1797212808,
-  "دياز الذي": 1797212808,
-  "عامه الثلاثين": 1797212808,
-  "ميلاد": 1797212808,
   "للسوبر": 1797212808,
   "الاسطوره الانجليزيه": 1797212799,
   "صاحب البالون": 1797212799,
@@ -753,7 +747,13 @@
   "تتعرض لاي": 1797286410,
   "هزيمه علي": 1797286410,
   "الممتاز هذا": 1797286410,
-  "واحدا": 1797286410
+  "واحدا": 1797286410,
+  "مات كروكس": 1797286701,
+  "بخصوص ارتداء": 1797286701,
+  "قناع جيمي": 1797286701,
+  "راسل اولي": 1797286701,
+  "احد اصدقايه": 1797286701,
+  "مساء امس": 1797286701
  },
  "match_glossary": {
   "Stadio Olimpico": 1797161801.864765,
@@ -941,11 +941,11 @@
   "Antonín Kinský": 1797285709.5771863,
   "Mohammed Kudus": 1797279701.2184184,
   "Auli Makbirni": 1797281244.9597888,
-  "Jamie O'Hara": 1797281244.9597888,
-  "Matt Crooks": 1797281219.1686213,
+  "Jamie O'Hara": 1797286708.121546,
+  "Matt Crooks": 1797286708.121546,
   "Nick Woltemade": 1797281215.2276387,
   "Weston McKennie": 1797284569.45092,
-  "Oli McBurnie": 1797285709.5771863,
+  "Oli McBurnie": 1797286708.121546,
   "Idrissa Touré": 1797284569.45092,
   "Manchester City": 1797283328.9259896,
   "Etihad Stadium": 1797283328.9259896,
@@ -958,7 +958,6 @@
   "Tottenham Hotspur": 1797285709.5771863
  },
  "parent_en": {
-  "396619": "Vinícius chance",
   "396620": "Valverde rocket replay",
   "396621": "Budimir misses early chance  • Budimir missed the opening goal after a cross ran just out of his reach.",
   "396623": "Lyon and Marseille draw  • Athikami scored a rocket of a goal.",
@@ -1157,15 +1156,10 @@
   "396859": "Tzolakis puts in a masterclass  • Tzolakis put in a heroic display.",
   "396862": "Dominic Solanke denies Pedro Porro  • Dominic Solanke blocked his teammate Pedro Porro from scoring.",
   "396865": "Hull City claim 2-0 win over Tottenham Hotspur  • Antonín Kinský scored an own goal for Hull City A.F.C. • Oli McBurnie scored a penalty for",
-  "396866": "Hull City unbeaten at home in the league  • Hull City remain one of only three teams yet to suffer a home defeat in the Premier League this "
+  "396866": "Hull City unbeaten at home in the league  • Hull City remain one of only three teams yet to suffer a home defeat in the Premier League this ",
+  "396867": "Matt Crooks explains Jamie O'Hara mask celebration  • Matt Crooks revealed that Oli McBurnie arranged the Jamie O'Hara mask for their goal c"
  },
  "sent_recent": {
-  "396636": {
-   "msg_id": 19808,
-   "is_media": false,
-   "src_hash": "3a4bc6d15c22",
-   "body_hash": "461ed9a47aae"
-  },
   "396637": {
    "msg_id": 19809,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "ca1972daaae5",
    "body_hash": "a37e0d2a7b60"
+  },
+  "396867": {
+   "msg_id": 20029,
+   "is_media": true,
+   "src_hash": "7e4477688f6e",
+   "body_hash": "6a280f46a2c5"
   }
  },
  "daily_clubs": {
