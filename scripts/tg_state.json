@@ -1,10 +1,6 @@
 {
- "offside": 396852,
+ "offside": 396854,
  "seen": [
-  "890efa05caa2",
-  "039e5ff3d08a",
-  "267146debca1",
-  "5405c62382b4",
   "3254c72b0872",
   "d93da8aff85c",
   "4c6ad93467b8",
@@ -300,14 +296,16 @@
   "682f0a072a73",
   "fedad8d62fc2",
   "d6ab2628d44c",
-  "9dffc7c98451"
+  "9dffc7c98451",
+  "983817ed6788",
+  "15319e78a9a4",
+  "373c5d28a071",
+  "78a8c9a9b23e"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396620": 19794,
-  "396621": 19795,
   "396623": 19796,
   "396624": 19797,
   "396625": 19798,
@@ -505,7 +503,9 @@
   "396848": 20013,
   "396850": 20014,
   "396851": 20015,
-  "396852": 20016
+  "396852": 20016,
+  "396853": 20017,
+  "396854": 20018
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 10
+   "ok": 46,
+   "fail": 11
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 41
+   "fail": 42
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 42
+   "fail": 43
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 56
+   "fail": 57
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-   "ok": 1,
-   "fail": 59
+   "ok": 0,
+   "fail": 51
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اعتقد انه": 1797201983,
-  "متعر وبدون": 1797201697,
-  "ملابس الان": 1797201697,
-  "غرفه الملابس": 1797201697,
-  "اعتقد": 1797201983,
-  "رايك بهذا": 1797201994,
   "كان بامكاننا": 1797201994,
   "تحقيق نتايج": 1797201994,
   "لقد خسرنا": 1797201994,
@@ -733,7 +727,7 @@
   "نهايه": 1797281502,
   "الجوله": 1797281502,
   "الخامسه": 1797281502,
-  "مونزا": 1797281209,
+  "مونزا": 1797283957,
   "انطونين كينسكي": 1797281502,
   "الممتاز": 1797281502,
   "اوليفر مكبيرني": 1797282693,
@@ -744,7 +738,7 @@
   "مكبيرني": 1797282693,
   "جول \r\n\r\nادريسسا": 1797283331,
   "تووريه\r\nالتعاددل": 1797283331,
-  "مونزا ضدد": 1797283331,
+  "مونزا ضدد": 1797283957,
   "ادريسسا": 1797283331,
   "تووريه": 1797283331,
   "التعاددل": 1797283331,
@@ -753,10 +747,15 @@
   "المباراه القادمه": 1797283322,
   "ماكبيرني": 1797283322,
   "يغادر": 1797283322,
-  "الملعب": 1797283322
+  "الملعب": 1797283322,
+  "طرريق فيديريكو": 1797283969,
+  "غاتي هددف": 1797283969,
+  "ريمونتاددا": 1797283969,
+  "طرريق": 1797283969,
+  "فيديريكو": 1797283969,
+  "ذذاتي": 1797283969
  },
  "match_glossary": {
-  "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
   "Lionel Messi": 1797200508.0049803,
   "Tottenham Hotspur": 1797281511.661628,
@@ -955,11 +954,10 @@
   "Oli McBurnie": 1797282700.5903296,
   "Idrissa Touré": 1797283332.4056551,
   "Manchester City": 1797283328.9259896,
-  "Etihad Stadium": 1797283328.9259896
+  "Etihad Stadium": 1797283328.9259896,
+  "Federico Gatti": 1797283969.8516285
  },
  "parent_en": {
-  "396610": "Long-range shot by Rashford  • Marcus Rashford unleashed a long-range shot.",
-  "396611": "Bernardo chance",
   "396612": "Yann Diomandé comes off the bench  • Yann Diomandé came on as a substitute.",
   "396613": "Valverde rocket narrowly misses  • Valverde unleashed a thunderous strike that went just wide of the opener.",
   "396614": "Incredible save by Herrera keeps it out  • Herrera pulled off an astonishing save to deny a certain goal.",
@@ -1157,21 +1155,11 @@
   "396848": "Hull City lead Tottenham Hotspur 2-0 at half-time  • Antonín Kinský scored an own goal for Hull City. • Oli McBurnie scored a penalty for Hu",
   "396850": "Oli McBurnie shines in the Premier League  • Oli McBurnie has scored 7 goals in his last 7 Premier League appearances. • He provided 2 assis",
   "396851": "Makbirni leaves the pitch with an injury  • Next match is against Manchester City at the Etihad Stadium.",
-  "396852": "Idrissa Touré equalizes for Monza against Juventus  ⚽ Idrissa Touré scored to level the match for Monza against Juventus."
+  "396852": "Idrissa Touré equalizes for Monza against Juventus  ⚽ Idrissa Touré scored to level the match for Monza against Juventus.",
+  "396853": "Monza's second goal against Juventus",
+  "396854": "Federico Gatti own goal triggers comeback  • Federico Gatti scored an own goal."
  },
  "sent_recent": {
-  "396620": {
-   "msg_id": 19794,
-   "is_media": true,
-   "src_hash": "0f99ba49214c",
-   "body_hash": "6452f9e10f4b"
-  },
-  "396621": {
-   "msg_id": 19795,
-   "is_media": false,
-   "src_hash": "1528a7c951b1",
-   "body_hash": "437fbb35b626"
-  },
   "396623": {
    "msg_id": 19796,
    "is_media": false,
@@ -2359,6 +2347,18 @@
    "is_media": false,
    "src_hash": "fedad8d62fc2",
    "body_hash": "d6ab2628d44c"
+  },
+  "396853": {
+   "msg_id": 20017,
+   "is_media": false,
+   "src_hash": "983817ed6788",
+   "body_hash": "15319e78a9a4"
+  },
+  "396854": {
+   "msg_id": 20018,
+   "is_media": false,
+   "src_hash": "373c5d28a071",
+   "body_hash": "78a8c9a9b23e"
   }
  },
  "daily_clubs": {
