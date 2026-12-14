@@ -1,10 +1,6 @@
 {
- "offside": 396850,
+ "offside": 396852,
  "seen": [
-  "7d6a1e30f088",
-  "ab70e46f6428",
-  "1de86ec8598e",
-  "6d1085be901b",
   "bdfe7885fc5b",
   "890efa05caa2",
   "039e5ff3d08a",
@@ -300,14 +296,16 @@
   "c61c795231cc",
   "13276721e105",
   "f9df1f82583c",
-  "e9844c3fe953"
+  "e9844c3fe953",
+  "1a5185d71672",
+  "682f0a072a73",
+  "fedad8d62fc2",
+  "d6ab2628d44c"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396618": 19792,
-  "396619": 19793,
   "396620": 19794,
   "396621": 19795,
   "396623": 19796,
@@ -505,7 +503,9 @@
   "396845": 20009,
   "396846": 20010,
   "396848": 20013,
-  "396850": 20014
+  "396850": 20014,
+  "396851": 20015,
+  "396852": 20016
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -514,11 +514,11 @@
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
    "ok": 45,
-   "fail": 9
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 18,
-   "fail": 40
+   "fail": 41
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
@@ -526,15 +526,15 @@
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 55
+   "fail": 56
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 58
+   "fail": 59
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 23,
-   "fail": 37
+   "ok": 22,
+   "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 12,
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "انهم يعرفون": 1797201429,
-  "ركلات الجزاء": 1797201429,
-  "التي تمنح": 1797201429,
-  "كنت ساقول": 1797201429,
-  "انهم محظوظون": 1797201429,
-  "ودعم الجماهير": 1797201419,
-  "هدفا وانا": 1797201419,
-  "سعيد جدا": 1797201419,
-  "لاعب قادرا": 1797201419,
-  "علي تسجيل": 1797201419,
-  "مثل هذا": 1797201419,
-  "كيف حال": 1797201697,
   "اعتقد انه": 1797201983,
   "متعر وبدون": 1797201697,
   "ملابس الان": 1797201697,
@@ -753,12 +741,21 @@
   "تهديفيه استثناييه": 1797282693,
   "خلال اخر": 1797282693,
   "اوليفر": 1797282693,
-  "مكبيرني": 1797282693
+  "مكبيرني": 1797282693,
+  "جول \r\n\r\nادريسسا": 1797283331,
+  "تووريه\r\nالتعاددل": 1797283331,
+  "مونزا ضدد": 1797283331,
+  "ادريسسا": 1797283331,
+  "تووريه": 1797283331,
+  "التعاددل": 1797283331,
+  "ماكبيرني يغادر": 1797283322,
+  "الملعب بسبب": 1797283322,
+  "المباراه القادمه": 1797283322,
+  "ماكبيرني": 1797283322,
+  "يغادر": 1797283322,
+  "الملعب": 1797283322
  },
  "match_glossary": {
-  "Juan Garcia": 1797150714.1643498,
-  "Fabrizio Romano": 1797154584.2778888,
-  "Manchester City's Portuguese": 1797156407.8629224,
   "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
   "Lionel Messi": 1797200508.0049803,
@@ -955,11 +952,12 @@
   "Matt Crooks": 1797281219.1686213,
   "Nick Woltemade": 1797281215.2276387,
   "Weston McKennie": 1797281215.2276387,
-  "Oli McBurnie": 1797282700.5903296
+  "Oli McBurnie": 1797282700.5903296,
+  "Idrissa Touré": 1797283332.4056551,
+  "Manchester City": 1797283328.9259896,
+  "Etihad Stadium": 1797283328.9259896
  },
  "parent_en": {
-  "396607": "Marseille take the lead against Olympique Lyon  • Amine Gouiri scored the first goal for Olympique Marseille against Olympique Lyon in the 1",
-  "396609": "🤩🤩🤩",
   "396610": "Long-range shot by Rashford  • Marcus Rashford unleashed a long-range shot.",
   "396611": "Bernardo chance",
   "396612": "Yann Diomandé comes off the bench  • Yann Diomandé came on as a substitute.",
@@ -1157,21 +1155,11 @@
   "396845": "Jamie O'Hara fumes over Hull City defeat  • Jamie O'Hara reacted angrily, saying Auli Makbirni and the opening goal were mocking him. • He l",
   "396846": "Masked players  • The two players were wearing masks.",
   "396848": "Hull City lead Tottenham Hotspur 2-0 at half-time  • Antonín Kinský scored an own goal for Hull City. • Oli McBurnie scored a penalty for Hu",
-  "396850": "Oli McBurnie shines in the Premier League  • Oli McBurnie has scored 7 goals in his last 7 Premier League appearances. • He provided 2 assis"
+  "396850": "Oli McBurnie shines in the Premier League  • Oli McBurnie has scored 7 goals in his last 7 Premier League appearances. • He provided 2 assis",
+  "396851": "Makbirni leaves the pitch with an injury  • Next match is against Manchester City at the Etihad Stadium.",
+  "396852": "Idrissa Touré equalizes for Monza against Juventus  ⚽ Idrissa Touré scored to level the match for Monza against Juventus."
  },
  "sent_recent": {
-  "396618": {
-   "msg_id": 19792,
-   "is_media": false,
-   "src_hash": "b95bb33e8c7c",
-   "body_hash": "b28aef298503"
-  },
-  "396619": {
-   "msg_id": 19793,
-   "is_media": true,
-   "src_hash": "7971cb4b101d",
-   "body_hash": "bed361cea076"
-  },
   "396620": {
    "msg_id": 19794,
    "is_media": true,
@@ -2357,8 +2345,20 @@
   "396850": {
    "msg_id": 20014,
    "is_media": true,
-   "src_hash": "f9df1f82583c",
-   "body_hash": "e9844c3fe953"
+   "src_hash": "ee6c081db3b9",
+   "body_hash": "9dffc7c98451"
+  },
+  "396851": {
+   "msg_id": 20015,
+   "is_media": true,
+   "src_hash": "1a5185d71672",
+   "body_hash": "682f0a072a73"
+  },
+  "396852": {
+   "msg_id": 20016,
+   "is_media": false,
+   "src_hash": "fedad8d62fc2",
+   "body_hash": "d6ab2628d44c"
   }
  },
  "daily_clubs": {
