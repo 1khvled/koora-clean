@@ -1,8 +1,6 @@
 {
- "offside": 396813,
+ "offside": 396814,
  "seen": [
-  "461ed9a47aae",
-  "904758276b7c",
   "38c894038be0",
   "2502248e35e4",
   "d51c0022f356",
@@ -300,13 +298,14 @@
   "5cd7ab1dd37a",
   "e6d8b2df6e5a",
   "8aa8fad754ab",
-  "8f545311cb2e"
+  "8f545311cb2e",
+  "cd3502ed029c",
+  "f16e092eba8e"
  ],
  "seo_msg": 19964,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396583": 19757,
   "396585": 19758,
   "396586": 19759,
   "396587": 19760,
@@ -505,7 +504,8 @@
   "396809": 19976,
   "396810": 19977,
   "396811": 19978,
-  "396813": 19979
+  "396813": 19979,
+  "396814": 19980
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بيتارش": 1797198668,
-  "تبديلات": 1797198458,
-  "الجوله الرابعه": 1797198435,
   "امين غويري": 1797198435,
   "بيير ايميل": 1797198435,
   "سكوت ماكتومناي": 1797198428,
@@ -751,9 +748,12 @@
   "فرانشيسكو": 1797272538,
   "اتشيربي": 1797272538,
   "يعتزل": 1797272538,
-  "تشكيله": 1797273696,
-  "الرسميه": 1797273696,
-  "مونزا": 1797273696
+  "تشكيله": 1797274314,
+  "الرسميه": 1797274314,
+  "مونزا": 1797273696,
+  "تشكيله الفريقين": 1797274314,
+  "هال سيتي": 1797274314,
+  "الفريقين": 1797274314
  },
  "match_glossary": {
   "Real Betis": 1797111751.4109104,
@@ -777,7 +777,7 @@
   "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
   "Lionel Messi": 1797200508.0049803,
-  "Tottenham Hotspur": 1797160591.317055,
+  "Tottenham Hotspur": 1797274324.4317997,
   "Manu Koné": 1797160928.1235502,
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
@@ -848,7 +848,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797177729.6709692,
+  "Hull City": 1797274324.4317997,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -958,7 +958,6 @@
   "Francesco Acerbi": 1797272546.0236907
  },
  "parent_en": {
-  "396570": "Zirkzee chance",
   "396571": "Zirkzee chance replay",
   "396572": "Manchester United nearly scores • Manchester United came close.",
   "396573": "Chances at both ends  • Opportunities have been traded at both ends of the pitch.",
@@ -1157,15 +1156,10 @@
   "396809": "Antonio Nusa leads the way for successful dribbles  • RB Leipzig's Antonio Nusa tops the list of the 10 players with the most successful dri",
   "396810": "Antonio Nusa emerges as top target for Paris Saint-Germain  • Antonio Nusa has become Paris Saint-Germain's primary target for the winter tr",
   "396811": "Francesco Acerbi retires from football  • Francesco Acerbi has retired from football at the age of 39.",
-  "396813": "Juventus line-up announced to face Monza  • Juventus released their starting XI to face Monza."
+  "396813": "Juventus line-up announced to face Monza  • Juventus released their starting XI to face Monza.",
+  "396814": "Official lineups confirmed for Hull City against Tottenham Hotspur"
  },
  "sent_recent": {
-  "396583": {
-   "msg_id": 19757,
-   "is_media": true,
-   "src_hash": "2e193c211d1c",
-   "body_hash": "e2af5d88cdd0"
-  },
   "396585": {
    "msg_id": 19758,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "8aa8fad754ab",
    "body_hash": "8f545311cb2e"
+  },
+  "396814": {
+   "msg_id": 19980,
+   "is_media": true,
+   "src_hash": "cd3502ed029c",
+   "body_hash": "f16e092eba8e"
   }
  },
  "daily_clubs": {
