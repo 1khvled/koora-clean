@@ -1,8 +1,6 @@
 {
- "offside": 396861,
+ "offside": 396863,
  "seen": [
-  "0015e7190be2",
-  "efb951bda7e0",
   "b95d766b3e43",
   "d2720d1e3845",
   "s:dca56bc08216",
@@ -300,14 +298,14 @@
   "36e49bd4bbc5",
   "a9f4b98c6694",
   "790990369fb6",
-  "f90c19a18925"
+  "f90c19a18925",
+  "27824784180e",
+  "3e4cfefb651f"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396628": 19801,
-  "396629": 19802,
   "396630": 19803,
   "396631": 19804,
   "396632": 19805,
@@ -505,7 +503,9 @@
   "396858": 20020,
   "396859": 20021,
   "396860": 20022,
-  "396861": 20023
+  "396861": 20023,
+  "396862": 20024,
+  "396863": 20025
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
-   "fail": 12
+   "ok": 41,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "اللعب فيها": 1797201990,
-  "وكيف تعافي": 1797201990,
-  "حان الوقت": 1797201983,
   "لكي تترك": 1797201983,
   "الجماهير فيني": 1797201983,
   "فقط دعوه": 1797201983,
@@ -753,11 +750,12 @@
   "فيديريكو غاتي": 1797284562,
   "تعملق تزولاكيس": 1797285086,
   "تعملق": 1797285086,
-  "تزولاكيس": 1797285086
+  "تزولاكيس": 1797285086,
+  "منع زميله": 1797285380,
+  "زميله": 1797285380,
+  "التسجيل": 1797285380
  },
  "match_glossary": {
-  "Manu Koné": 1797160928.1235502,
-  "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
   "Stadio Olimpico": 1797161801.864765,
   "Atlético Madrid": 1797174154.9311078,
@@ -955,10 +953,11 @@
   "Federico Gatti": 1797284569.45092,
   "Omar Marmoush": 1797284580.0468147,
   "Nico Voltemade": 1797284569.45092,
-  "Gustavo Varela": 1797284569.45092
+  "Gustavo Varela": 1797284569.45092,
+  "Dominic Solanke": 1797285406.12501,
+  "Pedro Porro": 1797285406.12501
  },
  "parent_en": {
-  "396616": "Kylian cross easily gathered by Herrera  • Kylian whipped in a cross that found no one and was easily claimed by Herrera.",
   "396617": "Real Madrid and Osasuna locked in early stalemate  • Real Madrid and Osasuna are level at 0-0 in the 10th minute.",
   "396618": "Vinícius dribbles and fires a weak shot at Højbjerg  • Vinícius skipped past a defender and hit a weak shot straight at Højbjerg.",
   "396619": "Vinícius chance",
@@ -1157,21 +1156,10 @@
   "396854": "Federico Gatti own goal triggers comeback  • Federico Gatti scored an own goal.",
   "396857": "Juventus 1-2 Monza  ⚽ Nico Voltemade scored, assisted by Weston McKennie. ⚽ Idrissa Touré scored, assisted by Gustavo Varela. ⚽ Federico Gat",
   "396858": "Omar Marmoush makes late Tottenham Hotspur appearance  • Omar Marmoush came on in the 80th minute for Tottenham Hotspur.",
-  "396859": "Tzolakis puts in a masterclass  • Tzolakis put in a heroic display."
+  "396859": "Tzolakis puts in a masterclass  • Tzolakis put in a heroic display.",
+  "396862": "Dominic Solanke denies Pedro Porro  • Dominic Solanke blocked his teammate Pedro Porro from scoring."
  },
  "sent_recent": {
-  "396628": {
-   "msg_id": 19801,
-   "is_media": true,
-   "src_hash": "f2ac3677161a",
-   "body_hash": "aba3a3cab7f5"
-  },
-  "396629": {
-   "msg_id": 19802,
-   "is_media": false,
-   "src_hash": "ecb6123829b1",
-   "body_hash": "5f8a75982a11"
-  },
   "396630": {
    "msg_id": 19803,
    "is_media": true,
@@ -2356,6 +2344,18 @@
   },
   "396861": {
    "msg_id": 20023,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396862": {
+   "msg_id": 20024,
+   "is_media": true,
+   "src_hash": "27824784180e",
+   "body_hash": "3e4cfefb651f"
+  },
+  "396863": {
+   "msg_id": 20025,
    "is_media": true,
    "src_hash": "",
    "body_hash": ""
