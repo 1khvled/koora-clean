@@ -1,10 +1,6 @@
 {
- "offside": 396867,
+ "offside": 396869,
  "seen": [
-  "3ba5e6fd0815",
-  "2755d02811fb",
-  "08bcfeaf8c5e",
-  "e91876190400",
   "984854e82bf6",
   "887d261ff7c9",
   "6e9ee7f1955f",
@@ -300,14 +296,16 @@
   "ca1972daaae5",
   "a37e0d2a7b60",
   "7e4477688f6e",
-  "6a280f46a2c5"
+  "6a280f46a2c5",
+  "1c004d224ea6",
+  "e43898f0a35f",
+  "ea87534baf85",
+  "72993ce71b78"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396637": 19809,
-  "396638": 19810,
   "396639": 19811,
   "396640": 19812,
   "396641": 19813,
@@ -505,7 +503,9 @@
   "396864": 20026,
   "396865": 20027,
   "396866": 20028,
-  "396867": 20029
+  "396867": 20029,
+  "396868": 20030,
+  "396869": 20031
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 46,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,13 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "للسوبر": 1797212808,
-  "الاسطوره الانجليزيه": 1797212799,
-  "صاحب البالون": 1797212799,
-  "القناص مايكل": 1797212799,
-  "اوين عامه": 1797212799,
-  "السابع والاربعين": 1797212799,
-  "الاسطوره": 1797251788,
   "الفريدو مارتينيز": 1797246723,
   "سيعود الي": 1797246723,
   "الجماعيه يوم": 1797246723,
@@ -639,7 +632,7 @@
   "تشكيله الفريقين": 1797274314,
   "الفريقين": 1797274314,
   "بدايه المباراه": 1797278809,
-  "الجوله الخامسه": 1797285706,
+  "الجوله الخامسه": 1797288095,
   "منقوله عبر": 1797277896,
   "حازم عبد": 1797277896,
   "بدايه": 1797278809,
@@ -700,7 +693,7 @@
   "يحمل وجهه": 1797281218,
   "الذي يحدث": 1797281218,
   "ويستون ماكيني": 1797284562,
-  "نهايه": 1797285706,
+  "نهايه": 1797288095,
   "الجوله": 1797281502,
   "الخامسه": 1797281502,
   "مونزا": 1797283957,
@@ -753,7 +746,14 @@
   "قناع جيمي": 1797286701,
   "راسل اولي": 1797286701,
   "احد اصدقايه": 1797286701,
-  "مساء امس": 1797286701
+  "مساء امس": 1797286701,
+  "بعد نهايه": 1797288095,
+  "ترتيب": 1797288095,
+  "ترتيب الكالتشيو": 1797288095,
+  "الكالتشيو": 1797288095,
+  "ترتيب اللاليغا": 1797288087,
+  "الجوله السادسه": 1797288087,
+  "اللاليغا": 1797288087
  },
  "match_glossary": {
   "Stadio Olimpico": 1797161801.864765,
@@ -958,8 +958,6 @@
   "Tottenham Hotspur": 1797285709.5771863
  },
  "parent_en": {
-  "396620": "Valverde rocket replay",
-  "396621": "Budimir misses early chance  • Budimir missed the opening goal after a cross ran just out of his reach.",
   "396623": "Lyon and Marseille draw  • Athikami scored a rocket of a goal.",
   "396624": "Olympique Lyon equalize against Olympique Marseille  • ⚽️ Zakari Attahama scored the 27th-minute equalizer to make it 1-1 for Olympique Lyon",
   "396625": "Joul  ⚽ Joul scored a goal",
@@ -1157,21 +1155,11 @@
   "396862": "Dominic Solanke denies Pedro Porro  • Dominic Solanke blocked his teammate Pedro Porro from scoring.",
   "396865": "Hull City claim 2-0 win over Tottenham Hotspur  • Antonín Kinský scored an own goal for Hull City A.F.C. • Oli McBurnie scored a penalty for",
   "396866": "Hull City unbeaten at home in the league  • Hull City remain one of only three teams yet to suffer a home defeat in the Premier League this ",
-  "396867": "Matt Crooks explains Jamie O'Hara mask celebration  • Matt Crooks revealed that Oli McBurnie arranged the Jamie O'Hara mask for their goal c"
+  "396867": "Matt Crooks explains Jamie O'Hara mask celebration  • Matt Crooks revealed that Oli McBurnie arranged the Jamie O'Hara mask for their goal c",
+  "396868": "La Liga standings after matchday 16",
+  "396869": "Serie A standings after round 15"
  },
  "sent_recent": {
-  "396637": {
-   "msg_id": 19809,
-   "is_media": true,
-   "src_hash": "904758276b7c",
-   "body_hash": "38c894038be0"
-  },
-  "396638": {
-   "msg_id": 19810,
-   "is_media": false,
-   "src_hash": "2502248e35e4",
-   "body_hash": "d51c0022f356"
-  },
   "396639": {
    "msg_id": 19811,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "7e4477688f6e",
    "body_hash": "6a280f46a2c5"
+  },
+  "396868": {
+   "msg_id": 20030,
+   "is_media": true,
+   "src_hash": "1c004d224ea6",
+   "body_hash": "e43898f0a35f"
+  },
+  "396869": {
+   "msg_id": 20031,
+   "is_media": true,
+   "src_hash": "ea87534baf85",
+   "body_hash": "72993ce71b78"
   }
  },
  "daily_clubs": {
