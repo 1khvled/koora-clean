@@ -1,8 +1,6 @@
 {
- "offside": 396812,
+ "offside": 396813,
  "seen": [
-  "53daac8436ba",
-  "3a4bc6d15c22",
   "461ed9a47aae",
   "904758276b7c",
   "38c894038be0",
@@ -300,13 +298,14 @@
   "2753cd8965f8",
   "39901a1e74d0",
   "5cd7ab1dd37a",
-  "e6d8b2df6e5a"
+  "e6d8b2df6e5a",
+  "8aa8fad754ab",
+  "8f545311cb2e"
  ],
  "seo_msg": 19964,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396582": 19756,
   "396583": 19757,
   "396585": 19758,
   "396586": 19759,
@@ -505,7 +504,8 @@
   "396808": 19974,
   "396809": 19976,
   "396810": 19977,
-  "396811": 19978
+  "396811": 19978,
+  "396813": 19979
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 47,
+   "ok": 48,
    "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تياغو بيتارش": 1797198668,
-  "تبديل": 1797198668,
-  "تياغو": 1797198668,
   "بيتارش": 1797198668,
   "تبديلات": 1797198458,
   "الجوله الرابعه": 1797198435,
@@ -753,7 +750,10 @@
   "عمر يناهز": 1797272538,
   "فرانشيسكو": 1797272538,
   "اتشيربي": 1797272538,
-  "يعتزل": 1797272538
+  "يعتزل": 1797272538,
+  "تشكيله": 1797273696,
+  "الرسميه": 1797273696,
+  "مونزا": 1797273696
  },
  "match_glossary": {
   "Real Betis": 1797111751.4109104,
@@ -958,7 +958,6 @@
   "Francesco Acerbi": 1797272546.0236907
  },
  "parent_en": {
-  "396569": "Zirkzee misses one-on-one chance",
   "396570": "Zirkzee chance",
   "396571": "Zirkzee chance replay",
   "396572": "Manchester United nearly scores • Manchester United came close.",
@@ -1157,15 +1156,10 @@
   "396808": "Cristiano Ronaldo at Al-Nassr training ground",
   "396809": "Antonio Nusa leads the way for successful dribbles  • RB Leipzig's Antonio Nusa tops the list of the 10 players with the most successful dri",
   "396810": "Antonio Nusa emerges as top target for Paris Saint-Germain  • Antonio Nusa has become Paris Saint-Germain's primary target for the winter tr",
-  "396811": "Francesco Acerbi retires from football  • Francesco Acerbi has retired from football at the age of 39."
+  "396811": "Francesco Acerbi retires from football  • Francesco Acerbi has retired from football at the age of 39.",
+  "396813": "Juventus line-up announced to face Monza  • Juventus released their starting XI to face Monza."
  },
  "sent_recent": {
-  "396582": {
-   "msg_id": 19756,
-   "is_media": false,
-   "src_hash": "9134b796644f",
-   "body_hash": "40d4f2b7f2b5"
-  },
   "396583": {
    "msg_id": 19757,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "5cd7ab1dd37a",
    "body_hash": "e6d8b2df6e5a"
+  },
+  "396813": {
+   "msg_id": 19979,
+   "is_media": true,
+   "src_hash": "8aa8fad754ab",
+   "body_hash": "8f545311cb2e"
   }
  },
  "daily_clubs": {
