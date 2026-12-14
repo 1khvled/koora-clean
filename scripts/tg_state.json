@@ -1,8 +1,6 @@
 {
- "offside": 396871,
+ "offside": 396872,
  "seen": [
-  "b3f920fcfe6d",
-  "e94b12bab89e",
   "d5d9dcdc29a2",
   "1311b13057a1",
   "9ae04de7ca8c",
@@ -300,13 +298,14 @@
   "3d424dfe6138",
   "b3706e759b6f",
   "7b8e94def6ba",
-  "13f9b3c2c848"
+  "13f9b3c2c848",
+  "f95b98f70713",
+  "28cb55260620"
  ],
  "seo_msg": 20033,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396641": 19813,
   "396642": 19814,
   "396644": 19815,
   "396645": 19816,
@@ -505,7 +504,8 @@
   "396868": 20030,
   "396869": 20031,
   "396870": 20032,
-  "396871": 20035
+  "396871": 20035,
+  "396872": 20036
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 48,
+   "ok": 49,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,8 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "بعد النهايي": 1797249994,
-  "كان ولا": 1797249994,
   "يزال احد": 1797249994,
   "شعرت بالحزن": 1797249994,
   "لرويته يخسر": 1797249994,
@@ -626,7 +624,7 @@
   "تشكيله الفريقين": 1797274314,
   "الفريقين": 1797274314,
   "بدايه المباراه": 1797278809,
-  "الجوله الخامسه": 1797288095,
+  "الجوله الخامسه": 1797288991,
   "منقوله عبر": 1797277896,
   "حازم عبد": 1797277896,
   "بدايه": 1797278809,
@@ -687,7 +685,7 @@
   "يحمل وجهه": 1797281218,
   "الذي يحدث": 1797281218,
   "ويستون ماكيني": 1797284562,
-  "نهايه": 1797288702,
+  "نهايه": 1797288991,
   "الجوله": 1797281502,
   "الخامسه": 1797281502,
   "مونزا": 1797283957,
@@ -741,8 +739,8 @@
   "راسل اولي": 1797286701,
   "احد اصدقايه": 1797286701,
   "مساء امس": 1797286701,
-  "بعد نهايه": 1797288702,
-  "ترتيب": 1797288702,
+  "بعد نهايه": 1797288991,
+  "ترتيب": 1797288991,
   "ترتيب الكالتشيو": 1797288095,
   "الكالتشيو": 1797288095,
   "ترتيب اللاليغا": 1797288087,
@@ -753,10 +751,11 @@
   "الليغ": 1797288393,
   "ترتيب البوندسليغا": 1797288702,
   "الثالثه عشره": 1797288702,
-  "البوندسليغا": 1797288702
+  "البوندسليغا": 1797288702,
+  "ترتيب البريميرليغ": 1797288991,
+  "البريميرليغ": 1797288991
  },
  "match_glossary": {
-  "Atlético Madrid": 1797174154.9311078,
   "Donyell Malen's": 1797164190.7567718,
   "Donyell Malen": 1797168712.567406,
   "Matias Soule": 1797164502.1478398,
@@ -955,10 +954,10 @@
   "Dominic Solanke": 1797285406.12501,
   "Pedro Porro": 1797285406.12501,
   "Tottenham Hotspur": 1797285709.5771863,
-  "Updated Ligue": 1797288397.9249017
+  "Updated Ligue": 1797288397.9249017,
+  "The Premier League": 1797288997.770388
  },
  "parent_en": {
-  "396625": "Joul  ⚽ Joul scored a goal",
   "396626": "Crystal Palace score their second against Manchester United  • Mateta scored for Crystal Palace.",
   "396627": "Mbappé shot flies over  • Mbappé fired a shot high over the bar.",
   "396628": "Crystal Palace 2-0 Manchester United  ⚽ Jean-Philippe Mateta scored Crystal Palace's second goal in the 59th minute, assisted by Dario Osori",
@@ -1157,15 +1156,10 @@
   "396868": "La Liga standings after matchday 16",
   "396869": "Serie A standings after round 15",
   "396870": "Ligue 1 table after matchday 14  • Updated Ligue 1 standings following the conclusion of round 14.",
-  "396871": "Bundesliga table after matchday 13"
+  "396871": "Bundesliga table after matchday 13",
+  "396872": "Premier League table after matchday 15  • The Premier League standings following the conclusion of the 15th round of fixtures."
  },
  "sent_recent": {
-  "396641": {
-   "msg_id": 19813,
-   "is_media": false,
-   "src_hash": "0d14d9a56fb4",
-   "body_hash": "a62b9c55bfd7"
-  },
   "396642": {
    "msg_id": 19814,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "7b8e94def6ba",
    "body_hash": "13f9b3c2c848"
+  },
+  "396872": {
+   "msg_id": 20036,
+   "is_media": true,
+   "src_hash": "f95b98f70713",
+   "body_hash": "28cb55260620"
   }
  },
  "daily_clubs": {
