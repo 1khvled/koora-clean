@@ -1,16 +1,6 @@
 {
- "offside": 396823,
+ "offside": 396829,
  "seen": [
-  "08a5678aeaa8",
-  "b6bb0ffbaa56",
-  "30d17b70cf0f",
-  "1bfe1df043e1",
-  "1989aa92d152",
-  "4a931a08f9ae",
-  "1558674edb4c",
-  "cc3c9a8da17a",
-  "bf23bef6fe9b",
-  "25e6392b3750",
   "6942c27474c6",
   "647d9c516311",
   "97a61ae6d029",
@@ -300,18 +290,22 @@
   "4c99147fb4df",
   "f3db8f4dea68",
   "a8457a637b37",
-  "8cb4f80a5b61"
+  "8cb4f80a5b61",
+  "ce6d7bfc1fbe",
+  "7ba91b0fa2e6",
+  "b34d7e1d9ce2",
+  "cf44e24235c9",
+  "s:ea6f9aa39701",
+  "bb8d8d21abdb",
+  "8669688b4072",
+  "d98f3d465025",
+  "s:28dee394b23f",
+  "s:c55acc2d1773"
  ],
  "seo_msg": 19987,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396592": 19766,
-  "396593": 19767,
-  "396594": 19768,
-  "396595": 19769,
-  "396596": 19770,
-  "396597": 19771,
   "396598": 19772,
   "396600": 19773,
   "396601": 19774,
@@ -505,7 +499,13 @@
   "396820": 19983,
   "396821": 19984,
   "396822": 19985,
-  "396823": 19986
+  "396823": 19986,
+  "396824": 19989,
+  "396825": 19990,
+  "396826": 19991,
+  "396827": 19992,
+  "396828": 19993,
+  "396829": 19994
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,54 +513,47 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
-   "fail": 8
+   "ok": 48,
+   "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 36
+   "fail": 38
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 38
+   "fail": 40
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 53
+   "fail": 54
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 55
+   "fail": 57
   },
   "groq:qwen/qwen3.8-27b": {
    "ok": 23,
-   "fail": 31
+   "fail": 33
   },
   "groq:openai/gpt-oss-20b": {
    "ok": 11,
-   "fail": 47
+   "fail": 49
   },
   "groq:openai/gpt-oss-120b": {
    "ok": 1,
-   "fail": 51
+   "fail": 53
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "ok": 8,
-   "fail": 50
+   "fail": 51
   },
   "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "ok": 28,
-   "fail": 32
+   "ok": 24,
+   "fail": 28
   }
  },
  "unknown_ar_names": {
-  "ويبصم علي": 1797199339,
-  "يشارك": 1797199339,
-  "بديلا": 1797199339,
-  "ويبصم": 1797199339,
-  "احتساب": 1797199315,
-  "خماسييه": 1797199290,
-  "يختتم مبارياته": 1797199600,
   "علي سانتياغو": 1797199600,
   "باكبر انتصار": 1797199600,
   "يختتم": 1797199600,
@@ -738,7 +731,7 @@
   "باعجاب النادي": 1797278185,
   "جونيور كروبي": 1797278505,
   "لاعب يحظي": 1797278505,
-  "جاكوبس": 1797278823,
+  "جاكوبس": 1797279085,
   "جونيور": 1797278505,
   "كروبي": 1797278505,
   "باعجاب": 1797278505,
@@ -753,7 +746,14 @@
   "والدخول الي": 1797278819,
   "ايراولا منفتح": 1797278819,
   "علي محمد": 1797278809,
-  "المباراه": 1797278809
+  "المباراه": 1797278809,
+  "كروكس": 1797279181,
+  "سسيتي": 1797279165,
+  "محادثاته الاوليه": 1797279085,
+  "بشان تجديد": 1797279085,
+  "محادثاته": 1797279085,
+  "الاوليه": 1797279085,
+  "تجديد": 1797279085
  },
  "match_glossary": {
   "Cesc Fàbregas": 1797111996.901445,
@@ -841,7 +841,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797278815.39099,
+  "Hull City": 1797279166.2389219,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -950,7 +950,7 @@
   "Paris Saint-Germain's": 1797271311.4055622,
   "Francesco Acerbi": 1797272546.0236907,
   "Allianz Stadium": 1797277903.161306,
-  "Ben Jacobs": 1797278824.6382182,
+  "Ben Jacobs": 1797279092.7324212,
   "Junior Kroupi": 1797278510.6505299,
   "MKM Stadium": 1797278815.39099,
   "Ali Mohamed Ali": 1797278815.39099,
@@ -958,11 +958,6 @@
   "Levi Colwill": 1797278824.6382182
  },
  "parent_en": {
-  "396578": "Seni Lammens makes crucial save  • Seni Lammens pulled off a fine save to deny a dangerous shot from Jérémie Pino.",
-  "396579": "Senne Lammens makes a save",
-  "396581": "Dangerous Mbeumo  • Bryan Mbeumo creates a dangerous moment.",
-  "396582": "Bruno Fernandes chance flies over the bar  • Bruno Fernandes fired a dangerous shot just over the crossbar.",
-  "396583": "Bruno Fernandes shot",
   "396585": "Crystal Palace take the lead against Manchester United",
   "396586": "Jean-Philippe Mateta",
   "396587": "Dario Osorio provides the assist",
@@ -1157,45 +1152,14 @@
   "396820": "Ben Jacobs reports Liverpool admiration for  • Ben Jacobs reports that Liverpool are admirers of Junior Kroupi.",
   "396821": "Hull City vs Tottenham Hotspur kicks off  • Premier League, Matchday 15, at MKM Stadium. • Broadcast on beIN SPORTS 1 & beIN 4k, commentary ",
   "396822": "Ben Jacobs breaks Iraola transfer plan  • Andoni Iraola wants to sign a versatile forward capable of playing on the right and cutting inside",
-  "396823": "Ben Jacobs reports Liverpool interest in Levi Colwill  • Ben Jacobs reports that Liverpool are admirers of Chelsea player Levi Colwill."
+  "396823": "Ben Jacobs reports Liverpool interest in Levi Colwill  • Ben Jacobs reports that Liverpool are admirers of Chelsea player Levi Colwill.",
+  "396824": "Liverpool open contract talks with Virgil van Dijk  • Ben Jacobs reports that Liverpool have started initial contract renewal talks with Vir",
+  "396825": "Tottenham almost score  • Tottenham came close to scoring the first goal.",
+  "396827": "Joul  ⚽ Joul scored a goal",
+  "396828": "Hull City opening goal",
+  "396829": "Crowx"
  },
  "sent_recent": {
-  "396592": {
-   "msg_id": 19766,
-   "is_media": true,
-   "src_hash": "8ec4f061cf1c",
-   "body_hash": "bf9255fa7026"
-  },
-  "396593": {
-   "msg_id": 19767,
-   "is_media": false,
-   "src_hash": "e011c11d6402",
-   "body_hash": "baeee4820697"
-  },
-  "396594": {
-   "msg_id": 19768,
-   "is_media": true,
-   "src_hash": "420f87bf2733",
-   "body_hash": "7d2324f95fe7"
-  },
-  "396595": {
-   "msg_id": 19769,
-   "is_media": true,
-   "src_hash": "0461a497c5e1",
-   "body_hash": "57edb17e44ae"
-  },
-  "396596": {
-   "msg_id": 19770,
-   "is_media": true,
-   "src_hash": "39094404182a",
-   "body_hash": "aaeb7c57f37a"
-  },
-  "396597": {
-   "msg_id": 19771,
-   "is_media": true,
-   "src_hash": "0ae4944eb5ac",
-   "body_hash": "3eb8c65da772"
-  },
   "396598": {
    "msg_id": 19772,
    "is_media": true,
@@ -2359,6 +2323,42 @@
    "is_media": true,
    "src_hash": "a8457a637b37",
    "body_hash": "8cb4f80a5b61"
+  },
+  "396824": {
+   "msg_id": 19989,
+   "is_media": true,
+   "src_hash": "ce6d7bfc1fbe",
+   "body_hash": "7ba91b0fa2e6"
+  },
+  "396825": {
+   "msg_id": 19990,
+   "is_media": true,
+   "src_hash": "b34d7e1d9ce2",
+   "body_hash": "cf44e24235c9"
+  },
+  "396826": {
+   "msg_id": 19991,
+   "is_media": true,
+   "src_hash": "",
+   "body_hash": ""
+  },
+  "396827": {
+   "msg_id": 19992,
+   "is_media": false,
+   "src_hash": "s:ea6f9aa39701",
+   "body_hash": "bb8d8d21abdb"
+  },
+  "396828": {
+   "msg_id": 19993,
+   "is_media": false,
+   "src_hash": "8669688b4072",
+   "body_hash": "d98f3d465025"
+  },
+  "396829": {
+   "msg_id": 19994,
+   "is_media": false,
+   "src_hash": "s:28dee394b23f",
+   "body_hash": "s:c55acc2d1773"
   }
  },
  "daily_clubs": {
