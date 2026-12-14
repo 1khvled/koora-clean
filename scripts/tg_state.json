@@ -1,10 +1,6 @@
 {
- "offside": 396833,
+ "offside": 396835,
  "seen": [
-  "ce64b0c4a728",
-  "86b8bc48885f",
-  "c30cacdb1273",
-  "d41865eae769",
   "9153bfab3db2",
   "7ec49784c671",
   "62e1fdfcafeb",
@@ -300,14 +296,16 @@
   "461ee67c7d3f",
   "a135a32ffc84",
   "bd30d363eab6",
-  "f7e56ef7d675"
+  "f7e56ef7d675",
+  "570c65ab7436",
+  "6afb01a9e979",
+  "20a96e5ef64f",
+  "f1e074d571ef"
  ],
  "seo_msg": 19987,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396602": 19775,
-  "396603": 19776,
   "396604": 19777,
   "396605": 19778,
   "396606": 19779,
@@ -505,7 +503,9 @@
   "396829": 19994,
   "396830": 19995,
   "396832": 19996,
-  "396833": 19997
+  "396833": 19997,
+  "396834": 19998,
+  "396835": 19999
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 44,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
@@ -554,9 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "هدفا رايعا": 1797200196,
-  "انا سعيد": 1797200196,
-  "رايعا": 1797200196,
   "التسجيل مجددا": 1797200187,
   "مقاعد البدلاء": 1797200187,
   "كما اقول": 1797200187,
@@ -753,10 +750,12 @@
   "خطا كارثي": 1797279400,
   "الحارس كينسكي": 1797279400,
   "كارثي": 1797279400,
-  "الحارس": 1797279400
+  "الحارس": 1797279400,
+  "تسبب بها": 1797279700,
+  "محمد قدوس": 1797279700,
+  "سيتيي": 1797279688
  },
  "match_glossary": {
-  "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797250317.5491145,
   "Real Madrid": 1797201430.4370983,
   "Vinícius Júnior's": 1797115321.2564108,
@@ -840,7 +839,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797279459.7501683,
+  "Hull City": 1797279692.2616558,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -955,11 +954,10 @@
   "Ali Mohamed Ali": 1797278815.39099,
   "Andoni Iraola": 1797278820.32098,
   "Levi Colwill": 1797278824.6382182,
-  "Antonín Kinský": 1797279459.7501683
+  "Antonín Kinský": 1797279459.7501683,
+  "Mohammed Kudus": 1797279701.2184184
  },
  "parent_en": {
-  "396587": "Dario Osorio provides the assist",
-  "396588": "Crystal Palace 1-0 Manchester United  ⚽ Jean-Philippe Mateta scored the first goal in the 35th minute, assisted by Dario Osorio.",
   "396591": "Goal replay for Mateta • Goal replay for Jean-Philippe Mateta",
   "396592": "The relegation battle heats up  • Only two points separate the bottom side from 16th place.",
   "396593": "Mateta hits the post but flagged offside  • Mateta hit the post, but the flag was up for offside.",
@@ -1157,21 +1155,11 @@
   "396828": "Hull City opening goal",
   "396829": "Crowx",
   "396830": "Disastrous mistake by Kinski  • Disastrous error from goalkeeper Kinski.",
-  "396833": "Hull City take early lead against Tottenham Hotspur  • 10' first goal for Hull City against Tottenham Hotspur [1-0] ⚽️ Antonín Kinský [OG]"
+  "396833": "Hull City take early lead against Tottenham Hotspur  • 10' first goal for Hull City against Tottenham Hotspur [1-0] ⚽️ Antonín Kinský [OG]",
+  "396834": "Hull City penalty",
+  "396835": "Mohammed Kudus caused it"
  },
  "sent_recent": {
-  "396602": {
-   "msg_id": 19775,
-   "is_media": false,
-   "src_hash": "1dbb6f9682b9",
-   "body_hash": "f18c63d58b77"
-  },
-  "396603": {
-   "msg_id": 19776,
-   "is_media": true,
-   "src_hash": "3381569e3a5f",
-   "body_hash": "617cb93920ef"
-  },
   "396604": {
    "msg_id": 19777,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "bd30d363eab6",
    "body_hash": "f7e56ef7d675"
+  },
+  "396834": {
+   "msg_id": 19998,
+   "is_media": false,
+   "src_hash": "570c65ab7436",
+   "body_hash": "6afb01a9e979"
+  },
+  "396835": {
+   "msg_id": 19999,
+   "is_media": false,
+   "src_hash": "20a96e5ef64f",
+   "body_hash": "f1e074d571ef"
   }
  },
  "daily_clubs": {
