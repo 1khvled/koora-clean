@@ -1,10 +1,6 @@
 {
- "offside": 396839,
+ "offside": 396841,
  "seen": [
-  "efef8c874a08",
-  "9e47d611ba00",
-  "4cccca89e35d",
-  "e6735fe60a58",
   "4eed280abb8d",
   "98703f3a9597",
   "1b62fba4ad0f",
@@ -300,14 +296,16 @@
   "4840bbfcf7fb",
   "e5340e6e27d0",
   "b174ccf2a273",
-  "9bc7707bcb07"
+  "9bc7707bcb07",
+  "21b6133413d1",
+  "9d4a6b7425af",
+  "ee4c6ddf4554",
+  "994f3d46c0fc"
  ],
  "seo_msg": 19987,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396609": 19781,
-  "396610": 19782,
   "396611": 19783,
   "396612": 19786,
   "396613": 19787,
@@ -505,7 +503,9 @@
   "396836": 20000,
   "396837": 20001,
   "396838": 20002,
-  "396839": 20003
+  "396839": 20003,
+  "396840": 20004,
+  "396841": 20005
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 44,
+   "ok": 46,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -838,7 +838,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797280080.3709483,
+  "Hull City": 1797280927.1422853,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -958,8 +958,6 @@
   "Auli Makbirni": 1797280080.3709483
  },
  "parent_en": {
-  "396595": "Olympique Lyon face Olympique Marseille in Ligue 1  • The match is underway at Groupama Stadium in round 14 of the French league, broadcast ",
-  "396596": "Napoli face Milan in Serie A clash  • Napoli play Milan at Stadio Diego Armando Maradona.",
   "396597": "Crystal Palace 1-0 Manchester United at half-time  ⚽ Jean-Philippe Mateta scored, assisted by Dario Osorio.",
   "396600": "Maignan error almost gifts Højlund goal  • Maignan rushed out to play the ball but accidentally passed it straight to Rasmus Højlund before ",
   "396601": "Rasmus Højlund hits the post",
@@ -1157,21 +1155,11 @@
   "396836": "Juventus take lead against Monza  ⚽ Juventus scored the first goal against Monza.",
   "396837": "Foul throw  • Goal replay",
   "396838": "Makbirni nets second goal to double the lead over Spurs  ⚽ Makbirni scored the second goal for Alnamwr, putting the team 2-0 up against the ",
-  "396839": "Hull City 2-0 Tottenham Hotspur  ⚽️ Auli Makbirni scored a penalty in the 21st minute for Hull City."
+  "396839": "Hull City 2-0 Tottenham Hotspur  ⚽️ Auli Makbirni scored a penalty in the 21st minute for Hull City.",
+  "396840": "Hull City opening goal  • Full build-up to the first Hull City goal.",
+  "396841": "Hull City second goal replay"
  },
  "sent_recent": {
-  "396609": {
-   "msg_id": 19781,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396610": {
-   "msg_id": 19782,
-   "is_media": true,
-   "src_hash": "f35b0f2ed524",
-   "body_hash": "3b844ecb394b"
-  },
   "396611": {
    "msg_id": 19783,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "b174ccf2a273",
    "body_hash": "9bc7707bcb07"
+  },
+  "396840": {
+   "msg_id": 20004,
+   "is_media": true,
+   "src_hash": "21b6133413d1",
+   "body_hash": "9d4a6b7425af"
+  },
+  "396841": {
+   "msg_id": 20005,
+   "is_media": true,
+   "src_hash": "ee4c6ddf4554",
+   "body_hash": "994f3d46c0fc"
   }
  },
  "daily_clubs": {
