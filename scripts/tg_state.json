@@ -1,10 +1,6 @@
 {
- "offside": 396799,
+ "offside": 396801,
  "seen": [
-  "bed361cea076",
-  "0f99ba49214c",
-  "6452f9e10f4b",
-  "1528a7c951b1",
   "437fbb35b626",
   "5267f69c5622",
   "37be246da025",
@@ -300,14 +296,16 @@
   "d8e1a03bc16b",
   "9abcfe5093e2",
   "050f257b07e5",
-  "be97217eef24"
+  "be97217eef24",
+  "9364ae8cb158",
+  "694821dc435a",
+  "da61ada322af",
+  "084a802a25f7"
  ],
  "seo_msg": 19964,
  "last_promo": 1797209195.300978,
  "post_retry": {},
  "msgmap": {
-  "396569": 19745,
-  "396570": 19746,
   "396571": 19747,
   "396572": 19748,
   "396573": 19749,
@@ -505,7 +503,9 @@
   "396792": 19960,
   "396795": 19961,
   "396798": 19963,
-  "396799": 19966
+  "396799": 19966,
+  "396800": 19967,
+  "396801": 19968
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797209195.300978,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 45,
+   "ok": 47,
    "fail": 9
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,17 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "تسديده صاروخيه": 1797196902,
-  "يونس موسي": 1797196902,
-  "بالقايم": 1797196902,
-  "الليغا": 1797199435,
-  "خطيره جددا": 1797197236,
-  "مرت بجانب": 1797197236,
-  "مرمي تيبو": 1797197236,
-  "بجانب": 1797197236,
-  "مووروو مرره": 1797197216,
-  "اخرري يضييع": 1797197216,
-  "مووروو": 1797197216,
   "اخرري": 1797197216,
   "يوسع الفارق": 1797197589,
   "الفارق": 1797197589,
@@ -753,10 +742,20 @@
   "يزال احد": 1797249994,
   "شعرت بالحزن": 1797249994,
   "لرويته يخسر": 1797249994,
-  "فانا اكن": 1797249994
+  "فانا اكن": 1797249994,
+  "بعد اعطاء": 1797250315,
+  "يوم راحه": 1797250315,
+  "ليس هناك": 1797250315,
+  "اعطاء": 1797250315,
+  "للفريق": 1797250315,
+  "نادي رين": 1797250305,
+  "تعيين المغربي": 1797250305,
+  "وليد الركراكي": 1797250305,
+  "مديرا فنيا": 1797250305,
+  "تعيين": 1797250305,
+  "المغربي": 1797250305
  },
  "match_glossary": {
-  "Alejandro Balde": 1797103969.133618,
   "Stadio Giuseppe Sinigaglia": 1797105094.0073833,
   "Ronwen Williams": 1797105395.4660552,
   "Aston Villa": 1797188187.7965674,
@@ -774,7 +773,7 @@
   "Anastasios Dovikas": 1797111688.6532414,
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
-  "Vinícius Júnior": 1797200198.7003014,
+  "Vinícius Júnior": 1797250317.5491145,
   "Real Madrid": 1797201430.4370983,
   "Vinícius Júnior's": 1797115321.2564108,
   "River Plate": 1797123387.979942,
@@ -946,7 +945,7 @@
   "Zakaria Athekame": 1797198438.8754408,
   "Scott McTominay": 1797198431.6709726,
   "Christian Pulisic": 1797198431.6709726,
-  "José Mourinho": 1797201996.5036216,
+  "José Mourinho": 1797250317.5491145,
   "Pep Guardiola's": 1797199436.545806,
   "Goal Calculation": 1797199335.00846,
   "José Mourinho's": 1797200536.6489644,
@@ -955,11 +954,10 @@
   "Zinedine Zidane": 1797200530.9379992,
   "Michael Owen": 1797212804.6064198,
   "Xavi Espart": 1797246727.7801933,
-  "Pau Cubarsí": 1797249998.3420882
+  "Pau Cubarsí": 1797249998.3420882,
+  "Walid Regragui": 1797250311.575275
  },
  "parent_en": {
-  "396557": "Nicolas Jackson hits a hat-trick • Nicolas Jackson scored a hat-trick.",
-  "396558": "Aston Villa thrash Coventry City 6-0  • Nicolas Jackson scored, assisted by John McGinn. • Johan Manzambi scored, assisted by João Gomes. • ",
   "396559": "Nicolas Jackson hits hat-trick to reach 15 goals for the season  • Nicolas Jackson scored a hat-trick to reach 15 goals for the season.",
   "396560": "Jackson closes in on the matchball  • Nicolas Jackson chases his hat-trick.",
   "396562": "Aston Villa thrash Coventry City 6-0",
@@ -1157,21 +1155,11 @@
   "396792": "Michael Owen celebrates 47th birthday  • English legend and Ballon d'Or winner Michael Owen turns 47 today.",
   "396795": "Happy 30th birthday Raphinha",
   "396798": "Pedri set for Barcelona training return  • Pedri will return to Barcelona group training on Wednesday, while Xavi Espart trained with the gr",
-  "396799": "Pau Cubarsí opens up on Messi admiration  • Pau Cubarsí shared that he approached Messi for a hug after the final, calling him one of his ul"
+  "396799": "Pau Cubarsí opens up on Messi admiration  • Pau Cubarsí shared that he approached Messi for a hug after the final, calling him one of his ul",
+  "396800": "Rennes appoint Walid Regragui  • French club Rennes have announced the appointment of Walid Regragui as their new head coach.",
+  "396801": "Vinícius Júnior trains on rest day  • Vinícius Júnior posted on IG after José Mourinho gave the squad a day off: \"There is no rest day for m"
  },
  "sent_recent": {
-  "396569": {
-   "msg_id": 19745,
-   "is_media": false,
-   "src_hash": "9dac53b4e991",
-   "body_hash": "cb53c44d2966"
-  },
-  "396570": {
-   "msg_id": 19746,
-   "is_media": true,
-   "src_hash": "70ca5c60baf2",
-   "body_hash": "4d0f51c960e8"
-  },
   "396571": {
    "msg_id": 19747,
    "is_media": true,
@@ -2359,6 +2347,18 @@
    "is_media": true,
    "src_hash": "050f257b07e5",
    "body_hash": "be97217eef24"
+  },
+  "396800": {
+   "msg_id": 19967,
+   "is_media": true,
+   "src_hash": "9364ae8cb158",
+   "body_hash": "694821dc435a"
+  },
+  "396801": {
+   "msg_id": 19968,
+   "is_media": true,
+   "src_hash": "da61ada322af",
+   "body_hash": "084a802a25f7"
   }
  },
  "daily_clubs": {
