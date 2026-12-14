@@ -1,8 +1,6 @@
 {
- "offside": 396865,
+ "offside": 396866,
  "seen": [
-  "s:dca56bc08216",
-  "e167f9155c52",
   "da5ed70a0421",
   "fdebcf4dc4e5",
   "3ba5e6fd0815",
@@ -300,13 +298,14 @@
   "27824784180e",
   "3e4cfefb651f",
   "9291f10d95ad",
-  "b23567b9014e"
+  "b23567b9014e",
+  "ca1972daaae5",
+  "a37e0d2a7b60"
  ],
  "seo_msg": 20011,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396632": 19805,
   "396636": 19808,
   "396637": 19809,
   "396638": 19810,
@@ -505,7 +504,8 @@
   "396862": 20024,
   "396863": 20025,
   "396864": 20026,
-  "396865": 20027
+  "396865": 20027,
+  "396866": 20028
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 42,
+   "ok": 43,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "لكي تترك": 1797201983,
-  "الجماهير فيني": 1797201983,
-  "فقط دعوه": 1797201983,
-  "الدوريات الخمس": 1797263789,
-  "الدوريات": 1797203496,
-  "الخمس": 1797203496,
   "الكبري": 1797203496,
   "يوم ميلاد": 1797212808,
   "سعيد للسوبر": 1797212808,
@@ -753,7 +747,13 @@
   "تزولاكيس": 1797285086,
   "منع زميله": 1797285380,
   "زميله": 1797285380,
-  "التسجيل": 1797285380
+  "التسجيل": 1797285380,
+  "يظل نادي": 1797286410,
+  "ثلاثه فرق": 1797286410,
+  "تتعرض لاي": 1797286410,
+  "هزيمه علي": 1797286410,
+  "الممتاز هذا": 1797286410,
+  "واحدا": 1797286410
  },
  "match_glossary": {
   "Stadio Olimpico": 1797161801.864765,
@@ -823,7 +823,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797285709.5771863,
+  "Hull City": 1797286417.0459833,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -958,7 +958,6 @@
   "Tottenham Hotspur": 1797285709.5771863
  },
  "parent_en": {
-  "396618": "Vinícius dribbles and fires a weak shot at Højbjerg  • Vinícius skipped past a defender and hit a weak shot straight at Højbjerg.",
   "396619": "Vinícius chance",
   "396620": "Valverde rocket replay",
   "396621": "Budimir misses early chance  • Budimir missed the opening goal after a cross ran just out of his reach.",
@@ -1157,15 +1156,10 @@
   "396858": "Omar Marmoush makes late Tottenham Hotspur appearance  • Omar Marmoush came on in the 80th minute for Tottenham Hotspur.",
   "396859": "Tzolakis puts in a masterclass  • Tzolakis put in a heroic display.",
   "396862": "Dominic Solanke denies Pedro Porro  • Dominic Solanke blocked his teammate Pedro Porro from scoring.",
-  "396865": "Hull City claim 2-0 win over Tottenham Hotspur  • Antonín Kinský scored an own goal for Hull City A.F.C. • Oli McBurnie scored a penalty for"
+  "396865": "Hull City claim 2-0 win over Tottenham Hotspur  • Antonín Kinský scored an own goal for Hull City A.F.C. • Oli McBurnie scored a penalty for",
+  "396866": "Hull City unbeaten at home in the league  • Hull City remain one of only three teams yet to suffer a home defeat in the Premier League this "
  },
  "sent_recent": {
-  "396632": {
-   "msg_id": 19805,
-   "is_media": false,
-   "src_hash": "899fd65c6a90",
-   "body_hash": "53daac8436ba"
-  },
   "396636": {
    "msg_id": 19808,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "9291f10d95ad",
    "body_hash": "b23567b9014e"
+  },
+  "396866": {
+   "msg_id": 20028,
+   "is_media": true,
+   "src_hash": "ca1972daaae5",
+   "body_hash": "a37e0d2a7b60"
   }
  },
  "daily_clubs": {
