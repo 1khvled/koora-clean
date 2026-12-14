@@ -1,12 +1,6 @@
 {
- "offside": 396820,
+ "offside": 396823,
  "seen": [
-  "c0e979c4560b",
-  "0d14d9a56fb4",
-  "a62b9c55bfd7",
-  "75456ee3693a",
-  "71e13ec9c2f6",
-  "0a4cbfbd966f",
   "08a5678aeaa8",
   "b6bb0ffbaa56",
   "30d17b70cf0f",
@@ -300,15 +294,18 @@
   "ae24b4aec401",
   "9f86348da86d",
   "644aad073026",
-  "08561477eeb3"
+  "08561477eeb3",
+  "3b098c64afca",
+  "55b370f5dbd0",
+  "4c99147fb4df",
+  "f3db8f4dea68",
+  "a8457a637b37",
+  "8cb4f80a5b61"
  ],
- "seo_msg": 19964,
+ "seo_msg": 19987,
  "last_promo": 1797252426.566277,
  "post_retry": {},
  "msgmap": {
-  "396588": 19763,
-  "396589": 19764,
-  "396591": 19765,
   "396592": 19766,
   "396593": 19767,
   "396594": 19768,
@@ -505,7 +502,10 @@
   "396814": 19980,
   "396818": 19981,
   "396819": 19982,
-  "396820": 19983
+  "396820": 19983,
+  "396821": 19984,
+  "396822": 19985,
+  "396823": 19986
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797252426.566277,
@@ -513,27 +513,27 @@
  "last_daily_photo_date": "20261214",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 51,
-   "fail": 9
+   "ok": 45,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 17,
-   "fail": 35
+   "fail": 36
   },
   "gemini:gemma-4-26b-a4b-it": {
    "ok": 17,
-   "fail": 37
+   "fail": 38
   },
   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": {
    "ok": 0,
-   "fail": 52
+   "fail": 53
   },
   "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
    "ok": 1,
-   "fail": 54
+   "fail": 55
   },
   "groq:qwen/qwen3.8-27b": {
-   "ok": 22,
+   "ok": 23,
    "fail": 31
   },
   "groq:openai/gpt-oss-20b": {
@@ -554,18 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يصبح اسرع": 1797199435,
-  "مدرب يصل": 1797199435,
-  "ورسميا": 1797199435,
-  "انتصار": 1797200534,
-  "رجل المباراه": 1797199430,
-  "الجوله السادسه": 1797199419,
-  "ثلاث دقايق": 1797199359,
-  "لنهايه المباراه": 1797199359,
-  "دقايق": 1797199359,
-  "بعد تاكيد": 1797199345,
-  "تاكيد": 1797199345,
-  "يشارك بديلا": 1797199339,
   "ويبصم علي": 1797199339,
   "يشارك": 1797199339,
   "بديلا": 1797199339,
@@ -735,13 +723,13 @@
   "الرسميه": 1797274314,
   "مونزا": 1797273696,
   "تشكيله الفريقين": 1797274314,
-  "هال سيتي": 1797274314,
+  "هال سيتي": 1797278809,
   "الفريقين": 1797274314,
-  "بدايه المباراه": 1797277896,
-  "الجوله الخامسه": 1797277896,
+  "بدايه المباراه": 1797278809,
+  "الجوله الخامسه": 1797278809,
   "منقوله عبر": 1797277896,
   "حازم عبد": 1797277896,
-  "بدايه": 1797277896,
+  "بدايه": 1797278809,
   "جناح هجومي": 1797278185,
   "خلال عام": 1797278185,
   "يعد رايان": 1797278185,
@@ -750,16 +738,24 @@
   "باعجاب النادي": 1797278185,
   "جونيور كروبي": 1797278505,
   "لاعب يحظي": 1797278505,
-  "جاكوبس": 1797278505,
+  "جاكوبس": 1797278823,
   "جونيور": 1797278505,
   "كروبي": 1797278505,
-  "باعجاب": 1797278505
+  "باعجاب": 1797278505,
+  "معجب بلاعب": 1797278823,
+  "ليفي كولويل": 1797278823,
+  "بلاعب": 1797278823,
+  "كولويل": 1797278823,
+  "يرغب اندوني": 1797278819,
+  "مهاجم متعدد": 1797278819,
+  "الاستخدامات يجيد": 1797278819,
+  "الجهه اليمني": 1797278819,
+  "والدخول الي": 1797278819,
+  "ايراولا منفتح": 1797278819,
+  "علي محمد": 1797278809,
+  "المباراه": 1797278809
  },
  "match_glossary": {
-  "Jacobo Ramón": 1797111688.6532414,
-  "Alex Valley": 1797111688.6532414,
-  "Aitor Ruibal": 1797111718.090771,
-  "Anastasios Dovikas": 1797111688.6532414,
   "Cesc Fàbregas": 1797111996.901445,
   "Giuseppe Marchioro": 1797112296.5855799,
   "Vinícius Júnior": 1797250317.5491145,
@@ -774,7 +770,7 @@
   "Joan Laporta": 1797160318.2922573,
   "Lautaro Martínez": 1797177441.7998128,
   "Lionel Messi": 1797200508.0049803,
-  "Tottenham Hotspur": 1797274324.4317997,
+  "Tottenham Hotspur": 1797278815.39099,
   "Manu Koné": 1797160928.1235502,
   "Paulo Dybala": 1797160928.1235502,
   "Rome Derby": 1797161801.864765,
@@ -845,7 +841,7 @@
   "Roland Mandragora": 1797177441.7998128,
   "Guvidas Ginitis": 1797177441.7998128,
   "Viktoria Plzen": 1797177729.6709692,
-  "Hull City": 1797274324.4317997,
+  "Hull City": 1797278815.39099,
   "Nordi Mukele": 1797177721.2779956,
   "André Onana": 1797179843.9946783,
   "Mason Greenwood": 1797185019.7958844,
@@ -954,13 +950,14 @@
   "Paris Saint-Germain's": 1797271311.4055622,
   "Francesco Acerbi": 1797272546.0236907,
   "Allianz Stadium": 1797277903.161306,
-  "Ben Jacobs": 1797278510.6505299,
-  "Junior Kroupi": 1797278510.6505299
+  "Ben Jacobs": 1797278824.6382182,
+  "Junior Kroupi": 1797278510.6505299,
+  "MKM Stadium": 1797278815.39099,
+  "Ali Mohamed Ali": 1797278815.39099,
+  "Andoni Iraola": 1797278820.32098,
+  "Levi Colwill": 1797278824.6382182
  },
  "parent_en": {
-  "396575": "Jean-Philippe Mateta chance missed",
-  "396576": "Bryan Mbeumo chance misses target  • Bryan Mbeumo fired a shot just past the post.",
-  "396577": "Mbeumo nearly scores  • Mbeumo came close to scoring.",
   "396578": "Seni Lammens makes crucial save  • Seni Lammens pulled off a fine save to deny a dangerous shot from Jérémie Pino.",
   "396579": "Senne Lammens makes a save",
   "396581": "Dangerous Mbeumo  • Bryan Mbeumo creates a dangerous moment.",
@@ -1157,27 +1154,12 @@
   "396814": "Official lineups confirmed for Hull City against Tottenham Hotspur",
   "396818": "Juventus face Monza in Serie A  • Juventus and Monza kick off their matchday 15 clash at Allianz Stadium.",
   "396819": "Ben Jacobs reports Liverpool transfer interest  • Ben Jacobs reports that Liverpool want to sign a winger in 2027. • Ryan is among the playe",
-  "396820": "Ben Jacobs reports Liverpool admiration for  • Ben Jacobs reports that Liverpool are admirers of Junior Kroupi."
+  "396820": "Ben Jacobs reports Liverpool admiration for  • Ben Jacobs reports that Liverpool are admirers of Junior Kroupi.",
+  "396821": "Hull City vs Tottenham Hotspur kicks off  • Premier League, Matchday 15, at MKM Stadium. • Broadcast on beIN SPORTS 1 & beIN 4k, commentary ",
+  "396822": "Ben Jacobs breaks Iraola transfer plan  • Andoni Iraola wants to sign a versatile forward capable of playing on the right and cutting inside",
+  "396823": "Ben Jacobs reports Liverpool interest in Levi Colwill  • Ben Jacobs reports that Liverpool are admirers of Chelsea player Levi Colwill."
  },
  "sent_recent": {
-  "396588": {
-   "msg_id": 19763,
-   "is_media": true,
-   "src_hash": "0f7b5798c683",
-   "body_hash": "964a7a9cd408"
-  },
-  "396589": {
-   "msg_id": 19764,
-   "is_media": true,
-   "src_hash": "",
-   "body_hash": ""
-  },
-  "396591": {
-   "msg_id": 19765,
-   "is_media": true,
-   "src_hash": "2119560e5d33",
-   "body_hash": "c800d384e1cb"
-  },
   "396592": {
    "msg_id": 19766,
    "is_media": true,
@@ -2359,6 +2341,24 @@
    "is_media": true,
    "src_hash": "644aad073026",
    "body_hash": "08561477eeb3"
+  },
+  "396821": {
+   "msg_id": 19984,
+   "is_media": true,
+   "src_hash": "3b098c64afca",
+   "body_hash": "55b370f5dbd0"
+  },
+  "396822": {
+   "msg_id": 19985,
+   "is_media": true,
+   "src_hash": "4c99147fb4df",
+   "body_hash": "f3db8f4dea68"
+  },
+  "396823": {
+   "msg_id": 19986,
+   "is_media": true,
+   "src_hash": "a8457a637b37",
+   "body_hash": "8cb4f80a5b61"
   }
  },
  "daily_clubs": {
