@@ -1,8 +1,6 @@
 {
- "offside": 396874,
+ "offside": 396875,
  "seen": [
-  "d3387fc6ff42",
-  "0c1337b53366",
   "debd854093f6",
   "0a2a288dfa65",
   "be97030df9ad",
@@ -300,13 +298,14 @@
   "28cb55260620",
   "9498e830302e",
   "78d4b815e53f",
-  "64bb5ce0bb46"
+  "64bb5ce0bb46",
+  "5c84897a121f",
+  "0cecf4603111"
  ],
  "seo_msg": 20033,
  "last_promo": 1797339104.627799,
  "post_retry": {},
  "msgmap": {
-  "396644": 19815,
   "396645": 19816,
   "396646": 19817,
   "396647": 19818,
@@ -505,7 +504,8 @@
   "396870": 20032,
   "396871": 20035,
   "396872": 20036,
-  "396874": 20039
+  "396874": 20039,
+  "396875": 20041
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797339104.627799,
@@ -513,8 +513,8 @@
  "last_daily_photo_date": "20261215",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 50,
-   "fail": 10
+   "ok": 43,
+   "fail": 8
   },
   "gemini:gemini-3.1-flash-lite": {
    "ok": 15,
@@ -554,10 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "ليس هناك": 1797250315,
-  "اعطاء": 1797250315,
-  "للفريق": 1797250315,
-  "نادي رين": 1797250305,
   "تعيين المغربي": 1797250305,
   "وليد الركراكي": 1797250305,
   "مديرا فنيا": 1797250305,
@@ -618,7 +614,7 @@
   "تشكيله الفريقين": 1797274314,
   "الفريقين": 1797274314,
   "بدايه المباراه": 1797278809,
-  "الجوله الخامسه": 1797288991,
+  "الجوله الخامسه": 1797340039,
   "منقوله عبر": 1797277896,
   "حازم عبد": 1797277896,
   "بدايه": 1797278809,
@@ -680,7 +676,7 @@
   "الذي يحدث": 1797281218,
   "ويستون ماكيني": 1797284562,
   "نهايه": 1797288991,
-  "الجوله": 1797281502,
+  "الجوله": 1797340039,
   "الخامسه": 1797281502,
   "مونزا": 1797283957,
   "انطونين كينسكي": 1797285706,
@@ -753,7 +749,11 @@
   "وكيله اعمال": 1797337291,
   "يستبعد امكانيه": 1797337291,
   "انتقاله هذا": 1797337291,
-  "ومع ذلك": 1797337291
+  "ومع ذلك": 1797337291,
+  "المرشحون لجايزه": 1797340039,
+  "افضل لاعب": 1797340039,
+  "المرشحون": 1797340039,
+  "لجايزه": 1797340039
  },
  "match_glossary": {
   "Gian Piero Gasperini": 1797168712.567406,
@@ -958,7 +958,6 @@
   "Erling Haaland": 1797337296.1219592
  },
  "parent_en": {
-  "396627": "Mbappé shot flies over  • Mbappé fired a shot high over the bar.",
   "396628": "Crystal Palace 2-0 Manchester United  ⚽ Jean-Philippe Mateta scored Crystal Palace's second goal in the 59th minute, assisted by Dario Osori",
   "396629": "Kylian wastes big chance  • Kylian missed a big chance in front of goal after failing to connect properly with the shot.",
   "396630": "Crystal Palace second goal replay",
@@ -1157,15 +1156,10 @@
   "396870": "Ligue 1 table after matchday 14  • Updated Ligue 1 standings following the conclusion of round 14.",
   "396871": "Bundesliga table after matchday 13",
   "396872": "Premier League table after matchday 15  • The Premier League standings following the conclusion of the 15th round of fixtures.",
-  "396874": "Barcelona in talks with Erling Haaland's agent  • Senti Aouna reports that Barcelona are in talks with the agent of Erling Haaland. • The pl"
+  "396874": "Barcelona in talks with Erling Haaland's agent  • Senti Aouna reports that Barcelona are in talks with the agent of Erling Haaland. • The pl",
+  "396875": "Premier League matchday 15 player of the award nominees"
  },
  "sent_recent": {
-  "396644": {
-   "msg_id": 19815,
-   "is_media": false,
-   "src_hash": "0a4cbfbd966f",
-   "body_hash": "08a5678aeaa8"
-  },
   "396645": {
    "msg_id": 19816,
    "is_media": true,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "78d4b815e53f",
    "body_hash": "64bb5ce0bb46"
+  },
+  "396875": {
+   "msg_id": 20041,
+   "is_media": true,
+   "src_hash": "5c84897a121f",
+   "body_hash": "0cecf4603111"
   }
  },
  "daily_clubs": {
