@@ -1,8 +1,6 @@
 {
- "offside": 396873,
+ "offside": 396874,
  "seen": [
-  "1311b13057a1",
-  "9ae04de7ca8c",
   "d3387fc6ff42",
   "0c1337b53366",
   "debd854093f6",
@@ -300,13 +298,14 @@
   "13f9b3c2c848",
   "f95b98f70713",
   "28cb55260620",
-  "9498e830302e"
+  "9498e830302e",
+  "78d4b815e53f",
+  "64bb5ce0bb46"
  ],
  "seo_msg": 20033,
  "last_promo": 1797295888.626093,
  "post_retry": {},
  "msgmap": {
-  "396642": 19814,
   "396644": 19815,
   "396645": 19816,
   "396646": 19817,
@@ -505,7 +504,8 @@
   "396869": 20031,
   "396870": 20032,
   "396871": 20035,
-  "396872": 20036
+  "396872": 20036,
+  "396874": 20039
  },
  "last_err_alert": 1796401406.7645662,
  "last_site_promo": 1797295888.626093,
@@ -513,7 +513,7 @@
  "last_daily_photo_date": "20261215",
  "model_stats": {
   "gemini:gemini-3.5-flash-lite": {
-   "ok": 49,
+   "ok": 50,
    "fail": 10
   },
   "gemini:gemini-3.1-flash-lite": {
@@ -554,12 +554,6 @@
   }
  },
  "unknown_ar_names": {
-  "يزال احد": 1797249994,
-  "شعرت بالحزن": 1797249994,
-  "لرويته يخسر": 1797249994,
-  "فانا اكن": 1797249994,
-  "بعد اعطاء": 1797250315,
-  "يوم راحه": 1797250315,
   "ليس هناك": 1797250315,
   "اعطاء": 1797250315,
   "للفريق": 1797250315,
@@ -753,12 +747,15 @@
   "الثالثه عشره": 1797288702,
   "البوندسليغا": 1797288702,
   "ترتيب البريميرليغ": 1797288991,
-  "البريميرليغ": 1797288991
+  "البريميرليغ": 1797288991,
+  "سانتي اونا": 1797337291,
+  "يجري محادثات": 1797337291,
+  "وكيله اعمال": 1797337291,
+  "يستبعد امكانيه": 1797337291,
+  "انتقاله هذا": 1797337291,
+  "ومع ذلك": 1797337291
  },
  "match_glossary": {
-  "Donyell Malen's": 1797164190.7567718,
-  "Donyell Malen": 1797168712.567406,
-  "Matias Soule": 1797164502.1478398,
   "Gian Piero Gasperini": 1797168712.567406,
   "Tijjani Noslin": 1797168712.567406,
   "Gustav Isaksen": 1797168712.567406,
@@ -945,7 +942,7 @@
   "Weston McKennie": 1797284569.45092,
   "Oli McBurnie": 1797286708.121546,
   "Idrissa Touré": 1797284569.45092,
-  "Manchester City": 1797283328.9259896,
+  "Manchester City": 1797337296.1219592,
   "Etihad Stadium": 1797283328.9259896,
   "Federico Gatti": 1797284569.45092,
   "Omar Marmoush": 1797284580.0468147,
@@ -955,10 +952,12 @@
   "Pedro Porro": 1797285406.12501,
   "Tottenham Hotspur": 1797285709.5771863,
   "Updated Ligue": 1797288397.9249017,
-  "The Premier League": 1797288997.770388
+  "The Premier League": 1797288997.770388,
+  "Erling Haaland's": 1797337296.1219592,
+  "Senti Aouna": 1797337296.1219592,
+  "Erling Haaland": 1797337296.1219592
  },
  "parent_en": {
-  "396626": "Crystal Palace score their second against Manchester United  • Mateta scored for Crystal Palace.",
   "396627": "Mbappé shot flies over  • Mbappé fired a shot high over the bar.",
   "396628": "Crystal Palace 2-0 Manchester United  ⚽ Jean-Philippe Mateta scored Crystal Palace's second goal in the 59th minute, assisted by Dario Osori",
   "396629": "Kylian wastes big chance  • Kylian missed a big chance in front of goal after failing to connect properly with the shot.",
@@ -1157,15 +1156,10 @@
   "396869": "Serie A standings after round 15",
   "396870": "Ligue 1 table after matchday 14  • Updated Ligue 1 standings following the conclusion of round 14.",
   "396871": "Bundesliga table after matchday 13",
-  "396872": "Premier League table after matchday 15  • The Premier League standings following the conclusion of the 15th round of fixtures."
+  "396872": "Premier League table after matchday 15  • The Premier League standings following the conclusion of the 15th round of fixtures.",
+  "396874": "Barcelona in talks with Erling Haaland's agent  • Senti Aouna reports that Barcelona are in talks with the agent of Erling Haaland. • The pl"
  },
  "sent_recent": {
-  "396642": {
-   "msg_id": 19814,
-   "is_media": false,
-   "src_hash": "75456ee3693a",
-   "body_hash": "71e13ec9c2f6"
-  },
   "396644": {
    "msg_id": 19815,
    "is_media": false,
@@ -2359,6 +2353,12 @@
    "is_media": true,
    "src_hash": "f95b98f70713",
    "body_hash": "28cb55260620"
+  },
+  "396874": {
+   "msg_id": 20039,
+   "is_media": true,
+   "src_hash": "78d4b815e53f",
+   "body_hash": "64bb5ce0bb46"
   }
  },
  "daily_clubs": {
