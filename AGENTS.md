@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Status: Telegram posting retired (2026-12-15)
+
+`@messistatdotcom` posting and EventBridge schedule `koora-trigger-schedule` (`eu-north-1`) were retired on 2026-12-15 (`State: DISABLED`, GitHub Actions Telegram workflows disabled, `scripts/tg_config.json` `target_chat` cleared).
+
 ## Telegram posting is scheduled from AWS (since 2026-12-01)
 
 `telegram-news.yml` is dispatched by AWS. GitHub's own cron is not used, and the old cron-job.org job has been paused.

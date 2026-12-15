@@ -1,8 +1,9 @@
 name: auto-learn-names
 
 on:
-  schedule:
-    - cron: '15 4 * * *'
+  # Retired 2026-12-15 (Telegram posting retired). Keep workflow_dispatch only.
+  # schedule:
+  #   - cron: '15 4 * * *'
   workflow_dispatch:
 
 concurrency:

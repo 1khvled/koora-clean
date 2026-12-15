@@ -1,11 +1,9 @@
 name: telegram-news-bridge
 
 on:
-  schedule:
-    # Post pace is STILL every 5 minutes. (timeout-minutes: 30 below is only
-    # the safety cap for one run, not the posting frequency.) The Night
-    # throttle step makes 03:00-10:00 Algiers run :00/:30 only (30-min).
-    - cron: '*/5 * * * *'
+  # Retired 2026-12-15 (Telegram posting retired). Keep workflow_dispatch only.
+  # schedule:
+  #   - cron: '*/5 * * * *'
   workflow_dispatch:
 
 concurrency:

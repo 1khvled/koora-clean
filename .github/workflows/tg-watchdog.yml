@@ -1,12 +1,9 @@
 name: telegram-watchdog
 
 on:
-  schedule:
-    # Every 15 minutes. Detects a silent stall of the telegram-news bot
-    # (cron-job.org dispatch paused, or a run stuck in the tg-news
-    # concurrency group) and DMs the owner. Fail-open by design: this
-    # detector must never be a source of noise of its own.
-    - cron: '*/15 * * * *'
+  # Retired 2026-12-15 (Telegram posting retired). Keep workflow_dispatch only.
+  # schedule:
+  #   - cron: '*/15 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
